@@ -139,6 +139,12 @@ class TestBerichtHtml(unittest.TestCase):
         self.assertIn("keine Anlageberatung", text)
         self.assertIn("keine Garantie", text)
 
+    def test_pruef_abteilung_vorhanden(self):
+        self.assertIn('id="pruefung"', self.html)
+        if os.path.exists(os.path.join(hilfe.AUSGABE, "pruefung.json")):
+            z = lies(os.path.join(hilfe.AUSGABE, "pruefung.json"))["zusammenfassung"]
+            self.assertIn(f"In {z['trefferquote']['welt']['besser']} von {z['anzahl']} Test-Zeiträumen", self.html)
+
     def test_grundgeruest(self):
         self.assertTrue(self.html.lstrip().lower().startswith("<!doctype html"))
         self.assertRegex(self.html, r'(?i)<meta[^>]+charset=["\']?utf-8')

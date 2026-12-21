@@ -68,13 +68,19 @@ def _liste(roh, feld, r):
     return wert
 
 
+def leere_recherche(klasse):
+    """Recherche ohne Inhalt: jede Stimmung zählt als neutral (0).
+    Wird auch von der Prüf-Abteilung benutzt – für die Vergangenheit gibt es keine Nachrichten."""
+    return {"klasse": klasse, "vorhanden": False, "zusammenfassung": "", "makro": [], "anlagen": {},
+            "quellen": [], "geprueft_von_skeptiker": False, "skeptiker_notizen": "", "stand": "",
+            "warnungen": []}
+
+
 def lade_recherche(klasse):
     """Liest recherche/{klasse}.json und prüft jedes Feld. Kaputtes wird
     weggelassen und als Warnung vermerkt – das Programm bricht nie ab."""
     pfad = os.path.join(daten.RECHERCHE, f"{klasse}.json")
-    leer = {"klasse": klasse, "vorhanden": False, "zusammenfassung": "", "makro": [], "anlagen": {},
-            "quellen": [], "geprueft_von_skeptiker": False, "skeptiker_notizen": "", "stand": "",
-            "warnungen": []}
+    leer = leere_recherche(klasse)
     if not os.path.exists(pfad):
         leer["warnungen"].append("keine Recherche")
         return leer
@@ -191,23 +197,13 @@ def abzuege_fuer(z, profil):
     return out
 
 
-def main():
-    print("[5/6] Bewertung mit Profil", end=" ")
-    profil = daten.lade_profil()
-    print(f"'{profil['name']}'")
+def bewerte(kz, profil, recherche, sz=None):
+    """Score und Profil-Filter für alle Anlagen in kz – reine Rechnung ohne Dateien.
+    Wird vom normalen Lauf und von der Prüf-Abteilung (mit neutraler Recherche) benutzt.
+    Rückgabe: (ergebnis je Ticker, Rangliste der geeigneten Ticker)."""
+    sz = sz or {"anlagen": {}}
     g = profil["score_gewichte"]
     f = profil["filter"]
-    kz = daten.lies_json(os.path.join(daten.AUSGABE, "kennzahlen.json"))
-    sz = daten.lies_json(os.path.join(daten.AUSGABE, "szenarien.json")) or {"anlagen": {}}
-    if not kz:
-        raise SystemExit("FEHLER: ausgabe/kennzahlen.json fehlt – erst risiko.py ausführen.")
-
-    recherche = {k: lade_recherche(k) for k in KLASSEN}
-    for k, r in recherche.items():
-        info = "vorhanden" if r["vorhanden"] else "fehlt"
-        print(f"   Recherche {k:<10} {info:<9} {len(r['anlagen'])} Anlagen, {len(r['quellen'])} Quellen"
-              + (f"  ({'; '.join(r['warnungen'])})" if r["warnungen"] else ""))
-
     anlagen = kz["anlagen"]
     ergebnis = {}
     geeignet = []
@@ -301,6 +297,28 @@ def main():
     rangliste = sorted(geeignet, key=lambda t: -ergebnis[t]["score"])
     for platz, t in enumerate(rangliste, 1):
         ergebnis[t]["platz"] = platz
+    return ergebnis, rangliste
+
+
+def main():
+    print("[5/7] Bewertung mit Profil", end=" ")
+    profil = daten.lade_profil()
+    print(f"'{profil['name']}'")
+    g = profil["score_gewichte"]
+    f = profil["filter"]
+    kz = daten.lies_json(os.path.join(daten.AUSGABE, "kennzahlen.json"))
+    sz = daten.lies_json(os.path.join(daten.AUSGABE, "szenarien.json")) or {"anlagen": {}}
+    if not kz:
+        raise SystemExit("FEHLER: ausgabe/kennzahlen.json fehlt – erst risiko.py ausführen.")
+
+    recherche = {k: lade_recherche(k) for k in KLASSEN}
+    for k, r in recherche.items():
+        info = "vorhanden" if r["vorhanden"] else "fehlt"
+        print(f"   Recherche {k:<10} {info:<9} {len(r['anlagen'])} Anlagen, {len(r['quellen'])} Quellen"
+              + (f"  ({'; '.join(r['warnungen'])})" if r["warnungen"] else ""))
+
+    ergebnis, rangliste = bewerte(kz, profil, recherche, sz)
+    rb = profil.get("rueckblick") or {}
     print("   Rangliste (Top 8):")
     for t in rangliste[:8]:
         e = ergebnis[t]

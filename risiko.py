@@ -7,6 +7,7 @@ Kennzahlen für eine einzelne Anlage nutzen immer deren eigene Kursreihe
 Zeiträumen verwendet – so stören unterschiedliche Handelskalender nicht.
 """
 
+import contextlib
 import os
 
 import numpy as np
@@ -101,16 +102,64 @@ def beta(r_anlage, r_markt):
     return float(np.cov(r_anlage, r_markt, ddof=1)[0, 1] / v)
 
 
+ZINS_NAMEN = {"EURIBOR3M": "Euro-Zins 3 Monate (Euribor, EZB)", "^IRX": "US-Zins 3 Monate (^IRX)"}
+_NICHT_GELADEN = object()
+_zins_vorgeladen = _NICHT_GELADEN
+
+
+def zins_einstellung():
+    """Quelle des sicheren Zinses aus profil.json (Abschnitt 'sicherer_zins')."""
+    p = daten.lies_json(os.path.join(daten.ORDNER, "profil.json")) or {}
+    sz = p.get("sicherer_zins") or {}
+    return sz.get("quelle", daten.EURO_ZINS), sz.get("ersatz", "^IRX")
+
+
+def lade_zinsreihe():
+    """(tage, zins_in_prozent, name) des sicheren Zinses oder None.
+    Fehlt die Wunsch-Quelle (Euro-Zins), wird die Ersatz-Quelle (^IRX) genommen."""
+    if _zins_vorgeladen is not _NICHT_GELADEN:
+        return _zins_vorgeladen
+    quelle, ersatz = zins_einstellung()
+    for nr, tk in enumerate(dict.fromkeys([quelle, ersatz])):
+        r = daten.lade_reihe(tk)
+        if r is not None and len(r[0]):
+            name = ZINS_NAMEN.get(tk, tk)
+            if nr:
+                name += f" – Ersatz, weil {ZINS_NAMEN.get(quelle, quelle)} fehlt"
+            return r[0], r[1], name
+    return None
+
+
+@contextlib.contextmanager
+def zins_vorgeladen(reihe=_NICHT_GELADEN):
+    """Zinsreihe einmal laden und für viele Rechnungen wiederverwenden (Prüf-Abteilung).
+    reihe: (tage, werte, name) oder None; ohne Angabe wird sie aus dem Cache geladen."""
+    global _zins_vorgeladen
+    alt = _zins_vorgeladen
+    _zins_vorgeladen = _NICHT_GELADEN
+    _zins_vorgeladen = lade_zinsreihe() if reihe is _NICHT_GELADEN else reihe
+    try:
+        yield _zins_vorgeladen
+    finally:
+        _zins_vorgeladen = alt
+
+
 def risikofreier_zins(von, bis):
-    """Durchschnitt des US-3-Monats-Zinses (^IRX) im Zeitraum, als Dezimalzahl."""
-    irx = daten.lade_reihe("^IRX")
-    if irx is None:
-        return 0.02, "Annahme 2 % (^IRX fehlt)"
-    t, w = irx
+    """Durchschnitt des sicheren Zinses (Standard: 3-Monats-Euribor) im Zeitraum, als Dezimalzahl.
+    Zu wenige Werte im Zeitraum -> letzter Wert, der am Ende des Zeitraums schon bekannt war
+    (nie ein Wert aus der Zukunft)."""
+    z = lade_zinsreihe()
+    if not z:
+        return 0.02, "Annahme 2 % (kein Zins geladen)"
+    t, w, name = z
     m = (t >= von) & (t <= bis)
-    if m.sum() < 20:
-        return float(w[-1]) / 100, "^IRX aktuell"
-    return float(np.mean(w[m])) / 100, "^IRX Durchschnitt"
+    monatlich = len(t) > 1 and float(np.median(np.diff(t).astype(int))) > 20
+    if m.sum() >= (3 if monatlich else 20):
+        return float(np.mean(w[m])) / 100, f"{name}, Durchschnitt"
+    i = int(np.searchsorted(t, bis, side="right")) - 1
+    if i < 0:
+        return 0.02, "Annahme 2 % (kein Zins aus dieser Zeit)"
+    return float(w[i]) / 100, f"{name}, letzter Wert"
 
 
 def kurs_vor(tage, preise, tage_zurueck):
@@ -208,14 +257,13 @@ def korrelationsmatrix(kurse, ticker):
 
 # ---------------------------------------------------------------- Hauptprogramm
 
-def main():
-    print("[2/6] Risiko-Kennzahlen berechnen")
-    uni = daten.lade_universum()
-    kurse, uebersprungen = daten.lade_kurse_eur()
+def berechne(kurse, uni, uebersprungen=None, melde=None):
+    """Kennzahlen und Korrelationen für alle übergebenen Kurse – reine Rechnung,
+    liest und schreibt keine Dateien. Der normale Lauf (Kurse bis heute) und die
+    Prüf-Abteilung (Kurse bis zum Stichtag) benutzen genau diese Funktion."""
+    uebersprungen = list(uebersprungen or [])
     bench_t = uni.get("benchmark", "URTH")
     markt = (kurse[bench_t]["tage"], kurse[bench_t]["preise"]) if bench_t in kurse else None
-    if markt is None:
-        print(f"   ! Vergleichsindex {bench_t} fehlt – Beta wird nicht berechnet.")
     info = {a["ticker"]: a for a in uni["anlagen"]}
     anlagen = {}
     for t, k in kurse.items():
@@ -228,16 +276,33 @@ def main():
                   "beschreibung": a.get("beschreibung", ""), "waehrung_original": k["waehrung_original"],
                   "breite": a.get("breite", "breit")})
         anlagen[t] = z
-        print(f"   {t:<9} Rendite {z['rendite_pa']*100:6.1f} %  Schwankung {z['vola_pa']*100:5.1f} %  "
-              f"max. Verlust {z['max_drawdown']*100:6.1f} %  Sharpe {z['sharpe']:5.2f}")
+        if melde:
+            melde(z)
     ticker = list(anlagen)
     korr = korrelationsmatrix(kurse, ticker)
-    ergebnis = {"stand": daten.heute(), "waehrung": "EUR", "benchmark": bench_t,
-                "anlagen": anlagen, "korrelation": {"ticker": ticker, "matrix": korr,
-                                                    "basis": "Monatsrenditen in EUR"},
-                "uebersprungen": uebersprungen}
+    return {"waehrung": "EUR", "benchmark": bench_t, "markt_vorhanden": markt is not None,
+            "anlagen": anlagen, "korrelation": {"ticker": ticker, "matrix": korr, "basis": "Monatsrenditen in EUR"},
+            "uebersprungen": uebersprungen}
+
+
+def main():
+    print("[2/7] Risiko-Kennzahlen berechnen")
+    uni = daten.lade_universum()
+    kurse, uebersprungen = daten.lade_kurse_eur()
+    zins = lade_zinsreihe()
+    quelle = zins[2] if zins else "Annahme 2 % (kein Zins geladen)"
+    print(f"   Sicherer Zins: {quelle}")
+
+    def melde(z):
+        print(f"   {z['ticker']:<9} Rendite {z['rendite_pa']*100:6.1f} %  Schwankung {z['vola_pa']*100:5.1f} %  "
+              f"max. Verlust {z['max_drawdown']*100:6.1f} %  Sharpe {z['sharpe']:5.2f}")
+    with zins_vorgeladen(zins):
+        erg = berechne(kurse, uni, uebersprungen, melde)
+    if not erg.pop("markt_vorhanden"):
+        print(f"   ! Vergleichsindex {erg['benchmark']} fehlt – Beta wird nicht berechnet.")
+    ergebnis = {"stand": daten.heute(), "risikofrei_quelle": quelle, **erg}
     daten.schreib_json(os.path.join(daten.AUSGABE, "kennzahlen.json"), ergebnis)
-    print(f"   -> ausgabe/kennzahlen.json ({len(anlagen)} Anlagen)")
+    print(f"   -> ausgabe/kennzahlen.json ({len(erg['anlagen'])} Anlagen)")
     return ergebnis
 
 

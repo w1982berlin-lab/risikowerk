@@ -1,4 +1,4 @@
-"""Schritt 6: Genau 3 Empfehlungen + HTML-Dashboard.
+"""Schritt 7: Genau 3 Empfehlungen + HTML-Dashboard.
 
 Regeln (aus profil.json):
 - 3 Anlagen aus 3 VERSCHIEDENEN Klassen
@@ -188,6 +188,16 @@ def anteile(gewaehlt, bw, kz, final, profil):
     assert ganz.sum() == 100, "Anteile ergeben nicht 100 %"
     assert all(ganz[i] <= cap[i] for i in range(len(ganz))), "Obergrenze verletzt"
     return [int(x) for x in ganz], hinweise
+
+
+def paket_waehlen(bw, kz, profil):
+    """Auswahl + Anteile + Reihenfolge (größter Anteil zuerst) – genau so im normalen Lauf
+    und in der Prüf-Abteilung. Rückgabe: gewaehlt, w, final, protokoll, doppelt, hinweise."""
+    gewaehlt, final, protokoll, doppelt, hinweise_auswahl = auswahl(bw, kz, profil)
+    w, hinweise = anteile(gewaehlt, bw, kz, final, profil)
+    reihenfolge = sorted(range(len(gewaehlt)), key=lambda i: (-w[i], -final[gewaehlt[i]]["score"]))
+    return ([gewaehlt[i] for i in reihenfolge], [w[i] for i in reihenfolge], final, protokoll, doppelt,
+            hinweise_auswahl + hinweise)
 
 
 # ================================================================ Gesamtpaket
@@ -845,6 +855,178 @@ def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
             + '<div class="abstand"></div>' + teil3)
 
 
+# ================================================================ Prüf-Abteilung (Zeitmaschine)
+
+PRUEF_FARBEN = {"risikowerk": PAKET_FARBE, "welt": BENCH_FARBE, "mischung": "#ff4fd8", "sechzig_vierzig": "#ff9f43"}
+PRUEF_KURZ = {"risikowerk": "RisikoWerk", "welt": "Weltmarkt", "mischung": "Gleich-Mix", "sechzig_vierzig": "60/40"}
+PRUEF_ERKL = {
+    "risikowerk": "Die 3 Empfehlungen, die RisikoWerk am Stichtag gegeben hätte.",
+    "welt": "Nur MSCI World: rund 1.400 große Firmen aus Industrieländern (in Euro).",
+    "mischung": "Jede Anlage-Klasse gleich viel (auch Krypto!), darin alle Anlagen gleich verteilt.",
+    "sechzig_vierzig": "Klassiker: 60 % Weltaktien, 40 % Euro-Staatsanleihen.",
+}
+QUARTAL = {"01": "Q1", "04": "Q2", "07": "Q3", "10": "Q4"}
+
+
+def pruefung_urteil(pr):
+    """Große Zeile + ehrliche Sätze in Alltags-Deutsch, nur aus echten Zahlen."""
+    z = pr["zusammenfassung"]
+    n, tq, s = z["anzahl"], z["trefferquote"], z["strategien"]
+    rw, we, sv, mi = s["risikowerk"], s["welt"], s["sechzig_vierzig"], s["mischung"]
+    k = (pr.get("kette") or {}).get("kennzahlen") or {}
+    gross = f"In {tq['welt']['besser']} von {n} Test-Zeiträumen war RisikoWerk besser als der Weltmarkt allein."
+    saetze = []
+    if rw["mittel"] >= we["mittel"]:
+        saetze.append(f"Im Schnitt brachte RisikoWerk {pct(rw['mittel'], plus=True)} in 12 Monaten – mehr als der "
+                      f"Weltmarkt ({pct(we['mittel'], plus=True)}).")
+    else:
+        saetze.append(f"Ehrlich gesagt: Mehr Gewinn als der Weltmarkt allein brachte RisikoWerk meistens nicht – im Schnitt "
+                      f"{pct(rw['mittel'], plus=True)} statt {pct(we['mittel'], plus=True)} in 12 Monaten.")
+    if k.get("risikowerk") and k.get("welt"):
+        a, b = k["risikowerk"]["max_drawdown"], k["welt"]["max_drawdown"]
+        if a > b + 0.005:
+            saetze.append(f"Dafür war der größte Absturz deutlich kleiner: {pct(a, 0)} statt {pct(b, 0)}.")
+        else:
+            saetze.append(f"Und auch der größte Absturz war nicht kleiner: {pct(a, 0)} gegen {pct(b, 0)}.")
+    saetze.append(f"Gegen die ähnlich vorsichtige Mischung 60/40 gewann RisikoWerk {tq['sechzig_vierzig']['besser']} von {n} Mal "
+                  f"(im Schnitt {pct(rw['mittel'], plus=True)} statt {pct(sv['mittel'], plus=True)}).")
+    if tq["mischung"]["besser"] < n / 2:
+        kl = max((p.get("klassen_mischung") or 0) for p in pr["perioden"]) or 5
+        satz = (f"Die Gleich-Mischung aller Klassen lag meist vorn ({n - tq['mischung']['besser']} von {n}) – sie hatte aber "
+                f"1/{kl} Krypto (RisikoWerk erlaubt höchstens 10 %)")
+        if k.get("mischung") and k.get("risikowerk"):
+            satz += (f" und schwankte deutlich stärker (Schwankung {pct(k['mischung']['vola_pa'], 0)} statt "
+                     f"{pct(k['risikowerk']['vola_pa'], 0)} pro Jahr)")
+        saetze.append(satz + ".")
+    return gross, saetze
+
+
+def pruef_streifen(pr, vergleich):
+    """Match-Verlauf: ein Kästchen je Test-Zeitraum, grün = RisikoWerk besser, rot = schlechter."""
+    o = []
+    for p in pr["perioden"]:
+        if not p.get("gueltig"):
+            o.append('<i class="leer" data-tip="nicht gerechnet"></i>')
+            continue
+        a, b = p["rendite"]["risikowerk"], p["rendite"][vergleich]
+        sieg = a > b
+        tip = (f"Start {datum(p['stichtag'])}, 12 Monate\nRisikoWerk: {pct(a, 1, True)}\n{PRUEF_KURZ[vergleich]}: {pct(b, 1, True)}\n"
+               + ("RisikoWerk besser" if sieg else "RisikoWerk schlechter"))
+        o.append(f'<i class="{"sieg" if sieg else "nieder"}" data-tip="{e(tip)}"></i>')
+    return (f'<div class="streifen" style="--n:{max(1, len(o))}" role="img" aria-label="Verlauf der Test-Zeiträume: '
+            f'{sum(1 for x in o if 'class="sieg"' in x)} von {len(o)} gewonnen">{"".join(o)}</div>')
+
+
+def pruef_zeitstrahl(pr):
+    """Je Jahr eine Zeile, je Quartal eine Karte mit den 3 Empfehlungen (Icons) und dem Ergebnis."""
+    jahre = {}
+    for p in pr["perioden"]:
+        jahre.setdefault(p["stichtag"][:4], []).append(p)
+    zeilen = []
+    for jahr, liste in jahre.items():
+        karten = []
+        for p in liste:
+            q = QUARTAL.get(p["stichtag"][5:7], p["stichtag"][5:7])
+            if not p["picks"]:
+                karten.append(f'<div class="qkarte"><div class="qkopf"><span>{q}</span></div>'
+                              f'<div class="leer">keine Auswahl möglich</div></div>')
+                continue
+            chips = "".join(
+                f'<div class="chip" style="--k:{KLASSEN_INFO[x["klasse"]]["farbe"]}" '
+                f'data-tip="{e(x["name"] + " (" + x["ticker"] + ")" + chr(10) + KLASSEN_INFO[x["klasse"]]["name"] + ", " + str(x["anteil"]) + " %")}">'
+                f'{icon(x["klasse"])}<b>{x["anteil"]} %</b><span>{e(x["ticker"].replace("-USD", ""))}</span></div>'
+                for x in p["picks"])
+            r = p["rendite"]
+            erg = ""
+            if p.get("gueltig"):
+                a, b = r["risikowerk"], r["welt"]
+                tip = (f"{datum(p['stichtag'])} bis {datum(p['ende'])}\n"
+                       + "\n".join(f"{PRUEF_KURZ[s]}: {pct(r[s], 1, True)} (größter Verlust {pct(p['max_verlust'][s], 0)})"
+                                   for s in PRUEF_KURZ))
+                erg = (f'<span class="qerg {"pos" if a >= 0 else "neg"}" data-tip="{e(tip)}">{pct(a, 0, True)}</span>'
+                       f'<span class="qvs {"sieg" if a > b else "nieder"}" data-tip="{e(tip)}">'
+                       f'{"▲" if a > b else "▼"} Welt {pct(b, 0, True)}</span>')
+            karten.append(f'<div class="qkarte"><div class="qkopf"><span>{q}</span>{erg}</div><div class="chips">{chips}</div></div>')
+        zeilen.append(f'<div class="jahr"><div class="jz">{jahr}</div><div class="quartale">{"".join(karten)}</div></div>')
+    return f'<div class="zeitstrahl">{"".join(zeilen)}</div>'
+
+
+def klasse_legende_icons():
+    return '<div class="legende">' + "".join(
+        f'<span style="--k:{i["farbe"]}">{icon(kl)}{e(i["name"])}</span>' for kl, i in KLASSEN_INFO.items()) + "</div>"
+
+
+def pruefung_html(pr, profil):
+    if not pr or not (pr.get("zusammenfassung") or {}).get("anzahl"):
+        return panel('<h3 class="titel">Prüf-Abteilung</h3><p class="leer">Noch kein Prüf-Ergebnis – '
+                     'bitte <b>python start.py</b> ausführen.</p>', "var(--amber)", glow=False)
+    z, ein = pr["zusammenfassung"], pr["einstellungen"]
+    n, tq = z["anzahl"], z["trefferquote"]
+    start = profil["monte_carlo"]["startbetrag_eur"]
+    gross, saetze = pruefung_urteil(pr)
+    kopf = (f'<div class="zeitmaschine">'
+            f'<svg viewBox="0 0 64 64" class="uhr" aria-hidden="true"><circle cx="34" cy="34" r="24" fill="none" stroke="currentColor" stroke-width="4"/>'
+            f'<path d="M34 20 V34 L44 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>'
+            f'<path d="M4 18 L8 6 L18 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+            f'<p><b>So funktioniert die Zeitmaschine:</b> RisikoWerk springt zurück an {n} Stichtage '
+            f'({datum(ein["erster_stichtag"])} bis {datum(ein["letzter_stichtag"])}, jedes Quartal). Dort kennt es nur die Kurse bis zu diesem Tag, '
+            f'wählt mit genau denselben Regeln wie heute seine 3 Empfehlungen – und dann schauen wir, was in den '
+            f'<b>{ein["halte_monate"]} Monaten danach</b> wirklich passiert ist. Nachrichten gibt es in der Vergangenheit nicht: '
+            f'die Recherche-Stimmung zählt dort als neutral.</p></div>')
+    urteil = (f'<div class="urteil">{e(gross)}</div>'
+              f'<ul class="liste punkte urteil-saetze">{"".join(f"<li>{e(x)}</li>" for x in saetze)}</ul>')
+    duelle = "".join(
+        f'<div class="duell" style="--k:{PRUEF_FARBEN[v]}"><div class="dkopf"><span>RisikoWerk gegen</span>'
+        f'<b>{e(pr["strategien"][v])}</b></div>'
+        f'<div class="dzahl"><b>{tq[v]["besser"]}</b><span>von {tq[v]["von"]} gewonnen</span></div>'
+        f'{pruef_streifen(pr, v)}<div class="notiz">{e(PRUEF_ERKL[v])}</div></div>'
+        for v in pr["vergleiche"])
+    teil1 = panel(f'<h3 class="titel">Urteil der Prüf-Abteilung</h3>{kopf}{urteil}<div class="duelle">{duelle}</div>'
+                  '<p class="erkl">Jedes Kästchen = ein Test-Zeitraum von 12 Monaten, links der älteste. '
+                  '<span class="pos">Grün</span> = RisikoWerk hatte mehr Gewinn, <span class="neg">Rot</span> = weniger. '
+                  'Maus auf ein Kästchen = genaue Zahlen.</p>', "var(--lime)")
+
+    k = pr.get("kette")
+    teil2 = ""
+    if k:
+        reihenfolge = ["risikowerk", "welt", "sechzig_vierzig", "mischung"]
+        serien = []
+        for s in reihenfolge:
+            c = k["kurven"][s]
+            serien.append({"name": pr["strategien"][s], "kurz": PRUEF_KURZ[s], "farbe": PRUEF_FARBEN[s],
+                           "x": np.array(c["tage"], dtype="datetime64[D]"), "y": np.array(c["wert"], dtype=float),
+                           "dick": 3.4 if s == "risikowerk" else 2.2, "gestrichelt": s == "welt"})
+        legende = '<div class="legende">' + "".join(
+            f'<span><svg viewBox="0 0 14 14"><line x1="0" y1="7" x2="14" y2="7" stroke="{x["farbe"]}" stroke-width="3"'
+            f'{" stroke-dasharray=" + chr(34) + "3 2" + chr(34) if x.get("gestrichelt") else ""}/></svg>{e(x["name"])}</span>'
+            for x in serien) + "</div>"
+        kacheln = "".join(
+            f'<div class="kachel" style="--k:{PRUEF_FARBEN[s]}"><small>{e(PRUEF_KURZ[s])}</small>'
+            f'<b>{euro(start * k["kennzahlen"][s]["endwert"] / 100)}</b>'
+            f'<span>{pct(k["kennzahlen"][s]["rendite_pa"], 1, True)} pro Jahr<br>größter Verlust {pct(k["kennzahlen"][s]["max_drawdown"], 0)}'
+            f'<br>Ertrag pro Risiko {zahl(k["kennzahlen"][s]["sharpe"], 2)}</span></div>'
+            for s in reihenfolge)
+        teil2 = panel(
+            f'<h3 class="titel">Was wäre aus {euro(start)} geworden? {datum(k["stichtage"][0])} bis {datum(k["ende"])} '
+            f'{hilfe("Jedes Jahr am Stichtag neu gewählt (nur ein Zeitraum pro Jahr, damit nichts doppelt zählt) und 12 Monate gehalten. Start = 100.")}</h3>'
+            f'<div class="kacheln">{kacheln}</div>{legende}{svg_linien(serien, "Wert (Start = 100)")}'
+            '<p class="erkl">Die Linien zeigen, wie sich 100 € entwickelt hätten, wenn man jedes Jahr am Stichtag die damaligen '
+            'Empfehlungen gekauft und 12 Monate gehalten hätte. „Ertrag pro Risiko“ (Sharpe) rechnet den sicheren Euro-Zins heraus: '
+            'höher = mehr Gewinn für jedes bisschen Schwankung. Maus über das Diagramm = Werte am jeweiligen Tag.</p>')
+
+    teil3 = panel('<h3 class="titel">Zeitstrahl – was hätte RisikoWerk wann empfohlen?</h3>'
+                  f'{klasse_legende_icons()}{pruef_zeitstrahl(pr)}'
+                  '<p class="erkl">Je Karte: die 3 Empfehlungen am Stichtag (Symbol = Anlage-Klasse, Zahl = Anteil) und daneben, wie viel '
+                  'das Paket in den 12 Monaten danach gebracht hat – mit dem Weltmarkt zum Vergleich (▲ besser, ▼ schlechter).</p>',
+                  glow=False)
+    warn = "".join(f"<li>{e(h)}</li>" for h in pr.get("hinweise", []))
+    teil4 = panel(f'<h3 class="titel">Ehrlich bleiben – was dieser Test NICHT kann</h3><ul class="liste ehrlich">{warn}</ul>'
+                  f'<p class="notiz">Sicherer Zins im Test: {e(ein.get("sicherer_zins", ""))} · Kurse bis {datum(ein.get("kurse_bis", ""))} · '
+                  f'gerechnet am {datum(pr.get("stand", ""))}.</p>', "var(--amber)", glow=False)
+    return (teil1 + '<div class="abstand"></div>' + teil2 + ('<div class="abstand"></div>' if teil2 else "")
+            + teil3 + '<div class="abstand"></div>' + teil4)
+
+
 # ================================================================ HTML
 
 CSS = """
@@ -1037,9 +1219,55 @@ h2.profi{margin-top:72px;font-size:19px;color:var(--magenta);text-shadow:0 0 12p
 h2.profi::before{background:var(--magenta);box-shadow:0 0 10px var(--magenta)}
 h2.profi::after{background:linear-gradient(90deg,rgba(255,79,216,.6),transparent)}
 .profi-info{color:var(--text2);font-size:14px;margin:-6px 0 6px}
+h2.pruef{color:var(--lime);text-shadow:0 0 10px rgba(163,230,53,.6)}
+h2.pruef::before{background:var(--lime);box-shadow:0 0 10px var(--lime)}
+h2.pruef::after{background:linear-gradient(90deg,rgba(163,230,53,.6),transparent)}
 .abzug{font-size:12.5px;color:var(--amber)}
+.zeitmaschine{display:flex;gap:16px;align-items:flex-start;color:var(--text2);font-size:14.5px}
+.zeitmaschine p{margin:0}
+.zeitmaschine b{color:var(--text)}
+.uhr{width:54px;height:54px;flex:none;color:var(--lime);filter:drop-shadow(0 0 8px var(--lime))}
+.urteil{font:800 26px/1.3 var(--sans);color:#fff;margin:16px 0 8px;padding:12px 16px;border-left:4px solid var(--lime);
+background:rgba(163,230,53,.07);text-shadow:0 0 14px rgba(163,230,53,.45)}
+.urteil-saetze li{font-size:15px;color:var(--text2)}
+.duelle{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.duell{background:rgba(255,255,255,.03);border-top:3px solid var(--k);padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.dkopf span{display:block;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text2)}
+.dkopf b{font:700 15px var(--sans);color:var(--text)}
+.dzahl{display:flex;align-items:baseline;gap:8px}
+.dzahl b{font:800 40px/1 var(--mono);color:var(--k);text-shadow:0 0 14px color-mix(in srgb,var(--k) 60%,transparent)}
+.dzahl span{font:13px var(--mono);color:var(--text2)}
+.streifen{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:2px}
+.streifen i{height:20px;background:#1a2438;cursor:pointer}
+.streifen i.sieg{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,.6)}
+.streifen i.nieder{background:var(--red);opacity:.85}
+.streifen i:hover{outline:1px solid #fff}
+.kacheln{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 12px}
+.kachel{background:rgba(255,255,255,.03);border-left:3px solid var(--k);padding:8px 12px}
+.kachel small{display:block;font:700 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k)}
+.kachel b{display:block;font:800 26px/1.2 var(--mono);color:var(--text)}
+.kachel span{font-size:12.5px;color:var(--text2)}
+.zeitstrahl{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.jahr{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:stretch}
+.jz{font:800 20px var(--mono);color:var(--cyan);display:grid;place-items:center;border-right:2px solid var(--cyan);text-shadow:0 0 10px rgba(34,211,238,.6)}
+.quartale{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.qkarte{background:rgba(255,255,255,.03);border:1px solid var(--line);padding:7px 9px}
+.qkopf{display:flex;align-items:center;gap:8px;font:700 12px var(--mono);color:var(--text2);margin-bottom:5px}
+.qkopf>span:first-child{letter-spacing:.12em}
+.qerg{font:800 15px var(--mono);margin-left:auto;cursor:help}
+.qvs{font:700 11px var(--mono);padding:1px 5px;border:1px solid currentColor;cursor:help}
+.qvs.sieg{color:var(--green)}.qvs.nieder{color:var(--red)}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.chip{display:flex;flex-direction:column;align-items:center;gap:1px;padding:4px 2px;background:rgba(0,0,0,.25);border-bottom:2px solid var(--k)}
+.chip .icon{width:20px;height:20px}
+.chip b{font:800 13px var(--mono);color:var(--k)}
+.chip span{font:11px var(--mono);color:var(--text2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.legende .icon{width:18px;height:18px}
+.liste.ehrlich li{padding-left:24px;margin:3px 0;color:var(--text2)}
+.liste.ehrlich li::before{content:"⚠";position:absolute;left:1px;color:var(--amber);font-size:13px;top:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}}
+@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}
+.kacheln,.quartale{grid-template-columns:1fr 1fr}}
 @media print{body::after{display:none}}
 """
 
@@ -1329,7 +1557,7 @@ def regel_saetze(profil):
     return " ".join(out)
 
 
-def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt):
+def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung=None):
     jetzt = dt.datetime.now()
     n_anlagen = len(daten.lade_universum()["anlagen"])
     n_geladen = len(kz["anlagen"])
@@ -1367,6 +1595,8 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
         for s in serien) + "</div>"
 
     mc = paket["monte_carlo"]
+    if "Ersatz" in (kz.get("risikofrei_quelle") or ""):
+        hinweise = hinweise + [f"Sicherer Zins: {kz['risikofrei_quelle']} (EZB war nicht erreichbar)."]
     hinweis_txt = "".join(f"<div class='warn'>⚠ {e(h)}</div>" for h in hinweise)
     kurse_bis = max(kz["anlagen"][t]["ende"] for t in kz["anlagen"])
 
@@ -1388,11 +1618,14 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
    <span><b>{n_rech}</b>/5 Recherche-Module · <b>{n_quellen}</b> Quellen</span>
    <span><b>{zahl((mc or {}).get('pfade', 0), 0)}</b> Zukunfts-Simulationen</span>
    <span><b>{n_fehl}</b> Ausfälle</span><span>Währung <b>EUR</b></span></div>''', glow=False)}
-  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
+  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#pruefung">▸ Prüf-Abteilung</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
  </header>
 
  <h2 id="einfach">Einfach erklärt <small>das Wichtigste auf einen Blick</small></h2>
  {einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise)}
+
+ <h2 id="pruefung" class="pruef">🧪 Prüf-Abteilung <small>Zeitmaschine: hätten die Empfehlungen früher funktioniert?</small></h2>
+ {pruefung_html(pruefung, profil)}
 
  <h2 class="profi" id="profi">Profi-Details <small>alle Zahlen, Fachbegriffe und Diagramme</small></h2>
  <p class="profi-info">Ab hier wird es genauer. Jedes <span class="q" aria-hidden="true">?</span> erklärt ein Fachwort.</p>
@@ -1444,7 +1677,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
   Totalverlust – sind möglich. Steuern, Gebühren und Inflation sind nicht berücksichtigt. Vor einer Entscheidung bitte selbst prüfen
   oder eine unabhängige Beratung nutzen.<br>
   <span class="notiz">Erstellt von RisikoWerk am {jetzt:%d.%m.%Y um %H:%M} Uhr · US-Dollar-Kurse mit dem Tageskurs EUR/USD in Euro umgerechnet ·
-  risikofreier Zins: US-3-Monats-Zins (^IRX) · Monte-Carlo: Block-Bootstrap, 20-Tage-Blöcke.</span>''', "var(--amber)", extra_klasse="system")}
+  sicherer Zins: {e(kz.get("risikofrei_quelle") or "unbekannt")} · Monte-Carlo: Block-Bootstrap, 20-Tage-Blöcke.</span>''', "var(--amber)", extra_klasse="system")}
 </div>
 <script>{JS}</script>
 </body></html>"""
@@ -1461,7 +1694,7 @@ def archivieren(pfad):
 
 
 def main():
-    print("[6/6] Empfehlungen und Bericht")
+    print("[7/7] Empfehlungen und Bericht")
     profil = daten.lade_profil()
     kz = daten.lies_json(os.path.join(daten.AUSGABE, "kennzahlen.json"))
     sz = daten.lies_json(os.path.join(daten.AUSGABE, "szenarien.json"))
@@ -1470,11 +1703,7 @@ def main():
         raise SystemExit("FEHLER: Zwischenergebnisse fehlen – bitte start.py ausführen.")
     status = daten.lies_json(daten.STATUS_DATEI, {})
 
-    gewaehlt, final, protokoll, doppelt, hinweise_auswahl = auswahl(bw, kz, profil)
-    w, hinweise = anteile(gewaehlt, bw, kz, final, profil)
-    hinweise = hinweise_auswahl + hinweise
-    reihenfolge = sorted(range(len(gewaehlt)), key=lambda i: (-w[i], -final[gewaehlt[i]]["score"]))
-    gewaehlt, w = [gewaehlt[i] for i in reihenfolge], [w[i] for i in reihenfolge]
+    gewaehlt, w, final, protokoll, doppelt, hinweise = paket_waehlen(bw, kz, profil)
     for p in protokoll:
         print("   " + p)
     for d in doppelt:
@@ -1511,7 +1740,8 @@ def main():
     daten.schreib_json(os.path.join(daten.AUSGABE, "empfehlung.json"), out)
 
     pfad = os.path.join(daten.AUSGABE, "bericht.html")
-    seite = bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt)
+    pruefung = daten.lies_json(os.path.join(daten.AUSGABE, "pruefung.json"))
+    seite = bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung)
     archivieren(pfad)
     with open(pfad, "w", encoding="utf-8") as f:
         f.write(seite)

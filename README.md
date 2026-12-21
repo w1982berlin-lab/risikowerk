@@ -22,22 +22,25 @@ Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 
 | Schritt | Datei | Was es tut |
 |---|---|---|
-| 1 | `daten.py` | Lädt 10 Jahre Tageskurse von Yahoo Finance und Marktdaten von CoinGecko. Speichert alles in `cache/`. Mit Pausen und mehreren Versuchen; fehlerhafte Anlagen werden übersprungen und im Bericht genannt. |
+| 1 | `daten.py` | Lädt Tageskurse ab 2005 von Yahoo Finance (gerechnet wird mit den letzten 10 Jahren), den Euro-Zins (3-Monats-Euribor) von der EZB und Marktdaten von CoinGecko. Speichert alles in `cache/`. Mit Pausen und mehreren Versuchen; fehlerhafte Anlagen werden übersprungen und im Bericht genannt. |
 | 2 | `risiko.py` | Rechnet alle Kurse in Euro um und berechnet je Anlage: Rendite, Schwankung, Sharpe, Sortino, größter Verlust, VaR/CVaR, Beta, Trend, 12-Monats-Entwicklung und die Korrelationen. |
 | 3 | `szenarien.py` | Stresstests (Corona-Crash, Zinsschock 2022, Krypto-Winter, gedachte Crashs) und eine Monte-Carlo-Simulation mit 5 000 möglichen Verläufen über 5 Jahre. |
 | 4 | `recherche/` | Recherche-Agenten legen hier ihre Markteinschätzung mit Quellen ab (eine Datei je Klasse). Fehlt eine Datei, zählt die Stimmung als neutral. |
 | 5 | `bewertung.py` | Score 0–100 je Anlage: Rendite pro Risiko 40 %, Absicherung 25 %, Diversifikation 15 %, Trend 10 % (gedeckelt), Recherche 10 %. Rendite/Risiko und Absicherung mischen 10 Jahre und die letzten 5 Jahre. Abzüge: Anleihen in fremder Währung (Wechselkurs-Risiko für Euro-Anleger), eng gestreute Anlagen (`"breite": "eng"`, z. B. Nasdaq-100). Filter: weniger als 3 Jahre Daten = raus; früher mehr als 60 % Verlust = höchstens 10 % Anteil. |
-| 6 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen, nichts unter dem sicheren Zins, wenn die Klasse Besseres hat), verteilt 100 % und baut den Bericht: oben „Einfach erklärt“ mit Bildern, darunter „Profi-Details“. Alte Berichte landen in `ausgabe/archiv/`. |
+| 6 | `backtest.py` | **Prüf-Abteilung (Zeitmaschine):** springt an 32 Stichtage seit 2018 zurück, wählt dort mit denselben Regeln nur aus Kursen bis zu diesem Tag, hält 12 Monate und vergleicht mit MSCI World, Gleich-Mischung und 60/40. Ergebnis `ausgabe/pruefung.json`; wird nur neu gerechnet, wenn sich Kurse oder Regeln ändern. |
+| 7 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen, nichts unter dem sicheren Zins, wenn die Klasse Besseres hat), verteilt 100 % und baut den Bericht: oben „Einfach erklärt“ mit Bildern, dann die „Prüf-Abteilung“, darunter „Profi-Details“. Alte Berichte landen in `ausgabe/archiv/`. |
 
 ## Anpassen
 
 - `universum.json` – welche Anlagen geprüft werden (Ticker wie bei Yahoo Finance).
 - `profil.json` – Gewichte des Scores, Höchstanteile je Klasse (Aktien 60 %, Anleihen 40 %, Immobilien 25 %, Gold 20 %, Krypto 10 %),
-  Währungsregel, Konzentrations-Abzug, Rückblick-Mischung (10/5 Jahre), Szenarien, Monte-Carlo.
+  Währungsregel, sicherer Zins (`sicherer_zins`, Standard Euribor 3 Monate, Ersatz ^IRX), Konzentrations-Abzug,
+  Rückblick-Mischung (10/5 Jahre), Szenarien, Monte-Carlo, Prüf-Abteilung (`pruefung`: erster Stichtag, Abstand, Haltedauer, Vergleiche).
 
 ## Gut zu wissen
 
 - Alle Zahlen sind in Euro. US-Dollar-Kurse werden mit dem täglichen Wechselkurs umgerechnet.
 - Krypto wird an 7 Tagen gehandelt, Börsen an 5 – Vergleiche zwischen Anlagen nutzen daher Wochen- bzw. Monatswerte.
 - Die Monte-Carlo-Simulation nutzt die letzten 5 Jahre. Waren diese besonders gut, ist sie eher zu optimistisch.
+- Sicherer Zins = 3-Monats-Euribor (EZB, Monatsdurchschnitt), passend für einen Euro-Anleger.
 - Steuern, Gebühren und Inflation sind nicht eingerechnet.

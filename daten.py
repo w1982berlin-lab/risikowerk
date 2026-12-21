@@ -6,7 +6,9 @@ Andere Programmteile holen sich die Kurse über lade_kurse_eur() – dort werden
 US-Dollar-Kurse in Euro umgerechnet, damit alles vergleichbar ist.
 """
 
+import csv
 import datetime as dt
+import io
 import json
 import os
 import random
@@ -25,11 +27,21 @@ AUSGABE = os.path.join(ORDNER, "ausgabe")
 RECHERCHE = os.path.join(ORDNER, "recherche")
 STATUS_DATEI = os.path.join(CACHE, "status.json")
 
-YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=10y&interval=1d"
+# Kurse ab 2005 laden (für die Prüf-Abteilung / Zeitmaschine). Der normale Lauf rechnet
+# trotzdem nur mit den letzten RUECKBLICK_JAHRE Jahren (siehe lade_kurse_eur / kuerzen).
+LANG_AB = "2005-01-01"
+RUECKBLICK_JAHRE = 10
+YAHOO_URL = ("https://query1.finance.yahoo.com/v8/finance/chart/{t}"
+             "?period1={von}&period2={bis}&interval=1d")
+ZEITRAUM = f"ab {LANG_AB}"
+# Sicherer Euro-Zins: 3-Monats-Euribor, Monatsdurchschnitt, EZB Data Portal (ohne Schlüssel)
+EZB_EURIBOR_URL = ("https://data-api.ecb.europa.eu/service/data/FM/"
+                   "M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA?format=csvdata&detail=dataonly")
+EURO_ZINS = "EURIBOR3M"
 COINGECKO_URL = "https://api.coingecko.com/api/v3/coins/markets?vs_currency=eur&per_page=20"
 HILFSREIHEN = {
     "EURUSD=X": "Wechselkurs Euro/US-Dollar",
-    "^IRX": "US-Zins 3 Monate (risikofreier Zins)",
+    "^IRX": "US-Zins 3 Monate (Ersatz für den sicheren Euro-Zins)",
     "^TNX": "US-Zins 10 Jahre",
 }
 PAUSE_SEK = 1.0          # höfliche Pause zwischen zwei Abrufen
@@ -90,15 +102,17 @@ def cache_pfad(ticker):
     return os.path.join(KURS_CACHE, sicher + ".json")
 
 
-def hole_url(url, versuche=VERSUCHE):
-    """Lädt eine Adresse mit mehreren Versuchen und wachsenden Pausen."""
+def hole_url(url, versuche=VERSUCHE, als_text=False):
+    """Lädt eine Adresse mit mehreren Versuchen und wachsenden Pausen.
+    Standard: JSON-Antwort; als_text=True gibt den reinen Text zurück (z. B. CSV)."""
     letzter_fehler = None
     for nr in range(versuche):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0",
-                                                       "Accept": "application/json"})
+                                                       "Accept": "text/csv" if als_text else "application/json"})
             with urllib.request.urlopen(req, timeout=ZEITLIMIT_SEK) as antwort:
-                return json.loads(antwort.read().decode("utf-8"))
+                text = antwort.read().decode("utf-8")
+                return text if als_text else json.loads(text)
         except urllib.error.HTTPError as e:
             letzter_fehler = f"HTTP {e.code}"
             if e.code == 404:
@@ -142,9 +156,16 @@ def yahoo_auswerten(roh, ticker):
         "name_yahoo": meta.get("longName") or meta.get("shortName") or ticker,
         "waehrung": meta.get("currency") or "USD",
         "abgerufen": heute(),
+        "zeitraum": ZEITRAUM,
         "quelle": "Yahoo Finance (adjclose)" if adj else "Yahoo Finance (close)",
         "daten": sorted(reihe.items()),
     }
+
+
+def yahoo_url(ticker):
+    von = int(dt.datetime.fromisoformat(LANG_AB).replace(tzinfo=dt.timezone.utc).timestamp())
+    bis = int(time.time())
+    return YAHOO_URL.format(t=urllib.parse.quote(ticker), von=von, bis=bis)
 
 
 def lade_yahoo(ticker, erzwingen=False):
@@ -154,7 +175,7 @@ def lade_yahoo(ticker, erzwingen=False):
     if alt and alt.get("abgerufen") == heute() and not erzwingen:
         return alt, "cache"
     try:
-        roh = hole_url(YAHOO_URL.format(t=urllib.parse.quote(ticker)))
+        roh = hole_url(yahoo_url(ticker))
         eintrag = yahoo_auswerten(roh, ticker)
         schreib_json(pfad, eintrag)
         time.sleep(PAUSE_SEK)
@@ -185,6 +206,48 @@ def lade_coingecko():
         return alt
 
 
+# ---------------------------------------------------------------- Sicherer Euro-Zins (EZB)
+
+def ezb_auswerten(text):
+    """CSV der EZB -> Liste [(tag, zins_in_prozent)]. Der Monatsdurchschnitt steht erst am
+    Monatsende fest – darum bekommt jeder Wert den letzten Tag seines Monats als Datum
+    (so sieht die Prüf-Abteilung nie einen Wert, der am Stichtag noch nicht bekannt war)."""
+    reihe = {}
+    for zeile in csv.DictReader(io.StringIO(text)):
+        monat, wert = (zeile.get("TIME_PERIOD") or "").strip(), (zeile.get("OBS_VALUE") or "").strip()
+        try:
+            m = np.datetime64(monat, "M")
+            w = float(wert)
+        except ValueError:
+            continue
+        if not np.isfinite(w) or abs(w) > 25:
+            continue
+        reihe[str((m + np.timedelta64(1, "M")).astype("datetime64[D]") - np.timedelta64(1, "D"))] = w
+    if len(reihe) < 24:
+        raise RuntimeError(f"zu wenige Zinswerte ({len(reihe)})")
+    return sorted(reihe.items())
+
+
+def lade_ezb_zins(erzwingen=False):
+    """3-Monats-Euribor von der EZB (Cache 1 Tag). Gibt (eintrag, info) zurück oder wirft
+    einen Fehler, wenn weder Internet noch alter Cache da ist."""
+    pfad = cache_pfad(EURO_ZINS)
+    alt = lies_json(pfad)
+    if alt and alt.get("abgerufen") == heute() and not erzwingen:
+        return alt, "cache"
+    try:
+        daten = ezb_auswerten(hole_url(EZB_EURIBOR_URL, versuche=3, als_text=True))
+        eintrag = {"ticker": EURO_ZINS, "name_yahoo": "Euribor 3 Monate (Monatsdurchschnitt)",
+                   "waehrung": "EUR", "abgerufen": heute(), "einheit": "Prozent p. a.",
+                   "quelle": "EZB Data Portal, Reihe FM.M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA", "daten": daten}
+        schreib_json(pfad, eintrag)
+        return eintrag, "neu"
+    except Exception as e:
+        if alt and alt.get("daten"):
+            return alt, f"alt-cache ({e})"
+        raise
+
+
 # ---------------------------------------------------------------- Kurse in Euro
 
 def _als_arrays(eintrag):
@@ -210,9 +273,22 @@ def kurs_am(tage, werte, ziel_tage):
     return out
 
 
-def lade_kurse_eur(nur_ticker=None):
+def kuerzen(tage, preise, bis, jahre=None):
+    """Nur Kurse bis einschließlich `bis` und (falls `jahre`) höchstens so viele Jahre davor.
+    Der normale Lauf nutzt bis = letzter Kurs, die Prüf-Abteilung bis = Stichtag –
+    dieselbe Funktion, damit beide genau gleich rechnen."""
+    bis = np.datetime64(bis, "D")
+    m = tage <= bis
+    if jahre:
+        m &= tage >= bis - np.timedelta64(int(365.25 * jahre), "D")
+    return tage[m], preise[m]
+
+
+def lade_kurse_eur(nur_ticker=None, rueckblick_jahre=RUECKBLICK_JAHRE):
     """Alle Kurse aus dem Cache, in Euro umgerechnet.
 
+    rueckblick_jahre: nur die letzten N Jahre je Anlage (Standard 10, wie bisher);
+    None = alles ab 2005 (für die Prüf-Abteilung).
     Rückgabe: dict ticker -> {"tage": datetime64-Array, "preise": Array (EUR),
     "waehrung_original": "USD"/"EUR"} und eine Liste übersprungener Ticker.
     """
@@ -239,6 +315,11 @@ def lade_kurse_eur(nur_ticker=None):
         elif w != "EUR":
             uebersprungen.append({"ticker": t, "grund": f"Währung {w} wird nicht unterstützt"})
             continue
+        if not len(tage):
+            uebersprungen.append({"ticker": t, "grund": "keine Kurse mit passendem Wechselkurs"})
+            continue
+        if rueckblick_jahre:
+            tage, preise = kuerzen(tage, preise, tage[-1], rueckblick_jahre)
         kurse[t] = {"tage": tage, "preise": preise, "waehrung_original": w}
     return kurse, uebersprungen
 
@@ -247,13 +328,16 @@ def lade_kurse_eur(nur_ticker=None):
 
 def main(erzwingen=False):
     uni = lade_universum()
-    print(f"[1/6] Kurse laden – {len(uni['anlagen'])} Anlagen + {len(HILFSREIHEN)} Hilfsreihen")
+    print(f"[1/7] Kurse laden – {len(uni['anlagen'])} Anlagen + {len(HILFSREIHEN)} Hilfsreihen")
     os.makedirs(KURS_CACHE, exist_ok=True)
     fehlgeschlagen, alt_genutzt, geladen = [], [], []
     liste = [(t, n) for t, n in HILFSREIHEN.items()] + [(a["ticker"], a["name"]) for a in uni["anlagen"]]
     for t, name in liste:
         try:
-            e, info = lade_yahoo(t, erzwingen)
+            alt = lies_json(cache_pfad(t)) or {}
+            # Cache aus der Zeit vor der Langzeit-Abfrage (nur 10 Jahre) einmalig erneuern
+            neu_laden = erzwingen or bool(alt.get("daten") and alt.get("zeitraum") != ZEITRAUM)
+            e, info = lade_yahoo(t, neu_laden)
             n = len(e["daten"])
             print(f"   ok  {t:<9} {n:>5} Kurse ab {e['daten'][0][0]}  ({info})")
             if info.startswith("alt-cache"):
@@ -262,6 +346,16 @@ def main(erzwingen=False):
         except Exception as e:
             print(f"   !!  {t:<9} übersprungen: {e}")
             fehlgeschlagen.append({"ticker": t, "name": name, "grund": str(e)})
+    try:
+        ez, info = lade_ezb_zins(erzwingen)
+        print(f"   ok  Euro-Zins {len(ez['daten']):>5} Monate ab {ez['daten'][0][0][:7]}, zuletzt "
+              f"{ez['daten'][-1][1]:.2f} %  (Euribor 3 Monate, EZB; {info})")
+        if info.startswith("alt-cache"):
+            alt_genutzt.append({"ticker": EURO_ZINS, "stand": ez.get("abgerufen")})
+    except Exception as e:
+        print(f"   !   Euro-Zins (EZB) nicht erreichbar ({e}) – als sicherer Zins wird ersatzweise "
+              f"der US-Zins ^IRX benutzt.")
+        fehlgeschlagen.append({"ticker": EURO_ZINS, "name": "Euro-Zins 3 Monate (EZB)", "grund": str(e)})
     cg = lade_coingecko()
     if cg:
         print(f"   ok  CoinGecko: {len(cg.get('coins', []))} Kryptowährungen (Stand {cg['abgerufen']})")

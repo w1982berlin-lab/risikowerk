@@ -273,13 +273,68 @@ class TestEuroUmrechnung(MitTempCache):
         self.assertIsNone(daten.lade_reihe("GIBTSNICHT"))
 
 
+EZB_CSV = ("KEY,FREQ,TIME_PERIOD,OBS_VALUE\n"
+           + "".join(f"FM.M,M,2023-{m:02d},{m / 10}\n" for m in range(1, 13))
+           + "FM.M,M,2024-01,\n"                       # leerer Wert -> übersprungen
+           + "FM.M,M,kaputt,1.0\n"
+           + "".join(f"FM.M,M,2024-{m:02d},-0.5\n" for m in range(2, 13))
+           + "FM.M,M,2025-01,-0.4\n")
+
+
+class TestEuroZins(MitTempCache):
+    def test_auswerten_datum_am_monatsende(self):
+        r = daten.ezb_auswerten(EZB_CSV)
+        self.assertEqual(r[0], ("2023-01-31", 0.1))
+        self.assertEqual(r[1][0], "2023-02-28")
+        self.assertEqual(r[12], ("2024-02-29", -0.5))            # Schaltjahr, negativer Zins erlaubt
+        self.assertNotIn("2024-01-31", dict(r))
+        self.assertEqual(len(r), 24)
+        self.assertEqual(r[-1], ("2025-01-31", -0.4))
+
+    def test_zu_wenige_werte(self):
+        with self.assertRaises(RuntimeError):
+            daten.ezb_auswerten("TIME_PERIOD,OBS_VALUE\n2024-01,3.0\n")
+
+    def test_laden_cache_und_ausfall(self):
+        with mock.patch.object(daten, "hole_url", lambda url, versuche=3, als_text=False: EZB_CSV):
+            e, info = daten.lade_ezb_zins()
+        self.assertEqual(info, "neu")
+        self.assertEqual(daten.lade_reihe(daten.EURO_ZINS)[1][0], 0.1)
+        e, info = daten.lade_ezb_zins()                         # gleicher Tag -> Cache, kein Abruf
+        self.assertEqual(info, "cache")
+        alt = daten.lies_json(daten.cache_pfad(daten.EURO_ZINS))
+        alt["abgerufen"] = "2000-01-01"
+        daten.schreib_json(daten.cache_pfad(daten.EURO_ZINS), alt)
+        with mock.patch.object(daten, "hole_url", side_effect=RuntimeError("HTTP 503")):
+            e, info = daten.lade_ezb_zins()
+        self.assertTrue(info.startswith("alt-cache"))
+        os.remove(daten.cache_pfad(daten.EURO_ZINS))
+        with mock.patch.object(daten, "hole_url", side_effect=RuntimeError("HTTP 503")):
+            with self.assertRaises(RuntimeError):
+                daten.lade_ezb_zins()
+
+
+class TestKuerzen(unittest.TestCase):
+    def test_bis_und_jahre(self):
+        t = hilfe.kalendertage("2010-01-01", "2021-01-01")
+        p = np.arange(len(t), dtype=float)
+        t2, p2 = daten.kuerzen(t, p, "2020-06-30", 10)
+        self.assertEqual(str(t2[-1]), "2020-06-30")
+        self.assertEqual(str(t2[0]), str(np.datetime64("2020-06-30") - np.timedelta64(3652, "D")))
+        t3, _ = daten.kuerzen(t, p, "2015-01-01")
+        self.assertEqual(str(t3[0]), "2010-01-01")
+        self.assertEqual(str(t3[-1]), "2015-01-01")
+
+
 class TestMainMitAusfall(MitTempCache):
     """Ein Ticker scheitert -> wird übersprungen und protokolliert, kein Absturz."""
 
     def setUp(self):
         super().setUp()
         uni = {"anlagen": [{"ticker": t, "name": t, "klasse": "aktien"} for t in ("AAA", "BBB", "CCC", "KAPUTT")]}
-        for name, wert in [("lade_universum", lambda: uni), ("lade_coingecko", lambda: None)]:
+        ezb = {"daten": [["2024-01-31", 3.9]], "abgerufen": daten.heute()}
+        for name, wert in [("lade_universum", lambda: uni), ("lade_coingecko", lambda: None),
+                           ("lade_ezb_zins", lambda erzwingen=False: (ezb, "cache"))]:
             p = mock.patch.object(daten, name, wert)
             p.start()
             self.addCleanup(p.stop)

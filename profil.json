@@ -30,6 +30,11 @@
     ],
     "abzug_punkte": 10
   },
+  "sicherer_zins": {
+    "hinweis": "Womit wird 'sicher' verglichen? Standard: 3-Monats-Euribor der EZB (Euro-Zins, passend für einen Euro-Anleger). Ist die EZB nicht erreichbar und kein alter Wert gespeichert, wird ersatzweise der US-Zins ^IRX benutzt (steht dann im Bericht).",
+    "quelle": "EURIBOR3M",
+    "ersatz": "^IRX"
+  },
   "konzentration": {
     "hinweis": "Eng = nur eine Branche, ein Land oder eine einzelne Firma (Feld 'breite' in universum.json). Gute Vergangenheit allein soll so etwas nicht vor einen breiten Welt-Index bringen.",
     "abzug_punkte_eng": 8
@@ -88,5 +93,14 @@
       "krypto_crash": -0.7,
       "zins_anstieg_prozentpunkte": 2.0
     }
+  },
+  "pruefung": {
+    "hinweis": "Prüf-Abteilung (Zeitmaschine): An jedem Stichtag wird nur mit Kursen bis zu diesem Tag gewählt und das Paket dann gehalten. Vergleiche: MSCI World allein, gleichgewichtete Mischung aller Klassen, 60 % MSCI World / 40 % Euro-Staatsanleihen.",
+    "erster_stichtag": "2018-01-01",
+    "abstand_monate": 3,
+    "halte_monate": 12,
+    "vergleich_welt": "IWDA.AS",
+    "vergleich_anleihen": "EUNH.DE",
+    "anteil_aktien_60_40": 60
   }
 }

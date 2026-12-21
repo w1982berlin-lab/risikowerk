@@ -1,0 +1,366 @@
+"""Schritt 6: Prüf-Abteilung („Zeitmaschine“) – hätten die Empfehlungen früher funktioniert?
+
+An vielen Stichtagen der Vergangenheit (jedes Quartal ab 2018) wird die komplette Auswahl
+gerechnet – mit GENAU denselben Funktionen wie im normalen Lauf (risiko.berechne,
+bewertung.bewerte, empfehlung.paket_waehlen), aber nur mit Kursen bis zu diesem Tag.
+Die 3 Empfehlungen werden dann 12 Monate gehalten (ohne Umschichten) und verglichen mit:
+  - MSCI World allein,
+  - gleichgewichteter Mischung aller Klassen (jede Klasse gleich viel, darin alle Anlagen gleich),
+  - 60/40 (60 % MSCI World, 40 % Euro-Staatsanleihen).
+Für die Vergangenheit gibt es keine Nachrichten: die Recherche-Stimmung zählt als neutral (0).
+
+Das Ergebnis (ausgabe/pruefung.json) wird nur neu gerechnet, wenn sich Kurse, Zins,
+profil.json, universum.json oder die Rechen-Programme geändert haben.
+"""
+
+import hashlib
+import inspect
+import json
+import os
+import sys
+import time
+
+import numpy as np
+
+import bewertung
+import daten
+import empfehlung
+import risiko
+
+VERSION = 1
+DATEI = os.path.join(daten.AUSGABE, "pruefung.json")
+STRATEGIEN = {
+    "risikowerk": "RisikoWerk (3 Empfehlungen)",
+    "welt": "MSCI World allein",
+    "mischung": "Gleich-Mischung aller Klassen",
+    "sechzig_vierzig": "60/40 Welt-Aktien / Euro-Anleihen",
+}
+VERGLEICHE = ["welt", "mischung", "sechzig_vierzig"]
+TOLERANZ_TAGE = 10      # so alt darf der letzte Kurs vor Kauf/Verkauf höchstens sein
+
+HINWEISE = [
+    "Vergangenheit ist keine Garantie: Was früher funktioniert hat, kann in Zukunft anders laufen.",
+    "Keine Nachrichten in der Zeitmaschine: Für frühere Stichtage gibt es keine Recherche – die Stimmung "
+    "zählt dort immer als neutral (0). Im echten Lauf zählt sie mit 10 % zum Score.",
+    "Heute ausgesuchte Anlagen (Survivorship): Die Anlagen-Liste wurde heute zusammengestellt – mit dem "
+    "Wissen, dass es diese Fonds und Coins noch gibt und z. B. Bitcoin groß geworden ist. Das macht den "
+    "Test eher zu freundlich.",
+    "Kauf zum letzten Kurs am Stichtag, 12 Monate halten, ohne Umschichten. Gebühren, Steuern und "
+    "Wechselkosten sind nicht eingerechnet.",
+    "Die Test-Zeiträume überlappen sich (Start jedes Quartal, Dauer 12 Monate) – sie sind nicht "
+    "unabhängig voneinander. Die Ketten-Kurve nutzt deshalb nur einen Zeitraum pro Jahr.",
+    "Wer am Stichtag noch keine 3 Jahre Kurse hatte (z. B. Solana vor Mitte 2023), konnte nicht gewählt werden "
+    "– genau wie im echten Lauf.",
+]
+
+
+# ---------------------------------------------------------------- Zeit-Hilfen
+
+def monat_plus(tag, monate):
+    """Gleicher Tag, `monate` Monate später (bzw. früher); bei kürzeren Monaten der letzte Tag."""
+    tag = np.datetime64(tag, "D")
+    monat = tag.astype("datetime64[M]")
+    versatz = tag - monat.astype("datetime64[D]")
+    ziel = monat + np.timedelta64(int(monate), "M")
+    letzter = (ziel + np.timedelta64(1, "M")).astype("datetime64[D]") - np.timedelta64(1, "D")
+    return min(ziel.astype("datetime64[D]") + versatz, letzter)
+
+
+def stichtage(erster, bis, abstand_monate=3):
+    """Monatsanfänge ab `erster` (auf den Monatsanfang gerundet) im Abstand von
+    `abstand_monate`, solange sie nicht nach `bis` liegen."""
+    s = np.datetime64(erster, "M")
+    bis = np.datetime64(bis, "D")
+    out = []
+    while s.astype("datetime64[D]") <= bis:
+        out.append(s.astype("datetime64[D]"))
+        s = s + np.timedelta64(int(abstand_monate), "M")
+    return out
+
+
+# ---------------------------------------------------------------- Auswahl am Stichtag
+
+def kurse_am(kurse, stichtag, jahre=daten.RUECKBLICK_JAHRE):
+    """Nur Kurse bis zum Stichtag – danach dasselbe Fenster wie im normalen Lauf
+    (letzte `jahre` Jahre vor dem letzten bekannten Kurs, wie daten.lade_kurse_eur)."""
+    out = {}
+    for t, k in kurse.items():
+        tage, preise = daten.kuerzen(k["tage"], k["preise"], stichtag)
+        if not len(tage):
+            continue
+        tage, preise = daten.kuerzen(tage, preise, tage[-1], jahre)
+        out[t] = {"tage": tage, "preise": preise, "waehrung_original": k["waehrung_original"]}
+    return out
+
+
+def auswahl_am(kurse, uni, profil, stichtag, jahre=daten.RUECKBLICK_JAHRE):
+    """Die 3 Empfehlungen, die RisikoWerk am Stichtag gegeben hätte – nur mit Daten bis dahin.
+    Recherche-Stimmung = 0 (für die Vergangenheit gibt es keine Nachrichten)."""
+    k = kurse_am(kurse, stichtag, jahre)
+    kz = risiko.berechne(k, uni)
+    recherche = {kl: bewertung.leere_recherche(kl) for kl in bewertung.KLASSEN}
+    anlagen, rangliste = bewertung.bewerte(kz, profil, recherche)
+    bw = {"anlagen": anlagen, "rangliste": rangliste}
+    erg = {"stichtag": str(stichtag), "geeignet": list(rangliste), "picks": [], "fehler": None,
+           "hinweise": [], "klassen": {t: anlagen[t]["klasse"] for t in rangliste}}
+    try:
+        gewaehlt, w, final, _, _, hinweise = empfehlung.paket_waehlen(bw, kz, profil)
+    except SystemExit as e:
+        erg["fehler"] = str(e)
+        return erg
+    erg["hinweise"] = hinweise
+    erg["picks"] = [{"ticker": t, "name": kz["anlagen"][t]["name"], "klasse": kz["anlagen"][t]["klasse"],
+                     "anteil": int(w[i]), "score": final[t]["score"]} for i, t in enumerate(gewaehlt)]
+    return erg
+
+
+# ---------------------------------------------------------------- Halten und messen
+
+def halten(kurse, gewichte, start, ende, toleranz_tage=TOLERANZ_TAGE):
+    """Kauf am Stichtag (letzter Kurs am oder vor `start`), halten bis `ende`, ohne Umschichten.
+    gewichte: dict ticker -> Anteil (wird auf 1 normiert).
+    Rückgabe: {"rendite", "max_verlust", "tage", "wert"} – wert startet bei 1,0 – oder None,
+    wenn für eine Anlage Kurse fehlen."""
+    start, ende = np.datetime64(start, "D"), np.datetime64(ende, "D")
+    tol = np.timedelta64(int(toleranz_tage), "D")
+    ticker = [t for t, g in gewichte.items() if g > 0]
+    if not ticker:
+        return None
+    w = np.array([gewichte[t] for t in ticker], dtype=float)
+    w = w / w.sum()
+    einstieg, stuecke = [], []
+    for t in ticker:
+        k = kurse.get(t)
+        if k is None or not len(k["tage"]):
+            return None
+        tg = k["tage"]
+        i0 = int(np.searchsorted(tg, start, side="right")) - 1
+        if i0 < 0 or start - tg[i0] > tol or tg[-1] < ende - tol:
+            return None
+        einstieg.append(float(k["preise"][i0]))
+        stuecke.append(tg[(tg > start) & (tg <= ende)])
+    tage = np.unique(np.concatenate(stuecke))
+    spalten = [daten.kurs_am(kurse[t]["tage"], kurse[t]["preise"], tage) / einstieg[i]
+               for i, t in enumerate(ticker)]
+    wert = np.r_[1.0, np.column_stack(spalten) @ w] if len(tage) else np.array([1.0])
+    tage = np.r_[np.array([start]), tage]
+    hoch = np.maximum.accumulate(wert)
+    return {"rendite": float(wert[-1] - 1), "max_verlust": float((wert / hoch - 1).min()),
+            "tage": tage, "wert": wert}
+
+
+def vergleichs_gewichte(auswahl, einst, kurse, uni):
+    """Gewichte der drei Vergleiche am Stichtag."""
+    welt = einst.get("vergleich_welt", "IWDA.AS")
+    if welt not in kurse:
+        welt = uni.get("benchmark", "URTH")
+    anl = einst.get("vergleich_anleihen", "EUNH.DE")
+    a = float(einst.get("anteil_aktien_60_40", 60)) / 100
+    klassen = {}
+    for t in auswahl["geeignet"]:
+        klassen.setdefault(auswahl["klassen"][t], []).append(t)
+    mischung = {}
+    for kl, liste in klassen.items():
+        for t in liste:
+            mischung[t] = 1.0 / len(klassen) / len(liste)
+    return {"welt": {welt: 1.0}, "mischung": mischung, "sechzig_vierzig": {welt: a, anl: 1 - a}}
+
+
+# ---------------------------------------------------------------- Auswertung
+
+def zusammenfassung(perioden):
+    """Durchschnitt, schlechtester Zeitraum, Trefferquoten – nur über Zeiträume,
+    in denen alle Strategien gerechnet werden konnten."""
+    gueltig = [p for p in perioden if p["gueltig"]]
+    out = {"anzahl": len(gueltig), "strategien": {}, "trefferquote": {}}
+    if not gueltig:
+        return out
+    for s in STRATEGIEN:
+        r = np.array([p["rendite"][s] for p in gueltig])
+        dd = np.array([p["max_verlust"][s] for p in gueltig])
+        i_min, i_max = int(np.argmin(r)), int(np.argmax(r))
+        out["strategien"][s] = {
+            "mittel": float(r.mean()), "median": float(np.median(r)), "streuung": float(r.std(ddof=1)) if len(r) > 1 else 0.0,
+            "schlechtester": float(r[i_min]), "schlechtester_stichtag": gueltig[i_min]["stichtag"],
+            "bester": float(r[i_max]), "bester_stichtag": gueltig[i_max]["stichtag"],
+            "anteil_plus": float(np.mean(r > 0)),
+            "max_verlust_mittel": float(dd.mean()), "max_verlust_schlimmster": float(dd.min()),
+        }
+    rw = np.array([p["rendite"]["risikowerk"] for p in gueltig])
+    for v in VERGLEICHE:
+        rv = np.array([p["rendite"][v] for p in gueltig])
+        besser = int(np.sum(rw > rv))
+        out["trefferquote"][v] = {"besser": besser, "von": len(gueltig), "quote": besser / len(gueltig),
+                                  "mittlerer_vorsprung": float(np.mean(rw - rv))}
+    alle = int(sum(all(p["rendite"]["risikowerk"] > p["rendite"][v] for v in VERGLEICHE) for p in gueltig))
+    out["besser_als_alle"] = {"besser": alle, "von": len(gueltig)}
+    return out
+
+
+def kette(perioden, schritt):
+    """Ketten-Kurve: nicht überlappende Zeiträume (jeder `schritt`-te Stichtag) hintereinander.
+    Startwert 100. Bricht beim ersten ungültigen Zeitraum ab."""
+    auswahl = []
+    for p in perioden[::schritt]:
+        if not p["gueltig"]:
+            break
+        auswahl.append(p)
+    if not auswahl:
+        return None
+    kurven = {}
+    for s in STRATEGIEN:
+        tage, wert, stand = [], [], 100.0
+        for nr, p in enumerate(auswahl):
+            t, w = p["_pfad"][s]
+            if nr:
+                t, w = t[1:], w[1:]          # Startpunkt = Endpunkt des vorigen Zeitraums
+            tage.append(t)
+            wert.append(stand * w)
+            stand = float(stand * p["_pfad"][s][1][-1])
+        kurven[s] = (np.concatenate(tage), np.concatenate(wert))
+    return {"stichtage": [p["stichtag"] for p in auswahl], "ende": auswahl[-1]["ende"], "kurven": kurven}
+
+
+def wochenpunkte(tage, wert):
+    """Für das Diagramm: erster Punkt + letzter Punkt jeder Woche."""
+    s = risiko.periode_schluessel(tage, "W")
+    letzte = np.r_[s[1:] != s[:-1], True]
+    letzte[0] = True
+    return [str(d) for d in tage[letzte]], [round(float(v), 3) for v in wert[letzte]]
+
+
+def rechnen(kurse, uni, profil, heute):
+    """Komplette Prüfung. kurse: alle Kurse in EUR (ungekürzt, ab 2005)."""
+    einst = profil.get("pruefung") or {}
+    halte = int(einst.get("halte_monate", 12))
+    abstand = int(einst.get("abstand_monate", 3))
+    welt = einst.get("vergleich_welt", "IWDA.AS")
+    anl = einst.get("vergleich_anleihen", "EUNH.DE")
+    ende_daten = min(kurse[t]["tage"][-1] for t in (welt, anl) if t in kurse) if (welt in kurse or anl in kurse) \
+        else max(k["tage"][-1] for k in kurse.values())
+    letzter = min(monat_plus(heute, -halte), monat_plus(ende_daten, -halte))
+    tage_liste = stichtage(einst.get("erster_stichtag", "2018-01-01"), letzter, abstand)
+    perioden = []
+    for s in tage_liste:
+        ende = monat_plus(s, halte)
+        a = auswahl_am(kurse, uni, profil, s)
+        gew = vergleichs_gewichte(a, einst, kurse, uni)
+        if a["picks"]:
+            gew["risikowerk"] = {p["ticker"]: p["anteil"] for p in a["picks"]}
+        p = {"stichtag": str(s), "ende": str(ende), "picks": a["picks"], "fehler": a["fehler"],
+             "anzahl_geeignet": len(a["geeignet"]), "klassen_mischung": len(set(a["klassen"].values())),
+             "rendite": {}, "max_verlust": {}, "_pfad": {}}
+        for strat in STRATEGIEN:
+            h = halten(kurse, gew[strat], s, ende) if strat in gew else None
+            if h:
+                p["rendite"][strat] = h["rendite"]
+                p["max_verlust"][strat] = h["max_verlust"]
+                p["_pfad"][strat] = (h["tage"], h["wert"])
+        p["gueltig"] = len(p["rendite"]) == len(STRATEGIEN)
+        perioden.append(p)
+    zus = zusammenfassung(perioden)
+    k = kette(perioden, max(1, halte // abstand))
+    kette_out = None
+    if k:
+        kette_out = {"stichtage": k["stichtage"], "ende": k["ende"], "kurven": {}, "kennzahlen": {}}
+        for s, (t, w) in k["kurven"].items():
+            kz = risiko.kennzahlen(t, w)
+            kette_out["kennzahlen"][s] = {"rendite_pa": kz["rendite_pa"], "vola_pa": kz["vola_pa"],
+                                          "max_drawdown": kz["max_drawdown"], "sharpe": kz["sharpe"],
+                                          "endwert": float(w[-1]), "risikofrei": kz["risikofrei"]}
+            x, y = wochenpunkte(t, w)
+            kette_out["kurven"][s] = {"tage": x, "wert": y}
+    for p in perioden:
+        p.pop("_pfad")
+        p["rendite"] = {s: round(v, 6) for s, v in p["rendite"].items()}
+        p["max_verlust"] = {s: round(v, 6) for s, v in p["max_verlust"].items()}
+    zins = risiko.lade_zinsreihe()
+    return {"stand": daten.heute(), "version": VERSION,
+            "einstellungen": {"erster_stichtag": str(tage_liste[0]) if tage_liste else None,
+                              "letzter_stichtag": str(tage_liste[-1]) if tage_liste else None,
+                              "abstand_monate": abstand, "halte_monate": halte,
+                              "rueckblick_jahre": daten.RUECKBLICK_JAHRE, "vergleich_welt": welt,
+                              "vergleich_anleihen": anl, "anteil_aktien_60_40": einst.get("anteil_aktien_60_40", 60),
+                              "recherche_stimmung": 0, "sicherer_zins": zins[2] if zins else "Annahme 2 %",
+                              "kurse_bis": str(max(k_["tage"][-1] for k_ in kurse.values()))},
+            "strategien": STRATEGIEN, "vergleiche": VERGLEICHE, "hinweise": HINWEISE,
+            "zusammenfassung": zus, "kette": kette_out, "perioden": perioden}
+
+
+# ---------------------------------------------------------------- Zwischenspeicher
+
+def schluessel(kurse, uni, profil, zins, heute):
+    """Fingerabdruck aller Eingaben: Kurse, Zins, Profil, Universum, Rechen-Code, Datum der
+    letzten möglichen Prüfung. Gleicher Fingerabdruck = gleiches Ergebnis."""
+    h = hashlib.sha256()
+    h.update(f"v{VERSION}|{monat_plus(heute, -int((profil.get('pruefung') or {}).get('halte_monate', 12)))}".encode())
+    h.update(json.dumps(profil, sort_keys=True, ensure_ascii=False).encode("utf-8"))
+    h.update(json.dumps(uni, sort_keys=True, ensure_ascii=False).encode("utf-8"))
+    for t in sorted(kurse):
+        h.update(t.encode())
+        h.update(kurse[t]["tage"].astype("datetime64[D]").astype(np.int64).tobytes())
+        h.update(np.asarray(kurse[t]["preise"], dtype=np.float64).tobytes())
+    if zins:
+        h.update(zins[2].encode("utf-8"))
+        h.update(zins[0].astype("datetime64[D]").astype(np.int64).tobytes())
+        h.update(np.asarray(zins[1], dtype=np.float64).tobytes())
+    code = [sys.modules[__name__], risiko, bewertung, empfehlung.auswahl, empfehlung.anteile,
+            empfehlung.paket_waehlen, daten.kuerzen, daten.kurs_am, daten.lade_kurse_eur]
+    for obj in code:
+        h.update(inspect.getsource(obj).encode("utf-8"))
+    return h.hexdigest()
+
+
+# ---------------------------------------------------------------- Hauptprogramm
+
+def main(erzwingen=False):
+    t0 = time.time()
+    print("[6/7] Prüf-Abteilung (Zeitmaschine): Hätten die Empfehlungen früher funktioniert?")
+    profil, uni = daten.lade_profil(), daten.lade_universum()
+    kurse, _ = daten.lade_kurse_eur(rueckblick_jahre=None)
+    if not kurse:
+        print("   ! Keine Kurse – Prüfung übersprungen.")
+        return None
+    heute = np.datetime64(daten.heute(), "D")
+    with risiko.zins_vorgeladen() as zins:
+        key = schluessel(kurse, uni, profil, zins, heute)
+        alt = daten.lies_json(DATEI)
+        if alt and alt.get("schluessel") == key and not erzwingen:
+            print(f"   Kurse und Regeln unverändert – Ergebnis aus dem Speicher ({time.time() - t0:.1f} s)")
+            zeige(alt)
+            return alt
+        erg = rechnen(kurse, uni, profil, heute)
+    erg["schluessel"] = key
+    erg["dauer_sek"] = round(time.time() - t0, 1)
+    daten.schreib_json(DATEI, erg)
+    zeige(erg)
+    print(f"   -> ausgabe/pruefung.json (neu gerechnet in {erg['dauer_sek']:.1f} s)")
+    return erg
+
+
+def zeige(erg):
+    z = erg["zusammenfassung"]
+    n = z.get("anzahl", 0)
+    if not n:
+        print("   ! Keine gültigen Test-Zeiträume.")
+        return
+    e = erg["einstellungen"]
+    print(f"   {n} Test-Zeiträume ({e['erster_stichtag']} bis {e['letzter_stichtag']}, je {e['halte_monate']} Monate halten,"
+          f" Recherche-Stimmung = 0)")
+    for s, name in erg["strategien"].items():
+        w = z["strategien"][s]
+        print(f"   {name:<36} Ø {w['mittel']*100:6.1f} %   schlechtester {w['schlechtester']*100:6.1f} % "
+              f"({w['schlechtester_stichtag']})   Ø größter Verlust {w['max_verlust_mittel']*100:6.1f} %")
+    for v in erg["vergleiche"]:
+        t = z["trefferquote"][v]
+        print(f"   besser als {erg['strategien'][v]:<34} {t['besser']:>2} von {t['von']}")
+    k = erg.get("kette")
+    if k:
+        for s, name in erg["strategien"].items():
+            w = k["kennzahlen"][s]
+            print(f"   Kette {k['stichtage'][0][:7]}..{k['ende'][:7]} {name:<34} 100 -> {w['endwert']:6.1f}  "
+                  f"({w['rendite_pa']*100:5.1f} % p. a., größter Verlust {w['max_drawdown']*100:6.1f} %, Sharpe {w['sharpe']:.2f})")
+
+
+if __name__ == "__main__":
+    main(erzwingen="--neu" in sys.argv)

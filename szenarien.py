@@ -99,7 +99,7 @@ def schlimmstes(hist, hypo):
 # ---------------------------------------------------------------- Hauptprogramm
 
 def main():
-    print("[3/6] Stresstests und Monte-Carlo")
+    print("[3/7] Stresstests und Monte-Carlo")
     profil = daten.lade_profil()
     sz, mc = profil["szenarien"], profil["monte_carlo"]
     kz = daten.lies_json(os.path.join(daten.AUSGABE, "kennzahlen.json"))

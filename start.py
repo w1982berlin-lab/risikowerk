@@ -10,6 +10,7 @@ import time
 import traceback
 
 import daten  # stellt auch die Umlaute in der Konsole richtig ein
+import backtest
 import bewertung
 import empfehlung
 import risiko
@@ -26,10 +27,13 @@ def main():
         ("Kurse laden", lambda: daten.main(erzwingen="--neu" in sys.argv)),
         ("Kennzahlen", risiko.main),
         ("Szenarien", szenarien.main),
-        ("Recherche prüfen", lambda: print("[4/6] Recherche: Dateien in recherche/ werden in Schritt 5 gelesen")),
+        ("Recherche prüfen", lambda: print("[4/7] Recherche: Dateien in recherche/ werden in Schritt 5 gelesen")),
         ("Bewertung", bewertung.main),
+        ("Prüf-Abteilung", backtest.main),
         ("Empfehlungen", empfehlung.main),
     ]
+    # Ohne diese Schritte geht es trotzdem weiter (der Bericht zeigt dann einen Hinweis)
+    freiwillig = {"Prüf-Abteilung"}
     for name, f in schritte:
         try:
             f()
@@ -39,7 +43,11 @@ def main():
         except Exception:
             print(f"\nFEHLER bei '{name}'. Technische Details:")
             traceback.print_exc()
-            return 1
+            if name not in freiwillig:
+                return 1
+            if name == "Prüf-Abteilung" and os.path.exists(backtest.DATEI):
+                os.remove(backtest.DATEI)          # kein veraltetes Ergebnis im Bericht zeigen
+            print(f"   -> '{name}' wird übersprungen, der Rest läuft weiter.")
         print()
     pfad = os.path.join(daten.AUSGABE, "bericht.html")
     print("=" * 64)

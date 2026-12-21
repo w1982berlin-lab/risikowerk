@@ -16,15 +16,21 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
 3. szenarien.py  Stresstests + Monte-Carlo                  -> ausgabe/szenarien.json
 4. recherche/    Agenten schreiben Markt-Recherche (JSON)   -> recherche/*.json
 5. bewertung.py  Score = Zahlen + Recherche, Profilfilter   -> ausgabe/bewertung.json
-6. empfehlung.py 3 Empfehlungen + HTML-Dashboard            -> ausgabe/bericht.html
-   start.py      führt 1–6 nacheinander aus
+6. backtest.py  Prüf-Abteilung (Zeitmaschine)              -> ausgabe/pruefung.json
+7. empfehlung.py 3 Empfehlungen + HTML-Dashboard            -> ausgabe/bericht.html
+   start.py      führt 1–7 nacheinander aus
 ```
 
 ## Datenquellen (ohne Key, getestet)
 - Yahoo: `https://query1.finance.yahoo.com/v8/finance/chart/{TICKER}?range=10y&interval=1d`
   (Header `User-Agent: Mozilla/5.0`, `adjclose` verwenden, Pause zwischen Abrufen, Cache 1 Tag)
 - CoinGecko: `https://api.coingecko.com/api/v3/coins/markets?vs_currency=eur&per_page=20` (Marktkapitalisierung)
-- Zinsen über Yahoo: `^TNX` (US 10J), `^IRX` (US 3M). FRED ist oft zu langsam -> nur optional.
+- Zinsen über Yahoo: `^TNX` (US 10J), `^IRX` (US 3M, nur Ersatz). FRED ist oft zu langsam -> nur optional.
+- Sicherer Euro-Zins: EZB Data Portal, 3-Monats-Euribor monatlich
+  `https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA?format=csvdata&detail=dataonly`
+  (Wert gilt ab Monatsende, Cache 1 Tag; fehlt er, wird ^IRX genommen und im Bericht genannt).
+- Kurse werden ab 2005 geladen (`period1`/`period2`, `range=max` liefert nur Monatswerte); der normale Lauf
+  kürzt mit `daten.kuerzen` auf die letzten 10 Jahre, die Prüf-Abteilung auf das Fenster vor dem Stichtag.
 
 ## Anlage-Universum (`universum.json`, erweiterbar)
 Jede Anlage: `ticker, name, klasse (aktien|krypto|immobilien|anleihen|gold), region, beschreibung`.
@@ -33,7 +39,7 @@ VNQ (US-REITs), VNA.DE (Vonovia), REET (globale REITs), TLT, IEF, IBGL/ Bund-ETF
 Benchmark für Beta: URTH.
 
 ## Kennzahlen (risiko.py) – pro Anlage
-Rendite p.a. (CAGR), Volatilität p.a., Sharpe (risikofrei = ^IRX), Sortino, max. Drawdown,
+Rendite p.a. (CAGR), Volatilität p.a., Sharpe (risikofrei = 3-Monats-Euribor, `profil.json` → `sicherer_zins`), Sortino, max. Drawdown,
 VaR 95 % und CVaR 95 % (1 Tag und 1 Monat, historisch), Beta zu URTH, Trend (Kurs vs. 200-Tage-Linie),
 Momentum 12M, Datenlänge in Jahren. Korrelationsmatrix (Monatsrenditen).
 
@@ -106,6 +112,11 @@ komplette Bewertung **nur mit Daten bis zu diesem Tag** gerechnet (kein Blick in
 gegen Vergleiche (MSCI World allein, gleichgewichtete Mischung aller Klassen, 60/40 Aktien/Anleihen).
 Recherche-Stimmung gibt es für die Vergangenheit nicht -> im Backtest = 0 (wird so ausgewiesen).
 Ergebnis: `ausgabe/pruefung.json` + Dashboard-Bereich "Prüf-Abteilung" (Grafik: Paket vs. Vergleiche).
+Umgesetzt (backtest.py): nutzt `risiko.berechne`, `bewertung.bewerte`, `empfehlung.paket_waehlen` – dieselben
+Funktionen wie der normale Lauf. Kauf zum letzten Kurs am Stichtag, 12 Monate halten ohne Umschichten.
+Vergleiche: IWDA.AS; Gleich-Mischung (jede Klasse gleich, darin gleich; nur am Stichtag wählbare Anlagen);
+60 % IWDA.AS / 40 % EUNH.DE. Ketten-Kurve = jeder 4. Stichtag (nicht überlappend). Zwischenspeicher:
+SHA-256 über Kurse, Zins, profil.json, universum.json und Rechen-Code. Tests: `tests/test_backtest.py`.
 
 ### Empfehlungs-Tagebuch (lernen/tagebuch.jsonl)
 Jede echte Analyse speichert ihre 3 Empfehlungen mit Datum und Kursen. Spätere Läufe rechnen aus,
