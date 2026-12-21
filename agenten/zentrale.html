@@ -41,9 +41,10 @@
   a.btn { color: var(--bg); background: var(--cyan); padding: 8px 14px; font-weight: 700; text-decoration: none;
           clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); letter-spacing: 1px; }
   main { padding: 22px 28px; display: grid; grid-template-columns: minmax(320px, 1fr) minmax(360px, 1.3fr); gap: 22px; }
+  main > section { min-width: 0; }
   @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
   h2 { margin: 0 0 12px; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: var(--cyan); }
-  .cards { display: grid; gap: 14px; }
+  .cards { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
   .card {
     position: relative; padding: 14px 16px 14px 20px; background: linear-gradient(135deg, var(--panel2), var(--panel));
     clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
@@ -80,6 +81,16 @@
   .feedhead button { background: none; border: 1px solid var(--line); color: var(--dim); padding: 4px 10px; cursor: pointer; }
   .leer { color: var(--dim); padding: 30px; text-align: center; }
   .notice { margin: 0 28px 22px; padding: 10px 14px; border: 1px solid rgba(255,176,46,.4); color: var(--amber); font-size: 12px; }
+  .mission { margin-bottom: 22px; padding: 14px 16px; background: linear-gradient(135deg, var(--panel2), var(--panel));
+             clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px); }
+  .ph { display: grid; grid-template-columns: 26px 1fr 64px; gap: 10px; align-items: center; padding: 5px 0; font-size: 13px; }
+  .ph .nr { font-weight: 800; color: var(--bg); background: var(--pc); text-align: center; font-size: 12px; padding: 2px 0; }
+  .ph .ti { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ph .pz { text-align: right; color: var(--pc); font-weight: 700; }
+  .ph .bar { grid-column: 2 / 4; margin-top: -2px; }
+  .ph.laeuft .nr { animation: puls 1.4s ease-in-out infinite; }
+  .gesamt { display: flex; justify-content: space-between; margin: 0 0 8px; font-size: 12px; color: var(--dim); }
+  .gesamt b { color: var(--lime); font-size: 18px; }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
@@ -101,6 +112,8 @@
 
 <main>
   <section>
+    <h2>▸ Mission · 24-Stunden-Plan</h2>
+    <div class="mission mono" id="mission"><div class="leer">Plan wird geladen…</div></div>
     <h2>▸ Agenten-Team</h2>
     <div class="cards" id="cards"><div class="leer">Noch keine Agenten gemeldet.</div></div>
   </section>
@@ -186,6 +199,33 @@ async function laden() {
 
 document.getElementById("alle").onclick = () => { filter = null; letzteAnzahl = -1; render(); };
 laden(); setInterval(laden, 2000);
+async function plan() {
+  try {
+    const r = await fetch("../PLAN_24H.md?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw 0;
+    const phasen = []; let akt = null;
+    for (const z of (await r.text()).split("\n")) {
+      const m = z.match(/^### Phase (\d+)\s*[–-]\s*(.+)/);
+      if (m) { akt = { nr: m[1], titel: m[2].trim(), x: 0, l: 0, n: 0 }; phasen.push(akt); continue; }
+      if (z.startsWith("## ")) akt = null;
+      const c = z.match(/^- \[( |x|~)\]/);
+      if (akt && c) { akt.n++; if (c[1] === "x") akt.x++; if (c[1] === "~") akt.l++; }
+    }
+    if (!phasen.length) throw 0;
+    const alle = phasen.reduce((a, p) => a + p.n, 0), fertig = phasen.reduce((a, p) => a + p.x, 0);
+    document.getElementById("mission").innerHTML =
+      `<div class="gesamt"><span>Gesamt-Fortschritt</span><span><b>${Math.round(fertig / Math.max(1, alle) * 100)} %</b> · ${fertig}/${alle} Aufgaben</span></div>` +
+      phasen.map(p => {
+        const pz = Math.round(p.x / Math.max(1, p.n) * 100);
+        const c = pz === 100 ? "#9dff3a" : p.l ? "#22e6ff" : "#5b6788";
+        return `<div class="ph ${p.l ? "laeuft" : ""}" style="--pc:${c};--c:${c}"><span class="nr">${esc(p.nr)}</span>
+          <span class="ti">${pz === 100 ? "✔ " : p.l ? "● " : ""}${esc(p.titel)}</span><span class="pz">${pz} %</span>
+          <div class="bar"><i style="width:${pz}%"></i></div></div>`;
+      }).join("");
+  } catch (e) { document.getElementById("mission").innerHTML = '<div class="leer">Kein Plan gefunden.</div>'; }
+}
+plan(); setInterval(plan, 10000);
+
 </script>
 </body>
 </html>
