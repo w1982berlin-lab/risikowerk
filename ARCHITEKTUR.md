@@ -82,3 +82,44 @@ schlimmstes Szenario, Monte-Carlo-Spanne. Dazu: Risiko des Gesamtpakets (Vol, Dr
 HTML-Dashboard (`ausgabe/bericht.html`): oben „Einfach erklärt“ (Torte, Tacho, Münzstapel, 3 Zukunfts-Balken, Spielregeln, „?“-Erklärungen), darunter „Profi-Details“; eine Datei, kein Internet nötig, inline SVG-Charts
 (Kursverlauf, Risiko-Rendite-Karte, Korrelations-Heatmap, Monte-Carlo-Fächer), Hinweis
 "Analyse, keine Anlageberatung, keine Garantie". Ältere Berichte in `ausgabe/archiv/` mit Datum.
+
+---
+
+## Erweiterung 2: Abteilungen, Prüf-Abteilung, Lern-Abteilung (Wunsch 2026-12-21)
+
+### Fach-Abteilungen (je Markt eine)
+Aktien & ETFs · Krypto · Immobilien · Anleihen & Gold.
+Jede Abteilung liefert pro Analyse ihre **Rangliste** (Top 3 der Klasse) und **eine Abteilungs-Empfehlung**
+mit Begründung (Zahlen + Recherche). Technisch: Python berechnet die Rangliste je Klasse
+(`ausgabe/abteilungen.json`), die Fach-Agenten (Claude Code) recherchieren gezielt zu ihren Top-Kandidaten
+und ergänzen `recherche/{klasse}.json` um ein Feld:
+```json
+"abteilungs_empfehlung": {"ticker": "...", "begruendung": "...", "vertrauen": 1-5, "gegenargumente": ["..."]}
+```
+Der Chef (empfehlung.py) baut daraus die 3 Gesamt-Empfehlungen. Dashboard zeigt einen Bereich
+"Abteilungen" mit je einer Karte pro Abteilung.
+
+### Prüf-Abteilung (backtest.py) – alles lokal
+"Zeitmaschine": an vielen Stichtagen der Vergangenheit (z. B. jedes Quartal ab 2018) wird die
+komplette Bewertung **nur mit Daten bis zu diesem Tag** gerechnet (kein Blick in die Zukunft),
+3 Empfehlungen gewählt und 12 Monate gehalten. Gemessen: Rendite, größter Verlust, Trefferquote
+gegen Vergleiche (MSCI World allein, gleichgewichtete Mischung aller Klassen, 60/40 Aktien/Anleihen).
+Recherche-Stimmung gibt es für die Vergangenheit nicht -> im Backtest = 0 (wird so ausgewiesen).
+Ergebnis: `ausgabe/pruefung.json` + Dashboard-Bereich "Prüf-Abteilung" (Grafik: Paket vs. Vergleiche).
+
+### Empfehlungs-Tagebuch (lernen/tagebuch.jsonl)
+Jede echte Analyse speichert ihre 3 Empfehlungen mit Datum und Kursen. Spätere Läufe rechnen aus,
+wie sich frühere Empfehlungen tatsächlich entwickelt haben (1, 3, 6, 12 Monate) -> "Bilanz" im Dashboard.
+
+### Lern-Abteilung (lernen.py)
+Testet Varianten der Score-Gewichte (profil.json) in der Zeitmaschine:
+Training auf älterem Zeitraum, Bestätigung auf neuerem Zeitraum (gegen Überanpassung).
+Neue Gewichte werden nur übernommen, wenn sie im Bestätigungs-Zeitraum klar besser sind
+(Rendite pro Risiko) und nicht nur Glück. Jede Änderung wird protokolliert (`lernen/historie.jsonl`)
+mit alt/neu/Grund; Dashboard zeigt "Was hat das System gelernt?". Später fließt auch die Bilanz aus dem
+Tagebuch ein.
+
+### Ablauf einer neuen Analyse (Befehl /analyse in Claude Code)
+1. Kurse laden + Ranglisten je Abteilung  2. Fach-Agenten recherchieren (parallel)
+3. Skeptiker prüfen  4. Bewertung + 3 Empfehlungen  5. Prüf-Abteilung  6. Lern-Abteilung
+7. Dashboard + Tagebuch-Eintrag. Alles live in der Agenten-Zentrale sichtbar.
