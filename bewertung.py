@@ -1,0 +1,253 @@
+"""Schritt 5: Bewertung (Score 0–100) und Profil-Filter.
+
+Score = Rendite pro Risiko + Absicherung + Diversifikation + Trend + Recherche.
+Die Anteile stehen in profil.json und können dort geändert werden.
+Die Recherche-Dateien (recherche/*.json) werden von Recherche-Agenten
+geschrieben. Fehlt eine Datei, zählt die Stimmung als neutral (0).
+"""
+
+import datetime as dt
+import os
+import re
+
+import numpy as np
+
+import daten
+
+KLASSEN = ["aktien", "krypto", "immobilien", "anleihen", "gold"]
+MAX_TEXT = 600
+
+
+# ---------------------------------------------------------------- Recherche einlesen (vorsichtig)
+
+def _text(x, max_len=MAX_TEXT):
+    if not isinstance(x, str):
+        return ""
+    x = " ".join(x.split())
+    return x[:max_len] + ("…" if len(x) > max_len else "")
+
+
+def _textliste(x, max_n=5):
+    if isinstance(x, str):
+        x = [x]
+    if not isinstance(x, list):
+        return []
+    return [t for t in (_text(e, 300) for e in x[:max_n]) if t]
+
+
+def _datum(x):
+    if isinstance(x, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", x.strip()):
+        try:
+            return dt.date.fromisoformat(x.strip()).isoformat()
+        except ValueError:
+            return ""
+    return ""
+
+
+def _ganzzahl(x, lo, hi):
+    try:
+        v = float(x)
+    except (TypeError, ValueError):
+        return None
+    if not np.isfinite(v):
+        return None
+    return int(max(lo, min(hi, round(v))))
+
+
+def lade_recherche(klasse):
+    """Liest recherche/{klasse}.json und prüft jedes Feld. Kaputtes wird
+    weggelassen und als Warnung vermerkt – das Programm bricht nie ab."""
+    pfad = os.path.join(daten.RECHERCHE, f"{klasse}.json")
+    leer = {"klasse": klasse, "vorhanden": False, "zusammenfassung": "", "makro": [], "anlagen": {},
+            "quellen": [], "geprueft_von_skeptiker": False, "skeptiker_notizen": "", "stand": "",
+            "warnungen": []}
+    if not os.path.exists(pfad):
+        leer["warnungen"].append("keine Recherche")
+        return leer
+    roh = daten.lies_json(pfad)
+    if not isinstance(roh, dict):
+        leer["warnungen"].append("Datei kaputt (kein gültiges JSON) – ignoriert")
+        return leer
+    r = dict(leer, vorhanden=True, warnungen=[])
+    if roh.get("klasse") and str(roh.get("klasse")).lower() != klasse:
+        r["warnungen"].append(f"Feld 'klasse' sagt '{roh.get('klasse')}', Datei heißt {klasse}.json")
+    r["stand"] = _datum(roh.get("stand"))
+    if r["stand"]:
+        alter = (dt.date.today() - dt.date.fromisoformat(r["stand"])).days
+        if alter > 31:
+            r["warnungen"].append(f"Recherche ist {alter} Tage alt")
+    r["zusammenfassung"] = _text(roh.get("zusammenfassung"), 1200)
+
+    for m in roh.get("makro") or []:
+        if isinstance(m, dict) and _text(m.get("thema")):
+            r["makro"].append({"thema": _text(m.get("thema"), 120),
+                               "einschaetzung": _text(m.get("einschaetzung"), 500),
+                               "wirkung": _ganzzahl(m.get("wirkung"), -1, 1) or 0})
+
+    for q in roh.get("quellen") or []:
+        if not isinstance(q, dict):
+            continue
+        url = q.get("url") if isinstance(q.get("url"), str) else ""
+        url = url.strip() if re.match(r"^https?://", url.strip() or "") else ""
+        titel = _text(q.get("titel"), 200)
+        if titel or url:
+            r["quellen"].append({"titel": titel or url, "url": url, "datum": _datum(q.get("datum"))})
+    ohne_datum = sum(1 for q in r["quellen"] if not q["datum"])
+    if ohne_datum:
+        r["warnungen"].append(f"{ohne_datum} Quelle(n) ohne Datum")
+
+    r["geprueft_von_skeptiker"] = roh.get("geprueft_von_skeptiker") is True
+    r["skeptiker_notizen"] = _text(roh.get("skeptiker_notizen"), 1200)
+    if not r["geprueft_von_skeptiker"]:
+        r["warnungen"].append("nicht vom Skeptiker geprüft – Stimmung höchstens ±1")
+
+    ohne_quelle = not r["quellen"]
+    if ohne_quelle:
+        r["warnungen"].append("keine Quellen – Stimmung wird nicht gezählt")
+    for a in roh.get("anlagen") or []:
+        if not isinstance(a, dict) or not isinstance(a.get("ticker"), str):
+            continue
+        s = _ganzzahl(a.get("stimmung"), -2, 2)
+        if s is None:
+            s = 0
+        if ohne_quelle:
+            s = 0
+        elif not r["geprueft_von_skeptiker"]:
+            s = max(-1, min(1, s))
+        r["anlagen"][a["ticker"].strip().upper()] = {
+            "stimmung": s, "begruendung": _text(a.get("begruendung")),
+            "risiken": _textliste(a.get("risiken")), "chancen": _textliste(a.get("chancen"))}
+    return r
+
+
+# ---------------------------------------------------------------- Score
+
+def rang(werte):
+    """Platz als Zahl 0..1 (1 = bester Wert). Fehlende Werte -> 0,5."""
+    w = np.array([np.nan if v is None else v for v in werte], dtype=float)
+    ok = np.isfinite(w)
+    out = np.full(len(w), 0.5)
+    n = ok.sum()
+    if n >= 2:
+        reihenfolge = w[ok].argsort().argsort()
+        out[ok] = reihenfolge / (n - 1)
+    return out
+
+
+def korrelation(kz, a, b):
+    k = kz["korrelation"]
+    try:
+        v = k["matrix"][k["ticker"].index(a)][k["ticker"].index(b)]
+    except (ValueError, IndexError):
+        return None
+    return v
+
+
+def diversifikation(kz, ticker, andere):
+    """1 = läuft völlig gegenläufig, 0,5 = unabhängig, 0 = läuft gleich."""
+    werte = [korrelation(kz, ticker, o) for o in andere if o != ticker]
+    werte = [w for w in werte if w is not None]
+    if not werte:
+        return 0.5, None
+    m = float(np.mean(werte))
+    return (1 - m) / 2, m
+
+
+def gesamt_score(teile, gewichte):
+    summe = sum(gewichte.values())
+    return 100 * sum(gewichte[k] * teile[k] for k in gewichte) / summe
+
+
+def main():
+    print("[5/6] Bewertung mit Profil", end=" ")
+    profil = daten.lade_profil()
+    print(f"'{profil['name']}'")
+    g = profil["score_gewichte"]
+    f = profil["filter"]
+    kz = daten.lies_json(os.path.join(daten.AUSGABE, "kennzahlen.json"))
+    sz = daten.lies_json(os.path.join(daten.AUSGABE, "szenarien.json")) or {"anlagen": {}}
+    if not kz:
+        raise SystemExit("FEHLER: ausgabe/kennzahlen.json fehlt – erst risiko.py ausführen.")
+
+    recherche = {k: lade_recherche(k) for k in KLASSEN}
+    for k, r in recherche.items():
+        info = "vorhanden" if r["vorhanden"] else "fehlt"
+        print(f"   Recherche {k:<10} {info:<9} {len(r['anlagen'])} Anlagen, {len(r['quellen'])} Quellen"
+              + (f"  ({'; '.join(r['warnungen'])})" if r["warnungen"] else ""))
+
+    anlagen = kz["anlagen"]
+    ergebnis = {}
+    geeignet = []
+    for t, z in anlagen.items():
+        e = {"ticker": t, "name": z["name"], "klasse": z["klasse"], "ausgeschlossen": False, "grund": ""}
+        klassen_max = profil["max_anteil_klasse"].get(z["klasse"], 100)
+        e["max_anteil"] = klassen_max
+        e["max_anteil_grund"] = f"Profil-Grenze für {z['klasse']}"
+        if z["max_drawdown"] < f["drawdown_grenze"] and f["max_anteil_bei_drawdown"] < e["max_anteil"]:
+            e["max_anteil"] = f["max_anteil_bei_drawdown"]
+            e["max_anteil_grund"] = (f"größter Verlust {z['max_drawdown']*100:.0f} % "
+                                     f"(schlechter als {f['drawdown_grenze']*100:.0f} %)")
+        if z["datenjahre"] < f["min_datenjahre"]:
+            e["ausgeschlossen"] = True
+            e["grund"] = f"nur {z['datenjahre']:.1f} Jahre Kursdaten (mindestens {f['min_datenjahre']} nötig)"
+        r = recherche[z["klasse"]]
+        eintrag = r["anlagen"].get(t.upper())
+        if eintrag:
+            e["stimmung"] = eintrag["stimmung"]
+            e["recherche_notiz"] = eintrag["begruendung"]
+            e["chancen"], e["risiken"] = eintrag["chancen"], eintrag["risiken"]
+        else:
+            e["stimmung"] = 0
+            e["recherche_notiz"] = "keine Recherche" if not r["vorhanden"] else "keine Einschätzung zu dieser Anlage"
+            e["chancen"], e["risiken"] = [], []
+        ergebnis[t] = e
+        if not e["ausgeschlossen"]:
+            geeignet.append(t)
+
+    # Teil-Noten (0..1) – Vergleich nur unter den geeigneten Anlagen
+    def feld(name, vorzeichen=1):
+        return [None if anlagen[t].get(name) is None else vorzeichen * anlagen[t][name] for t in geeignet]
+
+    r_sharpe, r_sortino = rang(feld("sharpe")), rang(feld("sortino"))
+    r_dd, r_cvar = rang(feld("max_drawdown")), rang(feld("cvar95_1m", -1))
+    r_trend, r_mom = rang(feld("trend_200")), rang(feld("momentum_12m"))
+    for i, t in enumerate(geeignet):
+        andere = [o for o in geeignet if anlagen[o]["klasse"] != anlagen[t]["klasse"]]
+        div, mittel_korr = diversifikation(kz, t, andere)
+        teile = {
+            "rendite_pro_risiko": float((r_sharpe[i] + r_sortino[i]) / 2),
+            "absicherung": float((r_dd[i] + r_cvar[i]) / 2),
+            "diversifikation": float(div),
+            "trend": float((r_trend[i] + r_mom[i]) / 2),
+            "recherche": (ergebnis[t]["stimmung"] + 2) / 4,
+        }
+        ergebnis[t]["teile"] = teile
+        ergebnis[t]["mittlere_korrelation_andere_klassen"] = mittel_korr
+        ergebnis[t]["score"] = round(gesamt_score(teile, g), 1)
+        sch = sz["anlagen"].get(t, {}).get("schlimmstes")
+        ergebnis[t]["schlimmstes"] = sch
+    for t, e in ergebnis.items():
+        if e["ausgeschlossen"]:
+            e["score"] = None
+            e["teile"] = None
+
+    rangliste = sorted(geeignet, key=lambda t: -ergebnis[t]["score"])
+    for platz, t in enumerate(rangliste, 1):
+        ergebnis[t]["platz"] = platz
+    print("   Rangliste (Top 8):")
+    for t in rangliste[:8]:
+        e = ergebnis[t]
+        print(f"   {e['platz']:>2}. {t:<9} {e['klasse']:<10} Score {e['score']:5.1f}   max. Anteil {e['max_anteil']} %")
+    for t, e in ergebnis.items():
+        if e["ausgeschlossen"]:
+            print(f"   –  {t:<9} ausgeschlossen: {e['grund']}")
+
+    out = {"stand": daten.heute(), "profil": profil["name"], "gewichte": g, "filter": f,
+           "anlagen": ergebnis, "rangliste": rangliste, "recherche": recherche}
+    daten.schreib_json(os.path.join(daten.AUSGABE, "bewertung.json"), out)
+    print("   -> ausgabe/bewertung.json")
+    return out
+
+
+if __name__ == "__main__":
+    main()

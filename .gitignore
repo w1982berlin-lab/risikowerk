@@ -1,0 +1,5 @@
+cache/
+ausgabe/
+__pycache__/
+*.pyc
+agenten/logbuch.jsonl

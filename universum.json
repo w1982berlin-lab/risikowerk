@@ -1,0 +1,34 @@
+{
+  "hinweis": "Liste aller Anlagen, die RisikoWerk prüfen soll. Neue Anlage einfach als weiteren Eintrag hinzufügen (Ticker wie bei Yahoo Finance).",
+  "benchmark": "URTH",
+  "anlagen": [
+    {"ticker": "URTH", "name": "iShares MSCI World (USD)", "klasse": "aktien", "region": "Welt", "beschreibung": "Rund 1.400 grosse Firmen aus Industrieländern in einem Fonds."},
+    {"ticker": "IWDA.AS", "name": "iShares Core MSCI World (EUR-Handel)", "klasse": "aktien", "region": "Welt", "beschreibung": "Gleicher Index wie URTH, aber in Euro an der Börse Amsterdam gehandelt."},
+    {"ticker": "SPY", "name": "SPDR S&P 500", "klasse": "aktien", "region": "USA", "beschreibung": "Die 500 größten Firmen der USA."},
+    {"ticker": "QQQ", "name": "Invesco Nasdaq-100", "klasse": "aktien", "region": "USA", "beschreibung": "100 grosse Technik-Firmen der US-Börse Nasdaq."},
+    {"ticker": "EXS1.DE", "name": "iShares Core DAX", "klasse": "aktien", "region": "Deutschland", "beschreibung": "Die 40 größten deutschen Firmen (DAX)."},
+    {"ticker": "VGK", "name": "Vanguard FTSE Europe", "klasse": "aktien", "region": "Europa", "beschreibung": "Große und mittlere Firmen aus ganz Europa."},
+    {"ticker": "EEM", "name": "iShares MSCI Emerging Markets", "klasse": "aktien", "region": "Schwellenländer", "beschreibung": "Firmen aus Schwellenländern wie China, Indien, Taiwan, Brasilien."},
+
+    {"ticker": "BTC-USD", "name": "Bitcoin", "klasse": "krypto", "region": "Welt", "beschreibung": "Die größte Kryptowährung. Sehr starke Schwankungen."},
+    {"ticker": "ETH-USD", "name": "Ethereum", "klasse": "krypto", "region": "Welt", "beschreibung": "Zweitgrößte Kryptowährung, Plattform für Anwendungen."},
+    {"ticker": "SOL-USD", "name": "Solana", "klasse": "krypto", "region": "Welt", "beschreibung": "Jüngere Kryptowährung, noch höheres Risiko."},
+
+    {"ticker": "VNQ", "name": "Vanguard Real Estate (US-REITs)", "klasse": "immobilien", "region": "USA", "beschreibung": "Börsennotierte US-Immobilienfirmen (REITs)."},
+    {"ticker": "REET", "name": "iShares Global REIT", "klasse": "immobilien", "region": "Welt", "beschreibung": "Immobilienfirmen (REITs) aus der ganzen Welt."},
+    {"ticker": "IQQ6.DE", "name": "iShares Developed Markets Property Yield", "klasse": "immobilien", "region": "Welt", "beschreibung": "Immobilienaktien aus Industrieländern, in Euro gehandelt."},
+    {"ticker": "VNA.DE", "name": "Vonovia", "klasse": "immobilien", "region": "Deutschland", "beschreibung": "Größter deutscher Wohnungskonzern (Einzelaktie, daher höheres Risiko)."},
+
+    {"ticker": "TLT", "name": "iShares 20+ Jahre US-Staatsanleihen", "klasse": "anleihen", "region": "USA", "beschreibung": "Sehr lange US-Staatsanleihen. Reagiert stark auf Zinsänderungen."},
+    {"ticker": "IEF", "name": "iShares 7-10 Jahre US-Staatsanleihen", "klasse": "anleihen", "region": "USA", "beschreibung": "Mittellange US-Staatsanleihen."},
+    {"ticker": "AGG", "name": "iShares Core US Aggregate Bond", "klasse": "anleihen", "region": "USA", "beschreibung": "Breiter Mix aus US-Anleihen (Staat und Firmen)."},
+    {"ticker": "EUNH.DE", "name": "iShares Core Euro-Staatsanleihen", "klasse": "anleihen", "region": "Euroraum", "beschreibung": "Staatsanleihen der Euro-Länder, alle Laufzeiten."},
+    {"ticker": "EXX6.DE", "name": "iShares Bundesanleihen 10+ Jahre", "klasse": "anleihen", "region": "Deutschland", "beschreibung": "Lange deutsche Bundesanleihen."},
+    {"ticker": "IBGL.AS", "name": "iShares Euro-Staatsanleihen 15-30 Jahre", "klasse": "anleihen", "region": "Euroraum", "beschreibung": "Sehr lange Euro-Staatsanleihen. Reagiert stark auf Zinsänderungen."},
+    {"ticker": "EXHE.DE", "name": "iShares Pfandbriefe", "klasse": "anleihen", "region": "Deutschland", "beschreibung": "Deutsche Pfandbriefe (durch Immobilien besicherte Anleihen), eher ruhig."},
+
+    {"ticker": "GLD", "name": "SPDR Gold Shares", "klasse": "gold", "region": "Welt", "beschreibung": "Physisches Gold, Handel in US-Dollar."},
+    {"ticker": "IAU", "name": "iShares Gold Trust", "klasse": "gold", "region": "Welt", "beschreibung": "Physisches Gold, günstigere Alternative zu GLD."},
+    {"ticker": "4GLD.DE", "name": "Xetra-Gold", "klasse": "gold", "region": "Deutschland", "beschreibung": "Physisch hinterlegtes Gold, in Euro gehandelt."}
+  ]
+}

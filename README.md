@@ -1,0 +1,42 @@
+# RisikoWerk
+
+Risiko-Analyse für Aktien & ETFs, Krypto, Immobilien, Anleihen und Gold – nach dem Prinzip der großen
+Fondshäuser, aber auf dem eigenen PC. Am Ende stehen **genau 3 Empfehlungen** aus 3 verschiedenen
+Anlage-Klassen, deren Anteile zusammen **100 %** ergeben.
+
+> Analyse, keine Anlageberatung, keine Garantie.
+
+## Starten
+
+```
+cd risikowerk
+python start.py
+```
+
+Danach `ausgabe/bericht.html` mit Doppelklick öffnen (funktioniert auch ohne Internet).
+`python start.py --neu` lädt die Kurse sofort neu (sonst werden sie einen Tag lang wiederverwendet).
+
+Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
+
+## Was passiert in den Schritten?
+
+| Schritt | Datei | Was es tut |
+|---|---|---|
+| 1 | `daten.py` | Lädt 10 Jahre Tageskurse von Yahoo Finance und Marktdaten von CoinGecko. Speichert alles in `cache/`. Mit Pausen und mehreren Versuchen; fehlerhafte Anlagen werden übersprungen und im Bericht genannt. |
+| 2 | `risiko.py` | Rechnet alle Kurse in Euro um und berechnet je Anlage: Rendite, Schwankung, Sharpe, Sortino, größter Verlust, VaR/CVaR, Beta, Trend, 12-Monats-Entwicklung und die Korrelationen. |
+| 3 | `szenarien.py` | Stresstests (Corona-Crash, Zinsschock 2022, Krypto-Winter, gedachte Crashs) und eine Monte-Carlo-Simulation mit 5 000 möglichen Verläufen über 5 Jahre. |
+| 4 | `recherche/` | Recherche-Agenten legen hier ihre Markteinschätzung mit Quellen ab (eine Datei je Klasse). Fehlt eine Datei, zählt die Stimmung als neutral. |
+| 5 | `bewertung.py` | Score 0–100 je Anlage: Rendite pro Risiko 40 %, Absicherung 25 %, Diversifikation 15 %, Trend 10 %, Recherche 10 %. Filter: weniger als 3 Jahre Daten = raus; früher mehr als 60 % Verlust = höchstens 10 % Anteil. |
+| 6 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen), verteilt 100 % und baut den Bericht. Alte Berichte landen in `ausgabe/archiv/`. |
+
+## Anpassen
+
+- `universum.json` – welche Anlagen geprüft werden (Ticker wie bei Yahoo Finance).
+- `profil.json` – Gewichte des Scores, Höchstanteile je Klasse (Krypto höchstens 10 %), Szenarien, Monte-Carlo.
+
+## Gut zu wissen
+
+- Alle Zahlen sind in Euro. US-Dollar-Kurse werden mit dem täglichen Wechselkurs umgerechnet.
+- Krypto wird an 7 Tagen gehandelt, Börsen an 5 – Vergleiche zwischen Anlagen nutzen daher Wochen- bzw. Monatswerte.
+- Die Monte-Carlo-Simulation nutzt die letzten 5 Jahre. Waren diese besonders gut, ist sie eher zu optimistisch.
+- Steuern, Gebühren und Inflation sind nicht eingerechnet.

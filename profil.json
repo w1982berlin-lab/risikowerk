@@ -1,0 +1,61 @@
+{
+  "hinweis": "Hier steht, wie RisikoWerk bewertet. Alle Zahlen darf man ändern. Gewichte in Prozent, Summe 100.",
+  "name": "Lang, mittel",
+  "horizont_jahre": 5,
+  "risiko": "mittel",
+  "beschreibung": "Anlage für 5 Jahre oder länger. Schwankungen sind in Ordnung, ein Totalverlust soll aber praktisch ausgeschlossen sein.",
+
+  "score_gewichte": {
+    "rendite_pro_risiko": 40,
+    "absicherung": 25,
+    "diversifikation": 15,
+    "trend": 10,
+    "recherche": 10
+  },
+
+  "filter": {
+    "min_datenjahre": 3,
+    "drawdown_grenze": -0.60,
+    "max_anteil_bei_drawdown": 10
+  },
+
+  "max_anteil_klasse": {
+    "aktien": 60,
+    "krypto": 10,
+    "immobilien": 40,
+    "anleihen": 60,
+    "gold": 40
+  },
+  "min_anteil_empfehlung": 5,
+  "risiko_ausgleich_staerke": 0.5,
+  "risiko_ausgleich_hinweis": "0 = Anteil nur nach Score, 1 = ruhige Anlagen bekommen viel mehr Anteil (volle Risiko-Parität)",
+
+  "paket_regeln": {
+    "anzahl_empfehlungen": 3,
+    "verschiedene_klassen": true,
+    "max_korrelation_zwischen_empfehlungen": 0.9,
+    "mindestens_eine_aus_wachstum": ["aktien", "immobilien", "krypto"],
+    "mindestens_eine_aus_stabilitaet": ["anleihen", "gold"]
+  },
+
+  "monte_carlo": {
+    "jahre": 5,
+    "pfade": 5000,
+    "blocklaenge_tage": 20,
+    "startbetrag_eur": 10000,
+    "zufallszahl_start": 42
+  },
+
+  "szenarien": {
+    "historisch": [
+      {"name": "Corona-Crash", "von": "2020-02-19", "bis": "2020-03-23"},
+      {"name": "Zinsschock 2022", "von": "2022-01-01", "bis": "2022-10-31"},
+      {"name": "Krypto-Winter", "von": "2021-11-10", "bis": "2022-11-21"}
+    ],
+    "hypothetisch": {
+      "aktien_crash": -0.35,
+      "krypto_crash": -0.70,
+      "zins_anstieg_prozentpunkte": 2.0
+    }
+  }
+}

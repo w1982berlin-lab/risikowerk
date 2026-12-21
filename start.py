@@ -1,0 +1,53 @@
+"""RisikoWerk starten: führt alle Schritte nacheinander aus.
+
+    python start.py          normale Ausführung (Kurse höchstens 1 Tag alt)
+    python start.py --neu    Kurse auf jeden Fall neu herunterladen
+"""
+
+import os
+import sys
+import time
+import traceback
+
+import daten  # stellt auch die Umlaute in der Konsole richtig ein
+import bewertung
+import empfehlung
+import risiko
+import szenarien
+
+
+def main():
+    t0 = time.time()
+    print("=" * 64)
+    print("  RISIKOWERK – Risiko-Analyse für Aktien, Krypto, Immobilien,")
+    print("  Anleihen und Gold.  Analyse, keine Anlageberatung.")
+    print("=" * 64)
+    schritte = [
+        ("Kurse laden", lambda: daten.main(erzwingen="--neu" in sys.argv)),
+        ("Kennzahlen", risiko.main),
+        ("Szenarien", szenarien.main),
+        ("Recherche prüfen", lambda: print("[4/6] Recherche: Dateien in recherche/ werden in Schritt 5 gelesen")),
+        ("Bewertung", bewertung.main),
+        ("Empfehlungen", empfehlung.main),
+    ]
+    for name, f in schritte:
+        try:
+            f()
+        except SystemExit as e:
+            print(f"\nABBRUCH bei '{name}': {e}")
+            return 1
+        except Exception:
+            print(f"\nFEHLER bei '{name}'. Technische Details:")
+            traceback.print_exc()
+            return 1
+        print()
+    pfad = os.path.join(daten.AUSGABE, "bericht.html")
+    print("=" * 64)
+    print(f"  FERTIG in {time.time() - t0:.0f} Sekunden.")
+    print(f"  Bericht öffnen (Doppelklick): {pfad}")
+    print("=" * 64)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
