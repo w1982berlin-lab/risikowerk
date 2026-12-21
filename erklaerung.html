@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RISIKOWERK · So funktioniert's</title>
+<style>
+  :root {
+    --bg: #05070f; --panel: #0b1022; --panel2: #10172e; --line: #1e2a4d;
+    --cyan: #22e6ff; --mag: #ff2bd6; --lime: #9dff3a; --amber: #ffb02e; --red: #ff4d6d;
+    --text: #e6ecff; --dim: #8a96bd;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.45;
+    background-image:
+      linear-gradient(rgba(34,230,255,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(34,230,255,.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+    min-height: 100vh;
+  }
+  body::after { /* Scanlines */
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px);
+  }
+  .mono { font-family: Consolas, "Cascadia Mono", monospace; }
+  svg { display: block; max-width: 100%; }
+  svg text { font-family: Consolas, "Cascadia Mono", monospace; }
+
+  /* ---------- Kopf ---------- */
+  header {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    padding: 18px 28px; border-bottom: 1px solid var(--line);
+    background: linear-gradient(90deg, rgba(34,230,255,.10), rgba(255,43,214,.08));
+  }
+  .logo { font-size: 28px; font-weight: 800; letter-spacing: 6px; color: var(--cyan);
+          text-shadow: 0 0 12px rgba(34,230,255,.8); }
+  .logo span { color: var(--mag); text-shadow: 0 0 12px rgba(255,43,214,.8); }
+  .logo em { font-style: normal; color: var(--text); font-size: 18px; letter-spacing: 4px; text-shadow: none; }
+  .sub { color: var(--dim); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+  nav { display: flex; gap: 12px; flex-wrap: wrap; }
+  a.btn { color: var(--bg); background: var(--cyan); padding: 9px 16px; font-weight: 700; text-decoration: none;
+          clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); letter-spacing: 1px; }
+  a.btn.m { background: var(--mag); }
+  a.btn:hover, a.btn:focus-visible { filter: brightness(1.2); }
+
+  main { max-width: 1380px; margin: 0 auto; padding: 10px 28px 30px; }
+  section { margin-top: 44px; }
+  h2 { margin: 0 0 6px; font-size: 22px; letter-spacing: 4px; text-transform: uppercase; color: var(--cyan);
+       text-shadow: 0 0 10px rgba(34,230,255,.55); }
+  h2 .nr { display: inline-block; color: var(--bg); background: var(--cyan); padding: 0 10px; margin-right: 12px;
+           font-family: Consolas, monospace; text-shadow: none;
+           clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); }
+  .lead { color: var(--dim); margin: 0 0 20px; font-size: 16px; }
+
+  .panel {
+    position: relative; background: linear-gradient(135deg, var(--panel2), var(--panel));
+    clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+    border-left: 3px solid var(--c, var(--cyan));
+  }
+
+  /* ---------- 1. Der große Überblick ---------- */
+  .flow { display: grid; grid-template-columns: 1fr 64px 1fr 64px 1fr 64px 1fr 64px 1fr; align-items: stretch; }
+  .station { --c: var(--cyan); padding: 20px 16px 18px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .station .step { position: absolute; top: 8px; right: 12px; font-family: Consolas, monospace; font-weight: 800;
+                   color: var(--c); font-size: 15px; opacity: .9; }
+  .ico { width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center; font-size: 48px;
+         border: 2px solid var(--c); box-shadow: 0 0 18px var(--c), inset 0 0 18px rgba(255,255,255,.04);
+         background: radial-gradient(circle, rgba(255,255,255,.06), transparent 70%); margin-bottom: 12px; }
+  .station h3 { margin: 0 0 8px; font-size: 18px; color: var(--c); text-shadow: 0 0 8px var(--c); letter-spacing: 1px; }
+  .station p { margin: 0 0 4px; font-size: 14px; color: #c8d2f5; }
+  .tag { margin-top: auto; padding-top: 10px; }
+  .tag span { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; padding: 3px 9px;
+              color: var(--bg); background: var(--c); }
+  .conn { position: relative; align-self: center; height: 26px; }
+  .conn::before { content: ""; position: absolute; left: 4px; right: 12px; top: 12px; height: 2px;
+                  background: linear-gradient(90deg, var(--a), var(--b)); box-shadow: 0 0 8px var(--b); }
+  .conn::after { content: ""; position: absolute; right: 2px; top: 6px; border: 7px solid transparent;
+                 border-left: 12px solid var(--b); border-right: 0; filter: drop-shadow(0 0 6px var(--b)); }
+  .conn i { position: absolute; top: 9px; left: 0; width: 8px; height: 8px; border-radius: 50%; background: #fff;
+            box-shadow: 0 0 10px var(--b), 0 0 4px #fff; animation: fliess 1.8s linear infinite; }
+  .conn i:nth-child(2) { animation-delay: .6s; }
+  .conn i:nth-child(3) { animation-delay: 1.2s; }
+  @keyframes fliess { 0% { left: 0; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { left: calc(100% - 18px); opacity: 0; } }
+
+  .zonen { display: grid; grid-template-columns: 3fr 2fr; gap: 64px; margin-top: 14px; }
+  .zone { text-align: center; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; padding-top: 8px;
+          border-top: 2px dashed var(--c); color: var(--c); }
+  .zone b { font-size: 15px; }
+
+  @media (max-width: 1100px) {
+    .flow { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+    .conn { height: 52px; width: 26px; justify-self: center; }
+    .conn::before { left: 12px; right: auto; top: 2px; bottom: 12px; width: 2px; height: auto;
+                    background: linear-gradient(180deg, var(--a), var(--b)); }
+    .conn::after { right: auto; left: 6px; top: auto; bottom: 0; border: 7px solid transparent;
+                   border-top: 12px solid var(--b); border-bottom: 0; }
+    .conn i { left: 9px; top: 0; animation-name: fliessV; }
+    @keyframes fliessV { 0% { top: 0; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { top: calc(100% - 18px); opacity: 0; } }
+    .zonen { display: none; }
+  }
+
+  /* ---------- 2. Was wird gemessen ---------- */
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 1100px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 680px)  { .tiles { grid-template-columns: 1fr; } }
+  .tile { padding: 16px 18px 16px 20px; }
+  .tile h3 { margin: 0; font-size: 19px; color: var(--c); text-shadow: 0 0 8px var(--c); }
+  .tile .fach { font-size: 12px; color: var(--dim); letter-spacing: 1px; }
+  .tile svg { width: 100%; height: auto; margin: 10px 0 8px; background: rgba(5,8,18,.6); border: 1px solid var(--line); }
+  .tile .vgl { margin: 0; font-size: 15px; color: var(--text); }
+  .tile .vgl::before { content: "≈ "; color: var(--c); font-weight: 800; }
+
+  /* ---------- 3. Märkte ---------- */
+  .maerkte { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  @media (max-width: 1100px) { .maerkte { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px)  { .maerkte { grid-template-columns: 1fr; } }
+  .markt { padding: 18px 18px 18px 20px; display: flex; flex-direction: column; }
+  .markt .kopf { display: flex; align-items: center; gap: 14px; }
+  .markt .ico { width: 70px; height: 70px; font-size: 36px; margin: 0; flex: none; }
+  .markt h3 { margin: 0; font-size: 19px; color: var(--c); text-shadow: 0 0 8px var(--c); }
+  .markt p { font-size: 15px; margin: 14px 0 10px; }
+  .markt .bsp { font-size: 12px; color: var(--dim); margin-top: auto; }
+  .meter { margin-top: 14px; }
+  .meter .lbl { display: flex; justify-content: space-between; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--dim); }
+  .meter .lbl b { color: var(--m); text-shadow: 0 0 8px var(--m); }
+  .seg { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-top: 6px; }
+  .seg i { height: 14px; background: #1a2340; clip-path: polygon(5px 0, 100% 0, calc(100% - 5px) 100%, 0 100%); }
+  .seg i.on { background: var(--m); box-shadow: 0 0 10px var(--m); }
+
+  /* ---------- 4. Trichter ---------- */
+  .trichter { display: grid; grid-template-columns: 1.5fr 1fr; gap: 26px; align-items: center; }
+  @media (max-width: 1000px) { .trichter { grid-template-columns: 1fr; } }
+  .stufen { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .stufe { --c: var(--cyan); width: var(--w); padding: 14px 46px 16px; text-align: center;
+           background: linear-gradient(180deg, color-mix(in srgb, var(--c) 18%, var(--panel2)), var(--panel));
+           clip-path: polygon(0 0, 100% 0, calc(100% - 34px) 100%, 34px 100%);
+           border-top: 2px solid var(--c); }
+  .stufe .t { font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--c);
+              text-shadow: 0 0 8px var(--c); font-size: 15px; }
+  .stufe .t .mono { font-size: 18px; margin-right: 8px; }
+  @media (max-width: 600px) {
+    .stufe { width: calc(100% - (100% - var(--w)) * .4); padding: 12px 26px 14px;
+             clip-path: polygon(0 0, 100% 0, calc(100% - 18px) 100%, 18px 100%); }
+  }
+  .stufe small { display: block; color: #c8d2f5; font-size: 13px; margin-top: 2px; }
+  .punkte { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; margin: 10px auto 2px; max-width: 520px; }
+  .punkte i { width: 14px; height: 14px; border-radius: 50%; background: var(--k); box-shadow: 0 0 6px var(--k); position: relative; }
+  .punkte i.x { background: #2a2f45; box-shadow: none; }
+  .punkte i.x::after { content: "✕"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 12px;
+                       font-style: normal; color: var(--red); font-weight: 900; line-height: 1; }
+  .legende { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; font-size: 12px; color: var(--dim); margin-top: 6px; }
+  .legende span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+                          background: var(--k); margin-right: 5px; vertical-align: -1px; }
+  .mix { display: flex; height: 22px; margin: 10px 0 4px; }
+  .mix div { background: var(--k); display: grid; place-items: center; color: var(--bg); font-size: 11px; font-weight: 800;
+             font-family: Consolas, monospace; border-right: 2px solid var(--bg); white-space: nowrap; overflow: hidden; }
+  .mixlbl { display: flex; font-size: 11px; color: var(--dim); line-height: 1.2; }
+  .mixlbl div { text-align: center; padding: 0 2px; }
+  .chips { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+  .chip { padding: 6px 12px; font-weight: 700; font-size: 14px; color: var(--bg); background: var(--k);
+          clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+  .chip.no { background: #2a2f45; color: var(--dim); text-decoration: line-through; }
+  .donutbox { padding: 22px; text-align: center; }
+  .donutbox h3 { margin: 0 0 4px; color: var(--lime); text-shadow: 0 0 8px var(--lime); letter-spacing: 2px; text-transform: uppercase; font-size: 16px; }
+  .donutbox svg { margin: 8px auto; width: 270px; }
+  .donutleg { display: grid; gap: 8px; text-align: left; max-width: 300px; margin: 6px auto 0; font-size: 15px; }
+  .donutleg div { display: flex; align-items: center; gap: 10px; }
+  .donutleg i { width: 14px; height: 14px; background: var(--k); box-shadow: 0 0 8px var(--k); flex: none; }
+  .donutleg b { margin-left: auto; font-family: Consolas, monospace; color: var(--k); }
+  .hinweis { font-size: 12px; color: var(--dim); margin-top: 10px; }
+
+  /* ---------- 5. Starten ---------- */
+  .start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 1100px) { .start { grid-template-columns: 1fr; max-width: 640px; } }
+  .schritt { padding: 18px 18px 20px 22px; }
+  .schritt .big { font-family: Consolas, monospace; font-size: 54px; font-weight: 900; line-height: 1; color: var(--c);
+                  text-shadow: 0 0 16px var(--c); float: left; margin-right: 14px; }
+  .schritt h3 { margin: 4px 0 2px; font-size: 19px; }
+  .schritt .kurz { color: var(--dim); font-size: 14px; margin: 0; }
+  .term { clear: both; margin-top: 16px; background: #02040a; border: 1px solid var(--line); font-family: Consolas, monospace; font-size: 14px; }
+  .term .bar { display: flex; gap: 6px; align-items: center; padding: 6px 10px; background: #0d1430; border-bottom: 1px solid var(--line);
+               color: var(--dim); font-size: 12px; }
+  .term .bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--red); }
+  .term .bar i:nth-child(2) { background: var(--amber); } .term .bar i:nth-child(3) { background: var(--lime); }
+  .term .bar span { margin-left: 8px; }
+  .term pre { margin: 0; padding: 12px 14px; white-space: pre-wrap; color: #c8d2f5; line-height: 1.6; font-family: inherit; }
+  .term .p { color: var(--dim); } .term .cmd { color: var(--lime); font-weight: 700; text-shadow: 0 0 6px rgba(157,255,58,.6); }
+  .term .ok { color: var(--lime); } .term .c { color: var(--cyan); }
+  .cursor { display: inline-block; width: 9px; height: 16px; background: var(--lime); vertical-align: -3px; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .tasten { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; align-items: center; font-size: 13px; color: var(--dim); }
+  kbd { font-family: Consolas, monospace; font-size: 13px; color: var(--text); background: #18213f; border: 1px solid #34437a;
+        border-bottom-width: 3px; padding: 2px 8px; border-radius: 4px; }
+
+  .notice { margin: 44px 0 10px; padding: 14px 18px; border: 1px solid rgba(255,176,46,.5); color: var(--amber);
+            font-size: 15px; display: flex; gap: 12px; align-items: center; background: rgba(255,176,46,.06); }
+  .notice b { font-size: 22px; }
+  footer { text-align: center; color: var(--dim); font-size: 12px; padding: 10px 0 30px; letter-spacing: 2px; }
+
+  .pulse { animation: puls 2.4s ease-in-out infinite; }
+  @keyframes puls { 50% { box-shadow: 0 0 30px var(--c), inset 0 0 18px rgba(255,255,255,.08); } }
+  .draw { stroke-dasharray: 100; stroke-dashoffset: 100; animation: zeichne 3.5s ease-out forwards; }
+  @keyframes zeichne { to { stroke-dashoffset: 0; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .conn i { display: none; }
+    .draw { stroke-dashoffset: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="logo">RISIKO<span>WERK</span> <em>· SO FUNKTIONIERT'S</em></div>
+    <div class="sub">Die ganze Maschine in Bildern</div>
+  </div>
+  <nav>
+    <a class="btn m" href="agenten/zentrale.html">AGENTEN-ZENTRALE ▶</a>
+    <a class="btn" href="ausgabe/bericht.html">DASHBOARD ▶</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ 1. DER GROSSE ÜBERBLICK ============ -->
+<section aria-labelledby="s1">
+  <h2 id="s1"><span class="nr">1</span>Der Weg der Daten</h2>
+  <p class="lead">Wie ein Fließband: links kommt das Rohmaterial rein, rechts kommen 3 Empfehlungen raus.</p>
+
+  <div class="flow">
+    <div class="panel station" style="--c:var(--cyan)">
+      <span class="step">01</span>
+      <div class="ico pulse" aria-hidden="true">🌐</div>
+      <h3>Internet</h3>
+      <p>Kurse von <b>Yahoo</b> und <b>CoinGecko</b></p>
+      <p>+ aktuelle Nachrichten</p>
+      <div class="tag"><span>ROHMATERIAL</span></div>
+    </div>
+    <div class="conn" style="--a:var(--cyan);--b:var(--lime)" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <div class="panel station" style="--c:var(--lime)">
+      <span class="step">02</span>
+      <div class="ico pulse" aria-hidden="true">🔎</div>
+      <h3>Rechercheure</h3>
+      <p>Agenten lesen Nachrichten</p>
+      <p>und schreiben Notizen <b>mit Quelle</b></p>
+      <div class="tag"><span>AGENTEN</span></div>
+    </div>
+    <div class="conn" style="--a:var(--lime);--b:var(--mag)" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <div class="panel station" style="--c:var(--mag)">
+      <span class="step">03</span>
+      <div class="ico pulse" aria-hidden="true">🕵️</div>
+      <h3>Skeptiker</h3>
+      <p>Prüfen jede Quelle</p>
+      <p>und streichen <b>Erfundenes</b></p>
+      <div class="tag"><span>PRÜFER</span></div>
+    </div>
+    <div class="conn" style="--a:var(--mag);--b:var(--amber)" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <div class="panel station" style="--c:var(--amber)">
+      <span class="step">04</span>
+      <div class="ico pulse" aria-hidden="true">🧮</div>
+      <h3>Rechner</h3>
+      <p>Risiko-Mathe · Crash-Tests</p>
+      <p><b class="mono">5.000</b> Zukunfts-Simulationen</p>
+      <div class="tag"><span>DEIN PC</span></div>
+    </div>
+    <div class="conn" style="--a:var(--amber);--b:var(--cyan)" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <div class="panel station" style="--c:var(--cyan)">
+      <span class="step">05</span>
+      <div class="ico pulse" aria-hidden="true">🃏</div>
+      <h3>3 Empfehlungen</h3>
+      <p>Fertig im <b>Dashboard</b></p>
+      <p>mit Gründen und Gegen-Gründen</p>
+      <div class="tag"><span>ERGEBNIS</span></div>
+    </div>
+  </div>
+
+  <div class="zonen">
+    <div class="zone" style="--c:var(--lime)">🌐 <b>liest im Internet</b> – kein eigener Server nötig</div>
+    <div class="zone" style="--c:var(--amber)">💻 <b>rechnet auf deinem PC</b> – bleibt bei dir</div>
+  </div>
+</section>
+
+<!-- ============ 2. WAS WIRD GEMESSEN ============ -->
+<section aria-labelledby="s2">
+  <h2 id="s2"><span class="nr">2</span>Was wird gemessen?</h2>
+  <p class="lead">Sechs Messgeräte – wie an einer Maschine. Jedes zeigt eine andere Gefahr.</p>
+
+  <div class="tiles">
+    <!-- Schwankung -->
+    <div class="panel tile" style="--c:var(--cyan)">
+      <h3>〰️ Schwankung</h3>
+      <div class="fach mono">Fachwort: Volatilität</div>
+      <svg viewBox="0 0 300 120" role="img" aria-label="Ruhige Linie gegen wilde Zickzack-Linie">
+        <text x="10" y="20" fill="#9dff3a" font-size="12">ruhig</text>
+        <path class="draw" pathLength="100" d="M10 40 Q40 32 70 40 T130 40 T190 38 T250 40 T295 36" fill="none" stroke="#9dff3a" stroke-width="3" filter="url(#glowL)"/>
+        <text x="10" y="62" fill="#ff4d6d" font-size="12">wild</text>
+        <polyline class="draw" pathLength="100" points="10,95 25,70 38,112 52,66 66,108 80,74 92,116 108,62 122,104 136,80 150,114 164,64 178,108 192,72 206,112 222,60 236,100 250,78 266,114 280,70 295,98" fill="none" stroke="#ff4d6d" stroke-width="3" filter="url(#glowR)"/>
+      </svg>
+      <p class="vgl">Wie eine Straße: glatt – oder voller Schlaglöcher.</p>
+    </div>
+
+    <!-- Größter Verlust -->
+    <div class="panel tile" style="--c:var(--red)">
+      <h3>📉 Größter Verlust bisher</h3>
+      <div class="fach mono">Fachwort: Max. Drawdown</div>
+      <svg viewBox="0 0 300 120" role="img" aria-label="Kurs steigt auf einen Gipfel, fällt tief ins Tal und erholt sich">
+        <polyline class="draw" pathLength="100" points="10,90 40,78 70,70 100,45 125,22 150,58 175,100 200,104 225,82 255,64 290,48" fill="none" stroke="#22e6ff" stroke-width="3" filter="url(#glowC)"/>
+        <line x1="125" y1="22" x2="290" y2="22" stroke="#8a96bd" stroke-dasharray="4 4"/>
+        <line x1="200" y1="104" x2="290" y2="104" stroke="#8a96bd" stroke-dasharray="4 4"/>
+        <circle cx="125" cy="22" r="5" fill="#9dff3a"/><text x="88" y="16" fill="#9dff3a" font-size="11">Gipfel</text>
+        <circle cx="200" cy="104" r="5" fill="#ff4d6d"/><text x="150" y="116" fill="#ff4d6d" font-size="11">Tal</text>
+        <line x1="270" y1="27" x2="270" y2="96" stroke="#ff4d6d" stroke-width="3"/>
+        <path d="M262 92 L270 104 L278 92 Z" fill="#ff4d6d"/>
+        <text x="224" y="42" fill="#ff4d6d" font-size="14" font-weight="bold">−35 %</text>
+      </svg>
+      <p class="vgl">Der tiefste Sturz vom Gipfel ins Tal. Hättest du das ausgehalten?</p>
+    </div>
+
+    <!-- Crash-Test -->
+    <div class="panel tile" style="--c:var(--amber)">
+      <h3>🛡️ Crash-Test</h3>
+      <div class="fach mono">Fachwort: Stresstest</div>
+      <svg viewBox="0 0 300 120" role="img" aria-label="Schild bekommt einen Blitz-Schlag ab">
+        <path d="M70 14 L118 28 L118 62 Q118 96 70 112 Q22 96 22 62 L22 28 Z" fill="rgba(255,176,46,.12)" stroke="#ffb02e" stroke-width="3" filter="url(#glowA)"/>
+        <path d="M70 30 L102 40 L102 62 Q102 86 70 98 Z" fill="rgba(255,176,46,.25)"/>
+        <path d="M150 6 L122 52 L140 52 L112 92 L160 40 L140 40 L162 6 Z" fill="#ff4d6d" filter="url(#glowR)"/>
+        <rect x="178" y="16" width="114" height="24" fill="#10172e" stroke="#1e2a4d"/>
+        <text x="186" y="33" fill="#e6ecff" font-size="12">🦠 Corona 2020</text>
+        <rect x="178" y="48" width="114" height="24" fill="#10172e" stroke="#1e2a4d"/>
+        <text x="186" y="65" fill="#e6ecff" font-size="12">🏦 Zinsschock 22</text>
+        <rect x="178" y="80" width="114" height="24" fill="#10172e" stroke="#1e2a4d"/>
+        <text x="186" y="97" fill="#e6ecff" font-size="12">❄️ Krypto-Winter</text>
+      </svg>
+      <p class="vgl">Was wäre passiert bei Corona 2020? Wir spielen echte Krisen nach.</p>
+    </div>
+
+    <!-- Zukunfts-Simulation -->
+    <div class="panel tile" style="--c:var(--mag)">
+      <h3>🔮 Zukunfts-Simulation</h3>
+      <div class="fach mono">Fachwort: Monte-Carlo</div>
+      <svg viewBox="0 0 300 120" role="img" aria-label="Fächer aus vielen möglichen Zukunfts-Wegen">
+        <g id="faecher" fill="none" stroke-width="1.2"></g>
+        <path d="M14 64 C110 58 200 26 290 12" fill="none" stroke="#9dff3a" stroke-width="2" stroke-dasharray="5 4"/>
+        <path d="M14 64 C110 62 200 56 290 52" fill="none" stroke="#e6ecff" stroke-width="2.5"/>
+        <path d="M14 64 C110 70 200 92 290 106" fill="none" stroke="#ff4d6d" stroke-width="2" stroke-dasharray="5 4"/>
+        <circle cx="14" cy="64" r="5" fill="#ff2bd6" filter="url(#glowM)"/>
+        <text x="20" y="20" fill="#8a96bd" font-size="11">heute → 5 Jahre</text>
+        <text x="266" y="34" fill="#9dff3a" font-size="10">gut</text>
+        <text x="226" y="48" fill="#e6ecff" font-size="10">normal</text>
+        <text x="226" y="118" fill="#ff4d6d" font-size="10">schlecht</text>
+      </svg>
+      <p class="vgl">5.000 mögliche Zukünfte durchgespielt – gute, normale, schlechte.</p>
+    </div>
+
+    <!-- Korrelation -->
+    <div class="panel tile" style="--c:var(--lime)">
+      <h3>🔗 Zusammenhang</h3>
+      <div class="fach mono">Fachwort: Korrelation</div>
+      <svg viewBox="0 0 300 120" role="img" aria-label="Links zwei Linien laufen gleich, rechts laufen sie entgegengesetzt">
+        <rect x="4" y="4" width="142" height="112" fill="none" stroke="#1e2a4d"/>
+        <rect x="154" y="4" width="142" height="112" fill="none" stroke="#1e2a4d"/>
+        <polyline points="12,70 34,50 56,62 78,34 100,52 122,28 140,40" fill="none" stroke="#22e6ff" stroke-width="3"/>
+        <polyline points="12,84 34,64 56,76 78,48 100,66 122,42 140,54" fill="none" stroke="#ff2bd6" stroke-width="3"/>
+        <text x="12" y="106" fill="#ff4d6d" font-size="11">✕ fallen zusammen</text>
+        <polyline points="162,70 184,48 206,62 228,34 250,56 272,30 290,44" fill="none" stroke="#22e6ff" stroke-width="3"/>
+        <polyline points="162,40 184,62 206,48 228,76 250,54 272,80 290,66" fill="none" stroke="#ff2bd6" stroke-width="3"/>
+        <text x="162" y="106" fill="#9dff3a" font-size="11">✓ fangen sich auf</text>
+        <text x="12" y="20" font-size="14">🥚🥚🧺</text>
+        <text x="162" y="20" font-size="14">🥚🧺 🥚🧺</text>
+      </svg>
+      <p class="vgl">Nicht alle Eier in einen Korb. Wenn eins fällt, hält das andere.</p>
+    </div>
+
+    <!-- Stimmung -->
+    <div class="panel tile" style="--c:var(--amber)">
+      <h3>📰 Stimmung aus Nachrichten</h3>
+      <div class="fach mono">Skala −2 bis +2</div>
+      <svg viewBox="0 0 300 120" role="img" aria-label="Thermometer von minus 2 schlecht bis plus 2 gut, Zeiger bei plus 1">
+        <defs>
+          <linearGradient id="therm" x1="0" x2="1">
+            <stop offset="0" stop-color="#ff4d6d"/><stop offset=".5" stop-color="#ffb02e"/><stop offset="1" stop-color="#9dff3a"/>
+          </linearGradient>
+        </defs>
+        <circle cx="30" cy="62" r="18" fill="#ff4d6d" filter="url(#glowR)"/>
+        <rect x="40" y="52" width="248" height="20" rx="10" fill="#1a2340" stroke="#34437a"/>
+        <rect x="40" y="56" width="198" height="12" rx="6" fill="url(#therm)"/>
+        <g fill="#8a96bd" font-size="12" text-anchor="middle">
+          <line x1="60" y1="76" x2="60" y2="84" stroke="#8a96bd"/><text x="60" y="98">−2</text>
+          <line x1="115" y1="76" x2="115" y2="84" stroke="#8a96bd"/><text x="115" y="98">−1</text>
+          <line x1="170" y1="76" x2="170" y2="84" stroke="#8a96bd"/><text x="170" y="98">0</text>
+          <line x1="225" y1="76" x2="225" y2="84" stroke="#8a96bd"/><text x="225" y="98">+1</text>
+          <line x1="280" y1="76" x2="280" y2="84" stroke="#8a96bd"/><text x="280" y="98">+2</text>
+        </g>
+        <text x="60" y="114" fill="#ff4d6d" font-size="11" text-anchor="middle">schlecht</text>
+        <text x="170" y="114" fill="#ffb02e" font-size="11" text-anchor="middle">unklar = 0</text>
+        <text x="270" y="114" fill="#9dff3a" font-size="11" text-anchor="middle">gut</text>
+        <path d="M238 46 L230 32 L246 32 Z" fill="#e6ecff"/>
+        <text x="238" y="24" fill="#e6ecff" font-size="12" text-anchor="middle">heute</text>
+      </svg>
+      <p class="vgl">Wie ein Wetterbericht für die Börse. Zählt nur wenig (10&nbsp;%).</p>
+    </div>
+  </div>
+
+  <!-- gemeinsame Glow-Filter -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="glowC" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#22e6ff"/></filter>
+      <filter id="glowL" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#9dff3a"/></filter>
+      <filter id="glowR" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#ff4d6d"/></filter>
+      <filter id="glowA" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#ffb02e"/></filter>
+      <filter id="glowM" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#ff2bd6"/></filter>
+    </defs>
+  </svg>
+</section>
+
+<!-- ============ 3. DIE 4 MÄRKTE ============ -->
+<section aria-labelledby="s3">
+  <h2 id="s3"><span class="nr">3</span>Die 4 Märkte</h2>
+  <p class="lead">Vier Kisten mit Anlagen. Der Balken zeigt: wie wild schwankt es?</p>
+
+  <div class="maerkte">
+    <div class="panel markt" style="--c:var(--cyan)">
+      <div class="kopf"><div class="ico" aria-hidden="true">📈</div><h3>Aktien &amp; ETFs</h3></div>
+      <div class="meter" style="--m:var(--amber)">
+        <div class="lbl"><span>Risiko</span><b>mittel</b></div>
+        <div class="seg" role="img" aria-label="Risiko 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <p>Ein Stück von vielen Firmen. Wächst auf lange Sicht – schwankt unterwegs.</p>
+      <div class="bsp mono">z. B. MSCI World · S&amp;P 500 · DAX</div>
+    </div>
+
+    <div class="panel markt" style="--c:var(--mag)">
+      <div class="kopf"><div class="ico" aria-hidden="true">🪙</div><h3>Krypto</h3></div>
+      <div class="meter" style="--m:var(--red)">
+        <div class="lbl"><span>Risiko</span><b>sehr wild</b></div>
+        <div class="seg" role="img" aria-label="Risiko 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <p>Digitales Geld. Kann sich verdoppeln – oder halbieren. Darum höchstens 10 %.</p>
+      <div class="bsp mono">z. B. Bitcoin · Ethereum · Solana</div>
+    </div>
+
+    <div class="panel markt" style="--c:var(--amber)">
+      <div class="kopf"><div class="ico" aria-hidden="true">🏠</div><h3>Immobilien</h3></div>
+      <div class="meter" style="--m:var(--amber)">
+        <div class="lbl"><span>Risiko</span><b>mittel</b></div>
+        <div class="seg" role="img" aria-label="Risiko 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <p>Häuser und Wohnungen – über die Börse gekauft. Bringt Miete, mag keine hohen Zinsen.</p>
+      <div class="bsp mono">z. B. Vonovia · US-REITs · Welt-REITs</div>
+    </div>
+
+    <div class="panel markt" style="--c:var(--lime)">
+      <div class="kopf"><div class="ico" aria-hidden="true">🛡️</div><h3>Anleihen &amp; Gold</h3></div>
+      <div class="meter" style="--m:var(--lime)">
+        <div class="lbl"><span>Risiko</span><b>ruhig</b></div>
+        <div class="seg" role="img" aria-label="Risiko 2 von 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+      <p>Der Sicherheitsgurt. Ruhiger – und hält oft, wenn Aktien fallen.</p>
+      <div class="bsp mono">z. B. Bundesanleihen · US-Staatsanleihen · Gold</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. TRICHTER ============ -->
+<section aria-labelledby="s4">
+  <h2 id="s4"><span class="nr">4</span>Wie entstehen die 3 Empfehlungen?</h2>
+  <p class="lead">Ein Sieb: oben kommen 24 Anlagen rein, unten bleiben 3 übrig.</p>
+
+  <div class="trichter">
+    <div class="stufen">
+      <div class="stufe" style="--w:100%;--c:var(--cyan)">
+        <div class="t"><span class="mono">24</span>Anlagen rein</div>
+        <div class="punkte" aria-hidden="true">
+          <i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i>
+          <i style="--k:var(--mag)"></i><i style="--k:var(--mag)"></i><i style="--k:var(--mag)"></i><i style="--k:var(--mag)"></i><i style="--k:var(--mag)"></i>
+          <i style="--k:var(--amber)"></i><i style="--k:var(--amber)"></i><i style="--k:var(--amber)"></i><i style="--k:var(--amber)"></i>
+          <i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i>
+        </div>
+        <div class="legende"><span style="--k:var(--cyan)">Aktien</span><span style="--k:var(--mag)">Krypto</span><span style="--k:var(--amber)">Immobilien</span><span style="--k:var(--lime)">Anleihen &amp; Gold</span></div>
+      </div>
+
+      <div class="stufe" style="--w:88%;--c:var(--red)">
+        <div class="t"><span class="mono">🚫</span>Filter</div>
+        <small>Zu wenig Daten (unter 3 Jahre) → raus. &nbsp;Zu riskant → höchstens 10 %.</small>
+        <div class="punkte" aria-hidden="true">
+          <i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i><i style="--k:var(--cyan)"></i>
+          <i class="x"></i><i style="--k:var(--mag)"></i><i class="x"></i><i class="x"></i>
+          <i style="--k:var(--amber)"></i><i style="--k:var(--amber)"></i><i style="--k:var(--amber)"></i>
+          <i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i style="--k:var(--lime)"></i><i class="x"></i>
+        </div>
+      </div>
+
+      <div class="stufe" style="--w:76%;--c:var(--amber)">
+        <div class="t"><span class="mono">0–100</span>Punkte vergeben</div>
+        <div class="mix" aria-hidden="true">
+          <div style="flex:40;--k:var(--cyan)">40 %</div><div style="flex:25;--k:var(--red)">25 %</div>
+          <div style="flex:15;--k:var(--lime)">15</div><div style="flex:10;--k:var(--amber)">10</div><div style="flex:10;--k:var(--mag)">10</div>
+        </div>
+        <div class="mixlbl">
+          <div style="flex:40">Gewinn pro Risiko</div><div style="flex:25">Sturz-Schutz</div>
+          <div style="flex:15">Streuung</div><div style="flex:10">Trend</div><div style="flex:10">News</div>
+        </div>
+      </div>
+
+      <div class="stufe" style="--w:64%;--c:var(--lime)">
+        <div class="t"><span class="mono">3</span>Beste aus verschiedenen Kisten</div>
+        <div class="chips">
+          <span class="chip" style="--k:var(--cyan)">📈 Aktie</span>
+          <span class="chip" style="--k:var(--lime)">🛡️ Gold</span>
+          <span class="chip" style="--k:var(--amber)">🏠 Immo</span>
+          <span class="chip no">📈 2. Aktie</span>
+        </div>
+        <small>Keine Doppelten – sonst wieder alle Eier in einem Korb.</small>
+      </div>
+    </div>
+
+    <div class="panel donutbox" style="--c:var(--lime)">
+      <h3>Zusammen = 100 %</h3>
+      <svg viewBox="0 0 200 200" role="img" aria-label="Kreis-Diagramm: Beispiel 45 Prozent, 35 Prozent, 20 Prozent">
+        <g transform="rotate(-90 100 100)" fill="none" stroke-width="26">
+          <circle cx="100" cy="100" r="70" stroke="#1a2340"/>
+          <!-- Umfang 2*pi*70 = 439.8 -->
+          <circle cx="100" cy="100" r="70" stroke="#22e6ff" stroke-dasharray="195.9 439.8" filter="url(#glowC)"/>
+          <circle cx="100" cy="100" r="70" stroke="#9dff3a" stroke-dasharray="151.9 439.8" stroke-dashoffset="-197.9" filter="url(#glowL)"/>
+          <circle cx="100" cy="100" r="70" stroke="#ffb02e" stroke-dasharray="84 439.8" stroke-dashoffset="-351.8" filter="url(#glowA)"/>
+        </g>
+        <text x="100" y="98" text-anchor="middle" fill="#e6ecff" font-size="34" font-weight="bold">100%</text>
+        <text x="100" y="122" text-anchor="middle" fill="#8a96bd" font-size="12">dein Geld</text>
+      </svg>
+      <div class="donutleg">
+        <div style="--k:var(--cyan)"><i></i>📈 Aktien-ETF<b>45 %</b></div>
+        <div style="--k:var(--lime)"><i></i>🛡️ Gold / Anleihe<b>35 %</b></div>
+        <div style="--k:var(--amber)"><i></i>🏠 Immobilien<b>20 %</b></div>
+      </div>
+      <div class="hinweis">Nur ein Beispiel. Die echten Zahlen stehen im Dashboard.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. STARTEN ============ -->
+<section aria-labelledby="s5">
+  <h2 id="s5"><span class="nr">5</span>Wie starte ich es?</h2>
+  <p class="lead">Drei Schritte. Kein Programmieren nötig.</p>
+
+  <div class="start">
+    <div class="panel schritt" style="--c:var(--cyan)">
+      <div class="big">1</div>
+      <h3>📁 Ordner öffnen</h3>
+      <p class="kurz">Im Explorer oben in die Adresszeile klicken, <b>cmd</b> tippen, Enter.</p>
+      <div class="term">
+        <div class="bar"><i></i><i></i><i></i><span>Explorer</span></div>
+        <pre><span class="c">📁 Dokumente › risikowerk</span>
+<span class="p">Adresszeile:</span> <span class="cmd">cmd</span><span class="cursor"></span></pre>
+      </div>
+      <div class="tasten"><kbd>c</kbd><kbd>m</kbd><kbd>d</kbd> dann <kbd>Enter ⏎</kbd></div>
+    </div>
+
+    <div class="panel schritt" style="--c:var(--lime)">
+      <div class="big">2</div>
+      <h3>▶️ Analyse starten</h3>
+      <p class="kurz">Eintippen, Enter – und ein paar Minuten warten.</p>
+      <div class="term">
+        <div class="bar"><i></i><i></i><i></i><span>Eingabeaufforderung</span></div>
+        <pre><span class="p">risikowerk&gt;</span> <span class="cmd">python start.py</span>
+<span class="ok">✓</span> Kurse laden
+<span class="ok">✓</span> Kennzahlen  <span class="ok">✓</span> Szenarien
+<span class="ok">✓</span> Bewertung   <span class="ok">✓</span> Bericht fertig
+<span class="c">FERTIG ✓</span></pre>
+      </div>
+      <div class="tasten">Danach Doppelklick auf <b class="mono" style="color:var(--lime)">ausgabe\bericht.html</b> = Dashboard 🃏</div>
+    </div>
+
+    <div class="panel schritt" style="--c:var(--mag)">
+      <div class="big">3</div>
+      <h3>👀 Agenten live zuschauen</h3>
+      <p class="kurz">Zeigt im Browser, was jeder Agent gerade macht.</p>
+      <div class="term">
+        <div class="bar"><i></i><i></i><i></i><span>Eingabeaufforderung</span></div>
+        <pre><span class="p">risikowerk&gt;</span> <span class="cmd">python live.py</span>
+<span class="c">🌐 Browser öffnet die Agenten-Zentrale</span>
+<span class="p">Beenden mit</span> Strg + C<span class="cursor"></span></pre>
+      </div>
+      <div class="tasten">Stoppen: <kbd>Strg</kbd> + <kbd>C</kbd></div>
+    </div>
+  </div>
+</section>
+
+<div class="notice" role="note"><b>⚠</b> <span><strong>Analyse, keine Anlageberatung.</strong> Niemand kennt die Zukunft sicher – auch BlackRock nicht.</span></div>
+<footer class="mono">RISIKOWERK · LÄUFT LOKAL · KEIN SERVER · KEIN API-KEY</footer>
+</main>
+
+<script>
+  // Fächer der Zukunfts-Simulation: viele zufällige Wege (fester Startwert = immer gleiches Bild)
+  (function () {
+    var g = document.getElementById("faecher");
+    if (!g) return;
+    var s = 7;
+    function zufall() { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }
+    var farben = ["#ff2bd6", "#22e6ff", "#b46bff"];
+    var html = "";
+    for (var k = 0; k < 34; k++) {
+      var y = 64, d = "M14 64";
+      var drift = (zufall() - 0.5) * 2.2;
+      for (var x = 14; x <= 290; x += 12) {
+        y += drift + (zufall() - 0.5) * 9;
+        y = Math.max(6, Math.min(114, y));
+        d += " L" + x + " " + y.toFixed(1);
+      }
+      html += '<path d="' + d + '" stroke="' + farben[k % 3] + '" stroke-opacity=".35"/>';
+    }
+    g.innerHTML = html;
+  })();
+</script>
+</body>
+</html>
