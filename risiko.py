@@ -88,11 +88,15 @@ def var_cvar(renditen, niveau=0.95):
     return float(-q), float(-schlecht.mean())
 
 
+MIN_VOLA = 1e-9      # darunter gilt eine Anlage als "schwankt nicht" (Rundungsrauschen)
+MIN_VARIANZ = 1e-14  # Tagesrenditen-Varianz darunter = keine echte Schwankung
+
+
 def beta(r_anlage, r_markt):
     if len(r_anlage) < 20:
         return None
     v = np.var(r_markt, ddof=1)
-    if v <= 0:
+    if v <= MIN_VARIANZ:  # Markt ohne echte Schwankung (nur Rundungsrauschen)
         return None
     return float(np.cov(r_anlage, r_markt, ddof=1)[0, 1] / v)
 
@@ -139,7 +143,7 @@ def kennzahlen_zeitraum(tage, preise, jahre_zurueck):
     rf, _ = risikofreier_zins(t[0], t[-1])
     abw_unten = float(np.sqrt(np.mean(np.minimum(r, 0.0) ** 2)) * np.sqrt(ppy))
     return {f"rendite{s}": float(cagr), f"vola{s}": vola,
-            f"sharpe{s}": float((cagr - rf) / vola) if vola > 0 else 0.0,
+            f"sharpe{s}": float((cagr - rf) / vola) if vola > MIN_VOLA else 0.0,
             f"sortino{s}": float((cagr - rf) / abw_unten) if abw_unten > 0 else 0.0,
             f"max_drawdown{s}": max_drawdown(t, p)[0], f"risikofrei{s}": rf}
 
@@ -153,7 +157,7 @@ def kennzahlen(tage, preise, markt=None):
     rf, rf_info = risikofreier_zins(tage[0], tage[-1])
     unten = np.minimum(r, 0.0)
     abw_unten = float(np.sqrt(np.mean(unten ** 2)) * np.sqrt(ppy))
-    sharpe = (cagr - rf) / vola if vola > 0 else 0.0
+    sharpe = (cagr - rf) / vola if vola > MIN_VOLA else 0.0
     sortino = (cagr - rf) / abw_unten if abw_unten > 0 else 0.0
     mdd, dd_hoch, dd_tief, dd_jetzt = max_drawdown(tage, preise)
     var1, cvar1 = var_cvar(r)

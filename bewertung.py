@@ -57,6 +57,17 @@ def _ganzzahl(x, lo, hi):
     return int(max(lo, min(hi, round(v))))
 
 
+def _liste(roh, feld, r):
+    """Feld muss eine Liste sein – sonst ignorieren und warnen (nie abstürzen)."""
+    wert = roh.get(feld)
+    if wert is None:
+        return []
+    if not isinstance(wert, list):
+        r["warnungen"].append(f"Feld '{feld}' ist keine Liste – ignoriert")
+        return []
+    return wert
+
+
 def lade_recherche(klasse):
     """Liest recherche/{klasse}.json und prüft jedes Feld. Kaputtes wird
     weggelassen und als Warnung vermerkt – das Programm bricht nie ab."""
@@ -81,13 +92,13 @@ def lade_recherche(klasse):
             r["warnungen"].append(f"Recherche ist {alter} Tage alt")
     r["zusammenfassung"] = _text(roh.get("zusammenfassung"), 1200)
 
-    for m in roh.get("makro") or []:
+    for m in _liste(roh, "makro", r):
         if isinstance(m, dict) and _text(m.get("thema")):
             r["makro"].append({"thema": _text(m.get("thema"), 120),
                                "einschaetzung": _text(m.get("einschaetzung"), 500),
                                "wirkung": _ganzzahl(m.get("wirkung"), -1, 1) or 0})
 
-    for q in roh.get("quellen") or []:
+    for q in _liste(roh, "quellen", r):
         if not isinstance(q, dict):
             continue
         url = q.get("url") if isinstance(q.get("url"), str) else ""
@@ -107,7 +118,7 @@ def lade_recherche(klasse):
     ohne_quelle = not r["quellen"]
     if ohne_quelle:
         r["warnungen"].append("keine Quellen – Stimmung wird nicht gezählt")
-    for a in roh.get("anlagen") or []:
+    for a in _liste(roh, "anlagen", r):
         if not isinstance(a, dict) or not isinstance(a.get("ticker"), str):
             continue
         s = _ganzzahl(a.get("stimmung"), -2, 2)

@@ -139,7 +139,8 @@ def main():
                        "schlimmstes": schlimmstes(hist, hypo), "monte_carlo": m}
         s = ergebnis[t]["schlimmstes"]
         print(f"   {t:<9} schlimmstes: {s['name'] if s else '-':<22} {s['wert']*100 if s else 0:7.1f} %   "
-              f"MC 5 J.: {m['p5']:.2f} / {m['p50']:.2f} / {m['p95']:.2f}  Verlust-Chance {m['verlust_wahrscheinlichkeit']*100:.0f} %")
+              + (f"MC 5 J.: {m['p5']:.2f} / {m['p50']:.2f} / {m['p95']:.2f}  Verlust-Chance {m['verlust_wahrscheinlichkeit']*100:.0f} %"
+                 if m else "MC 5 J.: zu wenig Daten"))
     out = {"stand": daten.heute(), "definition": sz, "monte_carlo_einstellungen": mc, "anlagen": ergebnis}
     daten.schreib_json(os.path.join(daten.AUSGABE, "szenarien.json"), out)
     print("   -> ausgabe/szenarien.json")
