@@ -26,13 +26,14 @@ Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 | 2 | `risiko.py` | Rechnet alle Kurse in Euro um und berechnet je Anlage: Rendite, Schwankung, Sharpe, Sortino, größter Verlust, VaR/CVaR, Beta, Trend, 12-Monats-Entwicklung und die Korrelationen. |
 | 3 | `szenarien.py` | Stresstests (Corona-Crash, Zinsschock 2022, Krypto-Winter, gedachte Crashs) und eine Monte-Carlo-Simulation mit 5 000 möglichen Verläufen über 5 Jahre. |
 | 4 | `recherche/` | Recherche-Agenten legen hier ihre Markteinschätzung mit Quellen ab (eine Datei je Klasse). Fehlt eine Datei, zählt die Stimmung als neutral. |
-| 5 | `bewertung.py` | Score 0–100 je Anlage: Rendite pro Risiko 40 %, Absicherung 25 %, Diversifikation 15 %, Trend 10 %, Recherche 10 %. Filter: weniger als 3 Jahre Daten = raus; früher mehr als 60 % Verlust = höchstens 10 % Anteil. |
-| 6 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen), verteilt 100 % und baut den Bericht. Alte Berichte landen in `ausgabe/archiv/`. |
+| 5 | `bewertung.py` | Score 0–100 je Anlage: Rendite pro Risiko 40 %, Absicherung 25 %, Diversifikation 15 %, Trend 10 % (gedeckelt), Recherche 10 %. Rendite/Risiko und Absicherung mischen 10 Jahre und die letzten 5 Jahre. Abzüge: Anleihen in fremder Währung (Wechselkurs-Risiko für Euro-Anleger), eng gestreute Anlagen (`"breite": "eng"`, z. B. Nasdaq-100). Filter: weniger als 3 Jahre Daten = raus; früher mehr als 60 % Verlust = höchstens 10 % Anteil. |
+| 6 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen, nichts unter dem sicheren Zins, wenn die Klasse Besseres hat), verteilt 100 % und baut den Bericht: oben „Einfach erklärt“ mit Bildern, darunter „Profi-Details“. Alte Berichte landen in `ausgabe/archiv/`. |
 
 ## Anpassen
 
 - `universum.json` – welche Anlagen geprüft werden (Ticker wie bei Yahoo Finance).
-- `profil.json` – Gewichte des Scores, Höchstanteile je Klasse (Krypto höchstens 10 %), Szenarien, Monte-Carlo.
+- `profil.json` – Gewichte des Scores, Höchstanteile je Klasse (Aktien 60 %, Anleihen 40 %, Immobilien 25 %, Gold 20 %, Krypto 10 %),
+  Währungsregel, Konzentrations-Abzug, Rückblick-Mischung (10/5 Jahre), Szenarien, Monte-Carlo.
 
 ## Gut zu wissen
 

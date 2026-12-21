@@ -4,7 +4,6 @@
   "horizont_jahre": 5,
   "risiko": "mittel",
   "beschreibung": "Anlage für 5 Jahre oder länger. Schwankungen sind in Ordnung, ein Totalverlust soll aber praktisch ausgeschlossen sein.",
-
   "score_gewichte": {
     "rendite_pro_risiko": 40,
     "absicherung": 25,
@@ -12,32 +11,53 @@
     "trend": 10,
     "recherche": 10
   },
-
+  "rueckblick": {
+    "hinweis": "Gegen 'Das lief zuletzt gut, also kaufen': Ertrag pro Risiko und Absicherung werden aus 10 Jahren UND den letzten 5 Jahren gemischt. Der Trend-Teil (letzte 12 Monate, 200-Tage-Linie) zählt höchstens bis zum Deckel (0..1).",
+    "anteil_letzte_5_jahre": 0.5,
+    "trend_deckel": 0.7
+  },
   "filter": {
     "min_datenjahre": 3,
-    "drawdown_grenze": -0.60,
-    "max_anteil_bei_drawdown": 10
+    "drawdown_grenze": -0.6,
+    "max_anteil_bei_drawdown": 10,
+    "unter_sicherem_zins_nur_wenn_keine_alternative": true
   },
-
+  "waehrungsregel": {
+    "hinweis": "Anleger rechnet in Euro. Anleihen sollen das Paket beruhigen – in US-Dollar schwankt aber der Wechselkurs mit (oft stärker als die Anleihe selbst). Darum Abzug vom Score für Anleihen in fremder Währung.",
+    "anlegerwaehrung": "EUR",
+    "klassen": [
+      "anleihen"
+    ],
+    "abzug_punkte": 10
+  },
+  "konzentration": {
+    "hinweis": "Eng = nur eine Branche, ein Land oder eine einzelne Firma (Feld 'breite' in universum.json). Gute Vergangenheit allein soll so etwas nicht vor einen breiten Welt-Index bringen.",
+    "abzug_punkte_eng": 8
+  },
   "max_anteil_klasse": {
     "aktien": 60,
     "krypto": 10,
-    "immobilien": 40,
-    "anleihen": 60,
-    "gold": 40
+    "immobilien": 25,
+    "anleihen": 40,
+    "gold": 20
   },
   "min_anteil_empfehlung": 5,
   "risiko_ausgleich_staerke": 0.5,
   "risiko_ausgleich_hinweis": "0 = Anteil nur nach Score, 1 = ruhige Anlagen bekommen viel mehr Anteil (volle Risiko-Parität)",
-
   "paket_regeln": {
     "anzahl_empfehlungen": 3,
     "verschiedene_klassen": true,
     "max_korrelation_zwischen_empfehlungen": 0.9,
-    "mindestens_eine_aus_wachstum": ["aktien", "immobilien", "krypto"],
-    "mindestens_eine_aus_stabilitaet": ["anleihen", "gold"]
+    "mindestens_eine_aus_wachstum": [
+      "aktien",
+      "immobilien",
+      "krypto"
+    ],
+    "mindestens_eine_aus_stabilitaet": [
+      "anleihen",
+      "gold"
+    ]
   },
-
   "monte_carlo": {
     "jahre": 5,
     "pfade": 5000,
@@ -45,16 +65,27 @@
     "startbetrag_eur": 10000,
     "zufallszahl_start": 42
   },
-
   "szenarien": {
     "historisch": [
-      {"name": "Corona-Crash", "von": "2020-02-19", "bis": "2020-03-23"},
-      {"name": "Zinsschock 2022", "von": "2022-01-01", "bis": "2022-10-31"},
-      {"name": "Krypto-Winter", "von": "2021-11-10", "bis": "2022-11-21"}
+      {
+        "name": "Corona-Crash",
+        "von": "2020-02-19",
+        "bis": "2020-03-23"
+      },
+      {
+        "name": "Zinsschock 2022",
+        "von": "2022-01-01",
+        "bis": "2022-10-31"
+      },
+      {
+        "name": "Krypto-Winter",
+        "von": "2021-11-10",
+        "bis": "2022-11-21"
+      }
     ],
     "hypothetisch": {
       "aktien_crash": -0.35,
-      "krypto_crash": -0.70,
+      "krypto_crash": -0.7,
       "zins_anstieg_prozentpunkte": 2.0
     }
   }

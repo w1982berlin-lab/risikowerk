@@ -1,12 +1,12 @@
 {
-  "hinweis": "Liste aller Anlagen, die RisikoWerk prüfen soll. Neue Anlage einfach als weiteren Eintrag hinzufügen (Ticker wie bei Yahoo Finance).",
+  "hinweis": "Liste aller Anlagen, die RisikoWerk prüfen soll. Neue Anlage einfach als weiteren Eintrag hinzufügen (Ticker wie bei Yahoo Finance). Feld breite: breit (Standard) oder eng = nur eine Branche, ein Land oder eine Firma.",
   "benchmark": "URTH",
   "anlagen": [
     {"ticker": "URTH", "name": "iShares MSCI World (USD)", "klasse": "aktien", "region": "Welt", "beschreibung": "Rund 1.400 grosse Firmen aus Industrieländern in einem Fonds."},
     {"ticker": "IWDA.AS", "name": "iShares Core MSCI World (EUR-Handel)", "klasse": "aktien", "region": "Welt", "beschreibung": "Gleicher Index wie URTH, aber in Euro an der Börse Amsterdam gehandelt."},
     {"ticker": "SPY", "name": "SPDR S&P 500", "klasse": "aktien", "region": "USA", "beschreibung": "Die 500 größten Firmen der USA."},
-    {"ticker": "QQQ", "name": "Invesco Nasdaq-100", "klasse": "aktien", "region": "USA", "beschreibung": "100 grosse Technik-Firmen der US-Börse Nasdaq."},
-    {"ticker": "EXS1.DE", "name": "iShares Core DAX", "klasse": "aktien", "region": "Deutschland", "beschreibung": "Die 40 größten deutschen Firmen (DAX)."},
+    {"ticker": "QQQ", "breite": "eng", "name": "Invesco Nasdaq-100", "klasse": "aktien", "region": "USA", "beschreibung": "100 grosse Technik-Firmen der US-Börse Nasdaq."},
+    {"ticker": "EXS1.DE", "breite": "eng", "name": "iShares Core DAX", "klasse": "aktien", "region": "Deutschland", "beschreibung": "Die 40 größten deutschen Firmen (DAX)."},
     {"ticker": "VGK", "name": "Vanguard FTSE Europe", "klasse": "aktien", "region": "Europa", "beschreibung": "Große und mittlere Firmen aus ganz Europa."},
     {"ticker": "EEM", "name": "iShares MSCI Emerging Markets", "klasse": "aktien", "region": "Schwellenländer", "beschreibung": "Firmen aus Schwellenländern wie China, Indien, Taiwan, Brasilien."},
 
@@ -17,7 +17,7 @@
     {"ticker": "VNQ", "name": "Vanguard Real Estate (US-REITs)", "klasse": "immobilien", "region": "USA", "beschreibung": "Börsennotierte US-Immobilienfirmen (REITs)."},
     {"ticker": "REET", "name": "iShares Global REIT", "klasse": "immobilien", "region": "Welt", "beschreibung": "Immobilienfirmen (REITs) aus der ganzen Welt."},
     {"ticker": "IQQ6.DE", "name": "iShares Developed Markets Property Yield", "klasse": "immobilien", "region": "Welt", "beschreibung": "Immobilienaktien aus Industrieländern, in Euro gehandelt."},
-    {"ticker": "VNA.DE", "name": "Vonovia", "klasse": "immobilien", "region": "Deutschland", "beschreibung": "Größter deutscher Wohnungskonzern (Einzelaktie, daher höheres Risiko)."},
+    {"ticker": "VNA.DE", "breite": "eng", "name": "Vonovia", "klasse": "immobilien", "region": "Deutschland", "beschreibung": "Größter deutscher Wohnungskonzern (Einzelaktie, daher höheres Risiko)."},
 
     {"ticker": "TLT", "name": "iShares 20+ Jahre US-Staatsanleihen", "klasse": "anleihen", "region": "USA", "beschreibung": "Sehr lange US-Staatsanleihen. Reagiert stark auf Zinsänderungen."},
     {"ticker": "IEF", "name": "iShares 7-10 Jahre US-Staatsanleihen", "klasse": "anleihen", "region": "USA", "beschreibung": "Mittellange US-Staatsanleihen."},

@@ -1,6 +1,9 @@
 """Schritt 5: Bewertung (Score 0–100) und Profil-Filter.
 
-Score = Rendite pro Risiko + Absicherung + Diversifikation + Trend + Recherche.
+Score = Rendite pro Risiko + Absicherung + Diversifikation + Trend + Recherche,
+minus feste Abzüge (Anleihen in fremder Währung, eng gestreute Anlagen).
+Rendite/Risiko und Absicherung mischen 10 Jahre und die letzten 5 Jahre,
+der Trend-Teil hat einen Deckel – so gewinnt nicht einfach, was zuletzt lief.
 Die Anteile stehen in profil.json und können dort geändert werden.
 Die Recherche-Dateien (recherche/*.json) werden von Recherche-Agenten
 geschrieben. Fehlt eine Datei, zählt die Stimmung als neutral (0).
@@ -153,9 +156,28 @@ def diversifikation(kz, ticker, andere):
     return (1 - m) / 2, m
 
 
-def gesamt_score(teile, gewichte):
+def gesamt_score(teile, gewichte, abzuege=None):
+    """Score 0..100 aus den Teil-Noten, minus feste Abzüge (Währung, Konzentration)."""
     summe = sum(gewichte.values())
-    return 100 * sum(gewichte[k] * teile[k] for k in gewichte) / summe
+    s = 100 * sum(gewichte[k] * teile[k] for k in gewichte) / summe
+    return max(0.0, s - sum(a["punkte"] for a in (abzuege or [])))
+
+
+def abzuege_fuer(z, profil):
+    """Transparente Abzüge vom Score, Regeln in profil.json."""
+    out = []
+    wr = profil.get("waehrungsregel") or {}
+    w_anleger = wr.get("anlegerwaehrung", "EUR")
+    if (wr.get("abzug_punkte") and z["klasse"] in wr.get("klassen", [])
+            and z.get("waehrung_original", w_anleger) != w_anleger):
+        out.append({"art": "waehrung", "punkte": float(wr["abzug_punkte"]),
+                    "grund": f"Wechselkurs-Risiko: wird in {z['waehrung_original']} gehandelt, "
+                             f"Anleger rechnet in {w_anleger}"})
+    ko = profil.get("konzentration") or {}
+    if ko.get("abzug_punkte_eng") and z.get("breite") == "eng":
+        out.append({"art": "konzentration", "punkte": float(ko["abzug_punkte_eng"]),
+                    "grund": "Wenig gestreut: nur eine Branche, ein Land oder eine Firma"})
+    return out
 
 
 def main():
@@ -200,6 +222,7 @@ def main():
             e["stimmung"] = 0
             e["recherche_notiz"] = "keine Recherche" if not r["vorhanden"] else "keine Einschätzung zu dieser Anlage"
             e["chancen"], e["risiken"] = [], []
+        e["unter_sicherem_zins"] = bool(z["rendite_pa"] < z.get("risikofrei", 0))
         ergebnis[t] = e
         if not e["ausgeschlossen"]:
             geeignet.append(t)
@@ -208,8 +231,38 @@ def main():
     def feld(name, vorzeichen=1):
         return [None if anlagen[t].get(name) is None else vorzeichen * anlagen[t][name] for t in geeignet]
 
-    r_sharpe, r_sortino = rang(feld("sharpe")), rang(feld("sortino"))
-    r_dd, r_cvar = rang(feld("max_drawdown")), rang(feld("cvar95_1m", -1))
+    # Gegen Zufallstreffer: 10 Jahre und letzte 5 Jahre gemischt (Anteil in profil.json)
+    rb = profil.get("rueckblick") or {}
+    k5 = float(rb.get("anteil_letzte_5_jahre", 0))
+    deckel = float(rb.get("trend_deckel", 1))
+
+    def ertrag_pro_risiko(t, endung=""):
+        """Sharpe für die Rangliste. Ist der Ertrag UNTER dem sicheren Zins, wird
+        (Ertrag − Zins) × Schwankung genommen (Israelsen): sonst sähe eine ruhige
+        Anlage mit kleinem Minus schlechter aus als eine wilde mit gleichem Minus."""
+        z = anlagen[t]
+        r, v = z.get("rendite_pa" if not endung else "rendite" + endung), z.get("vola_pa" if not endung else "vola" + endung)
+        rf = z.get("risikofrei" + endung)
+        if r is None or v is None or rf is None:
+            return None
+        ueber = r - rf
+        return ueber / v if ueber >= 0 else ueber * v
+
+    def gemischt(name):
+        if name == "ertrag_pro_risiko":
+            lang = rang([ertrag_pro_risiko(t) for t in geeignet])
+            kurz_werte = [ertrag_pro_risiko(t, "_5j") for t in geeignet]
+        else:
+            lang = rang(feld(name))
+            kurz_werte = feld(name + "_5j")
+        if k5 <= 0 or all(v is None for v in kurz_werte):
+            return lang
+        kurz = rang(kurz_werte)
+        kurz = np.where([v is None for v in kurz_werte], lang, kurz)
+        return (1 - k5) * lang + k5 * kurz
+
+    r_sharpe, r_sortino = gemischt("ertrag_pro_risiko"), gemischt("sortino")
+    r_dd, r_cvar = gemischt("max_drawdown"), rang(feld("cvar95_1m", -1))
     r_trend, r_mom = rang(feld("trend_200")), rang(feld("momentum_12m"))
     for i, t in enumerate(geeignet):
         andere = [o for o in geeignet if anlagen[o]["klasse"] != anlagen[t]["klasse"]]
@@ -218,18 +271,21 @@ def main():
             "rendite_pro_risiko": float((r_sharpe[i] + r_sortino[i]) / 2),
             "absicherung": float((r_dd[i] + r_cvar[i]) / 2),
             "diversifikation": float(div),
-            "trend": float((r_trend[i] + r_mom[i]) / 2),
+            "trend": float(min(deckel, (r_trend[i] + r_mom[i]) / 2)),
             "recherche": (ergebnis[t]["stimmung"] + 2) / 4,
         }
         ergebnis[t]["teile"] = teile
         ergebnis[t]["mittlere_korrelation_andere_klassen"] = mittel_korr
-        ergebnis[t]["score"] = round(gesamt_score(teile, g), 1)
+        ergebnis[t]["abzuege"] = abzuege_fuer(anlagen[t], profil)
+        ergebnis[t]["score_ohne_abzug"] = round(gesamt_score(teile, g), 1)
+        ergebnis[t]["score"] = round(gesamt_score(teile, g, ergebnis[t]["abzuege"]), 1)
         sch = sz["anlagen"].get(t, {}).get("schlimmstes")
         ergebnis[t]["schlimmstes"] = sch
     for t, e in ergebnis.items():
         if e["ausgeschlossen"]:
             e["score"] = None
             e["teile"] = None
+            e["abzuege"] = []
 
     rangliste = sorted(geeignet, key=lambda t: -ergebnis[t]["score"])
     for platz, t in enumerate(rangliste, 1):
@@ -237,12 +293,16 @@ def main():
     print("   Rangliste (Top 8):")
     for t in rangliste[:8]:
         e = ergebnis[t]
-        print(f"   {e['platz']:>2}. {t:<9} {e['klasse']:<10} Score {e['score']:5.1f}   max. Anteil {e['max_anteil']} %")
+        abz = ", ".join(f"-{a['punkte']:.0f} {a['art']}" for a in e["abzuege"])
+        print(f"   {e['platz']:>2}. {t:<9} {e['klasse']:<10} Score {e['score']:5.1f}   max. Anteil {e['max_anteil']} %"
+              + (f"   ({abz})" if abz else ""))
     for t, e in ergebnis.items():
         if e["ausgeschlossen"]:
             print(f"   –  {t:<9} ausgeschlossen: {e['grund']}")
 
     out = {"stand": daten.heute(), "profil": profil["name"], "gewichte": g, "filter": f,
+           "rueckblick": rb, "waehrungsregel": profil.get("waehrungsregel"),
+           "konzentration": profil.get("konzentration"),
            "anlagen": ergebnis, "rangliste": rangliste, "recherche": recherche}
     daten.schreib_json(os.path.join(daten.AUSGABE, "bewertung.json"), out)
     print("   -> ausgabe/bewertung.json")

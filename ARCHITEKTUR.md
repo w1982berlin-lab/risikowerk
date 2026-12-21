@@ -67,11 +67,18 @@ Harte Filter (Ausschluss oder max. Gewicht):
 Score (0–100) aus: Sharpe/Sortino (40 %), Drawdown & CVaR (25 %), Diversifikation = niedrige Korrelation
 zu den anderen gewählten (15 %), Trend/Momentum (10 %), Recherche-Stimmung (10 %).
 Gewichtung transparent in `profil.json`, damit sie änderbar ist.
+Zusätzlich (alles in `profil.json`):
+- `rueckblick`: Rendite/Risiko und Absicherung = Mischung aus 10 Jahren und letzten 5 Jahren; Trend-Teil gedeckelt.
+  Bei Ertrag unter dem sicheren Zins zählt (Ertrag − Zins) × Schwankung (Israelsen), damit ruhige Anlagen nicht bestraft werden.
+- `waehrungsregel`: Anleihen in fremder Währung −10 Punkte (Euro-Anleger trägt sonst Wechselkurs-Risiko).
+- `konzentration`: Anlagen mit `"breite": "eng"` in `universum.json` (z. B. QQQ, DAX, Vonovia) −8 Punkte.
+- `filter.unter_sicherem_zins_nur_wenn_keine_alternative`: Ertrag unter sicherem Zins nur, wenn die Klasse nichts Besseres hat (wird im Bericht genannt).
+- Höchstanteile „lang, mittel“: Aktien 60, Anleihen 40, Immobilien 25, Gold 20, Krypto 10 %. Die Auswahl nimmt nur Kombinationen, deren Höchstanteile zusammen 100 % erreichen können.
 
 ## Empfehlungen (empfehlung.py)
 Genau 3 Empfehlungen, aus **unterschiedlichen Klassen**, die zusammen ein ausgewogenes Paket bilden.
 Jede: Anlage, vorgeschlagener Anteil (%), Score, 3 Gründe dafür, 2 Gegenargumente, Kennzahlen,
 schlimmstes Szenario, Monte-Carlo-Spanne. Dazu: Risiko des Gesamtpakets (Vol, Drawdown, VaR).
-HTML-Dashboard (`ausgabe/bericht.html`): eine Datei, kein Internet nötig, inline SVG-Charts
+HTML-Dashboard (`ausgabe/bericht.html`): oben „Einfach erklärt“ (Torte, Tacho, Münzstapel, 3 Zukunfts-Balken, Spielregeln, „?“-Erklärungen), darunter „Profi-Details“; eine Datei, kein Internet nötig, inline SVG-Charts
 (Kursverlauf, Risiko-Rendite-Karte, Korrelations-Heatmap, Monte-Carlo-Fächer), Hinweis
 "Analyse, keine Anlageberatung, keine Garantie". Ältere Berichte in `ausgabe/archiv/` mit Datum.

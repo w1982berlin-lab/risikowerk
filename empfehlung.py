@@ -77,7 +77,29 @@ def auswahl(bw, kz, profil):
                set(regeln.get("mindestens_eine_aus_stabilitaet", []))]
     gruppen = [x for x in gruppen if x]
     kandidaten = [t for t in bw["rangliste"] if not bw["anlagen"][t]["ausgeschlossen"]]
-    gewaehlt, protokoll, doppelt = [], [], []
+    gewaehlt, protokoll, doppelt, hinweise = [], [], [], []
+    # Regel: unter dem sicheren Zins nur, wenn es in der Klasse nichts Besseres gibt
+    if profil["filter"].get("unter_sicherem_zins_nur_wenn_keine_alternative", True):
+        gefiltert = []
+        for t in kandidaten:
+            b = bw["anlagen"][t]
+            gleiche = [o for o in kandidaten if bw["anlagen"][o]["klasse"] == b["klasse"]]
+            if b.get("unter_sicherem_zins") and any(not bw["anlagen"][o].get("unter_sicherem_zins") for o in gleiche):
+                continue
+            gefiltert.append(t)
+        kandidaten = gefiltert
+    caps = {t: bw["anlagen"][t]["max_anteil"] for t in kandidaten}
+
+    def machbar(auswahl_bisher, t, frei_danach):
+        """Können die Höchstanteile zusammen überhaupt 100 % erreichen?"""
+        klassen = {bw["anlagen"][x]["klasse"] for x in auswahl_bisher + [t]}
+        summe = sum(caps[x] for x in auswahl_bisher + [t])
+        beste_rest = {}
+        for o in kandidaten:
+            k = bw["anlagen"][o]["klasse"]
+            if k not in klassen:
+                beste_rest[k] = max(beste_rest.get(k, 0), caps[o])
+        return summe + sum(sorted(beste_rest.values(), reverse=True)[:frei_danach]) >= 100
     while len(gewaehlt) < anzahl:
         benutzt = {bw["anlagen"][t]["klasse"] for t in gewaehlt}
         offen = [gr for gr in gruppen if not (gr & benutzt)]
@@ -91,7 +113,7 @@ def auswahl(bw, kz, profil):
                 doppelt.append({"ticker": t, "wie": zwilling, "korrelation": bewertung.korrelation(kz, t, zwilling)})
             else:
                 sauber.append(t)
-        pool = sauber
+        pool = [t for t in sauber if machbar(gewaehlt, t, frei - 1)] or sauber
         if len(offen) >= frei:                       # Pflicht-Gruppen müssen jetzt erfüllt werden
             erlaubt = set().union(*offen)
             pool = [t for t in pool if bw["anlagen"][t]["klasse"] in erlaubt] or pool
@@ -102,7 +124,7 @@ def auswahl(bw, kz, profil):
             teile = dict(bw["anlagen"][t]["teile"])
             if gewaehlt:
                 teile["diversifikation"], _ = bewertung.diversifikation(kz, t, gewaehlt)
-            s = bewertung.gesamt_score(teile, g)
+            s = bewertung.gesamt_score(teile, g, bw["anlagen"][t].get("abzuege"))
             if s > bester_score:
                 bester, bester_score = t, s
         gewaehlt.append(bester)
@@ -114,9 +136,15 @@ def auswahl(bw, kz, profil):
     for t in gewaehlt:
         teile = dict(bw["anlagen"][t]["teile"])
         teile["diversifikation"], mk = bewertung.diversifikation(kz, t, [o for o in gewaehlt if o != t])
-        final[t] = {"teile": teile, "score": round(bewertung.gesamt_score(teile, g), 1), "korr_mittel": mk}
+        final[t] = {"teile": teile, "korr_mittel": mk,
+                    "score": round(bewertung.gesamt_score(teile, g, bw["anlagen"][t].get("abzuege")), 1)}
+        b = bw["anlagen"][t]
+        if b.get("unter_sicherem_zins"):
+            name = KLASSEN_INFO[b["klasse"]]["name"]
+            hinweise.append(f"{name}: Keine Anlage dieser Klasse hat in 10 Jahren mehr als den sicheren Zins verdient – "
+                            f"{t} ist die beste verfügbare. Sie steht hier als Stoßdämpfer, nicht als Gewinnbringer.")
     eindeutig = {d["ticker"]: d for d in doppelt}
-    return gewaehlt, final, protokoll, list(eindeutig.values())
+    return gewaehlt, final, protokoll, list(eindeutig.values()), hinweise
 
 
 def anteile(gewaehlt, bw, kz, final, profil):
@@ -204,7 +232,7 @@ def texte(t, kz, bw, gewaehlt, final):
     for c in b.get("chancen", [])[:1]:
         pro.append((0.95, f"Recherche: {c}"))
     pro.append((teile["rendite_pro_risiko"],
-                f"Gutes Verhältnis von Ertrag zu Schwankung: Sharpe {zahl(z['sharpe'], 2)} (Platz {platz_sharpe} von {n})"))
+                f"Gutes Verhältnis von Ertrag zu Schwankung: Ertrag pro Risiko {zahl(z['sharpe'], 2)} (Platz {platz_sharpe} von {n})"))
     if z["rendite_pa"] > 0:
         pro.append((min(1, z["rendite_pa"] / 0.15) * 0.8,
                     f"Bisher im Schnitt {pct(z['rendite_pa'])} pro Jahr in Euro (über {zahl(z['datenjahre'], 1)} Jahre)"))
@@ -214,7 +242,7 @@ def texte(t, kz, bw, gewaehlt, final):
         c, o = min(korr)
         if c < 0.5:
             pro.append((teile["diversifikation"] + 0.2,
-                        f"Läuft oft anders als {kz['anlagen'][o]['name']} (Korrelation {zahl(c, 2)}) – das dämpft Verluste im Paket"))
+                        f"Läuft oft anders als {kz['anlagen'][o]['name']} (Gleichlauf {zahl(c, 2)}) – das dämpft Verluste im Paket"))
     if teile["absicherung"] >= 0.6:
         pro.append((teile["absicherung"],
                     f"Vergleichsweise kleiner größter Verlust: {pct(z['max_drawdown'], 0)} (viele andere fielen tiefer)"))
@@ -551,6 +579,272 @@ def icon(klasse):
     return f'<svg viewBox="0 0 32 32" class="icon" aria-hidden="true">{KLASSEN_ICON.get(klasse, "")}</svg>'
 
 
+# ================================================================ Einfach-Modus (Bilder statt Fachwörter)
+
+HILFE = {
+    "rendite": "Durchschnittlicher Gewinn pro Jahr in Euro über die letzten 10 Jahre (Fachwort: Rendite p. a.). "
+               "Das ist Vergangenheit, kein Versprechen.",
+    "schwankung": "Wie stark der Kurs im Jahr hoch und runter springt (Fachwort: Volatilität). Wie Wellen auf dem See: "
+                  "kleine Zahl = ruhiges Wasser, große Zahl = Sturm.",
+    "verlust": "Der tiefste Absturz vom letzten Höchststand (Fachwort: Max. Drawdown). Wie die steilste Abfahrt "
+               "einer Achterbahn, die schon gefahren ist.",
+    "var": "Fachwort: VaR 95 %. An 19 von 20 Monaten war der Verlust kleiner als dieser Wert – nur in 1 von 20 "
+           "Monaten war es schlimmer.",
+    "var_tag": "Fachwort: VaR 95 % (1 Tag). An 19 von 20 Tagen war der Verlust kleiner als dieser Wert.",
+    "cvar": "Fachwort: CVaR 95 %. Wenn es ein ganz schlechter Monat war (die schlimmsten 5 %), ging es im Schnitt so "
+            "weit runter.",
+    "sharpe": "Fachwort: Sharpe-Zahl (und Sortino). Wie viel Gewinn über dem sicheren Zins gab es für jedes bisschen "
+              "Schwankung? Wie Kilometer pro Liter beim Auto – höher ist besser, unter 0 = schlechter als Tagesgeld.",
+    "beta": "Fachwort: Beta. Läuft mit dem Weltmarkt mit: 1 = genau gleich, 0,5 = halb so stark, 0 = unabhängig, "
+            "unter 0 = eher gegenläufig.",
+    "korrelation": "Fachwort: Korrelation. 1 = bewegen sich immer gleich, 0 = unabhängig, −1 = genau gegenläufig. "
+                   "Für ein gutes Paket: möglichst klein – dann fällt nicht alles gleichzeitig.",
+    "score": "Gesamtnote 0–100: Ertrag pro Risiko, Crash-Schutz, Mischung, Trend und Nachrichten zusammen – "
+             "minus Abzüge (z. B. Wechselkurs-Risiko oder wenig gestreut).",
+    "simulation": "Fachwort: Monte-Carlo. Der Computer würfelt 5.000 mögliche Zukünfte aus echten Kursbewegungen der "
+                  "letzten 5 Jahre zusammen. Schlecht = nur 1 von 20 Zukünften war noch schlechter, gut = nur 1 von 20 "
+                  "war noch besser.",
+    "trend": "Steigt der Kurs gerade? Verglichen mit dem Durchschnitt der letzten 200 Tage und mit vor 12 Monaten. "
+             "Zählt nur wenig, damit nicht einfach gewinnt, was zuletzt lief.",
+    "stimmung": "Einschätzung der Recherche-Agenten aus aktuellen Nachrichten: −2 sehr negativ bis +2 sehr positiv.",
+    "mischung": "Läuft anders als die anderen beiden Empfehlungen – fällt die eine, fällt die andere nicht automatisch mit "
+                "(Fachwort: Diversifikation).",
+    "schutz": "Wie klein die Verluste in schlechten Zeiten waren (größter Absturz und schlechte Monate).",
+    "verlustchance": "Anteil der 5.000 simulierten Zukünfte, in denen nach 5 Jahren weniger Geld da war als am Anfang.",
+    "trend200": "Abstand des Kurses zum Durchschnitt der letzten 200 Handelstage. Plus = Aufwärtstrend.",
+    "mom12": "Veränderung in den letzten 12 Monaten.",
+    "max_anteil": "So viel darf diese Anlage höchstens vom Geld bekommen (Regel aus profil.json).",
+    "abzug": "Punkte, die vom Score abgezogen werden: Anleihen in fremder Währung (Wechselkurs-Risiko) oder "
+             "wenig gestreute Anlagen (nur eine Branche, ein Land oder eine Firma).",
+}
+
+ROLLE = {"aktien": "Motor · zum Wachsen", "anleihen": "Stoßdämpfer · macht ruhig", "gold": "Krisen-Schutz",
+         "immobilien": "Mieten-Ertrag", "krypto": "Turbo · sehr riskant"}
+
+
+def hilfe(schluessel_oder_text):
+    """Kleines „?“ – zeigt beim Drüberfahren oder Antippen eine Erklärung im Alltags-Deutsch."""
+    txt = HILFE.get(schluessel_oder_text, schluessel_oder_text)
+    return f'<span class="q" tabindex="0" role="note" aria-label="Erklärung: {e(txt)}" data-tip="{e(txt)}">?</span>'
+
+
+def warum(t, kz, gewaehlt):
+    """Ein Satz, höchstens 12 Wörter: warum diese Anlage im Paket ist."""
+    z = kz["anlagen"][t]
+    k = z["klasse"]
+    korr = [bewertung.korrelation(kz, t, o) for o in gewaehlt if o != t]
+    korr = [c for c in korr if c is not None]
+    anders = bool(korr) and max(korr) < 0.3
+    if k == "aktien":
+        if z.get("breite") == "eng":
+            satz = "Starke Firmen, aber wenig gestreut – darum mit Vorsicht."
+        elif z.get("region") == "Welt":
+            satz = "Über 1.000 Firmen weltweit – wächst langfristig mit der Weltwirtschaft."
+        else:
+            satz = f"Viele große Firmen ({z.get('region', '')}) – wächst mit der Wirtschaft."
+    elif k == "anleihen":
+        satz = ("Schwankt kaum, in Euro – macht das ganze Paket ruhiger." if z["waehrung_original"] == "EUR"
+                else "Schwankt wenig – macht das Paket ruhiger, aber Wechselkurs-Risiko.")
+    elif k == "gold":
+        satz = ("Läuft oft anders als Aktien – Schutz, wenn die Börse fällt." if anders
+                else "Echtes Gold – hält seinen Wert oft auch in Krisen.")
+    elif k == "immobilien":
+        satz = "Firmen mit vielen Häusern – verdienen an Mieten, laufen etwas anders."
+    else:
+        satz = "Kleine Beimischung: große Chance, aber auch großes Risiko."
+    assert len(satz.replace("–", "").split()) <= 12, satz
+    return satz
+
+
+def svg_donut(gewaehlt, w, kz, start):
+    cx = cy = 160
+    r, sw = 100, 38
+    umfang = 2 * math.pi * r
+    o = [f'<svg viewBox="0 0 320 320" class="donut" role="img" aria-label="Aufteilung: '
+         + e(", ".join(f"{w[i]} % {kz['anlagen'][t]['name']}" for i, t in enumerate(gewaehlt))) + '">',
+         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#141e33" stroke-width="{sw}"/>']
+    luecke = 3.0
+    pos = 0.0
+    marker = []
+    for i, t in enumerate(gewaehlt):
+        z = kz["anlagen"][t]
+        farbe = KLASSEN_INFO[z["klasse"]]["farbe"]
+        laenge = umfang * w[i] / 100
+        tip = f"{z['name']} ({t})\n{w[i]} % = {euro(start * w[i] / 100)} von {euro(start)}"
+        o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{farbe}" stroke-width="{sw}" '
+                 f'stroke-dasharray="{max(0.1, laenge - luecke):.2f} {umfang:.2f}" stroke-dashoffset="{-pos:.2f}" '
+                 f'transform="rotate(-90 {cx} {cy})" class="seg" data-tip="{e(tip)}"/>')
+        mitte = (pos + laenge / 2) / umfang * 2 * math.pi - math.pi / 2
+        mx, my = cx + r * math.cos(mitte), cy + r * math.sin(mitte)
+        marker.append(f'<g transform="translate({mx - 15:.1f},{my - 15:.1f})" style="color:#05080f" aria-hidden="true">'
+                      f'<svg width="30" height="30" viewBox="0 0 32 32">{KLASSEN_ICON.get(z["klasse"], "")}</svg></g>')
+        pos += laenge
+    o += marker
+    o.append(f'<text x="{cx}" y="{cy - 6}" text-anchor="middle" class="d-gross">{euro(start)}</text>'
+             f'<text x="{cx}" y="{cy + 18}" text-anchor="middle" class="d-klein">so aufgeteilt</text></svg>')
+    return "".join(o)
+
+
+def svg_tacho(vola):
+    """Halbkreis-Tacho: ruhig – mittel – wild."""
+    cx, cy, r = 130, 132, 92
+
+    def anteil(v):
+        if v < 0.08:
+            return v / 0.08 / 3
+        if v < 0.15:
+            return 1 / 3 + (v - 0.08) / 0.07 / 3
+        return 2 / 3 + min(1.0, (v - 0.15) / 0.25) / 3
+
+    def pkt(a, rr):
+        th = math.pi * (1 - a)
+        return cx + rr * math.cos(th), cy - rr * math.sin(th)
+
+    o = ['<svg viewBox="0 0 260 160" class="bildsvg" role="img" aria-label="Schwankung des Pakets auf einer Skala ruhig, mittel, wild">']
+    zonen = [(0, 1 / 3, "#34d399", "ruhig"), (1 / 3, 2 / 3, "#fbbf24", "mittel"), (2 / 3, 1, "#ff5d6c", "wild")]
+    a_jetzt = max(0.0, min(1.0, anteil(vola)))
+    for lo, hi, c, wort in zonen:
+        x0, y0 = pkt(lo + 0.006, r)
+        x1, y1 = pkt(hi - 0.006, r)
+        aktiv = lo <= a_jetzt <= hi
+        o.append(f'<path d="M{x0:.1f},{y0:.1f} A{r},{r} 0 0 1 {x1:.1f},{y1:.1f}" fill="none" stroke="{c}" '
+                 f'stroke-width="22" stroke-opacity="{1 if aktiv else 0.35}"/>')
+        lx, ly = pkt((lo + hi) / 2, r + 24)
+        anker = "end" if hi <= 1 / 3 else ("start" if lo >= 2 / 3 else "middle")
+        o.append(f'<text x="{lx:.1f}" y="{ly + 4:.1f}" text-anchor="{anker}" class="t-zone{" an" if aktiv else ""}"'
+                 f'{f" fill={chr(34)}{c}{chr(34)}" if aktiv else ""}>{wort}</text>')
+    nx, ny = pkt(a_jetzt, r - 16)
+    o.append(f'<line x1="{cx}" y1="{cy}" x2="{nx:.1f}" y2="{ny:.1f}" stroke="#fff" stroke-width="4" stroke-linecap="round" class="nadel"/>'
+             f'<circle cx="{cx}" cy="{cy}" r="9" fill="#fff"/><circle cx="{cx}" cy="{cy}" r="4" fill="#05080f"/></svg>')
+    if vola < 0.08:
+        return "".join(o), "RUHIG", "#34d399"
+    if vola < 0.15:
+        return "".join(o), "MITTEL", "#fbbf24"
+    return "".join(o), "WILD", "#ff5d6c"
+
+
+def svg_muenzen(start, rest):
+    """10 Münzstapel à 1.000 €: goldene Münzen = übrig, rote Umrisse = verloren."""
+    stapel, je = 10, 5
+    voll = int(round(rest * stapel * je))
+    o = [f'<svg viewBox="0 0 360 150" class="bildsvg" role="img" aria-label="Von {euro(start)} wären {euro(start * rest)} übrig">']
+    for s in range(stapel):
+        x = 22 + s * 35
+        for m in range(je):
+            idx = s * je + m
+            y = 118 - m * 11
+            if idx < voll:
+                o.append(f'<ellipse cx="{x}" cy="{y + 4}" rx="14" ry="5.5" fill="#b45309"/>'
+                         f'<ellipse cx="{x}" cy="{y}" rx="14" ry="5.5" fill="#fbbf24" stroke="#fde68a" stroke-width="1"/>')
+            else:
+                o.append(f'<ellipse cx="{x}" cy="{y}" rx="14" ry="5.5" fill="none" stroke="#ff5d6c" '
+                         f'stroke-width="1.3" stroke-dasharray="3 2.5" opacity=".75"/>')
+    o.append(f'<text x="180" y="144" text-anchor="middle" class="t-klein">1 Stapel = {euro(start / stapel)}</text></svg>')
+    return "".join(o)
+
+
+def svg_zukunft(start, m):
+    werte = [("schlecht", m["p5"], "#ff5d6c", "Nur 1 von 20 simulierten Zukünften war noch schlechter."),
+             ("normal", m["p50"], "#22d3ee", "Die Mitte: die Hälfte der Zukünfte lag darüber, die Hälfte darunter."),
+             ("gut", m["p95"], "#34d399", "Nur 1 von 20 simulierten Zukünften war noch besser.")]
+    oben, unten = 26, 150
+    hoch = max(max(v for _, v, _, _ in werte), 1.0) * 1.12
+    y = lambda v: unten - (unten - oben) * v / hoch
+    o = ['<svg viewBox="0 0 300 186" class="bildsvg" role="img" aria-label="'
+         + e("; ".join(f"{n}: {euro(start * v)}" for n, v, _, _ in werte)) + '">']
+    for i, (name, v, farbe, erkl) in enumerate(werte):
+        x = 36 + i * 88
+        yt = y(v)
+        o.append(f'<path d="M{x},{unten} V{yt + 4:.1f} Q{x},{yt:.1f} {x + 4},{yt:.1f} H{x + 52} Q{x + 56},{yt:.1f} {x + 56},{yt + 4:.1f} V{unten} Z" '
+                 f'fill="{farbe}" fill-opacity=".85" class="balken" data-tip="{e(name + ": " + euro(start * v) + chr(10) + erkl)}"/>')
+        o.append(f'<text x="{x + 28}" y="{yt - 8:.1f}" text-anchor="middle" class="t-wert">{euro(start * v)}</text>'
+                 f'<text x="{x + 28}" y="{unten + 20}" text-anchor="middle" class="t-zone an">{name}</text>')
+    ys = y(1.0)
+    o.append(f'<line x1="22" x2="290" y1="{ys:.1f}" y2="{ys:.1f}" stroke="#e8f1ff" stroke-width="1.5" stroke-dasharray="5 4"/>'
+             f'<line x1="22" x2="290" y1="{unten}" y2="{unten}" stroke="#56698c" stroke-width="1"/></svg>')
+    return "".join(o)
+
+
+def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
+    start = profil["monte_carlo"]["startbetrag_eur"]
+    k = paket["kennzahlen"]
+    m = paket["monte_carlo"] or {}
+
+    # 1) Aufteilung
+    zeilen = []
+    for i, t in enumerate(gewaehlt):
+        z = kz["anlagen"][t]
+        info = KLASSEN_INFO[z["klasse"]]
+        zeilen.append(
+            f'<div class="pick" style="--k:{info["farbe"]}">{icon(z["klasse"])}<div class="pz">{w[i]} %</div>'
+            f'<div><div class="rolle">{e(info["name"])} · {e(ROLLE.get(z["klasse"], ""))}</div>'
+            f'<div class="pn">{e(z["name"])} <span class="ticker">{e(t)}</span></div>'
+            f'<div class="geld">= {euro(start * w[i] / 100)} von {euro(start)}</div>'
+            f'<div class="warum"><b>Warum?</b> {e(warum(t, kz, gewaehlt))}</div></div></div>')
+    teil1 = panel(f'<h3 class="titel">So würde RisikoWerk {euro(start)} aufteilen</h3>'
+                  f'<div class="einfach"><div>{svg_donut(gewaehlt, w, kz, start)}</div><div>{"".join(zeilen)}</div></div>')
+
+    # 2) Risiko in Bildern
+    tacho, wort, farbe = svg_tacho(k["vola_pa"])
+    jahr_euro = start * k["vola_pa"]
+    bild1 = panel(f'<h3 class="titel">Wie wild ist das Paket? {hilfe("schwankung")}</h3>{tacho}'
+                  f'<div class="gross" style="color:{farbe}">{wort}</div>'
+                  f'<p>In einem normalen Jahr geht der Wert etwa <b>±{zahl(k["vola_pa"] * 100, 0)} %</b> hoch und runter – '
+                  f'bei {euro(start)} also rund <b>±{euro(round(jahr_euro, -1))}</b>.</p>', glow=False)
+
+    crash, crash_name = k["max_drawdown"], f"echter Absturz {datum(k['drawdown_hoch'])[3:]} bis {datum(k['drawdown_tief'])[3:]}"
+    sch = paket.get("schlimmstes")
+    if sch and sch["wert"] < crash - 1e-9:
+        crash, crash_name = sch["wert"], f"gedachter Crash „{sch['name']}“"
+    rest = max(0.0, 1 + crash)
+    bild2 = panel(f'<h3 class="titel">Schlimmster Crash {hilfe("verlust")}</h3>{svg_muenzen(start, rest)}'
+                  f'<div class="gross"><span class="pos">{euro(start * rest)}</span> übrig</div>'
+                  f'<p>Von {euro(start)} wären im schlimmsten Crash bisher <b>{euro(start * rest)}</b> übrig gewesen '
+                  f'(<span class="neg">−{euro(start * (1 - rest))}</span>, {e(crash_name)}). Das Paket hat sich danach wieder erholt.</p>',
+                  glow=False)
+
+    if m:
+        bild3 = panel(f'<h3 class="titel">{euro(start)} in 5 Jahren? {hilfe("simulation")}</h3>{svg_zukunft(start, m)}'
+                      f'<div class="t-legende"><svg viewBox="0 0 26 6" width="26" height="6" aria-hidden="true"><line x1="0" x2="26" y1="3" y2="3" stroke="#e8f1ff" stroke-width="1.5" stroke-dasharray="5 4"/></svg> gestrichelt = Einsatz {euro(start)}</div>'
+                      f'<p>In <b>{zahl((1 - m["verlust_wahrscheinlichkeit"]) * 100, 0)} von 100</b> simulierten Zukünften war nach 5 Jahren '
+                      f'mehr Geld da als am Anfang. <span class="notiz">Achtung: Die letzten 5 Jahre waren besonders gut (v. a. Gold) – '
+                      f'die Simulation ist eher zu optimistisch. Keine Garantie.</span></p>', glow=False)
+    else:
+        bild3 = panel('<h3 class="titel">In 5 Jahren?</h3><p class="leer">zu wenig Daten</p>', glow=False)
+
+    # 3) Spielregeln in einfachen Worten
+    caps = profil["max_anteil_klasse"]
+    cap_txt = ", ".join(f"{KLASSEN_INFO[kl]['name']} {v} %" for kl, v in sorted(caps.items(), key=lambda x: -x[1]))
+    wr = profil.get("waehrungsregel") or {}
+    ko = profil.get("konzentration") or {}
+    rb = profil.get("rueckblick") or {}
+    regeln = [
+        ("var(--cyan)", "3 Töpfe", "Drei verschiedene Anlage-Arten: Fällt eine, halten die anderen das Paket."),
+        ("var(--amber)", "Obergrenzen", f"Höchstens: {cap_txt}. So wird nichts zu groß."),
+        ("var(--violet)", "Euro zuerst",
+         f"Anleihen in Dollar bekommen {zahl(wr.get('abzug_punkte', 0), 0)} Punkte Abzug: Der Wechselkurs würde den "
+         f"ruhigen Teil wackelig machen." if wr.get("abzug_punkte") else "Keine Währungsregel aktiv."),
+        ("var(--magenta)", "Breit statt eng",
+         f"Nur eine Branche oder ein Land (z. B. Nasdaq-100) bekommt {zahl(ko.get('abzug_punkte_eng', 0), 0)} Punkte Abzug – "
+         f"gute Vergangenheit ist kein Versprechen." if ko.get("abzug_punkte_eng") else "Keine Konzentrationsregel aktiv."),
+        ("var(--lime)", "Nicht nur das letzte Jahr",
+         f"Gezählt werden 10 Jahre und die letzten 5 Jahre gemischt; der Trend der letzten Monate zählt nur wenig."
+         if rb else "Gezählt werden die letzten 10 Jahre."),
+        ("var(--green)", "Besser als Tagesgeld",
+         "Was weniger brachte als der sichere Zins, kommt nur rein, wenn es in seiner Klasse nichts Besseres gibt."),
+    ]
+    regel_html = "".join(f'<div class="regel" style="--k:{c}"><div class="nr">{i + 1}</div><div><b>{e(n)}</b><br>{e(txt)}</div></div>'
+                         for i, (c, n, txt) in enumerate(regeln))
+    hin = "".join(f'<div class="warn">⚠ {e(h)}</div>' for h in hinweise)
+    teil3 = panel(f'<h3 class="titel">Die Spielregeln – so wurde ausgewählt</h3><div class="regeln">{regel_html}</div>'
+                  + (f'<div style="margin-top:10px">{hin}</div>' if hin else "")
+                  + '<p class="erkl">Mehr Hintergrund: <a class="link" href="../erklaerung.html">So funktioniert\'s</a>. '
+                    'Fahre mit der Maus über ein <span class="q" aria-hidden="true">?</span> für eine Erklärung.</p>', glow=False)
+
+    return (teil1 + '<div class="abstand"></div><div class="drei">' + bild1 + bild2 + bild3 + '</div>'
+            + '<div class="abstand"></div>' + teil3)
+
+
 # ================================================================ HTML
 
 CSS = """
@@ -585,6 +879,7 @@ text-shadow:0 0 6px rgba(34,211,238,.9),0 0 22px rgba(34,211,238,.55),0 0 44px r
 .zeit{text-align:right;font:13px var(--mono);color:var(--text2)}
 .zentrale{display:inline-block;margin-top:6px;color:var(--magenta);text-decoration:none;font:700 12px var(--mono);letter-spacing:.14em;
 text-transform:uppercase;border:1px solid rgba(255,79,216,.5);padding:2px 8px}
+.zentrale+.zentrale{margin-left:8px;color:var(--cyan);border-color:rgba(34,211,238,.5)}
 .zentrale:hover{background:rgba(255,79,216,.12);text-shadow:0 0 8px var(--magenta)}
 .zeit b{display:block;font-size:24px;color:var(--text);letter-spacing:.08em}
 .status{font:13px var(--mono);color:var(--text2);letter-spacing:.04em;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
@@ -664,9 +959,10 @@ clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
 .tabwrap{overflow-x:auto}
 table.alle{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
 table.alle th{position:sticky;top:0;background:#0f1b30;color:var(--cyan);font:700 11px var(--mono);letter-spacing:.08em;
-text-transform:uppercase;text-align:right;padding:8px;border-bottom:1px solid var(--cyan);cursor:pointer;user-select:none}
+text-transform:uppercase;text-align:right;padding:8px 7px;border-bottom:1px solid var(--cyan);cursor:pointer;user-select:none}
 table.alle th:nth-child(-n+4){text-align:left}
-table.alle td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--mono)}
+table.alle th{white-space:normal;vertical-align:bottom;line-height:1.3;letter-spacing:.04em}
+table.alle td{padding:6px 7px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--mono)}
 table.alle td:nth-child(-n+4){text-align:left;font-family:var(--sans)}
 table.alle tr:hover td{background:rgba(34,211,238,.07)}
 table.alle tr.empf td{background:rgba(163,230,53,.08)}
@@ -696,8 +992,54 @@ border:1px solid var(--cyan);box-shadow:0 0 14px rgba(34,211,238,.45);color:var(
 @keyframes puls{0%,100%{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--k) 30%,transparent))}50%{filter:drop-shadow(0 0 22px color-mix(in srgb,var(--k) 70%,transparent))}}
 @keyframes blink{50%{opacity:.3}}
 .pulsring{animation:blink 2.4s infinite}
+.q{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1px solid var(--cyan);color:var(--cyan);
+font:700 11px/1 var(--mono);cursor:help;margin-left:6px;vertical-align:2px;letter-spacing:0;text-transform:none;text-shadow:none;flex:none}
+.q:hover,.q:focus{background:var(--cyan);color:#05080f;outline:none;box-shadow:0 0 10px var(--cyan)}
+.sprung{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
+.sprung a{color:var(--text);text-decoration:none;font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;
+border:1px solid var(--line);padding:6px 12px;background:rgba(255,255,255,.03)}
+.sprung a:hover{border-color:var(--cyan);color:var(--cyan)}
+.einfach{display:grid;grid-template-columns:330px 1fr;gap:30px;align-items:center}
+.donut{width:100%;max-width:330px;display:block;margin:0 auto}
+.donut .seg{cursor:pointer;transition:stroke-width .2s}
+.donut .seg:hover{stroke-width:44}
+.d-gross{font:800 30px var(--mono);fill:var(--text)}
+.d-klein{font:13px var(--mono);fill:var(--text2);letter-spacing:.12em}
+.pick{display:grid;grid-template-columns:46px 108px 1fr;gap:4px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.pick:last-child{border-bottom:0}
+.pick .icon{width:44px;height:44px}
+.pick .pz{font:800 40px/1 var(--mono);color:var(--k);text-shadow:0 0 14px color-mix(in srgb,var(--k) 60%,transparent)}
+.pick .rolle{font:700 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k)}
+.pick .pn{font:700 18px/1.3 var(--sans);margin:2px 0}
+.pick .geld{font:700 14px var(--mono);color:var(--text)}
+.pick .warum{color:var(--text2);font-size:15px;margin-top:3px}
+.pick .warum b{color:var(--lime);font-family:var(--mono);letter-spacing:.06em}
+.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.drei>div{height:100%}
+.drei .inner{display:flex;flex-direction:column;gap:6px}
+.drei p{margin:4px 0 0;font-size:14.5px;color:var(--text2)}
+.drei p b{color:var(--text)}
+.bildsvg{width:100%;height:auto;display:block;max-height:190px}
+.bildsvg .balken{cursor:pointer}
+.bildsvg .balken:hover{fill-opacity:1}
+.t-zone{font:700 13px var(--mono);fill:var(--text2);letter-spacing:.06em}
+.t-zone.an{fill:var(--text)}
+.t-wert{font:700 14px var(--mono);fill:var(--text)}
+.t-klein{font:11.5px var(--mono);fill:var(--text2)}
+.t-legende{font:12px var(--mono);color:var(--text2);text-align:center;display:flex;gap:8px;align-items:center;justify-content:center}
+.gross{font:800 28px/1.1 var(--mono);letter-spacing:.08em;text-align:center}
+.regeln{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.regel{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.03);padding:10px 12px;border-left:3px solid var(--k);font-size:14px;color:var(--text2)}
+.regel b{color:var(--text)}
+.regel .nr{font:800 22px/1 var(--mono);color:var(--k);min-width:18px}
+a.link{color:var(--cyan)}
+h2.profi{margin-top:72px;font-size:19px;color:var(--magenta);text-shadow:0 0 12px rgba(255,79,216,.6)}
+h2.profi::before{background:var(--magenta);box-shadow:0 0 10px var(--magenta)}
+h2.profi::after{background:linear-gradient(90deg,rgba(255,79,216,.6),transparent)}
+.profi-info{color:var(--text2);font-size:14px;margin:-6px 0 6px}
+.abzug{font-size:12.5px;color:var(--amber)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media (max-width:1000px){.karten,.zwei{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}}
+@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}}
 @media print{body::after{display:none}}
 """
 
@@ -716,6 +1058,14 @@ document.addEventListener('mousemove',function(ev){
   if(t.hasAttribute('data-x')){var svg=t.ownerSVGElement,l=svg&&svg.querySelector('.xhair');
     if(l){l.setAttribute('x1',t.getAttribute('data-x'));l.setAttribute('x2',t.getAttribute('data-x'));l.style.opacity=1;}}
 });
+document.addEventListener('focusin',function(ev){
+  var t=ev.target.closest?ev.target.closest('[data-tip]'):null;if(!t)return;
+  tip.textContent=t.getAttribute('data-tip');tip.style.opacity=1;
+  var b=t.getBoundingClientRect(),r=tip.getBoundingClientRect(),x=b.left,y=b.bottom+8;
+  if(x+r.width>innerWidth-8)x=innerWidth-r.width-8;if(y+r.height>innerHeight-8)y=b.top-r.height-8;
+  tip.style.left=Math.max(8,x)+'px';tip.style.top=y+'px';
+});
+document.addEventListener('focusout',function(){tip.style.opacity=0});
 document.querySelectorAll('table.alle th').forEach(function(th,i){
   th.addEventListener('click',function(){
     var tb=th.closest('table').tBodies[0],rows=[].slice.call(tb.rows),auf=th.dataset.auf!=='1';
@@ -750,21 +1100,26 @@ def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
     m = s.get("monte_carlo") or {}
     start = profil["monte_carlo"]["startbetrag_eur"]
     sch = s.get("schlimmstes")
-    stat_namen = [("Rendite/Risiko", "rendite_pro_risiko"), ("Stabilität", "absicherung"),
-                  ("Diversifikation", "diversifikation"), ("Trend", "trend"), ("Stimmung", "recherche")]
+    stat_namen = [("Ertrag/Risiko", "rendite_pro_risiko", "sharpe"), ("Crash-Schutz", "absicherung", "schutz"),
+                  ("Mischt gut", "diversifikation", "mischung"), ("Trend", "trend", "trend"),
+                  ("Nachrichten", "recherche", "stimmung")]
     stats = "".join(
-        f'<div class="stat" title="Teil-Note 0–100"><span>{n}</span><div class="bar"><i style="width:{max(2, teile[k]*100):.0f}%"></i></div>'
-        f'<em>{teile[k]*100:.0f}</em></div>' for n, k in stat_namen)
+        f'<div class="stat" data-tip="{e(HILFE[h] + chr(10) + "Teil-Note 0–100")}"><span>{n}</span><div class="bar"><i style="width:{max(2, teile[k]*100):.0f}%"></i></div>'
+        f'<em>{teile[k]*100:.0f}</em></div>' for n, k, h in stat_namen)
+    abzug = "".join(f'<div class="abzug">−{zahl(a["punkte"], 0)} Punkte: {e(a["grund"])}</div>' for a in b.get("abzuege") or [])
+    if b.get("unter_sicherem_zins"):
+        abzug += (f'<div class="abzug">Ertrag lag unter dem sicheren Zins (~{pct(z["risikofrei"])}) – gewählt, weil die Klasse '
+                  f'keine bessere Anlage hat.</div>')
     hp = ""
     if sch:
         rest = max(0.0, 1 + sch["wert"])
         hp = (f'<div class="box schaden"><h4>Schadens-Test</h4>'
-              f'<div>Schlimmstes Szenario: <b>{e(sch["name"])}</b> → <b class="neg">{pct(sch["wert"])}</b></div>'
+              f'<div>Schlimmstes Szenario: <b>{e(sch["name"])}</b> → <b class="neg" style="white-space:nowrap">{pct(sch["wert"])}</b></div>'
               f'<div class="hp"><i style="width:{rest*100:.0f}%"></i></div>'
               f'<div class="notiz">Von {euro(start)} wären {euro(start*rest)} übrig geblieben.</div></div>')
     mc = ""
     if m:
-        mc = (f'<div class="box" style="--k:var(--cyan)"><h4>Zukunfts-Simulation 5 Jahre</h4>'
+        mc = (f'<div class="box" style="--k:var(--cyan)"><h4>Zukunfts-Simulation 5 Jahre {hilfe("simulation")}</h4>'
               f'<div>{euro(start)} → schlecht <b>{euro(start*m["p5"])}</b> · Mitte <b>{euro(start*m["p50"])}</b> · gut <b>{euro(start*m["p95"])}</b></div>'
               f'<div class="notiz">Verlust-Chance nach 5 Jahren: {pct(m["verlust_wahrscheinlichkeit"], 0)} '
               f'(5 000 Verläufe aus den Kursbewegungen seit {datum(m.get("basis_von", ""))})</div></div>')
@@ -774,22 +1129,22 @@ def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
  <div class="frame cut" style="height:100%"><div class="inner cut">
   <div class="kopf"><div class="rang">#{nr}</div>{icon(z['klasse'])}
    <div><div class="klasse">{e(info['name'])}</div><div class="ticker">{e(t)} · {e(z['region'])}</div></div>
-   <div class="lvl">LEVEL<b>{zahl(final[t]['score'], 0)}</b>Score / 100</div></div>
+   <div class="lvl">LEVEL{hilfe("score")}<b>{zahl(final[t]['score'], 0)}</b>Note / 100</div></div>
   <h3 class="name">{e(z['name'])}</h3>
   <div class="anteil"><b>{anteil} %</b><span>Anteil im Paket<br>erlaubt: höchstens {b['max_anteil']} %</span></div>
-  <div class="stats">{stats}</div>
+  <div class="stats">{stats}</div>{abzug}
   <div class="mini">
-   <div>Rendite pro Jahr<b class="{'pos' if z['rendite_pa'] >= 0 else 'neg'}">{pct(z['rendite_pa'])}</b></div>
-   <div>Schwankung pro Jahr<b>{pct(z['vola_pa'])}</b></div>
-   <div>Größter Verlust bisher<b class="neg">{pct(z['max_drawdown'])}</b></div>
-   <div>Sharpe / Sortino<b>{zahl(z['sharpe'], 2)} / {zahl(z['sortino'], 2)}</b></div>
-   <div>VaR 95 % (1 Monat)<b>{pct(-var_m if var_m is not None else None)}</b></div>
-   <div>Beta zum Weltmarkt<b>{zahl(z['beta'], 2)}</b></div>
+   <div>Ø Gewinn pro Jahr{hilfe("rendite")}<b class="{'pos' if z['rendite_pa'] >= 0 else 'neg'}">{pct(z['rendite_pa'])}</b></div>
+   <div>Schwankung pro Jahr{hilfe("schwankung")}<b>{pct(z['vola_pa'])}</b></div>
+   <div>Größter Verlust bisher{hilfe("verlust")}<b class="neg">{pct(z['max_drawdown'])}</b></div>
+   <div>Ertrag pro Risiko{hilfe("sharpe")}<b>{zahl(z['sharpe'], 2)} / {zahl(z['sortino'], 2)}</b></div>
+   <div>Schlechter Monat{hilfe("var")}<b>{pct(-var_m if var_m is not None else None)}</b></div>
+   <div>Läuft mit Weltmarkt{hilfe("beta")}<b>{zahl(z['beta'], 2)}</b></div>
   </div>
   {hp}{mc}
   <div class="box" style="--k:var(--lime)"><h4>Stärken</h4><ul class="liste plus">{''.join(f'<li>{e(x)}</li>' for x in pro)}</ul></div>
   <div class="box" style="--k:var(--red)"><h4>Schwächen</h4><ul class="liste minus">{''.join(f'<li>{e(x)}</li>' for x in contra)}</ul></div>
-  <div class="notiz">Recherche-Stimmung: <b>{b.get('stimmung', 0):+d}</b> (Skala −2 bis +2) · {e(b.get('recherche_notiz') or '')}</div>
+  <div class="notiz">Nachrichten-Stimmung: <b>{b.get('stimmung', 0):+d}</b> (Skala −2 bis +2) · {e(b.get('recherche_notiz') or '')}</div>
  </div></div>
 </div>"""
 
@@ -817,36 +1172,40 @@ def paket_html(paket, gewaehlt, w, kz, profil):
  <div class="paket">
   <div>{svg_gauge(k['vola_pa'])}</div>
   <div class="werte">
-   <div class="wert health"><small>LEBENSBALKEN · größter Verlust des Pakets bisher (vom {datum(k['drawdown_hoch'])} bis {datum(k['drawdown_tief'])})</small>
+   <div class="wert health"><small>LEBENSBALKEN{hilfe("verlust")} · größter Verlust des Pakets bisher (vom {datum(k['drawdown_hoch'])} bis {datum(k['drawdown_tief'])})</small>
      <b class="neg">{pct(k['max_drawdown'])}</b> <span class="notiz">→ von {euro(start)} wären zwischendurch {euro(start*rest)} übrig gewesen</span>
      <div class="hp"><i style="width:{rest*100:.0f}%"></i></div></div>
-   <div class="wert"><small>Rendite pro Jahr (Rückblick)</small><b class="{'pos' if k['rendite_pa'] >= 0 else 'neg'}">{pct(k['rendite_pa'])}</b></div>
-   <div class="wert"><small>Sharpe-Zahl (Gewinn pro Risiko)</small><b>{zahl(k['sharpe'], 2)}</b></div>
-   <div class="wert"><small>VaR 95 % · 1 Tag</small><b>{pct(-k['var95_1t'], 2)}</b></div>
-   <div class="wert"><small>VaR 95 % · 1 Monat</small><b>{pct(-k['var95_1m'])}</b></div>
-   <div class="wert"><small>CVaR 95 % · 1 Monat</small><b>{pct(-k['cvar95_1m'])}</b></div>
-   <div class="wert"><small>Verlust-Chance nach 5 Jahren</small><b>{pct(m.get('verlust_wahrscheinlichkeit'), 0)}</b></div>
-   <div class="wert"><small>{euro(start)} nach 5 Jahren (schlecht / Mitte / gut)</small><b style="font-size:15px">{mc_txt}</b></div>
+   <div class="wert"><small>Ø Gewinn pro Jahr (Rückblick){hilfe("rendite")}</small><b class="{'pos' if k['rendite_pa'] >= 0 else 'neg'}">{pct(k['rendite_pa'])}</b></div>
+   <div class="wert"><small>Ertrag pro Risiko{hilfe("sharpe")}</small><b>{zahl(k['sharpe'], 2)}</b></div>
+   <div class="wert"><small>Schlechter Tag{hilfe("var_tag")}</small><b>{pct(-k['var95_1t'], 2)}</b></div>
+   <div class="wert"><small>Schlechter Monat{hilfe("var")}</small><b>{pct(-k['var95_1m'])}</b></div>
+   <div class="wert"><small>Sehr schlechter Monat{hilfe("cvar")}</small><b>{pct(-k['cvar95_1m'])}</b></div>
+   <div class="wert"><small>Verlust-Chance nach 5 Jahren{hilfe("verlustchance")}</small><b>{pct(m.get('verlust_wahrscheinlichkeit'), 0)}</b></div>
+   <div class="wert"><small>{euro(start)} nach 5 Jahren (schlecht / Mitte / gut){hilfe("simulation")}</small><b style="font-size:15px">{mc_txt}</b></div>
    <div class="wert"><small>Schlimmstes Szenario</small><b class="neg" style="font-size:16px">{e(sch['name']) if sch else '–'}: {pct(sch['wert']) if sch else ''}</b></div>
   </div>
  </div>
  <div class="zwei" style="margin-top:14px">
   <div class="box" style="--k:var(--magenta)"><h4>Stresstests für das Paket</h4><ul class="liste punkte">{hist}{hypo}</ul>
    <div class="notiz">Echte Krisen = tatsächliche Wertänderung im Zeitraum. Gedachte Krisen = geschätzt aus der bisherigen Reaktion jeder Anlage.</div></div>
-  <div class="box" style="--k:var(--lime)"><h4>Wie stark laufen die 3 zusammen? (Korrelation)</h4>
+  <div class="box" style="--k:var(--lime)"><h4>Wie stark laufen die 3 zusammen? (Gleichlauf){hilfe("korrelation")}</h4>
    <table class="korr"><tr><th></th>{kopf}</tr>{zeilen}</table>
    <div class="notiz">Nahe 0 oder negativ = gut gemischt. Nahe 1 = fallen meist gemeinsam.</div></div>
  </div>
- <p class="erkl">VaR 95 % = an 19 von 20 Tagen (bzw. Monaten) war der Verlust kleiner als dieser Wert. CVaR = durchschnittlicher Verlust in den
- schlimmsten 5 %. Rückblick über {zahl(k['datenjahre'], 1)} Jahre ({datum(k['start'])} bis {datum(k['ende'])}), nur Tage, an denen alle drei gehandelt
+ <p class="erkl">Schlechter Tag/Monat (VaR 95 %) = an 19 von 20 Tagen (bzw. Monaten) war der Verlust kleiner als dieser Wert.
+ Sehr schlechter Monat (CVaR) = durchschnittlicher Verlust in den schlimmsten 5 %. Rückblick über {zahl(k['datenjahre'], 1)} Jahre ({datum(k['start'])} bis {datum(k['ende'])}), nur Tage, an denen alle drei gehandelt
  wurden; Anteile täglich auf {' / '.join(str(x) + ' %' for x in w)} gehalten (vereinfachte Annahme).</p>"""
     return panel(inhalt)
 
 
 def tabelle_html(kz, bw, gewaehlt):
-    spalten = ["Platz", "Ticker", "Name", "Klasse", "Score", "Rendite p. a.", "Schwankung", "Sharpe", "Sortino",
-               "Größter Verlust", "CVaR 1 M", "Beta", "Trend 200T", "12 Monate", "Stimmung", "Max. Anteil", "Jahre", "Status"]
-    kopf = "".join(f'<th title="Klicken zum Sortieren">{s}</th>' for s in spalten)
+    spalten = [("Platz", None), ("Ticker", "Kürzel, unter dem die Anlage an der Börse gehandelt wird."), ("Name", None),
+               ("Klasse", None), ("Note", "score"), ("Abzug", "abzug"), ("Ø Gewinn/Jahr", "rendite"),
+               ("Schwankung", "schwankung"), ("Ertrag/Risiko", "sharpe"),
+               ("Größter Verlust", "verlust"), ("Sehr schl. Monat", "cvar"), ("Mit Weltmarkt", "beta"),
+               ("Trend 200 T", "trend200"), ("12 Monate", "mom12"), ("Nachrichten", "stimmung"),
+               ("Max. Anteil", "max_anteil"), ("Jahre", "So viele Jahre Kursdaten gibt es."), ("Status", None)]
+    kopf = "".join(f'<th data-tip="{e((HILFE.get(h, h) + chr(10)) if h else "")}Klicken zum Sortieren">{s}</th>' for s, h in spalten)
     reihen = []
     for t in sorted(kz["anlagen"], key=lambda t: (bw["anlagen"][t].get("platz") or 999)):
         z, b = kz["anlagen"][t], bw["anlagen"][t]
@@ -868,10 +1227,13 @@ def tabelle_html(kz, bw, gewaehlt):
             f'<td data-v="{e(t)}"><b>{e(t)}</b></td><td data-v="{e(z["name"])}">{e(z["name"])}</td>'
             f'<td data-v="{e(z["klasse"])}"><span class="dot" style="background:{info["farbe"]}"></span>{e(info["name"])}</td>'
             + zelle(b.get("score"), zahl(b.get("score"), 1))
+            + (f'<td data-v="{-sum(a["punkte"] for a in b.get("abzuege") or [])}" class="neg" '
+               f'data-tip="{e(chr(10).join(a["grund"] for a in b.get("abzuege") or []))}">'
+               f'−{zahl(sum(a["punkte"] for a in b.get("abzuege") or []), 0)}</td>' if b.get("abzuege")
+               else '<td data-v="0">–</td>')
             + zelle(z["rendite_pa"], pct(z["rendite_pa"]), True)
             + zelle(z["vola_pa"], pct(z["vola_pa"]))
             + zelle(z["sharpe"], zahl(z["sharpe"], 2), True)
-            + zelle(z["sortino"], zahl(z["sortino"], 2), True)
             + zelle(z["max_drawdown"], pct(z["max_drawdown"]), True)
             + zelle(cvar, pct(cvar), True)
             + zelle(z.get("beta"), zahl(z.get("beta"), 2))
@@ -883,11 +1245,11 @@ def tabelle_html(kz, bw, gewaehlt):
             + f'<td data-v="{cls}">{status}</td></tr>')
     return panel(
         f'<div class="tabwrap"><table class="alle"><thead><tr>{kopf}</tr></thead><tbody>{"".join(reihen)}</tbody></table></div>'
-        '<p class="erkl">Alle Zahlen in Euro. Rendite p. a. = durchschnittlicher Jahresgewinn. Schwankung = wie stark der Kurs '
-        'typischerweise im Jahr hin und her geht. Sharpe/Sortino = Gewinn pro Risiko (höher ist besser). Größter Verlust = '
-        'tiefster Fall vom letzten Hoch. CVaR 1 M = durchschnittlicher Verlust in den schlimmsten 5 % aller Monate. '
-        'Beta = wie stark die Anlage mit dem Weltaktienmarkt (MSCI World) mitgeht. Trend 200T = Abstand zum Durchschnitt '
-        'der letzten 200 Kurse. Stimmung = Einschätzung der Markt-Recherche (−2 bis +2). Spaltenkopf anklicken zum Sortieren.</p>',
+        '<p class="erkl">Alle Zahlen in Euro. Maus auf einen Spaltenkopf = Erklärung, Klick = sortieren. Ø Gewinn/Jahr (Rendite p. a.) = '
+        'durchschnittlicher Jahresgewinn. Schwankung (Volatilität) = wie stark der Kurs im Jahr hoch und runter springt. '
+        'Ertrag/Risiko (Sharpe): höher ist besser. Größter Verlust (Drawdown) = tiefster Fall vom letzten Hoch. '
+        'Sehr schl. Monat (CVaR) = Schnitt der schlimmsten 5 % aller Monate. Mit Weltmarkt (Beta): 1 = läuft genau wie der '
+        'MSCI World. Abzug = Punkte für Wechselkurs-Risiko (Anleihen in Dollar) oder wenig Streuung.</p>',
         glow=False)
 
 
@@ -945,6 +1307,28 @@ def ausfall_html(status, kz, bw, doppelt, max_korr):
     return panel(teil1 + teil2, "var(--amber)", glow=False)
 
 
+def regel_saetze(profil):
+    """Je Regel ein Satz in einfachem Deutsch (aus profil.json)."""
+    out = []
+    wr = profil.get("waehrungsregel") or {}
+    if wr.get("abzug_punkte"):
+        out.append(f"Wer in {wr.get('anlegerwaehrung', 'EUR')} rechnet, trägt bei Anleihen in fremder Währung das Wechselkurs-Risiko – "
+                   f"darum {zahl(wr['abzug_punkte'], 0)} Punkte Abzug, so gewinnen vergleichbare Euro-Anleihen.")
+    ko = profil.get("konzentration") or {}
+    if ko.get("abzug_punkte_eng"):
+        out.append(f"Eng gestreute Anlagen (eine Branche, ein Land, eine Firma – z. B. Nasdaq-100) bekommen "
+                   f"{zahl(ko['abzug_punkte_eng'], 0)} Punkte Abzug, weil gute Vergangenheit allein kein Grund ist, sie einem breiten Welt-Index vorzuziehen.")
+    rb = profil.get("rueckblick") or {}
+    if rb:
+        out.append(f"Ertrag pro Risiko und Crash-Schutz mischen 10 Jahre und die letzten 5 Jahre "
+                   f"({zahl(rb.get('anteil_letzte_5_jahre', 0) * 100, 0)} % Gewicht), der Trend-Teil ist bei "
+                   f"{zahl(rb.get('trend_deckel', 1) * 100, 0)} von 100 gedeckelt; liegt der Ertrag unter dem sicheren Zins, "
+                   f"wird ruhigere Schwankung nicht mehr bestraft (Sharpe nach Israelsen).")
+    if profil["filter"].get("unter_sicherem_zins_nur_wenn_keine_alternative", True):
+        out.append("Anlagen mit weniger Ertrag als der sichere Zins werden nur empfohlen, wenn ihre Klasse keine bessere hat.")
+    return " ".join(out)
+
+
 def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt):
     jetzt = dt.datetime.now()
     n_anlagen = len(daten.lade_universum()["anlagen"])
@@ -997,22 +1381,30 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
  <header>
   <div class="top">
    <div><h1 class="logo">RISIKO<span>WERK</span></h1><div class="mission">Mission: Marktanalyse · Profil „{e(profil['name'])}“</div></div>
-   <div class="zeit"><b>{jetzt:%d.%m.%Y}</b>{jetzt:%H:%M} Uhr · Kurse bis {datum(kurse_bis)}<br><a class="zentrale" href="../agenten/zentrale.html">▸ Agenten-Zentrale</a></div>
+   <div class="zeit"><b>{jetzt:%d.%m.%Y}</b>{jetzt:%H:%M} Uhr · Kurse bis {datum(kurse_bis)}<br><a class="zentrale" href="../agenten/zentrale.html">▸ Agenten-Zentrale</a><a class="zentrale" href="../erklaerung.html">? So funktioniert's</a></div>
   </div>
   {panel(f'''<div class="status"><span class="on">SYSTEME ONLINE</span>
    <span><b>{n_geladen}</b>/{n_anlagen} Anlagen gescannt</span><span><b>{n_bewertet}</b> bewertet</span>
    <span><b>{n_rech}</b>/5 Recherche-Module · <b>{n_quellen}</b> Quellen</span>
    <span><b>{zahl((mc or {}).get('pfade', 0), 0)}</b> Zukunfts-Simulationen</span>
    <span><b>{n_fehl}</b> Ausfälle</span><span>Währung <b>EUR</b></span></div>''', glow=False)}
+  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
  </header>
 
- <h2>Die 3 Empfehlungen <small>aus 3 verschiedenen Anlage-Klassen</small></h2>
+ <h2 id="einfach">Einfach erklärt <small>das Wichtigste auf einen Blick</small></h2>
+ {einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise)}
+
+ <h2 class="profi" id="profi">Profi-Details <small>alle Zahlen, Fachbegriffe und Diagramme</small></h2>
+ <p class="profi-info">Ab hier wird es genauer. Jedes <span class="q" aria-hidden="true">?</span> erklärt ein Fachwort.</p>
+
+ <h2>Die 3 Empfehlungen im Detail <small>aus 3 verschiedenen Anlage-Klassen</small></h2>
  <div class="karten">{karten}</div>
  <p class="summe">PAKET: {summe} = <span class="ok">100 %</span></p>
- <p class="erkl">Die drei Anteile ergeben zusammen genau 100 % des Anlagebetrags. Regeln des Profils: Krypto höchstens
- {profil['max_anteil_klasse'].get('krypto', 10)} %; Anlagen, die früher mehr als {abs(profil['filter']['drawdown_grenze'])*100:.0f} % verloren haben,
- ebenfalls höchstens {profil['filter']['max_anteil_bei_drawdown']} %; keine zwei fast gleichen Anlagen (Korrelation über {zahl(max_korr, 1)}).
- Anteil-Regel: höherer Score und ruhigerer Kurs = größerer Anteil.</p>{hinweis_txt}
+ <p class="erkl">Die drei Anteile ergeben zusammen genau 100 % des Anlagebetrags. Höchstanteile je Klasse:
+ {", ".join(f"{KLASSEN_INFO[kl]['name']} {v} %" for kl, v in profil['max_anteil_klasse'].items())}; Anlagen, die früher mehr als
+ {abs(profil['filter']['drawdown_grenze'])*100:.0f} % verloren haben, höchstens {profil['filter']['max_anteil_bei_drawdown']} %; keine zwei fast
+ gleichen Anlagen (Gleichlauf über {zahl(max_korr, 1)}). Anteil-Regel: höherer Score und ruhigerer Kurs = größerer Anteil.</p>
+ <p class="erkl"><b>Neue Regeln:</b> {e(regel_saetze(profil))}</p>{hinweis_txt}
 
  <h2>Paket-Risiko <small>alle 3 Empfehlungen zusammen</small></h2>
  {paket_html(paket, gewaehlt, w, kz, profil)}
@@ -1037,7 +1429,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
          'sie ist eher zu optimistisch. Keine Garantie – die echte Zukunft kann auch außerhalb liegen.</p>')}
  </div>
 
- <h2>Alle Anlagen <small>vollständige Tabelle</small></h2>
+ <h2 id="tabelle">Alle Anlagen <small>vollständige Tabelle</small></h2>
  {tabelle_html(kz, bw, gewaehlt)}
 
  <h2>Markt-Recherche &amp; Quellen</h2>
@@ -1078,8 +1470,11 @@ def main():
         raise SystemExit("FEHLER: Zwischenergebnisse fehlen – bitte start.py ausführen.")
     status = daten.lies_json(daten.STATUS_DATEI, {})
 
-    gewaehlt, final, protokoll, doppelt = auswahl(bw, kz, profil)
+    gewaehlt, final, protokoll, doppelt, hinweise_auswahl = auswahl(bw, kz, profil)
     w, hinweise = anteile(gewaehlt, bw, kz, final, profil)
+    hinweise = hinweise_auswahl + hinweise
+    reihenfolge = sorted(range(len(gewaehlt)), key=lambda i: (-w[i], -final[gewaehlt[i]]["score"]))
+    gewaehlt, w = [gewaehlt[i] for i in reihenfolge], [w[i] for i in reihenfolge]
     for p in protokoll:
         print("   " + p)
     for d in doppelt:

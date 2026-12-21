@@ -117,6 +117,33 @@ def kurs_vor(tage, preise, tage_zurueck):
 
 # ---------------------------------------------------------------- Kennzahlen einer Anlage
 
+KURZ_JAHRE = 5
+
+
+def kennzahlen_zeitraum(tage, preise, jahre_zurueck):
+    """Rendite, Schwankung, Sharpe, Sortino und größter Verlust nur für die letzten
+    `jahre_zurueck` Jahre (Zweit-Blick gegen Zufallstreffer in einem einzigen Zeitraum).
+    Felder heißen z. B. rendite_5j. Zu kurze Daten -> None."""
+    s = f"_{jahre_zurueck}j"
+    leer = {f"rendite{s}": None, f"vola{s}": None, f"sharpe{s}": None, f"sortino{s}": None,
+            f"max_drawdown{s}": None, f"risikofrei{s}": None}
+    m = tage >= tage[-1] - np.timedelta64(int(365.25 * jahre_zurueck), "D")
+    t, p = tage[m], preise[m]
+    if len(p) < 60 or jahre(t) < 0.9 * jahre_zurueck:
+        return leer
+    r = tagesrenditen(p)
+    ppy = perioden_pro_jahr(t)
+    j = jahre(t)
+    cagr = (p[-1] / p[0]) ** (1 / j) - 1
+    vola = float(np.std(r, ddof=1) * np.sqrt(ppy))
+    rf, _ = risikofreier_zins(t[0], t[-1])
+    abw_unten = float(np.sqrt(np.mean(np.minimum(r, 0.0) ** 2)) * np.sqrt(ppy))
+    return {f"rendite{s}": float(cagr), f"vola{s}": vola,
+            f"sharpe{s}": float((cagr - rf) / vola) if vola > 0 else 0.0,
+            f"sortino{s}": float((cagr - rf) / abw_unten) if abw_unten > 0 else 0.0,
+            f"max_drawdown{s}": max_drawdown(t, p)[0], f"risikofrei{s}": rf}
+
+
 def kennzahlen(tage, preise, markt=None):
     r = tagesrenditen(preise)
     ppy = perioden_pro_jahr(tage)
@@ -145,7 +172,9 @@ def kennzahlen(tage, preise, markt=None):
         _, rr = gemeinsame_renditen([(tage, preise), markt], "W")
         if len(rr) >= 20:
             b = beta(rr[:, 0], rr[:, 1])
+    kurz = kennzahlen_zeitraum(tage, preise, KURZ_JAHRE)
     return {
+        **kurz,
         "start": str(tage[0]), "ende": str(tage[-1]), "datenjahre": round(j, 2),
         "anzahl_kurse": int(len(preise)), "handelstage_pro_jahr": round(ppy, 1),
         "letzter_kurs_eur": float(preise[-1]),
@@ -192,7 +221,8 @@ def main():
         z = kennzahlen(k["tage"], k["preise"], markt)
         a = info[t]
         z.update({"ticker": t, "name": a["name"], "klasse": a["klasse"], "region": a.get("region", ""),
-                  "beschreibung": a.get("beschreibung", ""), "waehrung_original": k["waehrung_original"]})
+                  "beschreibung": a.get("beschreibung", ""), "waehrung_original": k["waehrung_original"],
+                  "breite": a.get("breite", "breit")})
         anlagen[t] = z
         print(f"   {t:<9} Rendite {z['rendite_pa']*100:6.1f} %  Schwankung {z['vola_pa']*100:5.1f} %  "
               f"max. Verlust {z['max_drawdown']*100:6.1f} %  Sharpe {z['sharpe']:5.2f}")
