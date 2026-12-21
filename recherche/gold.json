@@ -1,0 +1,90 @@
+{
+  "klasse": "gold",
+  "stand": "2026-12-21",
+  "zusammenfassung": "Gold hat 2026 sein schlechtestes Jahr seit über zehn Jahren: Nach einem Rekord von etwa 5.400 US-Dollar je Unze im Januar (World Gold Council; CNBC nennt etwa 5.500) fiel der Preis Ende November kurz unter 3.500 Dollar; am 21.12. lag der Gold-Future laut Yahoo-Daten bei etwa 3.630 Dollar. Gründe sind steigende Zinsen, ein starker Dollar, nachlassende Anlegerstimmung und dass Anleger im Nahost-Konflikt Gold verkauft haben, um an Geld zu kommen. Zentralbanken kaufen weiter (675 Tonnen bis Q3), aber die australische Notenbank hat fast die Hälfte ihres Goldes verkauft. Der World Gold Council erwartet im Basisfall für 2027 eine Seitwärtsbewegung (±5 %).",
+  "makro": [
+    {
+      "thema": "Zinsen (USA)",
+      "einschaetzung": "Die Fed hat am 9.12.2026 erhöht und signalisiert weitere Erhöhungen 2027. Die 10-jährige US-Rendite liegt bei etwa 5,0 %. Laut World Gold Council kann jeder Anstieg der 10-jährigen Rendite um 0,5 Punkte den Goldpreis um etwa 10 % drücken. Höhere Zinsen machen Gold ohne laufende Erträge weniger attraktiv (CNBC).",
+      "wirkung": -1
+    },
+    {
+      "thema": "US-Dollar",
+      "einschaetzung": "Der Dollar ist 2026 stark (Euro laut Yahoo-Daten von etwa 1,18 auf 1,07 Dollar gefallen; Dollar-Index laut WGC +6,5 %). Laut World Gold Council war der stärkere Dollar ein wichtiger Grund für den Goldrückgang; jede Dollar-Aufwertung um 2 % kann Gold um etwa 3 % senken. Für Euro-Anleger fiel der Verlust kleiner aus (bis Ende November laut WGC −9,6 % in Euro statt −16,4 % in Dollar).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Die Inflation ist hoch (USA und Euroraum je 3,7 % im November). Normalerweise gilt Gold als Inflationsschutz, 2026 hat das aber nicht funktioniert, weil die Notenbanken mit Zinserhöhungen reagieren. Laut World Gold Council wirkt Inflation nur schwach auf Gold (+2 Punkte Inflation etwa +1 % Gold), und hartnäckige Inflation mit Zinsen deutlich über 5 % wäre sogar das negative Szenario für Gold.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Geopolitik",
+      "einschaetzung": "Der Iran-Krieg dauert an (CNBC, 21.12.). Laut CNBC (19.11.) hat der Nahost-Konflikt Gold aber nicht als sicheren Hafen gestärkt; Anleger haben Gold verkauft, um Liquidität zu beschaffen. BlackRock (Meinung) schreibt, Gold habe 2026 bei Verkäufen riskanter Anlagen keine Streuung geboten. Laut World Gold Council könnte ein deutlich und dauerhaft höheres geopolitisches Risiko Gold um etwa 10 % stützen. Unklar.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Zentralbank-Nachfrage",
+      "einschaetzung": "Zentralbanken haben laut World Gold Council bis zum dritten Quartal 2026 netto 675 Tonnen gekauft, und der WGC erwartet für das Gesamtjahr mindestens so viel wie 2025 sowie weitere Käufe 2027. Gegenbeispiel: Die australische Notenbank hat laut CNBC (15.12.) 36 von 80 Tonnen verkauft (erstmals seit 1997), weil Gold schwankungsanfälliger und weniger liquide sei als Devisen. Der WGC sieht das als Ausreißer. Barren- und Münznachfrage stieg in den ersten drei Quartalen um 7 % (WGC).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Anlegerstimmung und Trend",
+      "einschaetzung": "Laut World Gold Council erklärt die Anlegerstimmung (Momentum) mit etwa 26 % den größten Einzelanteil der Goldbewegungen 2026; die Schwankung stieg auf 29 %, nahe am Rekord von 2008 (31 %). Laut CNBC haben langfristige ETF-Anleger nach dem Januar-Hoch Bestände abgebaut; laut WGC gab es 2026 trotzdem fast 40 Mrd. Dollar ETF-Zuflüsse, vor allem in Europa und Asien, aber weit weniger als 2025. Der Trend ist klar abwärts (GLD laut Yahoo-Daten −17 % in 3 Monaten).",
+      "wirkung": -1
+    }
+  ],
+  "anlagen": [
+    {
+      "ticker": "GLD",
+      "stimmung": 0,
+      "begruendung": "GLD hat 2026 laut Yahoo-Daten etwa 17 % verloren und liegt rund 33 % unter dem 1-Jahres-Hoch. Gegen Gold sprechen derzeit steigende Zinsen, starker Dollar und negativer Trend. Für Gold sprechen weiterhin starke Zentralbankkäufe und die Rolle als Absicherung über lange Zeiträume. Der World Gold Council sieht den Preis nach dem Rückgang im Einklang mit den Markterwartungen und erwartet im Basisfall ±5 % für 2027 (schlechtes Szenario −10 bis −15 %, gutes Szenario +10 bis +20 %). TD Securities erwartet laut CNBC durchschnittlich 5.000 Dollar im 4. Quartal 2027 (Meinung). Die Meinungen gehen weit auseinander, daher neutral.",
+      "risiken": [
+        "Weitere Zinserhöhungen der Fed, Renditen deutlich über 5 % (WGC-Negativszenario: weitere −10 bis −15 %)",
+        "Starker US-Dollar",
+        "Sehr hohe Schwankungen 2026 (29 % laut WGC)",
+        "Gold hat 2026 nicht als Absicherung funktioniert (BlackRock, CNBC)",
+        "Andere Notenbanken könnten dem Verkauf der australischen Notenbank folgen"
+      ],
+      "chancen": [
+        "Robuste Zentralbankkäufe (675 Tonnen bis Q3 2026, WGC)",
+        "Bei Konjunkturabschwung, sinkenden Renditen und mehr Unsicherheit an den Märkten +10 bis +20 % möglich (WGC-Szenario)",
+        "Nach fast 35 % Rückgang vom Rekord (CNBC, Goldpreis; GLD laut Yahoo −33 %) günstigeres Niveau; TD Securities sieht Unterstützung bei 3.200–3.300 Dollar (Meinung)",
+        "Seit den 1970er-Jahren fast keine Korrelation zu US-Aktien und -Anleihen (State-Street-Daten laut CNBC)"
+      ]
+    },
+    {
+      "ticker": "IAU",
+      "stimmung": 0,
+      "begruendung": "IAU bildet wie GLD den Goldpreis ab und hat sich 2026 laut Yahoo-Daten praktisch gleich entwickelt (etwa −16 bis −17 % seit Jahresbeginn, −17 % in 3 Monaten). Die Einschätzung ist daher dieselbe wie bei GLD: Zinsen, Dollar und Trend sprechen dagegen, Zentralbankkäufe und mögliche spätere Zinssenkungen dafür. Neutral. Hinweis: IAU und GLD sind fast austauschbar; für die Empfehlung sollte nur einer der beiden gewählt werden.",
+      "risiken": [
+        "Weitere Zinserhöhungen und Renditen über 5 %",
+        "Starker US-Dollar",
+        "Anhaltend negativer Trend und hohe Schwankungen",
+        "Für Euro-Anleger: Währungsrisiko, da in US-Dollar notiert"
+      ],
+      "chancen": [
+        "Zentralbanken bleiben laut WGC Nettokäufer",
+        "Erholung möglich bei Konjunkturabschwung und sinkenden Renditen (WGC-Szenario)",
+        "Von CNBC befragte Experten halten etwa 2–10 % Gold im Depot für sinnvoll (Meinung)"
+      ]
+    }
+  ],
+  "quellen": [
+    {"titel": "World Gold Council: Gold Outlook 2027", "url": "https://www.gold.org/goldhub/research/gold-outlook-2027", "datum": "2026-12-10"},
+    {"titel": "CNBC (Video): Gold could decline 15% or rally 20% in 2027: World Gold Council", "url": "https://www.cnbc.com/video/2026/12/21/gold-could-decline-15percent-or-rally-20percent-in-2027-world-gold-council.html", "datum": "2026-12-21"},
+    {"titel": "CNBC: Gold is heading for its worst annual performance in more than a decade", "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html", "datum": "2026-12-10"},
+    {"titel": "CNBC: Gold's bad year is getting worse – why its price keeps falling", "url": "https://www.cnbc.com/2026/11/19/gold-prices-fall-fed-rates-dollar.html", "datum": "2026-11-19"},
+    {"titel": "CNBC: Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs", "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html", "datum": "2026-12-15"},
+    {"titel": "CNBC: Invest in gold? The price outlook for 2027 (Expertenmeinungen zur Gold-Quote)", "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html", "datum": "2026-12-14"},
+    {"titel": "Federal Reserve: FOMC-Statement vom 9.12.2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "datum": "2026-12-09"},
+    {"titel": "CNBC: 10-year Treasury yield retakes 5%", "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html", "datum": "2026-12-21"},
+    {"titel": "CNBC: Rubio confirms U.S. not close to resolving Iran war as attacks in Hormuz continue", "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html", "datum": "2026-12-21"},
+    {"titel": "U.S. Bureau of Labor Statistics: Verbraucherpreise November 2026", "url": "https://www.bls.gov/cpi/", "datum": "2026-12-10"},
+    {"titel": "Eurostat: Euro-Indikatoren (Inflation Euroraum 3,7 %)", "url": "https://ec.europa.eu/eurostat/web/euro-indicators", "datum": "2026-12-17"},
+    {"titel": "BlackRock Investment Institute: 2027 Global Investment Outlook (Meinung/Ausblick; veröffentlicht 1.12.2026 laut Presseberichten)", "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook", "datum": "2026-12-01"},
+    {"titel": "Yahoo Finance: Kursdaten 1 Jahr (eigene Abfrage, GLD, IAU, GC=F, EURUSD=X)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=1y&interval=1d", "datum": "2026-12-21"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 21.12.2026: alle 13 Quellen aufgerufen, alle erreichbar und mit passendem Datum. Bestätigt: WGC-Ausblick (10.12.) mit 675 t Zentralbankkäufen bis Q3, Basisfall ±5 %, Negativszenario −10 bis −15 % (hartnäckige Inflation, Zinsen deutlich über 5 %), Positivszenario +10 bis +20 %, Sensitivitäten (+0,5 Punkte Rendite ≈ −10 %, +2 % Dollar ≈ −3 %), Schwankung 29 % gegen 31 % (2008), Barren/Münzen +7 %; Australien 36 von 80 t (erstmals seit 1997); TD Securities 5.000 $ für Q4 2027 und 3.200–3.300 $ Unterstützung. Yahoo nachgerechnet: GLD −16,5 % seit Jahresbeginn, −33,2 % vom Hoch, −16,9 % in 3 Monaten; IAU gleich; Gold-Future 3.633 $. Geändert: (1) Rekordhoch: WGC nennt 5.405 $ (LBMA), CNBC 5.500 $ – beide Werte genannt statt nur 5.500 'laut WGC'. (2) 'Momentum erklärt den größten Teil der Verluste' korrigiert: laut WGC größter Einzelanteil mit etwa 26 %, nicht die Mehrheit. (3) 'Verkäufe von ETF-Anlegern' relativiert: laut WGC gab es 2026 netto fast 40 Mrd. $ ETF-Zuflüsse (Europa/Asien), nur deutlich weniger als 2025. (4) Gold-Quote 'Experten 3–10 %' korrigiert auf 2–10 % (State Street 2–10 %, Zacks 3–5 %, Sprott 10 %). (5) WGC-Positivszenario auf Originalwortlaut gebracht (Abschwung, sinkende Renditen, Unsicherheit – nicht ausdrücklich schwächerer Dollar). (6) 'Etwa 35 % Rückgang' als CNBC-Angabe zum Goldpreis gekennzeichnet, GLD-Wert −33 % ergänzt. (7) Euro-Sicht mit WGC-Zahlen belegt (−9,6 % in Euro). (8) Quellentitel an echte Überschriften angepasst. Keine Stimmung geändert. Offene Unsicherheiten: Goldpreis schwankt stark (29 % Schwankung), Angaben sind Tageswerte; TD-Securities- und Expertenmeinungen sind Prognosen."
+}

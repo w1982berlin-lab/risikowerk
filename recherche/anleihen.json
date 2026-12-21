@@ -1,0 +1,114 @@
+{
+  "klasse": "anleihen",
+  "stand": "2026-12-21",
+  "zusammenfassung": "Anleihen hatten 2026 ein schwieriges Jahr, weil Fed und EZB wegen hoher Inflation (USA und Euroraum je 3,7 % im November) die Zinsen wieder erhöhen. Die 10-jährige US-Rendite liegt bei etwa 5,0 %, die 30-jährige bei etwa 5,4 %; lange US-Staatsanleihen (TLT) haben 2026 laut Yahoo-Daten etwa 8 % verloren. Die gute Seite: Die höheren Renditen bringen jetzt wieder mehr laufende Zinsen. BlackRock (Meinung) bevorzugt für die nächsten 6–12 Monate kurze und mittlere statt lange US-Staatsanleihen.",
+  "makro": [
+    {
+      "thema": "Zinsen Fed (USA)",
+      "einschaetzung": "Die Fed hat am 9.12.2026 auf 4,00–4,25 % erhöht. Im Median erwarten die Mitglieder Ende 2027 4,6 % (laut CNBC sehen neun Mitglieder zwei und acht Mitglieder drei Erhöhungen 2027). Händler preisen eine Januar-Erhöhung mit etwa 83–85 % ein (CNBC). Langfristig (Median) erwartet die Fed 3,4 %. Kurzfristig belastet das Anleihekurse, besonders lange Laufzeiten.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Zinsen EZB (Euroraum)",
+      "einschaetzung": "Die EZB erhöht den Einlagensatz ab 23.12.2026 auf 2,75 % (dritte Erhöhung 2026). Sie legt sich nicht auf einen Zinspfad fest und entscheidet von Sitzung zu Sitzung. Die 2-jährige Rendite von AAA-Staatsanleihen im Euroraum stieg laut EZB-Daten von etwa 2,1 % (Ende 2025) auf etwa 3,0 % (18.12.2026), die 10-jährige von etwa 2,9–3,0 % auf etwa 3,2 %.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "USA: Verbraucherpreise +3,7 % im November, Kern +2,9 % (BLS). Die Fed erwartet für 2026 eine PCE-Inflation von 3,7 % und für 2027 von 2,4 %. Euroraum: 3,7 % im November, die EZB erwartet 3,1 % auch für 2027. John Williams, Präsident der New Yorker Fed, sieht durch KI-Investitionen einen anhaltenden Nachfrageschub, der die Preise treibt. Hohe Inflation ist schlecht für Anleihen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Höhere Renditen als Ertragsquelle",
+      "einschaetzung": "Laut BlackRock-Ausblick 2027 (Meinung) machen höhere Realzinsen laufende Zinsen wieder zu einer wichtigen Ertragsquelle bei Anleihen. BlackRock bevorzugt für die nächsten 6–12 Monate kurze und mittlere US-Staatsanleihen. Geldmarktfonds bieten laut einem von CNBC zitierten Berater derzeit 4–5 %.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Wachstum und Rezessionsrisiko",
+      "einschaetzung": "Die Fed sieht die US-Wirtschaft stark wachsen (2,9 % für 2026), also derzeit kein Rezessionsszenario, das Zinssenkungen auslösen würde. Im Euroraum ist das Wachstum schwach (EZB: 1,1 % für 2026). Laut BlackRock (Meinung) könnten Zinssenkungen wieder möglich werden, falls die KI-Investitionen nachlassen und dadurch der Inflationsdruck sinkt. Gemischt.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Angebot an Anleihen",
+      "einschaetzung": "Der Bund will 2027 laut Finanzagentur rund 596 Mrd. Euro an Wertpapieren ausgeben, so viel wie nie (laut LBBW fast ein Sechstel mehr als 2026; ein großer Teil dient der Rückzahlung fälliger Papiere). Der Markt reagierte laut LBBW kaum, LBBW erwartet aber steigende Laufzeitprämien bei langen Bundesanleihen. In den USA könnten Unternehmensanleihen-Emissionen 2027 laut Handelsblatt (Anrisstext) auf bis zu 2,4 Billionen Dollar steigen, getrieben von großen Technologiekonzernen. Mehr Angebot kann die Renditen nach oben drücken.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Geopolitik und Energie",
+      "einschaetzung": "Der Iran-Krieg und Angriffe in der Straße von Hormus halten den Ölpreis hoch (Brent etwa 89–91 Dollar am 21.12., CNBC/Yahoo). Das treibt die Inflation. Gleichzeitig würden bei einer dauerhaften Lösung der Konflikte die Energiepreise und damit der Preisdruck sinken (EZB). Unsicher.",
+      "wirkung": 0
+    }
+  ],
+  "anlagen": [
+    {
+      "ticker": "TLT",
+      "stimmung": -1,
+      "begruendung": "Lange US-Staatsanleihen (20+ Jahre) haben 2026 laut Yahoo-Daten etwa 8 % verloren. Die Fed signalisiert weitere Erhöhungen, die New Yorker Fed sieht anhaltenden Inflationsdruck durch KI-Investitionen, und die 30-jährige Rendite liegt bei etwa 5,4 % (CNBC). BlackRock (Meinung) bevorzugt ausdrücklich kurze und mittlere Laufzeiten. Lange Laufzeiten reagieren am stärksten auf steigende Zinsen. Daher leicht negativ. Hinweis: Bei einer Rezession mit Zinssenkungen würde TLT stark profitieren.",
+      "risiken": [
+        "Weitere Zinserhöhungen der Fed 2027",
+        "Inflation bleibt hoch (Fed-Prognose PCE 2026: 3,7 %)",
+        "Sehr hohe Zinsempfindlichkeit wegen langer Laufzeit",
+        "Für Euro-Anleger: Währungsrisiko, falls der Dollar schwächer wird"
+      ],
+      "chancen": [
+        "Hohe laufende Rendite (30 Jahre etwa 5,4 %)",
+        "Starke Kursgewinne möglich, falls die Wirtschaft einbricht und die Fed die Zinsen senkt",
+        "Langfristige Fed-Zinserwartung (3,4 %) liegt unter dem heutigen Zinsniveau"
+      ]
+    },
+    {
+      "ticker": "IEF",
+      "stimmung": 0,
+      "begruendung": "Mittlere US-Staatsanleihen (7–10 Jahre) haben 2026 laut Yahoo-Daten etwa 5,5 % verloren, in den letzten 3 Monaten aber kaum noch (etwa −0,5 %). Die 10-jährige Rendite liegt bei etwa 5,0 % (CNBC). BlackRock (Meinung) bevorzugt kurze und mittlere US-Staatsanleihen wegen des guten Verhältnisses von Rendite zu Zinsrisiko. Dagegen stehen weitere Fed-Erhöhungen. Gemischt, daher neutral.",
+      "risiken": [
+        "Weitere Zinserhöhungen der Fed (Januar-Erhöhung wird mit etwa 83–85 % erwartet)",
+        "Anhaltend hohe Inflation",
+        "Für Euro-Anleger: Währungsrisiko"
+      ],
+      "chancen": [
+        "Laufende Rendite um 5 % (10 Jahre)",
+        "Weniger zinsempfindlich als lange Anleihen",
+        "Von BlackRock bevorzugter Laufzeitbereich (Meinung)",
+        "Kursgewinne bei späteren Zinssenkungen möglich"
+      ]
+    },
+    {
+      "ticker": "EXHE.DE",
+      "stimmung": 0,
+      "begruendung": "Wichtig: EXHE.DE ist laut Yahoo der 'iShares Pfandbriefe UCITS ETF (DE)' – er enthält deutsche Pfandbriefe (durch Hypotheken oder Staatskredite besicherte Bankanleihen), keine Bundesanleihen. Er notiert in Euro, hat also kein Währungsrisiko. 2026 laut Yahoo-Daten etwa −1,2 bis −1,4 %, in den letzten 3 Monaten +1,0 %; der größte Rückgang vom 1-Jahres-Hoch beträgt nur etwa 3 %. Die Euro-Renditen sind 2026 gestiegen (AAA-Staatsanleihen 2 Jahre: etwa 2,1 % auf 3,0 %, EZB-Daten), was mehr laufenden Ertrag bringt. Gegenwind: Die EZB erhöht weiter, die Inflation von 3,7 % liegt über diesen Renditen, und das Rekord-Emissionsvolumen des Bundes 2027 könnte die Euro-Renditen allgemein nach oben drücken (wirkt auf Pfandbriefe nur indirekt). Neutral.",
+      "risiken": [
+        "Weitere EZB-Zinserhöhungen",
+        "Inflation (3,7 % im November) liegt über den Euro-AAA-Renditen (2 J. etwa 3,0 %, 10 J. etwa 3,2 %), real also möglicher Verlust",
+        "Rekord-Emissionen des Bundes 2027 (~596 Mrd. Euro) könnten das allgemeine Zinsniveau anheben (indirekte Wirkung auf Pfandbriefe)",
+        "Kein Staatspapier: zusätzliches, wenn auch durch Sicherheiten gemindertes Bankenrisiko"
+      ],
+      "chancen": [
+        "Kein Währungsrisiko für Euro-Anleger",
+        "Geringe Schwankungen 2026 (Yahoo-Daten), eher stabilisierender Baustein",
+        "Höhere Euro-Renditen als zu Jahresbeginn",
+        "EZB-Prognose: Inflation sinkt bis 2029 auf 2,0 %"
+      ]
+    }
+  ],
+  "quellen": [
+    {"titel": "Federal Reserve: FOMC-Statement vom 9.12.2026", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "datum": "2026-12-09"},
+    {"titel": "Federal Reserve: Projektionen (Summary of Economic Projections) Dezember 2026", "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm", "datum": "2026-12-09"},
+    {"titel": "EZB: Geldpolitische Erklärung vom 17.12.2026", "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html", "datum": "2026-12-17"},
+    {"titel": "EZB: Leitzinsen (Übersicht der Zinsänderungen)", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html", "datum": "2026-12-21"},
+    {"titel": "EZB Data Portal: Zinsstrukturkurve AAA-Staatsanleihen Euroraum, 10 Jahre (2-, 30-jährig analog abgefragt)", "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?format=csvdata", "datum": "2026-12-18"},
+    {"titel": "U.S. Bureau of Labor Statistics: Verbraucherpreise November 2026", "url": "https://www.bls.gov/cpi/", "datum": "2026-12-10"},
+    {"titel": "Eurostat: Euro-Indikatoren (Inflation Euroraum 3,7 %)", "url": "https://ec.europa.eu/eurostat/web/euro-indicators", "datum": "2026-12-17"},
+    {"titel": "CNBC: 10-year Treasury yield retakes 5%", "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html", "datum": "2026-12-21"},
+    {"titel": "CNBC: Stocks rise to start holiday week as tech shares continue comeback (FedWatch 85 %)", "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html", "datum": "2026-12-21"},
+    {"titel": "CNBC: Fed raises rates, signals two more hikes coming in 2027 (Live-Ticker)", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html", "datum": "2026-12-09"},
+    {"titel": "CNBC: New York Fed President Williams says AI-driven inflation likely will require higher interest rates", "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html", "datum": "2026-12-18"},
+    {"titel": "CNBC: Gold's bad year is getting worse – why its price keeps falling (Angabe Geldmarktfonds 4–5 %)", "url": "https://www.cnbc.com/2026/11/19/gold-prices-fall-fed-rates-dollar.html", "datum": "2026-11-19"},
+    {"titel": "CNBC: Rubio confirms U.S. not close to resolving Iran war as attacks in Hormuz continue", "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html", "datum": "2026-12-21"},
+    {"titel": "LBBW Research: Emissionsplanung 2027 des deutschen Staates am Anleihemarkt (Rekord ~596 Mrd. Euro)", "url": "https://www.lbbw.de/artikel/news-und-einschaetzungen/emissionsplanung-2027-des-deutschen-staates-am-anleihemarkt_anv5rxw282_d.html", "datum": "2026-12-17"},
+    {"titel": "Handelsblatt: Märkte-Übersicht (Anrisstext 'Hyperscaler treiben Anleiheemissionen'; Datum = Abrufdatum)", "url": "https://www.handelsblatt.com/finanzen/maerkte/", "datum": "2026-12-21"},
+    {"titel": "BlackRock Investment Institute: 2027 Global Investment Outlook (Meinung/Ausblick; veröffentlicht 1.12.2026 laut Presseberichten)", "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook", "datum": "2026-12-01"},
+    {"titel": "Yahoo Finance: Kursdaten 1 Jahr (eigene Abfrage, TLT, IEF, EXHE.DE, ^TNX, ^TYX, BZ=F) und Fondsname EXHE.DE", "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=1y&interval=1d", "datum": "2026-12-21"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 21.12.2026: alle 15 ursprünglichen Quellen aufgerufen. Bestätigt: Fed 4,00–4,25 %, Median 2027 4,6 %, langfristig 3,4 %, PCE 2026 3,7 % / 2027 2,4 %; Dot-Plot 9 Mitglieder zwei, 8 Mitglieder drei Erhöhungen; EZB-Einlagensatz 2,75 % ab 23.12. (dritte Erhöhung 2026); US-Rendite 10 J. 5,02 %, 30 J. 5,40 % (CNBC und Yahoo ^TNX/^TYX); EZB-AAA-Renditen 2 J. 2,11 % auf 2,97 %, 10 J. 2,95 % auf 3,24 % selbst abgefragt; TLT −8,2 %, IEF −5,7 % (3 Monate −0,5 %), EXHE.DE −1,4 % seit 30.12.2025 (−1,2 % ab erstem Kurs 2026) selbst nachgerechnet; BlackRock-Aussagen (6–12 Monate kurze/mittlere US-Staatsanleihen) im Originaltext gefunden. Geändert: (1) Handelsblatt-Artikel 'Rekordvolumen 2027' entfernt (Volltext nicht abrufbar, Datum war falsch: erschien 17.12., nicht 21.12.) und ersetzt durch LBBW-Analyse vom 17.12.2026 mit Zahlen (~596 Mrd. Euro, fast ein Sechstel mehr als 2026, großer Teil Refinanzierung; Marktreaktion gering). 'Rekord-Neuverschuldung' korrigiert zu 'Rekord-Emissionsvolumen'. (2) EXHE.DE klar als Pfandbrief-ETF beschrieben, nicht als Bundesanleihen-ETF; Wirkung der Bund-Emissionen nur indirekt; Risiko 'kein Staatspapier' ergänzt. (3) 'Inflation liegt über der Anleiherendite' auf belegte AAA-Renditen bezogen (Pfandbrief-Rendite selbst nicht geprüft). (4) 'Fed-Präsident Williams' korrigiert zu 'Präsident der New Yorker Fed'. (5) BlackRock-Zinssenkungs-Aussage präzisiert (Bedingung: nachlassende KI-Investitionen). (6) Geldmarkt 4–5 % als Aussage eines Beraters gekennzeichnet; CNBC-Titel korrigiert. (7) CNBC-Börsenartikel als Quelle für 85 % ergänzt. (8) 10-jährige AAA-Rendite Jahresbeginn auf 2,9–3,0 % präzisiert. Keine Stimmung geändert (TLT −1 bleibt gut begründet). Offene Unsicherheiten: Hyperscaler-Zahl 2,4 Billionen Dollar nur aus Handelsblatt-Anrisstext; aktuelle Rendite des Pfandbrief-ETFs nicht direkt geprüft."
+}

@@ -1,0 +1,166 @@
+{
+  "klasse": "aktien",
+  "stand": "2026-12-21",
+  "zusammenfassung": "Die Aktienmärkte haben sich im Dezember 2026 nach Verlusten im Herbst etwas erholt, liegen aber unter ihren Jahreshochs (S&P-500-ETF SPY rund 6 % unter dem 1-Jahres-Hoch, Nasdaq-ETF QQQ rund 11 %, Schwellenländer-ETF EEM rund 19 %). Gegenwind kommt von steigenden Zinsen: Die US-Notenbank Fed hat am 9.12. erhöht und signalisiert mindestens zwei weitere Erhöhungen 2027, die EZB hat am 17.12. ebenfalls erhöht. Dazu kommen der Krieg mit Iran samt Angriffen auf Schiffe in der Straße von Hormus und Zweifel, ob sich die riesigen KI-Investitionen lohnen. Rückenwind: Analysten erwarten für 2027 weiter stark steigende Unternehmensgewinne.",
+  "makro": [
+    {
+      "thema": "Zinsen Fed (USA)",
+      "einschaetzung": "Die Fed hat am 9.12.2026 den Leitzins um 0,25 Punkte auf 4,00–4,25 % erhöht (12:0 Stimmen). Im Median erwarten die Mitglieder für Ende 2027 einen Leitzins von 4,6 %, also weitere Erhöhungen. Laut CNBC preisen Händler eine Erhöhung im Januar mit etwa 83–85 % Wahrscheinlichkeit ein. John Williams, Präsident der New Yorker Fed, sagt, KI-Investitionen erzeugen eine starke Nachfrage, die höhere Zinsen nötig machen dürfte. Höhere Zinsen belasten Aktienbewertungen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Zinsen EZB (Euroraum)",
+      "einschaetzung": "Die EZB hat am 17.12.2026 alle Leitzinsen um 0,25 Punkte erhöht, der Einlagensatz steigt ab 23.12. auf 2,75 %. Es ist die dritte Erhöhung 2026 (Juni, September, Dezember). Die EZB legt sich für die Zukunft nicht fest und entscheidet von Sitzung zu Sitzung. Für europäische Aktien eher Gegenwind.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Die Inflation ist auf beiden Seiten des Atlantiks hoch: USA 3,7 % im November (Kerninflation 2,9 %, Quelle BLS), Euroraum ebenfalls 3,7 % im November (Energie +17,9 %, ohne Energie und Nahrung 2,4 %; Eurostat/EZB). Die EZB erwartet 3,1 % für 2027 und erst 2029 wieder 2,0 %. Die Fed erwartet für 2027 eine PCE-Inflation von 2,4 %. Hohe Inflation hält die Zinsen hoch.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wachstum und Rezessionsrisiko",
+      "einschaetzung": "Die USA wachsen laut Fed 'in einem starken Tempo' (Prognose 2,9 % für 2026, 2,5 % für 2027, Arbeitslosenquote etwa 4,1–4,2 %). Eine Rezession ist in den Prognosen der Fed nicht zu sehen. Im Euroraum ist das Wachstum schwach: Die EZB erwartet 1,1 % für 2026 und 1,4 % für 2027, im dritten Quartal gab es nur +0,2 %. Gemischtes Bild.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Unternehmensgewinne",
+      "einschaetzung": "Laut FactSet (18.12.2026) erwarten Analysten für die S&P-500-Firmen 2027 ein Gewinnwachstum von 16,4 % und ein Umsatzwachstum von 9,9 %, angeführt von Technologie und Gesundheit. Aber: FactSet zeigt, dass die Schätzungen ein Jahr im Voraus in den letzten 25 Jahren im Schnitt 5,9 % zu hoch waren (ohne die Ausnahmejahre 2001, 2008, 2009 und 2020 nur 0,6 %). Grundsätzlich Rückenwind.",
+      "wirkung": 1
+    },
+    {
+      "thema": "KI-Boom und Bewertungen",
+      "einschaetzung": "Laut Handelsblatt (21.12.2026) sind sich viele Anleger unsicher, ob und wann sich die gewaltigen KI-Investitionen auszahlen; Hedgefonds setzen auch auf Aktien abseits von KI. Die EZB nennt einen weiteren Rückgang bei KI-Aktienbewertungen ausdrücklich als Risiko. BlackRock (Ausblick 2027, Meinung) geht dagegen bei US-Aktien auf Übergewichten und setzt auf Firmen, die KI wirklich nutzen. Unklar, daher neutral.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Geopolitik und Energie",
+      "einschaetzung": "Der Krieg zwischen den USA und Iran dauert an. Laut CNBC bestätigte US-Außenminister Rubio am 21.12., dass man einer Lösung nicht nahe ist; in der Straße von Hormus wurden erneut Tanker getroffen. Brent-Öl kostete am 21.12. etwa 89–91 US-Dollar (CNBC/Yahoo; Jahresbeginn laut Yahoo-Daten etwa 61). Die EZB spricht von einem Energieschock seit März 2026, der länger anhält als gedacht. Ein Ölexperte erwartet 2027 ein Überangebot an Öl und Preise von 80–85 Dollar, falls sich die Schifffahrt entspannt, aber 95–100 Dollar, falls die Angriffe zunehmen (Meinung). Insgesamt Belastung, besonders für Europa.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Dollar und Euro",
+      "einschaetzung": "Der Euro ist 2026 gegenüber dem Dollar deutlich gefallen: von etwa 1,18 auf etwa 1,07 US-Dollar (Yahoo-Daten, rund −9 %). Für Anleger in Euro haben Dollar-Anlagen dadurch zusätzlich gewonnen. Wenn sich der Trend umkehrt, verlieren Dollar-Anlagen in Euro gerechnet. Schwellenländer leiden oft unter einem starken Dollar (allgemeiner Zusammenhang). Wirkung je nach Anlage unterschiedlich, daher neutral.",
+      "wirkung": 0
+    }
+  ],
+  "anlagen": [
+    {
+      "ticker": "URTH",
+      "stimmung": 0,
+      "begruendung": "Der MSCI-World-ETF liegt 2026 laut Yahoo-Daten etwa 6 % im Plus, aber rund 6 % unter dem Stand von vor 3 Monaten und etwa 7 % unter dem 1-Jahres-Hoch. Starke Gewinnerwartungen (FactSet +16,4 % für 2027 im S&P 500, dem größten Teil des Index) stehen gegen steigende Zinsen in den USA und Europa, hohe Inflation und den Iran-Krieg. Die Lage ist gemischt, daher neutral.",
+      "risiken": [
+        "Weitere Zinserhöhungen der Fed 2027 (mindestens zwei signalisiert)",
+        "10-jährige US-Rendite über 5 % als Konkurrenz zu Aktien",
+        "Weiterer Rückgang bei KI-Aktien, die im Index stark gewichtet sind (EZB nennt dieses Risiko)",
+        "Eskalation im Iran-Krieg und höhere Ölpreise"
+      ],
+      "chancen": [
+        "Erwartetes Gewinnwachstum im S&P 500 von 16,4 % für 2027 (FactSet)",
+        "Breite Streuung über viele Länder und Branchen",
+        "Erholung im Dezember nach Kursverlusten im Herbst"
+      ]
+    },
+    {
+      "ticker": "SPY",
+      "stimmung": 0,
+      "begruendung": "Der S&P 500 hat sich im Dezember erholt (laut CNBC +3,3 % in der Woche bis 18.12.), liegt aber rund 6 % unter dem 1-Jahres-Hoch (Yahoo-Daten). Für 2027 werden 16,4 % mehr Gewinn erwartet (FactSet), BlackRock geht auf Übergewichten (Meinung). Dagegen: Die Fed erhöht weiter, die 10-jährige Rendite liegt bei etwa 5 % – laut einem Vermögensverwalter bei CNBC wäre eine Rendite über 5 % ein stärkerer Gegenwind – und Analysten-Schätzungen waren historisch im Schnitt zu hoch. Neutral.",
+      "risiken": [
+        "Zinserhöhung im Januar wird mit etwa 83–85 % Wahrscheinlichkeit erwartet (CME FedWatch laut CNBC)",
+        "Gewinnschätzungen könnten zu optimistisch sein (historisch im Schnitt 5,9 % zu hoch laut FactSet)",
+        "Hohe Abhängigkeit von großen Technologiewerten",
+        "Für Euro-Anleger: Verlust, falls der Dollar wieder schwächer wird"
+      ],
+      "chancen": [
+        "Starke US-Wirtschaft laut Fed (Wachstumsprognose 2,9 % für 2026)",
+        "Erwartete Nettogewinnmarge von 16,4 % für 2027, der höchste Wert seit Beginn der FactSet-Messung 2008",
+        "BlackRock geht bei US-Aktien auf Übergewichten (Meinung)"
+      ]
+    },
+    {
+      "ticker": "EXS1.DE",
+      "stimmung": 0,
+      "begruendung": "Der DAX liegt 2026 laut Yahoo-Daten etwa 5 % im Plus und nur rund 4 % unter dem 1-Jahres-Hoch; laut Handelsblatt pendelte er im Dezember um die 25.000 Punkte. Gleichzeitig ist das Umfeld für Europa schwierig: EZB-Zinserhöhung, schwaches Wachstum (EZB-Prognose 1,1 % für 2026) und ein anhaltender Energieschock. Laut Handelsblatt belasteten sinkende Einkaufsmanagerindizes und schwache Konjunkturdaten zeitweise. Neutral.",
+      "risiken": [
+        "Hohe Energiepreise treffen die energieintensive deutsche Industrie",
+        "Weitere EZB-Zinserhöhungen möglich",
+        "Schwaches Wachstum im Euroraum (Q3 nur +0,2 %)",
+        "Neue Handelskonflikte könnten Investitionen und Exporte belasten (laut EZB)"
+      ],
+      "chancen": [
+        "DAX hat sich 2026 relativ stabil gehalten (Yahoo-Daten)",
+        "Schwacher Euro (rund −9 % gegen den Dollar) kann Exporte verbilligen (allgemeiner Zusammenhang)"
+      ]
+    },
+    {
+      "ticker": "EEM",
+      "stimmung": -1,
+      "begruendung": "Der Schwellenländer-ETF ist in den letzten 3 Monaten laut Yahoo-Daten um etwa 17 % gefallen und liegt rund 19 % unter dem 1-Jahres-Hoch (seit Jahresbeginn aber noch etwa +5 %). Laut Handelsblatt (21.12.2026) hat der MSCI China 2026 bis Mitte Dezember etwa 21 % in Dollar verloren – wegen schwacher Binnennachfrage und Handelskonflikt mit den USA, trotz staatlicher Stützung; die Erwartungen für 2027 sind zurückhaltend. Ein starker Dollar und steigende US-Zinsen sind meist Gegenwind für Schwellenländer. Daher leicht negativ.",
+      "risiken": [
+        "China-Schwäche trotz staatlicher Hilfen (Handelsblatt)",
+        "Starker US-Dollar und steigende US-Zinsen",
+        "Handelskonflikte mit den USA",
+        "Hohe Schwankungen, klarer Abwärtstrend in den letzten Monaten"
+      ],
+      "chancen": [
+        "Breiter Schwellenländer-Index lag laut Handelsblatt 2026 trotzdem leicht im Plus (etwa +2 %)",
+        "Nach starkem Rückgang günstigerer Einstieg möglich"
+      ]
+    },
+    {
+      "ticker": "VGK",
+      "stimmung": 0,
+      "begruendung": "Der Europa-ETF (in US-Dollar gehandelt) liegt 2026 laut Yahoo-Daten etwa auf Vorjahresniveau (0 bis −1 %) und rund 10 % unter dem 1-Jahres-Hoch. Ein Teil der Schwäche kommt vom schwächeren Euro (rund −9 % gegen den Dollar); in Euro gerechnet sahen europäische Aktien besser aus (DAX etwa +5 %). Gegenwind sind der Energieschock, EZB-Zinserhöhungen und schwaches Wachstum. Gemischt, daher neutral.",
+      "risiken": [
+        "Energieschock trifft Europa (EZB: länger anhaltend als erwartet)",
+        "Schwaches Wirtschaftswachstum im Euroraum",
+        "Weitere EZB-Zinserhöhungen",
+        "Währungseffekte, da der ETF in US-Dollar notiert"
+      ],
+      "chancen": [
+        "Bei einer dauerhaften Lösung der Konflikte könnten Wachstum höher und Energiepreise niedriger ausfallen (laut EZB)",
+        "Geringerer Anteil an KI-Aktien als US-Indizes"
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "stimmung": 0,
+      "begruendung": "Der Nasdaq-100-ETF liegt 2026 laut Yahoo-Daten etwa 10 % im Plus, aber rund 11 % unter dem 1-Jahres-Hoch. Laut CNBC hat sich Tech in der Woche bis 18.12. stark erholt (Nasdaq Composite +5,5 %). Gleichzeitig zweifeln viele Anleger, ob sich die KI-Investitionen lohnen (Handelsblatt), und der Präsident der New Yorker Fed sieht KI-Ausgaben als Inflationstreiber, was die Zinsen hoch halten könnte. Technologie soll laut FactSet 2027 das Gewinnwachstum anführen. Chancen und Risiken halten sich die Waage.",
+      "risiken": [
+        "Zweifel an der Rentabilität der KI-Investitionen (Handelsblatt, EZB)",
+        "Technologiewerte reagieren stark auf steigende Zinsen",
+        "Hohe Konzentration auf wenige große Firmen",
+        "Laut FactSet sollen die 'Magnificent 7' 2027 erstmals seit 2022 schwächer wachsen als die übrigen 493 S&P-500-Firmen (14,0 % gegen 17,3 %)"
+      ],
+      "chancen": [
+        "IT-Sektor soll 2027 das Gewinnwachstum im S&P 500 anführen (FactSet)",
+        "Starke Erholung im Dezember",
+        "BlackRock setzt auf breitere KI-Nutzung (Meinung)"
+      ]
+    }
+  ],
+  "quellen": [
+    {"titel": "Federal Reserve: FOMC-Statement vom 9.12.2026 (Zinserhöhung auf 4–4,25 %)", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "datum": "2026-12-09"},
+    {"titel": "Federal Reserve: Projektionen (Summary of Economic Projections) Dezember 2026", "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm", "datum": "2026-12-09"},
+    {"titel": "EZB: Geldpolitische Erklärung vom 17.12.2026", "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html", "datum": "2026-12-17"},
+    {"titel": "EZB: Leitzinsen (Übersicht der Zinsänderungen)", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html", "datum": "2026-12-21"},
+    {"titel": "EZB: Eurosystem-Projektionen Dezember 2026 (Wachstumsprognose nur für 2026 angehoben, 2027 unverändert)", "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html", "datum": "2026-12-17"},
+    {"titel": "U.S. Bureau of Labor Statistics: Verbraucherpreise November 2026", "url": "https://www.bls.gov/cpi/", "datum": "2026-12-10"},
+    {"titel": "Eurostat: Euro-Indikatoren (Inflation Euroraum 3,7 %)", "url": "https://ec.europa.eu/eurostat/web/euro-indicators", "datum": "2026-12-17"},
+    {"titel": "FactSet: S&P 500 CY 2027 Earnings Preview – Analysts Expect Earnings Growth of 16.4%", "url": "https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4", "datum": "2026-12-18"},
+    {"titel": "FactSet: Are Industry Analysts Overestimating S&P 500 EPS For 2027?", "url": "https://insight.factset.com/are-industry-analysts-overestimating-sp-500-eps-for-2027", "datum": "2026-12-04"},
+    {"titel": "CNBC: Stocks rise to start holiday week as tech shares continue comeback", "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html", "datum": "2026-12-21"},
+    {"titel": "CNBC: 10-year Treasury yield retakes 5%", "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html", "datum": "2026-12-21"},
+    {"titel": "CNBC: Fed raises rates, signals two more hikes coming in 2027 (Live-Ticker)", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html", "datum": "2026-12-09"},
+    {"titel": "CNBC: New York Fed President Williams says AI-driven inflation likely will require higher interest rates", "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html", "datum": "2026-12-18"},
+    {"titel": "CNBC: Rubio confirms U.S. not close to resolving Iran war as attacks in Hormuz continue", "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html", "datum": "2026-12-21"},
+    {"titel": "CNBC (Video, Meinung eines Ölexperten): Oil surplus looms in 2027 on rising supply, weak Asian demand", "url": "https://www.cnbc.com/video/2026/12/21/oil-surplus-looms-in-2027-on-rising-supply-weak-asian-demand-expert.html", "datum": "2026-12-20"},
+    {"titel": "Handelsblatt: Geldanlage – Auf welche fünf Aktien setzen Hedgefonds abseits von KI?", "url": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-auf-welche-fuenf-aktien-setzen-hedgefonds-abseits-von-ki/100274084.html", "datum": "2026-12-21"},
+    {"titel": "Handelsblatt: Chinas Aktienmarkt enttäuscht trotz staatlicher Hilfe – wird es 2027 besser?", "url": "https://www.handelsblatt.com/finanzen/maerkte/anlage-chinas-aktienmarkt-enttaeuscht-trotz-staatlicher-hilfe/100273675.html", "datum": "2026-12-21"},
+    {"titel": "Handelsblatt: Märkte-Übersicht (DAX-Anrisstexte Dezember 2026; Datum = Abrufdatum)", "url": "https://www.handelsblatt.com/finanzen/maerkte/", "datum": "2026-12-21"},
+    {"titel": "BlackRock Investment Institute: 2027 Global Investment Outlook (Meinung/Ausblick; veröffentlicht 1.12.2026 laut Presseberichten)", "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook", "datum": "2026-12-01"},
+    {"titel": "Yahoo Finance: Kursdaten 1 Jahr (eigene Abfrage, URTH, SPY, EXS1.DE, EEM, VGK, QQQ, ^GDAXI, EURUSD=X, BZ=F)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1y&interval=1d", "datum": "2026-12-21"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 21.12.2026: alle 19 Quellen aufgerufen, alle erreichbar und passend zum Datum. Kursdaten (Yahoo, 1 Jahr) selbst nachgerechnet: SPY −6,1 % vom Hoch, QQQ −10,8 %, EEM −16,5 % in 3 Monaten und −19,3 % vom Hoch, DAX +5,3 % seit Jahresbeginn, EURUSD 1,175 auf 1,070, Brent 88,6 (CNBC: 90,6). Fed (4,00–4,25 %, 12:0, Median 2027 4,6 %), EZB (Einlagensatz 2,75 % ab 23.12., dritte Erhöhung 2026), Inflation USA/Euroraum 3,7 %, FactSet 16,4 % / 9,9 % / 5,9 % bestätigt. Geändert: (1) '34,4 % Gewinnwachstum 2026' entfernt – steht nicht im zitierten FactSet-Artikel, nur in einem Linktext. (2) 'Fed-Präsident Williams' korrigiert zu 'Präsident der New Yorker Fed'. (3) Chance 'EZB hat Wachstumsprognosen leicht angehoben' bei EXS1.DE und VGK entfernt – laut EZB-Projektionen nur 2026 angehoben (wegen Irland-Daten), 2027 unverändert; Quelle ergänzt. (4) EEM-Chance 'Analysten sehen in China 2027 Chancen' entfernt – Handelsblatt schreibt, die Erwartungen sind zurückhaltend. (5) VGK: 'etwa 1 % im Minus' zu '0 bis −1 %' präzisiert; 'Europa profitiert besonders' auf EZB-Wortlaut zurückgeführt. (6) Ölexperte: Aussage vervollständigt (80–85 $ bei Entspannung, 95–100 $ bei mehr Angriffen). (7) Rubio-Zitat und 'Iran greift Tanker an' vorsichtiger formuliert (laut CNBC wurden Tanker getroffen, teils durch Minen). (8) Margen-Chance bei SPY klarer formuliert, Magnificent-7-Vergleich präzisiert (gegen die übrigen 493 Firmen). (9) Handelsblatt-Titel korrigiert. (10) BlackRock-Datum 1.12.2026 durch mehrere Presseberichte bestätigt. 'Schwacher Euro hilft Exporten' als allgemeiner Zusammenhang ohne Quelle gekennzeichnet. Keine Stimmung geändert. Offene Unsicherheiten: Handelsblatt-Märkte-Übersicht ist eine wechselnde Seite (nur Anrisstexte); Kursangaben ändern sich täglich; Prognosen von BlackRock und FactSet sind Meinungen bzw. Schätzungen."
+}

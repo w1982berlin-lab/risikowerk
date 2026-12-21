@@ -1,0 +1,185 @@
+{
+  "klasse": "immobilien",
+  "stand": "2026-12-21",
+  "zusammenfassung": "Immobilien leiden unter wieder steigenden Zinsen: Fed und EZB haben im Dezember 2026 erhöht, die 10-jährige US-Rendite liegt über 5 %, die 10-jährige Bundesanleihe bei rund 3,2 %. In Deutschland geben Kaufpreise leicht nach und Käufer bekommen Rabatte, die Bauzinsen sind seit Oktober aber etwas gesunken (gut 4 %). Die Branchenstimmung ist gefallen, Neubau lohnt sich kaum, Angebotsmieten steigen wegen Wohnungsmangel. US-REITs haben 2026 gut abgeschnitten, aber 2027 werden viele Gewerbekredite fällig, vor allem Büros haben Refinanzierungs-Probleme.",
+  "makro": [
+    {
+      "thema": "Zinsen EZB",
+      "einschaetzung": "Die EZB hat am 17.12.2026 den Einlagesatz auf 2,75 % erhöht, die dritte Erhöhung 2026, wegen des Energie-Schocks. Sie legt sich nicht auf weitere Schritte fest. Höhere Zinsen verteuern Kredite und drücken Immobilienwerte.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Zinsen USA und Anleiherenditen",
+      "einschaetzung": "Die Fed hat am 9.12.2026 auf 4,00 bis 4,25 % erhöht. Die 10-jährige US-Rendite liegt bei rund 5,0 %. Händler sehen eine Wahrscheinlichkeit von rund 83 % für eine weitere Erhöhung im Januar. Ein Marktbericht erwartet, dass US-Hypothekenzinsen auch 2027 über 7 % bleiben könnten (Prognose). Das belastet zinsempfindliche REITs.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Bauzinsen Deutschland",
+      "einschaetzung": "10-jährige Baukredite kosten laut Interhyp im Schnitt rund 4,1 % (Topangebote knapp unter 4 %). Seit dem Hoch Anfang Oktober sind sie um etwa 0,3 Punkte gesunken. Dr. Klein erwartet für das erste Halbjahr 2027 eher seitwärts (3,8 bis 4,5 %, Prognose). Das Niveau bleibt hoch.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wohnungspreise Deutschland",
+      "einschaetzung": "Laut Europace-Hauspreisindex (EPX) sanken die Preise im November 2026 leicht: Gesamtindex -0,55 % zum Vorjahr, Eigentumswohnungen -1,62 %, Bestandshäuser -1,64 %, nur Neubauhäuser +1,33 %. Interhyp meldet seit Juli rund 2 % günstigere Preise und Rabatte von 3,5 % (Wohnungen) bis 5,3 % (Häuser). Experten zweifeln, ob die Indizes die echten, eventuell tieferen Preise zeigen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Stimmung und Neubau in Deutschland",
+      "einschaetzung": "Der Immobilienstimmungsindex von IW und ZIA fiel im 4. Quartal 2026 auf -4,9 Punkte, für Wohnen auf -15,1. Neubau lohnt sich kaum: Vonovia zieht sich aus dem Neubau zurück und wickelt die Tochter Buwog ab. Für 2026 werden nur rund 185.000 (Prognose laut WirtschaftsWoche) bis 190.000 (IW) fertige Wohnungen erwartet, gebraucht würden etwa 320.000 pro Jahr. Die Deutsche Pfandbriefbank erwartet in den nächsten 12 bis 18 Monaten keine nachhaltige Erholung.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Mieten und Wohnungsmangel",
+      "einschaetzung": "Angebotsmieten lagen im November laut Value AG (im EPX-Bericht) rund 3,2 % über dem Vorjahr; 87 % der befragten Bestandshalter im Wohnsegment der IW/ZIA-Umfrage erwarten steigende Mieten wegen Knappheit. Das stützt die Einnahmen von Vermietern. Gleichzeitig hat der Bundestag am 17.12.2026 strengere Regeln beschlossen (Indexmieten in angespannten Märkten begrenzt, Kurzzeitmiete auf 6 Monate begrenzt, mit Verlängerung um 4 Monate).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Gewerbeimmobilien und Refinanzierung",
+      "einschaetzung": "In den USA werden 2027 über 640 Mrd. US-Dollar Gewerbe-Immobilienkredite fällig. Laut CRED iQ können 42 % der getesteten festverzinsten CMBS-Kredite mit Fälligkeit 2027 nicht ohne frisches Eigenkapital refinanziert werden, Büros machen 60 % der Lücke aus. In Deutschland sanken Büropreise im 3. Quartal 2026 um 3,9 % zum Vorjahr. Offene Immobilienfonds hatten 2026 hohe Abflüsse (rund 5,1 Mrd. Euro in neun Monaten).",
+      "wirkung": -1
+    }
+  ],
+  "anlagen": [
+    {
+      "ticker": "VNQ",
+      "stimmung": 0,
+      "begruendung": "US-REITs erzielten 2026 bis zum 11.12. laut Altus Group eine Gesamtrendite von 14,2 % und lagen damit klar vor dem S&P 500 (4,4 %). Dagegen stehen 10-jährige US-Renditen über 5 %, eine erwartete weitere Fed-Erhöhung und eine große Welle fälliger Gewerbekredite 2027 mit Problemen vor allem bei Büros. Rechenzentrums-REITs waren zuletzt stark. Lage gemischt, daher 0.",
+      "risiken": [
+        "10-jährige US-Rendite über 5 % macht Anleihen zur starken Konkurrenz für REIT-Dividenden",
+        "Weitere Fed-Zinserhöhung im Januar wird erwartet",
+        "Über 640 Mrd. US-Dollar Gewerbekredite werden 2027 fällig; Büro-Kredite oft nicht refinanzierbar",
+        "Institutionelle Immobilienwerte stiegen im letzten Jahr nur um 0,4 % (NCREIF), die Rendite kam fast nur aus Mieteinnahmen"
+      ],
+      "chancen": [
+        "REITs schlugen 2026 bis 11.12. den Gesamtmarkt deutlich (14,2 % gegen 4,4 % laut Altus Group)",
+        "Rechenzentrums-REITs zuletzt stark; Industrie-Kredite mit nur 7 % Refinanzierungs-Ausfallquote laut CRED iQ",
+        "Sinken die Anleiherenditen, könnten REIT-Bewertungen profitieren (JPMorgan-Ausblick, Meinung)"
+      ]
+    },
+    {
+      "ticker": "VNA.DE",
+      "stimmung": -1,
+      "begruendung": "Vonovia verlor 2026 bis Mitte Dezember rund 26 % und gehört zu den größten DAX-Verlierern. Gründe laut Der Aktionär: steigende Zinsen und Refinanzierungskosten, hohe Schulden, langsamer Schuldenabbau, beim operativen Ergebnis nur noch untere Hälfte der Prognosespanne erwartet, Sorge um Enteignungen in Berlin. Neue Mietrechtsregeln begrenzen Indexmieten. Positiv: Wohnungsmangel und steigende Angebotsmieten, Bauzinsen seit Oktober etwas gesunken. Überwiegend negativ, daher -1.",
+      "risiken": [
+        "Hohe Verschuldung, Refinanzierung wird bei steigenden EZB-Zinsen teurer",
+        "Für 2026 nur noch untere Hälfte der Ergebnis-Spanne erwartet; Schuldenabbau langsamer als erhofft",
+        "Strengere Mietregeln (Mietrechtspaket II) und Enteignungsdebatte in Berlin",
+        "Branchenstimmung Wohnen im IW/ZIA-Index stark gefallen (-15,1); Kaufpreise geben leicht nach"
+      ],
+      "chancen": [
+        "Starker Wohnungsmangel: Fertigstellungen weit unter dem Bedarf, Angebotsmieten zuletzt rund 3 % über Vorjahr",
+        "Bauzinsen seit Oktober um etwa 0,3 Punkte gesunken",
+        "Ende des teuren Neubaugeschäfts (BUWOG) kann Kosten senken (Kommentar-Einschätzung)"
+      ]
+    },
+    {
+      "ticker": "REET",
+      "stimmung": 0,
+      "begruendung": "REET streut weltweit über viele Immobilien-Aktien, auch US-REITs. Weltweit steigen die Zinsen (Fed, EZB, Bank of Japan auf 1,5 %), was belastet. US-REITs hatten aber ein gutes Jahr 2026, und die breite Streuung über Länder und Sektoren (z. B. Rechenzentren, Logistik) mildert Einzelrisiken. Für einen globalen Gesamtblick fehlen belastbare Daten, daher vorsichtig 0.",
+      "risiken": [
+        "Zinserhöhungen in mehreren großen Wirtschaftsräumen gleichzeitig (USA, Euroraum, Japan)",
+        "Büro- und Gewerbe-Refinanzierung bleibt ein Problem, in den USA und in Europa",
+        "Bewertungen in wenig gehandelten Märkten unsicher (siehe Abschläge bei offenen Immobilienfonds)"
+      ],
+      "chancen": [
+        "Breite Streuung über Länder und Immobilienarten",
+        "US-REITs liefen 2026 besser als der US-Aktienmarkt (laut Altus Group)",
+        "Wenn die Notenbanken pausieren, könnten zinsempfindliche Immobilienwerte profitieren (Ausblick JPMorgan, Meinung)"
+      ]
+    }
+  ],
+  "quellen": [
+    {
+      "titel": "EZB: Monetary policy decisions, 17 December 2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Federal Reserve issues FOMC statement (Zinserhöhung auf 4-4,25 %)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "CNBC: 10-year Treasury yield retakes 5%",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "wallstreet-online: 596 Milliarden Euro - Rekordfinanzierung setzt Bundesanleihen unter Druck (KI-generierter Artikel)",
+      "url": "https://www.wallstreet-online.de/nachricht/21865140-596-milliarden-euro-rekordfinanzierung-bundesanleihen-druck",
+      "datum": "2026-12-20"
+    },
+    {
+      "titel": "Interhyp: Das bedeutet der EZB-Entscheid für die Bauzinsen - Verhandlungsmacht der Käufer steigt (Pressemitteilung)",
+      "url": "https://www.presseportal.de/pm/12620/6412574",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "ftd.de: Bauzinsen aktuell - EZB erhöht Zins, Kreditkosten sinken - Prognose 2027",
+      "url": "https://www.ftd.de/finanzen/immobilien/bauzinsen-aktuell-ezb-kreditkosten-sinken-prognose-2027/",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "cash-online: Immobilienpreise-Prognose 2027 - EPX zeigt sinkende Bestandspreise",
+      "url": "https://www.cash-online.de/a/immobilienpreise-prognose-2027-epx-zeigt-sinkende-bestandspreise-733953/",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "Handelsblatt: Warum zweifeln Experten an der Aussagekraft der Preisindizes?",
+      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-zweifeln-experten-an-der-aussagekraft-der-preisindizes/100274349.html",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Unternehmeredition: Das Immobilienklima sinkt im vierten Quartal 2026 (IW/ZIA)",
+      "url": "https://www.unternehmeredition.de/das-immobilienklima-sinkt-im-vierten-quartal-2026/",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Yahoo Finanzen/Bloomberg: Pfandbriefbank-Chef sieht Immobilienerholung noch in weiter Ferne",
+      "url": "https://de.finance.yahoo.com/nachrichten/pfandbriefbank-chef-sieht-immobilienerholung-noch-064313976.html",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Börsen-Zeitung: Was Immobilienfonds wirklich wert sind (Meinung/Analyse)",
+      "url": "https://www.boersen-zeitung.de/meinung-analyse/was-immobilienfonds-wirklich-wert-sind",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Der Aktionär: Vonovia, Mercedes-Benz und wer noch? Die größten DAX-Verlierer 2026",
+      "url": "https://www.deraktionaer.de/artikel/aktien/vonovia-mercedes-benz-und-wer-noch-die-groessten-dax-verlierer-2026-20472632.html",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "WirtschaftsWoche: Vonovia - Das Neubau-Aus ist kein Untergang für Deutschland (Kommentar) - zuerst am 11.11.2026 erschienen, am 17.12. erneut veröffentlicht",
+      "url": "https://www.wiwo.de/finanzen/immobilien/vonovia-das-neubau-aus-ist-kein-untergang-fuer-deutschland/100277009.html",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Tagesspiegel: Bundestag beschließt Mietrechtsreform",
+      "url": "https://www.tagesspiegel.de/politik/bundestag-beschliesst-mietrechtsreform-diese-neuen-regeln-gelten-fur-vermieter-und-mieter-16421893.html",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Altus Group: The 12 data points of CREsmas - the numbers that defined 2026",
+      "url": "https://www.altusgroup.com/insights/the-12-data-points-of-cresmas-the-numbers-that-defined-2026/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "CRE Daily: 42% of 2027 Fixed-Rate CMBS Maturities Can't Refinance (CRED iQ)",
+      "url": "https://www.credaily.com/briefs/42-of-2027-fixed-rate-cmbs-maturities-cant-refinance/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "citybiz: Real Estate Stocks Rally as Data Center REITs Surge and 2027 Outlook Brightens (JPMorgan-Ausblick = Meinung) (per curl Fehler 522, per WebFetch lesbar; Hypozins-Aussage = Prognose)",
+      "url": "https://www.citybiz.co/article/949493/real-estate-stocks-rally-as-data-center-reits-surge-and-2027-outlook-brightens/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Bitcoin.com: The Anatomy of Bitcoin's 2026 Bear Market (nur für Leitzins Bank of Japan 1,5 %)",
+      "url": "https://news.bitcoin.com/featured/the-anatomy-of-bitcoins-2026-bear-market-and-the-road-to-2027/",
+      "datum": "2026-12-20"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 21.12.2026: alle 18 Quellen abgerufen (curl bzw. WebFetch), alle erreichbar und inhaltlich passend; keine Quelle entfernt. Direkt bestätigt: EZB 17.12.2026 Einlagesatz 2,75 %, kein fester Zinspfad (ecb.europa.eu); Fed 9.12.2026 auf 4-4,25 % (federalreserve.gov); US-10J 5,016 % und 83 % Wahrscheinlichkeit Januar-Erhöhung (CNBC); Bund-10J 3,18-3,19 % (wallstreet-online, ftd.de); dritte EZB-Erhöhung 2026 (wallstreet-online, Bloomberg/Yahoo); Interhyp 4,14 %, -0,3 Punkte seit Oktober, Rabatte 3,5 %/5,3 %, knapp 2 % Preisrückgang seit Juli (Presseportal); Topangebote unter 4 % und Dr.-Klein-Prognose (ftd.de); EPX November -0,55/-1,62/-1,64/+1,33 % (cash-online); IW/ZIA -4,9 und Wohnen -15,1, 87,2 % (Unternehmeredition); Altus 14,2 % gegen 4,4 % (Stand 11.12.); CRED iQ 42 %, Büro 60 %, Industrie 7 %, über 640 Mrd. (CRE Daily); Vonovia -26,1 % (Der Aktionär, 16.12.); Mietrechtspaket II am 17.12. (Tagesspiegel); BVI 5,1 Mrd. Abflüsse und vdp-Büropreise -3,9 % (Börsen-Zeitung). Geändert: 'US-Hypothekenzinsen über 7 %' war nicht belegt - jetzt als Prognose ('könnten 2027 über 7 % bleiben', citybiz); Altus-Zahlen auf 'bis 11.12.' präzisiert; 'Immobilienwerte +0,4 %' als NCREIF-Wert für institutionelle Immobilien gekennzeichnet; 185.000 Wohnungen: WiWo-Kommentar vom 11.11.2026 nennt das als Prognose für 2026, IW nennt rund 190.000 (ftd.de) - beides angegeben; '87 % der Firmen' zu '87 % der Bestandshalter im Wohnsegment'; 'Mieten +3 % pro Jahr' zu 'zuletzt rund 3 % über Vorjahr'; Vonovia 'Ausblick gesenkt' zu 'nur untere Hälfte der Spanne'; 'Rechenzentren und Logistik laufen gut' auf belegte Aussagen gekürzt; 'überraschend' entfernt. Quellendaten korrigiert: wallstreet-online 20.12., Börsen-Zeitung 21.12. Unsicherheiten: wallstreet-online und ftd.de sind KI-gestützte Artikel; WiWo-Kommentar ist älter als angegeben; Bank-of-Japan-Satz 1,5 % nur aus Bitcoin.com belegt; für REET gibt es keine eigene globale Datenquelle. Stimmung unverändert: VNQ 0, VNA.DE -1, REET 0."
+}
