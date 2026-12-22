@@ -521,7 +521,8 @@ def abteilungen(ergebnis, rangliste, recherche):
                 lk = [t for t in liste if ergebnis[t]["klasse"] == k]
                 b = ergebnis.get(ae["ticker"]) or {}
                 tipps.append(dict(ae, klasse=k, platz_in_klasse=lk.index(ae["ticker"]) + 1 if ae["ticker"] in lk else None,
-                                  nur_vergleich=bool(b.get("nur_vergleich"))))
+                                  nur_vergleich=bool(b.get("nur_vergleich")),
+                                  recherche_stand=(recherche.get(k) or {}).get("stand") or None))
         out.append({"id": ab["id"], "name": ab["name"], "klassen": klassen, "anzahl_bewertet": len(alle),
                     "top3": [_abteilungs_platz(ergebnis[t], nr) for nr, t in enumerate(liste[:3], 1)],
                     "je_klasse": je_klasse, "vergleich": vergleich,

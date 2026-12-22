@@ -106,7 +106,7 @@ Write each file as UTF-8 JSON exactly in this form:
   (rendite_bis_faelligkeit: optional, only EUR bond ETFs – see above; leave it out everywhere else)
   "quellen": [{"titel": "...", "url": "https://...", "datum": "YYYY-MM-DD"}],
   "abteilungs_empfehlung": {"ticker": "<one ticker of THIS class, normally one of your top 3>",
-                            "begruendung": "why this one (numbers + research, 2-4 Sätze)",
+                            "begruendung": "why this one (numbers + research, 2-4 Sätze; NO RisikoWerk scores/points – they go stale, the dashboard shows the live ones)",
                             "vertrauen": <integer 1-5>, "gegenargumente": ["...", "..."]},
   "geprueft_von_skeptiker": false,
   "skeptiker_notizen": ""
@@ -148,6 +148,7 @@ Checklist (for each file):
 6. rendite_bis_faelligkeit (anleihen only): open each quelle_url and check "wert" and "stand" against the issuer page;
    remove the field if it does not match, if the fund trades in USD or is currency-hedged, or if it is older than 45 days.
 7. abteilungs_empfehlung: ticker of this class and buyable in the EU ("kaufbar_eu": true in universum.json); begruendung matches the numbers in ausgabe/abteilungen.json and the sources;
+   no RisikoWerk score/Teil-Note numbers quoted in begruendung/gegenargumente (they change with every rule/data change) – use ranks ("vor X") or market facts instead;
    gegenargumente are real and not trivial; "vertrauen" not inflated (lower it if the case is thin). If the tip is not
    defensible, replace it by a better one of the class or remove the field.
 8. Simple German, no advice wording ("kaufen!"), no personal data anywhere.

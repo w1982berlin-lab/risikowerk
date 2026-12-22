@@ -1299,7 +1299,10 @@ def abteilung_tipp(tipp, im_paket, schwelle):
     return (f'<div class="atipp"><div class="atkopf">🎯 <b>Tipp der Abteilung:</b> <span class="ticker">{e(t)}</span>'
             f'{sterne(tipp.get("vertrauen"))}<small>Vertrauen {tipp.get("vertrauen")}/5{platz}</small></div>'
             f'<p data-tip="{e(tipp.get("begruendung", ""))}">{e(kurz_text(tipp.get("begruendung")))}</p>'
-            + (f'<ul class="liste minus">{gegen}</ul>' if gegen else "") + f'<div class="atbadges">{status}{paket}</div></div>')
+            + (f'<ul class="liste minus">{gegen}</ul>' if gegen else "")
+            + (f'<small class="atstand">Text der Abteilung vom {e(datum(tipp["recherche_stand"]))} – Zahlen darin (z. B. Scores) '
+               f'können seitdem veraltet sein; die aktuellen Punkte zeigt das Podest.</small>' if tipp.get("recherche_stand") else "")
+            + f'<div class="atbadges">{status}{paket}</div></div>')
 
 
 def abteilungen_html(ab, gewaehlt, w, final, bw, profil):
@@ -1797,6 +1800,7 @@ clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
 .zwei{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .abstand{height:18px}
 .tabwrap,.chartwrap{overflow-x:auto}
+.atstand{display:block;margin:6px 0 2px;color:var(--muted);font-size:11.5px}
 .zwei>*{min-width:0}
 table.alle{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
 table.alle th{position:sticky;top:0;background:#0f1b30;color:var(--cyan);font:700 11px var(--mono);letter-spacing:.08em;

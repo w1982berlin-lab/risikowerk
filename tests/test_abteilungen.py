@@ -188,6 +188,15 @@ class TestRanglisteJeAbteilung(MitSynthBewertung):
         tipp = ab[3]["abteilungs_empfehlungen"][0]
         self.assertEqual((tipp["ticker"], tipp["klasse"], tipp["platz_in_klasse"]), ("ANL2", "anleihen", 2))
 
+    def test_tipp_zeigt_recherche_stand(self):
+        """Zahlen im Abteilungs-Text veralten – das Dashboard nennt das Datum des Textes."""
+        tipp = {"ticker": "ANL2", "begruendung": "Score 57,0", "vertrauen": 3, "zaehlt": True,
+                "recherche_stand": "2026-12-22"}
+        html = empfehlung.abteilung_tipp(tipp, {}, 1.0)
+        self.assertIn("vom 22.12.2026", html)
+        self.assertIn("veraltet", html)
+        self.assertNotIn("atstand", empfehlung.abteilung_tipp(dict(tipp, recherche_stand=None), {}, 1.0))
+
     def test_schreiben(self):
         tmp = tempfile.mkdtemp(prefix="rw_abt_aus_")
         self.addCleanup(shutil.rmtree, tmp, ignore_errors=True)
