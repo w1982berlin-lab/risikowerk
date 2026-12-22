@@ -162,3 +162,8 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 
 - 20:13 Konsole = Zentrale: start.py zeigt jetzt [1/9] … [9/9] (vorher feste [1/7]…[7/7] in den Modulen, Lern-Abteilung und Länder-Radar
   ohne Nummer, Recherche-Hinweis nannte falschen Schritt). „vor 0 Tagen“ -> „heute“. Neuer Test, 376 Tests ok, Schnell-Lauf ok.
+- 20:23 Zahlen-Abgleich (4a1582b): ~60 Zahlen auf README, Erklär-Seite, Zentrale, ARCHITEKTUR, Plausi-Docs gegen ausgabe/*.json,
+  universum.json, profil.json verglichen – alles gleich bis auf 1 Stelle in ARCHITEKTUR.md (SXR8/IWDA-Score, jetzt mit Datum;
+  selbst gegen bewertung.json geprüft: 58,09 / 65,56). Offen, nicht geprüft: Firmenzahl MSCI World steht als „rund 1.400“
+  (universum.json), „rund 1.250“ (Recherche) und „über 1.000“ (Dashboard) – amtliche Zahl konnte nicht gelesen werden
+  (MSCI-PDF nicht lesbar), darum nichts geändert. 376 Tests ok.
