@@ -50,15 +50,21 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [~] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige 24h-Plan fertig; Pipeline-Schritte folgen)
 
 ### Phase 7 – Erster kompletter /analyse-Lauf
-- [~] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag
+- [x] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag (149 Quellen, 0 Warnungen)
 
 ### Phase 7b – Kaufbarkeit (Fund der Aktien-Abteilung, 14:45) – HOHE PRIORITÄT
-- [ ] Belegen: US-ETFs (SPY, URTH, AGG, VNQ, GLD, IAU, TLT, IEF, QQQ, EEM, VGK, REET) für EU-Privatanleger wegen PRIIPs/KID meist nicht kaufbar
-- [ ] universum.json: Feld "kaufbar_eu"; Regel: nur kaufbare Anlagen dürfen empfohlen werden (übrige bleiben als Vergleich sichtbar)
-- [ ] UCITS-Ersatz aufnehmen (z. B. Euro-/Global-Aggregate-Anleihen EUR-hedged, UCITS-REIT-ETF), Yahoo-Ticker prüfen
-- [ ] Anleihen: Regel "unter sicherem Zins" schaut nur zurück (10 J., 2022 −13 %) – heute Rendite bis Fälligkeit EXHE 3,43 % / EUNH 3,66 % > Euribor 2,79 %.
+- [x] Belegen: US-ETFs (SPY, URTH, AGG, VNQ, GLD, IAU, TLT, IEF, QQQ, EEM, VGK, REET) für EU-Privatanleger wegen PRIIPs/KID meist nicht kaufbar
+- [x] universum.json: Feld "kaufbar_eu"; Regel: nur kaufbare Anlagen dürfen empfohlen werden (übrige bleiben als Vergleich sichtbar)
+- [x] UCITS-Ersatz aufnehmen (z. B. Euro-/Global-Aggregate-Anleihen EUR-hedged, UCITS-REIT-ETF), Yahoo-Ticker prüfen
+- [x] Anleihen: Regel "unter sicherem Zins" schaut nur zurück (10 J., 2022 −13 %) – heute Rendite bis Fälligkeit EXHE 3,43 % / EUNH 3,66 % > Euribor 2,79 %.
       Lösung: für Anleihen aktuelle Rendite bis Fälligkeit (aus geprüfter Recherche/Anbieter) statt Vergangenheit verwenden; im Backtest weiter nur Vergangenheit (kein Blick in die Zukunft)
-- [ ] Zeitmaschine + Lern-Abteilung neu rechnen, ehrlich berichten
+- [x] Zeitmaschine + Lern-Abteilung neu rechnen, ehrlich berichten
+
+### Phase 9 – Länder-Radar Europa (Wunsch 15:50) – 30 Länder
+- [~] laender.py: amtliche Zahlen (Eurostat/Weltbank/UNDP) + Kartengeometrie (Natural Earth) + Seite ausgabe/laender.html
+- [x] 5 Länder-Agenten recherchieren Politik/Lage/Steuern/Kosten (recherche/laender/*.json)
+- [~] 3 Skeptiker prüfen die Länder-Dateien (12 + 13 + 5)
+- [ ] Einbau: Links aus Dashboard/Zentrale/Erklär-Seite, Tests, Screenshot-Prüfung, Push
 
 ### Phase 8 – Qualitätsschleifen (bis Ende der 24 h wiederholen)
 - [ ] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
@@ -95,4 +101,13 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 14:56 Abteilung-Anleihen-Gold fertig (Tipps EXHE.DE 3/5, 4GLD.DE 4/5; 46 Quellen). Fund: Zins-Regel benachteiligt Euro-Anleihen (rückwärts gerichtet) -> Phase 7b. Skeptiker-2 gestartet.
 - 15:03 Skeptiker-1 fertig: aktien (34 Q.) + krypto (35 Q.) geprüft, 0 Warnungen; BTC-Vertrauen 3->2. Warte auf Skeptiker-2.
 
-- 15:27 Herzschlag: Protokoll-Uhrzeiten an Logbuch angeglichen (waren geschätzt). Skeptiker-2 läuft.
+- 15:27 Herzschlag: Protokoll-Uhrzeiten an Logbuch angeglichen (waren geschätzt). Skeptiker-2 läuft.- 15:40 /analyse fertig + geprüft: 212 Tests, Invarianten ok, Screenshot ok, Push. Paket unverändert IWDA 41/AGG 39/4GLD 20. Phase 7b gestartet.
+- 15:50 Nutzer-Wunsch: Länder-Radar Europa (Karte, Lebensqualität, KI-Einschätzung Politik, Tabellen Steuern/Miete/Lebensmittel). Bauplan Erweiterung 3; Phase 9 gestartet.
+- 15:55 Phase 9: Länder-Bauer + 5 Länder-Agenten (Mitte, West-Nord, Süd, Mittelost, Ost) gestartet; parallel läuft Kaufbarkeits-Prüfer (7b).
+- 16:02 Länder: Süd (6, 96 Q.), Mitte (6, 69 Q.), Mittelost (6, 68 Q.) fertig; Länder-Skeptiker-1 prüft Mitte+Süd. Warten auf West-Nord, Ost.
+- 16:03 West-Nord fertig (7 Länder, 78 Q.). Länder-Skeptiker-2 prüft West-Nord + Mittelost (13). Ost läuft noch.
+- 16:06 Ost fertig (5 Länder, 69 Q.) -> alle 30 Länder recherchiert (380 Quellen). Länder-Skeptiker-3 prüft Ost.
+- 16:40 Phase 7b geprüft: 242 Tests, Paket IWDA.AS 40 / EXHE.DE 40 / 4GLD.DE 20 (alle kaufbar IE/DE), Karten-Screenshot ok
+  (Gold-Karte blass = Einblende-Animation, mit Wartezeit geprüft). Zeitmaschine: 10/32 vs MSCI World, Ø +8,6 %, Sharpe 0,83.
+  Lern-Runde übernahm neue Gewichte. Offen Phase 8: Lern-Schwelle 0,05 zu klein (Sharpe-Werte >3 durch überlappende Zeiträume) -> robuster machen;
+  Ermessen "eng" für S&P 500 (SPY/SXR8) dokumentiert.
