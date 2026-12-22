@@ -72,10 +72,10 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   - [x] Kurse mit --neu neu laden (EURUSD), danach Voll-Lauf
   - [x] Zeitmaschine: Hinweis „Gewichte auf diesen Zeiträumen gelernt“; Stresstest None ≠ 0 %; fester Satz „letzte 5 Jahre gut (Gold)“; ARCHITEKTUR-Abgleich
 - [x] Lern-Schwelle robust: Rausch-Schwelle (Block-Bootstrap, 2×) + Mehrheit der Jahrgänge → Übernahme 16:08 nicht gestützt → zurückgenommen 16:55 (ee7927b)
-- [~] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben
+- [x] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben (gemessen 390 px, alle 4 Seiten)
 - [x] Rechen-Plausibilität gegen unabhängige Werte prüfen (docs/plausibilitaet.md; Wechselkurs-Zeitpunkt behoben add829a)
-- [ ] README-Zahlen (Zeitmaschine Ø 8,2 %, Kette 18.920 €) + Dashboard-Bild nach Design-Check aktualisieren
-- [~] README mit Bildern für den Nutzer – fertig (3effdfa, 7 Bilder, 2 Mermaid), Dashboard-Bild nach Design-Check im Normal-Modus neu
+- [x] README-Zahlen (Zeitmaschine Ø 8,2 %, Kette 18.915 €) + Dashboard-Bild nach Design-Check aktualisieren
+- [x] README mit Bildern für den Nutzer (7 Bilder, 2 Mermaid; Dashboard + Zeitmaschine neu fotografiert)
 
 ## Protokoll (Chef trägt nach jedem Meilenstein ein)
 - 21:45 Plan erstellt. Stand: Pipeline, Gaming-Dashboard, geprüfte Recherche (85 Quellen),
@@ -134,3 +134,6 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 17:56 Plausi-Prüfung: Renditen/Drawdown/Euribor passen zu justETF/EZB/SSGA/Bitstamp. Fehler bestätigt + selbst nachgerechnet:
   Yahoo-EURUSD = 4-Uhr-Kurs -> Dollar-Anlagen mit 18 h altem Kurs umgerechnet (GLD€ Vola 18,3 % statt 15,6 %, Gleichlauf zu Xetra-Gold 0,66 -> 0,81).
   Behoben mit daten.devisen_abend (Abendkurs = nächster Devisen-Tag früh). 329 Tests, Paket unverändert, Zeitmaschine Ø 8,2 %, Sharpe 0,67.
+- 18:09 Design-Prüfer brach ab (Verbindungsfehler); seine Änderungen geprüft (nur CSS/HTML), Hilfsserver Port 8799 beendet,
+  Länder-Formeltabelle selbst behoben. Messung im echten 390-px-Rahmen: alle 4 Seiten ohne Überlauf; Handy-Bilder angesehen.
+  README: Zahlen nach Wechselkurs-Fix (Ø 8,2 %, 18.915 €), Dashboard-Bild ohne Schnell-Band, Zeitmaschine-Bild neu. 330 Tests ok.

@@ -139,15 +139,15 @@ Wichtig: Die Recherche zählt nur **10 %** zum Score. Ein Tipp einer Abteilung e
 
 | | 🎮 RisikoWerk | 🌍 MSCI World allein | ⚖️ 60/40 |
 |---|---|---|---|
-| Ø Gewinn in 12 Monaten | **+7,9 %** | +13,4 % | +8,0 % |
+| Ø Gewinn in 12 Monaten | **+8,2 %** | +13,4 % | +8,0 % |
 | Schlechteste 12 Monate | −28,1 % | −13,5 % | −15,5 % |
 | Größter Absturz (Kette 2018–2026) | **−30 %** | −34 % | −21 % |
-| Aus 10.000 € wurden (2018–2026) | 18.551 € | 24.686 € | 17.439 € |
+| Aus 10.000 € wurden (2018–2026) | 18.915 € | 24.686 € | 17.439 € |
 | RisikoWerk war besser in | – | 10 von 32 | 17 von 32 |
 
 ```
 Ertrag   🌍 ████████████▌  12,0 % pro Jahr
-         🎮 ████████       8,0 % pro Jahr      ➜ weniger Gewinn als der Weltmarkt
+         🎮 ████████▎      8,3 % pro Jahr      ➜ weniger Gewinn als der Weltmarkt
 Absturz  🌍 ██████████████████  −34 %
          🎮 ███████████████     −30 %          ➜ nur etwas kleiner
 ```
