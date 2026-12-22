@@ -160,6 +160,12 @@ Mehrheit der „Jahrgänge“ besser sein (`lernen.jahrgaenge`: je 4 aufeinander
 eine Sharpe nur aus nicht überlappenden Zeiträumen hätte in der Bestätigung 3 Werte). Neue Historien-Felder:
 `schwelle_rauschen`, `training/bestaetigung.rausch_pruefung`, `regel.rauschen_*`, `top5_training[].training_noetig`.
 Dashboard zeigt je Test „Mehr als Zufall?“ (Balken mit Strich bei „nötig“) und Jahrgangs-Punkte. Tests: `TestRauschSchwelle`.
+**Zurücknehmen:** `python lernen.py --zuruecknehmen [--trocken]` prüft die letzte Übernahme mit der geltenden Regel nach
+(`lernen.nachpruefen`, gleiche Zeiträume/Ziehungen wie eine Lern-Runde); hält sie nicht, wird profil.json gesichert, nur die
+Stellschrauben gehen auf den Stand davor (`lernen.zuruecknehmen`, prüft dass profil.json noch genau die übernommenen Werte hat)
+und ein Historien-Eintrag `entscheidung: "zurueckgenommen"` mit `zurueckgenommen` {datum, zeit, profil_hash} und den Zahlen der
+Nachprüfung wird angehängt (zählt für den 7-Tage-Rhythmus). Dashboard: gelbes „↩ Änderung zurückgenommen“, Verlauf-Kästchen gelb.
+Am 22.12.2026, 16:55 so geschehen für die Übernahme von 16:08 (Bestätigung +0,24 < nötig +0,32, 1 von 3 Jahrgängen).
 
 ### Ablauf einer neuen Analyse (Befehl /analyse in Claude Code)
 1. Kurse laden + Ranglisten je Abteilung  2. Fach-Agenten recherchieren (parallel)

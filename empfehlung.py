@@ -1404,8 +1404,9 @@ def lern_balken(k, alt, neu, gross):
             f'<span>{e(lernen.wert_text(k, neu))}</span></div></div></div>')
 
 
-def lern_test(titel, teil, erg):
+def lern_test(titel, teil, erg, namen=("heute", "Variante")):
     t = erg[teil]
+    n_a, n_k = namen
     a, k = t["alt"], t["kandidat"]
     durch = not any(g.get("test") == teil for g in erg.get("pruefpunkte", []) if isinstance(g, dict))
     if erg["alt"] == erg["bester_kandidat"]:
@@ -1421,9 +1422,9 @@ def lern_test(titel, teil, erg):
                       if isinstance(g, dict) and g.get("test") == teil and erg["alt"] != erg["bester_kandidat"])
     return (f'<div class="ltest"><div class="ltkopf"><b>{e(titel)}</b>{urteil}</div>'
             f'<div class="notiz">{datum(t["von"])} bis {datum(t["bis"])} · {t["anzahl"]} Test-Zeiträume à 12 Monate</div>'
-            f'<div class="lzeile"><div class="lname">Ziel-Punkte</div><div class="lbars">{balken(a["ziel"], "alt", "heute")}'
-            f'{balken(k["ziel"], "neu", "Variante")}</div></div>'
-            f'<table class="lwerte"><tr><th></th><th>heute</th><th>Variante</th></tr>'
+            f'<div class="lzeile"><div class="lname">Ziel-Punkte</div><div class="lbars">{balken(a["ziel"], "alt", n_a)}'
+            f'{balken(k["ziel"], "neu", n_k)}</div></div>'
+            f'<table class="lwerte"><tr><th></th><th>{e(n_a)}</th><th>{e(n_k)}</th></tr>'
             f'<tr><td>Ertrag pro Risiko</td><td>{zahl(a["sharpe"], 2)}</td><td>{zahl(k["sharpe"], 2)}</td></tr>'
             f'<tr><td>Schlimmster Absturz</td><td>{pct(a["schlimmster_absturz"], 1)}</td><td>{pct(k["schlimmster_absturz"], 1)}</td></tr>'
             f'<tr><td>Ø größter Verlust</td><td>{pct(a.get("verlust_mittel"), 1)}</td><td>{pct(k.get("verlust_mittel"), 1)}</td></tr>'
@@ -1485,25 +1486,44 @@ def lernen_html(historie, profil):
                      '<p class="leer">Starten mit <b>python lernen.py</b> – oder automatisch alle 7 Tage über start.py.</p>', "var(--violet)")
     erg = historie[-1]
     uebernommen = erg["entscheidung"] == "uebernommen"
-    gross = (f'<div class="urteil {"gruen" if uebernommen else "lila"}">{"✔ Neue Regel übernommen" if uebernommen else "■ Nichts geändert"}'
-             f'<small>Lern-Runde vom {datum(erg["datum"])}, {erg["kandidaten"]} Varianten getestet</small></div>'
-             f'<p class="bigtext">{e(erg["grund"])}</p>')
+    zurueck = erg["entscheidung"] == "zurueckgenommen"
+    if zurueck:
+        z = erg.get("zurueckgenommen") or {}
+        wann = datum(z.get("datum")) + (f', {z["zeit"]} Uhr' if z.get("zeit") else "")
+        gross = (f'<div class="urteil gelb">↩ Änderung zurückgenommen'
+                 f'<small>Nachprüfung vom {datum(erg["datum"])}{", " + e(erg["zeit"]) + " Uhr" if erg.get("zeit") else ""}: '
+                 f'die Übernahme vom {e(wann)} hält der strengeren Regel nicht stand</small></div>'
+                 f'<p class="bigtext">{e(erg["grund"])}</p>')
+    else:
+        gross = (f'<div class="urteil {"gruen" if uebernommen else "lila"}">{"✔ Neue Regel übernommen" if uebernommen else "■ Nichts geändert"}'
+                 f'<small>Lern-Runde vom {datum(erg["datum"])}, {erg["kandidaten"]} Varianten getestet</small></div>'
+                 f'<p class="bigtext">{e(erg["grund"])}</p>')
     alt, neu = erg["alt"], erg["bester_kandidat"]
     skala = {k: 60 for k in lernen.GEWICHTE + lernen.FEST}
     skala.update({"waehrung_abzug": 20, "eng_abzug": 20, "trend_deckel": 1.0})
     zeilen = "".join(lern_balken(k, alt[k], neu[k], skala[k]) for k in lernen.PARAMETER if k in alt and k in neu)
-    legende = ('<div class="legende"><span><i class="lq alt"></i>heute</span><span><i class="lq neu"></i>'
-               f'{"neu (übernommen)" if uebernommen else "beste Variante im Training (nicht übernommen)"}</span>'
-               '<span>◆ = geändert</span></div>')
-    links = (f'<div><h3 class="titel">Einstellungen: heute gegen {"neu" if uebernommen else "Herausforderer"}</h3>{legende}{zeilen}'
+    if zurueck:
+        legende = ('<div class="legende"><span><i class="lq alt"></i>zurückgenommen</span><span><i class="lq neu"></i>'
+                   'wieder gültig (Stand vorher)</span><span>◆ = geändert</span></div>')
+        links_titel = "Einstellungen: zurückgenommen gegen wieder gültig"
+    else:
+        legende = ('<div class="legende"><span><i class="lq alt"></i>heute</span><span><i class="lq neu"></i>'
+                   f'{"neu (übernommen)" if uebernommen else "beste Variante im Training (nicht übernommen)"}</span>'
+                   '<span>◆ = geändert</span></div>')
+        links_titel = f'Einstellungen: heute gegen {"neu" if uebernommen else "Herausforderer"}'
+    links = (f'<div><h3 class="titel">{links_titel}</h3>{legende}{zeilen}'
              '<p class="notiz">Das Recherche-Gewicht bleibt fest: In der Zeitmaschine gibt es keine Nachrichten, also kann es dort nicht geprüft werden.</p></div>')
-    rechts = (f'<div><h3 class="titel">Zwei Prüfungen {hilfe("Ziel-Punkte = Ertrag pro Risiko (Sharpe der 12-Monats-Ergebnisse über dem sicheren Zins) minus Strafe für den schlimmsten Absturz. Höher = besser. Nicht die reine Rendite!")}</h3>'
-              f'{lern_zeitleiste(erg)}<div class="ltests">{lern_test("Test 1: Training", "training", erg)}'
-              f'{lern_test("Test 2: Bestätigung", "bestaetigung", erg)}</div></div>')
+    namen = ("vorher", "zurückgen.") if zurueck else ("heute", "Variante")
+    pruef_titel = "Nachprüfung der Übernahme" if zurueck else "Zwei Prüfungen"
+    rechts = (f'<div><h3 class="titel">{pruef_titel} {hilfe("Ziel-Punkte = Ertrag pro Risiko (Sharpe der 12-Monats-Ergebnisse über dem sicheren Zins) minus Strafe für den schlimmsten Absturz. Höher = besser. Nicht die reine Rendite!")}</h3>'
+              f'{lern_zeitleiste(erg)}<div class="ltests">{lern_test("Test 1: Training", "training", erg, namen)}'
+              f'{lern_test("Test 2: Bestätigung", "bestaetigung", erg, namen)}</div></div>')
     abstand = int(lernen.einstellungen(profil)["abstand_tage"])
     naechste = naechster_tag(erg["datum"], abstand)
     n_ae = sum(1 for h in historie if h.get("entscheidung") == "uebernommen")
-    streifen = "".join(f'<i class="{"sieg" if h.get("entscheidung") == "uebernommen" else "grau"}" '
+    n_zurueck = sum(1 for h in historie if h.get("entscheidung") == "zurueckgenommen")
+    farbe = {"uebernommen": "sieg", "zurueckgenommen": "zurueck"}
+    streifen = "".join(f'<i class="{farbe.get(h.get("entscheidung"), "grau")}" '
                        f'data-tip="{e(datum(h.get("datum")) + chr(10) + (h.get("grund") or ""))}"></i>' for h in historie[-40:])
     r = erg.get("regel") or {}
     jetzt = lernen.einstellungen(profil)
@@ -1513,7 +1533,12 @@ def lernen_html(historie, profil):
                    f'davon (nie weniger als {zahl(jetzt["schwelle_ziel"], 2)} Punkte)'
                    + (' – und die neue Regel muss in der <b>Mehrheit der Jahrgänge</b> besser sein, nicht nur in einem.'
                       if jetzt["mehrheit_jahre"] else '.'))
-    if "rauschen_faktor" in r:
+    if zurueck:
+        regel_text = (f'Seit 22.12.2026 gilt eine strengere Regel. {zufall_text} Die letzte Übernahme wurde damit nachgeprüft: '
+                      f'Sie bestand den zweiten Test nicht, darum wurde sie zurückgenommen – es gelten wieder die Einstellungen von vorher. '
+                      f'Außerdem darf eine neue Regel weder den schlimmsten Absturz noch den typischen Verlust um mehr als '
+                      f'{pct(r.get("toleranz_absturz", 0.01), 0)}-Punkt vergrößern. ')
+    elif "rauschen_faktor" in r:
         regel_text = (f'Regel: übernommen wird nur, was in beiden Tests klar mehr ist als Zufall. {zufall_text} Außerdem darf weder der '
                       f'schlimmste Absturz noch der typische Verlust um mehr als {pct(r.get("toleranz_absturz", 0.01), 0)}-Punkt größer werden. ')
     else:
@@ -1522,10 +1547,12 @@ def lernen_html(historie, profil):
                       f'typische Verlust um mehr als {pct(r.get("toleranz_absturz", 0.01), 0)}-Punkt größer wurde. '
                       f'<b>Ab der nächsten Lern-Runde gilt eine strengere Regel:</b> {zufall_text} ')
     fuss = (f'<p class="erkl">{regel_text}'
-            f'Bisher {len(historie)} Lern-Runde{"n" if len(historie) != 1 else ""}, {n_ae} Änderung{"en" if n_ae != 1 else ""}. '
+            f'Bisher {len(historie) - n_zurueck} Lern-Runde{"n" if len(historie) - n_zurueck != 1 else ""}, '
+            f'{n_ae} Änderung{"en" if n_ae != 1 else ""}'
+            f'{f", davon {n_zurueck} wieder zurückgenommen" if n_zurueck else ""}. '
             f'Nächste Lern-Runde: ab {datum(naechste)} (alle {abstand} Tage, oder sofort mit <b>python lernen.py</b>). '
             f'Alle Entscheidungen stehen in lernen/historie.jsonl.</p>'
-            f'<div class="lverlauf" aria-label="Verlauf der Lern-Runden"><span>Lern-Runden bisher (grün = Regel geändert):</span>{streifen}</div>')
+            f'<div class="lverlauf" aria-label="Verlauf der Lern-Runden"><span>Lern-Runden bisher (grün = Regel geändert, gelb = zurückgenommen):</span>{streifen}</div>')
     return panel(f'<h3 class="titel">Was hat das System gelernt?</h3>{kopf}{gross}<div class="zwei lernen">{links}{rechts}</div>{fuss}',
                  "var(--violet)")
 
@@ -1877,6 +1904,7 @@ table.lwerte td:first-child{text-align:left;color:var(--text2);font-family:var(-
 .lverlauf{display:flex;flex-wrap:wrap;gap:3px;margin-top:8px;align-items:center}
 .lverlauf span{font-size:12.5px;color:var(--muted);margin-right:6px}
 .lverlauf i{width:16px;height:16px;background:#3a4a68;cursor:help}
+.lverlauf i.zurueck{background:var(--amber);box-shadow:0 0 6px rgba(251,191,36,.5)}
 .lverlauf i.sieg{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,.6)}
 h2.abteil{color:#ff9f43;text-shadow:0 0 10px rgba(255,159,67,.55)}
 h2.abteil::before{background:#ff9f43;box-shadow:0 0 10px #ff9f43}

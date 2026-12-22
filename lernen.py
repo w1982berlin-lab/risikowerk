@@ -2,6 +2,9 @@
 
     python lernen.py            Lern-Runde rechnen, Entscheidung speichern
     python lernen.py --trocken  nur rechnen und anzeigen, nichts speichern
+    python lernen.py --zuruecknehmen [--trocken]
+                                letzte Übernahme mit der heutigen Regel nachprüfen und, wenn sie
+                                nicht hält, zurücknehmen (Sicherung + Historien-Eintrag)
 
 Was wird ausprobiert? Nur wenige Stellschrauben (damit sich das System nicht an die
 Vergangenheit „anpasst“ und nur Zufall lernt):
@@ -420,6 +423,18 @@ def satz(angenommen, gruende, alt, bester, basis_m, best_m, pruefung=None):
             f"(Ziel {dz(basis_m['bestaetigung']['ziel'])} → {dz(best_m['bestaetigung']['ziel'])}) – vermutlich nur Zufall.")
 
 
+def regel_beschreibung(e, laenge):
+    """Die geltende Abnahme-Regel – steht in jedem Historien-Eintrag."""
+    return {"schwelle_ziel": float(e["schwelle_ziel"]), "toleranz_absturz": float(e["toleranz_absturz"]),
+            "strafe_absturz": float(e["strafe_absturz"]),
+            "ziel": "Sharpe der 12-Monats-Ergebnisse (über dem sicheren Zins) + Strafe × schlimmster Absturz",
+            "risiko": "schlimmster Absturz und Ø größter Verlust je Zeitraum dürfen nicht um mehr als die Toleranz wachsen",
+            "rauschen_faktor": float(e["rauschen_faktor"]), "rauschen_blocklaenge": laenge,
+            "rauschen_ziehungen": int(e["rauschen_ziehungen"]), "mehrheit_jahre": bool(e["mehrheit_jahre"]),
+            "rauschen": "nötige Verbesserung je Test = max(schwelle_ziel, rauschen_faktor × Standardfehler der Differenz "
+                        "neu − alt aus gepaartem Kreis-Block-Bootstrap über die Zeiträume); dazu Mehrheit der Jahrgänge"}
+
+
 def lernrunde(kurse, uni, profil, heute, melde=print):
     """Komplette Lern-Runde ohne Dateien zu schreiben. Rückgabe: Ergebnis (dict) und neues Profil
     (gleich dem alten, wenn nichts übernommen wird)."""
@@ -492,13 +507,7 @@ def lernrunde(kurse, uni, profil, heute, melde=print):
                          "rausch_pruefung": (pruef or {}).get("bestaetigung")},
         "schwelle_rauschen": {t: p["noetig"] for t, p in pruef.items()} if pruef else None,
         "sicherheitsabstand": basis["abstand"],
-        "regel": {"schwelle_ziel": schwelle, "toleranz_absturz": tol, "strafe_absturz": float(e["strafe_absturz"]),
-                  "ziel": "Sharpe der 12-Monats-Ergebnisse (über dem sicheren Zins) + Strafe × schlimmster Absturz",
-                  "risiko": "schlimmster Absturz und Ø größter Verlust je Zeitraum dürfen nicht um mehr als die Toleranz wachsen",
-                  "rauschen_faktor": float(e["rauschen_faktor"]), "rauschen_blocklaenge": laenge,
-                  "rauschen_ziehungen": int(e["rauschen_ziehungen"]), "mehrheit_jahre": bool(e["mehrheit_jahre"]),
-                  "rauschen": "nötige Verbesserung je Test = max(schwelle_ziel, rauschen_faktor × Standardfehler der Differenz "
-                              "neu − alt aus gepaartem Kreis-Block-Bootstrap über die Zeiträume); dazu Mehrheit der Jahrgänge"},
+        "regel": regel_beschreibung(e, laenge),
         "kandidaten": len(liste), "rechenbar": len(rechenbar), "im_training_klar_besser": n_besser,
         "im_training_riskanter": n_riskanter,
         "top5_training": [{"param": x["param"], "training_ziel": x["metrik"]["training"]["ziel"],
@@ -509,6 +518,132 @@ def lernrunde(kurse, uni, profil, heute, melde=print):
         "dauer_sek": round(time.time() - t0, 1),
     }
     return erg, neues_profil
+
+
+# ---------------------------------------------------------------- Nachprüfen / Zurücknehmen
+
+def nachpruefen(kurse, uni, profil, basis_param, kand_param, heute):
+    """Prüft EINE frühere Änderung (basis_param -> kand_param) mit der heute geltenden Abnahme-Regel – genau wie
+    eine Lern-Runde (gleiche Zeiträume, gleiche Bootstrap-Ziehungen), nur ohne Suche nach anderen Varianten.
+    Rückgabe: {"angenommen", "pruefpunkte", "training", "bestaetigung", "sicherheitsabstand", "regel", "schwelle_rauschen"}.
+    In training/bestaetigung ist "alt" = basis_param, "kandidat" = kand_param."""
+    e = einstellungen(profil)
+    kz_speicher, res = {}, {}
+    for name, param in (("basis", basis_param), ("kand", kand_param)):
+        perioden = backtest.perioden_rechnen(kurse, uni, profil_mit(profil, param), heute, kz_speicher, strategien=["risikowerk"])
+        tr, be, ab = aufteilen(perioden, float(e["anteil_bestaetigung"]))
+        res[name] = {"metrik": {"training": messen(tr, e["strafe_absturz"]), "bestaetigung": messen(be, e["strafe_absturz"])},
+                     "reihe": {"training": reihe(tr), "bestaetigung": reihe(be)}, "abstand": [p["stichtag"] for p in ab]}
+    b, k = res["basis"], res["kand"]
+    if not all(b["metrik"].values()) or not all(k["metrik"].values()):
+        raise RuntimeError("Zu wenige Test-Zeiträume – Nachprüfung nicht möglich.")
+    laenge, seed = blocklaenge(e, profil), int(e["zufallszahl_start"])
+    pruef = {}
+    for nr, teil in enumerate(("training", "bestaetigung"), start=1):
+        idx = ziehungen_indizes(len(b["reihe"][teil]["ueber"]), laenge, int(e["rauschen_ziehungen"]), [seed, nr])
+        pruef[teil] = pruefung_eines_tests(b["reihe"][teil], k["reihe"][teil], b["metrik"][teil], k["metrik"][teil],
+                                           e, laenge, idx)
+    angenommen, gruende = entscheiden(b["metrik"], k["metrik"], float(e["schwelle_ziel"]), float(e["toleranz_absturz"]), pruef)
+    out = {"angenommen": angenommen, "pruefpunkte": gruende, "sicherheitsabstand": b["abstand"],
+           "regel": regel_beschreibung(e, laenge), "schwelle_rauschen": {t: p["noetig"] for t, p in pruef.items()}}
+    for teil in ("training", "bestaetigung"):
+        m0 = b["metrik"][teil]
+        out[teil] = {"von": m0["von"], "bis": m0["bis"], "anzahl": m0["anzahl"], "alt": m0, "kandidat": k["metrik"][teil],
+                     "rausch_pruefung": pruef[teil]}
+    return out
+
+
+def grund_zuruecknahme(eintrag_alt, nachpruefung):
+    """Ein verständlicher Satz, warum eine frühere Änderung zurückgenommen wird – mit den Zahlen der Nachprüfung."""
+    ae = aenderungen(eintrag_alt["alt"], eintrag_alt["neu"])
+    liste = ", ".join(f"{PARAMETER[k][1]} {wert_text(k, v['alt'])} → {wert_text(k, v['neu'])}" for k, v in ae.items())
+    wann = f"vom {dt.date.fromisoformat(eintrag_alt['datum']):%d.%m.%Y}" + (f", {eintrag_alt['zeit']} Uhr" if eintrag_alt.get("zeit") else "")
+    teile = []
+    for teil, name in (("training", "im Training"), ("bestaetigung", "im zweiten Test (Bestätigung)")):
+        if not any(g.get("test") == teil for g in nachpruefung["pruefpunkte"]):
+            continue
+        pr = nachpruefung[teil]["rausch_pruefung"]
+        j = pr.get("jahrgaenge") or {}
+        satz_teil = (f"{name} war sie nur {dz(pr['verbesserung'], plus=True)} Ziel-Punkte besser – nötig wären "
+                     f"{dz(pr['noetig'], plus=True)}, weil die Ziel-Punkte dort schon durch Zufall um etwa ±{dz(pr['rauschen'])} schwanken")
+        if j:
+            satz_teil += f" – und nur in {j['besser']} von {j['anzahl']} Jahrgängen besser"
+            if j.get("gleich", 0) >= j.get("noetig", 99):
+                satz_teil += " (sie wählte dort fast immer dieselben Anlagen wie vorher)"
+        teile.append(satz_teil)
+    warum = "; ".join(teile) if teile else "sie besteht die strengere Prüfung nicht"
+    return (f"Änderung zurückgenommen: Die Übernahme {wann} ({liste}) hält der strengeren Prüfung nicht stand. "
+            f"{warum[0].upper() + warum[1:]}. Darum gelten wieder die Einstellungen von vorher.")
+
+
+def zuruecknehmen(eintrag_alt, grund, nachpruefung=None, profil=None, jetzt=None):
+    """Baut den Historien-Eintrag „zurueckgenommen“ für eine frühere Übernahme und (wenn profil gegeben) das
+    Profil mit den Stellschrauben von VOR dieser Übernahme. Schreibt keine Dateien (das macht main_zuruecknehmen).
+    Prüft: der alte Eintrag war eine Übernahme, und das Profil hat heute genau deren neue Werte (sonst ValueError).
+    Rückgabe: (eintrag, neues_profil oder None)."""
+    if eintrag_alt.get("entscheidung") != "uebernommen":
+        raise ValueError("Zurücknehmen geht nur für eine Lern-Runde mit Entscheidung 'uebernommen'.")
+    weg, zurueck = dict(eintrag_alt["neu"]), dict(eintrag_alt["alt"])
+    neues_profil = None
+    if profil is not None:
+        if parameter_lesen(profil) != weg:
+            raise ValueError("profil.json hat nicht mehr die Werte dieser Übernahme – nichts zurückgenommen.")
+        neues_profil = profil_mit(profil, zurueck)
+        assert geschuetztes_gleich(profil, neues_profil), "Sicherheits-Grenzen dürfen nicht verändert werden"
+    jetzt = jetzt or dt.datetime.now()
+    np_ = nachpruefung or {}
+    eintrag = {
+        "version": VERSION, "datum": jetzt.date().isoformat(), "zeit": jetzt.strftime("%H:%M"),
+        "entscheidung": "zurueckgenommen", "grund": grund,
+        "zurueckgenommen": {"datum": eintrag_alt["datum"], "zeit": eintrag_alt.get("zeit"),
+                            "profil_hash": eintrag_alt.get("profil_hash_neu")},
+        # alt = Werte, die bis eben galten; neu = wieder eingesetzte Werte (Stand vor der Übernahme)
+        "alt": weg, "neu": zurueck, "bester_kandidat": zurueck, "aenderungen_bester": aenderungen(weg, zurueck),
+        "pruefpunkte": np_.get("pruefpunkte", []), "kandidaten": 1, "rechenbar": 1 if np_ else 0,
+        "im_training_klar_besser": 0, "im_training_riskanter": 0,
+    }
+    for f in ("training", "bestaetigung", "sicherheitsabstand", "regel", "schwelle_rauschen"):
+        if f in np_:
+            eintrag[f] = np_[f]
+    eintrag["nachpruefung"] = {"angenommen": bool(np_.get("angenommen")) if np_ else None,
+                               "hinweis": "training/bestaetigung: 'alt' = Stand vor der Übernahme (jetzt wieder gültig), "
+                                          "'kandidat' = zurückgenommene Werte"}
+    if profil is not None:
+        eintrag["profil_hash_alt"] = tagebuch.profil_hash(profil)
+        eintrag["profil_hash_neu"] = tagebuch.profil_hash(neues_profil)
+    return eintrag, neues_profil
+
+
+def main_zuruecknehmen(trocken=False):
+    """python lernen.py --zuruecknehmen: letzte Übernahme mit der heutigen Regel nachprüfen; hält sie nicht,
+    profil.json sichern, Stellschrauben auf den Stand davor setzen und einen Eintrag in die Historie schreiben."""
+    print("[Lern-Abteilung] Prüfe die letzte Übernahme mit der heutigen Regel nach …")
+    historie = historie_lesen()
+    letzte = next((h for h in reversed(historie) if h.get("entscheidung") in ("uebernommen", "zurueckgenommen")), None)
+    if not letzte or letzte["entscheidung"] != "uebernommen":
+        print("   Keine offene Übernahme – nichts zu tun.")
+        return None
+    profil, uni = daten.lade_profil(), daten.lade_universum()
+    kurse, _ = daten.lade_kurse_eur(rueckblick_jahre=None)
+    heute = np.datetime64(daten.heute(), "D")
+    with risiko.zins_vorgeladen():
+        np_ = nachpruefen(kurse, uni, profil, letzte["alt"], letzte["neu"], heute)
+    for g in np_["pruefpunkte"]:
+        print(f"   - {g['text']}")
+    if np_["angenommen"]:
+        print("   Die Übernahme besteht auch die heutige Regel – nichts zurückgenommen.")
+        return None
+    eintrag, neues_profil = zuruecknehmen(letzte, grund_zuruecknahme(letzte, np_), np_, profil)
+    print(f"   {eintrag['grund']}")
+    if trocken:
+        print("   (Probelauf – nichts gespeichert)")
+        return eintrag
+    eintrag["sicherung"] = os.path.relpath(sichern(), daten.ORDNER).replace("\\", "/")
+    profil_schreiben(neues_profil)
+    historie_anhaengen(eintrag)
+    print(f"   -> profil.json zurückgesetzt, alte Fassung gesichert: {eintrag['sicherung']}")
+    print("   -> lernen/historie.jsonl")
+    return eintrag
 
 
 # ---------------------------------------------------------------- Dateien
@@ -628,4 +763,7 @@ def zeige(erg):
 
 
 if __name__ == "__main__":
-    main(trocken="--trocken" in sys.argv)
+    if "--zuruecknehmen" in sys.argv:
+        main_zuruecknehmen(trocken="--trocken" in sys.argv)
+    else:
+        main(trocken="--trocken" in sys.argv)

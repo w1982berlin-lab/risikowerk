@@ -455,6 +455,100 @@ class TestLernrundeRauschen(MitSynthetischerWelt):
         self.assertIn("Test 2: Bestätigung", html)
 
 
+# ---------------------------------------------------------------- Zurücknehmen
+
+def nachpruefung_durchgefallen():
+    """Wie lernen.nachpruefen für den Fall vom 22.12.2026: Training bestanden, Bestätigung nicht."""
+    j_tr = {"besser": 3, "schlechter": 1, "gleich": 1, "anzahl": 5, "noetig": 3, "bloecke": []}
+    j_be = {"besser": 1, "schlechter": 0, "gleich": 2, "anzahl": 3, "noetig": 2, "bloecke": []}
+
+    def pr(v, noetig, rauschen, j):
+        return {"rauschen": rauschen, "noetig": noetig, "faktor": 2.0, "mindest": 0.05, "mehrheit": True,
+                "jahrgaenge": j, "verbesserung": v}
+    return {"angenommen": False,
+            "pruefpunkte": [{"test": "bestaetigung", "art": "schwelle", "text": "Bestätigung: zu klein"},
+                            {"test": "bestaetigung", "art": "mehrheit", "text": "Bestätigung: nur 1 von 3"}],
+            "training": {"von": "2018-01-01", "bis": "2022-04-01", "anzahl": 18, "alt": m(-0.07), "kandidat": m(0.14),
+                         "rausch_pruefung": pr(0.2023, 0.1547, 0.0774, j_tr)},
+            "bestaetigung": {"von": "2023-04-01", "bis": "2025-10-01", "anzahl": 11, "alt": m(3.24), "kandidat": m(3.48),
+                             "rausch_pruefung": pr(0.2369, 0.3212, 0.1606, j_be)},
+            "sicherheitsabstand": ["2022-07-01", "2022-10-01", "2023-01-01"],
+            "regel": {"schwelle_ziel": 0.05, "toleranz_absturz": 0.01, "strafe_absturz": 1.0, "rauschen_faktor": 2.0},
+            "schwelle_rauschen": {"training": 0.1547, "bestaetigung": 0.3212}}
+
+
+class TestZuruecknehmen(unittest.TestCase):
+    def setUp(self):
+        self.profil = daten.lade_profil()
+        heute = lernen.parameter_lesen(self.profil)
+        vorher = dict(heute, trend_deckel=0.9 if heute["trend_deckel"] != 0.9 else 0.7)
+        self.uebernahme = {"datum": "2026-12-22", "zeit": "16:08", "entscheidung": "uebernommen", "alt": vorher, "neu": heute,
+                           "profil_hash_neu": "abc"}
+        self.np = nachpruefung_durchgefallen()
+
+    def test_eintrag_und_profil(self):
+        jetzt = dt.datetime(2026, 12, 22, 17, 5)
+        grund = lernen.grund_zuruecknahme(self.uebernahme, self.np)
+        eintrag, neu = lernen.zuruecknehmen(self.uebernahme, grund, self.np, self.profil, jetzt)
+        json.dumps(eintrag, ensure_ascii=False)
+        self.assertEqual(eintrag["entscheidung"], "zurueckgenommen")
+        self.assertEqual((eintrag["datum"], eintrag["zeit"]), ("2026-12-22", "17:05"))
+        self.assertEqual(eintrag["alt"], self.uebernahme["neu"])
+        self.assertEqual(eintrag["neu"], self.uebernahme["alt"])
+        self.assertEqual(eintrag["zurueckgenommen"], {"datum": "2026-12-22", "zeit": "16:08", "profil_hash": "abc"})
+        self.assertEqual(lernen.parameter_lesen(neu), self.uebernahme["alt"])
+        self.assertTrue(lernen.geschuetztes_gleich(self.profil, neu))      # nur Stellschrauben geändert
+        self.assertEqual(neu["lernen"], self.profil["lernen"])
+        self.assertEqual(eintrag["bestaetigung"]["rausch_pruefung"]["noetig"], 0.3212)
+        self.assertEqual(self.profil, daten.lade_profil())                 # Original unverändert
+
+    def test_grund_mit_zahlen(self):
+        g = lernen.grund_zuruecknahme(self.uebernahme, self.np)
+        self.assertTrue(g.startswith("Änderung zurückgenommen"))
+        for teil in ("22.12.2026, 16:08 Uhr", "+0,24", "+0,32", "±0,16", "1 von 3 Jahrgängen", "dieselben Anlagen",
+                     "wieder die Einstellungen von vorher"):
+            self.assertIn(teil, g)
+        self.assertNotIn("Training", g)                                    # das Training war bestanden
+
+    def test_verweigert_falsches(self):
+        with self.assertRaises(ValueError):
+            lernen.zuruecknehmen(dict(self.uebernahme, entscheidung="behalten"), "x", self.np, self.profil)
+        anders = lernen.profil_mit(self.profil, dict(self.uebernahme["neu"], eng_abzug=4))
+        with self.assertRaises(ValueError):
+            lernen.zuruecknehmen(self.uebernahme, "x", self.np, anders)
+
+    def test_dashboard_zeigt_zuruecknahme(self):
+        eintrag, _ = lernen.zuruecknehmen(self.uebernahme, lernen.grund_zuruecknahme(self.uebernahme, self.np), self.np,
+                                          self.profil, dt.datetime(2026, 12, 22, 17, 5))
+        alt = dict(self.uebernahme, grund="Neue Regel übernommen, weil …", kandidaten=48,
+                   training=self.np["training"], bestaetigung=self.np["bestaetigung"], bester_kandidat=self.uebernahme["neu"])
+        html = empfehlung.lernen_html([alt, eintrag], self.profil)
+        self.assertIn("Änderung zurückgenommen", html)
+        self.assertNotIn("✔ Neue Regel übernommen", html)
+        self.assertNotIn("Ab der nächsten Lern-Runde gilt eine strengere Regel", html)
+        self.assertIn("1 Lern-Runde, 1 Änderung, davon 1 wieder zurückgenommen", html)
+        self.assertIn("wieder gültig (Stand vorher)", html)
+        self.assertIn("Nachprüfung der Übernahme", html)
+        self.assertIn("✘ nicht bestanden", html)                           # Test 2
+        self.assertIn("✔ bestanden", html)                                 # Test 1
+        self.assertIn('class="zurueck"', html)                             # gelbes Kästchen im Verlauf
+        self.assertIn("16:08 Uhr", html)
+
+
+class TestNachpruefen(MitSynthetischerWelt):
+    def test_gleiche_werte_kein_vorteil_und_immer_gleich(self):
+        p = lernen.parameter_lesen(self.profil)
+        q = dict(p, trend_deckel=0.9 if p["trend_deckel"] != 0.9 else 0.7)
+        a = lernen.nachpruefen(self.kurse, self.uni, self.profil, p, q, self.heute)
+        b = lernen.nachpruefen(self.kurse, self.uni, self.profil, p, q, self.heute)
+        self.assertEqual(json.dumps(a, sort_keys=True), json.dumps(b, sort_keys=True))
+        for t in ("training", "bestaetigung"):
+            self.assertIn("rausch_pruefung", a[t])
+            self.assertGreaterEqual(a[t]["rausch_pruefung"]["noetig"], 0.05)
+        gleich = lernen.nachpruefen(self.kurse, self.uni, self.profil, p, p, self.heute)
+        self.assertFalse(gleich["angenommen"])                             # ohne Unterschied keine Übernahme
+
+
 class TestDateien(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -534,6 +628,44 @@ class TestDateien(unittest.TestCase):
         with mock.patch.object(lernen, "main") as haupt, mock.patch("builtins.print"):
             lernen.falls_faellig()
             haupt.assert_called_once()
+
+    def test_zuruecknehmen_schreibt_profil_sicherung_und_historie(self):
+        vorher = lernen.parameter_lesen(self.profil)
+        uebernahme = {"datum": "2026-12-22", "zeit": "16:08", "entscheidung": "uebernommen",
+                      "alt": dict(vorher, trend_deckel=0.9 if vorher["trend_deckel"] != 0.9 else 0.7), "neu": vorher}
+        lernen.historie_anhaengen(uebernahme, self.historie)
+        with mock.patch.object(lernen, "nachpruefen", return_value=nachpruefung_durchgefallen()), \
+             mock.patch.object(lernen.daten, "lade_universum", lambda: {}), mock.patch("builtins.print"):
+            eintrag = lernen.main_zuruecknehmen()
+        with open(self.profil_pfad, encoding="utf-8") as f:
+            neu = json.load(f)
+        self.assertEqual(lernen.parameter_lesen(neu), uebernahme["alt"])
+        self.assertEqual(neu["max_anteil_klasse"], self.profil["max_anteil_klasse"])
+        self.assertEqual(len(os.listdir(self.sicherung)), 1)
+        h = lernen.historie_lesen(self.historie)
+        self.assertEqual([x["entscheidung"] for x in h], ["uebernommen", "zurueckgenommen"])
+        self.assertEqual(h[-1]["zeit"], eintrag["zeit"])
+        self.assertIn("sicherung", h[-1]["sicherung"])
+        # zweiter Aufruf: nichts mehr offen -> nichts passiert
+        with mock.patch.object(lernen, "nachpruefen") as np_, mock.patch("builtins.print"):
+            self.assertIsNone(lernen.main_zuruecknehmen())
+            np_.assert_not_called()
+        # Rhythmus: die Zurücknahme zählt als Lern-Termin -> heute keine neue Lern-Runde
+        with mock.patch.object(lernen, "main") as haupt, mock.patch("builtins.print"), \
+             mock.patch.object(lernen.daten, "heute", lambda: "2026-12-22"):
+            lernen.falls_faellig()
+            haupt.assert_not_called()
+
+    def test_zuruecknehmen_wenn_uebernahme_haelt(self):
+        vorher = lernen.parameter_lesen(self.profil)
+        lernen.historie_anhaengen({"datum": "2026-12-22", "entscheidung": "uebernommen", "alt": dict(vorher, eng_abzug=4),
+                                   "neu": vorher}, self.historie)
+        with mock.patch.object(lernen, "nachpruefen", return_value=dict(nachpruefung_durchgefallen(), angenommen=True,
+                                                                        pruefpunkte=[])), \
+             mock.patch.object(lernen.daten, "lade_universum", lambda: {}), mock.patch("builtins.print"):
+            self.assertIsNone(lernen.main_zuruecknehmen())
+        self.assertFalse(os.path.exists(self.sicherung))
+        self.assertEqual(len(lernen.historie_lesen(self.historie)), 1)
 
     def test_kaputte_historie_zeilen(self):
         os.makedirs(os.path.dirname(self.historie), exist_ok=True)

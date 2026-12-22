@@ -5,16 +5,16 @@
   "risiko": "mittel",
   "beschreibung": "Anlage für 5 Jahre oder länger. Schwankungen sind in Ordnung, ein Totalverlust soll aber praktisch ausgeschlossen sein.",
   "score_gewichte": {
-    "rendite_pro_risiko": 30,
+    "rendite_pro_risiko": 40,
     "absicherung": 25,
-    "diversifikation": 20,
-    "trend": 15,
+    "diversifikation": 15,
+    "trend": 10,
     "recherche": 10
   },
   "rueckblick": {
     "hinweis": "Gegen 'Das lief zuletzt gut, also kaufen': Ertrag pro Risiko und Absicherung werden aus 10 Jahren UND den letzten 5 Jahren gemischt. Der Trend-Teil (letzte 12 Monate, 200-Tage-Linie) zählt höchstens bis zum Deckel (0..1).",
     "anteil_letzte_5_jahre": 0.5,
-    "trend_deckel": 0.5
+    "trend_deckel": 0.7
   },
   "filter": {
     "min_datenjahre": 3,
@@ -34,7 +34,7 @@
     "klassen": [
       "anleihen"
     ],
-    "abzug_punkte": 15
+    "abzug_punkte": 10
   },
   "sicherer_zins": {
     "hinweis": "Womit wird 'sicher' verglichen? Standard: 3-Monats-Euribor der EZB (Euro-Zins, passend für einen Euro-Anleger). Ist die EZB nicht erreichbar und kein alter Wert gespeichert, wird ersatzweise der US-Zins ^IRX benutzt (steht dann im Bericht).",
@@ -43,7 +43,7 @@
   },
   "konzentration": {
     "hinweis": "Eng = nur eine Branche, ein Land oder eine einzelne Firma (Feld 'breite' in universum.json). Gute Vergangenheit allein soll so etwas nicht vor einen breiten Welt-Index bringen.",
-    "abzug_punkte_eng": 12
+    "abzug_punkte_eng": 8
   },
   "max_anteil_klasse": {
     "aktien": 60,

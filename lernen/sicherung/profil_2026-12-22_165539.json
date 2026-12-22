@@ -1,0 +1,131 @@
+{
+  "hinweis": "Hier steht, wie RisikoWerk bewertet. Alle Zahlen darf man ändern. Gewichte in Prozent, Summe 100.",
+  "name": "Lang, mittel",
+  "horizont_jahre": 5,
+  "risiko": "mittel",
+  "beschreibung": "Anlage für 5 Jahre oder länger. Schwankungen sind in Ordnung, ein Totalverlust soll aber praktisch ausgeschlossen sein.",
+  "score_gewichte": {
+    "rendite_pro_risiko": 30,
+    "absicherung": 25,
+    "diversifikation": 20,
+    "trend": 15,
+    "recherche": 10
+  },
+  "rueckblick": {
+    "hinweis": "Gegen 'Das lief zuletzt gut, also kaufen': Ertrag pro Risiko und Absicherung werden aus 10 Jahren UND den letzten 5 Jahren gemischt. Der Trend-Teil (letzte 12 Monate, 200-Tage-Linie) zählt höchstens bis zum Deckel (0..1).",
+    "anteil_letzte_5_jahre": 0.5,
+    "trend_deckel": 0.5
+  },
+  "filter": {
+    "min_datenjahre": 3,
+    "drawdown_grenze": -0.6,
+    "max_anteil_bei_drawdown": 10,
+    "unter_sicherem_zins_nur_wenn_keine_alternative": true,
+    "anleihen_rendite_bis_faelligkeit_nutzen": true,
+    "anleihen_hinweis": "Anleihen-ETFs: Gibt es in recherche/anleihen.json eine vom Skeptiker geprüfte aktuelle Rendite bis Fälligkeit (Feld rendite_bis_faelligkeit, höchstens 45 Tage alt, Fonds in Euro), wird sie im echten Lauf statt des vergangenen Ertrags mit dem heutigen sicheren Zins verglichen. Die Prüf-Abteilung (Zeitmaschine) nutzt immer nur die Vergangenheit."
+  },
+  "kaufbarkeit": {
+    "hinweis": "Nur Anlagen mit kaufbar_eu = true in universum.json dürfen empfohlen werden (US-Fonds haben meist kein Basisinformationsblatt und sind für Privatanleger in der EU nicht kaufbar). Die anderen bleiben in Tabellen und Abteilungen als Vergleich sichtbar. Gilt auch in der Prüf-Abteilung. false = Regel aus.",
+    "nur_kaufbare_empfehlen": true
+  },
+  "waehrungsregel": {
+    "hinweis": "Anleger rechnet in Euro. Anleihen sollen das Paket beruhigen – in US-Dollar schwankt aber der Wechselkurs mit (oft stärker als die Anleihe selbst). Darum Abzug vom Score für Anleihen in fremder Währung.",
+    "anlegerwaehrung": "EUR",
+    "klassen": [
+      "anleihen"
+    ],
+    "abzug_punkte": 15
+  },
+  "sicherer_zins": {
+    "hinweis": "Womit wird 'sicher' verglichen? Standard: 3-Monats-Euribor der EZB (Euro-Zins, passend für einen Euro-Anleger). Ist die EZB nicht erreichbar und kein alter Wert gespeichert, wird ersatzweise der US-Zins ^IRX benutzt (steht dann im Bericht).",
+    "quelle": "EURIBOR3M",
+    "ersatz": "^IRX"
+  },
+  "konzentration": {
+    "hinweis": "Eng = nur eine Branche, ein Land oder eine einzelne Firma (Feld 'breite' in universum.json). Gute Vergangenheit allein soll so etwas nicht vor einen breiten Welt-Index bringen.",
+    "abzug_punkte_eng": 12
+  },
+  "max_anteil_klasse": {
+    "aktien": 60,
+    "krypto": 10,
+    "immobilien": 25,
+    "anleihen": 40,
+    "gold": 20
+  },
+  "min_anteil_empfehlung": 5,
+  "risiko_ausgleich_staerke": 0.5,
+  "risiko_ausgleich_hinweis": "0 = Anteil nur nach Score, 1 = ruhige Anlagen bekommen viel mehr Anteil (volle Risiko-Parität)",
+  "paket_regeln": {
+    "anzahl_empfehlungen": 3,
+    "verschiedene_klassen": true,
+    "max_korrelation_zwischen_empfehlungen": 0.9,
+    "mindestens_eine_aus_wachstum": [
+      "aktien",
+      "immobilien",
+      "krypto"
+    ],
+    "mindestens_eine_aus_stabilitaet": [
+      "anleihen",
+      "gold"
+    ]
+  },
+  "abteilungen": {
+    "hinweis": "Fach-Abteilungen: Jede Abteilung (Aktien & ETFs, Krypto, Immobilien, Anleihen & Gold) darf in recherche/{klasse}.json einen Tipp abgeben (abteilungs_empfehlung). Der Tipp zählt nur, wenn der Skeptiker die Datei geprüft hat, und wirkt nur bei Gleichstand: Liegen zwei Kandidaten derselben Klasse höchstens 'gleichstand_punkte' Score-Punkte auseinander, wird der Tipp genommen. Sonst entscheidet allein der Score. 0 = Tipps wirken nie.",
+    "gleichstand_punkte": 1.0
+  },
+  "monte_carlo": {
+    "jahre": 5,
+    "pfade": 5000,
+    "blocklaenge_tage": 20,
+    "startbetrag_eur": 10000,
+    "zufallszahl_start": 42
+  },
+  "szenarien": {
+    "historisch": [
+      {
+        "name": "Corona-Crash",
+        "von": "2020-02-19",
+        "bis": "2020-03-23"
+      },
+      {
+        "name": "Zinsschock 2022",
+        "von": "2022-01-01",
+        "bis": "2022-10-31"
+      },
+      {
+        "name": "Krypto-Winter",
+        "von": "2021-11-10",
+        "bis": "2022-11-21"
+      }
+    ],
+    "hypothetisch": {
+      "aktien_crash": -0.35,
+      "krypto_crash": -0.7,
+      "zins_anstieg_prozentpunkte": 2.0
+    }
+  },
+  "pruefung": {
+    "hinweis": "Prüf-Abteilung (Zeitmaschine): An jedem Stichtag wird nur mit Kursen bis zu diesem Tag gewählt und das Paket dann gehalten. Vergleiche: MSCI World allein, gleichgewichtete Mischung aller Klassen, 60 % MSCI World / 40 % Euro-Staatsanleihen.",
+    "erster_stichtag": "2018-01-01",
+    "abstand_monate": 3,
+    "halte_monate": 12,
+    "vergleich_welt": "IWDA.AS",
+    "vergleich_anleihen": "EUNH.DE",
+    "anteil_aktien_60_40": 60
+  },
+  "lernen": {
+    "hinweis": "Lern-Abteilung (python lernen.py): probiert Varianten der Score-Gewichte, der Abzüge und des Trend-Deckels in der Zeitmaschine aus. Übernommen wird nur, was im Training UND in der Bestätigung (neueste ~1/3 der Stichtage) beim Ziel klar besser ist (siehe 'hinweis_rauschen'; 'schwelle_ziel' ist nur der Mindestwert) und weder den schlimmsten Absturz noch den typischen Verlust um mehr als 'toleranz_absturz' vergrößert. Höchstanteile, Filter und Paket-Regeln werden nie verändert. start.py startet eine Lern-Runde nur, wenn die letzte mindestens 'abstand_tage' Tage her ist.",
+    "hinweis_rauschen": "Rausch-Schwelle (seit 22.12.2026): Alle 3 Monate startet ein 12-Monats-Zeitraum, je 4 aufeinanderfolgende überlappen sich. Die Bestätigung (11 Stichtage) enthält darum nur etwa 3 unabhängige Jahre, und die Ziel-Punkte springen schon durch Zufall um mehrere Zehntel – eine feste Schwelle von 0,05 ist dagegen viel zu klein. Deshalb wird je Test der Standardfehler der VERBESSERUNG (Ziel neu − alt) geschätzt: gepaarter Kreis-Block-Bootstrap, 'rauschen_ziehungen' Ziehungen aus Blöcken von 'rauschen_blocklaenge' aufeinanderfolgenden Stichtagen (mindestens Haltedauer/Abstand = 4), fester Zufalls-Start 'zufallszahl_start'. Nötige Verbesserung = max('schwelle_ziel', 'rauschen_faktor' × Standardfehler). Faktor 2 statt 1,5, weil der Bootstrap mit nur ~3 Blöcken das Rauschen eher unterschätzt. 'mehrheit_jahre': zusätzlich muss die Variante in der Mehrheit der Jahrgänge (je 4 Stichtage, ohne gemeinsame Stichtage) besser sein; Gleichstand zählt nicht als Sieg.",
+    "abstand_tage": 7,
+    "kandidaten": 48,
+    "anteil_bestaetigung": 0.33,
+    "schwelle_ziel": 0.05,
+    "toleranz_absturz": 0.01,
+    "strafe_absturz": 1.0,
+    "zufallszahl_start": 2026,
+    "rauschen_faktor": 2.0,
+    "rauschen_blocklaenge": 4,
+    "rauschen_ziehungen": 1000,
+    "mehrheit_jahre": true
+  }
+}
