@@ -73,8 +73,8 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   - [x] Zeitmaschine: Hinweis „Gewichte auf diesen Zeiträumen gelernt“; Stresstest None ≠ 0 %; fester Satz „letzte 5 Jahre gut (Gold)“; ARCHITEKTUR-Abgleich
 - [x] Lern-Schwelle robust: Rausch-Schwelle (Block-Bootstrap, 2×) + Mehrheit der Jahrgänge → Übernahme 16:08 nicht gestützt → zurückgenommen 16:55 (ee7927b)
 - [~] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben
-- [ ] Rechen-Plausibilität gegen unabhängige Werte prüfen
-- [~] README mit Bildern für den Nutzer
+- [~] Rechen-Plausibilität gegen unabhängige Werte prüfen (Plausi-Prüfer läuft)
+- [~] README mit Bildern für den Nutzer – fertig (3effdfa, 7 Bilder, 2 Mermaid), Dashboard-Bild nach Design-Check im Normal-Modus neu
 
 ## Protokoll (Chef trägt nach jedem Meilenstein ein)
 - 21:45 Plan erstellt. Stand: Pipeline, Gaming-Dashboard, geprüfte Recherche (85 Quellen),
@@ -129,3 +129,4 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   Protokoll 'Platz' -> 'Auswahl-Schritt' (war Wahl-Reihenfolge, keine Rangliste). Feinschliff-Agent für Restfunde gestartet.
 - 17:19 Restfunde behoben (cbaedfb): Lern-Hinweis in Zeitmaschine (nur wenn Übernahme wirksam), Stresstest None = unvollständig, Gold-Satz aus Daten, VaR None.
   328 Tests ok, Demo-Screenshots geprüft. Gestartet: Design-Prüfer (Desktop+Handy, 4 Seiten) + README-Bauer (Bilder in docs/bilder).
+- 17:27 Herzschlag: README geprüft (Bilder vorhanden, keine persönlichen Daten, Diagramme ok), gepusht. Design-Prüfer läuft; Plausi-Prüfer gestartet.
