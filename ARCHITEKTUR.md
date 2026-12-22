@@ -222,3 +222,88 @@ fehlen in der angezeigten Rendite). Die Prüf-Abteilung nutzt nie Recherche (`le
 (Test `tests/test_kaufbarkeit.py`, Klasse `TestZeitmaschineOhneZukunftsRendite`).
 Eingetragen am 22.12.2026 (iShares, „Durchschnittliche Endfälligkeitsrendite“ per 18.12.2026): EXHE.DE 3,43 %,
 EUNH.DE 3,66 %, EXX6.DE 3,51 %, IBGL.AS 4,29 %, EUN4.DE 3,74 %; Euribor 3M November 2026: 2,79 %.
+
+---
+
+## Erweiterung 3: Länder-Radar Europa (Wunsch 2026-12-22)
+
+Ziel: Karte + Tabellen für 30 Länder (EU-27 + GB, CH, NO): Lage, Lebensqualität, Kosten, Steuern und die
+Einschätzung der KI-Agenten aus Nachrichten über Politik und Lage im Land. Eigene Seite `ausgabe/laender.html`
+(Gaming-Stil, offline, eine Datei), verlinkt aus Dashboard, Agenten-Zentrale und Erklär-Seite.
+
+Länder (ISO2): AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB CH NO
+(Achtung Eurostat-Codes: Griechenland = EL, Großbritannien = UK.)
+
+### Teil A – amtliche Zahlen (laender.py, ohne API-Key, Cache 7 Tage) -> laender/statistik.json
+Quellen: Eurostat API (JSON-stat), Weltbank API, UNDP (HDI) – jeweils neuester verfügbarer Wert + Jahr + Quelle.
+Kennzahlen u. a.: Inflation (HICP), Arbeitslosenquote, BIP-Wachstum, BIP pro Kopf (KKS), Staatsschulden in % BIP,
+Preisniveau-Index (EU27 = 100) gesamt / Lebensmittel / Wohnen (Wohnung, Wasser, Strom) / Restaurants,
+Lebenszufriedenheit, Lebenserwartung, HDI. Fehlt ein Wert: leer + Hinweis, nie erfinden.
+Kartengeometrie: Natural Earth (gemeinfrei), vereinfacht, als SVG-Pfade in laender/karte.json.
+
+### Teil B – Agenten-Recherche je Land: recherche/laender/{ISO2}.json
+```json
+{
+  "iso2": "DE", "land": "Deutschland", "stand": "YYYY-MM-DD",
+  "lage_zusammenfassung": "2-4 Sätze, einfache Sprache",
+  "regierung": {"regierung": "Wer regiert (Parteien, Regierungschef)", "naechste_wahl": "YYYY-MM oder YYYY", "hinweis": "..."},
+  "themen": [{"thema": "...", "einschaetzung": "... (Zahlen nur aus Quellen)", "wirkung": -1|0|1}],
+  "bewertung": {
+    "politische_stabilitaet": 1-5,   "wirtschaftsausblick": -2..2,   "sozialer_frieden": 1-5,
+    "ki_gesamt": -2..2, "begruendung": "warum (2-4 Sätze)", "vertrauen": 1-5
+  },
+  "steuern": {"mwst_standard_prozent": 19.0, "einkommensteuer_spitze_prozent": 45.0,
+              "koerperschaftsteuer_prozent": 29.9, "stand": "YYYY", "quellen_idx": [0, 1]},
+  "kosten_hinweise": [{"thema": "Miete|Lebensmittel|Energie|...", "text": "...", "quellen_idx": [2]}],
+  "risiken": ["..."], "chancen": ["..."],
+  "quellen": [{"titel": "...", "url": "https://...", "datum": "YYYY-MM-DD"}],
+  "geprueft_von_skeptiker": false, "skeptiker_notizen": ""
+}
+```
+Regeln wie bei der Markt-Recherche: jede Aussage mit Quelle, nichts erfinden, Bewertungen vorsichtig
+(unklar = Mitte), keine personenbezogenen Daten in Suchanfragen. Steuersätze bevorzugt aus amtlichen Quellen
+(EU-Kommission "VAT rates", OECD, nationale Finanzministerien) oder großen Steuerberatern (PwC Tax Summaries).
+Python-Loader prüft defensiv (Bereiche, Typen, Datum, nur skeptiker-geprüft zählt für die Karte; sonst grau + Hinweis).
+
+### Umgesetzt (laender.py, 22.12.2026)
+`python laender.py` holt die Zahlen (Speicher `cache/laender/`, 7 Tage), schreibt `laender/statistik.json` und baut
+`ausgabe/laender.html` (eine Datei, offline). Schalter: `--neu` (Speicher ignorieren), `--offline`, `--karte` (Geometrie neu).
+Noch nicht in `start.py` eingehängt (wird später verdrahtet). Jede Zahl: `{wert, periode, quelle, art[, status, hinweis]}`,
+fehlt sie: `{wert: null, grund}`. Vorrang je Kennzahl = Reihenfolge der Kandidaten; ist die Vorrang-Quelle ≥ 3 Jahre älter
+als eine andere, gewinnt die neuere (z. B. Eurostat-Lebenserwartung GB 2018 -> Weltbank 2024). Andere Quelle als
+Eurostat/UNDP wird in der Tabelle hochgestellt markiert (W = Weltbank, O = ONS, I = IMF).
+
+Geprüfte Adressen (alle ohne Schlüssel; Eurostat jeweils `format=JSON&lang=EN` + `geo=` für alle 30 + `EU27_2020`):
+- Achtung: Eurostat hat 2026 auf ECOICOP 2 / COICOP 2018 umgestellt. `prc_hicp_manr`, `prc_hicp_aind` und `prc_ppp_ind`
+  enden mit 2025 bzw. 2024 – neu sind `prc_hicp_minr` und `prc_ppp_ind_1` (Dimension `coicop18` bzw. `ppp_cat18`).
+- Inflation: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?coicop18=TOTAL&unit=RCH_A&lastTimePeriod=6`
+  (GB fehlt -> ONS `https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23/data`, dann Weltbank FP.CPI.TOTL.ZG)
+- Arbeitslosigkeit: `.../une_rt_m?s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT&lastTimePeriod=6`, Ersatz `.../une_rt_a?age=Y15-74&sex=T&unit=PC_ACT`
+  (CH nur jährlich bzw. monatlich verspätet), GB -> ONS `https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms/data`
+  (3-Monats-Durchschnitt, Zeitraum = letzter Monat des Fensters), dann Weltbank SL.UEM.TOTL.ZS
+- BIP-Wachstum: `.../tec00115?unit=CLV_PCH_PRE&na_item=B1GQ&sinceTimePeriod=JJJJ-8` (GB -> Weltbank NY.GDP.MKTP.KD.ZG)
+- BIP pro Kopf KKS (EU27 = 100): `.../tec00114` (enthält CH, NO, GB)
+- Staatsschulden % BIP: `.../teina225?unit=PC_GDP&sector=S13&na_item=GD` (nur EU) -> CH/NO/GB aus
+  `https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP` (allgemeiner Staat, nur Jahre bis Vorjahr = keine Vorhersage;
+  IMF verlangt Browser-Kennung **und** `Accept`-Kopfzeile, sonst HTTP 403)
+- Preisniveau (EU27 = 100): `.../prc_ppp_ind_1?indic_ppp=PLI_EU27_2020&ppp_cat18=E011&ppp_cat18=A0101&ppp_cat18=A0104&ppp_cat18=A0111`
+  (E011 = Konsum der Haushalte = „gesamt“ wie Tabelle tec00120; A0101 Lebensmittel; A0104 Wohnen/Wasser/Strom/Gas; A0111 Restaurants/Hotels)
+- Lebenserwartung: `.../demo_mlexpec?sex=T&age=Y_LT1&unit=YR` (GB -> Weltbank SP.DYN.LE00.IN)
+- Lebenszufriedenheit: `.../ilc_pw01?statinfo=AVG&unit=RTG&isced11=TOTAL&life_sat=LIFE&sex=T&age=Y_GE16` (GB nur 2018)
+- Weltbank: `https://api.worldbank.org/v2/country/AT;BE;…;NO/indicator/{CODE}?format=json&date=JJJJ-8:JJJJ&per_page=1000`
+- HDI: `https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv`
+  (Programm probiert Folgejahr, dann rückwärts bis `2023-24_HDR/HDR23-24_…`; Datei ist nicht immer UTF-8)
+- Karte: `https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson`
+  (3 MB, nur im Cache) -> Lambert flächentreu (Mitte 10° O / 52° N), Rahmen Irland–Zypern–Nordkap, Sutherland-Hodgman-Zuschnitt,
+  Douglas-Peucker 0,45 px, relative SVG-Pfade -> `laender/karte.json` (~60 KB, im Projekt). Åland -> FI; Nachbarn grau.
+  Malta/Luxemburg bekommen einen Klick-Kreis.
+
+Lebensqualitäts-Index (0–100): Mittel aus Zufriedenheit (5,5 -> 0 … 8,5 -> 100), Lebenserwartung (72 -> 0 … 86 -> 100) und
+HDI (0,80 -> 0 … 1,00 -> 100), feste Anker, abgeschnitten auf 0–100; Teile älter als 5 Jahre zählen nicht; mindestens 2 von 3.
+Recherche-Loader: Bereiche/Typen (bool zählt nie als Zahl), Datum nicht in der Zukunft, > 60 Tage = „veraltet“, nur https-Quellen
+(Position bleibt für `quellen_idx` erhalten), `naechste_wahl` JJJJ, JJJJ-MM oder „offen“, freiwillig `steuern.hinweis`.
+Karten-Farben aus Recherche (KI, Stabilität, Steuern) nur bei `geprueft_von_skeptiker: true` + mind. 1 gültige Quelle, sonst
+schraffiert „ungeprüft“. Feste Steuer-Fußnote Schweiz (Spitzensteuer = nur Bund; Firmensteuer = oberes Ende einer Spanne).
+Seite: Ebenen-Knöpfe (😊 🤖 🏛️ 📈 👷 🛒 🏠 💶 💶), Legende mit EU-Strich, Rangliste, Steckbrief je Land (Tacho, Sterne,
+Vergleichsbalken zur EU, Themen ▲▼, Risiken/Chancen, Quellen), zwei sortierbare Tabellen, Formel, „Ehrlich gesagt“, Quellenliste.
+`laender.html?ebene=ki_gesamt#ES` öffnet direkt Ebene und Land. Tests: `tests/test_laender.py`.

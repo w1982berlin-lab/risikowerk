@@ -34,6 +34,15 @@ Claude-Code-Helfer, Python selbst fragt nie eine KI.
 
 Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 
+### Länder-Radar Europa: `python laender.py`
+
+Baut `ausgabe/laender.html`: eine Karte mit 30 Ländern (EU + Großbritannien, Schweiz, Norwegen) zum Umschalten
+(Lebensqualität, KI-Einschätzung, politische Stabilität, Inflation, Arbeitslosigkeit, Preise für Lebensmittel und Wohnen,
+Mehrwert- und Spitzensteuer), einen Steckbrief je Land und zwei sortierbare Tabellen („Kosten & Steuern“, „Lage &
+Lebensqualität“). Die amtlichen Zahlen kommen von Eurostat, ONS, IMF, Weltbank und UNDP (ohne Schlüssel, 7 Tage
+gespeichert in `cache/laender/`); die KI-Einschätzung aus `recherche/laender/{Land}.json` zählt für die Karte erst nach
+Skeptiker-Prüfung. `--neu` lädt sofort neu, `--offline` nutzt nur Gespeichertes. (Noch nicht Teil von `start.py`.)
+
 ## Was passiert in den Schritten?
 
 | Schritt | Datei | Was es tut |

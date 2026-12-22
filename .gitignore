@@ -3,3 +3,4 @@ ausgabe/
 __pycache__/
 *.pyc
 agenten/logbuch.jsonl
+laender/statistik.json
