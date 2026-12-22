@@ -434,7 +434,7 @@ def schluessel(kurse, uni, profil, zins, heute):
 
 def main(erzwingen=False):
     t0 = time.time()
-    print("[6/7] Prüf-Abteilung (Zeitmaschine): Hätten die Empfehlungen früher funktioniert?")
+    print("Prüf-Abteilung (Zeitmaschine): Hätten die Empfehlungen früher funktioniert?")
     profil, uni = daten.lade_profil(), daten.lade_universum()
     kurse, _ = daten.lade_kurse_eur(rueckblick_jahre=None)
     if not kurse:

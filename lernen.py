@@ -731,7 +731,8 @@ def falls_faellig():
     abstand = int(einstellungen(daten.lade_profil())["abstand_tage"])
     tage = tage_seit_letzter_runde()
     if tage is not None and tage < abstand:
-        print(f"[Lern-Abteilung] letzte Lern-Runde vor {tage} Tag{'en' if tage != 1 else ''} – nächste in "
+        wann = "heute" if tage == 0 else f"vor {tage} Tag{'en' if tage != 1 else ''}"
+        print(f"[Lern-Abteilung] letzte Lern-Runde {wann} – nächste in "
               f"{abstand - tage} Tag{'en' if abstand - tage != 1 else ''} (übersprungen, {time.time() - t0:.1f} s)")
         return None
     erg = main()

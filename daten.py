@@ -773,7 +773,7 @@ def datenpruefung_schreiben(pfad=None):
 
 def main(erzwingen=False):
     uni = lade_universum()
-    print(f"[1/7] Kurse laden – {len(uni['anlagen'])} Anlagen + {len(HILFSREIHEN)} Hilfsreihen")
+    print(f"Kurse laden – {len(uni['anlagen'])} Anlagen + {len(HILFSREIHEN)} Hilfsreihen")
     os.makedirs(KURS_CACHE, exist_ok=True)
     setze_offline(False)
     if not netz_pruefen():

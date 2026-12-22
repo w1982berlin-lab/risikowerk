@@ -2606,7 +2606,7 @@ def tagebuch_und_bilanz(profil, gewaehlt, w, kz, paket, schreiben):
 def main(tagebuch_schreiben=False):
     """tagebuch_schreiben=True nur beim echten Lauf (start.py) – `python empfehlung.py` allein
     baut nur den Bericht neu und lässt das Tagebuch unverändert."""
-    print("[7/7] Empfehlungen und Bericht")
+    print("Empfehlungen und Bericht")
     profil = daten.lade_profil()
     kz = daten.lies_json(os.path.join(daten.AUSGABE, "kennzahlen.json"))
     sz = daten.lies_json(os.path.join(daten.AUSGABE, "szenarien.json"))

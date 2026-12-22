@@ -44,7 +44,7 @@ def kurse_aus_speicher():
         else:
             fehlen.append(t)
     vorhanden = [t for t in anlagen if t not in fehlen]
-    print("[1/7] Schnell-Modus: KEIN Download – es wird nur mit gespeicherten Kursen neu gerechnet")
+    print("Schnell-Modus: KEIN Download – es wird nur mit gespeicherten Kursen neu gerechnet")
     if len(vorhanden) < 3:
         raise SystemExit("Zu wenige gespeicherte Kurse – bitte einmal ohne --schnell starten (mit Internet).")
     tage = sorted(d for d in geladen_am if d)
@@ -141,7 +141,7 @@ def main():
         laden,
         ("Kennzahlen", risiko.main),
         ("Szenarien", szenarien.main),
-        ("Recherche prüfen", lambda: print("[4/7] Recherche: Dateien in recherche/ werden in Schritt 5 gelesen")),
+        ("Recherche prüfen", lambda: print("Recherche: Dateien in recherche/ werden im Schritt Bewertung gelesen")),
         ("Lern-Abteilung", lernen.falls_faellig),     # vor der Bewertung: neue Regeln gelten sofort
         ("Bewertung", bewertung.main),
         ("Prüf-Abteilung", backtest.main),
@@ -155,6 +155,7 @@ def main():
     try:
         for i, (name, f) in enumerate(schritte):
             fs.beginne(i)
+            print(f"[{i + 1}/{len(schritte)}] ", end="", flush=True)   # gleiche Nummer wie in der Zentrale
             try:
                 f()
             except SystemExit as e:

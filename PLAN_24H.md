@@ -160,3 +160,5 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   Länder-Radar, Programmlauf live; Trichter 31 Anlagen / 12 nicht kaufbar (selbst gegen universum.json geprüft).
   Korrigiert: „380 Quellen“ -> 446 (gezählt in recherche/laender). Desktop-Bild ganz angesehen, 375 Tests ok, Push.
 
+- 20:13 Konsole = Zentrale: start.py zeigt jetzt [1/9] … [9/9] (vorher feste [1/7]…[7/7] in den Modulen, Lern-Abteilung und Länder-Radar
+  ohne Nummer, Recherche-Hinweis nannte falschen Schritt). „vor 0 Tagen“ -> „heute“. Neuer Test, 376 Tests ok, Schnell-Lauf ok.

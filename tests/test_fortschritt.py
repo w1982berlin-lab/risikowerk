@@ -64,6 +64,13 @@ class TestFortschritt(MitTempCache):
             self.assertTrue(s["start"] and s["ende"], s["name"])
         self.assertFalse(os.path.exists(self.datei + ".tmp"), "atomar: keine Reste")
 
+    def test_konsole_zeigt_dieselbe_nummer_wie_die_zentrale(self):
+        code, aus, fs = self.lauf()
+        self.assertEqual(code, 0, aus)
+        for s in fs["schritte"]:
+            self.assertIn(f"[{s['nr']}/{len(fs['schritte'])}] ", aus, s["name"])
+        self.assertNotIn("/7]", aus, "alte feste Nummern aus den Modulen")
+
     def test_normaler_modus_heisst_kurse_laden(self):
         code, aus, fs = self.lauf(argv=("start.py",))
         self.assertEqual(code, 0, aus)

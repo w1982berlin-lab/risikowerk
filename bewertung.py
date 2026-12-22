@@ -559,7 +559,7 @@ def gleichstand_punkte(profil):
 
 
 def main():
-    print("[5/7] Bewertung mit Profil", end=" ")
+    print("Bewertung mit Profil", end=" ")
     profil = daten.lade_profil()
     print(f"'{profil['name']}'")
     g = profil["score_gewichte"]

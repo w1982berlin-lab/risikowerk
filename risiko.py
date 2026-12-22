@@ -321,7 +321,7 @@ def datenpruefung_melden():
 
 
 def main():
-    print("[2/7] Risiko-Kennzahlen berechnen")
+    print("Risiko-Kennzahlen berechnen")
     datenpruefung_melden()
     uni = daten.lade_universum()
     kurse, uebersprungen = daten.lade_kurse_eur()
