@@ -693,8 +693,8 @@ def pruefe_recherche(roh, iso_datei, heute=None):
     gueltige = {i for i, q in enumerate(quellen) if q}
 
     def idx_liste(x):
-        return sorted({i for i in (x if isinstance(x, list) else []) if _ganz(i, 0, 10 ** 6) is not None
-                       and int(i) in gueltige})
+        return sorted({int(i) for i in (x if isinstance(x, list) else []) if _ganz(i, 0, 10 ** 6) is not None
+                       and int(i) in gueltige})     # int(): 1.0 ist erlaubt, Listen-Index muss ganzzahlig sein
 
     themen = []
     for t in roh.get("themen") if isinstance(roh.get("themen"), list) else []:
@@ -762,7 +762,7 @@ def lade_recherche_laender(ordner=None, heute=None):
             warnungen[f] = ["kein Land aus der Liste der 30"]
             continue
         try:
-            with open(os.path.join(ordner, f), encoding="utf-8") as h:
+            with open(os.path.join(ordner, f), encoding="utf-8-sig") as h:   # -sig: BOM (PowerShell) erlaubt
                 roh = json.load(h)
         except (OSError, ValueError) as e:
             warnungen[f] = [f"nicht lesbar ({type(e).__name__})"]

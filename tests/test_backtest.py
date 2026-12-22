@@ -287,6 +287,9 @@ class TestZwischenspeicher(MitTestZins):
         self.assertNotEqual(k1, backtest.schluessel(self.kurse, self.uni, p2, self.zins, heute))
         self.assertNotEqual(k1, backtest.schluessel(self.kurse, self.uni, self.profil, self.zins,
                                                     np.datetime64("2019-08-01")))
+        with mock.patch.object(daten, "RUECKBLICK_JAHRE", daten.RUECKBLICK_JAHRE - 2):
+            self.assertNotEqual(k1, backtest.schluessel(self.kurse, self.uni, self.profil, self.zins, heute),
+                                "Rückblick-Jahre gehören in den Fingerabdruck")
 
 
 class TestGanzePruefung(MitTestZins):

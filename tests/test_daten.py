@@ -135,6 +135,19 @@ class TestYahooAuswerten(unittest.TestCase):
         self.assertEqual(e["daten"][0], (str(t[0]), 100.0))
         self.assertIn("adjclose", e["quelle"])
 
+    def test_devisen_sommerzeit_kein_tag_zu_frueh(self):
+        """EURUSD=X: Sommerkurse sind auf 23:00 UTC am Vortag gestempelt, gmtoffset (Winter) = 0."""
+        t = hilfe.werktage("2024-06-03", "2024-08-30")          # nur Mo–Fr, Sommerzeit
+        ts = [int(dt.datetime.fromisoformat(str(d)).replace(tzinfo=dt.timezone.utc).timestamp()) - 3600
+              for d in t]                                       # 00:00 London (BST) = 23:00 UTC Vortag
+        roh = {"chart": {"result": [{"meta": {"currency": "USD", "gmtoffset": 0}, "timestamp": ts,
+                                     "indicators": {"quote": [{"close": [1.1] * len(t)}]}}], "error": None}}
+        e = daten.yahoo_auswerten(roh, "EURUSD=X")
+        self.assertEqual([d for d, _ in e["daten"]], [str(d) for d in t])
+        # US-Börse: Sitzungsbeginn 13:30 UTC, gmtoffset -4 h -> derselbe Tag
+        roh2 = yahoo_roh(t, np.ones(len(t)), offset=-4 * 3600)
+        self.assertEqual([d for d, _ in daten.yahoo_auswerten(roh2, "SPY")["daten"]], [str(d) for d in t])
+
     def test_ungueltige_kurse_werden_entfernt(self):
         t = hilfe.werktage("2024-01-01", "2024-03-01")
         p = list(np.linspace(100, 120, len(t)))

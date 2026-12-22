@@ -201,3 +201,24 @@ class TestRechercheEinlesen(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestCodePruefungFunde(unittest.TestCase):
+    """Funde der unabhängigen Code-Prüfung vom 22.12.2026."""
+
+    def test_stimmung_nur_zahlen(self):
+        self.assertIsNone(bewertung._ganzzahl(True, -2, 2))
+        self.assertIsNone(bewertung._ganzzahl("2", -2, 2))
+        self.assertEqual(bewertung._ganzzahl(2.0, -2, 2), 2)
+        self.assertEqual(bewertung._ganzzahl(-7, -2, 2), -2)
+
+    def test_json_mit_bom_wird_gelesen(self):
+        ordner = tempfile.mkdtemp()
+        try:
+            pfad = os.path.join(ordner, "bom.json")
+            with open(pfad, "wb") as f:
+                f.write(b"\xef\xbb\xbf" + json.dumps({"a": 1}).encode("utf-8"))
+            self.assertEqual(daten.lies_json(pfad), {"a": 1})
+        finally:
+            shutil.rmtree(ordner)
+

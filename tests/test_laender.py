@@ -348,6 +348,14 @@ class TestRecherche(MitTemp):
         self.assertTrue(any("ki_gesamt" in x for x in w))
         self.assertTrue(any("mwst" in x for x in w))
 
+    def test_quellen_idx_kommazahl_wird_ganzzahl(self):
+        roh = recherche_roh(kosten_hinweise=[{"thema": "Miete", "text": "x", "quellen_idx": [1.0]}])
+        s, _ = laender.pruefe_recherche(roh, "DE", HEUTE)
+        idx = s["kosten_hinweise"][0]["quellen_idx"]
+        self.assertEqual(idx, [1])
+        self.assertIs(type(idx[0]), int)
+        laender._quellen_ref(s, idx)          # stürzte vorher mit TypeError ab (Liste[1.0])
+
     def test_quellen_nur_https_und_index_bleibt_stabil(self):
         roh = recherche_roh(quellen=[{"titel": "unsicher", "url": "http://example.org", "datum": "2026-12-01"},
                                      {"titel": "gut", "url": "https://example.org/b", "datum": "kaputt"},

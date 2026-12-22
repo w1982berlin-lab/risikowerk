@@ -68,7 +68,7 @@ konsole_utf8()
 
 def lies_json(pfad, standard=None):
     try:
-        with open(pfad, encoding="utf-8") as f:
+        with open(pfad, encoding="utf-8-sig") as f:     # -sig: Dateien mit BOM (PowerShell) auch lesen
             return json.load(f)
     except (OSError, ValueError):
         return standard
@@ -159,6 +159,9 @@ def hole_url(url, versuche=VERSUCHE, als_text=False):
 
 # ---------------------------------------------------------------- Yahoo
 
+TAG_PUFFER_S = 3 * 3600
+
+
 def yahoo_auswerten(roh, ticker):
     erg = (roh or {}).get("chart", {}).get("result")
     if not erg:
@@ -173,7 +176,10 @@ def yahoo_auswerten(roh, ticker):
     preise = adj if adj else schluss
     if not zeiten or not preise:
         raise RuntimeError("leere Kursreihe")
-    versatz = int(meta.get("gmtoffset") or 0)
+    # Tagesbalken sind auf Sitzungsbeginn bzw. Mitternacht Ortszeit gestempelt. gmtoffset ist die
+    # Verschiebung von HEUTE: Devisen (00:00 London = 23:00 UTC im Sommer) landen im Winter geladen
+    # sonst einen Tag zu früh (Sonntag statt Montag …). 3 h Puffer fangen die Sommerzeit-Stunde ab.
+    versatz = int(meta.get("gmtoffset") or 0) + TAG_PUFFER_S
     reihe = {}
     for ts, p in zip(zeiten, preise):
         if p is None or not np.isfinite(p) or p <= 0:

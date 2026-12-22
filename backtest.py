@@ -345,6 +345,7 @@ def schluessel(kurse, uni, profil, zins, heute):
         h.update(zins[2].encode("utf-8"))
         h.update(zins[0].astype("datetime64[D]").astype(np.int64).tobytes())
         h.update(np.asarray(zins[1], dtype=np.float64).tobytes())
+    h.update(f"{daten.RUECKBLICK_JAHRE}|{daten.LANG_AB}".encode())   # Einstellungen, nicht nur Quelltext
     code = [sys.modules[__name__], risiko, bewertung, empfehlung.auswahl, empfehlung.anteile,
             empfehlung.paket_waehlen, daten.kuerzen, daten.kurs_am, daten.lade_kurse_eur]
     for obj in code:

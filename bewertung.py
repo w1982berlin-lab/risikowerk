@@ -63,6 +63,8 @@ def _datum(x):
 
 
 def _ganzzahl(x, lo, hi):
+    if isinstance(x, bool) or not isinstance(x, (int, float)):
+        return None                     # true/"2" sind keine Stimmung (wie laender.zahl)
     try:
         v = float(x)
     except (TypeError, ValueError):
