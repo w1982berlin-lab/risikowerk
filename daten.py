@@ -12,6 +12,7 @@ import io
 import json
 import os
 import random
+import socket
 import sys
 import time
 import urllib.error
@@ -102,9 +103,34 @@ def cache_pfad(ticker):
     return os.path.join(KURS_CACHE, sicher + ".json")
 
 
+# ---------------------------------------------------------------- Netz-Schalter (Offline-Modus)
+
+_netz = {"offline": False}
+OFFLINE_TEXT = "offline – kein Internet, gespeicherte Daten werden genutzt"
+
+
+def netz_pruefen(host="query1.finance.yahoo.com", port=443, zeit=5):
+    """Kurzer Verbindungstest (max. ~5 s). True = Internet erreichbar."""
+    try:
+        with socket.create_connection((host, port), timeout=zeit):
+            return True
+    except OSError:
+        return False
+
+
+def ist_offline():
+    return _netz["offline"]
+
+
+def setze_offline(wert=True):
+    _netz["offline"] = bool(wert)
+
+
 def hole_url(url, versuche=VERSUCHE, als_text=False):
     """Lädt eine Adresse mit mehreren Versuchen und wachsenden Pausen.
     Standard: JSON-Antwort; als_text=True gibt den reinen Text zurück (z. B. CSV)."""
+    if ist_offline():
+        raise RuntimeError(OFFLINE_TEXT)       # nicht jedes Mal neu warten
     letzter_fehler = None
     for nr in range(versuche):
         try:
@@ -119,6 +145,9 @@ def hole_url(url, versuche=VERSUCHE, als_text=False):
                 break                      # Ticker gibt es nicht – nicht weiter probieren
         except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
             letzter_fehler = str(getattr(e, "reason", e))
+            if not isinstance(e, ValueError) and not netz_pruefen():
+                setze_offline()                # Netz ganz weg -> Rest des Laufs sofort aus dem Speicher
+                raise RuntimeError(OFFLINE_TEXT) from e
         warte = 2 ** (nr + 1) + random.random()
         if nr < versuche - 1:
             print(f"      … Versuch {nr + 1} fehlgeschlagen ({letzter_fehler}), warte {warte:.0f} s")
@@ -181,7 +210,8 @@ def lade_yahoo(ticker, erzwingen=False):
         time.sleep(PAUSE_SEK)
         return eintrag, "neu"
     except Exception as e:
-        time.sleep(PAUSE_SEK)
+        if not ist_offline():
+            time.sleep(PAUSE_SEK)
         if alt and alt.get("daten"):
             return alt, f"alt-cache ({e})"
         raise
@@ -330,6 +360,10 @@ def main(erzwingen=False):
     uni = lade_universum()
     print(f"[1/7] Kurse laden – {len(uni['anlagen'])} Anlagen + {len(HILFSREIHEN)} Hilfsreihen")
     os.makedirs(KURS_CACHE, exist_ok=True)
+    setze_offline(False)
+    if not netz_pruefen():
+        setze_offline()
+        print("   !   Kein Internet – Offline-Modus: es werden die zuletzt gespeicherten Kurse genutzt.")
     fehlgeschlagen, alt_genutzt, geladen = [], [], []
     liste = [(t, n) for t, n in HILFSREIHEN.items()] + [(a["ticker"], a["name"]) for a in uni["anlagen"]]
     for t, name in liste:
@@ -361,11 +395,12 @@ def main(erzwingen=False):
         print(f"   ok  CoinGecko: {len(cg.get('coins', []))} Kryptowährungen (Stand {cg['abgerufen']})")
     schreib_json(STATUS_DATEI, {"stand": dt.datetime.now().isoformat(timespec="minutes"),
                                 "geladen": geladen, "fehlgeschlagen": fehlgeschlagen,
-                                "alter_cache_genutzt": alt_genutzt})
+                                "alter_cache_genutzt": alt_genutzt, "offline": ist_offline()})
     if "EURUSD=X" in [f["ticker"] for f in fehlgeschlagen] and not lade_reihe("EURUSD=X"):
         print("   ! Ohne Wechselkurs können US-Dollar-Anlagen nicht umgerechnet werden.")
     if len([t for t in geladen if t not in HILFSREIHEN]) < 3:
-        raise SystemExit("FEHLER: Zu wenige Kurse geladen. Bitte Internetverbindung prüfen.")
+        raise SystemExit("FEHLER: Zu wenige Kurse geladen" + (" (kein Internet und kein Speicherstand)"
+                         if ist_offline() else "") + ". Bitte Internetverbindung prüfen.")
     return geladen, fehlgeschlagen
 
 

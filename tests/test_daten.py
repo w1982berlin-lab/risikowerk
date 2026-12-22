@@ -49,6 +49,13 @@ class MitTempCache(unittest.TestCase):
         self.schlaf_mock = self.schlaf.start()
         self.addCleanup(self.schlaf.stop)
 
+        # Netz-Schalter: Tests prüfen nie das echte Internet; Zustand vor/nach jedem Test zurücksetzen
+        p = mock.patch.object(daten, "netz_pruefen", lambda *a, **k: True)
+        p.start()
+        self.addCleanup(p.stop)
+        daten.setze_offline(False)
+        self.addCleanup(daten.setze_offline, False)
+
         def kein_netz(*a, **k):
             raise AssertionError("Test darf nicht ins Internet")
         p = mock.patch.object(daten.urllib.request, "urlopen", kein_netz)
