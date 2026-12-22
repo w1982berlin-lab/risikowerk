@@ -156,4 +156,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   VNA.DE Sprung 05/2022 (VONOY-Gegenprobe). Bereinigung beim Laden (Cache unverändert), Funde in ausgabe/datenpruefung.json + Dashboard.
   Echte Crashs bleiben (getestet). 375 Tests, Lauf ok, Paket unverändert. Zeitmaschine: Ø 9,0 %, 11/32 vs Welt, 19/32 vs 60/40,
   Kette 19.657 € (Sharpe 0,71). README + Bild aktualisiert.
+- 20:05 Erklär-Seite (1f359df): neue Abschnitte Kursfehler-Filter, Wechselkurs-Uhrzeit + Zeitmaschine-Ergebnis, Lernen „Zufall oder echt?“,
+  Länder-Radar, Programmlauf live; Trichter 31 Anlagen / 12 nicht kaufbar (selbst gegen universum.json geprüft).
+  Korrigiert: „380 Quellen“ -> 446 (gezählt in recherche/laender). Desktop-Bild ganz angesehen, 375 Tests ok, Push.
 
