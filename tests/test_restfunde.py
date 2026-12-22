@@ -75,6 +75,7 @@ class TestLernHerkunft(unittest.TestCase):
         self.assertIsNotNone(h)
         self.assertEqual(h["zeit"], "10:00")
         self.assertEqual(h["gelernt_bis"], "2025-10-01")      # nicht die Zeiträume der zurückgenommenen
+        self.assertEqual(h["ehrlich_ab"], "2026-10-01", "erst nach Ende des letzten gelernten 12-Monats-Zeitraums")
 
     def test_rolle_je_stichtag(self):
         h = backtest.lern_herkunft(profil_mit(NEU), [eintrag("uebernommen", ALT, NEU)])
@@ -129,8 +130,14 @@ class TestZeitmaschineAnzeige(unittest.TestCase):
         # je Vergleich ein Streifen mit schraffierten Kästchen + je gelernte Karte im Zeitstrahl
         self.assertEqual(html.count('class="qkarte gelernt"'), n_gelernt)
         self.assertEqual(html.count(' gelernt" data-tip='), n_gelernt * len(backtest.VERGLEICHE))
-        # ehrlicher Teil: Start nach dem 01.10.2025 -> 2026-01-01 und 2026-04-01
-        self.assertIn("Der ehrliche Teil danach: 2 Test-Zeiträume (ab Start 01.01.2026)", html)
+        # Starts 01.01. und 01.04.2026 überschneiden sich noch mit dem letzten gelernten Zeitraum
+        # (01.10.2025 + 12 Monate) -> noch kein ehrlicher Teil (Fund Code-Prüfung 2)
+        self.assertIn("Einen ehrlichen Teil danach gibt es noch nicht", html)
+
+    def test_ehrlich_erst_nach_ende_des_gelernten(self):
+        tage = self.STICHTAGE + ["2026-07-01", "2026-10-01"]
+        html = empfehlung.pruefung_html(falsche_pruefung(tage), profil_mit(NEU), self.herkunft)
+        self.assertIn("Der ehrliche Teil danach: 1 Test-Zeitraum (ab Start 01.10.2026)", html)
 
     def test_ohne_ehrlichen_teil(self):
         pr = falsche_pruefung([s for s in self.STICHTAGE if s <= "2025-10-01"])

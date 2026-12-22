@@ -274,6 +274,25 @@ class TestAuswertung(unittest.TestCase):
         self.assertEqual(g2["welt"], {"URTH": 1.0})
 
 
+class TestKeinSpaeterWechselkurs(unittest.TestCase):
+    """Fund Code-Prüfung 2 (22.12.2026): Der Abend-Wechselkurs vom Freitag steht erst Montag früh fest –
+    die Auswahl am Stichtag darf ihn nicht kennen."""
+
+    def test_kurse_am_ersetzt_spaete_wechselkurse(self):
+        tage = np.array(["2024-01-10", "2024-01-11", "2024-01-12"], dtype="datetime64[D]")
+        k = {"USDX": {"tage": tage, "preise": np.array([1.0, 2.0, 3.0]), "waehrung_original": "USD",
+                      "fx_tag": np.array(["2024-01-11", "2024-01-12", "2024-01-15"], dtype="datetime64[D]"),
+                      "preise_fx_roh": np.array([1.1, 2.2, 3.3])},
+             "EURX": {"tage": tage, "preise": np.array([5.0, 6.0, 7.0]), "waehrung_original": "EUR"}}
+        a = backtest.kurse_am(k, np.datetime64("2024-01-13"))     # Samstag: Mo-Kurs noch unbekannt
+        np.testing.assert_allclose(a["USDX"]["preise"], [1.0, 2.0, 3.3])
+        np.testing.assert_allclose(a["EURX"]["preise"], [5.0, 6.0, 7.0])
+        b = backtest.kurse_am(k, np.datetime64("2024-01-15"))     # Montag: jetzt bekannt
+        np.testing.assert_allclose(b["USDX"]["preise"], [1.0, 2.0, 3.0])
+        c = backtest.kurse_am(k, np.datetime64("2024-01-11"))
+        np.testing.assert_allclose(c["USDX"]["preise"], [1.0, 2.2])
+
+
 class TestZwischenspeicher(MitTestZins):
     def test_schluessel_reagiert_auf_aenderungen(self):
         heute = np.datetime64("2019-06-01")

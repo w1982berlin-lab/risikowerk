@@ -181,10 +181,11 @@ def yahoo_auswerten(roh, ticker):
     # sonst einen Tag zu früh (Sonntag statt Montag …). 3 h Puffer fangen die Sommerzeit-Stunde ab.
     versatz = int(meta.get("gmtoffset") or 0) + TAG_PUFFER_S
     reihe = {}
+    bis_heute = heute()      # laufender Tag: Stempel = letzter Handel (z. B. 22:30 UTC) + Puffer -> nie "morgen"
     for ts, p in zip(zeiten, preise):
         if p is None or not np.isfinite(p) or p <= 0:
             continue
-        tag = dt.datetime.fromtimestamp(ts + versatz, dt.timezone.utc).date().isoformat()
+        tag = min(dt.datetime.fromtimestamp(ts + versatz, dt.timezone.utc).date().isoformat(), bis_heute)
         reihe[tag] = float(p)           # bei doppeltem Tag gilt der letzte Wert
     if len(reihe) < 30:
         raise RuntimeError(f"zu wenige Kurse ({len(reihe)})")
@@ -336,11 +337,18 @@ def devisen_abend(tage, werte, max_luecke=FX_MAX_LUECKE_TAGE):
     Bei Lücken > max_luecke Kalendertagen und am letzten Tag bleibt der eigene Wert."""
     werte = np.asarray(werte, dtype=float)
     neu = werte.copy()
-    if len(werte) > 1:
-        luecke = (tage[1:] - tage[:-1]).astype("timedelta64[D]").astype(int)
-        m = luecke <= max_luecke
-        neu[:-1][m] = werte[1:][m]
+    m = devisen_verschoben(tage, max_luecke)
+    neu[:-1][m[:-1]] = werte[1:][m[:-1]]
     return neu
+
+
+def devisen_verschoben(tage, max_luecke=FX_MAX_LUECKE_TAGE):
+    """True, wo devisen_abend den Wert des nächsten Devisen-Tags nimmt (gleiche Regel, eine Stelle)."""
+    m = np.zeros(len(tage), dtype=bool)
+    if len(tage) > 1:
+        luecke = (tage[1:] - tage[:-1]).astype("timedelta64[D]").astype(int)
+        m[:-1] = luecke <= max_luecke
+    return m
 
 
 def lade_kurse_eur(nur_ticker=None, rueckblick_jahre=RUECKBLICK_JAHRE):
@@ -368,18 +376,34 @@ def lade_kurse_eur(nur_ticker=None, rueckblick_jahre=RUECKBLICK_JAHRE):
             if fx is None:
                 uebersprungen.append({"ticker": t, "grund": "Wechselkurs EUR/USD fehlt"})
                 continue
-            rate = kurs_am(fx[0], devisen_abend(fx[0], fx[1]), tage)   # Abendkurs, siehe devisen_abend
-            ok = np.isfinite(rate)
-            tage, preise = tage[ok], preise[ok] / rate[ok]
+            # Abendkurs (siehe devisen_abend). Zusätzlich je Kurs: von welchem Tag der Wechselkurs stammt
+            # und der Preis mit dem eigenen (früheren) Wechselkurs – damit die Zeitmaschine am Stichtag
+            # nichts benutzt, was erst danach feststand (backtest.kurse_am).
+            ft, fw = fx
+            i = np.searchsorted(ft, tage, side="right") - 1
+            ok = i >= 0
+            tage, preise, i = tage[ok], preise[ok], i[ok]
+            abend = devisen_abend(ft, fw)
+            verschoben = devisen_verschoben(ft)
+            fx_tag = np.where(verschoben[i], ft[np.minimum(i + 1, len(ft) - 1)], ft[i])
+            preise_roh = preise / fw[i]
+            preise = preise / abend[i]
         elif w != "EUR":
             uebersprungen.append({"ticker": t, "grund": f"Währung {w} wird nicht unterstützt"})
             continue
         if not len(tage):
             uebersprungen.append({"ticker": t, "grund": "keine Kurse mit passendem Wechselkurs"})
             continue
+        extra = {}
+        if w == "USD":
+            extra = {"fx_tag": fx_tag, "preise_fx_roh": preise_roh}
         if rueckblick_jahre:
+            alt_tage = tage
             tage, preise = kuerzen(tage, preise, tage[-1], rueckblick_jahre)
-        kurse[t] = {"tage": tage, "preise": preise, "waehrung_original": w}
+            if extra:
+                sel = np.isin(alt_tage, tage)
+                extra = {k: v[sel] for k, v in extra.items()}
+        kurse[t] = {"tage": tage, "preise": preise, "waehrung_original": w, **extra}
     return kurse, uebersprungen
 
 

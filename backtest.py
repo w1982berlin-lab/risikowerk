@@ -87,8 +87,16 @@ def kurse_am(kurse, stichtag, jahre=daten.RUECKBLICK_JAHRE):
     """Nur Kurse bis zum Stichtag – danach dasselbe Fenster wie im normalen Lauf
     (letzte `jahre` Jahre vor dem letzten bekannten Kurs, wie daten.lade_kurse_eur)."""
     out = {}
+    stichtag = np.datetime64(stichtag, "D")
     for t, k in kurse.items():
-        tage, preise = daten.kuerzen(k["tage"], k["preise"], stichtag)
+        m = k["tage"] <= stichtag
+        tage, preise = k["tage"][m], k["preise"][m]
+        if "fx_tag" in k:
+            # Dollar-Anlagen: Abend-Wechselkurse, die erst NACH dem Stichtag feststehen (Fr -> Mo früh),
+            # durch den damals bekannten Kurs ersetzen – sonst kennt die Auswahl einen späteren Kurs.
+            spaet = k["fx_tag"][m] > stichtag
+            if spaet.any():
+                preise = np.where(spaet, k["preise_fx_roh"][m], preise)
         if not len(tage):
             continue
         tage, preise = daten.kuerzen(tage, preise, tage[-1], jahre)
@@ -374,7 +382,11 @@ def lern_herkunft(profil, historie):
     bis = max(t[2] for t in teile)
     abstand = sorted({str(s) for u in stapel for s in (u.get("sicherheitsabstand") or [])})
     tag = f"{bis[8:10]}.{bis[5:7]}.{bis[:4]}"
-    return {"datum": letzte.get("datum"), "zeit": letzte.get("zeit"), "gelernt_bis": bis,
+    # Der letzte gelernte Zeitraum startet am `bis` und läuft noch halte_monate weiter: ehrlich (ohne jede
+    # Überschneidung mit Gelerntem) sind erst Zeiträume, die NACH dessen Ende starten.
+    halte = int((profil.get("pruefung") or {}).get("halte_monate", 12))
+    ehrlich_ab = str(monat_plus(bis, halte))
+    return {"datum": letzte.get("datum"), "zeit": letzte.get("zeit"), "gelernt_bis": bis, "ehrlich_ab": ehrlich_ab,
             "bereiche": [{"art": a, "von": v, "bis": b} for a, v, b in teile], "sicherheitsabstand": abstand,
             "satz": (f"Diese Einstellungen wurden auf den Zeiträumen bis {tag} gelernt – dort sieht das Ergebnis "
                      f"besser aus, als es in Wirklichkeit wäre. Ehrlich ist nur der Teil danach.")}

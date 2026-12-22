@@ -159,3 +159,10 @@ Das ist eine Uhrzeit-Angleichung, kein Informationsvorsprung: der Wert beschreib
 
 Paket unverändert (IWDA.AS 40 / EXHE.DE 40 / 4GLD.DE 20). Zeitmaschine: Kette Sharpe 0,65 -> 0,67, Ø 7,9 % -> 8,2 %.
 
+## Nachtrag 22.12.2026, 18:55 – Zeitmaschine kennt keinen späteren Wechselkurs mehr
+
+Die zweite Code-Prüfung fand: Mit dem Abendkurs kannte die Auswahl am Stichtag einen Wechselkurs, der erst am nächsten
+Devisen-Tag feststeht (Freitag -> Montag früh). Jetzt nimmt `backtest.kurse_am` für solche Kurse den damals bekannten Wert.
+Geänderte Auswahlen: 01.04.2022 (MSCI World −11,2 % -> Nasdaq −13,2 %), 01.10.2024 (Nasdaq +16,2 % -> MSCI World +12,5 %).
+Zeitmaschine Ø 8,2 % -> 8,1 % (beides Mal zu Ungunsten von RisikoWerk – vorher war der Test etwas zu freundlich).
+

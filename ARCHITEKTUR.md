@@ -37,8 +37,11 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
 - Dollar → Euro (`daten.lade_kurse_eur`): Tagesdatum aus Yahoo-Zeitstempel + gmtoffset + 3 h Puffer
   (`yahoo_auswerten`, sonst landen Sommer-Devisenkurse einen Tag zu früh). Yahoo stempelt den EURUSD-Tageswert
   mit dem Kurs von ca. 4 Uhr früh; für einen US-Schlusskurs (22 Uhr) gilt darum der Wert des **nächsten**
-  Devisen-Tags (`daten.devisen_abend`, Fr -> Mo früh, Lücke > 4 Tage = eigener Wert). Das ist Uhrzeit-Angleichung
-  (wenige Stunden nach US-Schluss), kein Blick in die Zukunft für die Auswahl. Geprüft am 22.12.2026:
+  Devisen-Tags (`daten.devisen_abend`, Fr -> Mo früh, Lücke > 4 Tage = eigener Wert). Jeder Dollar-Kurs merkt sich
+  `fx_tag` (Datum des benutzten Wechselkurses) und `preise_fx_roh` (mit dem eigenen, früheren Kurs). Die Zeitmaschine
+  (`backtest.kurse_am`) nimmt am Stichtag für Kurse mit `fx_tag` > Stichtag den früheren Kurs – sonst kannte die Auswahl
+  einen erst danach feststehenden Wechselkurs (Fund Code-Prüfung 2: 2 von 32 Auswahlen änderten sich). Yahoo-Tagesdaten
+  werden außerdem nie nach „heute“ datiert (später Abruf). Geprüft am 22.12.2026:
   GLD in € 18,3 % -> 15,6 % Schwankung, Xetra-Gold 15,2 %; Gleichlauf GLD€/Xetra-Gold 0,66 -> 0,81
   (`docs/plausibilitaet.md`).
 

@@ -148,6 +148,17 @@ class TestYahooAuswerten(unittest.TestCase):
         roh2 = yahoo_roh(t, np.ones(len(t)), offset=-4 * 3600)
         self.assertEqual([d for d, _ in daten.yahoo_auswerten(roh2, "SPY")["daten"]], [str(d) for d in t])
 
+    def test_spaet_abends_kein_datum_von_morgen(self):
+        """Fund Code-Prüfung 2: Krypto heute 21:30 UTC + 3 h Puffer wäre sonst 'morgen'."""
+        t = hilfe.werktage("2024-01-01", "2024-03-01")
+        roh = yahoo_roh(t, np.linspace(1, 2, len(t)))
+        letzter = int(dt.datetime(2024, 2, 29, 21, 30, tzinfo=dt.timezone.utc).timestamp())
+        roh["chart"]["result"][0]["timestamp"][-1] = letzter        # laufender Tag, später Stempel
+        with mock.patch.object(daten, "heute", return_value="2024-02-29"):
+            e = daten.yahoo_auswerten(roh, "BTC-USD")
+        self.assertEqual(e["daten"][-1][0], "2024-02-29")
+        self.assertTrue(all(d <= "2024-02-29" for d, _ in e["daten"]))
+
     def test_ungueltige_kurse_werden_entfernt(self):
         t = hilfe.werktage("2024-01-01", "2024-03-01")
         p = list(np.linspace(100, 120, len(t)))
@@ -288,6 +299,18 @@ class TestEuroUmrechnung(MitTempCache):
         gruende = {u["ticker"]: u["grund"] for u in ueb}
         self.assertIn("Wechselkurs", gruende["USDX"])
         self.assertIn("Wechselkurs", gruende["BTCX"])
+
+    def test_dollar_kurse_kennen_herkunft_des_wechselkurses(self):
+        kurse, _ = daten.lade_kurse_eur()
+        u = kurse["USDX"]
+        fr = int(np.where(u["tage"] == np.datetime64("2024-01-12"))[0][0])
+        self.assertEqual(str(u["fx_tag"][fr]), "2024-01-15")             # Freitag-Abend = Mo früh
+        self.assertAlmostEqual(u["preise"][fr], 110 / 1.10)
+        self.assertAlmostEqual(u["preise_fx_roh"][fr], 110 / 1.25)       # mit dem Fr-Kurs selbst
+        do = fr - 1
+        self.assertEqual(str(u["fx_tag"][do]), "2024-01-12")
+        self.assertEqual(len(u["fx_tag"]), len(u["tage"]))
+        self.assertNotIn("fx_tag", kurse["EURX"])
 
     def test_devisen_abend(self):
         t = np.array(["2024-01-11", "2024-01-12", "2024-01-15", "2024-01-30", "2024-01-31"], dtype="datetime64[D]")

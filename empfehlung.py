@@ -1115,7 +1115,9 @@ def lern_hinweis_html(pr, herkunft):
         teile.append(f"{name}: Start {datum(b['von'])} bis {datum(b['bis'])}")
     n_ab = len(herkunft.get("sicherheitsabstand") or [])
     wann = datum(herkunft.get("datum") or "") + (f", {herkunft['zeit']} Uhr" if herkunft.get("zeit") else "")
-    danach = [p for p in pr.get("perioden", []) if p["stichtag"][:10] > herkunft["gelernt_bis"] and p.get("gueltig")]
+    ab = herkunft.get("ehrlich_ab") or herkunft["gelernt_bis"]
+    # ehrlich = Zeitraum überschneidet sich mit KEINEM gelernten 12-Monats-Zeitraum (Start ab Ende des letzten)
+    danach = [p for p in pr.get("perioden", []) if p["stichtag"][:10] >= ab and p.get("gueltig")]
     if danach:
         sieg = sum(1 for p in danach if p["rendite"]["risikowerk"] > p["rendite"]["welt"])
         ehrlich = (f"Der ehrliche Teil danach: {len(danach)} Test-{'Zeitraum' if len(danach) == 1 else 'Zeiträume'} "

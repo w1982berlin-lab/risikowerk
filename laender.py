@@ -1731,7 +1731,8 @@ def baue_seite(statistik, recherche, karte, warnungen=None, heute=None):
             else '<span class="on">● ONLINE</span>')
     daten_js = {"ebenen": _ebenen_daten(statistik, recherche), "start": "DE", "iso": ISO2,
                 "namen": {i: f"{flagge(i)} {NAME[i]}" for i in ISO2}}
-    json_text = json.dumps(daten_js, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    # jedes "<" als \u003c: gültiges JSON, und weder "</script" noch "<!--" können den Script-Block beenden
+    json_text = json.dumps(daten_js, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     t_kosten, t_lage = tabellen(statistik, recherche)
     knoepfe = "".join(f'<button type="button" data-key="{eb["key"]}">{eb["emoji"]} {e(eb["titel"])}</button>'
                       for eb in EBENEN)

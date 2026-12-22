@@ -518,6 +518,17 @@ class TestSeite(MitTemp):
         self.assertNotIn("@import", text)
         self.assertNotRegex(text, r"url\(\s*['\"]?https?:")
 
+    def test_kommentar_in_recherche_legt_seite_nicht_lahm(self):
+        """Fund Code-Prüfung 2: "<!-- <script" in einem Text änderte, wo der Daten-Block endet."""
+        roh = recherche_roh()
+        roh["steuern"]["hinweis"] = "nur Bundessatz <!-- <script> Test </script>"
+        s, _ = laender.pruefe_recherche(roh, "DE", HEUTE)
+        text = self.seite({"DE": s})
+        block = re.search(r'<script type="application/json" id="daten">(.*?)</script>', text, re.S).group(1)
+        self.assertNotIn("<", block)
+        daten_js = json.loads(block)
+        self.assertIn("<!-- <script>", json.dumps(daten_js, ensure_ascii=False), "der Text kommt wirklich im Block an")
+
     def test_inhalt_vollstaendig(self):
         s, _ = laender.pruefe_recherche(recherche_roh(), "DE", HEUTE)
         text = self.seite({"DE": s})
