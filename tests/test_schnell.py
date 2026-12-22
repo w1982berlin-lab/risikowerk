@@ -25,7 +25,8 @@ class TestSchnell(MitTempCache):
         for ziel, name, wert in [(daten, "lade_universum", lambda: self.uni),
                                  (daten.urllib.request, "urlopen", kein_netz),
                                  (socket, "create_connection", kein_netz),
-                                 (daten, "netz_pruefen", kein_netz)]:
+                                 (daten, "netz_pruefen", kein_netz),
+                                 (start, "FORTSCHRITT_DATEI", self.tmp + "/fortschritt.json")]:  # echte ausgabe/ nicht überschreiben
             p = mock.patch.object(ziel, name, wert)
             p.start()
             self.addCleanup(p.stop)

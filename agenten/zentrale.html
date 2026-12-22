@@ -91,6 +91,30 @@
   .ph.laeuft .nr { animation: puls 1.4s ease-in-out infinite; }
   .gesamt { display: flex; justify-content: space-between; margin: 0 0 8px; font-size: 12px; color: var(--dim); }
   .gesamt b { color: var(--lime); font-size: 18px; }
+  /* Programmlauf (start.py) – Segment-Balken pro Schritt */
+  .lauf { --g: #5b6788; }
+  .lkopf { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 10px; font-size: 12px; color: var(--dim); }
+  .lkopf .badge { background: var(--c); }
+  .lkopf .badge.aktiv { animation: puls 1.4s ease-in-out infinite; }
+  .lkopf .chip { border: 1px solid var(--line); padding: 2px 7px; letter-spacing: 1px; color: var(--text); font-size: 11px; }
+  .lkopf .rechts { margin-left: auto; text-align: right; }
+  .lkopf .rechts b { color: var(--text); }
+  .seg { display: flex; gap: 3px; margin-bottom: 10px; }
+  .seg i { flex: 1; height: 14px; background: var(--sc); opacity: .9;
+           clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%); }
+  .seg i.laeuft, .ls.laeuft .nr { animation: lpuls 1s ease-in-out infinite; }
+  .seg i.fertig, .seg i.laeuft { box-shadow: 0 0 8px var(--sc); }
+  @keyframes lpuls { 50% { opacity: .35; } }
+  .ls { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto 58px; gap: 8px; align-items: center; padding: 3px 0; font-size: 13px; }
+  .ls .nr { font-weight: 800; color: var(--bg); background: var(--sc); text-align: center; font-size: 11px; padding: 1px 0; }
+  .ls .na { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ls.wartet .na { color: var(--dim); }
+  .ls .stt { font-size: 10px; font-weight: 800; letter-spacing: 1px; color: var(--sc); }
+  .ls .du { text-align: right; color: var(--text); }
+  .ls .hw { grid-column: 2 / -1; font-size: 11px; color: var(--sc); overflow-wrap: anywhere; margin-top: -2px; }
+  .lwarn { margin-top: 8px; padding: 6px 8px; border: 1px solid rgba(255,176,46,.4); color: var(--amber); font-size: 12px; }
+  .lleer { color: var(--dim); padding: 14px 6px; text-align: center; line-height: 1.6; }
+  .lleer b { color: var(--cyan); }
   /* Handy: Protokoll-Text in eigene Zeile statt schmaler Spalte, kleinere Ränder */
   @media (max-width: 600px) {
     header { padding: 14px 16px; } main { padding: 16px 12px; } .notice { margin: 0 12px 16px; }
@@ -99,6 +123,7 @@
     .row > span:last-child { grid-column: 1 / -1; overflow-wrap: anywhere; }
     .stats { gap: 4px 9px; flex-wrap: wrap; font-size: 11px; } .stats b { font-size: 14px; }
     .feed { height: 70vh; min-height: 360px; }
+    .lkopf .rechts { margin-left: 0; text-align: left; width: 100%; }
   }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
@@ -122,6 +147,8 @@
 
 <main>
   <section>
+    <h2>▸ Programmlauf · start.py</h2>
+    <div class="mission mono lauf" id="lauf"><div class="lleer">Lade Programmlauf…</div></div>
     <h2>▸ Mission · 24-Stunden-Plan</h2>
     <div class="mission mono" id="mission"><div class="leer">Plan wird geladen…</div></div>
     <h2>▸ Agenten-Team</h2>
@@ -235,6 +262,89 @@ async function plan() {
   } catch (e) { document.getElementById("mission").innerHTML = '<div class="leer">Kein Plan gefunden.</div>'; }
 }
 plan(); setInterval(plan, 10000);
+
+// ---------- Programmlauf: ausgabe/fortschritt.json (schreibt start.py während des Laufs) ----------
+const LSTATUS = {
+  wartet:        { c: "#5b6788", t: "WARTET",       i: "○" },
+  laeuft:        { c: "#22e6ff", t: "LÄUFT",        i: "●" },
+  fertig:        { c: "#9dff3a", t: "FERTIG",       i: "✔" },
+  uebersprungen: { c: "#ffb02e", t: "ÜBERSPRUNGEN", i: "»" },
+  fehler:        { c: "#ff4d6d", t: "FEHLER",       i: "✖" },
+};
+let laufText = null;
+
+function sek(s) {
+  if (s == null || isNaN(s)) return "–";
+  if (s < 10) return s.toFixed(1).replace(".", ",") + " s";
+  if (s < 60) return Math.round(s) + " s";
+  const m = Math.floor(s / 60), r = Math.round(s % 60);
+  return m < 60 ? m + " min " + String(r).padStart(2, "0") + " s" : (s / 3600).toFixed(1).replace(".", ",") + " h";
+}
+function vor(iso) {
+  const min = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  if (min < 1) return "gerade eben";
+  if (min < 60) return "vor " + min + " Min";
+  if (min < 48 * 60) return "vor " + Math.round(min / 60) + " Std";
+  return "vor " + Math.round(min / 1440) + " Tagen";
+}
+const uhr = iso => { const d = new Date(iso); return isNaN(d) ? "" :
+  d.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" }) + " " + d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }); };
+const seit = iso => (Date.now() - new Date(iso)) / 1000;
+
+function laufTick() {   // laufende Zeiten weiterzählen, ohne neu zu zeichnen (Puls-Animation bleibt ruhig)
+  document.querySelectorAll("#lauf [data-seit]").forEach(el => el.textContent = sek(seit(el.dataset.seit)));
+  document.querySelectorAll("#lauf [data-vor]").forEach(el => el.textContent = vor(el.dataset.vor));
+}
+
+function laufRender(fs) {
+  const sch = Array.isArray(fs.schritte) ? fs.schritte : [];
+  const fertig = !!fs.fertig, ok = fs.ergebnis === "ok";
+  const haengt = !fertig && seit(fs.aktualisiert || fs.start) > 2 * 3600;
+  const kopf = fertig ? (ok ? ["#9dff3a", "✔ FERTIG"] : ["#ff4d6d", "✖ ABBRUCH"]) : haengt ? ["#ffb02e", "? UNTERBROCHEN"] : ["#22e6ff", "● LÄUFT"];
+  const nFertig = sch.filter(s => s.status === "fertig" || s.status === "uebersprungen").length;
+  const zeitInfo = fertig
+    ? `Letzter Lauf <b data-vor="${esc(fs.ende || fs.start)}">${esc(vor(fs.ende || fs.start))}</b> · ${esc(uhr(fs.ende || fs.start))}<br>Gesamtdauer <b>${esc(sek(fs.gesamt_s))}</b>`
+    : `Gestartet ${esc(uhr(fs.start))}<br>läuft seit <b data-seit="${esc(fs.start)}">${esc(sek(seit(fs.start)))}</b>`;
+  const html =
+    `<div class="lkopf"><span class="badge ${!fertig && !haengt ? "aktiv" : ""}" style="--c:${kopf[0]}">${esc(kopf[1])}</span>
+      <span class="chip">${fs.modus === "schnell" ? "⚡ SCHNELL" : "NORMAL"}</span><span>${nFertig}/${sch.length} Schritte</span>
+      <span class="rechts">${zeitInfo}</span></div>
+    <div class="seg">${sch.map(s => { const L = LSTATUS[s.status] || LSTATUS.wartet;
+      return `<i class="${esc(s.status)}" style="--sc:${L.c}" title="${esc(s.nr + ". " + s.name + " · " + L.t)}"></i>`; }).join("")}</div>` +
+    sch.map(s => {
+      const L = LSTATUS[s.status] || LSTATUS.wartet;
+      const nicht = fertig && s.status === "wartet";
+      const du = s.status === "laeuft" && s.start ? `<span class="du" data-seit="${esc(s.start)}">${esc(sek(seit(s.start)))}</span>`
+               : `<span class="du">${s.dauer_s != null ? esc(sek(s.dauer_s)) : "–"}</span>`;
+      return `<div class="ls ${esc(s.status)}" style="--sc:${L.c}"><span class="nr">${esc(s.nr)}</span>
+        <span class="na" title="${esc(s.name)}">${esc(L.i + " " + s.name)}</span>
+        <span class="stt">${esc(nicht ? "NICHT GELAUFEN" : L.t)}</span>${du}
+        ${s.hinweis ? `<span class="hw" title="${esc(s.hinweis)}">${esc(s.hinweis)}</span>` : ""}</div>`;
+    }).join("") +
+    (haengt ? '<div class="lwarn">Seit über 2 Stunden keine Meldung – der Lauf wurde wohl unterbrochen (Fenster geschlossen?). Einfach neu starten: Doppelklick auf RisikoWerk.bat</div>' : "") +
+    (fertig && !ok ? '<div class="lwarn">Der Lauf wurde abgebrochen – Details stehen im schwarzen Fenster. Der Bericht zeigt noch den letzten guten Stand.</div>' : "");
+  document.getElementById("lauf").innerHTML = html;
+}
+
+async function lauf() {
+  const box = document.getElementById("lauf");
+  try {
+    const r = await fetch("../ausgabe/fortschritt.json?t=" + Date.now(), { cache: "no-store" });
+    if (r.status === 404) {
+      if (laufText !== "404") { laufText = "404";
+        box.innerHTML = '<div class="lleer">Noch kein Lauf – <b>Doppelklick auf RisikoWerk.bat</b><br>Hier erscheint dann Schritt für Schritt, wie weit das Programm ist.</div>'; }
+      return;
+    }
+    if (!r.ok) throw new Error(r.status);
+    const txt = await r.text();
+    if (txt !== laufText) { laufText = txt; laufRender(JSON.parse(txt)); }
+    else laufTick();
+  } catch (e) {
+    if (laufText === null || laufText === "404") box.innerHTML = '<div class="lleer">' +
+      esc(location.protocol === "file:" ? "Bitte über live.py öffnen – dann erscheint hier der Programmlauf." : "Programmlauf gerade nicht lesbar – neuer Versuch in 2 s.") + "</div>";
+  }
+}
+lauf(); setInterval(lauf, 2000);
 
 </script>
 </body>

@@ -7,6 +7,9 @@
 Die Lern-Abteilung (lernen.py) läuft hier nur, wenn ihre letzte Runde mindestens 7 Tage her ist
 (einstellbar in profil.json, Abschnitt "lernen"); sonst kostet sie keine Zeit. Am Ende schreibt
 der Lauf seine Empfehlung ins Tagebuch (lernen/tagebuch.jsonl, höchstens ein Eintrag pro Tag).
+
+Während des Laufs steht in ausgabe/fortschritt.json, welcher Schritt gerade läuft – die
+Agenten-Zentrale (agenten/zentrale.html über live.py) zeigt das als Fortschrittsbalken.
 """
 
 import datetime as dt
@@ -67,6 +70,62 @@ def laender_radar(schnell):
         daten.setze_offline(war_offline)   # laender.main setzt den Netz-Schalter selbst
 
 
+FORTSCHRITT_DATEI = None   # None = ausgabe/fortschritt.json (Tests setzen einen Temp-Pfad)
+
+
+def _jetzt():
+    return dt.datetime.now().isoformat(timespec="seconds")
+
+
+class Fortschritt:
+    """Schreibt den Stand des Laufs nach ausgabe/fortschritt.json (atomar über daten.schreib_json).
+    Status je Schritt: wartet / laeuft / fertig / uebersprungen / fehler.
+    Ein Fehler beim Schreiben stoppt den Lauf NIE – es gibt nur einmal einen Hinweis."""
+
+    def __init__(self, namen, schnell):
+        self.pfad = FORTSCHRITT_DATEI or os.path.join(daten.AUSGABE, "fortschritt.json")
+        self.t0 = time.time()
+        self.gemeldet = False
+        self.stand = {"start": _jetzt(), "ende": None, "aktualisiert": _jetzt(),
+                      "modus": "schnell" if schnell else "normal", "fertig": False, "ergebnis": None,
+                      "gesamt_s": None, "aktuell": None,
+                      "schritte": [{"nr": i + 1, "name": n, "status": "wartet", "start": None, "ende": None,
+                                    "dauer_s": None, "hinweis": ""} for i, n in enumerate(namen)]}
+        self._t = {}
+        self._schreiben()
+
+    def beginne(self, i):
+        self._t[i] = time.time()
+        self.stand["schritte"][i].update(status="laeuft", start=_jetzt())
+        self.stand["aktuell"] = self.stand["schritte"][i]["name"]
+        self._schreiben()
+
+    def beende(self, i, status, hinweis=""):
+        self.stand["schritte"][i].update(status=status, ende=_jetzt(), hinweis=str(hinweis or "")[:300],
+                                         dauer_s=round(time.time() - self._t.get(i, time.time()), 1))
+        self.stand["aktuell"] = None
+        self._schreiben()
+
+    def abschluss(self, ergebnis):
+        self.stand.update(fertig=True, ergebnis=ergebnis, ende=_jetzt(), aktuell=None,
+                          gesamt_s=round(time.time() - self.t0, 1))
+        self._schreiben()
+
+    def _schreiben(self):
+        self.stand["aktualisiert"] = _jetzt()
+        for versuch in range(3):     # Windows: liest live.py die Datei gerade, klappt os.replace kurz nicht
+            try:
+                daten.schreib_json(self.pfad, self.stand)
+                return
+            except Exception as e:
+                fehler = e
+                time.sleep(0.05)
+        if not self.gemeldet:
+            self.gemeldet = True
+            print(f"   Hinweis: Fortschritt für die Agenten-Zentrale konnte nicht gespeichert werden "
+                  f"({type(fehler).__name__}) – der Lauf geht normal weiter.")
+
+
 def main():
     t0 = time.time()
     schnell = "--schnell" in sys.argv
@@ -91,23 +150,40 @@ def main():
     ]
     # Ohne diese Schritte geht es trotzdem weiter (der Bericht zeigt dann einen Hinweis)
     freiwillig = {"Prüf-Abteilung", "Lern-Abteilung", "Länder-Radar"}
-    for name, f in schritte:
-        try:
-            f()
-        except SystemExit as e:
-            print(f"\nABBRUCH bei '{name}': {e}")
-            if name not in freiwillig:
-                return 1
-            print(f"   -> '{name}' wird übersprungen, der Rest läuft weiter.")
-        except Exception:
-            print(f"\nFEHLER bei '{name}'. Technische Details:")
-            traceback.print_exc()
-            if name not in freiwillig:
-                return 1
-            if name == "Prüf-Abteilung" and os.path.exists(backtest.DATEI):
-                os.remove(backtest.DATEI)          # kein veraltetes Ergebnis im Bericht zeigen
-            print(f"   -> '{name}' wird übersprungen, der Rest läuft weiter.")
-        print()
+    fs = Fortschritt([name for name, _ in schritte], schnell)
+    i = 0
+    try:
+        for i, (name, f) in enumerate(schritte):
+            fs.beginne(i)
+            try:
+                f()
+            except SystemExit as e:
+                print(f"\nABBRUCH bei '{name}': {e}")
+                if name not in freiwillig:
+                    fs.beende(i, "fehler", e)
+                    fs.abschluss("abbruch")
+                    return 1
+                print(f"   -> '{name}' wird übersprungen, der Rest läuft weiter.")
+                fs.beende(i, "uebersprungen", e)
+            except Exception as e:
+                print(f"\nFEHLER bei '{name}'. Technische Details:")
+                traceback.print_exc()
+                if name not in freiwillig:
+                    fs.beende(i, "fehler", f"{type(e).__name__}: {e}")
+                    fs.abschluss("abbruch")
+                    return 1
+                if name == "Prüf-Abteilung" and os.path.exists(backtest.DATEI):
+                    os.remove(backtest.DATEI)          # kein veraltetes Ergebnis im Bericht zeigen
+                print(f"   -> '{name}' wird übersprungen, der Rest läuft weiter.")
+                fs.beende(i, "uebersprungen", f"{type(e).__name__}: {e}")
+            else:
+                fs.beende(i, "fertig")
+            print()
+    except KeyboardInterrupt:                          # Strg+C: Zentrale soll nicht ewig "läuft" zeigen
+        fs.beende(i, "fehler", "von Hand abgebrochen (Strg+C)")
+        fs.abschluss("abbruch")
+        raise
+    fs.abschluss("ok")
     pfad = os.path.join(daten.AUSGABE, "bericht.html")
     print("=" * 64)
     print(f"  FERTIG in {time.time() - t0:.0f} Sekunden." + ("  (Schnell-Modus: gespeicherte Kurse)" if schnell else ""))
