@@ -300,8 +300,29 @@ def berechne(kurse, uni, uebersprungen=None, melde=None):
             "uebersprungen": uebersprungen}
 
 
+def datenpruefung_melden():
+    """Funde der Daten-Prüfung (daten.pruefe_reihe) in die Konsole, nach ausgabe/datenpruefung.json und
+    cache/status.json. Ein Fehler hier hält den Lauf nie auf."""
+    try:
+        kurz, funde = daten.datenpruefung_schreiben()
+    except Exception as ex:                          # noqa: BLE001 – nur Bericht, die Bereinigung selbst läuft beim Laden
+        print(f"   ! Daten-Prüfung konnte nicht gespeichert werden: {ex}")
+        return None
+    if not kurz["aktiv"]:
+        print("   Daten-Prüfung ist ausgeschaltet (profil.json -> datenpruefung -> aktiv).")
+        return kurz
+    print(f"   Daten-Prüfung: {kurz['bereinigt']} Datenfehler bereinigt (Cache unverändert), "
+          f"{kurz['zu_pruefen']} Sprünge ohne Gegenstück nur gemeldet -> ausgabe/datenpruefung.json")
+    for f in funde:
+        if daten.ist_bereinigt(f):
+            wert = "" if f["wert"] is None or f["art"] == "fuellwerte_anfang" else f" ({f['wert'] * 100:+.1f} %)"
+            print(f"     - {f['ticker']:<9} {f['tag']}  {f['art']}{wert}: {f['aktion']}")
+    return kurz
+
+
 def main():
     print("[2/7] Risiko-Kennzahlen berechnen")
+    datenpruefung_melden()
     uni = daten.lade_universum()
     kurse, uebersprungen = daten.lade_kurse_eur()
     zins = lade_zinsreihe()

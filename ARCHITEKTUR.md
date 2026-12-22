@@ -44,6 +44,13 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
   werden außerdem nie nach „heute“ datiert (später Abruf). Geprüft am 22.12.2026:
   GLD in € 18,3 % -> 15,6 % Schwankung, Xetra-Gold 15,2 %; Gleichlauf GLD€/Xetra-Gold 0,66 -> 0,81
   (`docs/plausibilitaet.md`).
+- Daten-Prüfung beim Laden (`daten.pruefe_reihe`, in `lade_kurse_eur` für jede Rohreihe und EURUSD=X vor der Umrechnung;
+  Cache bleibt unverändert). Bereinigt nur Eindeutiges: isolierter Ausreißer (Sprung UND Rücksprung über der Klassen-Grenze,
+  Rücksprung hebt ≥ 75 % auf, keine Parallelreihe bewegt sich mit) -> Tag weg; ≥ 5 gleiche Kurse am Anfang -> weg; bleibende
+  Niveau-Sprünge nur mit Beleg in `profil.json` -> `datenpruefung.bestaetigte_spruenge`. Rest nur gemeldet.
+  `risiko.main` schreibt alle Funde nach `ausgabe/datenpruefung.json` und eine Kurzfassung nach `cache/status.json`
+  (eine Zeile im Bericht unter „Ausfälle“). Stand 22.12.2026: 7 EURUSD-Fantasiewerte (2008, 2015), IWDA.AS-Füllwerte,
+  SXR8.DE/SXRV.DE vor 11/2010 (Dollar-Kurse), VNA.DE vor 02.05.2022 (Yahoo-Anpassungsfehler). Tests: `tests/test_datenpruefung.py`.
 
 ## Anlage-Universum (`universum.json`, erweiterbar)
 Jede Anlage: `ticker, name, klasse (aktien|krypto|immobilien|anleihen|gold), region, beschreibung`,

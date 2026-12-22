@@ -166,3 +166,32 @@ Devisen-Tag feststeht (Freitag -> Montag früh). Jetzt nimmt `backtest.kurse_am`
 Geänderte Auswahlen: 01.04.2022 (MSCI World −11,2 % -> Nasdaq −13,2 %), 01.10.2024 (Nasdaq +16,2 % -> MSCI World +12,5 %).
 Zeitmaschine Ø 8,2 % -> 8,1 % (beides Mal zu Ungunsten von RisikoWerk – vorher war der Test etwas zu freundlich).
 
+
+## Nachtrag 22.12.2026, 19:50 – Daten-Prüfung: Ausreißer, Füllwerte, Niveau-Sprünge
+
+Alle 31 Anlagen + EURUSD=X systematisch geprüft (Tagesrenditen über der Klassen-Grenze, Rücksprung am Folgetag,
+gleiche Kurse in Folge, Lücken, doppelte Tage), jeder Verdacht gegen eine Parallelreihe. Gegenproben am 22.12.2026:
+EZB-Referenzkurse USD/EUR (`data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A`), Yahoo-Rohdaten mit Schlusskurs,
+Umsatz und Dividenden (SXR8.DE, SXRV.DE, VNA.DE, VNA.F, US-Hinterlegungsschein VONOY) – nur gelesen, Cache unverändert.
+
+| Fund | Beleg | Behandlung (`daten.pruefe_reihe`) |
+|---|---|---|
+| EURUSD=X 08.01., 08.02., 08.07., 08.09., 08.10., 08.12.2008: Fantasiewerte (z. B. 08.12.: 1,4918) | EZB am selben Tag 1,4705 / 1,4513 / 1,5687 / 1,4214 / 1,3731 / 1,2854; Folgetag jeweils zurück | Tag entfernt (Ausreißer). Vorher hatten dadurch **alle** Dollar-Anlagen in Euro Scheinstürze, z. B. TLT/IEF/AGG −16 % am 05.12.2008 und +15 % am 08.12. |
+| EURUSD=X 29.06.2015: 1,0975 (−2,0 %), Folgetag 1,1223 | EZB 1,1133. Echter Kurs um 4 Uhr früh nach dem Griechenland-Wochenende, aber als Abendkurs für Freitag 26.06. ungeeignet | entfernt (Grenzfall, Regel greift; per `ausnahmen` abschaltbar) |
+| IWDA.AS 25.09.–13.10.2009: 13 gleiche Kurse 16,99 | Füllwerte am Anfang | bis auf den letzten weg |
+| SXR8.DE 01.11.2010: **−24,6 %** (nicht +24,6 %), bleibt | SPY +0,0 %; davor Umsatz 0 und Strecken bis 20 gleiche Kurse; SXRV.DE am selben Tag −27,8 % (QQQ +0,1 %): beide ≈ 1/EURUSD → vorher Dollar-Kurse | Anfang abgeschnitten (bestätigt in `profil.json`) |
+| SXRV.DE 01.11.2010: −27,8 %, bleibt | wie SXR8.DE | Anfang abgeschnitten |
+| VNA.DE 02.05.2022: +17,1 % (adjclose), bleibt | Ex-Dividenden-Tag (1,66 €) – Kurs müsste fallen. VONOY am selben Tag −1,6 % (USD, mit Dividende); Verhältnis VNA.DE/VONOY springt von ~1,76 auf ~2,08 und bleibt; auch VNA.F betroffen | Kurse davor × 1,188 (Tag = −1,4 % wie VONOY in EUR). Größter Verlust 10 J.: −65,8 % → −71,2 %, VONOY in EUR: −71,5 % |
+| Nur gemeldet: VNA.DE 19.03.2026 −12,1 % | Umsatz 22,8 Mio. statt ~3–4 Mio. → echtes Ereignis | bleibt |
+| Nur gemeldet: SOL-USD 16.07.2020 −32 %, 09.09.2020 +47 %, 22.02.2021 +30 % | ETH/BTC ruhig – frühe, dünn gehandelte SOL-Phase; nicht widerlegbar | bleibt |
+| Nur gemeldet: TLT 11.08.2011 −5,0 % (IEF −1,5 %) | lange Laufzeit ≈ 2–3 × IEF → plausibel | bleibt |
+| Nur gemeldet: Füllwerte mitten in Reihen | alle Xetra-Reihen 01.–06.12.2023 (4 gleiche Kurse, Umsatz 0), URTH 2012 (bis 11 gleiche USD-Kurse), EUNA.DE 12/2017–01/2018, IBGL.AS/EUN4.DE 2009 | bleibt (Wirkung klein) |
+| Nur gemeldet: Lücken | Xetra und Amsterdam 18. + 21.12.2026 (Yahoo liefert für ETFs keinen Kurs, VNA.DE hat einen), EURUSD 01.–25.08.2008 (16 Tage fehlen, Dollar-Anlagen nutzen so lange den Kurs vom 08.08.) | bleibt |
+
+Echte Crashs bleiben (Test mit den echten Daten: `tests/test_datenpruefung.py`): BTC/ETH 12.03.2020, SPY/QQQ/URTH 16.03.2020,
+SOL 19.05.2021 und 09.11.2022 (FTX), alle 2008-Tage der Aktien-ETFs. Entfernt wird nur im Wechselkurs.
+
+Wirkung: 10-Jahres-Kennzahlen des normalen Laufs ändern sich nur bei VNA.DE; das heutige Paket bleibt IWDA.AS 40 / EXHE.DE 40 /
+4GLD.DE 20. Zeitmaschine: Ø 8,1 % → 9,0 %, besser als MSCI World 10 → 11 von 32, als 60/40 17 → 19 von 32,
+Kette 189,2 → 196,6 (Sharpe 0,67 → 0,71). Grund: SXR8.DE/SXRV.DE sahen mit dem Scheinsturz 2010 zu riskant aus und werden
+2019 jetzt öfter statt IWDA.AS gewählt; Dollar-Anlagen 2008–2017 weniger schwankend (z. B. IEF 16,0 % → 12,9 %).

@@ -127,5 +127,154 @@
     "rauschen_blocklaenge": 4,
     "rauschen_ziehungen": 1000,
     "mehrheit_jahre": true
+  },
+  "datenpruefung": {
+    "hinweis": "Daten-Prüfung beim Laden der Kurse (daten.pruefe_reihe; der Cache bleibt unverändert, Funde in ausgabe/datenpruefung.json). Behandelt wird nur Eindeutiges: (a) isolierter Ausreißer = Sprung UND Rücksprung am Folgetag liegen je über der Grenze der Klasse, der Rücksprung hebt mindestens 'spike_rueckkehr' des Sprungs auf und keine Parallelreihe ('partner') hat sich gleichgerichtet um mindestens 'partner_anteil' des Sprungs bewegt -> nur dieser Tag fällt weg. Echte Crashs (März 2020, Krypto) bleiben, weil der volle Rücksprung fehlt oder der Partner mitfiel. (b) Mindestens 'fuell_min_gleiche' gleiche Kurse ganz am Anfang = Füllwerte -> bis auf den letzten weg. (c) Bleibende Niveau-Sprünge ohne Gegenstück werden nur gemeldet; behandelt nur, wenn sie mit Beleg in 'bestaetigte_spruenge' stehen (aktion 'anfang_abschneiden' = alles davor weg, 'angleichen' = Kurse davor so skalieren, dass der Tag die Rendite 'rendite' hat). Füllwerte mitten in der Reihe und Lücken werden nur gemeldet. 'aktiv': false schaltet alles aus.",
+    "aktiv": true,
+    "grenze_tagesrendite": {
+      "aktien": 0.1,
+      "immobilien": 0.12,
+      "anleihen": 0.05,
+      "gold": 0.08,
+      "krypto": 0.3,
+      "devisen": 0.02
+    },
+    "grenze_hinweis": "Ab dieser Tagesrendite gilt ein Sprung als groß und wird geprüft (allein entfernt sie nie etwas). Größte echte Tage seit 2005: Aktien-ETFs ±15–23 % (Okt./Dez. 2008), US-Staatsanleihen TLT ±9 %, Gold ±12 %, Bitcoin −37 % (12.03.2020). EURUSD (devisen) bewegt sich selten mehr als 2–3 % am Tag.",
+    "spike_rueckkehr": 0.75,
+    "partner_anteil": 0.3,
+    "fuell_min_gleiche": 5,
+    "partner": {
+      "SXR8.DE": [
+        "SPY"
+      ],
+      "SPY": [
+        "SXR8.DE",
+        "QQQ",
+        "URTH"
+      ],
+      "IWDA.AS": [
+        "URTH"
+      ],
+      "URTH": [
+        "IWDA.AS",
+        "SPY"
+      ],
+      "QQQ": [
+        "SXRV.DE",
+        "SPY"
+      ],
+      "SXRV.DE": [
+        "QQQ"
+      ],
+      "EXS1.DE": [
+        "EUNK.DE",
+        "VGK"
+      ],
+      "VGK": [
+        "EUNK.DE"
+      ],
+      "EUNK.DE": [
+        "VGK"
+      ],
+      "EEM": [
+        "IS3N.DE"
+      ],
+      "IS3N.DE": [
+        "EEM"
+      ],
+      "BTC-USD": [
+        "ETH-USD"
+      ],
+      "ETH-USD": [
+        "BTC-USD"
+      ],
+      "SOL-USD": [
+        "ETH-USD",
+        "BTC-USD"
+      ],
+      "VNQ": [
+        "REET"
+      ],
+      "REET": [
+        "VNQ",
+        "SPYJ.DE"
+      ],
+      "IQQ6.DE": [
+        "SPYJ.DE",
+        "REET"
+      ],
+      "SPYJ.DE": [
+        "IQQ6.DE",
+        "REET"
+      ],
+      "VNA.DE": [
+        "IQQ6.DE"
+      ],
+      "TLT": [
+        "IEF"
+      ],
+      "IEF": [
+        "AGG",
+        "TLT"
+      ],
+      "AGG": [
+        "IEF"
+      ],
+      "EUNH.DE": [
+        "EUN4.DE",
+        "IBGL.AS"
+      ],
+      "EXX6.DE": [
+        "IBGL.AS"
+      ],
+      "IBGL.AS": [
+        "EXX6.DE"
+      ],
+      "EXHE.DE": [
+        "EUNH.DE"
+      ],
+      "EUNA.DE": [
+        "EUN4.DE"
+      ],
+      "EUN4.DE": [
+        "EUNH.DE"
+      ],
+      "GLD": [
+        "IAU",
+        "4GLD.DE"
+      ],
+      "IAU": [
+        "GLD",
+        "4GLD.DE"
+      ],
+      "4GLD.DE": [
+        "GLD",
+        "IAU"
+      ]
+    },
+    "partner_hinweis": "Parallelreihen mit gleichem Markt. US-Fonds haben zusätzlich einen US-Nachbarn, weil Xetra/Amsterdam um 17:30 schließen und große Abendbewegungen in New York (z. B. 16.03.2020, 09.04.2025) sonst kein Gegenstück hätten. Nie zwei Reihen derselben Börse als einzigen Partner: SXR8.DE und SXRV.DE hatten am 01.11.2010 denselben Yahoo-Fehler.",
+    "ausnahmen": [],
+    "ausnahmen_hinweis": "Tage, die nie als Ausreißer entfernt werden, z. B. {\"ticker\": \"EURUSD=X\", \"tag\": \"2015-06-29\", \"grund\": \"...\"}. Leer = Regel (a) gilt überall.",
+    "bestaetigte_spruenge": [
+      {
+        "ticker": "SXR8.DE",
+        "tag": "2010-11-01",
+        "aktion": "anfang_abschneiden",
+        "beleg": "−24,6 % an einem Tag, SPY +0,0 % (S&P 500 ruhig). Davor fast nur Kurse ohne Umsatz (Yahoo-Volumen 0, Strecken bis 20 gleiche Kurse). Am selben Tag springt SXRV.DE um −27,8 % bei QQQ +0,1 %: beide Sprünge ≈ 1/EURUSD (1,39) – vor November 2010 stehen offenbar Dollar-Kurse in der Reihe. Geprüft 22.12.2026."
+      },
+      {
+        "ticker": "SXRV.DE",
+        "tag": "2010-11-01",
+        "aktion": "anfang_abschneiden",
+        "beleg": "−27,8 % an einem Tag, QQQ +0,1 %; 112,19 -> 81,01 = Faktor 0,722 ≈ 1/EURUSD (1,39). Erster Tag mit nennenswertem Umsatz (17 500), davor Volumen meist 0 – Kurse vorher in US-Dollar. Gleicher Tag und gleiche Ursache wie SXR8.DE. Geprüft 22.12.2026."
+      },
+      {
+        "ticker": "VNA.DE",
+        "tag": "2022-05-02",
+        "aktion": "angleichen",
+        "rendite": -0.014,
+        "beleg": "Yahoo adjclose +17,1 % (Schlusskurs +11,1 %) am Dividenden-Tag (Ex-Tag 02.05.2022, 1,66 €), obwohl der Kurs an einem Ex-Tag fallen müsste. US-Hinterlegungsschein VONOY (½ Aktie) am selben Tag: Schluss −6,1 %, mit Dividende −1,6 % in USD (−1,4 % in EUR); IQQ6.DE −3,2 %. Verhältnis VNA.DE / VONOY in EUR springt am 02.05.2022 von ~1,76 auf ~2,08 und bleibt dort (vorher 1,74–2,01, danach 2,00–2,09). Auch VNA.F (Frankfurt) hat den Sprung – Fehler in Yahoos Anpassung der älteren Kurse. Darum: Kurse vor dem 02.05.2022 so skaliert, dass der Tag die VONOY-Rendite in EUR (−1,4 %) hat. Geprüft 22.12.2026."
+      }
+    ]
   }
 }

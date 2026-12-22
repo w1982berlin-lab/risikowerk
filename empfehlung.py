@@ -2379,6 +2379,12 @@ def ausfall_html(status, kz, bw, doppelt, max_korr):
         zeilen.append(f"<li><b>{e(a['ticker'])}</b> – neuer Abruf misslang, ältere Daten vom {e(a.get('stand'))} genutzt</li>")
     teil1 = (f'<ul class="liste punkte">{"".join(zeilen)}</ul>' if zeilen
              else '<span class="ok2">✔ Keine Ausfälle – alle Anlagen wurden geladen und geprüft.</span>')
+    dp = (status or {}).get("datenpruefung")
+    if isinstance(dp, dict) and dp.get("aktiv") and (dp.get("bereinigt") or dp.get("zu_pruefen")):
+        welche = ", ".join(str(t) for t in dp.get("bereinigt_ticker") or [])
+        teil1 += (f'<p class="notiz">Daten-Prüfung: {zahl(dp.get("bereinigt", 0), 0)} eindeutige Datenfehler beim Laden bereinigt'
+                  f'{" (" + e(welche) + ")" if welche else ""}, {zahl(dp.get("zu_pruefen", 0), 0)} Sprünge ohne Gegenstück nur gemeldet'
+                  f' – Liste: ausgabe/datenpruefung.json</p>')
     dop = "".join(f"<li><b>{e(d['ticker'])}</b> übersprungen – läuft fast gleich wie {e(d['wie'])} "
                   f"(Korrelation {zahl(d['korrelation'], 2)})</li>" for d in doppelt)
     teil2 = (f'<h3 class="titel" style="margin-top:14px">Doppelte gefiltert</h3>'
