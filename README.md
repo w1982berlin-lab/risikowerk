@@ -15,6 +15,22 @@ python start.py
 
 Danach `ausgabe/bericht.html` mit Doppelklick öffnen (funktioniert auch ohne Internet).
 `python start.py --neu` lädt die Kurse sofort neu (sonst werden sie einen Tag lang wiederverwendet).
+`python start.py --schnell` rechnet nur neu – **ohne Download**, mit den gespeicherten Kursen aus `cache/`
+(zeigt an, von welchem Tag die Kurse sind; der Bericht trägt dann ein blaues Band „Schnell-Modus“).
+
+### Komplette Analyse mit Agenten: `/analyse`
+
+In **Claude Code** (im Ordner `risikowerk`) einfach `/analyse` eintippen. Dann läuft alles von selbst:
+
+```
+1 📥 Kurse laden + Ranglisten je Abteilung      (python start.py)
+2 🏢🏢🏢🏢 4 Fach-Abteilungen recherchieren gleichzeitig (Aktien & ETFs, Krypto, Immobilien, Anleihen & Gold)
+3 🕵️🕵️ 2 Skeptiker prüfen jede Aussage und jede Quelle
+4 🧮 Neu rechnen, Tests, Prüfung der Regeln, Bildschirmfoto des Berichts
+5 💾 Recherche + Tagebuch speichern (Git)        6 🖼️ Bericht in Bildern an dich
+```
+Die Anleitung dafür steht in `.claude/skills/analyse/SKILL.md`. Ein API-Schlüssel ist nicht nötig – die Agenten sind
+Claude-Code-Helfer, Python selbst fragt nie eine KI.
 
 Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 
@@ -27,6 +43,7 @@ Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 | 3 | `szenarien.py` | Stresstests (Corona-Crash, Zinsschock 2022, Krypto-Winter, gedachte Crashs) und eine Monte-Carlo-Simulation mit 5 000 möglichen Verläufen über 5 Jahre. |
 | 4 | `recherche/` | Recherche-Agenten legen hier ihre Markteinschätzung mit Quellen ab (eine Datei je Klasse). Fehlt eine Datei, zählt die Stimmung als neutral. |
 | 5 | `bewertung.py` | Score 0–100 je Anlage: Rendite pro Risiko 40 %, Absicherung 25 %, Diversifikation 15 %, Trend 10 % (gedeckelt), Recherche 10 %. Rendite/Risiko und Absicherung mischen 10 Jahre und die letzten 5 Jahre. Abzüge: Anleihen in fremder Währung (Wechselkurs-Risiko für Euro-Anleger), eng gestreute Anlagen (`"breite": "eng"`, z. B. Nasdaq-100). Filter: weniger als 3 Jahre Daten = raus; früher mehr als 60 % Verlust = höchstens 10 % Anteil. |
+| + | Fach-Abteilungen | **4 Abteilungen** (Aktien & ETFs, Krypto, Immobilien, Anleihen & Gold): `bewertung.py` schreibt je Abteilung die Top 3 nach Score nach `ausgabe/abteilungen.json`. Die Fach-Agenten dürfen in ihrer Recherche-Datei einen Tipp abgeben (`abteilungs_empfehlung`: Ticker, Begründung, Vertrauen 1–5, Gegenargumente). Der Tipp zählt nur nach Skeptiker-Prüfung und wirkt nur als **Zünglein an der Waage**: Liegen zwei Anlagen derselben Klasse höchstens 1,0 Punkte auseinander (`profil.json` → `abteilungen.gleichstand_punkte`), wird der Tipp genommen. Bereich „🏢 Abteilungen“ im Bericht. |
 | 6 | `backtest.py` | **Prüf-Abteilung (Zeitmaschine):** springt an 32 Stichtage seit 2018 zurück, wählt dort mit denselben Regeln nur aus Kursen bis zu diesem Tag, hält 12 Monate und vergleicht mit MSCI World, Gleich-Mischung und 60/40. Ergebnis `ausgabe/pruefung.json`; wird nur neu gerechnet, wenn sich Kurse oder Regeln ändern. |
 | 7 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen, nichts unter dem sicheren Zins, wenn die Klasse Besseres hat), verteilt 100 % und baut den Bericht: oben „Einfach erklärt“ mit Bildern, dann die „Prüf-Abteilung“, darunter „Profi-Details“. Alte Berichte landen in `ausgabe/archiv/`. |
 | + | `tagebuch.py` | **Tagebuch & Bilanz:** Jeder Lauf von `start.py` schreibt die 3 Empfehlungen mit Datum und Euro-Kurs in `lernen/tagebuch.jsonl` (höchstens ein Eintrag pro Tag – ein zweiter Lauf am selben Tag ersetzt den ersten). Bei jedem Lauf wird nachgerechnet, was nach 1, 3, 6 und 12 Monaten daraus wurde, im Vergleich zum Weltmarkt (`ausgabe/bilanz.json`, Bereich „Bilanz“ im Bericht). |

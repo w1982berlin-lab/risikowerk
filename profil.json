@@ -63,6 +63,10 @@
       "gold"
     ]
   },
+  "abteilungen": {
+    "hinweis": "Fach-Abteilungen: Jede Abteilung (Aktien & ETFs, Krypto, Immobilien, Anleihen & Gold) darf in recherche/{klasse}.json einen Tipp abgeben (abteilungs_empfehlung). Der Tipp zählt nur, wenn der Skeptiker die Datei geprüft hat, und wirkt nur bei Gleichstand: Liegen zwei Kandidaten derselben Klasse höchstens 'gleichstand_punkte' Score-Punkte auseinander, wird der Tipp genommen. Sonst entscheidet allein der Score. 0 = Tipps wirken nie.",
+    "gleichstand_punkte": 1.0
+  },
   "monte_carlo": {
     "jahre": 5,
     "pfade": 5000,

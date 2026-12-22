@@ -104,6 +104,15 @@ und ergänzen `recherche/{klasse}.json` um ein Feld:
 ```
 Der Chef (empfehlung.py) baut daraus die 3 Gesamt-Empfehlungen. Dashboard zeigt einen Bereich
 "Abteilungen" mit je einer Karte pro Abteilung.
+Umgesetzt: `bewertung.abteilungen` nimmt die fertigen Ergebnisse von `bewerte` (kein zweites Rechnen) -> je Abteilung
+`top3` und `je_klasse` (wichtig für "Anleihen & Gold": zwei Klassen, zwei Dateien, je ein Tipp) mit Stärken (Teil-Noten > 50)
+und Abzügen (Währung, eng, unter sicherem Zins, Verlust-Grenze). `lade_recherche` prüft den Tipp (Ticker in universum.json
+und in dieser Klasse, Vertrauen ganze Zahl 1–5, Begründung Text, Gegenargumente Liste – sonst ignoriert mit Warnung);
+`zaehlt` nur mit Skeptiker-Prüfung und Quellen. Wirkung nur als Gleichstand-Regel in `empfehlung.auswahl`: Liegt der Tipp im
+Auswahl-Schritt höchstens `gleichstand_punkte` (profil.json, Standard 1,0) hinter dem Besten derselben Klasse, wird er genommen
+(alle anderen Regeln gelten vorher). Die Prüf-Abteilung hat keine Recherche -> unverändert; die Regel steckt in
+`empfehlung.auswahl`, das im Zwischenspeicher-Schlüssel steht. Ergebnis zusätzlich in `ausgabe/abteilungen.json`
+(`endauswahl`), Bericht-Bereich "🏢 Abteilungen". Tests: `tests/test_abteilungen.py`.
 
 ### Prüf-Abteilung (backtest.py) – alles lokal
 "Zeitmaschine": an vielen Stichtagen der Vergangenheit (z. B. jedes Quartal ab 2018) wird die

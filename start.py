@@ -1,13 +1,15 @@
 """RisikoWerk starten: führt alle Schritte nacheinander aus.
 
-    python start.py          normale Ausführung (Kurse höchstens 1 Tag alt)
-    python start.py --neu    Kurse auf jeden Fall neu herunterladen
+    python start.py           normale Ausführung (Kurse höchstens 1 Tag alt)
+    python start.py --neu     Kurse auf jeden Fall neu herunterladen
+    python start.py --schnell nur neu rechnen: KEIN Download, gespeicherte Kurse aus cache/
 
 Die Lern-Abteilung (lernen.py) läuft hier nur, wenn ihre letzte Runde mindestens 7 Tage her ist
 (einstellbar in profil.json, Abschnitt "lernen"); sonst kostet sie keine Zeit. Am Ende schreibt
 der Lauf seine Empfehlung ins Tagebuch (lernen/tagebuch.jsonl, höchstens ein Eintrag pro Tag).
 """
 
+import datetime as dt
 import os
 import sys
 import time
@@ -22,14 +24,52 @@ import risiko
 import szenarien
 
 
+def kurse_aus_speicher():
+    """--schnell: kein Download, kein Verbindungstest. Der Offline-Schalter von daten.py wird an-
+    gestellt (jeder versehentliche Abruf bricht sofort ab), gerechnet wird mit den Kursen in cache/.
+    Vermerkt in cache/status.json ("schnell"), damit der Bericht das Alter der Kurse nennt."""
+    daten.setze_offline(True)
+    uni = daten.lade_universum()
+    anlagen = [a["ticker"] for a in uni["anlagen"]]
+    geladen_am, letzter_kurs, fehlen = [], [], []
+    for t in list(daten.HILFSREIHEN) + anlagen:
+        eintrag = daten.lies_json(daten.cache_pfad(t)) or {}
+        if eintrag.get("daten"):
+            geladen_am.append(str(eintrag.get("abgerufen") or "")[:10])
+            letzter_kurs.append(str(eintrag["daten"][-1][0])[:10])
+        else:
+            fehlen.append(t)
+    vorhanden = [t for t in anlagen if t not in fehlen]
+    print("[1/7] Schnell-Modus: KEIN Download – es wird nur mit gespeicherten Kursen neu gerechnet")
+    if len(vorhanden) < 3:
+        raise SystemExit("Zu wenige gespeicherte Kurse – bitte einmal ohne --schnell starten (mit Internet).")
+    tage = sorted(d for d in geladen_am if d)
+    von, bis = (tage[0], tage[-1]) if tage else ("", "")
+    wann = "unbekannt" if not von else (f"am {von}" if von == bis else f"zwischen {von} und {bis}")
+    print(f"   Kurse aus dem Speicher (cache/): {len(vorhanden)}/{len(anlagen)} Anlagen, geladen {wann}, "
+          f"neuester Kurs vom {max(letzter_kurs)}")
+    if fehlen:
+        print(f"   !   ohne gespeicherte Kurse (werden übersprungen): {', '.join(fehlen)}")
+    status = daten.lies_json(daten.STATUS_DATEI, {}) or {}
+    status["schnell"] = {"zeit": dt.datetime.now().isoformat(timespec="minutes"), "kurse_von": von, "kurse_bis": bis,
+                         "neuester_kurs": max(letzter_kurs), "ohne_kurse": fehlen}
+    daten.schreib_json(daten.STATUS_DATEI, status)
+    return vorhanden
+
+
 def main():
     t0 = time.time()
+    schnell = "--schnell" in sys.argv
     print("=" * 64)
     print("  RISIKOWERK – Risiko-Analyse für Aktien, Krypto, Immobilien,")
     print("  Anleihen und Gold.  Analyse, keine Anlageberatung.")
     print("=" * 64)
+    if schnell and "--neu" in sys.argv:
+        print("Hinweis: --schnell und --neu zusammen geht nicht – es gilt --schnell (kein Download).")
+    laden = (("Kurse aus Speicher", kurse_aus_speicher) if schnell
+             else ("Kurse laden", lambda: daten.main(erzwingen="--neu" in sys.argv)))
     schritte = [
-        ("Kurse laden", lambda: daten.main(erzwingen="--neu" in sys.argv)),
+        laden,
         ("Kennzahlen", risiko.main),
         ("Szenarien", szenarien.main),
         ("Recherche prüfen", lambda: print("[4/7] Recherche: Dateien in recherche/ werden in Schritt 5 gelesen")),
@@ -57,7 +97,7 @@ def main():
         print()
     pfad = os.path.join(daten.AUSGABE, "bericht.html")
     print("=" * 64)
-    print(f"  FERTIG in {time.time() - t0:.0f} Sekunden.")
+    print(f"  FERTIG in {time.time() - t0:.0f} Sekunden." + ("  (Schnell-Modus: gespeicherte Kurse)" if schnell else ""))
     print(f"  Bericht öffnen (Doppelklick): {pfad}")
     print("=" * 64)
     return 0

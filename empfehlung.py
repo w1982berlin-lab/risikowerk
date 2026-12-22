@@ -89,6 +89,17 @@ def auswahl(bw, kz, profil):
             gefiltert.append(t)
         kandidaten = gefiltert
     caps = {t: bw["anlagen"][t]["max_anteil"] for t in kandidaten}
+    # Gleichstand-Regel (Fach-Abteilungen): Liegen zwei Kandidaten DERSELBEN Klasse höchstens
+    # 'gleichstand_punkte' auseinander, bekommt der geprüfte Tipp der Abteilung den Vorzug.
+    # Nur mit Recherche (bw["recherche"]) – die Prüf-Abteilung hat keine und rechnet daher unverändert.
+    schwelle = bewertung.gleichstand_punkte(profil)
+    vorzug = {}
+    for kl, r in (bw.get("recherche") or {}).items():
+        tipp = r.get("abteilungs_empfehlung") if isinstance(r, dict) else None
+        if (isinstance(tipp, dict) and tipp.get("zaehlt") is True and tipp.get("ticker") in bw["anlagen"]
+                and bw["anlagen"][tipp["ticker"]]["klasse"] == kl):
+            vorzug[kl] = tipp["ticker"]
+    gleichstand = {}
 
     def machbar(auswahl_bisher, t, frei_danach):
         """Können die Höchstanteile zusammen überhaupt 100 % erreichen?"""
@@ -120,13 +131,22 @@ def auswahl(bw, kz, profil):
         if not pool:
             break
         bester, bester_score = None, -1
+        scores = {}
         for t in pool:
             teile = dict(bw["anlagen"][t]["teile"])
             if gewaehlt:
                 teile["diversifikation"], _ = bewertung.diversifikation(kz, t, gewaehlt)
             s = bewertung.gesamt_score(teile, g, bw["anlagen"][t].get("abzuege"))
+            scores[t] = s
             if s > bester_score:
                 bester, bester_score = t, s
+        tipp = vorzug.get(bw["anlagen"][bester]["klasse"])
+        if tipp and tipp != bester and tipp in scores and bester_score - scores[tipp] <= schwelle + 1e-9:
+            gleichstand[tipp] = {"statt": bester, "score": round(scores[tipp], 1), "score_statt": round(bester_score, 1),
+                                 "abstand": round(bester_score - scores[tipp], 2), "schwelle": schwelle}
+            protokoll.append(f"Gleichstand: {tipp} liegt nur {bester_score - scores[tipp]:.2f} Punkte hinter {bester} "
+                             f"(Grenze {schwelle:.1f}) – Tipp der Fach-Abteilung bekommt den Vorzug")
+            bester, bester_score = tipp, scores[tipp]
         gewaehlt.append(bester)
         protokoll.append(f"Platz {len(gewaehlt)}: {bester} (Score {bester_score:.1f}) aus {len(pool)} Kandidaten")
     if len(gewaehlt) < anzahl:
@@ -138,6 +158,8 @@ def auswahl(bw, kz, profil):
         teile["diversifikation"], mk = bewertung.diversifikation(kz, t, [o for o in gewaehlt if o != t])
         final[t] = {"teile": teile, "korr_mittel": mk,
                     "score": round(bewertung.gesamt_score(teile, g, bw["anlagen"][t].get("abzuege")), 1)}
+        if t in gleichstand:
+            final[t]["gleichstand"] = gleichstand[t]
         b = bw["anlagen"][t]
         if b.get("unter_sicherem_zins"):
             name = KLASSEN_INFO[b["klasse"]]["name"]
@@ -1027,11 +1049,159 @@ def pruefung_html(pr, profil):
             + teil3 + '<div class="abstand"></div>' + teil4)
 
 
+# ================================================================ Fach-Abteilungen
+
+ABTEILUNG_FARBE = {"aktien": "#22d3ee", "krypto": "#ff4fd8", "immobilien": "#a3e635", "anleihen_gold": "#8b9cff"}
+FIRMA_SVG = ('<svg viewBox="0 0 64 64" class="kopfbild" aria-hidden="true"><rect x="10" y="14" width="26" height="44" fill="none" '
+             'stroke="currentColor" stroke-width="3.5"/><rect x="36" y="28" width="18" height="30" fill="none" stroke="currentColor" '
+             'stroke-width="3.5"/><path d="M16 22h4M26 22h4M16 31h4M26 31h4M16 40h4M26 40h4M42 36h6M42 45h6M20 58v-8h6v8" '
+             'stroke="currentColor" stroke-width="3.5"/><path d="M23 14V6" stroke="currentColor" stroke-width="3"/></svg>')
+
+
+def sterne(n):
+    n = max(0, min(5, int(n or 0)))
+    return (f'<span class="sterne" role="img" aria-label="Vertrauen {n} von 5">{"★" * n}'
+            f'<i>{"★" * (5 - n)}</i></span>')
+
+
+def kurz_text(txt, n=170):
+    txt = str(txt or "")
+    return txt if len(txt) <= n else txt[:n].rsplit(" ", 1)[0] + " …"
+
+
+def podest_html(plaetze, im_paket, tipps):
+    """Mini-Podest (2 – 1 – 3). Höhe nach Platz, Score als Zahl, Marken: im Paket / Abteilungs-Tipp."""
+    nach_platz = {p["platz"]: p for p in plaetze}
+    stufen = []
+    for nr in (2, 1, 3):
+        p = nach_platz.get(nr)
+        if not p:
+            stufen.append(f'<div class="stufe s{nr} frei"><div class="block"><b>{nr}</b></div></div>')
+            continue
+        t = p["ticker"]
+        marken = ""
+        if t in im_paket:
+            marken += f'<span class="mpaket">★ {im_paket[t]} %</span>'
+        if t in tipps:
+            marken += '<span class="mtipp">🎯 Tipp</span>'
+        tip = (f"{p['name']} ({t})\nScore {zahl(p['score'])} · Platz {p.get('platz_gesamt') or '–'} von allen"
+               + "".join(f"\n▲ {x['name']} {x['note']}/100" for x in p["staerken"])
+               + "".join(f"\n▼ {('−' + zahl(a['punkte'], 0) + ' Punkte: ') if a['punkte'] else ''}{a['grund']}" for a in p["abzuege"])
+               + (f"\nIm Paket mit {im_paket[t]} %" if t in im_paket else ""))
+        stufen.append(f'<div class="stufe s{nr}{" impaket" if t in im_paket else ""}" style="--kk:{KLASSEN_INFO[p["klasse"]]["farbe"]}" '
+                      f'data-tip="{e(tip)}"><div class="marken">{marken}</div>'
+                      f'<div class="pticker">{e(t.replace("-USD", ""))}</div><div class="pscore">{zahl(p["score"])}</div>'
+                      f'<div class="block"><b>{nr}</b></div></div>')
+    return f'<div class="podest">{"".join(stufen)}</div>'
+
+
+def abteilung_liste(plaetze):
+    zeilen = []
+    for p in plaetze:
+        st = " · ".join(f"{e(x['name'])} {x['note']}" for x in p["staerken"]) or "keine Teil-Note über dem Durchschnitt"
+        abz = "".join(f'<div class="abzug">▼ {("−" + zahl(a["punkte"], 0) + " · ") if a["punkte"] else ""}{e(a["grund"])}</div>'
+                      for a in p["abzuege"])
+        zeilen.append(f'<li><b class="pl">{p["platz"]}</b><div><div class="an">{e(p["name"])} <span class="ticker">{e(p["ticker"])}</span></div>'
+                      f'<div class="ast">▲ {st}</div>{abz}</div></li>')
+    return f'<ol class="aliste">{"".join(zeilen)}</ol>' if zeilen else '<p class="leer">keine geeignete Anlage</p>'
+
+
+def abteilung_tipp(tipp, im_paket, schwelle):
+    if not tipp:
+        return ""
+    t = tipp["ticker"]
+    status = (f'<span class="badge gruen">zählt bei Gleichstand (≤ {zahl(schwelle, 1)} Punkte)</span>' if tipp.get("zaehlt")
+              else '<span class="badge grau">zählt noch nicht – Skeptiker-Prüfung fehlt</span>')
+    paket = (f'<span class="badge gruen">✔ im Paket ({im_paket[t]} %)</span>' if t in im_paket
+             else '<span class="badge grau">nicht im Paket</span>')
+    platz = f" · Platz {tipp['platz_in_klasse']} der Klasse" if tipp.get("platz_in_klasse") else ""
+    gegen = "".join(f"<li>{e(g)}</li>" for g in tipp.get("gegenargumente", [])[:2])
+    return (f'<div class="atipp"><div class="atkopf">🎯 <b>Tipp der Abteilung:</b> <span class="ticker">{e(t)}</span>'
+            f'{sterne(tipp.get("vertrauen"))}<small>Vertrauen {tipp.get("vertrauen")}/5{platz}</small></div>'
+            f'<p data-tip="{e(tipp.get("begruendung", ""))}">{e(kurz_text(tipp.get("begruendung")))}</p>'
+            + (f'<ul class="liste minus">{gegen}</ul>' if gegen else "") + f'<div class="atbadges">{status}{paket}</div></div>')
+
+
+def abteilungen_html(ab, gewaehlt, w, final, bw, profil):
+    if not ab:
+        return panel('<h3 class="titel">Abteilungen</h3><p class="leer">Noch keine Ranglisten – bitte <b>python start.py</b> ausführen.</p>',
+                     glow=False)
+    schwelle = bewertung.gleichstand_punkte(profil)
+    im_paket = {t: w[i] for i, t in enumerate(gewaehlt)}
+    klasse_von = {t: bw["anlagen"][t]["klasse"] for t in bw["anlagen"]}
+    gleich = {t: f["gleichstand"] for t, f in final.items() if f.get("gleichstand")}
+    karten, n_im = [], 0
+    for a in ab:
+        farbe = ABTEILUNG_FARBE.get(a["id"], "var(--cyan)")
+        drin = [t for t in gewaehlt if klasse_von.get(t) in a["klassen"]]
+        if drin:
+            n_im += 1
+            chips = []
+            for t in drin:
+                kl = klasse_von[t]
+                rang_kl = [x for x in bw["rangliste"] if klasse_von.get(x) == kl]
+                nr = rang_kl.index(t) + 1 if t in rang_kl else None
+                auf_podest = any(p["ticker"] == t for p in a["je_klasse"].get(kl, []))
+                chips.append(f"{e(t)} {im_paket[t]} %" + ("" if auf_podest or not nr else f" (Platz {nr})"))
+            badge = '<span class="abadge im">✔ IM PAKET: ' + " · ".join(chips) + "</span>"
+        else:
+            badge = '<span class="abadge nicht">✖ diesmal nicht im Paket</span>'
+        tipp_ticker = {x["ticker"] for x in a["abteilungs_empfehlungen"]}
+        teile = []
+        for kl, plaetze in a["je_klasse"].items():
+            titel = (f'<div class="aklasse" style="--k:{KLASSEN_INFO[kl]["farbe"]}">{icon(kl)}{e(KLASSEN_INFO[kl]["name"])}</div>'
+                     if len(a["klassen"]) > 1 else "")
+            tipp = next((x for x in a["abteilungs_empfehlungen"] if x["klasse"] == kl), None)
+            regel = ""
+            for t, g in gleich.items():
+                if klasse_von.get(t) == kl:
+                    regel = (f'<div class="aregel an">⚖ Gleichstand-Regel angewendet: <b>{e(t)}</b> statt {e(g["statt"])} '
+                             f'(nur {zahl(g["abstand"], 2)} Punkte Abstand, Grenze {zahl(g["schwelle"], 1)})</div>')
+            if not regel and tipp and tipp.get("zaehlt"):
+                t = tipp["ticker"]
+                if t in im_paket:
+                    grund = "der Tipp lag ohnehin vorn."
+                elif (bw["anlagen"].get(t) or {}).get("unter_sicherem_zins"):
+                    grund = "der Tipp ist nicht wählbar (Ertrag unter dem sicheren Zins, die Klasse hat Besseres)."
+                else:
+                    grund = (f"der Abstand war größer als {zahl(schwelle, 1)} Punkte "
+                             "(oder eine Paket-Regel passte nicht, z. B. fast gleicher Verlauf).")
+                regel = f'<div class="aregel">⚖ Gleichstand-Regel nicht angewendet: {e(grund)}</div>'
+            tipp_html = (abteilung_tipp(tipp, im_paket, schwelle) if tipp else
+                         '<div class="atipp leer">🎯 Noch kein Tipp der Abteilung – kommt mit der nächsten Recherche '
+                         '(<b>/analyse</b> in Claude Code).</div>')
+            teile.append(f'<div class="ateil">{titel}{podest_html(plaetze, im_paket, tipp_ticker)}{abteilung_liste(plaetze)}'
+                         f'{tipp_html}{regel}</div>')
+        icons = "".join(f'<span style="--k:{KLASSEN_INFO[kl]["farbe"]}">{icon(kl)}</span>' for kl in a["klassen"])
+        aus = ('<div class="notiz">Ausgeschlossen: ' + ", ".join(f'{e(x["ticker"])} ({e(x["grund"])})' for x in a["ausgeschlossen"])
+               + "</div>") if a["ausgeschlossen"] else ""
+        breit = " breit" if len(a["klassen"]) > 1 else ""
+        karten.append(f'<div class="abteil{breit}" style="--k:{farbe}"><div class="frame cut"><div class="inner cut">'
+                      f'<div class="akopf"><div class="aicons">{icons}</div><div><div class="aname">{e(a["name"])}</div>'
+                      f'<div class="notiz">{a["anzahl_bewertet"]} Anlagen bewertet</div></div>{badge}</div>'
+                      f'<div class="ateile">{"".join(teile)}</div>{aus}</div></div></div>')
+    kopf = (f'<div class="kopfzeile" style="--k:#ff9f43">{FIRMA_SVG}<p><b>Vier Fach-Abteilungen – wie Spezialisten-Teams.</b> '
+            'Jede schaut nur auf ihren Markt und zeigt ihre besten 3 nach Score (Podest). Die Fach-Agenten recherchieren dazu und '
+            'geben einen <b>Tipp</b> ab (Vertrauen 1–5 Sterne). Der Tipp ist nur <b>Zünglein an der Waage</b>: Liegen zwei Anlagen '
+            f'derselben Klasse höchstens <b>{zahl(schwelle, 1)} Punkte</b> auseinander, gewinnt der Tipp – sonst entscheidet allein der Score. '
+            'Zählen darf ein Tipp erst, wenn der Skeptiker die Recherche geprüft hat. Am Ende wählt der Chef 3 Anlagen aus 3 verschiedenen Klassen.</p></div>')
+    urteil = (f'<div class="urteil orange">{n_im} von {len(ab)} Abteilungen sind im Paket vertreten.'
+              '<small>★ = im Paket (mit Anteil) · 🎯 = Tipp der Abteilung · Maus auf einen Podest-Platz = Gründe und Abzüge</small></div>')
+    return (panel(f'<h3 class="titel">So arbeiten die Abteilungen</h3>{kopf}{urteil}', "#ff9f43", glow=False)
+            + f'<div class="abstand"></div><div class="abteilungen">{"".join(karten)}</div>')
+
+
 # ================================================================ Offline-Hinweis
 
 def offline_banner(status):
     """Gelbes Warnband ganz oben, wenn daten.py ohne Internet gelaufen ist (cache/status.json: "offline")."""
     status = status or {}
+    schnell = status.get("schnell")
+    if isinstance(schnell, dict):
+        von, bis = str(schnell.get("kurse_von") or ""), str(schnell.get("kurse_bis") or "")
+        wann = (f"Kurse vom {datum(von)}" if von == bis else f"Kurse vom {datum(von)} bis {datum(bis)}") if von else "gespeicherte Kurse"
+        return (f'<div class="offline schnell" role="status"><b>⚡ SCHNELL-MODUS</b> · Ohne Download neu gerechnet – {e(wann)}. '
+                f'<span>Für frische Kurse einfach ohne <b>--schnell</b> starten.</span></div>')
     if status.get("offline") is not True:
         return ""
     staende = sorted(str(a.get("stand")) for a in status.get("alter_cache_genutzt") or []
@@ -1579,8 +1749,64 @@ table.lwerte td:first-child{text-align:left;color:var(--text2);font-family:var(-
 .lverlauf span{font-size:12.5px;color:var(--muted);margin-right:6px}
 .lverlauf i{width:16px;height:16px;background:#3a4a68;cursor:help}
 .lverlauf i.sieg{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,.6)}
+h2.abteil{color:#ff9f43;text-shadow:0 0 10px rgba(255,159,67,.55)}
+h2.abteil::before{background:#ff9f43;box-shadow:0 0 10px #ff9f43}
+h2.abteil::after{background:linear-gradient(90deg,rgba(255,159,67,.6),transparent)}
+.urteil.orange{border-left-color:#ff9f43;background:rgba(255,159,67,.08);text-shadow:0 0 14px rgba(255,159,67,.4)}
+.abteilungen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.abteil>.frame{height:100%}
+.abteil.breit{grid-column:1/-1}
+.abteil .inner{display:flex;flex-direction:column;gap:10px}
+.akopf{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.aicons{display:flex;gap:4px}
+.aicons span{color:var(--k)}
+.aname{font:800 16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k);text-shadow:0 0 10px color-mix(in srgb,var(--k) 60%,transparent)}
+.abadge{margin-left:auto;font:700 11.5px var(--mono);letter-spacing:.06em;padding:3px 8px;border:1px solid currentColor;max-width:100%}
+.abadge.im{color:var(--green);background:rgba(52,211,153,.08);box-shadow:0 0 8px rgba(52,211,153,.35)}
+.abadge.nicht{color:var(--muted)}
+.ateile{display:grid;grid-template-columns:1fr;gap:16px}
+.abteil.breit .ateile{grid-template-columns:1fr 1fr;gap:22px}
+.ateil{display:flex;flex-direction:column;gap:8px;min-width:0}
+.aklasse{display:flex;align-items:center;gap:8px;font:700 12.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k);
+border-bottom:1px solid var(--line);padding-bottom:4px}
+.aklasse .icon{width:22px;height:22px}
+.podest{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;align-items:end;height:150px;padding:0 4px;border-bottom:2px solid var(--line);width:100%;max-width:440px;margin:0 auto}
+.stufe{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0;cursor:help}
+.stufe>*{flex-shrink:0}
+.stufe .block{width:100%;display:grid;place-items:center;background:linear-gradient(180deg,color-mix(in srgb,var(--kk,var(--k)) 55%,transparent),color-mix(in srgb,var(--kk,var(--k)) 14%,transparent));
+border-top:3px solid var(--kk,var(--k));clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}
+.stufe.s1 .block{height:62px}.stufe.s2 .block{height:44px}.stufe.s3 .block{height:30px}
+.stufe .block b{font:800 18px var(--mono);color:#05080f}
+.stufe.s3 .block b{font-size:15px}
+.stufe.frei .block{background:#141e33;border-top-color:#2a3a58}
+.stufe.frei .block b{color:var(--muted)}
+.pticker{font:800 13.5px var(--mono);color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.pscore{font:700 12px var(--mono);color:var(--text2);margin-bottom:3px}
+.marken{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;min-height:18px;margin-bottom:2px}
+.mpaket,.mtipp{font:700 10.5px var(--mono);padding:0 4px;white-space:nowrap}
+.mpaket{color:#05080f;background:var(--green);box-shadow:0 0 8px rgba(52,211,153,.6)}
+.mtipp{color:#ff9f43;border:1px solid #ff9f43}
+.stufe.impaket .block{box-shadow:0 0 0 1px var(--green) inset;filter:drop-shadow(0 0 8px rgba(52,211,153,.55))}
+.aliste{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.aliste li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;font-size:13px}
+.aliste .pl{font:800 14px var(--mono);color:var(--k);text-align:center}
+.aliste .an{font-weight:700;color:var(--text);line-height:1.3}
+.aliste .ast{color:var(--lime);font:12px var(--mono)}
+.aliste .abzug{font-size:12px}
+.atipp{background:rgba(255,159,67,.06);border-left:3px solid #ff9f43;padding:8px 10px;font-size:13px;color:var(--text2)}
+.atipp.leer{background:rgba(255,255,255,.02);border-left-color:#2a3a58;color:var(--muted)}
+.atipp p{margin:4px 0;color:var(--text)}
+.atkopf{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.atkopf b{color:#ff9f43;font-family:var(--mono);letter-spacing:.04em}
+.atkopf small{color:var(--text2);font:12px var(--mono)}
+.atbadges{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.sterne{color:var(--amber);letter-spacing:1px;font-size:15px;text-shadow:0 0 6px rgba(251,191,36,.6)}
+.sterne i{font-style:normal;color:#2a3a58;text-shadow:none}
+.aregel{font:12px var(--mono);color:var(--muted)}
+.aregel.an{color:var(--amber)}
+.offline.schnell{border-color:var(--cyan);color:var(--cyan);background:repeating-linear-gradient(135deg,rgba(34,211,238,.10) 0 12px,rgba(34,211,238,.03) 12px 24px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}
+@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle,.abteilungen,.abteil.breit .ateile{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}
 .kacheln,.quartale,.ltests{grid-template-columns:1fr 1fr}.lzeile{grid-template-columns:140px 1fr}}
 @media print{body::after{display:none}}
 """
@@ -1872,7 +2098,7 @@ def regel_saetze(profil):
 
 
 def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung=None,
-            bilanz=None, historie=None):
+            bilanz=None, historie=None, abteilungen=None):
     jetzt = dt.datetime.now()
     n_anlagen = len(daten.lade_universum()["anlagen"])
     n_geladen = len(kz["anlagen"])
@@ -1934,11 +2160,14 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
    <span><b>{n_rech}</b>/5 Recherche-Module · <b>{n_quellen}</b> Quellen</span>
    <span><b>{zahl((mc or {}).get('pfade', 0), 0)}</b> Zukunfts-Simulationen</span>
    <span><b>{n_fehl}</b> Ausfälle</span><span>Währung <b>EUR</b></span></div>''', glow=False)}
-  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#pruefung">▸ Prüf-Abteilung</a><a href="#bilanz">▸ Bilanz</a><a href="#gelernt">▸ Gelernt</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
+  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#abteilungen">▸ Abteilungen</a><a href="#pruefung">▸ Prüf-Abteilung</a><a href="#bilanz">▸ Bilanz</a><a href="#gelernt">▸ Gelernt</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
  </header>
 
  <h2 id="einfach">Einfach erklärt <small>das Wichtigste auf einen Blick</small></h2>
  {einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise)}
+
+ <h2 id="abteilungen" class="abteil">🏢 Abteilungen <small>4 Fach-Teams: wer ist in jedem Markt vorn?</small></h2>
+ {abteilungen_html(abteilungen, gewaehlt, w, final, bw, profil)}
 
  <h2 id="pruefung" class="pruef">🧪 Prüf-Abteilung <small>Zeitmaschine: hätten die Empfehlungen früher funktioniert?</small></h2>
  {pruefung_html(pruefung, profil)}
@@ -2065,6 +2294,10 @@ def main(tagebuch_schreiben=False):
     markt = (kurse[bench]["tage"], kurse[bench]["preise"]) if bench in kurse else None
     paket = paket_berechnen(gewaehlt, w, kurse, kz, sz, profil, markt)
     texte_je = {t: texte(t, kz, bw, gewaehlt, final) for t in gewaehlt}
+    ab = bewertung.abteilungen(bw["anlagen"], bw["rangliste"], bw.get("recherche") or {})
+    gleichstand = [dict(final[t]["gleichstand"], ticker=t) for t in gewaehlt if final[t].get("gleichstand")]
+    bewertung.schreibe_abteilungen(ab, profil, {"empfehlungen": {t: w[i] for i, t in enumerate(gewaehlt)},
+                                                "gleichstand": gleichstand})
 
     print("   ----------------------------------------------------------")
     for i, t in enumerate(gewaehlt):
@@ -2084,7 +2317,7 @@ def main(tagebuch_schreiben=False):
                              "monte_carlo": ohne_faecher(sz["anlagen"][t]["monte_carlo"])}
                             for i, t in enumerate(gewaehlt)],
            "summe_prozent": sum(w), "hinweise": hinweise, "auswahl_protokoll": protokoll,
-           "doppelte_gefiltert": doppelt,
+           "doppelte_gefiltert": doppelt, "gleichstand_regel": gleichstand,
            "paket": {"kennzahlen": paket["kennzahlen"], "historisch": paket["historisch"],
                      "hypothetisch": paket["hypothetisch"], "schlimmstes": paket["schlimmstes"],
                      "monte_carlo": ohne_faecher(paket["monte_carlo"])}}
@@ -2094,11 +2327,11 @@ def main(tagebuch_schreiben=False):
     pruefung = daten.lies_json(os.path.join(daten.AUSGABE, "pruefung.json"))
     bilanz, historie = tagebuch_und_bilanz(profil, gewaehlt, w, kz, paket, tagebuch_schreiben)
     seite = bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung,
-                    bilanz, historie)
+                    bilanz, historie, ab)
     archivieren(pfad)
     with open(pfad, "w", encoding="utf-8") as f:
         f.write(seite)
-    print(f"   -> ausgabe/empfehlung.json, ausgabe/bericht.html ({len(seite)//1024} KB)")
+    print(f"   -> ausgabe/empfehlung.json, ausgabe/abteilungen.json, ausgabe/bericht.html ({len(seite)//1024} KB)")
     return out
 
 

@@ -20,6 +20,16 @@ import daten
 KLASSEN = ["aktien", "krypto", "immobilien", "anleihen", "gold"]
 MAX_TEXT = 600
 
+# Fach-Abteilungen: je Markt eine. "Anleihen & Gold" betreut zwei Klassen (zwei Recherche-Dateien).
+ABTEILUNGEN = [
+    {"id": "aktien", "name": "Aktien & ETFs", "klassen": ["aktien"]},
+    {"id": "krypto", "name": "Krypto", "klassen": ["krypto"]},
+    {"id": "immobilien", "name": "Immobilien", "klassen": ["immobilien"]},
+    {"id": "anleihen_gold", "name": "Anleihen & Gold", "klassen": ["anleihen", "gold"]},
+]
+TEIL_NAMEN = {"rendite_pro_risiko": "Ertrag pro Risiko", "absicherung": "Crash-Schutz",
+              "diversifikation": "Mischung", "trend": "Trend", "recherche": "Nachrichten"}
+
 
 # ---------------------------------------------------------------- Recherche einlesen (vorsichtig)
 
@@ -73,12 +83,69 @@ def leere_recherche(klasse):
     Wird auch von der Prüf-Abteilung benutzt – für die Vergangenheit gibt es keine Nachrichten."""
     return {"klasse": klasse, "vorhanden": False, "zusammenfassung": "", "makro": [], "anlagen": {},
             "quellen": [], "geprueft_von_skeptiker": False, "skeptiker_notizen": "", "stand": "",
-            "warnungen": []}
+            "abteilungs_empfehlung": None, "warnungen": []}
 
 
-def lade_recherche(klasse):
+def universum_klassen(uni=None):
+    """TICKER (groß) -> (Ticker wie in universum.json, Klasse). None, wenn universum.json nicht lesbar ist."""
+    if uni is None:
+        try:
+            uni = daten.lade_universum()
+        except SystemExit:
+            return None
+    out = {}
+    for a in (uni or {}).get("anlagen", []):
+        if isinstance(a, dict) and isinstance(a.get("ticker"), str) and isinstance(a.get("klasse"), str):
+            out[a["ticker"].strip().upper()] = (a["ticker"].strip(), a["klasse"])
+    return out
+
+
+def _abteilungs_empfehlung(roh, klasse, r, uni_klassen):
+    """Feld 'abteilungs_empfehlung' prüfen: {"ticker", "begruendung", "vertrauen": 1-5, "gegenargumente": [..]}.
+    Falsch aufgebaut, unbekannter Ticker oder Ticker aus einer anderen Klasse -> ignoriert (Warnung).
+    'zaehlt' = nur nach Skeptiker-Prüfung und mit Quellen; nur dann darf sie bei Gleichstand helfen."""
+    ae = roh.get("abteilungs_empfehlung")
+    if ae is None:
+        return None
+
+    def weg(grund):
+        r["warnungen"].append(f"Abteilungs-Empfehlung ignoriert: {grund}")
+        return None
+    if not isinstance(ae, dict):
+        return weg("kein Objekt")
+    t = ae.get("ticker")
+    if not isinstance(t, str) or not t.strip():
+        return weg("Ticker fehlt")
+    if uni_klassen is None:
+        return weg("universum.json nicht lesbar – Ticker nicht prüfbar")
+    eintrag = uni_klassen.get(t.strip().upper())
+    if eintrag is None:
+        return weg(f"{_text(t, 20)} steht nicht in universum.json")
+    ticker, ticker_klasse = eintrag
+    if ticker_klasse != klasse:
+        return weg(f"{ticker} gehört zu {ticker_klasse}, nicht zu {klasse}")
+    v = ae.get("vertrauen")
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or not float(v).is_integer() or not 1 <= v <= 5:
+        return weg("Vertrauen muss eine ganze Zahl von 1 bis 5 sein")
+    begruendung = _text(ae.get("begruendung"))
+    if not begruendung:
+        return weg("Begründung fehlt")
+    gegen = ae.get("gegenargumente")
+    if gegen is None:
+        gegen = []
+    if not isinstance(gegen, list):
+        return weg("Gegenargumente sind keine Liste")
+    zaehlt = r["geprueft_von_skeptiker"] and bool(r["quellen"])
+    if not zaehlt:
+        r["warnungen"].append("Abteilungs-Empfehlung zählt erst nach Skeptiker-Prüfung (mit Quellen)")
+    return {"ticker": ticker, "begruendung": begruendung, "vertrauen": int(v),
+            "gegenargumente": _textliste(gegen), "zaehlt": zaehlt}
+
+
+def lade_recherche(klasse, uni=None):
     """Liest recherche/{klasse}.json und prüft jedes Feld. Kaputtes wird
-    weggelassen und als Warnung vermerkt – das Programm bricht nie ab."""
+    weggelassen und als Warnung vermerkt – das Programm bricht nie ab.
+    uni: Inhalt von universum.json (sonst wird die Datei gelesen) – nur für die Abteilungs-Empfehlung."""
     pfad = os.path.join(daten.RECHERCHE, f"{klasse}.json")
     leer = leere_recherche(klasse)
     if not os.path.exists(pfad):
@@ -137,6 +204,7 @@ def lade_recherche(klasse):
         r["anlagen"][a["ticker"].strip().upper()] = {
             "stimmung": s, "begruendung": _text(a.get("begruendung")),
             "risiken": _textliste(a.get("risiken")), "chancen": _textliste(a.get("chancen"))}
+    r["abteilungs_empfehlung"] = _abteilungs_empfehlung(roh, klasse, r, universum_klassen(uni))
     return r
 
 
@@ -300,6 +368,80 @@ def bewerte(kz, profil, recherche, sz=None):
     return ergebnis, rangliste
 
 
+# ---------------------------------------------------------------- Fach-Abteilungen (Ranglisten je Markt)
+
+def _abteilungs_platz(b, nr):
+    """Ein Podest-Platz: Score, die 2 stärksten Teil-Noten und alle Abzüge/Grenzen (aus bewerte())."""
+    teile = b.get("teile") or {}
+    # Stärken = die 2 besten Teil-Noten über dem Durchschnitt (0,5); neutrale Nachrichten (0,5) sind keine Stärke
+    staerken = sorted(((k, v) for k, v in teile.items() if k in TEIL_NAMEN and v > 0.5), key=lambda x: -x[1])[:2]
+    abzuege = [{"art": a["art"], "punkte": a["punkte"], "grund": a["grund"]} for a in b.get("abzuege") or []]
+    if b.get("unter_sicherem_zins"):
+        abzuege.append({"art": "zins", "punkte": 0.0,
+                        "grund": "Ertrag unter dem sicheren Zins – nur wählbar, wenn die Klasse nichts Besseres hat"})
+    if str(b.get("max_anteil_grund", "")).startswith("größter Verlust"):
+        abzuege.append({"art": "grenze", "punkte": 0.0,
+                        "grund": f"höchstens {b['max_anteil']} % Anteil: {b['max_anteil_grund']}"})
+    return {"platz": nr, "ticker": b["ticker"], "name": b["name"], "klasse": b["klasse"], "score": b["score"],
+            "score_ohne_abzug": b.get("score_ohne_abzug"), "platz_gesamt": b.get("platz"),
+            "max_anteil": b.get("max_anteil"),
+            "staerken": [{"teil": k, "name": TEIL_NAMEN[k], "note": int(round(100 * v))} for k, v in staerken],
+            "abzuege": abzuege}
+
+
+def abteilungen(ergebnis, rangliste, recherche):
+    """Rangliste je Fach-Abteilung (Top 3 nach Score) – nur aus den fertigen Bewertungs-Ergebnissen,
+    es wird nichts neu gerechnet. "je_klasse" = Top 3 jeder Klasse (wichtig für "Anleihen & Gold":
+    zwei Klassen, zwei Recherche-Dateien). Dazu je Klasse der Tipp der Fach-Agenten aus der Recherche.
+    ergebnis/rangliste wie von bewerte(); recherche: {klasse: lade_recherche(...)}."""
+    out = []
+    for ab in ABTEILUNGEN:
+        klassen = ab["klassen"]
+        liste = [t for t in rangliste if ergebnis[t]["klasse"] in klassen]
+        je_klasse = {}
+        for k in klassen:
+            lk = [t for t in rangliste if ergebnis[t]["klasse"] == k]
+            je_klasse[k] = [_abteilungs_platz(ergebnis[t], nr) for nr, t in enumerate(lk[:3], 1)]
+        tipps = []
+        for k in klassen:
+            ae = (recherche.get(k) or {}).get("abteilungs_empfehlung")
+            if isinstance(ae, dict) and ae.get("ticker"):
+                lk = [t for t in rangliste if ergebnis[t]["klasse"] == k]
+                tipps.append(dict(ae, klasse=k, platz_in_klasse=lk.index(ae["ticker"]) + 1 if ae["ticker"] in lk else None))
+        out.append({"id": ab["id"], "name": ab["name"], "klassen": klassen, "anzahl_bewertet": len(liste),
+                    "top3": [_abteilungs_platz(ergebnis[t], nr) for nr, t in enumerate(liste[:3], 1)],
+                    "je_klasse": je_klasse,
+                    "ausgeschlossen": [{"ticker": t, "grund": b["grund"]} for t, b in ergebnis.items()
+                                       if b["klasse"] in klassen and b["ausgeschlossen"]],
+                    "abteilungs_empfehlungen": tipps})
+    return out
+
+
+ABTEILUNGEN_DATEI_HINWEIS = ("Rangliste je Fach-Abteilung (Top 3 nach Score aus bewertung.json). "
+                             "abteilungs_empfehlungen = Tipp der Fach-Agenten aus recherche/{klasse}.json; "
+                             "zaehlt=true nur nach Skeptiker-Prüfung. Wirkung: nur bei Gleichstand "
+                             "(profil.json -> abteilungen.gleichstand_punkte).")
+
+
+def schreibe_abteilungen(ab, profil, endauswahl=None):
+    """ausgabe/abteilungen.json – liest die Fach-Agenten in /analyse (ihre Top 3).
+    endauswahl (von empfehlung.py): {ticker: anteil} der 3 Gesamt-Empfehlungen + Gleichstand-Entscheidungen."""
+    out = {"stand": daten.heute(), "hinweis": ABTEILUNGEN_DATEI_HINWEIS,
+           "gleichstand_punkte": gleichstand_punkte(profil), "abteilungen": ab}
+    if endauswahl is not None:
+        out["endauswahl"] = endauswahl
+    daten.schreib_json(os.path.join(daten.AUSGABE, "abteilungen.json"), out)
+    return out
+
+
+def gleichstand_punkte(profil):
+    """Schwelle der Gleichstand-Regel aus profil.json (Standard 1,0 Score-Punkte; Unsinn -> 1,0)."""
+    v = (profil.get("abteilungen") or {}).get("gleichstand_punkte", 1.0)
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or not np.isfinite(v) or v < 0:
+        return 1.0
+    return float(v)
+
+
 def main():
     print("[5/7] Bewertung mit Profil", end=" ")
     profil = daten.lade_profil()
@@ -311,7 +453,8 @@ def main():
     if not kz:
         raise SystemExit("FEHLER: ausgabe/kennzahlen.json fehlt – erst risiko.py ausführen.")
 
-    recherche = {k: lade_recherche(k) for k in KLASSEN}
+    uni = daten.lade_universum()
+    recherche = {k: lade_recherche(k, uni) for k in KLASSEN}
     for k, r in recherche.items():
         info = "vorhanden" if r["vorhanden"] else "fehlt"
         print(f"   Recherche {k:<10} {info:<9} {len(r['anlagen'])} Anlagen, {len(r['quellen'])} Quellen"
@@ -334,7 +477,16 @@ def main():
            "konzentration": profil.get("konzentration"),
            "anlagen": ergebnis, "rangliste": rangliste, "recherche": recherche}
     daten.schreib_json(os.path.join(daten.AUSGABE, "bewertung.json"), out)
-    print("   -> ausgabe/bewertung.json")
+    ab = abteilungen(ergebnis, rangliste, recherche)
+    schreibe_abteilungen(ab, profil)
+    print("   Fach-Abteilungen (Top 3 je Markt):")
+    for a in ab:
+        top = " | ".join(", ".join(f"{x['ticker']} {x['score']:.1f}" for x in liste) or f"{k}: keine geeignete Anlage"
+                         for k, liste in a["je_klasse"].items())
+        tipp = "; ".join(f"Tipp {x['ticker']} ({x['vertrauen']}/5{'' if x['zaehlt'] else ', zählt noch nicht'})"
+                         for x in a["abteilungs_empfehlungen"])
+        print(f"   {a['name']:<16} {top}" + (f"   [{tipp}]" if tipp else ""))
+    print("   -> ausgabe/bewertung.json, ausgabe/abteilungen.json")
     return out
 
 
