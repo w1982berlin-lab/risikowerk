@@ -1027,6 +1027,240 @@ def pruefung_html(pr, profil):
             + teil3 + '<div class="abstand"></div>' + teil4)
 
 
+# ================================================================ Offline-Hinweis
+
+def offline_banner(status):
+    """Gelbes Warnband ganz oben, wenn daten.py ohne Internet gelaufen ist (cache/status.json: "offline")."""
+    status = status or {}
+    if status.get("offline") is not True:
+        return ""
+    staende = sorted(str(a.get("stand")) for a in status.get("alter_cache_genutzt") or []
+                     if isinstance(a, dict) and a.get("stand"))
+    wann = f"Kurse vom {datum(staende[0][:10])} genutzt" if staende else "gespeicherte Kurse genutzt"
+    return (f'<div class="offline" role="alert"><b>⚠ OFFLINE-MODUS</b> · Kein Internet – {e(wann)}. '
+            f'<span>Die Zahlen sind so alt wie die gespeicherten Kurse. Mit Internet einfach noch einmal starten.</span></div>')
+
+
+# ================================================================ Bilanz (Empfehlungs-Tagebuch)
+
+HORIZONT_NAME = {1: "1 Monat", 3: "3 Monate", 6: "6 Monate", 12: "12 Monate"}
+
+TAGEBUCH_SVG = ('<svg viewBox="0 0 64 64" class="kopfbild" aria-hidden="true"><rect x="12" y="6" width="40" height="52" rx="3" '
+                'fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 6 V58" stroke="currentColor" stroke-width="4"/>'
+                '<path d="M28 20 H44 M28 30 H44 M28 40 H38" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>')
+GEHIRN_SVG = ('<svg viewBox="0 0 64 64" class="kopfbild" aria-hidden="true"><path d="M30 10 C22 8 14 14 15 22 C8 24 7 34 13 38 '
+              'C11 46 18 53 26 50 C28 55 32 56 32 56 V12 C32 11 31 10 30 10 Z M34 10 C42 8 50 14 49 22 C56 24 57 34 51 38 '
+              'C53 46 46 53 38 50 C36 55 32 56 32 56" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>'
+              '<path d="M22 26 C26 26 27 30 27 33 M42 26 C38 26 37 30 37 33 M22 42 H27 M37 42 H42" fill="none" '
+              'stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>')
+
+
+def bilanz_chips(picks):
+    return "".join(
+        f'<div class="chip" style="--k:{KLASSEN_INFO.get(p["klasse"], {}).get("farbe", "#fff")}" '
+        f'data-tip="{e(p["name"] + " (" + p["ticker"] + ")" + chr(10) + str(p["anteil"]) + " % · Kurs damals " + euro2(p.get("kurs_eur")) + (" am " + datum(p["kurs_datum"]) if p.get("kurs_datum") else ""))}">'
+        f'{icon(p["klasse"])}<b>{p["anteil"]} %</b><span>{e(p["ticker"].replace("-USD", ""))}</span></div>'
+        for p in picks)
+
+
+def euro2(x):
+    return "–" if x is None else zahl(x, 2) + " €"
+
+
+def bilanz_meilensteine(eintrag):
+    """Fortschritts-Leiste 1 · 3 · 6 · 12 Monate für einen Tagebuch-Eintrag."""
+    offen = {o["monate"]: o["ab"] for o in eintrag.get("offen", [])}
+    knoten = []
+    for h in [1, 3, 6, 12]:
+        r = eintrag["ergebnisse"].get(str(h))
+        if r and r.get("auswertbar"):
+            sieg = r["besser"]
+            tip = (f"Nach {HORIZONT_NAME[h]} (bis {datum(r['bis'])})\nRisikoWerk: {pct(r['paket'], 1, True)}\n"
+                   f"Weltmarkt: {pct(r['welt'], 1, True)}")
+            knoten.append(f'<div class="mk fertig {"sieg" if sieg else "nieder"}" data-tip="{e(tip)}"><i><em>{"▲" if sieg else "▼"}</em></i>'
+                          f'<b>{HORIZONT_NAME[h]}</b><span>{pct(r["paket"], 1, True)} · Welt {pct(r["welt"], 1, True)}</span></div>')
+        elif r:
+            knoten.append(f'<div class="mk fertig"><i><em>?</em></i><b>{HORIZONT_NAME[h]}</b><span>Kurse fehlen</span></div>')
+        else:
+            knoten.append(f'<div class="mk"><i><em>{h}</em></i><b>{HORIZONT_NAME[h]}</b><span>ab {datum(offen.get(h, ""))}</span></div>')
+    return f'<div class="meilen">{"".join(knoten)}</div>'
+
+
+def bilanz_zelle(eintrag, h):
+    r = eintrag["ergebnisse"].get(str(h))
+    if not r:
+        ab = next((o["ab"] for o in eintrag.get("offen", []) if o["monate"] == h), "")
+        return f'<td class="wartet" data-tip="Wird ab {e(datum(ab))} ausgewertet">ab {datum(ab)}</td>'
+    if not r.get("auswertbar"):
+        return '<td class="wartet">Kurse fehlen</td>'
+    tip = f"Bis {datum(r['bis'])}\nRisikoWerk: {pct(r['paket'], 1, True)}\nWeltmarkt: {pct(r['welt'], 1, True)}"
+    return (f'<td data-tip="{e(tip)}"><b class="{"pos" if r["paket"] >= 0 else "neg"}">{pct(r["paket"], 1, True)}</b>'
+            f'<span class="{"sieg" if r["besser"] else "nieder"}">{"▲" if r["besser"] else "▼"} Welt {pct(r["welt"], 1, True)}</span></td>')
+
+
+def bilanz_html(bil):
+    kopf = (f'<div class="kopfzeile" style="--k:var(--amber)">{TAGEBUCH_SVG}<p><b>So funktioniert das Tagebuch:</b> Jede Analyse '
+            'schreibt ihre 3 Empfehlungen mit Datum und Kurs auf (höchstens ein Eintrag pro Tag – die letzte Analyse des Tages zählt). '
+            'Später schaut RisikoWerk nach, was <b>wirklich</b> daraus geworden ist: nach 1, 3, 6 und 12 Monaten – immer im Vergleich '
+            'zum Weltmarkt im selben Zeitraum. Das ist der ehrlichste Test, den es gibt: echte Zukunft statt Zeitmaschine.</p></div>')
+    if not bil or bil.get("status") == "leer" or not bil.get("eintraege"):
+        return panel(f'<h3 class="titel">Bilanz</h3>{kopf}<div class="urteil gelb">Das Tagebuch ist noch leer.</div>'
+                     '<p class="leer">Der nächste Lauf von <b>python start.py</b> schreibt den ersten Eintrag.</p>', "var(--amber)")
+    neuester = bil["eintraege"][-1]
+    zus = bil.get("zusammenfassung") or {}
+    if bil["status"] == "wartet":
+        erster = bil["eintraege"][0]
+        n = bil["anzahl_eintraege"]
+        gross = f'<div class="urteil gelb">📓 Bilanz startet – erste Auswertung in 1 Monat</div>'
+        text = (f'<p class="bigtext">Am <b>{datum(bil.get("naechste_auswertung"))}</b> schaut RisikoWerk zum ersten Mal nach, was aus '
+                f'der Empfehlung vom {datum(erster["datum"])} geworden ist. Bis dahin wird nur gesammelt'
+                f'{f" ({n} Einträge im Tagebuch)" if n > 1 else ""}.</p>')
+    else:
+        n_b = sum(z["besser"] for z in zus.values())
+        n_a = sum(z["anzahl"] for z in zus.values())
+        gross = (f'<div class="urteil gelb">📓 Bisher {n_b} von {n_a} Auswertung{"en" if n_a != 1 else ""} besser als der Weltmarkt'
+                 f'<small>{e(bil["text"])}</small></div>')
+        text = ""
+    kacheln = ""
+    if zus:
+        teile = []
+        for h in [1, 3, 6, 12]:
+            z = zus.get(str(h))
+            if not z:
+                teile.append(f'<div class="kachel leer" style="--k:#2a3a58"><small>Nach {HORIZONT_NAME[h]}</small><b>–</b>'
+                             f'<span>noch nicht erreicht</span></div>')
+                continue
+            teile.append(f'<div class="kachel" style="--k:var(--amber)"><small>Nach {HORIZONT_NAME[h]}</small>'
+                         f'<b>{z["besser"]} von {z["anzahl"]}</b><span>besser als der Weltmarkt<br>Ø RisikoWerk {pct(z["paket_mittel"], 1, True)}'
+                         f' · Ø Welt {pct(z["welt_mittel"], 1, True)}</span></div>')
+        kacheln = f'<div class="kacheln">{"".join(teile)}</div>'
+    bisher = neuester.get("bisher")
+    stand_txt = (f'Seit der Empfehlung ({bisher["tage"]} Tage): RisikoWerk {pct(bisher["paket"], 1, True)}, '
+                 f'Weltmarkt {pct(bisher["welt"], 1, True)} – noch zu kurz für ein Urteil.' if bisher
+                 else "Heute notiert – die Uhr läuft ab jetzt.")
+    karte = (f'<div class="tbkarte"><div class="tbkopf"><span>Neuester Eintrag · {datum(neuester["datum"])}</span>'
+             f'<small>{e(stand_txt)}</small></div><div class="chips">{bilanz_chips(neuester["empfehlungen"])}</div>'
+             f'{bilanz_meilensteine(neuester)}</div>')
+    zeilen = "".join(
+        f'<tr><td class="dat">{datum(x["datum"])}</td><td><div class="chips">{bilanz_chips(x["empfehlungen"])}</div></td>'
+        + "".join(bilanz_zelle(x, h) for h in [1, 3, 6, 12]) + "</tr>"
+        for x in reversed(bil["eintraege"][-12:]))
+    tabelle = (f'<div class="tabwrap"><table class="tagebuch"><thead><tr><th>Datum</th><th>Empfehlung (Anteil)</th>'
+               + "".join(f"<th>nach {HORIZONT_NAME[h]}</th>" for h in [1, 3, 6, 12]) + f'</tr></thead><tbody>{zeilen}</tbody></table></div>')
+    return panel(
+        f'<h3 class="titel">Bilanz – echte Ergebnisse statt Zeitmaschine</h3>{kopf}{gross}{text}{kacheln}{karte}'
+        f'<h3 class="titel unter">Tagebuch (neueste zuerst{", die letzten 12" if len(bil["eintraege"]) > 12 else ""})</h3>{tabelle}'
+        '<p class="erkl">Gerechnet wie in der Prüf-Abteilung: Kauf zum letzten Kurs am Tag der Empfehlung, halten ohne Umschichten, '
+        'in Euro, ohne Gebühren und Steuern. ▲ = besser als der Weltmarkt (MSCI World) im selben Zeitraum, ▼ = schlechter. '
+        'Maus auf ein Feld = genaue Zahlen. Im Tagebuch steht nichts Persönliches – nur Datum, Anlagen, Anteile und Kurse.</p>',
+        "var(--amber)")
+
+
+# ================================================================ Lern-Abteilung
+
+def lern_balken(k, alt, neu, gross):
+    """Eine Zeile: Einstellung heute (grau) gegen Variante (cyan), gleiche Skala."""
+    import lernen
+    name = lernen.PARAMETER[k][1]
+    geaendert = alt != neu
+    w_alt, w_neu = max(0.0, alt / gross * 100), max(0.0, neu / gross * 100)
+    return (f'<div class="lzeile{" geaendert" if geaendert else ""}"><div class="lname">{"◆ " if geaendert else ""}{e(name)}</div>'
+            f'<div class="lbars"><div class="lb alt" data-tip="{e(name)}: heute {e(lernen.wert_text(k, alt))}"><i style="width:{w_alt:.1f}%"></i>'
+            f'<span>{e(lernen.wert_text(k, alt))}</span></div>'
+            f'<div class="lb neu" data-tip="{e(name)}: Variante {e(lernen.wert_text(k, neu))}"><i style="width:{w_neu:.1f}%"></i>'
+            f'<span>{e(lernen.wert_text(k, neu))}</span></div></div></div>')
+
+
+def lern_test(titel, teil, erg):
+    t = erg[teil]
+    a, k = t["alt"], t["kandidat"]
+    durch = not any(g.get("test") == teil for g in erg.get("pruefpunkte", []) if isinstance(g, dict))
+    if erg["alt"] == erg["bester_kandidat"]:
+        urteil = '<span class="badge grau">kein Herausforderer</span>'
+    else:
+        urteil = (f'<span class="badge {"gruen" if durch else "rot"}">{"✔ bestanden" if durch else "✘ nicht bestanden"}</span>')
+    gross = max(abs(a["ziel"]), abs(k["ziel"]), 1e-9)
+
+    def balken(wert, klasse, wer):
+        return (f'<div class="lb {klasse}" data-tip="Ziel-Punkte {wer}: {zahl(wert, 2)}"><i style="width:{max(0.0, wert) / gross * 100:.1f}%"></i>'
+                f'<span>{zahl(wert, 2)}</span></div>')
+    gruende = "".join(f"<li>{e(g['text'])}</li>" for g in erg.get("pruefpunkte", [])
+                      if isinstance(g, dict) and g.get("test") == teil and erg["alt"] != erg["bester_kandidat"])
+    return (f'<div class="ltest"><div class="ltkopf"><b>{e(titel)}</b>{urteil}</div>'
+            f'<div class="notiz">{datum(t["von"])} bis {datum(t["bis"])} · {t["anzahl"]} Test-Zeiträume à 12 Monate</div>'
+            f'<div class="lzeile"><div class="lname">Ziel-Punkte</div><div class="lbars">{balken(a["ziel"], "alt", "heute")}'
+            f'{balken(k["ziel"], "neu", "Variante")}</div></div>'
+            f'<table class="lwerte"><tr><th></th><th>heute</th><th>Variante</th></tr>'
+            f'<tr><td>Ertrag pro Risiko</td><td>{zahl(a["sharpe"], 2)}</td><td>{zahl(k["sharpe"], 2)}</td></tr>'
+            f'<tr><td>Schlimmster Absturz</td><td>{pct(a["schlimmster_absturz"], 1)}</td><td>{pct(k["schlimmster_absturz"], 1)}</td></tr>'
+            f'<tr><td>Ø größter Verlust</td><td>{pct(a.get("verlust_mittel"), 1)}</td><td>{pct(k.get("verlust_mittel"), 1)}</td></tr>'
+            f'<tr><td>Ø Ergebnis in 12 Monaten</td><td>{pct(a["rendite_mittel"], 1, True)}</td><td>{pct(k["rendite_mittel"], 1, True)}</td></tr>'
+            f'</table>{f"<ul class=liste-klein>{gruende}</ul>" if gruende else ""}</div>')
+
+
+def lern_zeitleiste(erg):
+    """Bild: welche Stichtage waren Training, Sicherheitsabstand, Bestätigung?"""
+    tr, be, ab = erg["training"], erg["bestaetigung"], erg.get("sicherheitsabstand") or []
+    teile = [("training", tr["anzahl"], f"Training · {tr['von'][:4]}–{tr['bis'][:4]}",
+              f"Training: {tr['anzahl']} Stichtage ({datum(tr['von'])} bis {datum(tr['bis'])}) – hier sucht die Lern-Abteilung die beste Variante."),
+             ("abstand", len(ab), "Abstand", "Sicherheitsabstand: diese Zeiträume überschneiden sich mit dem zweiten Test und zählen nirgends."),
+             ("bestaetigung", be["anzahl"], f"Bestätigung · {be['von'][:4]}–{be['bis'][:4]}",
+              f"Bestätigung: {be['anzahl']} neueste Stichtage ({datum(be['von'])} bis {datum(be['bis'])}) – die Variante muss hier noch einmal gewinnen.")]
+    return ('<div class="lzeit">' + "".join(
+        f'<div class="lz {k}" style="flex:{max(n, 1)}" data-tip="{e(tip)}"><span>{e(txt) if n else ""}</span></div>'
+        for k, n, txt, tip in teile if n) + '</div>')
+
+
+def lernen_html(historie, profil):
+    import lernen
+    kopf = (f'<div class="kopfzeile" style="--k:var(--violet)">{GEHIRN_SVG}<p><b>So lernt RisikoWerk:</b> Die Lern-Abteilung probiert '
+            'Varianten der Regeln aus (wie stark zählen Ertrag pro Risiko, Absicherung, Mischung und Trend? Wie hoch sind die Abzüge?). '
+            'Jede Variante muss durch die Zeitmaschine. Erst <b>Training</b> mit den älteren Jahren, dann ein <b>zweiter Test</b> mit den '
+            'neuesten Jahren, die beim Aussuchen nicht angeschaut wurden. Nur wenn beide Tests klar besser sind – ohne mehr Verlust-Risiko – '
+            'wird die Regel übernommen. Sonst bleibt alles, wie es ist. Die Sicherheits-Grenzen (z. B. Krypto höchstens 10 %) ändert sie nie.</p></div>')
+    if not historie:
+        return panel(f'<h3 class="titel">Was hat das System gelernt?</h3>{kopf}<div class="urteil lila">Noch keine Lern-Runde.</div>'
+                     '<p class="leer">Starten mit <b>python lernen.py</b> – oder automatisch alle 7 Tage über start.py.</p>', "var(--violet)")
+    erg = historie[-1]
+    uebernommen = erg["entscheidung"] == "uebernommen"
+    gross = (f'<div class="urteil {"gruen" if uebernommen else "lila"}">{"✔ Neue Regel übernommen" if uebernommen else "■ Nichts geändert"}'
+             f'<small>Lern-Runde vom {datum(erg["datum"])}, {erg["kandidaten"]} Varianten getestet</small></div>'
+             f'<p class="bigtext">{e(erg["grund"])}</p>')
+    alt, neu = erg["alt"], erg["bester_kandidat"]
+    skala = {k: 60 for k in lernen.GEWICHTE + lernen.FEST}
+    skala.update({"waehrung_abzug": 20, "eng_abzug": 20, "trend_deckel": 1.0})
+    zeilen = "".join(lern_balken(k, alt[k], neu[k], skala[k]) for k in lernen.PARAMETER if k in alt and k in neu)
+    legende = ('<div class="legende"><span><i class="lq alt"></i>heute</span><span><i class="lq neu"></i>'
+               f'{"neu (übernommen)" if uebernommen else "beste Variante im Training (nicht übernommen)"}</span>'
+               '<span>◆ = geändert</span></div>')
+    links = (f'<div><h3 class="titel">Einstellungen: heute gegen {"neu" if uebernommen else "Herausforderer"}</h3>{legende}{zeilen}'
+             '<p class="notiz">Das Recherche-Gewicht bleibt fest: In der Zeitmaschine gibt es keine Nachrichten, also kann es dort nicht geprüft werden.</p></div>')
+    rechts = (f'<div><h3 class="titel">Zwei Prüfungen {hilfe("Ziel-Punkte = Ertrag pro Risiko (Sharpe der 12-Monats-Ergebnisse über dem sicheren Zins) minus Strafe für den schlimmsten Absturz. Höher = besser. Nicht die reine Rendite!")}</h3>'
+              f'{lern_zeitleiste(erg)}<div class="ltests">{lern_test("Test 1: Training", "training", erg)}'
+              f'{lern_test("Test 2: Bestätigung", "bestaetigung", erg)}</div></div>')
+    abstand = int(lernen.einstellungen(profil)["abstand_tage"])
+    naechste = naechster_tag(erg["datum"], abstand)
+    n_ae = sum(1 for h in historie if h.get("entscheidung") == "uebernommen")
+    streifen = "".join(f'<i class="{"sieg" if h.get("entscheidung") == "uebernommen" else "grau"}" '
+                       f'data-tip="{e(datum(h.get("datum")) + chr(10) + (h.get("grund") or ""))}"></i>' for h in historie[-40:])
+    r = erg.get("regel") or {}
+    fuss = (f'<p class="erkl">Regel: übernommen wird nur, wenn die Variante in beiden Tests mindestens <b>{zahl(r.get("schwelle_ziel", 0.05), 2)}</b> '
+            f'Ziel-Punkte mehr hat und weder der schlimmste Absturz noch der typische Verlust um mehr als {pct(r.get("toleranz_absturz", 0.01), 0)}-Punkt '
+            f'größer wird. Bisher {len(historie)} Lern-Runde{"n" if len(historie) != 1 else ""}, {n_ae} Änderung{"en" if n_ae != 1 else ""}. '
+            f'Nächste Lern-Runde: ab {datum(naechste)} (alle {abstand} Tage, oder sofort mit <b>python lernen.py</b>). '
+            f'Alle Entscheidungen stehen in lernen/historie.jsonl.</p>'
+            f'<div class="lverlauf" aria-label="Verlauf der Lern-Runden"><span>Lern-Runden bisher (grün = Regel geändert):</span>{streifen}</div>')
+    return panel(f'<h3 class="titel">Was hat das System gelernt?</h3>{kopf}{gross}<div class="zwei lernen">{links}{rechts}</div>{fuss}',
+                 "var(--violet)")
+
+
+def naechster_tag(tag, tage):
+    try:
+        return (dt.date.fromisoformat(str(tag)) + dt.timedelta(days=int(tage))).isoformat()
+    except ValueError:
+        return ""
+
+
 # ================================================================ HTML
 
 CSS = """
@@ -1265,9 +1499,89 @@ background:rgba(163,230,53,.07);text-shadow:0 0 14px rgba(163,230,53,.45)}
 .legende .icon{width:18px;height:18px}
 .liste.ehrlich li{padding-left:24px;margin:3px 0;color:var(--text2)}
 .liste.ehrlich li::before{content:"⚠";position:absolute;left:1px;color:var(--amber);font-size:13px;top:3px}
+.offline{margin:0 0 14px;padding:10px 16px;border:1px solid var(--amber);border-left:6px solid var(--amber);color:var(--amber);
+font:700 14px/1.45 var(--mono);letter-spacing:.04em;background:repeating-linear-gradient(135deg,rgba(251,191,36,.10) 0 12px,rgba(251,191,36,.03) 12px 24px)}
+.offline b{letter-spacing:.18em}
+.offline span{display:block;font:400 13px var(--sans);color:var(--text2);letter-spacing:0}
+h2.bilanz{color:var(--amber);text-shadow:0 0 10px rgba(251,191,36,.55)}
+h2.bilanz::before{background:var(--amber);box-shadow:0 0 10px var(--amber)}
+h2.bilanz::after{background:linear-gradient(90deg,rgba(251,191,36,.6),transparent)}
+h2.lernen{color:var(--violet);text-shadow:0 0 10px rgba(139,156,255,.6)}
+h2.lernen::before{background:var(--violet);box-shadow:0 0 10px var(--violet)}
+h2.lernen::after{background:linear-gradient(90deg,rgba(139,156,255,.6),transparent)}
+h3.titel.unter{margin-top:18px}
+.kopfzeile{display:flex;gap:16px;align-items:flex-start;color:var(--text2);font-size:14.5px}
+.kopfzeile p{margin:0}
+.kopfzeile b{color:var(--text)}
+.kopfbild{width:54px;height:54px;flex:none;color:var(--k);filter:drop-shadow(0 0 8px var(--k))}
+.urteil.gelb{border-left-color:var(--amber);background:rgba(251,191,36,.07);text-shadow:0 0 14px rgba(251,191,36,.4)}
+.urteil.lila{border-left-color:var(--violet);background:rgba(139,156,255,.08);text-shadow:0 0 14px rgba(139,156,255,.45)}
+.urteil.gruen{border-left-color:var(--green);background:rgba(52,211,153,.08);text-shadow:0 0 14px rgba(52,211,153,.45)}
+.urteil small{display:block;font:400 13px var(--mono);color:var(--text2);text-shadow:none;margin-top:4px}
+.bigtext{font-size:15.5px;color:var(--text);margin:6px 0 12px}
+.kachel.leer b{color:var(--muted)}
+.tbkarte{background:rgba(255,255,255,.03);border:1px solid var(--line);padding:12px 14px;margin-top:6px}
+.tbkopf{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:8px}
+.tbkopf span{font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.tbkopf small{font-size:13px;color:var(--text2)}
+.tbkarte .chips{max-width:420px}
+.meilen{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:14px;position:relative}
+.meilen::before{content:"";position:absolute;left:12.5%;right:12.5%;top:17px;height:3px;background:#22304d}
+.mk{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;text-align:center}
+.mk i{width:36px;height:36px;display:grid;place-items:center;font:800 14px var(--mono);font-style:normal;color:var(--muted);
+background:var(--panel);border:2px solid #2a3a58;transform:rotate(45deg);margin-bottom:6px}
+.mk i em{font-style:normal;display:inline-block;transform:rotate(-45deg)}
+.mk b{font:700 13px var(--mono);color:var(--text)}
+.mk span{font:12px var(--mono);color:var(--text2)}
+.mk.fertig i{color:#05080f;background:var(--amber);border-color:var(--amber);box-shadow:0 0 10px rgba(251,191,36,.6)}
+.mk.fertig.sieg i{background:var(--green);border-color:var(--green)}
+.mk.fertig.nieder i{background:var(--red);border-color:var(--red)}
+table.tagebuch{width:100%;border-collapse:collapse;font-size:13px}
+table.tagebuch th{color:var(--amber);font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:6px 8px;border-bottom:1px solid var(--amber)}
+table.tagebuch td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle;font-family:var(--mono)}
+table.tagebuch td.dat{white-space:nowrap;color:var(--text)}
+table.tagebuch td b{display:block;font-size:14px}
+table.tagebuch td span{font-size:11px}
+table.tagebuch td span.sieg{color:var(--green)}table.tagebuch td span.nieder{color:var(--red)}
+table.tagebuch td.wartet{color:var(--muted);font-size:12px}
+table.tagebuch .chips{min-width:230px}
+.zwei.lernen{margin-top:14px;align-items:start}
+.lzeile{display:grid;grid-template-columns:190px 1fr;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid rgba(28,42,68,.6)}
+.lzeile.geaendert .lname{color:var(--cyan)}
+.lname{font-size:13px;color:var(--text2)}
+.lbars{display:grid;gap:3px}
+.lb{display:grid;grid-template-columns:1fr 78px;gap:8px;align-items:center;cursor:default}
+.lb i{display:block;height:9px;min-width:2px;font-style:normal}
+.lb.alt i{background:#5b6b8c}
+.lb.neu i{background:linear-gradient(90deg,rgba(34,211,238,.45),var(--cyan));box-shadow:0 0 6px rgba(34,211,238,.5)}
+.lb span{font:700 12px var(--mono);color:var(--text);text-align:right;white-space:nowrap}
+.lq{display:inline-block;width:14px;height:9px}
+.lq.alt{background:#5b6b8c}.lq.neu{background:var(--cyan)}
+.lzeit{display:flex;gap:3px;margin:4px 0 12px;height:30px}
+.lz{display:flex;align-items:center;justify-content:center;font:700 11.5px var(--mono);color:#05080f;letter-spacing:.04em;overflow:hidden;white-space:nowrap;cursor:help}
+.lz.training{background:var(--cyan)}
+.lz.abstand{background:repeating-linear-gradient(135deg,#2a3a58 0 6px,#1a2438 6px 12px);color:var(--text);font-size:10px;letter-spacing:0}
+.lz.bestaetigung{background:var(--lime)}
+.ltests{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ltest{background:rgba(255,255,255,.03);border-top:3px solid var(--violet);padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.ltkopf{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ltkopf b{font:700 14px var(--sans)}
+.ltest .lzeile{grid-template-columns:86px 1fr}
+.ltest .lb{grid-template-columns:1fr 48px}
+.badge{font:700 11px var(--mono);padding:2px 7px;border:1px solid currentColor;white-space:nowrap}
+.badge.gruen{color:var(--green)}.badge.rot{color:var(--red)}.badge.grau{color:var(--muted)}
+table.lwerte{width:100%;border-collapse:collapse;font:12px var(--mono);color:var(--text2)}
+table.lwerte th{font-weight:700;text-align:right;color:var(--text2);padding:2px 4px}
+table.lwerte td{text-align:right;padding:2px 4px;color:var(--text);white-space:nowrap}
+table.lwerte td:first-child{text-align:left;color:var(--text2);font-family:var(--sans);white-space:normal}
+.liste-klein{margin:2px 0 0;padding-left:16px;font-size:12px;color:var(--amber)}
+.lverlauf{display:flex;flex-wrap:wrap;gap:3px;margin-top:8px;align-items:center}
+.lverlauf span{font-size:12.5px;color:var(--muted);margin-right:6px}
+.lverlauf i{width:16px;height:16px;background:#3a4a68;cursor:help}
+.lverlauf i.sieg{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,.6)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}
-.kacheln,.quartale{grid-template-columns:1fr 1fr}}
+.kacheln,.quartale,.ltests{grid-template-columns:1fr 1fr}.lzeile{grid-template-columns:140px 1fr}}
 @media print{body::after{display:none}}
 """
 
@@ -1557,7 +1871,8 @@ def regel_saetze(profil):
     return " ".join(out)
 
 
-def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung=None):
+def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung=None,
+            bilanz=None, historie=None):
     jetzt = dt.datetime.now()
     n_anlagen = len(daten.lade_universum()["anlagen"])
     n_geladen = len(kz["anlagen"])
@@ -1608,6 +1923,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/>
 <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>
 <div class="wrap">
+ {offline_banner(status)}
  <header>
   <div class="top">
    <div><h1 class="logo">RISIKO<span>WERK</span></h1><div class="mission">Mission: Marktanalyse · Profil „{e(profil['name'])}“</div></div>
@@ -1618,7 +1934,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
    <span><b>{n_rech}</b>/5 Recherche-Module · <b>{n_quellen}</b> Quellen</span>
    <span><b>{zahl((mc or {}).get('pfade', 0), 0)}</b> Zukunfts-Simulationen</span>
    <span><b>{n_fehl}</b> Ausfälle</span><span>Währung <b>EUR</b></span></div>''', glow=False)}
-  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#pruefung">▸ Prüf-Abteilung</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
+  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#pruefung">▸ Prüf-Abteilung</a><a href="#bilanz">▸ Bilanz</a><a href="#gelernt">▸ Gelernt</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
  </header>
 
  <h2 id="einfach">Einfach erklärt <small>das Wichtigste auf einen Blick</small></h2>
@@ -1626,6 +1942,12 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
 
  <h2 id="pruefung" class="pruef">🧪 Prüf-Abteilung <small>Zeitmaschine: hätten die Empfehlungen früher funktioniert?</small></h2>
  {pruefung_html(pruefung, profil)}
+
+ <h2 id="bilanz" class="bilanz">📓 Bilanz <small>was ist aus früheren Empfehlungen wirklich geworden?</small></h2>
+ {bilanz_html(bilanz)}
+
+ <h2 id="gelernt" class="lernen">🧠 Was hat das System gelernt? <small>Lern-Abteilung: neue Regeln nur nach zwei bestandenen Tests</small></h2>
+ {lernen_html(historie, profil)}
 
  <h2 class="profi" id="profi">Profi-Details <small>alle Zahlen, Fachbegriffe und Diagramme</small></h2>
  <p class="profi-info">Ab hier wird es genauer. Jedes <span class="q" aria-hidden="true">?</span> erklärt ein Fachwort.</p>
@@ -1693,7 +2015,36 @@ def archivieren(pfad):
         shutil.move(pfad, os.path.join(archiv, f"bericht_{zeit}.html"))
 
 
-def main():
+def tagebuch_und_bilanz(profil, gewaehlt, w, kz, paket, schreiben):
+    """Tagebuch-Eintrag (nur beim echten Lauf über start.py) + Bilanz + Lern-Historie für den Bericht.
+    Fehler hier halten den Bericht nie auf (Hinweis in der Konsole)."""
+    import lernen     # erst hier: lernen/tagebuch benutzen backtest, und backtest benutzt dieses Modul
+    import tagebuch
+    if schreiben:
+        try:
+            welt = tagebuch.welt_ticker(profil)
+            k_tb, _ = daten.lade_kurse_eur(set(gewaehlt) | {welt}, rueckblick_jahre=None)
+            picks = [{"ticker": t, "name": kz["anlagen"][t]["name"], "klasse": kz["anlagen"][t]["klasse"], "anteil": w[i]}
+                     for i, t in enumerate(gewaehlt)]
+            eintrag = tagebuch.eintrag_bauen(daten.heute(), profil, picks, k_tb, paket["kennzahlen"], welt,
+                                             zeit=dt.datetime.now().strftime("%H:%M"))
+            art = tagebuch.eintragen(eintrag)
+            print(f"   Tagebuch: Eintrag vom {eintrag['datum']} {'ersetzt (gleicher Tag)' if art == 'ersetzt' else 'neu geschrieben'}"
+                  f" -> lernen/tagebuch.jsonl")
+        except Exception as ex:                      # noqa: BLE001 – Tagebuch darf den Bericht nie verhindern
+            print(f"   ! Tagebuch konnte nicht geschrieben werden: {ex}")
+    bilanz = None
+    try:
+        bilanz = tagebuch.bilanz_erstellen(profil)
+        print(f"   {bilanz['text']}  -> ausgabe/bilanz.json")
+    except Exception as ex:                          # noqa: BLE001
+        print(f"   ! Bilanz konnte nicht gerechnet werden: {ex}")
+    return bilanz, lernen.historie_lesen()
+
+
+def main(tagebuch_schreiben=False):
+    """tagebuch_schreiben=True nur beim echten Lauf (start.py) – `python empfehlung.py` allein
+    baut nur den Bericht neu und lässt das Tagebuch unverändert."""
     print("[7/7] Empfehlungen und Bericht")
     profil = daten.lade_profil()
     kz = daten.lies_json(os.path.join(daten.AUSGABE, "kennzahlen.json"))
@@ -1741,7 +2092,9 @@ def main():
 
     pfad = os.path.join(daten.AUSGABE, "bericht.html")
     pruefung = daten.lies_json(os.path.join(daten.AUSGABE, "pruefung.json"))
-    seite = bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung)
+    bilanz, historie = tagebuch_und_bilanz(profil, gewaehlt, w, kz, paket, tagebuch_schreiben)
+    seite = bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinweise, texte_je, doppelt, pruefung,
+                    bilanz, historie)
     archivieren(pfad)
     with open(pfad, "w", encoding="utf-8") as f:
         f.write(seite)

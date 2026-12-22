@@ -121,6 +121,10 @@ SHA-256 über Kurse, Zins, profil.json, universum.json und Rechen-Code. Tests: `
 ### Empfehlungs-Tagebuch (lernen/tagebuch.jsonl)
 Jede echte Analyse speichert ihre 3 Empfehlungen mit Datum und Kursen. Spätere Läufe rechnen aus,
 wie sich frühere Empfehlungen tatsächlich entwickelt haben (1, 3, 6, 12 Monate) -> "Bilanz" im Dashboard.
+Umgesetzt (tagebuch.py): ein Eintrag pro Kalendertag (gleicher Tag = ersetzen), Inhalt: Datum, Uhrzeit, Profil-Hash,
+3 Empfehlungen (Anteil, Euro-Kurs + Kursdatum), Paket-Kennzahlen, Vergleichskurs IWDA.AS – nichts Persönliches.
+Bilanz rechnet mit `backtest.halten` (Kauf zum letzten Kurs am Empfehlungstag) aus den aktuellen Kursreihen,
+nur für schon erreichte Horizonte -> `ausgabe/bilanz.json`. Geschrieben wird nur beim Lauf über start.py.
 
 ### Lern-Abteilung (lernen.py)
 Testet Varianten der Score-Gewichte (profil.json) in der Zeitmaschine:
@@ -129,6 +133,13 @@ Neue Gewichte werden nur übernommen, wenn sie im Bestätigungs-Zeitraum klar be
 (Rendite pro Risiko) und nicht nur Glück. Jede Änderung wird protokolliert (`lernen/historie.jsonl`)
 mit alt/neu/Grund; Dashboard zeigt "Was hat das System gelernt?". Später fließt auch die Bilanz aus dem
 Tagebuch ein.
+Umgesetzt (lernen.py): Stellschrauben = 4 Score-Gewichte (Recherche-Gewicht fest, weil die Zeitmaschine keine
+Nachrichten hat), Währungs-Abzug, Eng-Abzug, Trend-Deckel; 48 feste Varianten (Gewichte ±10 Punkte, Summe 100).
+Kennzahlen je Stichtag werden einmal gerechnet (`backtest.kennzahlen_am`), dann `backtest.perioden_rechnen` je Variante.
+Training = Zeiträume, die vor dem ersten Bestätigungs-Stichtag enden (Sicherheitsabstand), Bestätigung = neueste ~1/3.
+Ziel = Sharpe der 12-Monats-Ergebnisse über dem Euro-Zins + 1,0 × schlimmster Absturz. Auswahl nur im Training (nur
+Varianten ohne mehr Verlust-Risiko), dann genau ein Blick in die Bestätigung: übernommen bei ≥ +0,05 Ziel in beiden Tests
+und weder schlimmster Absturz noch Ø größter Verlust um mehr als 1 %-Punkt größer. Einstellungen: profil.json → "lernen".
 
 ### Ablauf einer neuen Analyse (Befehl /analyse in Claude Code)
 1. Kurse laden + Ranglisten je Abteilung  2. Fach-Agenten recherchieren (parallel)

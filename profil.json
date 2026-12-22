@@ -102,5 +102,15 @@
     "vergleich_welt": "IWDA.AS",
     "vergleich_anleihen": "EUNH.DE",
     "anteil_aktien_60_40": 60
+  },
+  "lernen": {
+    "hinweis": "Lern-Abteilung (python lernen.py): probiert Varianten der Score-Gewichte, der Abzüge und des Trend-Deckels in der Zeitmaschine aus. Übernommen wird nur, was im Training UND in der Bestätigung (neueste ~1/3 der Stichtage) beim Ziel um mindestens 'schwelle_ziel' besser ist und weder den schlimmsten Absturz noch den typischen Verlust um mehr als 'toleranz_absturz' vergrößert. Höchstanteile, Filter und Paket-Regeln werden nie verändert. start.py startet eine Lern-Runde nur, wenn die letzte mindestens 'abstand_tage' Tage her ist.",
+    "abstand_tage": 7,
+    "kandidaten": 48,
+    "anteil_bestaetigung": 0.33,
+    "schwelle_ziel": 0.05,
+    "toleranz_absturz": 0.01,
+    "strafe_absturz": 1.0,
+    "zufallszahl_start": 2026
   }
 }

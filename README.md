@@ -29,13 +29,16 @@ Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 | 5 | `bewertung.py` | Score 0–100 je Anlage: Rendite pro Risiko 40 %, Absicherung 25 %, Diversifikation 15 %, Trend 10 % (gedeckelt), Recherche 10 %. Rendite/Risiko und Absicherung mischen 10 Jahre und die letzten 5 Jahre. Abzüge: Anleihen in fremder Währung (Wechselkurs-Risiko für Euro-Anleger), eng gestreute Anlagen (`"breite": "eng"`, z. B. Nasdaq-100). Filter: weniger als 3 Jahre Daten = raus; früher mehr als 60 % Verlust = höchstens 10 % Anteil. |
 | 6 | `backtest.py` | **Prüf-Abteilung (Zeitmaschine):** springt an 32 Stichtage seit 2018 zurück, wählt dort mit denselben Regeln nur aus Kursen bis zu diesem Tag, hält 12 Monate und vergleicht mit MSCI World, Gleich-Mischung und 60/40. Ergebnis `ausgabe/pruefung.json`; wird nur neu gerechnet, wenn sich Kurse oder Regeln ändern. |
 | 7 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen, nichts unter dem sicheren Zins, wenn die Klasse Besseres hat), verteilt 100 % und baut den Bericht: oben „Einfach erklärt“ mit Bildern, dann die „Prüf-Abteilung“, darunter „Profi-Details“. Alte Berichte landen in `ausgabe/archiv/`. |
+| + | `tagebuch.py` | **Tagebuch & Bilanz:** Jeder Lauf von `start.py` schreibt die 3 Empfehlungen mit Datum und Euro-Kurs in `lernen/tagebuch.jsonl` (höchstens ein Eintrag pro Tag – ein zweiter Lauf am selben Tag ersetzt den ersten). Bei jedem Lauf wird nachgerechnet, was nach 1, 3, 6 und 12 Monaten daraus wurde, im Vergleich zum Weltmarkt (`ausgabe/bilanz.json`, Bereich „Bilanz“ im Bericht). |
+| + | `lernen.py` | **Lern-Abteilung:** probiert 48 Varianten der Score-Gewichte, Abzüge und des Trend-Deckels in der Zeitmaschine aus (Training = ältere Stichtage, Bestätigung = neueste ~1/3). Übernommen wird nur, was in beiden Tests klar besser ist (Ziel = Ertrag pro Risiko minus Strafe für Absturz) und nicht mehr Verlust bringt; Sicherheits-Grenzen bleiben immer gleich. Läuft über `start.py` höchstens alle 7 Tage, sonst `python lernen.py` (`--trocken` = nur anzeigen). Entscheidungen: `lernen/historie.jsonl`, Sicherung alter Profile: `lernen/sicherung/`. |
 
 ## Anpassen
 
 - `universum.json` – welche Anlagen geprüft werden (Ticker wie bei Yahoo Finance).
 - `profil.json` – Gewichte des Scores, Höchstanteile je Klasse (Aktien 60 %, Anleihen 40 %, Immobilien 25 %, Gold 20 %, Krypto 10 %),
   Währungsregel, sicherer Zins (`sicherer_zins`, Standard Euribor 3 Monate, Ersatz ^IRX), Konzentrations-Abzug,
-  Rückblick-Mischung (10/5 Jahre), Szenarien, Monte-Carlo, Prüf-Abteilung (`pruefung`: erster Stichtag, Abstand, Haltedauer, Vergleiche).
+  Rückblick-Mischung (10/5 Jahre), Szenarien, Monte-Carlo, Prüf-Abteilung (`pruefung`: erster Stichtag, Abstand, Haltedauer, Vergleiche),
+  Lern-Abteilung (`lernen`: Abstand in Tagen, Anzahl Varianten, Schwelle, Toleranz).
 
 ## Gut zu wissen
 

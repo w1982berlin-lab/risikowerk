@@ -2,6 +2,10 @@
 
     python start.py          normale Ausführung (Kurse höchstens 1 Tag alt)
     python start.py --neu    Kurse auf jeden Fall neu herunterladen
+
+Die Lern-Abteilung (lernen.py) läuft hier nur, wenn ihre letzte Runde mindestens 7 Tage her ist
+(einstellbar in profil.json, Abschnitt "lernen"); sonst kostet sie keine Zeit. Am Ende schreibt
+der Lauf seine Empfehlung ins Tagebuch (lernen/tagebuch.jsonl, höchstens ein Eintrag pro Tag).
 """
 
 import os
@@ -13,6 +17,7 @@ import daten  # stellt auch die Umlaute in der Konsole richtig ein
 import backtest
 import bewertung
 import empfehlung
+import lernen
 import risiko
 import szenarien
 
@@ -28,12 +33,13 @@ def main():
         ("Kennzahlen", risiko.main),
         ("Szenarien", szenarien.main),
         ("Recherche prüfen", lambda: print("[4/7] Recherche: Dateien in recherche/ werden in Schritt 5 gelesen")),
+        ("Lern-Abteilung", lernen.falls_faellig),     # vor der Bewertung: neue Regeln gelten sofort
         ("Bewertung", bewertung.main),
         ("Prüf-Abteilung", backtest.main),
-        ("Empfehlungen", empfehlung.main),
+        ("Empfehlungen", lambda: empfehlung.main(tagebuch_schreiben=True)),
     ]
     # Ohne diese Schritte geht es trotzdem weiter (der Bericht zeigt dann einen Hinweis)
-    freiwillig = {"Prüf-Abteilung"}
+    freiwillig = {"Prüf-Abteilung", "Lern-Abteilung"}
     for name, f in schritte:
         try:
             f()

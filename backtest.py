@@ -93,11 +93,19 @@ def kurse_am(kurse, stichtag, jahre=daten.RUECKBLICK_JAHRE):
     return out
 
 
-def auswahl_am(kurse, uni, profil, stichtag, jahre=daten.RUECKBLICK_JAHRE):
+def kennzahlen_am(kurse, uni, stichtag, jahre=daten.RUECKBLICK_JAHRE):
+    """Kennzahlen und Korrelationen am Stichtag – nur mit Kursen bis dahin.
+    Hängt nicht von den Score-Gewichten ab; die Lern-Abteilung rechnet sie darum
+    nur einmal je Stichtag und probiert dann viele Gewichte damit aus."""
+    return risiko.berechne(kurse_am(kurse, stichtag, jahre), uni)
+
+
+def auswahl_am(kurse, uni, profil, stichtag, jahre=daten.RUECKBLICK_JAHRE, kz=None):
     """Die 3 Empfehlungen, die RisikoWerk am Stichtag gegeben hätte – nur mit Daten bis dahin.
-    Recherche-Stimmung = 0 (für die Vergangenheit gibt es keine Nachrichten)."""
-    k = kurse_am(kurse, stichtag, jahre)
-    kz = risiko.berechne(k, uni)
+    Recherche-Stimmung = 0 (für die Vergangenheit gibt es keine Nachrichten).
+    kz: schon gerechnete Kennzahlen am Stichtag (kennzahlen_am) – spart Zeit bei vielen Versuchen."""
+    if kz is None:
+        kz = kennzahlen_am(kurse, uni, stichtag, jahre)
     recherche = {kl: bewertung.leere_recherche(kl) for kl in bewertung.KLASSEN}
     anlagen, rangliste = bewertung.bewerte(kz, profil, recherche)
     bw = {"anlagen": anlagen, "rangliste": rangliste}
@@ -229,8 +237,8 @@ def wochenpunkte(tage, wert):
     return [str(d) for d in tage[letzte]], [round(float(v), 3) for v in wert[letzte]]
 
 
-def rechnen(kurse, uni, profil, heute):
-    """Komplette Prüfung. kurse: alle Kurse in EUR (ungekürzt, ab 2005)."""
+def stichtag_liste(kurse, profil, heute):
+    """Alle Stichtage, deren Haltezeit schon vorbei ist (bis heute und bis zum Ende der Vergleichs-Kurse)."""
     einst = profil.get("pruefung") or {}
     halte = int(einst.get("halte_monate", 12))
     abstand = int(einst.get("abstand_monate", 3))
@@ -239,25 +247,52 @@ def rechnen(kurse, uni, profil, heute):
     ende_daten = min(kurse[t]["tage"][-1] for t in (welt, anl) if t in kurse) if (welt in kurse or anl in kurse) \
         else max(k["tage"][-1] for k in kurse.values())
     letzter = min(monat_plus(heute, -halte), monat_plus(ende_daten, -halte))
-    tage_liste = stichtage(einst.get("erster_stichtag", "2018-01-01"), letzter, abstand)
+    return stichtage(einst.get("erster_stichtag", "2018-01-01"), letzter, abstand)
+
+
+def perioden_rechnen(kurse, uni, profil, heute, kz_speicher=None, strategien=None):
+    """Für jeden Stichtag: Auswahl mit Daten bis dahin, dann halten und messen.
+    kz_speicher: dict Stichtag -> Kennzahlen (wird gefüllt/wiederverwendet, z. B. von lernen.py).
+    strategien: nur diese Strategien messen (Standard: alle); fehlende zählen als ungültig.
+    Rückgabe: Liste der Zeiträume (mit '_pfad' für Kurven)."""
+    einst = profil.get("pruefung") or {}
+    halte = int(einst.get("halte_monate", 12))
+    strategien = list(strategien or STRATEGIEN)
     perioden = []
-    for s in tage_liste:
+    for s in stichtag_liste(kurse, profil, heute):
         ende = monat_plus(s, halte)
-        a = auswahl_am(kurse, uni, profil, s)
+        kz = None
+        if kz_speicher is not None:
+            kz = kz_speicher.get(str(s))
+            if kz is None:
+                kz = kz_speicher[str(s)] = kennzahlen_am(kurse, uni, s)
+        a = auswahl_am(kurse, uni, profil, s, kz=kz)
         gew = vergleichs_gewichte(a, einst, kurse, uni)
         if a["picks"]:
             gew["risikowerk"] = {p["ticker"]: p["anteil"] for p in a["picks"]}
         p = {"stichtag": str(s), "ende": str(ende), "picks": a["picks"], "fehler": a["fehler"],
              "anzahl_geeignet": len(a["geeignet"]), "klassen_mischung": len(set(a["klassen"].values())),
              "rendite": {}, "max_verlust": {}, "_pfad": {}}
-        for strat in STRATEGIEN:
+        for strat in strategien:
             h = halten(kurse, gew[strat], s, ende) if strat in gew else None
             if h:
                 p["rendite"][strat] = h["rendite"]
                 p["max_verlust"][strat] = h["max_verlust"]
                 p["_pfad"][strat] = (h["tage"], h["wert"])
-        p["gueltig"] = len(p["rendite"]) == len(STRATEGIEN)
+        p["gueltig"] = len(p["rendite"]) == len(strategien)
         perioden.append(p)
+    return perioden
+
+
+def rechnen(kurse, uni, profil, heute):
+    """Komplette Prüfung. kurse: alle Kurse in EUR (ungekürzt, ab 2005)."""
+    einst = profil.get("pruefung") or {}
+    halte = int(einst.get("halte_monate", 12))
+    abstand = int(einst.get("abstand_monate", 3))
+    welt = einst.get("vergleich_welt", "IWDA.AS")
+    anl = einst.get("vergleich_anleihen", "EUNH.DE")
+    tage_liste = stichtag_liste(kurse, profil, heute)
+    perioden = perioden_rechnen(kurse, uni, profil, heute)
     zus = zusammenfassung(perioden)
     k = kette(perioden, max(1, halte // abstand))
     kette_out = None
