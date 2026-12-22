@@ -46,8 +46,12 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
   (`docs/plausibilitaet.md`).
 - Daten-Prüfung beim Laden (`daten.pruefe_reihe`, in `lade_kurse_eur` für jede Rohreihe und EURUSD=X vor der Umrechnung;
   Cache bleibt unverändert). Bereinigt nur Eindeutiges: isolierter Ausreißer (Sprung UND Rücksprung über der Klassen-Grenze,
-  Rücksprung hebt ≥ 75 % auf, keine Parallelreihe bewegt sich mit) -> Tag weg; ≥ 5 gleiche Kurse am Anfang -> weg; bleibende
-  Niveau-Sprünge nur mit Beleg in `profil.json` -> `datenpruefung.bestaetigte_spruenge`. Rest nur gemeldet.
+  Rücksprung hebt ≥ 75 % auf, kommt höchstens 4 Kalendertage später, keine Parallelreihe bewegt sich mit) -> Tag weg.
+  Ehrlich gesagt: Gibt es KEINE Parallelreihe mit Daten (EURUSD=X immer, VGK/EEM/VNQ 2008), entscheidet allein die
+  Rücksprung-Regel – die 7 EURUSD-Fälle wurden deshalb von Hand gegen die EZB geprüft; ein Partner, dessen Daten vor dem
+  Sprung enden, zählt als „kein Partner“. ≥ 5 gleiche Kurse am Anfang -> weg; bleibende Niveau-Sprünge nur mit Beleg in
+  `profil.json` -> `datenpruefung.bestaetigte_spruenge` (kaputter Eintrag – Datum unlesbar, unbekannte `aktion` – wird
+  gemeldet, nicht still übergangen). Rest nur gemeldet.
   `risiko.main` schreibt alle Funde nach `ausgabe/datenpruefung.json` und eine Kurzfassung nach `cache/status.json`
   (eine Zeile im Bericht unter „Ausfälle“). Stand 22.12.2026: 7 EURUSD-Fantasiewerte (2008, 2015), IWDA.AS-Füllwerte,
   SXR8.DE/SXRV.DE vor 11/2010 (Dollar-Kurse), VNA.DE vor 02.05.2022 (Yahoo-Anpassungsfehler). Tests: `tests/test_datenpruefung.py`.

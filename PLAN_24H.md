@@ -167,3 +167,9 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   selbst gegen bewertung.json geprüft: 58,09 / 65,56). Offen, nicht geprüft: Firmenzahl MSCI World steht als „rund 1.400“
   (universum.json), „rund 1.250“ (Recherche) und „über 1.000“ (Dashboard) – amtliche Zahl konnte nicht gelesen werden
   (MSCI-PDF nicht lesbar), darum nichts geändert. 376 Tests ok.
+- 20:38 Review Kursfehler-Filter (unabhängiger Agent, nur lesen): keine Zahl falsch, Arrays synchron, echte Crashs bleiben.
+  3 kleine Fehler behoben (heute nicht ausgelöst): unsortierte Eingabe kam unsortiert zurück; kaputter Eintrag in
+  bestaetigte_spruenge wurde still übergangen (jetzt gemeldet); Partner mit endenden Daten galt als „bewegt sich nicht“.
+  Dazu: Rücksprung zählt nur bis 4 Kalendertage. Ohne Partner entscheidet allein die Rücksprung-Regel – bleibt so
+  (EURUSD-Fälle gegen EZB geprüft), steht jetzt ehrlich in ARCHITEKTUR.md. 5 neue Tests (alle rot ohne Fix, grün mit),
+  381 Tests ok, datenpruefung.json vorher = nachher (236 Funde gleich), Schnell-Lauf ok, Dashboard-Bild angesehen.

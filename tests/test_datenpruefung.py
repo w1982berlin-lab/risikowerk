@@ -80,6 +80,34 @@ class TestAusreisser(unittest.TestCase):
         self.assertEqual(funde[0]["aktion"], "behalten (echt)")
         self.assertIn("P", funde[0]["grund"])
 
+    def test_partner_mit_endenden_daten_zaehlt_nicht(self):
+        # Partner-Daten hören vor dem Sprung auf (alter Cache): kein "Partner +0,0 %" aus fortgeschriebenen Kursen
+        tage, p = reihe()
+        _, q = reihe(seed=2)
+        p = p.copy()
+        p[100] *= 0.80
+        t2, _, funde = daten.pruefe_reihe("X", tage, p, "immobilien", standard(), {"P": (tage[:90], q[:90])})
+        self.assertEqual(funde[0]["aktion"], "entfernt")
+        self.assertIn("kein Partner mit Daten", funde[0]["grund"])
+
+    def test_ruecksprung_nach_langer_luecke_ist_kein_spike(self):
+        # Sprung, dann 3 Wochen keine Kurse, dann zurück: das ist kein eindeutiger Ein-Tages-Fehler
+        tage, p = reihe()
+        p = p.copy()
+        p[100] *= 1.30
+        tage = np.r_[tage[:101], tage[101:] + np.timedelta64(21, "D")]
+        t2, _, funde = daten.pruefe_reihe("X", tage, p, "aktien", standard())
+        np.testing.assert_array_equal(t2, tage)
+        self.assertNotIn("entfernt", [f["aktion"] for f in funde])
+
+    def test_unsortierte_reihe_kommt_immer_sortiert_zurueck(self):
+        tage, p = reihe()
+        ordnung = np.arange(len(tage))
+        ordnung[[5, 6]] = [6, 5]
+        t2, p2, funde = daten.pruefe_reihe("X", tage[ordnung], p[ordnung], "aktien", standard())
+        np.testing.assert_array_equal(t2, tage)
+        np.testing.assert_allclose(p2, p)
+
     def test_ausnahme_in_profil_wird_nie_entfernt(self):
         tage, p = reihe()
         p = p.copy()
@@ -188,6 +216,17 @@ class TestBestaetigteSpruenge(unittest.TestCase):
         r_alt, r_neu = np.diff(self.p[:120]) / self.p[:119], np.diff(p2[:120]) / p2[:119]
         np.testing.assert_allclose(r_neu, r_alt)                      # davor nur skaliert
         self.assertTrue(funde[0]["aktion"].startswith("angeglichen"))
+
+    def test_eintrag_mit_kaputtem_datum_wird_gemeldet(self):
+        t2, _, funde = daten.pruefe_reihe("X", self.tage, self.p, "aktien",
+                                          self.einst(tag="01.01.2020/20", aktion="anfang_abschneiden"))
+        np.testing.assert_array_equal(t2, self.tage)
+        self.assertTrue(any("ungültig" in f["grund"] and "Datum" in f["grund"] for f in funde), funde)
+
+    def test_eintrag_mit_unbekannter_aktion_wird_gemeldet(self):
+        t2, _, funde = daten.pruefe_reihe("X", self.tage, self.p, "aktien", self.einst(aktion="anfang_abschneide"))
+        np.testing.assert_array_equal(t2, self.tage)
+        self.assertTrue(any("unbekannte aktion" in f["grund"] for f in funde), funde)
 
     def test_eintrag_ohne_sprung_greift_nicht(self):
         tage, p = reihe()

@@ -399,6 +399,9 @@ def pruef_einstellungen(profil=None):
     return e
 
 
+SPIKE_MAX_LUECKE_TAGE = 4   # Rücksprung nur, wenn der nächste Kurs höchstens 4 Kalendertage später kommt (Fr->Di)
+
+
 def _fund(ticker, tag, art, wert, aktion, grund=""):
     return {"ticker": ticker, "tag": str(tag), "art": art,
             "wert": None if wert is None else round(float(wert), 6), "aktion": aktion, "grund": grund}
@@ -416,8 +419,8 @@ def _partner_bewegung(partner, tage, i):
             if a == b:
                 continue
             w = kurs_am(pt, pp, tage[[a, b]])
-            if np.isnan(w).any() or pt[0] > tage[a]:
-                continue
+            if np.isnan(w).any() or pt[0] > tage[a] or pt[-1] < tage[b]:
+                continue                       # Partner hat für dieses Fenster keine echten Kurse
             out.append((name, f"{tage[a]}..{tage[b]}", float(np.log(w[1] / w[0]))))
     return out
 
@@ -444,7 +447,9 @@ def pruefe_reihe(ticker, tage, preise, klasse, einst=None, partner=None):
     tage = np.asarray(tage, dtype="datetime64[D]")
     preise = np.asarray(preise, dtype=float)
     # Reihenfolge / doppelte Tage (bei doppeltem Tag gilt der letzte Wert, wie in yahoo_auswerten)
+    sortiert = False
     if len(tage) > 1 and not np.all(tage[1:] > tage[:-1]):
+        sortiert = True
         ordnung = np.argsort(tage, kind="stable")
         tage, preise = tage[ordnung], preise[ordnung]
         letzte = np.r_[tage[1:] != tage[:-1], True]
@@ -457,12 +462,19 @@ def pruefe_reihe(ticker, tage, preise, klasse, einst=None, partner=None):
     for b in einst.get("bestaetigte_spruenge") or []:
         if not isinstance(b, dict) or b.get("ticker") != ticker:
             continue
+        aktion = b.get("aktion")
         try:
             tag = np.datetime64(str(b.get("tag")), "D")
         except ValueError:
+            funde.append(_fund(ticker, b.get("tag"), "niveau_sprung", None, "gemeldet",
+                               "Eintrag in bestaetigte_spruenge ungültig: Datum nicht lesbar (Format JJJJ-MM-TT)"))
+            continue
+        if aktion not in ("anfang_abschneiden", "angleichen"):
+            funde.append(_fund(ticker, tag, "niveau_sprung", None, "gemeldet",
+                               f"Eintrag in bestaetigte_spruenge ungültig: unbekannte aktion {aktion!r} "
+                               "(erlaubt: anfang_abschneiden, angleichen)"))
             continue
         i = int(np.searchsorted(tage, tag))
-        aktion = b.get("aktion")
         if not (0 < i < len(tage)) or tage[i] != tag or abs(preise[i] / preise[i - 1] - 1) <= grenze:
             funde.append(_fund(ticker, tag, "niveau_sprung", None, "gemeldet",
                                "Eintrag in bestaetigte_spruenge greift nicht: Sprung nicht (mehr) in den Daten"))
@@ -506,7 +518,8 @@ def pruefe_reihe(ticker, tage, preise, klasse, einst=None, partner=None):
             sprung = lr[k]
             bew = _partner_bewegung(partner, tage, i)
             echt = _bestaetigt(bew, sprung, anteil)
-            spike = (i < len(preise) - 1 and abs(r[k + 1]) > grenze and np.sign(lr[k + 1]) == -np.sign(sprung)
+            spike = (i < len(preise) - 1 and int((tage[i + 1] - tage[i]).astype(int)) <= SPIKE_MAX_LUECKE_TAGE
+                     and abs(r[k + 1]) > grenze and np.sign(lr[k + 1]) == -np.sign(sprung)
                      and abs(sprung + lr[k + 1]) <= (1 - rueck) * abs(sprung))
             p_text = ", ".join(f"{n} {f}: {np.expm1(m) * 100:+.1f} %" for n, f, m in bew[:6])
             if spike and not echt and str(tage[i]) in nie:
@@ -542,7 +555,7 @@ def pruefe_reihe(ticker, tage, preise, klasse, einst=None, partner=None):
             if e - s + 2 >= n_min:
                 funde.append(_fund(ticker, tage[s - 1], "fuellwerte_mitte", preise[s], "gemeldet",
                                    f"{e - s + 2} gleiche Kurse {tage[s - 1]}..{tage[e]}"))
-    if not any(ist_bereinigt(f) or f["art"] == "doppelt" for f in funde):
+    if not sortiert and not any(ist_bereinigt(f) or f["art"] == "doppelt" for f in funde):
         return t_ein, p_ein, funde                 # nichts geändert: genau die Eingabe zurück
     return tage, preise, funde
 
