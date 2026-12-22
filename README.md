@@ -1,80 +1,205 @@
-# RisikoWerk
+# 🎮 RisikoWerk
 
-Risiko-Analyse für Aktien & ETFs, Krypto, Immobilien, Anleihen und Gold – nach dem Prinzip der großen
-Fondshäuser, aber auf dem eigenen PC. Am Ende stehen **genau 3 Empfehlungen** aus 3 verschiedenen
-Anlage-Klassen, deren Anteile zusammen **100 %** ergeben.
+**Dein eigenes Risiko-Labor auf dem PC.** Python rechnet Aktien, Krypto, Immobilien, Anleihen und Gold durch,
+KI-Agenten lesen dazu die Nachrichten im Internet – am Ende stehen **genau 3 Empfehlungen**, die zusammen **100 %** ergeben.
 
-> Analyse, keine Anlageberatung, keine Garantie.
+> ⚠️ Analyse, keine Anlageberatung, keine Garantie.
 
-## Starten
+![Das Dashboard: 3 Empfehlungen als Ring, darunter Schwankung, schlimmster Crash und 5-Jahres-Aussicht](docs/bilder/dashboard.png)
 
-```
-cd risikowerk
-python start.py
-```
+---
 
-Danach `ausgabe/bericht.html` mit Doppelklick öffnen (funktioniert auch ohne Internet).
-`python start.py --neu` lädt die Kurse sofort neu (sonst werden sie einen Tag lang wiederverwendet).
-`python start.py --schnell` rechnet nur neu – **ohne Download**, mit den gespeicherten Kursen aus `cache/`
-(zeigt an, von welchem Tag die Kurse sind; der Bericht trägt dann ein blaues Band „Schnell-Modus“).
-
-### Komplette Analyse mit Agenten: `/analyse`
-
-In **Claude Code** (im Ordner `risikowerk`) einfach `/analyse` eintippen. Dann läuft alles von selbst:
+## ▶️ Starten
 
 ```
-1 📥 Kurse laden + Ranglisten je Abteilung      (python start.py)
-2 🏢🏢🏢🏢 4 Fach-Abteilungen recherchieren gleichzeitig (Aktien & ETFs, Krypto, Immobilien, Anleihen & Gold)
+🖱️  Doppelklick auf  RisikoWerk.bat
+        │
+        ├─ 1) 🛰️ Agenten-Zentrale öffnet sich im Browser   (python live.py)
+        ├─ 2) 🧮 Analyse wird gerechnet                      (python start.py)
+        └─ 3) 📊 Dashboard öffnet sich                       (ausgabe/bericht.html)
+```
+
+| Was du willst | Befehl (im Ordner `risikowerk`) |
+|---|---|
+| Alles rechnen (Kurse höchstens 1 Tag alt) | `python start.py` |
+| ⚡ Nur neu rechnen, **ohne Internet** (gespeicherte Kurse) | `python start.py --schnell` |
+| 🔄 Kurse auf jeden Fall frisch laden | `python start.py --neu` |
+| 🛰️ Nur die Agenten-Zentrale (Live-Ansicht) | `python live.py` (Beenden: Strg+C) |
+| 🗺️ Nur das Länder-Radar neu bauen | `python laender.py` (`--neu`, `--offline`) |
+| 🕵️ **Komplett neue Recherche** mit Agenten | in **Claude Code** `/analyse` eintippen |
+
+Danach `ausgabe/bericht.html` doppelklicken – funktioniert auch ohne Internet.
+Benötigt: Python 3 mit `numpy`. **Kein API-Schlüssel, kein Konto.**
+
+### 🕵️ `/analyse` – was passiert da?
+
+```
+1 📥 Kurse laden + Ranglisten je Abteilung         (python start.py)
+2 🏢🏢🏢🏢 4 Fach-Abteilungen recherchieren gleichzeitig
 3 🕵️🕵️ 2 Skeptiker prüfen jede Aussage und jede Quelle
-4 🧮 Neu rechnen, Tests, Prüfung der Regeln, Bildschirmfoto des Berichts
-5 💾 Recherche + Tagebuch speichern (Git)        6 🖼️ Bericht in Bildern an dich
+4 🧮 Neu rechnen, Tests, Regeln prüfen, Bildschirmfoto
+5 💾 Recherche + Tagebuch speichern (Git)
+6 🖼️ Bericht in Bildern an dich
 ```
-Die Anleitung dafür steht in `.claude/skills/analyse/SKILL.md`. Ein API-Schlüssel ist nicht nötig – die Agenten sind
-Claude-Code-Helfer, Python selbst fragt nie eine KI.
+Die Agenten sind Claude-Code-Helfer. Python selbst fragt nie eine KI. Anleitung: `.claude/skills/analyse/SKILL.md`.
 
-Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
+---
 
-### Länder-Radar Europa: `python laender.py`
+## 🖥️ Die Seiten
 
-Baut `ausgabe/laender.html`: eine Karte mit 30 Ländern (EU + Großbritannien, Schweiz, Norwegen) zum Umschalten
-(Lebensqualität, KI-Einschätzung, politische Stabilität, Inflation, Arbeitslosigkeit, Preise für Lebensmittel und Wohnen,
-Mehrwert- und Spitzensteuer), einen Steckbrief je Land und zwei sortierbare Tabellen („Kosten & Steuern“, „Lage &
-Lebensqualität“). Die amtlichen Zahlen kommen von Eurostat, ONS, IMF, Weltbank und UNDP (ohne Schlüssel, 7 Tage
-gespeichert in `cache/laender/`); die KI-Einschätzung aus `recherche/laender/{Land}.json` zählt für die Karte erst nach
-Skeptiker-Prüfung. `--neu` lädt sofort neu, `--offline` nutzt nur Gespeichertes. (Noch nicht Teil von `start.py`.)
+### 📊 Dashboard – `ausgabe/bericht.html`
+Oben „Einfach erklärt“ (siehe Bild ganz oben), darunter die Abteilungen, die Zeitmaschine, Bilanz, „Gelernt“ und Profi-Details.
 
-## Was passiert in den Schritten?
+**🏢 Abteilungen** – jede Fach-Abteilung zeigt ihr Podest (Top 3) und ihren Tipp:
 
-| Schritt | Datei | Was es tut |
+![Abteilungen: Podest mit den besten 3 je Markt](docs/bilder/abteilungen.png)
+
+**⏳ Prüf-Abteilung (Zeitmaschine)** – hätte RisikoWerk früher funktioniert? Grün = besser, Rot = schlechter:
+
+![Zeitmaschine: 32 Test-Zeiträume, Vergleich mit Weltmarkt, Gleich-Mischung und 60/40](docs/bilder/zeitmaschine.png)
+
+### 🗺️ Länder-Radar Europa – `ausgabe/laender.html`
+30 Länder (EU + Großbritannien, Schweiz, Norwegen). Knopf oben = Thema der Karte, Klick auf ein Land = Steckbrief.
+
+| 😊 Lebensqualität | 🤖 KI-Einschätzung |
+|---|---|
+| ![Karte Lebensqualität](docs/bilder/laender.png) | ![Karte KI-Einschätzung](docs/bilder/laender_ki.png) |
+
+### 🛰️ Agenten-Zentrale – `agenten/zentrale.html` (über `python live.py`)
+Live zusehen, welcher Agent gerade was tut: Fortschritt, Agenten-Team, Protokoll mit Quellen.
+
+![Agenten-Zentrale: Plan-Fortschritt, Agenten-Karten und Live-Protokoll](docs/bilder/zentrale.png)
+
+### ❓ So funktioniert's – `erklaerung.html`
+Die ganze Maschine in Bildern: der Weg der Daten und was die Messgeräte bedeuten.
+
+![Erklär-Seite: Fließband vom Internet bis zu den 3 Empfehlungen](docs/bilder/erklaerung.png)
+
+---
+
+## 🏭 Der Ablauf als Bild
+
+**Das Fließband** (`python start.py`, alles auf deinem PC):
+
+```mermaid
+flowchart TD
+    A["📥 Kurse laden<br/>daten.py"] --> B["📏 Kennzahlen<br/>risiko.py"]
+    B --> C["💥 Szenarien / Crash-Tests<br/>szenarien.py"]
+    C --> D["📰 Recherche lesen<br/>recherche/*.json"]
+    D --> E["🎓 Lern-Abteilung<br/>lernen.py · höchstens alle 7 Tage"]
+    E --> F["🧮 Bewertung 0–100<br/>bewertung.py"]
+    F --> G["⏳ Prüf-Abteilung (Zeitmaschine)<br/>backtest.py"]
+    G --> H["🏆 3 Empfehlungen + Dashboard<br/>empfehlung.py → bericht.html"]
+    H --> I["🗺️ Länder-Radar<br/>laender.py → laender.html"]
+```
+
+**Die Agenten-Schleife** (`/analyse` in Claude Code, liest im Internet):
+
+```mermaid
+flowchart LR
+    N["🌐 Nachrichten<br/>& Quellen"] --> AK["📈 Aktien & ETFs"]
+    N --> KR["🪙 Krypto"]
+    N --> IM["🏠 Immobilien"]
+    N --> AG["🛡️ Anleihen & Gold"]
+    AK --> S["🕵️ Skeptiker<br/>prüfen jede Quelle"]
+    KR --> S
+    IM --> S
+    AG --> S
+    S -->|"✅ geprüft"| J["📄 recherche/*.json"]
+    S -->|"❌ erfunden / ohne Quelle"| X["🗑️ fliegt raus"]
+    J --> D2["➡️ Fließband Schritt 📰"]
+```
+
+Wichtig: Die Recherche zählt nur **10 %** zum Score. Ein Tipp einer Abteilung entscheidet nur bei Gleichstand
+(höchstens 1,0 Punkte Abstand) – sonst gewinnen die Zahlen.
+
+---
+
+## 🏢 Die Abteilungen
+
+| | Abteilung | Was sie macht |
 |---|---|---|
-| 1 | `daten.py` | Lädt Tageskurse ab 2005 von Yahoo Finance (gerechnet wird mit den letzten 10 Jahren), den Euro-Zins (3-Monats-Euribor) von der EZB und Marktdaten von CoinGecko. Speichert alles in `cache/`. Mit Pausen und mehreren Versuchen; fehlerhafte Anlagen werden übersprungen und im Bericht genannt. |
-| 2 | `risiko.py` | Rechnet alle Kurse in Euro um und berechnet je Anlage: Rendite, Schwankung, Sharpe, Sortino, größter Verlust, VaR/CVaR, Beta, Trend, 12-Monats-Entwicklung und die Korrelationen. |
-| 3 | `szenarien.py` | Stresstests (Corona-Crash, Zinsschock 2022, Krypto-Winter, gedachte Crashs) und eine Monte-Carlo-Simulation mit 5 000 möglichen Verläufen über 5 Jahre. |
-| 4 | `recherche/` | Recherche-Agenten legen hier ihre Markteinschätzung mit Quellen ab (eine Datei je Klasse). Fehlt eine Datei, zählt die Stimmung als neutral. |
-| 5 | `bewertung.py` | Score 0–100 je Anlage: Rendite pro Risiko 40 %, Absicherung 25 %, Diversifikation 15 %, Trend 10 % (gedeckelt), Recherche 10 %. Rendite/Risiko und Absicherung mischen 10 Jahre und die letzten 5 Jahre. Abzüge: Anleihen in fremder Währung (Wechselkurs-Risiko für Euro-Anleger), eng gestreute Anlagen (`"breite": "eng"`, z. B. Nasdaq-100). Filter: weniger als 3 Jahre Daten = raus; früher mehr als 60 % Verlust = höchstens 10 % Anteil. |
-| + | Fach-Abteilungen | **4 Abteilungen** (Aktien & ETFs, Krypto, Immobilien, Anleihen & Gold): `bewertung.py` schreibt je Abteilung die Top 3 nach Score nach `ausgabe/abteilungen.json`. Die Fach-Agenten dürfen in ihrer Recherche-Datei einen Tipp abgeben (`abteilungs_empfehlung`: Ticker, Begründung, Vertrauen 1–5, Gegenargumente). Der Tipp zählt nur nach Skeptiker-Prüfung und wirkt nur als **Zünglein an der Waage**: Liegen zwei Anlagen derselben Klasse höchstens 1,0 Punkte auseinander (`profil.json` → `abteilungen.gleichstand_punkte`), wird der Tipp genommen. Bereich „🏢 Abteilungen“ im Bericht. |
-| 6 | `backtest.py` | **Prüf-Abteilung (Zeitmaschine):** springt an 32 Stichtage seit 2018 zurück, wählt dort mit denselben Regeln nur aus Kursen bis zu diesem Tag, hält 12 Monate und vergleicht mit MSCI World, Gleich-Mischung und 60/40. Ergebnis `ausgabe/pruefung.json`; wird nur neu gerechnet, wenn sich Kurse oder Regeln ändern. |
-| 7 | `empfehlung.py` | Wählt 3 Anlagen aus verschiedenen Klassen (mindestens eine zum Wachsen, eine zum Stabilisieren, keine fast gleichen, nichts unter dem sicheren Zins, wenn die Klasse Besseres hat), verteilt 100 % und baut den Bericht: oben „Einfach erklärt“ mit Bildern, dann die „Prüf-Abteilung“, darunter „Profi-Details“. Alte Berichte landen in `ausgabe/archiv/`. |
-| + | `tagebuch.py` | **Tagebuch & Bilanz:** Jeder Lauf von `start.py` schreibt die 3 Empfehlungen mit Datum und Euro-Kurs in `lernen/tagebuch.jsonl` (höchstens ein Eintrag pro Tag – ein zweiter Lauf am selben Tag ersetzt den ersten). Bei jedem Lauf wird nachgerechnet, was nach 1, 3, 6 und 12 Monaten daraus wurde, im Vergleich zum Weltmarkt (`ausgabe/bilanz.json`, Bereich „Bilanz“ im Bericht). |
-| + | `lernen.py` | **Lern-Abteilung:** probiert 48 Varianten der Score-Gewichte, Abzüge und des Trend-Deckels in der Zeitmaschine aus (Training = ältere Stichtage, Bestätigung = neueste ~1/3). Übernommen wird nur, was in beiden Tests klar besser ist (Ziel = Ertrag pro Risiko minus Strafe für Absturz) und nicht mehr Verlust bringt; Sicherheits-Grenzen bleiben immer gleich. Läuft über `start.py` höchstens alle 7 Tage, sonst `python lernen.py` (`--trocken` = nur anzeigen). Entscheidungen: `lernen/historie.jsonl`, Sicherung alter Profile: `lernen/sicherung/`. |
+| 📈 | **Aktien & ETFs** | Top 3 Aktien-Fonds, Nachrichten dazu, ein Tipp |
+| 🪙 | **Krypto** | Bitcoin & Co. – höchstens 10 % Anteil, weil früher über 60 % Verlust |
+| 🏠 | **Immobilien** | Immobilien-Fonds und -Aktien (REITs) |
+| 🛡️ | **Anleihen & Gold** | Die Stoßdämpfer: machen das Paket ruhiger |
+| 🕵️ | **Skeptiker** | Prüfen jede Aussage und Quelle – Erfundenes fliegt raus |
+| ⏳ | **Prüf-Abteilung** | Zeitmaschine: testet die Regeln an 32 Stichtagen seit 2018 |
+| 🎓 | **Lern-Abteilung** | Probiert 48 Regel-Varianten, übernimmt nur klar bessere |
+| 📒 | **Tagebuch & Bilanz** | Merkt sich jede Empfehlung und rechnet nach 1, 3, 6, 12 Monaten nach |
+| 🗺️ | **Länder-Radar** | 30 Länder: Lage, Lebensqualität, Preise, Steuern, KI-Einschätzung |
 
-## Anpassen
+---
 
-- `universum.json` – welche Anlagen geprüft werden (Ticker wie bei Yahoo Finance), mit Fondssitz (`domizil`) und
-  `kaufbar_eu` (true = für Privatanleger in der EU kaufbar; US-Fonds ohne Basisinformationsblatt = false, nur Vergleich).
-- `profil.json` – Gewichte des Scores, Höchstanteile je Klasse (Aktien 60 %, Anleihen 40 %, Immobilien 25 %, Gold 20 %, Krypto 10 %),
-  Währungsregel, sicherer Zins (`sicherer_zins`, Standard Euribor 3 Monate, Ersatz ^IRX), Konzentrations-Abzug,
-  Rückblick-Mischung (10/5 Jahre), Szenarien, Monte-Carlo, Prüf-Abteilung (`pruefung`: erster Stichtag, Abstand, Haltedauer, Vergleiche),
-  Lern-Abteilung (`lernen`: Abstand in Tagen, Anzahl Varianten, Schwelle, Toleranz),
-  Kaufbarkeits-Regel (`kaufbarkeit.nur_kaufbare_empfehlen`, Standard an) und Anleihen-Regel
-  (`filter.anleihen_rendite_bis_faelligkeit_nutzen`: geprüfte heutige Rendite bis Fälligkeit statt Rückblick, nur im echten Lauf).
+## ⚖️ Ehrlich: die Grenzen
 
-## Gut zu wissen
+- **Analyse, keine Anlageberatung, keine Garantie.** Vergangenheit sagt nichts sicher über die Zukunft.
+- Steuern, Gebühren und Inflation sind **nicht** eingerechnet.
+- **Was die Zeitmaschine sagt** (Stand 22.12.2026, `ausgabe/pruefung.json`, 32 Test-Zeiträume à 12 Monate, 2018–2025):
 
-- Alle Zahlen sind in Euro. US-Dollar-Kurse werden mit dem täglichen Wechselkurs umgerechnet.
-- Krypto wird an 7 Tagen gehandelt, Börsen an 5 – Vergleiche zwischen Anlagen nutzen daher Wochen- bzw. Monatswerte.
-- Die Monte-Carlo-Simulation nutzt die letzten 5 Jahre. Waren diese besonders gut, ist sie eher zu optimistisch.
-- Sicherer Zins = 3-Monats-Euribor (EZB, Monatsdurchschnitt), passend für einen Euro-Anleger.
-- Steuern, Gebühren und Inflation sind nicht eingerechnet.
-- Empfohlen wird nur, was man in der EU als Privatanleger kaufen kann. US-ETFs (z. B. SPY, AGG, GLD) haben meist kein
-  Basisinformationsblatt (PRIIPs) und stehen darum nur grau zum Vergleich im Bericht.
+| | 🎮 RisikoWerk | 🌍 MSCI World allein | ⚖️ 60/40 |
+|---|---|---|---|
+| Ø Gewinn in 12 Monaten | **+7,9 %** | +13,4 % | +8,0 % |
+| Schlechteste 12 Monate | −28,1 % | −13,5 % | −15,5 % |
+| Größter Absturz (Kette 2018–2026) | **−30 %** | −34 % | −21 % |
+| Aus 10.000 € wurden (2018–2026) | 18.551 € | 24.686 € | 17.439 € |
+| RisikoWerk war besser in | – | 10 von 32 | 17 von 32 |
+
+```
+Ertrag   🌍 ████████████▌  12,0 % pro Jahr
+         🎮 ████████       8,0 % pro Jahr      ➜ weniger Gewinn als der Weltmarkt
+Absturz  🌍 ██████████████████  −34 %
+         🎮 ███████████████     −30 %          ➜ nur etwas kleiner
+```
+
+Heißt: **weniger Ertrag als der MSCI World**, die Abstürze waren **nur teilweise kleiner** (der größte etwas,
+das schlechteste Einzeljahr sogar schlimmer). Dazu: In der Zeitmaschine gibt es keine Nachrichten, und die
+Anlagen-Liste wurde heute ausgesucht – das macht den Test eher zu freundlich. Die Zahlen ändern sich mit jedem Lauf;
+die aktuellen stehen im Dashboard unter „Prüf-Abteilung“.
+
+---
+
+## 🔌 Datenquellen – alle kostenlos, kein API-Schlüssel
+
+| Quelle | Wofür |
+|---|---|
+| Yahoo Finance | Tageskurse ab 2005, Wechselkurse, US-Zinsen |
+| CoinGecko | Krypto-Marktdaten |
+| EZB (Europäische Zentralbank) | Sicherer Euro-Zins (3-Monats-Euribor) |
+| Eurostat, Weltbank, UNDP, IMF, ONS | Länder-Radar: Inflation, Arbeitslosigkeit, Preise, Lebensqualität |
+| Natural Earth | Europa-Karte (gemeinfrei) |
+| Nachrichten-Seiten (über die Agenten) | Recherche – jede Aussage mit Titel, Link und Datum |
+
+Gespeichert wird in `cache/` (Kurse 1 Tag, Länder-Zahlen 7 Tage).
+
+---
+
+## 📁 Ordner auf einen Blick
+
+```
+risikowerk/
+├─ RisikoWerk.bat        🖱️ Doppelklick-Start
+├─ start.py              ▶️ ganzes Fließband
+├─ live.py               🛰️ Agenten-Zentrale im Browser
+├─ laender.py            🗺️ Länder-Radar
+├─ daten.py · risiko.py · szenarien.py · bewertung.py · backtest.py · empfehlung.py · lernen.py · tagebuch.py
+├─ profil.json           ⚙️ Regeln & Gewichte (Lern-Abteilung darf manche ändern)
+├─ universum.json        📋 welche 31 Anlagen geprüft werden
+├─ recherche/            📰 Agenten-Recherche (Märkte + recherche/laender/)
+├─ lernen/               📒 Tagebuch, Lern-Historie, Sicherungen
+├─ agenten/              🛰️ Zentrale + Logbuch
+├─ ausgabe/              📊 fertige Seiten (wird bei jedem Lauf neu gebaut, nicht in Git)
+├─ cache/                💾 gespeicherte Kurse (nicht in Git)
+├─ tests/                ✅ automatische Tests
+├─ docs/bilder/          🖼️ Bilder für dieses README
+└─ ARCHITEKTUR.md        🔧 Bauplan mit allen technischen Details
+```
+
+## ✅ Tests
+
+```
+python -m unittest discover -s tests
+```
+Brauchen kein Internet und laufen in wenigen Sekunden. Mehr dazu in `tests/README.md`.
+
+Technische Details (Formeln, Gewichte, Filter, Schemas): **[ARCHITEKTUR.md](ARCHITEKTUR.md)**.
