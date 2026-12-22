@@ -37,20 +37,20 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] Dashboard: "Bilanz" + "Was hat das System gelernt?"
 
 ### Phase 5 – Fach-Abteilungen + /analyse
-- [~] Ranglisten je Klasse (ausgabe/abteilungen.json) + Abteilungs-Karten im Dashboard
-- [~] Feld `abteilungs_empfehlung` in recherche/*.json (Schema + Prüfung)
-- [~] Claude-Code-Befehl `/analyse` (.claude/skills/analyse/SKILL.md): kompletter Ablauf mit
+- [x] Ranglisten je Klasse (ausgabe/abteilungen.json) + Abteilungs-Karten im Dashboard
+- [x] Feld `abteilungs_empfehlung` in recherche/*.json (Schema + Prüfung)
+- [x] Claude-Code-Befehl `/analyse` (.claude/skills/analyse/SKILL.md): kompletter Ablauf mit
       4 Fach-Agenten parallel → Skeptiker → Rechnen → Prüfen → Lernen → Dashboard
 
 ### Phase 6 – Prozess verkürzen
 - [x] `RisikoWerk.bat`: Doppelklick = Analyse rechnen + Dashboard + Agenten-Zentrale öffnen
 - [x] Offline-Modus (ohne Internet 5,7 s statt 20 min, 5 Tests) 
 - [x] Downloads parallel (68 s -> 16,5 s beim ersten Lauf des Tages, gemessen)
-- [ ] `start.py --schnell` (nur neu rechnen, kein Download) – nach Lern-Abteilung (start.py belegt)
+- [x] `start.py --schnell` (nur neu rechnen, kein Download) – nach Lern-Abteilung (start.py belegt)
 - [~] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige 24h-Plan fertig; Pipeline-Schritte folgen)
 
 ### Phase 7 – Erster kompletter /analyse-Lauf
-- [ ] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag
+- [~] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag
 
 ### Phase 8 – Qualitätsschleifen (bis Ende der 24 h wiederholen)
 - [ ] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
@@ -63,7 +63,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   Agenten-Zentrale, Erklär-Seite fertig. Verbesserer läuft.
 - 22:05 Phase 1 geprüft: neue Empfehlung IWDA.AS 40 % / EXHE.DE 40 % / 4GLD.DE 20 %, Einfach-Modus ok (Screenshot). Erster Push (main).
 - 22:15 Phase 2: 105 Tests von Test-Abteilung, 4 echte Fehler gefunden -> vom Chef behoben, 106 Tests grün, Push.
-  Offen für Phase 8: Szenarien-Regressionstest ist nur ein Quelltext-Check -> echten Test mit Mock schreiben.
+  Szenarien-Regressionstest: 14:30 durch echten Mock-Test von main() ersetzt (erledigt).
 - 22:15 Phase 3 gestartet (Prüf-Abteilung + Euro-Zins als sicherer Zins).
 - 23:25 Herzschlag: Prüf-Abteilung läuft noch (Zeitmaschine 32 Zeiträume fertig, baut Bericht). Chef: Missions-Anzeige in Zentrale + Überlauf-Fehler behoben (Screenshot geprüft).
 - 00:25 Prüf-Abteilung geprüft: 132 Tests grün, Screenshot ok. Ergebnis ehrlich: nur 12/32 besser als MSCI World (Ø +8,8 % vs +13,4 %),
@@ -75,3 +75,8 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 14:35 Phase 4 geprüft: 181 Tests grün, Lauf 6 s, Screenshot Lern-Bereich ok. Lern-Runde: 48 Varianten, nichts übernommen
   (Bestätigung +0,00 < 0,05). Offen für Phase 8: Schwelle 0,05 ist klein gegen das Rauschen (11 überlappende Zeiträume) -> prüfen.
 - 14:35 Phase 5 gestartet (Fach-Abteilungen, /analyse, start.py --schnell).
+- 14:30 Herzschlag: Abteilungs-Bauer läuft. Chef: Szenarien-Regressionstest echt gemacht, commit.
+- 14:55 Phase 5 geprüft: 212 Tests grün, Lauf 7–9 s, Abteilungs-Bereich im Screenshot sauber. --schnell ok (kein Netz).
+  Offen Phase 8: Score-Anzeige 1 Nachkommastelle zeigt AGG/EXHE beide 47,0 (46,95?) -> Gleichstand verständlich darstellen;
+  szenarien.py ~7 s -> Monte-Carlo beschleunigen.
+- 14:55 Phase 7 gestartet: erster kompletter /analyse-Lauf (4 Fach-Agenten parallel).
