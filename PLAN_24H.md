@@ -47,7 +47,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] Offline-Modus (ohne Internet 5,7 s statt 20 min, 5 Tests) 
 - [x] Downloads parallel (68 s -> 16,5 s beim ersten Lauf des Tages, gemessen)
 - [x] `start.py --schnell` (nur neu rechnen, kein Download) – nach Lern-Abteilung (start.py belegt)
-- [~] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige 24h-Plan fertig; Pipeline-Schritte folgen)
+- [~] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige 24h-Plan fertig; Pipeline-Schritte folgen) – Fortschritt-Bauer läuft (18:19)
 
 ### Phase 7 – Erster kompletter /analyse-Lauf
 - [x] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag (149 Quellen, 0 Warnungen)
@@ -137,3 +137,6 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 18:09 Design-Prüfer brach ab (Verbindungsfehler); seine Änderungen geprüft (nur CSS/HTML), Hilfsserver Port 8799 beendet,
   Länder-Formeltabelle selbst behoben. Messung im echten 390-px-Rahmen: alle 4 Seiten ohne Überlauf; Handy-Bilder angesehen.
   README: Zahlen nach Wechselkurs-Fix (Ø 8,2 %, 18.915 €), Dashboard-Bild ohne Schnell-Band, Zeitmaschine-Bild neu. 329 Tests ok.
+- 18:19 Recherche-Texte nannten veraltete Scores (z. B. BTC 35,8 statt 33,7; „alle drei ohne Abzüge“ falsch): Dashboard nennt jetzt das
+  Text-Datum mit Hinweis, Anleihen/Immobilien-Zahlen entfernt, /analyse-Regel „keine Scores in Texten“. Test dazu, Screenshot ok, Push.
+  Gestartet: Fortschritt-Bauer (Programmlauf-Balken in der Zentrale, letzter offener Plan-Punkt).
