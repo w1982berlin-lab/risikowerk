@@ -67,7 +67,11 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] Einbau: Links aus Dashboard/Zentrale/Erklär-Seite, Tests, Screenshot-Prüfung, Push
 
 ### Phase 8 – Qualitätsschleifen (bis Ende der 24 h wiederholen)
-- [ ] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
+- [~] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
+  - [x] Euro-Dollar-Datum (Sommerzeit), quellen_idx 1.0, BOM, Backtest-Fingerabdruck, Stimmung nur Zahlen, live.py nur Freigaben
+  - [ ] Kurse mit --neu neu laden (EURUSD), danach Voll-Lauf
+  - [ ] Zeitmaschine: Hinweis „Gewichte auf diesen Zeiträumen gelernt“; Stresstest None ≠ 0 %; fester Satz „letzte 5 Jahre gut (Gold)“; ARCHITEKTUR-Abgleich
+- [x] Lern-Schwelle robust: Rausch-Schwelle (Block-Bootstrap, 2×) + Mehrheit der Jahrgänge → Übernahme 16:08 nicht gestützt → wird zurückgenommen (läuft)
 - [ ] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben
 - [ ] Rechen-Plausibilität gegen unabhängige Werte prüfen
 - [ ] README mit Bildern für den Nutzer
@@ -116,3 +120,6 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   start.py baut Länder-Radar mit (freiwilliger Schritt, --schnell = offline), Links in Dashboard/Zentrale/Erklärung. 280 Tests ok, Screenshots ok. Push 8378cbf.
 - 16:42 Phase 9 fertig: Skeptiker Mitte+Süd (12) geprüft – u. a. PT-Mieten +300 % -> ~+200 %, AT-Handelsstreiks ergänzt, IT-Inflation 5,4 %, ES-Festnahmen korrigiert.
   Radar: 30/30 geprüft, Screenshot ok, 280 Tests ok. Phase 8 läuft: Lern-Schwelle robust + unabhängige Code-Prüfung (Agenten).
+- 16:51 Code-Prüfung: 3 mittlere + 6 kleine Funde. Behoben: EURUSD lag im Sommer 1 Tag zu früh (gmtoffset), quellen_idx 1.0 -> Absturz, BOM,
+  Backtest-Fingerabdruck, Stimmung true/"2", live.py lieferte ganzen Ordner (.git) -> nur Freigaben + Host-Prüfung. Lern-Regel robust (e1e811d):
+  Übernahme 16:08 war in der Bestätigung Zufall -> Rücknahme beauftragt. Tests 299 ok.
