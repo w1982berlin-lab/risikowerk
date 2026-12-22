@@ -32,19 +32,21 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] Dashboard-Bereich "Prüf-Abteilung" mit Grafik
 
 ### Phase 4 – Tagebuch + Lern-Abteilung
-- [~] lernen/tagebuch.jsonl: jede Analyse speichert ihre Empfehlungen · Bilanz früherer Empfehlungen
-- [~] lernen.py: Gewichte testen (Training alt / Bestätigung neu), nur bei echter Verbesserung übernehmen
-- [ ] Dashboard: "Bilanz" + "Was hat das System gelernt?"
+- [x] lernen/tagebuch.jsonl: jede Analyse speichert ihre Empfehlungen · Bilanz früherer Empfehlungen
+- [x] lernen.py: Gewichte testen (Training alt / Bestätigung neu), nur bei echter Verbesserung übernehmen
+- [x] Dashboard: "Bilanz" + "Was hat das System gelernt?"
 
 ### Phase 5 – Fach-Abteilungen + /analyse
-- [ ] Ranglisten je Klasse (ausgabe/abteilungen.json) + Abteilungs-Karten im Dashboard
-- [ ] Feld `abteilungs_empfehlung` in recherche/*.json (Schema + Prüfung)
-- [ ] Claude-Code-Befehl `/analyse` (.claude/skills/analyse/SKILL.md): kompletter Ablauf mit
+- [~] Ranglisten je Klasse (ausgabe/abteilungen.json) + Abteilungs-Karten im Dashboard
+- [~] Feld `abteilungs_empfehlung` in recherche/*.json (Schema + Prüfung)
+- [~] Claude-Code-Befehl `/analyse` (.claude/skills/analyse/SKILL.md): kompletter Ablauf mit
       4 Fach-Agenten parallel → Skeptiker → Rechnen → Prüfen → Lernen → Dashboard
 
 ### Phase 6 – Prozess verkürzen
 - [x] `RisikoWerk.bat`: Doppelklick = Analyse rechnen + Dashboard + Agenten-Zentrale öffnen
-- [~] Offline-Modus (ohne Internet sofort Cache statt 20 min Wiederholungen) · Schneller: Downloads parallel, Cache klug, `start.py --schnell` (nur neu rechnen)
+- [x] Offline-Modus (ohne Internet 5,7 s statt 20 min, 5 Tests) 
+- [x] Downloads parallel (68 s -> 16,5 s beim ersten Lauf des Tages, gemessen)
+- [ ] `start.py --schnell` (nur neu rechnen, kein Download) – nach Lern-Abteilung (start.py belegt)
 - [~] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige 24h-Plan fertig; Pipeline-Schritte folgen)
 
 ### Phase 7 – Erster kompletter /analyse-Lauf
@@ -68,3 +70,8 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   dafür kleinerer Absturz (−24 % vs −34 %), Sharpe 0,71 vs 0,68. Euro-Zins (Euribor 3M) aktiv -> Empfehlung jetzt IWDA 41 / AGG 39 / Gold 20.
 - 00:25–13:40 Lücke: Internet weg (PC-Standby?). Lauf brauchte 1244 s wegen Download-Wiederholungen -> Offline-Modus nötig.
 - 13:45 Phase 4 (Tagebuch + Lern-Abteilung) gestartet; Chef baut Offline-Modus in daten.py.
+- 13:48 Offline-Modus fertig + geprüft (simuliert: 5,7 s; online 9 s), 137 Tests grün, Push. Lern-Abteilung läuft.
+- 14:00 Parallele Downloads gemessen 68 s -> 16,5 s, 27/27 Reihen ok, 137 Tests grün, Push.
+- 14:35 Phase 4 geprüft: 181 Tests grün, Lauf 6 s, Screenshot Lern-Bereich ok. Lern-Runde: 48 Varianten, nichts übernommen
+  (Bestätigung +0,00 < 0,05). Offen für Phase 8: Schwelle 0,05 ist klein gegen das Rauschen (11 überlappende Zeiträume) -> prüfen.
+- 14:35 Phase 5 gestartet (Fach-Abteilungen, /analyse, start.py --schnell).
