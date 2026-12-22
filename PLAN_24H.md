@@ -178,3 +178,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   „Erste Installation“ (clone, pip install numpy, 1. Lauf ~1–2 min), --schnell erst nach normalem Lauf, Tagebuch-Datei
   ändert sich gewollt, Tests: 17 übersprungen ohne Kurse (selbst in frischer Kopie nachgezählt: OK skipped=17).
   Bewusst gelassen: /analyse-Skill nennt den eigenen Ordnerpfad (nur für diesen PC gedacht).
+- 21:49 ENDE 24h-Lauf – Endprüfung: 381 Tests ok; start.py normal mit Internet FERTIG in 29 s (9/9, 360/360 Länderzahlen,
+  11 Datenfehler bereinigt); Paket unverändert IWDA.AS 40 / EXHE.DE 40 / 4GLD.DE 20; Zeitmaschine Ø 9,0 %, schlechteste
+  −28,1 %, Kette 196,6 (8,8 % p. a., Sharpe 0,71). Bilder Dashboard, Länder-Radar, Zentrale (http://127.0.0.1:8766) angesehen.
+  Offen: MSCI-World-Firmenzahl (1.400 / 1.250 / über 1.000) nicht amtlich geklärt. Live-Ansicht (live.py, Port 8766) läuft weiter.
