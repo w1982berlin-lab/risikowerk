@@ -322,6 +322,27 @@ def kuerzen(tage, preise, bis, jahre=None):
     return tage[m], preise[m]
 
 
+FX_MAX_LUECKE_TAGE = 4
+
+
+def devisen_abend(tage, werte, max_luecke=FX_MAX_LUECKE_TAGE):
+    """Wechselkurs zum ABEND jedes Tages.
+
+    Yahoo stempelt den EURUSD-Tageswert mit dem Kurs von ca. 4 Uhr früh (London). Ein US-Schlusskurs
+    (22 Uhr) würde damit ~18 Stunden zu alt umgerechnet – die Euro-Schwankung von Dollar-Anlagen wird
+    zu groß (Plausi-Prüfung 22.12.2026: GLD in € 18,3 % statt ~15,7 %, Xetra-Gold 15,8 %). Der zeitlich
+    passende Wert ist der des NÄCHSTEN Devisen-Tags (früher Morgen, wenige Stunden nach US-Schluss).
+    Darum gilt für Tag D der Wert, den Yahoo auf den nächsten Devisen-Tag stempelt (Fr -> Mo früh).
+    Bei Lücken > max_luecke Kalendertagen und am letzten Tag bleibt der eigene Wert."""
+    werte = np.asarray(werte, dtype=float)
+    neu = werte.copy()
+    if len(werte) > 1:
+        luecke = (tage[1:] - tage[:-1]).astype("timedelta64[D]").astype(int)
+        m = luecke <= max_luecke
+        neu[:-1][m] = werte[1:][m]
+    return neu
+
+
 def lade_kurse_eur(nur_ticker=None, rueckblick_jahre=RUECKBLICK_JAHRE):
     """Alle Kurse aus dem Cache, in Euro umgerechnet.
 
@@ -347,7 +368,7 @@ def lade_kurse_eur(nur_ticker=None, rueckblick_jahre=RUECKBLICK_JAHRE):
             if fx is None:
                 uebersprungen.append({"ticker": t, "grund": "Wechselkurs EUR/USD fehlt"})
                 continue
-            rate = kurs_am(fx[0], fx[1], tage)
+            rate = kurs_am(fx[0], devisen_abend(fx[0], fx[1]), tage)   # Abendkurs, siehe devisen_abend
             ok = np.isfinite(rate)
             tage, preise = tage[ok], preise[ok] / rate[ok]
         elif w != "EUR":

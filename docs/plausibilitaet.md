@@ -143,3 +143,19 @@ euribor-rates.eu <https://www.euribor-rates.eu/en/current-euribor-rates/2/euribo
 - IWDA.AS: die ersten Tage ab 25.09.2009 haben unveränderte Kurse (16,99), offenbar Füllwerte. Das liegt außerhalb des 10-Jahres-Fensters.
 - Schwankung p. a. wird mit den tatsächlichen Kurstagen pro Jahr hochgerechnet (Börsen ≈ 254, Krypto 365). Das ist
   folgerichtig; mit 252 Tagen wäre Bitcoin z. B. 56 % statt 68 % (10 J). Fremde Krypto-Seiten nennen je nach Methode beide Zahlen.
+
+## Nachtrag 22.12.2026, 17:55 – Wechselkurs-Zeitpunkt behoben
+
+Entscheidung: Variante (a) „Abendkurs“ (`daten.devisen_abend`). Für Tag D gilt der EURUSD-Wert, den Yahoo auf den
+nächsten Devisen-Tag stempelt (ca. 4 Uhr früh = wenige Stunden nach US-Schluss; Freitag -> Montag früh).
+Das ist eine Uhrzeit-Angleichung, kein Informationsvorsprung: der Wert beschreibt den Kurs kurz nach dem Tagesende von D.
+
+| Prüfung (10 J., Tagesrenditen) | vorher | nachher | Vergleich |
+|---|---|---|---|
+| Schwankung GLD in € | 18,30 % | 15,61 % | Xetra-Gold 15,16 % |
+| Gleichlauf GLD in € / Xetra-Gold (gemeinsame Tage) | 0,660 | 0,811 | – |
+| Schwankung SPY in € | 19,4 % | 18,56 % | SXR8.DE 16,35 % (Xetra schließt 17:30, NY 22:00 – Rest-Unterschied erwartet) |
+| Schwankung URTH in € | 18,7 % | 17,27 % | IWDA.AS 15,25 % (gleiche Uhrzeit-Ursache) |
+
+Paket unverändert (IWDA.AS 40 / EXHE.DE 40 / 4GLD.DE 20). Zeitmaschine: Kette Sharpe 0,65 -> 0,67, Ø 7,9 % -> 8,2 %.
+

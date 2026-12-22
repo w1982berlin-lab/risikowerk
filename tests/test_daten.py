@@ -255,7 +255,8 @@ class TestEuroUmrechnung(MitTempCache):
         u = kurse["USDX"]
         self.assertEqual(u["waehrung_original"], "USD")
         self.assertEqual(str(u["tage"][0]), "2024-01-03")          # vor erstem Wechselkurs weg
-        vorher = u["tage"] < np.datetime64("2024-01-15")
+        # Abendkurs: der neue Kurs vom Mo 15.01. früh gilt schon für den Abend von Fr 12.01.
+        vorher = u["tage"] < np.datetime64("2024-01-12")
         np.testing.assert_allclose(u["preise"][vorher], 110 / 1.25)
         np.testing.assert_allclose(u["preise"][~vorher], 110 / 1.10)
 
@@ -269,8 +270,9 @@ class TestEuroUmrechnung(MitTempCache):
         self.assertIn(np.datetime64("2024-01-13"), b["tage"])      # Samstag bleibt drin
         i_sa = int(np.where(b["tage"] == np.datetime64("2024-01-13"))[0][0])
         i_so = int(np.where(b["tage"] == np.datetime64("2024-01-14"))[0][0])
-        self.assertAlmostEqual(b["preise"][i_sa], 55000 / 1.25)   # Kurs vom Fr 12.01.
-        self.assertAlmostEqual(b["preise"][i_so], 55000 / 1.25)
+        self.assertAlmostEqual(b["preise"][i_sa - 2], 55000 / 1.25)   # Do 11.01. abends
+        self.assertAlmostEqual(b["preise"][i_sa], 55000 / 1.10)       # Freitag-Abendkurs (= Mo früh)
+        self.assertAlmostEqual(b["preise"][i_so], 55000 / 1.10)
         self.assertAlmostEqual(b["preise"][i_so + 1], 55000 / 1.10)
         self.assertTrue(np.all(np.isfinite(b["preise"])))
 
@@ -286,6 +288,13 @@ class TestEuroUmrechnung(MitTempCache):
         gruende = {u["ticker"]: u["grund"] for u in ueb}
         self.assertIn("Wechselkurs", gruende["USDX"])
         self.assertIn("Wechselkurs", gruende["BTCX"])
+
+    def test_devisen_abend(self):
+        t = np.array(["2024-01-11", "2024-01-12", "2024-01-15", "2024-01-30", "2024-01-31"], dtype="datetime64[D]")
+        w = np.array([1.0, 2.0, 3.0, 4.0, 5.0])
+        # Do <- Fr, Fr <- Mo (3 Tage), Mo bleibt (Lücke 15 Tage), 30. <- 31., letzter Tag bleibt
+        np.testing.assert_allclose(daten.devisen_abend(t, w), [2.0, 3.0, 3.0, 5.0, 5.0])
+        np.testing.assert_allclose(daten.devisen_abend(t[:1], w[:1]), [1.0])
 
     def test_lade_reihe(self):
         t, w = daten.lade_reihe("EURUSD=X")

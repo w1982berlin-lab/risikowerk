@@ -34,6 +34,13 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
   (Wert gilt ab Monatsende, Cache 1 Tag; fehlt er, wird ^IRX genommen und im Bericht genannt).
 - Kurse werden ab 2005 geladen (`period1`/`period2`, `range=max` liefert nur Monatswerte); der normale Lauf
   kürzt mit `daten.kuerzen` auf die letzten 10 Jahre, die Prüf-Abteilung auf das Fenster vor dem Stichtag.
+- Dollar → Euro (`daten.lade_kurse_eur`): Tagesdatum aus Yahoo-Zeitstempel + gmtoffset + 3 h Puffer
+  (`yahoo_auswerten`, sonst landen Sommer-Devisenkurse einen Tag zu früh). Yahoo stempelt den EURUSD-Tageswert
+  mit dem Kurs von ca. 4 Uhr früh; für einen US-Schlusskurs (22 Uhr) gilt darum der Wert des **nächsten**
+  Devisen-Tags (`daten.devisen_abend`, Fr -> Mo früh, Lücke > 4 Tage = eigener Wert). Das ist Uhrzeit-Angleichung
+  (wenige Stunden nach US-Schluss), kein Blick in die Zukunft für die Auswahl. Geprüft am 22.12.2026:
+  GLD in € 18,3 % -> 15,6 % Schwankung, Xetra-Gold 15,2 %; Gleichlauf GLD€/Xetra-Gold 0,66 -> 0,81
+  (`docs/plausibilitaet.md`).
 
 ## Anlage-Universum (`universum.json`, erweiterbar)
 Jede Anlage: `ticker, name, klasse (aktien|krypto|immobilien|anleihen|gold), region, beschreibung`,
