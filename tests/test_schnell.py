@@ -66,7 +66,7 @@ class TestSchnell(MitTempCache):
             start.kurse_aus_speicher()
 
     def test_main_schnell_ruft_keinen_download(self):
-        schritte = {n: mock.Mock() for n in ("risiko", "szenarien", "lernen", "bewertung", "backtest", "empfehlung")}
+        schritte = {n: mock.Mock() for n in ("risiko", "szenarien", "lernen", "bewertung", "backtest", "empfehlung", "laender")}
         with mock.patch.object(sys, "argv", ["start.py", "--schnell", "--neu"]), \
                 mock.patch.object(daten, "main", side_effect=AssertionError("daten.main darf nicht laufen")), \
                 mock.patch.object(start.risiko, "main", schritte["risiko"]), \
@@ -75,13 +75,32 @@ class TestSchnell(MitTempCache):
                 mock.patch.object(start.bewertung, "main", schritte["bewertung"]), \
                 mock.patch.object(start.backtest, "main", schritte["backtest"]), \
                 mock.patch.object(start.empfehlung, "main", schritte["empfehlung"]), \
+                mock.patch.object(start.laender, "main", schritte["laender"]), \
                 redirect_stdout(io.StringIO()) as aus:
             code = start.main()
         self.assertEqual(code, 0, aus.getvalue())
         for name, m in schritte.items():
             self.assertEqual(m.call_count, 1, name)
+        schritte["laender"].assert_called_once_with(["--offline"])   # Schnell-Modus: kein Download
         self.assertIn("es gilt --schnell", aus.getvalue())
         self.assertIn("Schnell-Modus", aus.getvalue())
+
+    def test_laender_fehler_bricht_nicht_ab(self):
+        """Länder-Radar ist freiwillig: auch SystemExit stoppt den Lauf nicht."""
+        mocks = {n: mock.Mock() for n in ("risiko", "szenarien", "lernen", "bewertung", "backtest", "empfehlung")}
+        with mock.patch.object(sys, "argv", ["start.py", "--schnell"]), \
+                mock.patch.object(start, "kurse_aus_speicher", mock.Mock()), \
+                mock.patch.object(start.risiko, "main", mocks["risiko"]), \
+                mock.patch.object(start.szenarien, "main", mocks["szenarien"]), \
+                mock.patch.object(start.lernen, "falls_faellig", mocks["lernen"]), \
+                mock.patch.object(start.bewertung, "main", mocks["bewertung"]), \
+                mock.patch.object(start.backtest, "main", mocks["backtest"]), \
+                mock.patch.object(start.empfehlung, "main", mocks["empfehlung"]), \
+                mock.patch.object(start.laender, "main", side_effect=SystemExit("keine Karte")), \
+                redirect_stdout(io.StringIO()) as aus:
+            code = start.main()
+        self.assertEqual(code, 0, aus.getvalue())
+        self.assertIn("'Länder-Radar' wird übersprungen", aus.getvalue())
 
     def test_bericht_nennt_schnell_modus(self):
         import empfehlung

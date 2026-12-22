@@ -1,0 +1,105 @@
+{
+  "iso2": "GB",
+  "land": "Vereinigtes Königreich",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Seit dem 20. Juli 2026 ist Andy Burnham (Labour) Premierminister; er hat Keir Starmer abgelöst. Burnham will das Oberhaus durch einen gewählten Senat ersetzen und schließt engere Beziehungen zur EU bis hin zum Wiedereintritt nicht aus. Die Wirtschaft wuchs im 3. Quartal um 0,6 %, die Arbeitslosigkeit ist auf 4,7 % gestiegen. Ab Januar 2027 steigt die Energie-Preisobergrenze für Haushalte um 26 %.",
+  "regierung": {
+    "regierung": "Labour-Regierung unter Premierminister Andy Burnham (seit 20. Juli 2026).",
+    "naechste_wahl": "2029",
+    "hinweis": "Spätestens 2029 (aus Legislaturperiode abgeleitet: letzte Unterhauswahl Juli 2024, höchstens fünf Jahre). In der YouGov-Umfrage vom 20./21.12. liegt Labour mit 27 % vor Konservativen und Reform UK (je 22 %)."
+  },
+  "themen": [
+    {
+      "thema": "Politik und Verfassung",
+      "einschaetzung": "Burnhams 10-Jahres-Plan 'Hope for Britain' schlägt vor, das Oberhaus bis 2030 durch einen gewählten 'Senat der Nationen und Regionen' zu ersetzen; dazu kommen eine Kommission zur Wahlrechtsreform und mehr Macht und Geld für Regionen. Die Parteienlandschaft ist zersplittert: Labour 27 %, Konservative 22 %, Reform UK 22 %, Liberaldemokraten 12 %, Grüne 10 % (YouGov, 20./21.12.).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Beziehung zur EU",
+      "einschaetzung": "Der Plan nennt vier Wege: engere Zusammenarbeit im bestehenden Rahmen, Zollunion, Binnenmarkt oder volle EU-Mitgliedschaft. Die bevorzugte Option soll nach Gesprächen mit Bürgern und EU-Partnern vor der nächsten Wahl genannt werden. Im Plan heißt es, der versprochene Brexit habe nicht geliefert. Das schafft Chancen, aber auch Unsicherheit für Firmen.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wirtschaft und Arbeitsmarkt",
+      "einschaetzung": "Laut ONS wuchs das BIP im 3. Quartal um 0,6 % (erste Schätzung 0,7 %), getragen von Dienstleistungen (u. a. Programmierung und IT-Beratung); die Investitionen der Firmen stiegen um 2,4 %. Die Arbeitslosigkeit lag von August bis Oktober bei 4,7 %. Die regulären Löhne wuchsen um 3,4 %, nach Abzug der Inflation (CPIH) sanken sie leicht (-0,2 %).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Zinsen und Inflation",
+      "einschaetzung": "Die Bank of England hat den Leitzins am 17.12. knapp (5 zu 4 Stimmen) bei 4 % gelassen, nachdem sie ihn im November erhöht hatte. Eine weitere Erhöhung ist schon im Februar möglich. Die Notenbank erwartet, dass die Inflation Mitte 2027 bei etwa 4 % ihren Höhepunkt erreicht (im November hatte sie noch etwa 5 % erwartet).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Energie",
+      "einschaetzung": "Die Energie-Preisobergrenze (Ofgem) steigt ab 1. Januar 2027 um 26 % auf 2.166 Pfund im Jahr für einen typischen Haushalt (Lastschrift). Hauptgrund laut Ofgem sind höhere Großhandelspreise wegen des Konflikts im Nahen Osten und niedriger Gasspeicher in Europa. Mehrwertsteuer fällt laut Ofgem derzeit nur auf Gas an (bis Ende Juni 2027). Haushalte in England in den Gemeindesteuer-Bändern A bis D erhalten eine Hilfe von 100 Pfund.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wohnen und Miete",
+      "einschaetzung": "Laut ONS gaben private Mieter mit mittlerem Einkommen in England im Finanzjahr bis März 2025 im Schnitt 35,2 % ihres Bruttoeinkommens für Miete aus, in London 50,3 %; als bezahlbar gelten höchstens 30 %. Laut einer weiteren ONS-Statistik (über Financial News) stiegen die Mieten im Vereinigten Königreich von September 2024 bis September 2026 um 9,5 %.",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Labour stellt die Regierung, aber der Premierminister ist erst seit Juli 2026 im Amt, die Umfragen sind zersplittert und große Reformen (Oberhaus, EU-Kurs) sind umstritten. Die Wirtschaft wächst noch, die Arbeitslosigkeit steigt; steigende Energiepreise, hohe Mieten und eine mögliche weitere Zinserhöhung belasten Haushalte. Es gibt einzelne Streiks (z. B. U-Bahn London), aber keine landesweiten Unruhen. Insgesamt eine mittlere Lage ohne klare Richtung.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 20.0,
+    "einkommensteuer_spitze_prozent": 45.0,
+    "koerperschaftsteuer_prozent": 25.0,
+    "stand": "2026",
+    "quellen_idx": [0, 1, 2]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Ab 1. Januar 2027 steigt die Ofgem-Preisobergrenze um 26 % auf 2.166 Pfund pro Jahr für einen typischen Haushalt mit Lastschrift (vorher 1.723 Pfund); rechnerisch etwa 37 Pfund mehr pro Monat.",
+      "quellen_idx": [9]
+    },
+    {
+      "thema": "Miete",
+      "text": "Laut ONS zahlten private Mieter in England (Finanzjahr bis März 2025) im Schnitt 35,2 % ihres Bruttoeinkommens für Miete, in London 50,3 %; als bezahlbar gelten höchstens 30 %.",
+      "quellen_idx": [10]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Die Spitzensteuer von 45 % gilt für England, Wales und Nordirland; in Schottland gelten eigene, teils höhere Sätze (PwC).",
+      "quellen_idx": [1]
+    }
+  ],
+  "risiken": [
+    "Energiepreise für Haushalte steigen ab Januar 2027 stark",
+    "Mögliche weitere Zinserhöhung der Bank of England (frühestens Februar 2027)",
+    "Steigende Arbeitslosigkeit und real leicht sinkende Löhne",
+    "Unsicherheit über den künftigen EU-Kurs und große Verfassungsreformen",
+    "Sehr hohe Mieten, vor allem in London"
+  ],
+  "chancen": [
+    "Engere Beziehungen zur EU könnten Handel erleichtern",
+    "Wachstum durch IT-Dienstleistungen und steigende Firmeninvestitionen (+2,4 % im 3. Quartal)",
+    "Staatliche Neuverschuldung im November (8,7 Mrd. Pfund) unter den Erwartungen der Ökonomen (10,5 Mrd. Pfund)"
+  ],
+  "quellen": [
+    {"titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen, UK zuletzt geprüft 23.07.2026)", "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates", "datum": "2026-12-22"},
+    {"titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates – Hinweis: Schottland hat eigene Sätze (abgerufen)", "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates", "datum": "2026-12-22"},
+    {"titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates (abgerufen)", "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates", "datum": "2026-12-22"},
+    {"titel": "Euronews: Burnham puts rejoining the EU on the table in 10-year plan for Britain", "url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain", "datum": "2026-12-17"},
+    {"titel": "AP via US News: Andy Burnham replaces Keir Starmer as UK Prime Minister", "url": "https://www.usnews.com/news/world/articles/2026-07-20/the-latest-andy-burnham-becomes-seventh-british-prime-minister-in-a-decade", "datum": "2026-07-20"},
+    {"titel": "Ticker News: Labour leads as Conservatives and Reform UK tie in new poll (YouGov, Feldzeit 20.–21.12.)", "url": "https://tickernews.co/labour-leads-as-conservatives-and-reform-uk-tie-in-new-poll/", "datum": "2026-12-22"},
+    {"titel": "ONS: GDP quarterly national accounts, UK: July to September 2026", "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/latest", "datum": "2026-12-22"},
+    {"titel": "ONS: Labour market overview, UK: December 2026", "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest", "datum": "2026-12-15"},
+    {"titel": "Bank of England: Monetary Policy Summary, December 2026", "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026", "datum": "2026-12-17"},
+    {"titel": "Ofgem: Energy price cap (default tariff) update from 1 January 2027 (Summary of changes, PDF)", "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf", "datum": "2026-11-25"},
+    {"titel": "ONS: Private rental affordability, England (latest)", "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/latest", "datum": "2026-12-16"},
+    {"titel": "Financial News: ONS puts English private rents at 35.2% of renter income, with London at 50.3% (enthält Mietanstieg 9,5 %)", "url": "https://www.financial-news.co.uk/ons-puts-english-private-rents-at-35-2-of-renter/", "datum": "2026-12-16"},
+    {"titel": "RTÉ: UK economic growth revised down in Q3 as slowdown signs mount (Neuverschuldung November)", "url": "https://www.rte.ie/news/business/2026/1222/1603737-uk-third-quarter-gdp-figures/", "datum": "2026-12-22"},
+    {"titel": "BBC: Some Scots in higher council tax bands to get £100 energy payment", "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o", "datum": "2026-11-30"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 22.12.2026 (Länder-Skeptiker-2). Bestätigt: Burnham Premierminister seit 20.07.2026 (AP, mehrere Medien); 10-Jahres-Plan, Senat bis 2030 und vier EU-Optionen (Euronews-Original gelesen); BIP Q3 +0,6 %, Investitionen +2,4 % (ONS-Original); Arbeitslosigkeit 4,7 % Aug.–Okt., Löhne +3,4 % (ONS-Original); Leitzins 4 %, 5:4, Erhöhung im November (Bank of England); Preisobergrenze 1.723 -> 2.166 Pfund, +26 % (Ofgem-PDF vom 25.11.); Mietbelastung 35,2 %/50,3 % (ONS-Original); Umfrage YouGov 27/22/22/12/10 (zwei Quellen); Steuern 20/45/25 laut PwC. Geändert: Inflationsprognose der Notenbank korrigiert (Höhepunkt etwa 4 % Mitte 2027 statt 'bis zu 5 %' – 5 % war die alte November-Prognose); ING-Aussage und ING-Quelle entfernt (vor der Entscheidung geschrieben, überholt); Reallohn präzisiert (-0,2 % nach CPIH); Grund für Preisanstieg auf Ofgem-Wortlaut 'Konflikt im Nahen Osten' angepasst; 100-Pfund-Hilfe präzisiert (England, Bänder A–D; BBC). Ersetzt: Sahara Reporters -> Ofgem-PDF; Illustrated Daily News -> Euronews/AP; Yahoo -> Bank of England; LBC -> ONS; Left Foot Forward (parteinah) -> Ticker News; Financial News nur noch für den Mietanstieg 9,5 % (ONS-Zahl nicht im Original geprüft). Wahltermin aus Legislaturperiode abgeleitet. Unsicher: Mietanstieg 9,5 % nur über Sekundärquelle; Umfragen schwanken stark."
+}

@@ -1,0 +1,76 @@
+{
+  "iso2": "CZ",
+  "land": "Tschechien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Tschechien wird seit Dezember 2025 von einer Drei-Parteien-Koalition unter Andrej Babiš regiert, die im Abgeordnetenhaus eine Mehrheit hat (108 von 200 Sitzen). Kritik gibt es wegen Babiš' Firmenverbindungen und eines Plans zur Finanzierung der öffentlichen Medien; am 15. November 2026 gab es in Prag eine der größten Demonstrationen seit der Unabhängigkeit. Die Wirtschaft wächst mäßig, die Arbeitslosigkeit ist sehr niedrig, die Autoindustrie schwächelt.",
+  "regierung": {
+    "regierung": "Koalition aus ANO, SPD (Freiheit und direkte Demokratie) und Motoristé sobě; Ministerpräsident Andrej Babiš (im Amt seit 15. Dezember 2025).",
+    "naechste_wahl": "2029",
+    "hinweis": "Die nächste Wahl zum Abgeordnetenhaus ist spätestens im Oktober 2029 fällig (aus der vierjährigen Wahlperiode abgeleitet, letzte Wahl Oktober 2025; Angabe laut Wikipedia). Die Regierung hat mehrere Misstrauensanträge überstanden."
+  },
+  "themen": [
+    {"thema": "Interessenkonflikt und Kontrolle der Regierung", "einschaetzung": "Transparency International kritisiert nach einem Jahr Regierung vage Anti-Korruptionspläne, fortbestehende Verbindungen Babiš' zu Agrofert und SynBiol trotz Treuhand-Lösung und eine Beamtenreform, die die Unabhängigkeit der Verwaltung gefährden könnte. Die Agrar-Abteilung der EU-Kommission sah laut TI im September einen Interessenkonflikt nach EU-Haushaltsregeln.", "wirkung": -1},
+    {"thema": "Öffentlich-rechtliche Medien", "einschaetzung": "Die Regierung will die Rundfunkgebühren abschaffen und die Sender direkt aus dem Staatshaushalt bezahlen; deren Budgets würden laut Guardian um etwa 15 % sinken. Kritiker sehen die Unabhängigkeit in Gefahr. Am 3. November streikten Beschäftigte von Tschechischem Fernsehen und Rundfunk. Am 15. November protestierten in Prag laut Veranstaltern über 350.000 Menschen (Euronews: rund 400.000); die Proteste verliefen friedlich.", "wirkung": -1},
+    {"thema": "Wirtschaft und Arbeitsmarkt", "einschaetzung": "Die EU-Kommission erwartet 1,8 % Wachstum in 2026 und 2,5 % in 2027. Die Arbeitslosenquote bleibt mit 3,1 bis 3,3 % unter den niedrigsten der EU. Die Staatsschulden sind mit 45,9 % des BIP (2026) vergleichsweise niedrig, sollen aber bis 2028 auf 49,5 % steigen.", "wirkung": 1},
+    {"thema": "Haushalt", "einschaetzung": "Das Abgeordnetenhaus beschloss am 2.12.2026 den Staatshaushalt 2027 mit einem Defizit von 386 Mrd. Kronen, 76 Mrd. mehr als im Haushalt 2026. Die EU-Kommission erwartet ein gesamtstaatliches Defizit von 3,3 % des BIP in 2027 und 2028. Eine Sondersteuer auf Raffinerien für 2026 und 2027 wurde im Abgeordnetenhaus beschlossen; betroffen ist vor allem Orlen Unipetrol.", "wirkung": 0},
+    {"thema": "Inflation und Zinsen", "einschaetzung": "Die Inflation lag im November 2026 bei 2,4 %; die Notenbank erwartet Anfang 2027 vorübergehend über 3 %. Sie erhöhte den Leitzins im November auf 4 % und hielt ihn am 17. Dezember. Der Mindestlohn steigt 2027 um rund 11 % auf 24.900 Kronen.", "wirkung": 0},
+    {"thema": "Autoindustrie", "einschaetzung": "Von Januar bis November 2026 wurden laut Branchenverband AutoSAP rund 1,3 Mio. Pkw gebaut, 3,2 % weniger als im Vorjahr; im November minus 8,6 %. Gründe sind schwächere Nachfrage in Europa und mehr Konkurrenz.", "wirkung": -1},
+    {"thema": "Energie und Klima", "einschaetzung": "Babiš bat die EU-Kommission am 21.12., den Start der Versteigerung von CO2-Zertifikaten für Gebäude und Verkehr (ETS2) im Januar 2027 zu verschieben, weil er steigende Preise für Energie und Kraftstoff befürchtet.", "wirkung": 0}
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Koalition hat eine Mehrheit und die Wirtschaft ist mit niedriger Arbeitslosigkeit und relativ geringen Schulden solide. Belastend sind der Streit um Medienfreiheit und Interessenkonflikte sowie sehr große, bisher friedliche Proteste und ein Streik in den öffentlichen Medien. Die Schwäche der Autoindustrie ist ein Risiko für den Industriestandort.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 21.0,
+    "einkommensteuer_spitze_prozent": 23.0,
+    "koerperschaftsteuer_prozent": 21.0,
+    "stand": "2026",
+    "quellen_idx": [0, 1, 2]
+  },
+  "kosten_hinweise": [
+    {"thema": "Miete", "text": "In Prag lag die mittlere Angebotsmiete im Dezember 2026 bei 468 Kronen pro m² und Monat; eine 2+kk-Wohnung kostet im Mittel 25.000 Kronen ohne Nebenkosten (Auswertung von rund 3.400 Inseraten durch Around Prague, keine amtliche Statistik).", "quellen_idx": [11]},
+    {"thema": "Miete", "text": "Landesweit stiegen die Mieten vom 2. Quartal 2025 bis zum 2. Quartal 2026 um 6,2 % (Eurostat, EU: 3 %).", "quellen_idx": [12]},
+    {"thema": "Energie", "text": "Strom für Haushalte kostete im 1. Halbjahr 2026 kaufkraftbereinigt 34,3 KKS je 100 kWh, mehr als der EU-Schnitt von 28,4 (einer der drei höchsten Werte in Europa).", "quellen_idx": [13]}
+  ],
+  "risiken": [
+    "Streit um Unabhängigkeit der öffentlichen Medien und Interessenkonflikte des Regierungschefs",
+    "Rückgang der Autoproduktion, starke Abhängigkeit von der Autoindustrie",
+    "Steigendes Haushaltsdefizit und mögliche weitere Zinserhöhung",
+    "Mögliche Preissteigerungen durch EU-CO2-Handel für Gebäude und Verkehr"
+  ],
+  "chancen": [
+    "Sehr niedrige Arbeitslosigkeit",
+    "Vergleichsweise niedrige Staatsschulden",
+    "Wachstum soll 2027 auf 2,5 % anziehen (EU-Kommission)",
+    "Inflation im November 2026 mit 2,4 % moderat"
+  ],
+  "quellen": [
+    {"titel": "PwC Worldwide Tax Summaries: Czech Republic – Taxes on personal income (23 % Spitzensatz)", "url": "https://taxsummaries.pwc.com/czech-republic/individual/taxes-on-personal-income", "datum": "2026-07-27"},
+    {"titel": "PwC Worldwide Tax Summaries: Czech Republic – Taxes on corporate income", "url": "https://taxsummaries.pwc.com/czech-republic/corporate/taxes-on-corporate-income", "datum": "2026-07-27"},
+    {"titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen, Tschechien 21 %)", "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates", "datum": "2026-12-22"},
+    {"titel": "Prague Daily: One Year in Office – Babiš Government Faces Criticism From Transparency International", "url": "https://www.praguedaily.news/2026/12/09/one-year-in-office-babis-government-faces-criticism-from-transparency-international/", "datum": "2026-12-09"},
+    {"titel": "Euronews: Thousands rally in Prague against Czech government's public media funding plans", "url": "https://www.euronews.com/video/2026/11/16/thousands-rally-in-prague-against-czech-governments-public-media-funding-plans", "datum": "2026-11-16"},
+    {"titel": "Europäische Kommission: Economic forecast for Czechia (Herbst 2026)", "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/czechia/economic-forecast-czechia_en", "datum": "2026-11-17"},
+    {"titel": "Tschechische Nationalbank (ČNB): Startseite mit Leitzins 4,00 % und Zinsentscheid vom 17.12.2026 (abgerufen)", "url": "https://www.cnb.cz/en/", "datum": "2026-12-22"},
+    {"titel": "Novinky.cz: Sněmovna schválila rozpočet, schodek vzroste na 386 miliard", "url": "https://www.novinky.cz/clanek/ekonomika-snemovna-schvalila-rozpocet-schodek-vzroste-na-386-miliard-40611622", "datum": "2026-12-02"},
+    {"titel": "Eurometal: Czech car production falls in November", "url": "https://eurometal.net/czech-car-production-falls-in-november/", "datum": "2026-12-17"},
+    {"titel": "Anadolu: Czech Republic asks EU Commission to postpone carbon allowance auctions", "url": "https://www.aa.com.tr/en/environment/czech-republic-asks-eu-commission-to-postpone-carbon-allowance-auctions/4167457", "datum": "2026-12-22"},
+    {"titel": "Reuters via Euronext: Czech lower house approves windfall tax on refineries, will hit Orlen", "url": "https://live.euronext.com/en/financial-news/czech-lower-house-approves-windfall-tax-refineries-will-hit-orlen", "datum": "2026-11-27"},
+    {"titel": "Around Prague: Prague Rents and Rental Yields by District, December 2026 (Auswertung von Inseraten)", "url": "https://aroundprague.cz/en/news/real-estate/prague-rents-and-rental-yields-by-district-december-2026", "datum": "2026-12-13"},
+    {"titel": "Euronews: Which European countries are hit the hardest by annual rent inflation and why?", "url": "https://www.euronews.com/2026/10/12/which-european-countries-are-hit-the-hardest-by-annual-rent-inflation-and-why", "datum": "2026-10-12"},
+    {"titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026", "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most", "datum": "2026-11-12"},
+    {"titel": "Wikipedia: Third cabinet of Andrej Babiš (abgerufen; stabile Fakten: Parteien, Sitze, Amtsantritt)", "url": "https://en.wikipedia.org/wiki/Third_cabinet_of_Andrej_Babi%C5%A1", "datum": "2026-12-22"},
+    {"titel": "Wikipedia: Next Czech parliamentary election (abgerufen)", "url": "https://en.wikipedia.org/wiki/Next_Czech_parliamentary_election", "datum": "2026-12-22"},
+    {"titel": "ČNB: Fuel prices dampen inflation in November", "url": "https://www.cnb.cz/en/public/media-service/the-cnb-comments-on-the-statistical-data-on-inflation-and-gdp/Fuel-prices-dampen-inflation-in-November/", "datum": "2026-12-10"},
+    {"titel": "The Guardian: Hundreds of thousands of Czechs protest in Prague over media freedom", "url": "https://www.theguardian.com/world/2026/nov/15/czechia-protest-prague-media-freedom", "datum": "2026-11-15"},
+    {"titel": "Euronews: Thousands join Czech protest against public media financing plan (Streik 3.11.)", "url": "https://www.euronews.com/2026/11/04/thousands-join-czech-protest-against-public-media-financing-plan", "datum": "2026-11-04"},
+    {"titel": "Around Prague: Minimum wage and average salary in Czechia (Mindestlohn 2027: 24.900 CZK laut MPSV)", "url": "https://aroundprague.cz/en/guides/minimum-wage-and-average-salary-in-czechia", "datum": "2026-12-15"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): Regierung ANO + SPD + Motoristé, 108 von 200 Sitzen, Amtsantritt 15.12.2025 (Wikipedia, stabile Fakten) und Wahl spätestens Oktober 2029 (Wikipedia/Wahlperiode). EU-Herbstprognose (1,8/2,5 %, Arbeitslosigkeit 3,1–3,3 %, Schulden 45,9 %, Defizit 3,3 %) bestätigt. Haushalt 2027 (2.12., Defizit 386 Mrd. Kronen): tribuna.com ersetzt durch Novinky.cz; Aussage zu höheren Glücksspielsteuern gestrichen (nur tribuna.com). Leitzins 4 % und Entscheid 17.12.: Yahoo ersetzt durch ČNB-Seite; Inflation 2,4 % durch ČNB-Kommentar bestätigt, Ausblick >3 % Anfang 2027 ergänzt. Raffineriesteuer: Yahoo-Nachdruck durch Reuters-Text auf Euronext ersetzt (Senat hat das Gesetz laut Reuters am 16.12. mit Änderungen zurückgeschickt, endgültiger Stand offen). Protest 15.11.: 'größte seit Unabhängigkeit' entschärft zu 'eine der größten'; Zahlen Veranstalter >350.000 (Guardian) bzw. ~400.000 (Euronews); Streik der öffentlichen Medien am 3.11. ergänzt; kleinere Proteste im Dezember. sozialer_frieden bleibt 3 (große, friedliche Proteste). TI-Kritik, AutoSAP-Zahlen (Eurometal), ETS2-Brief (Anadolu), Eurostat-Mieten und Strom-KKS (Euronews) geprüft. Unsicher: Prager Mieten und Mindestlohn stammen von Around Prague (zweitrangige Quelle, Mindestlohn dort mit MPSV-Beschluss vom 7.9.2026 begründet)."
+}

@@ -1,0 +1,169 @@
+{
+  "iso2": "DK",
+  "land": "Dänemark",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Nach der Wahl im März 2026 regiert Mette Frederiksen in ihrer dritten Amtszeit mit einer Minderheitskoalition aus vier Parteien; die Regierungsbildung dauerte 69 Tage, so lange wie nie zuvor. Die Wirtschaft wächst kräftig (3. Quartal +0,9 %), vor allem durch die Pharmaindustrie. Die Inflation ist mit 2,3 % moderat. Der Streit mit den USA um Grönland wurde im September durch ein Sicherheitsabkommen entschärft.",
+  "regierung": {
+    "regierung": "Minderheitskoalition aus Sozialdemokraten, Grüner Linker (SF), Moderaten und Radikaler Venstre (Sozialliberale) unter Ministerpräsidentin Mette Frederiksen (seit 3. Juni 2026); Finanzminister Peter Hummelgaard, Außenminister Lars Løkke Rasmussen.",
+    "naechste_wahl": "2030",
+    "hinweis": "Die nächste Folketingswahl muss bis spätestens 23. März 2030 stattfinden (Wikipedia, gesetzliche Frist). Die Regierung wird im Parlament u. a. von der Einheitsliste und der Alternative unterstützt."
+  },
+  "themen": [
+    {
+      "thema": "Regierung und Wahl",
+      "einschaetzung": "Bei der Wahl am 24. März 2026 kamen die Sozialdemokraten nur auf 21,9 % (2022: 27,5 %), ihr schlechtestes Ergebnis seit 1903. Keiner der Blöcke hatte eine Mehrheit (90 von 179 Sitzen); die Moderaten mit 14 Sitzen wurden Königsmacher. Die neue Regierung ist eine Minderheitsregierung und auf weitere Parteien angewiesen.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Migration",
+      "einschaetzung": "Frederiksen sagte am 17. November in einem Podcast, sie sei keine Anhängerin eines 'großen Austauschs der Bevölkerung' und wolle auch künftig eine starke Mehrheitskultur. Das löste Kritik in Dänemark und bei europäischen Sozialdemokraten aus. Dänemark hat mit Deutschland, Österreich, Griechenland und den Niederlanden Pläne für ein Abschiebezentrum in Ruanda vorgestellt (Start bis 2027 geplant).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wirtschaft und Pharma",
+      "einschaetzung": "Das BIP wuchs im 3. Quartal um 0,9 % zum Vorquartal (erste Schätzung 0,8 %); laut Danmarks Statistik (über DR) war die Pharmaindustrie der wichtigste Treiber. Novo Nordisk baut im Rahmen eines Umbaus weiter Stellen ab, auch in Dänemark, hat aber im November die Prognose für 2026 angehoben. Die Abhängigkeit von einer Branche ist ein Risiko.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Grönland und Sicherheit",
+      "einschaetzung": "Nach wiederholten Drohungen von US-Präsident Trump, Grönland zu übernehmen, unterzeichneten die USA, Dänemark und Grönland im September ein Sicherheitsabkommen: Die USA dürfen zwei neue Stützpunkte bauen (Details stehen noch aus), Dänemark hat 6 Mrd. Dollar für die Arktis-Verteidigung zugesagt (Reuters).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Verteidigung",
+      "einschaetzung": "Dänemark will für rund 8 Mrd. Kronen (2026–2035) weitere Luftabwehrsysteme SAMP/T NG kaufen und prüft mit Frankreich eine Produktion und Wartung von Raketen in Dänemark (Anadolu).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Inflation und Energie",
+      "einschaetzung": "Die Inflation lag im November bei 2,3 % (Oktober 2,2 %); hohe Strompreise trugen zum Anstieg bei, Reisen und Lebensmittel bremsten. Ohne Energie ist die Inflation seit Februar von 1,9 % auf 1,5 % gesunken (Dansk Erhverv).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Proteste",
+      "einschaetzung": "Am 4. November demonstrierten in Kopenhagen rund 12.000 bis 13.000 Schüler und Studenten friedlich gegen Kürzungen der staatlichen Ausbildungsförderung (SU), mit denen auch Verteidigung bezahlt werden soll; rund 40.000 beteiligten sich an Schulstreiks (France 24). Größere Streiks wurden nicht gefunden.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 1,
+    "begruendung": "Die Wirtschaft wächst stark und die Inflation ist moderat, allerdings hängt viel an der Pharmaindustrie. Politisch regiert eine Minderheitskoalition nach schwierigen Verhandlungen, was Stabilität kostet; der Grönland-Streit mit den USA ist vorerst entschärft. Es gab friedliche Studentenproteste gegen Kürzungen, aber keine größeren Streiks oder Unruhen.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 25.0,
+    "einkommensteuer_spitze_prozent": 60.5,
+    "koerperschaftsteuer_prozent": 22.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Hohe Strompreise haben laut Danmarks Statistik (über Ritzau/Berlingske) dazu beigetragen, dass die Inflation im November auf 2,3 % stieg.",
+      "quellen_idx": [
+        7
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Die Spitzenbelastung von 60,5 % enthält den Arbeitsmarktbeitrag von 8 % (ohne ihn bis etwa 57 %); viele Abzüge senken die tatsächliche Belastung. Ausländische Fachkräfte können bis zu 84 Monate einen Pauschalsatz von 27 % wählen (PwC).",
+      "quellen_idx": [
+        1
+      ]
+    }
+  ],
+  "risiken": [
+    "Minderheitsregierung, die auf Unterstützung weiterer Parteien angewiesen ist",
+    "Starke Abhängigkeit des Wachstums von der Pharmaindustrie; Stellenabbau bei Novo Nordisk",
+    "Spannungen mit den USA um Grönland könnten wieder aufflammen",
+    "Sehr hohe Einkommensteuer (bis etwa 60,5 % inkl. Arbeitsmarktbeitrag)"
+  ],
+  "chancen": [
+    "Kräftiges Wirtschaftswachstum (3. Quartal +0,9 %)",
+    "Moderate Inflation (2,3 %)",
+    "Hohe Verteidigungsinvestitionen, u. a. mögliche Raketenproduktion im Land",
+    "Sonderregel für ausländische Fachkräfte: 27 % Steuer (32,84 % inkl. Arbeitsmarktbeitrag) bis zu 84 Monate"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Denmark – Individual taxes on personal income (bis ca. 57 %, 60,5 % inkl. Arbeitsmarktbeitrag; abgerufen)",
+      "url": "https://taxsummaries.pwc.com/denmark/individual/taxes-on-personal-income",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Wikipedia: 2026 Danish general election (abgerufen; nur für Wahlergebnis)",
+      "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Wikipedia: Frederiksen III Cabinet (abgerufen)",
+      "url": "https://en.wikipedia.org/wiki/Frederiksen_III_Cabinet",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "The Telegraph via Yahoo News: Denmark's PM forced to defend 'great replacement' immigration crackdown (Telegraph-Text, Nachdruck)",
+      "url": "https://sg.news.yahoo.com/denmark-pm-forced-defend-great-180511947.html",
+      "datum": "2026-11-24"
+    },
+    {
+      "titel": "DR: Medicinalindustrien drev bnp-vækst i tredje kvartal",
+      "url": "https://www.dr.dk/nyheder/seneste/medicinalindustrien-drev-bnp-vaekst-i-tredje-kvartal",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Berlingske (Ritzau): Høje strømpriser medvirkede til stigende inflation i november",
+      "url": "https://www.berlingske.dk/business/hoeje-stroempriser-medvirkede-til-stigende-inflation-i-november",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "Reuters via Yahoo Finance: Novo cuts jobs at product strategy arm in Denmark (Reuters-Text, Nachdruck)",
+      "url": "https://finance.yahoo.com/healthcare/articles/novo-cuts-jobs-product-strategy-171532468.html",
+      "datum": "2026-12-01"
+    },
+    {
+      "titel": "Anadolu: Denmark to buy additional air defense systems, eyes missile production with France",
+      "url": "https://www.aa.com.tr/en/europe/denmark-to-buy-additional-air-defense-systems-eyes-missile-production-with-france/4163830",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Reuters via The Star: Greenland wants prosperity payoff from US and Danish military buildup",
+      "url": "https://www.thestar.com.my/news/world/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Wikipedia: Next Danish general election (abgerufen)",
+      "url": "https://en.wikipedia.org/wiki/Next_Danish_general_election",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Reuters via Euronext: Novo hikes outlook again as it speeds up Wegovy pill rollout",
+      "url": "https://live.euronext.com/en/financial-news/novo-hikes-outlook-again-it-speeds-wegovy-pill-rollout",
+      "datum": "2026-11-04"
+    },
+    {
+      "titel": "France 24: Students in Denmark to protest against financial aid cuts",
+      "url": "https://www.france24.com/en/live-news/20261104-students-in-denmark-to-protest-against-financial-aid-cuts",
+      "datum": "2026-11-04"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 22.12.2026 (Länder-Skeptiker-2). Bestätigt: Regierung Frederiksen III seit 03.06.2026 aus S, SF, Moderaten, Radikale Venstre, Minderheit mit Unterstützung von Einheitsliste/Alternative, 69 Tage Bildung, Hummelgaard/Løkke (Wikipedia, stabile Fakten); Wahl 24.03.2026, S 21,9 % (2022 27,5 %), Moderate 14 Sitze, kein Block mit Mehrheit (Wikipedia); Wahlfrist 23.03.2030 (Wikipedia); Podcast-Zitat vom 17.11. und Ruanda-Plan (Telegraph-Text gelesen, Le Monde nur als Snippet); BIP Q3 +0,9 % durch Pharma (DR); Inflation 2,3 % (Berlingske-Original); SAMP/T 8 Mrd. Kronen 2026–2035 (Anadolu-Original); Grönland-Abkommen, zwei Stützpunkte, 6 Mrd. Dollar (Reuters-Text über The Star); Steuern 25/60,5/22 inkl. Erklärung und 27-%-Sonderregel (PwC-Länderseite). Geändert: 'Rahmen 357,5 Mrd. Kronen' gestrichen (nur Israel Defense, nicht bestätigt); 'unterstützt Abschiebezentrum' präzisiert (Plan von fünf Ländern); erste BIP-Schätzung 0,8 % ergänzt; Steuerhinweis ergänzt; Protest-Thema (Studenten 04.11., friedlich) ergänzt. Ersetzt: RTTNews (2x) -> DR bzw. Reuters; Israel Defense -> Anadolu; Euronews-Yahoo -> Wikipedia (nur Wahlergebnis). Sozialer Frieden 4 bleibt, jetzt mit Beleg (nur friedliche Proteste). Unsicher: zwei Reuters/Telegraph-Texte nur über Yahoo-Nachdrucke erreichbar; Danmarks Statistik nicht direkt abgerufen."
+}

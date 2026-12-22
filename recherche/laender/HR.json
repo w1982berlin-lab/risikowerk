@@ -1,0 +1,65 @@
+{
+  "iso2": "HR",
+  "land": "Kroatien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Mitte Dezember 2026 zerbrach die Koalition von Ministerpräsident Andrej Plenković (HDZ) mit der rechten Heimatbewegung (DP). Am 22.12. meldete Plenković eine neue Mehrheit von 77 der 151 Abgeordneten; die Regierung bleibt also im Amt, aber knapp. Die Wirtschaft wächst moderat, die Inflation ist mit 4 % hoch und die Mieten sind stark gestiegen.",
+  "regierung": {
+    "regierung": "HDZ-geführte Regierung unter Ministerpräsident Andrej Plenković; neue Mehrheit von 77 Abgeordneten aus HDZ und Partnern, drei unabhängigen Abgeordneten sowie einzelnen Politikern der Heimatbewegung (DP), die trotz des Parteibeschlusses an der Seite der Regierung bleiben.",
+    "naechste_wahl": "2028",
+    "hinweis": "Spätestens 2028 (aus Legislaturperiode abgeleitet: vier Jahre, letzte Wahl im April 2024). Plenković hatte vorgezogene Wahlen nach dem Bruch zunächst nicht ausgeschlossen; nach der neuen Mehrheit nannte er die Regierung stabil. Das Parlament tagt laut bne IntelliNews erst wieder ab 15. Januar."
+  },
+  "themen": [
+    {"thema": "Koalitionsbruch und neue Mehrheit", "einschaetzung": "Plenković entließ am 14.12.2026 Landwirtschaftsminister David Vlajčić (DP) im Streit um eine Gedenkstätte für die 1991 getötete Familie Zec. Die DP beschloss daraufhin, dass alle ihre Regierungsmitglieder bis 18.12. zurücktreten. Am 22.12. meldete Plenković eine neue Mehrheit von 77 Abgeordneten und sagte, die Regierung sei stabil.", "wirkung": -1},
+    {"thema": "Wirtschaft", "einschaetzung": "Die EU-Kommission erwartet 2,1 % Wachstum in 2026 nach 3,5 % in 2025 und 2,4 % in 2027. Haushalte geben wegen anhaltender Preissteigerungen vorsichtiger aus, Investitionen wachsen deutlich langsamer.", "wirkung": 0},
+    {"thema": "Inflation", "einschaetzung": "Die Verbraucherpreise stiegen im November 2026 um 4,0 % zum Vorjahr (Oktober: 4,9 %). Die EU-Kommission erwartet 4,2 % für 2026 und 3,0 % für 2027.", "wirkung": -1},
+    {"thema": "Staatsfinanzen", "einschaetzung": "Das Defizit liegt laut EU-Kommission 2026 und 2027 bei etwa 2,8 % des BIP, die Schulden bei rund 55,7 % (2026). Das ist im EU-Vergleich solide.", "wirkung": 1},
+    {"thema": "Proteste junger Menschen", "einschaetzung": "Am 20.11.2026 boykottierten Schüler und Studenten den Unterricht, mit Kundgebungen in Zagreb, Osijek, Pula, Rijeka und Zadar (Teil einer europaweiten Aktion). Forderungen: mehr Wohnheimplätze, günstigeres Essen, Umweltschutz und gegen verpflichtende Wehrausbildung.", "wirkung": 0},
+    {"thema": "Streit mit Montenegro", "einschaetzung": "Kroatien verlangt, dass offene Fragen (Vermisste aus dem Krieg 1991, Entschädigungen, Grenze) vor Montenegros EU-Beitrittsvertrag gelöst werden. Montenegros Präsident lehnt weitere Zugeständnisse ab und spricht von Ultimaten.", "wirkung": 0}
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Regierung hat nach dem Koalitionsbruch schnell eine neue, aber sehr knappe Mehrheit gefunden (77 von 151). Die Staatsfinanzen sind solide, das Wachstum ist moderat. Hohe Inflation und gestiegene Mieten belasten die Haushalte. Außer dem Schul- und Studentenstreik vom 20.11. wurden keine größeren Streiks oder Proteste gefunden.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 25.0,
+    "einkommensteuer_spitze_prozent": 33.0,
+    "koerperschaftsteuer_prozent": 18.0,
+    "stand": "2026",
+    "quellen_idx": [0, 1, 2]
+  },
+  "kosten_hinweise": [
+    {"thema": "Miete", "text": "Laut Eurostat stiegen die Mieten vom 2. Quartal 2025 bis zum 2. Quartal 2026 um 40,1 %, vor allem weil Zagreb die Sozialmieten erhöhte; im August 2026 lag der Jahresanstieg nur noch bei 4,3 %.", "quellen_idx": [7]},
+    {"thema": "Allgemein", "text": "Die Inflation lag im November 2026 bei 4,0 %; günstiger als im Vormonat wurden Verkehr, Kleidung und Haushaltswaren.", "quellen_idx": [6]},
+    {"thema": "Steuern", "text": "Die Einkommensteuer hängt vom Wohnort ab: Die Gemeinden legen einen unteren Satz (15–23 %) und einen oberen Satz (25–33 %, ab 60.000 Euro Jahreseinkommen) fest; 33 % ist der höchste mögliche Satz (Zagreb). Kleine Firmen bis 1 Mio. Euro Umsatz zahlen 10 % statt 18 % Körperschaftsteuer.", "quellen_idx": [0, 1]}
+  ],
+  "risiken": [
+    "Sehr knappe Parlamentsmehrheit nach dem Koalitionsbruch",
+    "Hohe Inflation im Euroraum-Vergleich",
+    "Stark gestiegene Mieten",
+    "Deutlich langsamere Investitionen wegen höherer Kosten und Unsicherheit"
+  ],
+  "chancen": [
+    "Solide Staatsfinanzen mit Defizit unter 3 % des BIP",
+    "Wachstum von über 2 % erwartet",
+    "Inflation soll 2027 sinken"
+  ],
+  "quellen": [
+    {"titel": "PwC Worldwide Tax Summaries: Croatia – Taxes on personal income (Sätze je Gemeinde, höchstens 33 % in Zagreb)", "url": "https://taxsummaries.pwc.com/croatia/individual/taxes-on-personal-income", "datum": "2026-08-27"},
+    {"titel": "PwC Worldwide Tax Summaries: Croatia – Taxes on corporate income (18 %, 10 % bis 1 Mio. Euro Umsatz)", "url": "https://taxsummaries.pwc.com/croatia/corporate/taxes-on-corporate-income", "datum": "2026-08-27"},
+    {"titel": "PwC Worldwide Tax Summaries: Croatia – Other taxes (VAT)", "url": "https://taxsummaries.pwc.com/croatia/corporate/other-taxes", "datum": "2026-08-27"},
+    {"titel": "bne IntelliNews: Croatia's ruling coalition faces collapse as Homeland Movement demands ministers resign", "url": "https://www.intellinews.com/croatias-ruling-coalition-faces-collapse-as-homeland-movement-demands-ministers-resign/", "datum": "2026-12-16"},
+    {"titel": "Novi list: Plenković ima novu većinu. Čini ju 77 zastupnika", "url": "https://www.novilist.hr/novosti/hrvatska/plenkovic-ima-novu-vecinu-cini-ju-77-zastupnika-evo-tko-mu-se-sve-pridruzio-gl/", "datum": "2026-12-22"},
+    {"titel": "Europäische Kommission: Economic forecast for Croatia (Herbst 2026)", "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/croatia/economic-forecast-croatia_en", "datum": "2026-11-17"},
+    {"titel": "bne IntelliNews: Croatia's consumer inflation slows to 4% in November", "url": "https://www.intellinews.com/croatias-consumer-inflation-slows-to-4-in-november/", "datum": "2026-12-15"},
+    {"titel": "Euronews: Which European countries are hit the hardest by annual rent inflation and why?", "url": "https://www.euronews.com/2026/10/12/which-european-countries-are-hit-the-hardest-by-annual-rent-inflation-and-why", "datum": "2026-10-12"},
+    {"titel": "B92: Croatian students and high schoolers join the protests", "url": "https://www.b92.net/english/region/286589/high-school-and-university-students-hold-protests-across-croatia-today/vest", "datum": "2026-11-20"},
+    {"titel": "Balkan Insight: Montenegro-Croatia Dispute Escalates as Accession Talks Near Closure", "url": "https://balkaninsight.com/2026/12/10/montenegro-croatia-dispute-escalates-as-accession-talks-near-closure/", "datum": "2026-12-10"},
+    {"titel": "SeeNews: Croatia's annual inflation slows down to 4% in Nov – final data (Oktober: 4,9 %)", "url": "https://seenews.com/news/croatias-annual-inflation-slows-down-to-4-percent-in-nov-final-data-1306772", "datum": "2026-12-15"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-2). Bestätigt: Entlassung von Landwirtschaftsminister Vlajčić am 14.12., Streit um Zec-Gedenkstätte, DP-Beschluss zum Rücktritt ihrer Regierungsmitglieder bis 18.12., Plenković schloss Neuwahlen zunächst nicht aus (bne IntelliNews); neue Mehrheit von 77 Abgeordneten am 22.12. mit drei Unabhängigen und einzelnen DP-Politikern, Zitat 'Regierung ist stabil' (Novi list, Original geprüft); EU-Herbstprognose (Wachstum 3,5/2,1/2,4 %, Inflation 4,2/3,0 %, Defizit 2,8 %, Schulden 55,7 %); Inflation Nov. 4,0 % (bne) und Okt. 4,9 % (SeeNews, neu als Quelle); Mieten +40,1 % und August 4,3 % (Euronews/Eurostat); Schülerstreik 20.11. (B92); Montenegro-Streit (Balkan Insight). Steuern: MwSt 25, KSt 18 mit PwC abgeglichen; ESt-Spitze 33 % ist der höchste Gemeindesatz (Zagreb), Erklärung als Kosten-Hinweis ergänzt. Geändert: Schuldenquote 55,5 % -> 55,7 %; Oktober-Inflation jetzt belegt; 'DP verließ die Regierung' präzisiert (Parteibeschluss, einzelne DP-Politiker bleiben); Montenegro-Aussage an Quelle angepasst. Proteste/Streiks: kurze Suche ergab nur den Jugendstreik vom 20.11., daher sozialer_frieden in der Mitte (3) belassen. Unsicher: genaue Zusammensetzung der 77 (Minderheitenvertreter nicht einzeln geprüft); die Lage kann sich bis zur Parlamentssitzung im Januar ändern. naechste_wahl aus Legislaturperiode abgeleitet."
+}

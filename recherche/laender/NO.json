@@ -1,0 +1,164 @@
+{
+  "iso2": "NO",
+  "land": "Norwegen",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Norwegen wird von einer Minderheitsregierung der Arbeiterpartei unter Jonas Gahr Støre regiert. Der Haushalt 2027 kam am 7. Dezember erst nach Verhandlungen über das Wochenende mit vier Mitte-links-Parteien zustande. Die registrierte Arbeitslosigkeit ist mit 2,0 % sehr niedrig, aber die Inflation liegt über dem Ziel und die Notenbank hält den Leitzins bei 4,5 % und hält eine weitere Erhöhung für wahrscheinlich nötig.",
+  "regierung": {
+    "regierung": "Minderheitsregierung der Arbeiterpartei unter Ministerpräsident Jonas Gahr Støre; Haushaltsmehrheit mit Zentrumspartei, Sozialistischer Linkspartei, Roten und Grünen (MDG).",
+    "naechste_wahl": "2029-09",
+    "hinweis": "Die nächste Storting-Wahl ist laut Wikipedia für den 10. oder 17. September 2029 vorgesehen (vierjährige Wahlperiode, Wahl zuletzt 2025). Die Arbeiterpartei hat allein 53 von 169 Sitzen."
+  },
+  "themen": [
+    {
+      "thema": "Haushalt und Regierung",
+      "einschaetzung": "Am 7. Dezember einigte sich die Regierung mit Zentrumspartei, Sozialistischer Linkspartei, Roten und Grünen auf den Haushalt 2027. Die Grünen setzten mehr Schutz der Arktis durch: Die Grenze für Ölbohrungen in der Barentssee rückt nach Süden, der Schutzanteil steigt von 6,5 % auf 17 %. Dazu kommen 2 Mrd. Kronen für Kitas und eine kleine Senkung der Dieselsteuer. Ohne Einigung hätte die Fortschrittspartei einen eigenen Haushalt vorgelegt.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Ölfonds und Staatsfinanzen",
+      "einschaetzung": "Die Regierung will laut Haushaltsentwurf (Oktober) 2027 rund 608,4 Mrd. Kronen aus dem staatlichen Pensionsfonds (Ölfonds) entnehmen, das sind 2,7 % des Fondswerts. Für 2027 erwartet sie ein BIP-Wachstum von 1,7 % (2026: 1,1 %).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Zinsen und Inflation",
+      "einschaetzung": "Norges Bank hielt den Leitzins am 17. Dezember bei 4,5 %, nachdem sie ihn 2026 zweimal erhöht hatte. Die Inflation lag zuletzt bei 3,3 %, die Kerninflation im November bei 3 % (Ziel 2 %). Die Notenbankchefin hält eine weitere Erhöhung für wahrscheinlich notwendig.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Arbeitsmarkt",
+      "einschaetzung": "Im Dezember waren 60.100 Personen bei NAV als ganz arbeitslos gemeldet, 2,0 % der Erwerbspersonen. Allerdings planen laut einer Umfrage 22 % der Mitglieder des Arbeitgeberverbands NHO, in den nächsten drei Monaten Personal abzubauen – so viele wie seit 2020 nicht.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wohnen",
+      "einschaetzung": "Die Hauspreise sinken in manchen Gegenden; der Verkauf von Wohnungen dauert in vielen Städten einen Monat oder länger.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Handel und Energieexporte",
+      "einschaetzung": "Der Handelsüberschuss lag im November bei 120,6 Mrd. Kronen, mehr als dreimal so hoch wie ein Jahr zuvor – wegen hoher Preise für Öl, Gas und Strom.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Streik in privaten Kitas",
+      "einschaetzung": "Seit 8. Dezember streiken Beschäftigte privater Kitas (FUS) im Streit um Betriebsrenten; derzeit 648 Beschäftigte in 56 Kitas, ab 4. Januar sollen es 864 sein. Der Streik betrifft einen begrenzten Bereich.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 1,
+    "begruendung": "Die Minderheitsregierung muss jeden Haushalt mit mehreren Parteien aushandeln; im Dezember gelang das erst nach langen Verhandlungen. Wirtschaftlich ist Norwegen durch den Ölfonds, hohe Energieexporte und sehr niedrige Arbeitslosigkeit gut abgesichert; Belastungen sind hohe Zinsen, Inflation über dem Ziel und geplanter Stellenabbau in Firmen. Es gibt einen begrenzten Streik in privaten Kitas, aber keine Berichte über große Proteste.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 25.0,
+    "einkommensteuer_spitze_prozent": 39.8,
+    "koerperschaftsteuer_prozent": 22.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      9
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Wohnen",
+      "text": "Laut News in English sinken die Hauspreise in manchen Gegenden, und der Verkauf dauert in vielen Städten einen Monat oder länger; der Leitzins liegt bei 4,5 %.",
+      "quellen_idx": [
+        5
+      ]
+    },
+    {
+      "thema": "Lebenshaltung",
+      "text": "Die Inflation lag zuletzt bei 3,3 % und damit deutlich über dem Ziel von 2 %; Norges Bank hält eine weitere Zinserhöhung für wahrscheinlich nötig.",
+      "quellen_idx": [
+        4,
+        5
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Der Spitzensatz von 39,8 % setzt sich laut PwC aus 22 % Steuer auf das allgemeine Einkommen und 17,8 % Stufensteuer (über 1.467.200 Kronen, 2026) zusammen; Sozialversicherungsbeiträge der Arbeitnehmer sind darin nicht enthalten.",
+      "quellen_idx": [
+        1,
+        9
+      ]
+    }
+  ],
+  "risiken": [
+    "Minderheitsregierung, Haushalte nur mit mehreren Partnern",
+    "Weitere Zinserhöhung durch Norges Bank wahrscheinlich",
+    "Viele Firmen planen Stellenabbau",
+    "Abhängigkeit von Öl- und Gaspreisen; strengere Regeln für Bohrungen in der Arktis"
+  ],
+  "chancen": [
+    "Sehr niedrige Arbeitslosigkeit (2,0 %)",
+    "Großer Ölfonds als Polster für den Staatshaushalt",
+    "Hoher Handelsüberschuss durch Energieexporte",
+    "Regierung erwartet für 2027 mehr Wachstum (1,7 %)"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates – 22 % + 17,8 % Stufensteuer (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates – 22 %, 25 % für bestimmte Finanzfirmen (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "News in English: Norway's Greens secure new Arctic protection, and the government",
+      "url": "https://www.newsinenglish.no/2026/12/07/norways-greens-secure-new-arctic-protection-and-the-government/",
+      "datum": "2026-12-07"
+    },
+    {
+      "titel": "RTÉ: Norway central bank keeps rate on hold, may hike again",
+      "url": "https://www.rte.ie/news/business/2026/1217/1603217-norway-keeps-rates-on-hold/",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "News in English: Interest rates still likely to rise",
+      "url": "https://www.newsinenglish.no/2026/12/17/interest-rates-still-likely-to-rise/",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Adresseavisen: Nav: Stabil arbeidsledighet i desember",
+      "url": "https://www.adressa.no/nyheter/innenriks/i/R1yoOx/nav-stabil-arbeidsledighet-i-desember",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "OilPrice.com: Norway Plans to Tap $63.7 Billion From Its Oil Fund in 2027 (Haushaltsentwurf, ältere Referenz)",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Norway-Plans-to-Tap-637-Billion-From-Its-Oil-Fund-in-2027.html",
+      "datum": "2026-10-07"
+    },
+    {
+      "titel": "Wikipedia: Next Norwegian parliamentary election (Wahltermin, Sitzverteilung; abgerufen)",
+      "url": "https://en.wikipedia.org/wiki/Next_Norwegian_parliamentary_election",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Norway – Individual taxes on personal income (22 % + Stufensteuer bis 17,8 %; geprüft 22.12.2026)",
+      "url": "https://taxsummaries.pwc.com/norway/individual/taxes-on-personal-income",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "The Local Norway: Norwegian kindergarten strike to escalate after New Year",
+      "url": "https://www.thelocal.no/20261218/norwegian-kindergarten-strike-to-escalate-after-new-year",
+      "datum": "2026-12-18"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 22.12.2026 (Länder-Skeptiker-2). Haushaltseinigung vom 7.12. mit Sp, SV, Rødt, MDG und Details (6,5 -> 17 %, 2 Mrd. Kronen Kitas, Dieselsteuer) in News in English bestätigt; 'Nachtsitzung' und 'knapp einer Krise entgangen' waren nicht belegt und wurden abgeschwächt (Quelle: Verhandlungen übers Wochenende, sonst eigener Haushalt der Fortschrittspartei). Minderheitsregierung der Arbeiterpartei (53 von 169 Sitzen) und Wahltermin 10. oder 17.9.2029 über Wikipedia (stabile Fakten). Zahlen geprüft: Leitzins 4,5 %, zwei Erhöhungen 2026, Kerninflation 3 % (RTÉ), Inflation 3,3 %, NHO 22 %, Handelsüberschuss 120,6 Mrd. Kronen (News in English), NAV 60.100 / 2,0 % (Adresseavisen; Datum auf 18.12. korrigiert), Ölfonds 608,4 Mrd. / 2,7 %, BIP 1,1/1,7 % (OilPrice, Oktober – ältere Referenz; 'wie 2026' gestrichen, nicht belegt). Steuern: MwSt 25 %, KSt 22 %, Einkommensteuer 39,8 % = 22 % + 17,8 % Stufensteuer (PwC-Länderseite ergänzt), ohne Sozialbeiträge. Sozialer Frieden: Suche fand einen begrenzten Kita-Streik (seit 8.12., 648 -> ab 4.1. 864 Beschäftigte) – als Thema ergänzt, Wert 4 beibehalten, da kein breiter Konflikt. Unsicher: Norges Bank/NAV/SSB nicht direkt abgerufen; News in English und OilPrice sind Sekundärquellen."
+}

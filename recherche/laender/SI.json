@@ -1,0 +1,63 @@
+{
+  "iso2": "SI",
+  "land": "Slowenien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Nach einer knappen Wahl im März 2026 regiert seit Mai eine rechte Koalition unter Janez Janša. Die Wähler haben im Herbst 2026 zwei Vorhaben der Regierung per Volksabstimmung gestoppt, zuletzt am 6. Dezember ein großes Steuer- und Sozialpaket. Die Wirtschaft wächst gut und die Arbeitslosigkeit ist sehr niedrig, aber das Defizit soll 2027 laut EU-Kommission deutlich steigen.",
+  "regierung": {
+    "regierung": "Koalition unter Ministerpräsident Janez Janša (SDS) mit der gemeinsamen Liste von Neues Slowenien (NSi), Slowenischer Volkspartei (SLS) und Fokus sowie den Demokraten (Demokrati); die Partei Resni.ca unterstützt die Regierung. Janša wurde am 22.05.2026 vom Parlament gewählt.",
+    "naechste_wahl": "2030",
+    "hinweis": "Spätestens 2030 (aus Legislaturperiode abgeleitet: vier Jahre, letzte Wahl am 22.03.2026). Bei der Wahl lag die Freiheitsbewegung des früheren Regierungschefs Robert Golob mit 28,7 % knapp vor Janšas SDS (27,9 %); sie ist nun in der Opposition. Ohne Resni.ca (5 Sitze) hätte die Koalition laut Wahlergebnis keine eigene Mehrheit im 90-köpfigen Parlament."
+  },
+  "themen": [
+    {"thema": "Volksabstimmungen bremsen die Regierung", "einschaetzung": "Am 6.12.2026 lehnten 58,71 % ein Gesetzespaket ab (Beteiligung 49,15 %). Es sah u. a. weniger Mehrwertsteuer auf Grundnahrungsmittel, Steuererleichterungen auf Mieteinnahmen und eine Obergrenze bei Sozialbeiträgen für Gutverdiener über 7.500 Euro im Monat vor. Am 11. Oktober scheiterte bereits eine Änderung des Gesetzes über parlamentarische Untersuchungen (51,26 % dagegen).", "wirkung": -1},
+    {"thema": "Kritik an Regierungsstil", "einschaetzung": "Kritiker werfen Janša vor, Orbáns Weg zu kopieren. Die Regierung schlug im November vor, aus dem Ausland finanzierte Organisationen von Wahl- und Abstimmungskampagnen auszuschließen. Die Wähler behielten per Abstimmung die Rundfunkgebühr, die die Regierung abschaffen wollte.", "wirkung": -1},
+    {"thema": "Wirtschaft und Arbeitsmarkt", "einschaetzung": "Die EU-Kommission erwartet 3,9 % Wachstum in 2026 und 2,9 % in 2027. Die Arbeitslosenquote bleibt bei etwa 3,8 %, die Beschäftigung steigt 2026 nur noch leicht (+0,2 %). Die Löhne steigen 2026 um 7,4 %.", "wirkung": 1},
+    {"thema": "Staatsfinanzen", "einschaetzung": "Das Defizit soll laut EU-Kommission von 2,9 % (2026) auf 4,5 % des BIP (2027) steigen, auch wegen neuer Entlastungen wie niedrigerer Mehrwertsteuer und Beitragsobergrenzen. Die Prognose stammt vom 17.11., also vor der Volksabstimmung, in der ein Teil dieser Maßnahmen abgelehnt wurde. Die Schulden liegen bei rund 65 % des BIP.", "wirkung": -1},
+    {"thema": "Inflation", "einschaetzung": "Die EU-Kommission erwartet 3,4 % Inflation in 2026 wegen Energiepreisen und Löhnen, danach einen Rückgang auf 2,4 % in 2027.", "wirkung": 0},
+    {"thema": "Gewerkschaften und Zivilgesellschaft", "einschaetzung": "Gewerkschaften sammelten über 40.000 Unterschriften und erzwangen so die Volksabstimmung im Dezember. Sie sind ein starkes Gegengewicht zur Regierung.", "wirkung": 0}
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Wirtschaft ist stark mit hohem Wachstum und sehr niedriger Arbeitslosigkeit. Politisch ist das Land gespalten: Die Mehrparteien-Koalition ist auf die Unterstützung von Resni.ca angewiesen, verlor zwei Volksabstimmungen und ihr Kurs ist umstritten. Das steigende Defizit ist ein zusätzliches Risiko. Zu größeren Streiks oder Protesten in den letzten Wochen wurden keine Berichte gefunden.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 22.0,
+    "einkommensteuer_spitze_prozent": 50.0,
+    "koerperschaftsteuer_prozent": 22.0,
+    "stand": "2026",
+    "quellen_idx": [0, 1, 2]
+  },
+  "kosten_hinweise": [
+    {"thema": "Miete", "text": "Laut Eurostat stiegen die Mieten vom 2. Quartal 2025 bis zum 2. Quartal 2026 um 10 %, der dritthöchste Anstieg in der EU (inflationsbereinigt gut 6 %; EU: 3 %).", "quellen_idx": [7]},
+    {"thema": "Allgemein", "text": "Die EU-Kommission erwartet für 2026 eine Inflation von 3,4 %, getrieben von Energiepreisen und Löhnen.", "quellen_idx": [6]}
+  ],
+  "risiken": [
+    "Politische Spaltung und umstrittener Regierungskurs",
+    "Steigendes Haushaltsdefizit ab 2027",
+    "Stark steigende Mieten",
+    "Unsicherheit über Steuer- und Sozialreformen nach dem Nein im Referendum"
+  ],
+  "chancen": [
+    "Hohes Wachstum (EU-Kommission: 3,9 % in 2026)",
+    "Sehr niedrige Arbeitslosigkeit (rund 3,8 %)",
+    "Starke direkte Demokratie als Kontrolle der Regierung",
+    "Inflation soll 2027 sinken"
+  ],
+  "quellen": [
+    {"titel": "PwC Worldwide Tax Summaries: Slovenia – Taxes on personal income", "url": "https://taxsummaries.pwc.com/slovenia/individual/taxes-on-personal-income", "datum": "2026-07-15"},
+    {"titel": "PwC Worldwide Tax Summaries: Slovenia – Taxes on corporate income", "url": "https://taxsummaries.pwc.com/slovenia/corporate/taxes-on-corporate-income", "datum": "2026-07-15"},
+    {"titel": "PwC Worldwide Tax Summaries: Slovenia – Other taxes (VAT)", "url": "https://taxsummaries.pwc.com/slovenia/corporate/other-taxes", "datum": "2026-07-15"},
+    {"titel": "EUobserver: Flurry of public referendums keep Slovenia's Janša in check, as he tries to copy Orbán playbook (teils Bezahlschranke)", "url": "https://euobserver.com/254783/flurry-of-public-referendums-keep-slovenias-jansa-in-check-as-he-tries-to-copy-orban-playbook/", "datum": "2026-12-09"},
+    {"titel": "bne IntelliNews: Slovenian voters reject Janša-backed tax and welfare reform package in referendum", "url": "https://www.intellinews.com/slovenian-voters-reject-jansa-backed-tax-and-welfare-reform-package-in-referendum/", "datum": "2026-12-07"},
+    {"titel": "Wikipedia: 2026 Slovenian parliamentary election (abgerufen; nur für Wahlergebnis und Regierungsbildung genutzt)", "url": "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election", "datum": "2026-12-22"},
+    {"titel": "Europäische Kommission: Economic forecast for Slovenia (Herbst 2026)", "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/slovenia/economic-forecast-slovenia_en", "datum": "2026-11-17"},
+    {"titel": "Euronews: Which European countries are hit the hardest by annual rent inflation and why?", "url": "https://www.euronews.com/2026/10/12/which-european-countries-are-hit-the-hardest-by-annual-rent-inflation-and-why", "datum": "2026-10-12"},
+    {"titel": "Politico Europe: Slovenia's ruling liberals defeat populists in photo-finish election", "url": "https://www.politico.eu/article/slovenia-election-result-robert-golob-janez-jansa/", "datum": "2026-03-22"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-2). Bestätigt: Janša seit Mai 2026 im Amt (EUobserver; laut Wikipedia am 22.05.2026 mit 51 Stimmen gewählt), Referendum 06.12. mit 58,71 % Nein und 49,15 % Beteiligung, Inhalte des Pakets, 40.000 Unterschriften der Gewerkschaften, Referendum 11.10. (51,26 % Nein) – bne IntelliNews (Original statt Yahoo-Nachdruck); Vorschlag zu auslandsfinanzierten Organisationen und Rundfunkgebühr (EUobserver); EU-Herbstprognose (3,9/2,9 % Wachstum, Inflation 3,4/2,4 %, Arbeitslosigkeit 3,8 %, Löhne 7,4 %, Defizit 2,9/4,5 %, Schulden 64,5 %); Mieten +10 % (Euronews/Eurostat); Wahlergebnis GS 28,66 % vor SDS 27,88 % (Wikipedia, Politico-Seite nicht abrufbar). Steuern 22/50/22 mit PwC-Übersicht abgeglichen. Geändert: Yahoo-Nachdrucke ersetzt (bne-Original) bzw. gestrichen (AP); 'Beschäftigung auf Rekordniveau' und 'Rekordbeschäftigung' gestrichen (Kommission: nur +0,2 %); Koalition genauer beschrieben (Resni.ca nur Unterstützung, laut Wikipedia nicht formell Teil der Regierung; 'Sechs-Parteien-Koalition' ersetzt); Hinweis ergänzt, dass die Defizitprognose vor dem Referendum entstand; Oktober-Referendum mit Ergebnis ergänzt. Unsicher: genaue Sitzverteilung der Koalition (Wikipedia-Angaben teils widersprüchlich); EUobserver nur teilweise lesbar. Ein Bing-Treffer 'Regierung Janša gestürzt' war ein Artikel von 2013 (falsches Datum im Feed) und wurde verworfen. naechste_wahl aus Legislaturperiode abgeleitet."
+}

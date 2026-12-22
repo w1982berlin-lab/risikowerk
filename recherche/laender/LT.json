@@ -1,0 +1,207 @@
+{
+  "iso2": "LT",
+  "land": "Litauen",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Seit Juli 2026 regiert Premier Mindaugas Sinkevičius (Sozialdemokraten) mit einer neuen Drei-Parteien-Koalition, die 75 von 141 Sitzen hat. Er ist schon der dritte sozialdemokratische Premier seit der Wahl 2024 und löste Inga Ruginienė ab. Die Sozialdemokraten sind in Umfragen auf Platz drei gefallen. Litauen gibt 5 % des BIP für Verteidigung aus, nimmt dafür ein Defizit über der EU-Grenze in Kauf und hat mit 6,0 % (gemeinsam mit Bulgarien) die höchste Inflation im Euroraum. Schmuggelballons aus Belarus bleiben ein Sicherheitsproblem. Ab Januar 2027 hat Litauen den EU-Ratsvorsitz.",
+  "regierung": {
+    "regierung": "Koalition aus Sozialdemokraten, Demokraten 'Für Litauen' und der Fraktion der Bauern und Christlichen Familien (75 Sitze von 141). Premier ist Mindaugas Sinkevičius (Sozialdemokraten), vom Parlament am 30.6.2026 bestätigt; Regierungsprogramm und Kabinett wurden am 14.7.2026 gebilligt.",
+    "naechste_wahl": "2028",
+    "hinweis": "Seimas-Wahl spätestens 2028 (aus Legislaturperiode abgeleitet: vier Jahre laut Verfassung, letzte Wahl im Oktober 2024). Die populistische Partei 'Morgenröte von Nemunas' wurde im Juni 2026 aus der Koalition ausgeschlossen. Umfrage Dezember 2026 (Delfi, laut LRT): Konservative 16,7 %, Liberale 8,7 %, Sozialdemokraten 7,9 %."
+  },
+  "themen": [
+    {
+      "thema": "Regierungswechsel",
+      "einschaetzung": "Sinkevičius ist der dritte Premier seit der Wahl 2024 (Euronews). Die Koalition hat eine klare Mehrheit und verspricht, öffentliche interne Konflikte zu vermeiden. Bei Wertefragen (z. B. eingetragene Partnerschaften) sind die Partner uneins.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Verteidigung",
+      "einschaetzung": "Der Haushalt 2027 sieht mehr als 4,8 Mrd. Euro für Verteidigung vor (5 % des BIP). 2026 war der Betrag etwas kleiner, der Anteil an der Wirtschaft mit 5,38 % aber höher. Geplant sind eine eigene Heeresdivision und die Stationierung einer deutschen Brigade. Aus dem EU-Programm SAFE (Kredite) hat Litauen 2026 über 1,8 Mrd. Euro erhalten.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Haushalt und Schulden",
+      "einschaetzung": "Defizit 2027 laut Haushalt 3,9 % des BIP (über der EU-Grenze von 3 %), Staatsschulden 48,2 %. Laut Opposition wird ein Fünftel der Ausgaben über Kredite finanziert. Ein Plan, die Haushaltsdisziplin spätestens bis 2034 wiederherzustellen, soll im Frühjahr 2027 kommen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Einkommen und Steuern",
+      "einschaetzung": "Ab Januar 2027 steigt der Mindestlohn um 8 % auf 1.245 Euro brutto, die durchschnittliche Altersrente um 10,4 % auf 825 Euro. Gegenfinanziert wird unter anderem mit höheren Steuern auf Lotterien (20 %) und Glücksspiel (30 %) ab Juli 2027, doppelten Verbrauchsteuern auf Süßgetränke, höheren Verbrauchsteuern auf Diesel und Flüssiggas sowie einer Übergewinnsteuer von 36 % auf Ölfirmen ab 2027.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Die Inflation lag im November 2026 laut Eurostat bei 6,0 % und damit gleichauf mit Bulgarien am höchsten im Euroraum.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Sicherheit / Belarus",
+      "einschaetzung": "Am 19.12.2026 traf ein Schmuggelballon mit Zigaretten aus Belarus ein geparktes Flugzeug am Flughafen Kaunas (kein Schaden). Litauische Stellen sprechen von einem 'hybriden Angriff' durch Belarus. Im Mai 2026 musste der Flughafen Vilnius wegen einer Drohne geschlossen werden.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Lehrerstreik",
+      "einschaetzung": "Anfang Dezember 2026 lief ein unbefristeter Lehrerstreik; laut Gewerkschaft beteiligten sich rund 150 Schulen und 1.500 Lehrkräfte, mit sinkender Tendenz. Die Regierung verweist auf 7,56 % mehr Gehalt ab 2027.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Koalition hat eine solide Mehrheit, aber Sinkevičius ist schon der dritte Premier seit 2024, und die Regierungspartei verliert in Umfragen. Löhne und Renten steigen deutlich. Dagegen stehen die höchste Inflation im Euroraum, ein Defizit über der EU-Grenze und ein Lehrerstreik. Die hybriden Bedrohungen aus Belarus und Russland bleiben ein Risiko. Insgesamt neutral.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 21.0,
+    "einkommensteuer_spitze_prozent": 32.0,
+    "koerperschaftsteuer_prozent": 17.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      19,
+      20
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Strom für Haushalte war im ersten Halbjahr 2026 in Euro um 10,6 % teurer als im zweiten Halbjahr 2025 (Eurostat über Euronews), einer der stärksten Anstiege in der EU. Laut LRT steigen die Heiz- und Stromrechnungen.",
+      "quellen_idx": [
+        11,
+        14
+      ]
+    },
+    {
+      "thema": "Einkommen",
+      "text": "Der Mindestlohn steigt im Januar 2027 auf 1.245 Euro brutto im Monat, die durchschnittliche Altersrente auf 825 Euro.",
+      "quellen_idx": [
+        6
+      ]
+    }
+  ],
+  "risiken": [
+    "Höchste Inflation im Euroraum (gemeinsam mit Bulgarien)",
+    "Defizit über der EU-Grenze, steigende Schulden durch Verteidigung",
+    "Hybride Angriffe aus Belarus (Ballons, Drohnen)",
+    "Schwache Umfragewerte der Regierungspartei, häufige Wechsel an der Regierungsspitze"
+  ],
+  "chancen": [
+    "Deutlich steigende Mindestlöhne und Renten stärken die Kaufkraft",
+    "Große Verteidigungsinvestitionen (deutsche Brigade, SAFE-Kredite)",
+    "EU-Ratsvorsitz ab Januar 2027",
+    "Koalition mit klarer Mehrheit (75 von 141 Sitzen)"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Value-added tax (VAT) rates (Lithuania)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Corporate income tax (CIT) rates (Lithuania)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Personal income tax (PIT) rates (Lithuania)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "Politico Europe: Lithuania’s prime minister to be replaced by head of ruling party",
+      "url": "https://www.politico.eu/article/lithuania-ruling-social-democrats-announce-new-prime-minister-mindaugas-sinkevicius/",
+      "datum": "2026-06-16"
+    },
+    {
+      "titel": "LRT: Three Lithuanian parties sign coalition deal, form 75-seat majority in Seimas",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2964048/three-lithuanian-parties-sign-coalition-deal-form-75-seat-majority-in-seimas",
+      "datum": "2026-06-18"
+    },
+    {
+      "titel": "LRT: Lithuania’s ruling Social Democrats fall to third place in party popularity poll",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3139065/lithuania-s-ruling-social-democrats-fall-to-third-place-in-party-popularity-poll",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "LRT: Lithuania’s Seimas approves 2027 budget with 3.9% deficit and record defence spending",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3152299/lithuania-s-seimas-approves-2027-budget-with-3-9-deficit-and-record-defence-spending",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "LRT: Lithuania’s 2027 budget – 5% for defence, growing government deficit",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3084074/lithuania-s-2027-budget-5-for-defence-growing-government-deficit",
+      "datum": "2026-10-16"
+    },
+    {
+      "titel": "Novinite: Bulgaria and Lithuania Record Eurozone's Highest Annual Inflation",
+      "url": "https://www.novinite.com/articles/242137/Bulgaria+and+Lithuania+Record+Eurozone%27s+Highest+Annual+Inflation",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Rapporteur: Lithuania approves windfall profits tax on oil to fund defence spending",
+      "url": "https://www.rapporteur.com/news/lithuania-approves-windfall-profits-tax-on-oil-to-fund-defence-spending/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "The Kyiv Independent: Belarus smuggler balloon hits Ryanair plane in Lithuania airport",
+      "url": "https://kyivindependent.com/belarus-smuggler-balloon-hits-ryanair-plane-in-lithuania-airport/",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026 – who pays the most?",
+      "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+      "datum": "2026-11-12"
+    },
+    {
+      "titel": "Europäische Kommission (DG DEFIS): Latvia, Lithuania, and Romania receive payments worth over €2.1 billion under SAFE instrument",
+      "url": "https://defence-industry-space.ec.europa.eu/latvia-lithuania-and-romania-receive-payments-worth-over-eur21-billion-under-safe-instrument-2026-12-15_en",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "Verfassung der Republik Litauen (englisch, Constitute Project), Art. 55 und 57",
+      "url": "https://www.constituteproject.org/constitution/Lithuania_2019",
+      "datum": "2019-01-01"
+    },
+    {
+      "titel": "LRT: Rising prices fail to curb Lithuanian shoppers’ Black Friday fever",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3127151/rising-prices-fail-to-curb-lithuanian-shoppers-black-friday-fever",
+      "datum": "2026-11-27"
+    },
+    {
+      "titel": "Euronews via MSN: Lithuania's parliament approves Sinkevičius as prime minister",
+      "url": "https://www.msn.com/en-gb/news/other/lithuania-s-parliament-approves-sinkevi%C4%8Dius-as-prime-minister/ar-AA26SIN6",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "LRT: Seimas approves Sinkevičius’ government program, new cabinet sworn in",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2990220/seimas-approves-sinkevicius-government-program-new-cabinet-sworn-in",
+      "datum": "2026-07-14"
+    },
+    {
+      "titel": "Delfi EN (Elta): Striking teachers hold rally in Vilnius",
+      "url": "https://www.delfi.lt/en/politics/striking-teachers-hold-rally-in-vilnius-120342023",
+      "datum": "2026-12-01"
+    },
+    {
+      "titel": "Eurostat Euro indicators: Annual inflation down to 3.7% in the euro area (November 2026)",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Europäische Union – Your Europe: VAT rates in EU countries (Stand der Seite: 13.07.2026)",
+      "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "datum": "2026-07-13"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Lithuania, Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/lithuania/individual/taxes-on-personal-income",
+      "datum": "2026-11-25"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): Politico, LRT (Koalition, Regierungsprogramm 14.7., Umfrage, Haushalt 2027, Entwurf Oktober, Black Friday), Euronews (über MSN), Rapporteur/AFP, Kyiv Independent, Delfi/Elta, Novinite, Euronews (Strompreise), EU-Kommission (SAFE), Eurostat (HVPI), PwC (Quick Charts + Einzelseite), EU-Portal Your Europe. Bestätigt: Sinkevičius am 30.6.2026 bestätigt, Kabinett/Programm am 14.7.2026; Koalition 75 von 141 Sitzen; Verteidigung 2027 über 4,8 Mrd. Euro = 5 % des BIP (2026: 5,38 %); Defizit 3,9 %, Schulden 48,2 %; Inflation 6,0 % (Eurostat); Ballon am 19.12.2026 in Kaunas; Steuern 21/32/17 %. Geändert: Fehler korrigiert – Sinkevičius ist der dritte (nicht zweite) Premier seit der Wahl 2024 (Euronews); Steuerdetails zu Lotterie/Glücksspiel ergänzt; Lehrerstreik (Dez. 2026) als Thema ergänzt; Wahlhinweis als 'spätestens 2028 (aus Legislaturperiode abgeleitet)' formuliert; Constitute-'datum' 2019-01-01 ist nur eine Näherung (Textstand). Steuer-Hinweis: 32 % gilt erst für Einkommen über 60 Durchschnittslöhne (2026: über 138.729 Euro), darunter 20 % bzw. 25 %; Sozialabgaben nicht enthalten. Unsicher: Stand des Lehrerstreiks nach dem 1.12.2026 nicht geprüft; Umfang des EU-Ratsvorsitzes nur über Kyiv Independent belegt. Sozialer Frieden bleibt 3 (Streik, aber kleiner werdend)."
+}

@@ -1,0 +1,174 @@
+{
+  "iso2": "IE",
+  "land": "Irland",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Irland wird von einer Koalition aus Fianna Fáil, Fine Gael und Unabhängigen unter Taoiseach Micheál Martin regiert. Der Staat erwirtschaftet Überschüsse (2026 etwa 2 % des Nationaleinkommens), die Arbeitslosigkeit liegt bei 4,7 %. Probleme sind die hohe Inflation (4 % im November, vor allem wegen Energie), sehr hohe Mieten und Strompreise sowie die starke Abhängigkeit von Steuern großer US-Pharma- und Techkonzerne.",
+  "regierung": {
+    "regierung": "Koalition aus Fianna Fáil, Fine Gael und Unabhängigen; Taoiseach Micheál Martin (Fianna Fáil), Tánaiste und Finanzminister Simon Harris (Fine Gael).",
+    "naechste_wahl": "2029",
+    "hinweis": "Laut RTÉ ist die nächste Parlamentswahl spätestens 2029 fällig (letzte Wahl November 2024). Nach der Koalitionsabsprache soll Fine Gael später den Taoiseach stellen. Martin sagt, er führe Fianna Fáil in die nächste Wahl; laut RTÉ gab es 2025 Unruhe um seine Führung."
+  },
+  "themen": [
+    {
+      "thema": "Staatsfinanzen",
+      "einschaetzung": "Der Haushalt 2027 umfasst 8,65 Mrd. Euro, davon 1,65 Mrd. Euro Steuersenkungen; der Mindestlohn steigt auf knapp 15 Euro. Der Überschuss soll von etwa 2 % (2026) auf 3 % des Nationaleinkommens (2027) steigen (RTÉ). Das Finanzministerium schätzt laut Irish Times, dass 18,8 Mrd. Euro der Körperschaftsteuer-Einnahmen nur vorübergehend sein könnten.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Pharma und US-Zölle",
+      "einschaetzung": "Chemie- und Pharmafirmen zahlten 2025 rund 7,3 Mrd. Euro Körperschaftsteuer (etwa 22 % der Gesamtsumme). Zwischen 2028 und 2031 laufen US-Patente wichtiger Medikamente aus, die in Irland hergestellt werden; die US-Zollausnahmen enden Anfang 2029. Ohne Verlängerung droht ein Zoll von 15 % auf Medikamente aus der EU (Irish Times).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation und Energie",
+      "einschaetzung": "Die Inflation (HVPI) lag im November laut Schnellschätzung bei 4 %, nahe dem höchsten Stand seit drei Jahren (Oktober: 4 % laut erster Schätzung). Energie war 15,7 % teurer als ein Jahr zuvor, obwohl sie im November etwas billiger wurde; Benzin kostete an vielen Tankstellen über 1,90 Euro, Diesel über 2,10 Euro pro Liter (vor der Krise im Nahen Osten etwa 1,70 Euro). Ökonomen erwarten, dass Lebensmittel mit Verzögerung teurer werden.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Arbeitsmarkt",
+      "einschaetzung": "Die Arbeitslosenquote lag im November bei 4,7 % und damit acht Monate in Folge unter 5 %. Bei Jugendlichen (15–24 Jahre) stieg sie auf 11,7 %. Laut Deloitte verlangsamt sich die Schaffung neuer Jobs.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Wohnen und Miete",
+      "einschaetzung": "Seit März 2026 dürfen Vermieter bei Neuvermietungen die Miete auf Marktniveau setzen (vorher 2-%-Deckel in Gebieten mit Mietdruck). Neue Mietverträge kosteten laut RTB im 2. Quartal 2026 im Schnitt 1.953 Euro im Monat (+12,8 % zum Vorjahr), bestehende 1.548 Euro (+4,3 %). Kündigungen durch Vermieter gingen laut RTÉ um 31 % zurück.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Beziehung zu Großbritannien und EU",
+      "einschaetzung": "Martin hält eine Zollunion zwischen EU und Großbritannien für sinnvoll und begrüßt Burnhams Kurs zu engeren EU-Beziehungen. Bei der irischen Einheit warnt er vor einer Abstimmung 'nach Brexit-Art' ohne klaren Plan.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 4,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 1,
+    "begruendung": "Die Koalition arbeitet stabil, der Staat hat Überschüsse und die Arbeitslosigkeit ist niedrig. Belastend sind hohe Inflation, sehr hohe Mieten und Strompreise. Es gab Proteste (u. a. zur Neutralität) und Streikdrohungen, ein Streik bei Aer Lingus wurde aber abgewendet; größere Unruhen wurden nicht gefunden. Das größte Risiko ist die Abhängigkeit von wenigen US-Konzernen, deren Steuern ab 2028 durch Patentabläufe und Zölle sinken könnten.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 23.0,
+    "einkommensteuer_spitze_prozent": 40.0,
+    "koerperschaftsteuer_prozent": 12.5,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Neue Mietverträge kosteten laut Residential Tenancies Board im 2. Quartal 2026 im Schnitt 1.953 Euro pro Monat (+12,8 % zum Vorjahr), bestehende Verträge 1.548 Euro (+4,3 %).",
+      "quellen_idx": [
+        8
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Irland hatte im 1. Halbjahr 2026 laut Eurostat die höchsten Strompreise für Haushalte in der EU: 38,7 Euro je 100 kWh (EU-Schnitt 28,3).",
+      "quellen_idx": [
+        10
+      ]
+    },
+    {
+      "thema": "Treibstoff",
+      "text": "Benzin kostete im November 2026 an vielen Tankstellen über 1,90 Euro, Diesel über 2,10 Euro pro Liter; vor der Krise im Nahen Osten etwa 1,70 Euro.",
+      "quellen_idx": [
+        6
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Zum Spitzensteuersatz von 40 % kommen laut PwC noch die Sozialabgabe USC und der Sozialbeitrag PRSI hinzu. Körperschaftsteuer 12,5 % auf Handelsgewinne, 25 % auf andere Gewinne.",
+      "quellen_idx": [
+        1,
+        2
+      ]
+    }
+  ],
+  "risiken": [
+    "Starke Abhängigkeit der Steuereinnahmen von wenigen US-Pharma- und Techkonzernen",
+    "Patentabläufe 2028–2031 und Ende der US-Zollausnahmen Anfang 2029",
+    "Sehr hohe Mieten und höchste Strompreise der EU",
+    "Inflation um 4 %, getrieben von Energie"
+  ],
+  "chancen": [
+    "Haushaltsüberschüsse geben Spielraum für Investitionen (Kapitalausgaben fast 23 Mrd. Euro)",
+    "Niedrige Arbeitslosigkeit (4,7 %)",
+    "Niedriger Körperschaftsteuersatz für Handelsgewinne (12,5 %)",
+    "Engere EU-UK-Beziehungen könnten den Handel über die irische Grenze erleichtern"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates – zusätzlich fallen USC und PRSI an (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates – 12,5 % Handelsgewinne, 25 % andere (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "RTÉ: Taoiseach warns against 'Brexit type vote' on Irish unity",
+      "url": "https://www.rte.ie/news/2026/1213/1602771-taoiseach-uk-eu/",
+      "datum": "2026-12-13"
+    },
+    {
+      "titel": "RTÉ: Martin insists he will lead Fianna Fáil into next election",
+      "url": "https://www.rte.ie/news/politics/2026/1113/1599091-martin-general-election/",
+      "datum": "2026-11-13"
+    },
+    {
+      "titel": "RTÉ: What does Budget 2027 mean for Ireland's economy?",
+      "url": "https://www.rte.ie/news/business/2026/1009/1594716-what-does-budget-2027-mean-for-irelands-economy/",
+      "datum": "2026-10-09"
+    },
+    {
+      "titel": "Irish Times: Irish inflation remains high at 4% despite drop in global oil prices",
+      "url": "https://www.irishtimes.com/business/economy/2026/11/30/irish-inflation-remains-at-4-despite-fall-in-global-oil-prices/",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "RTÉ: Monthly unemployment rate remains unchanged in November",
+      "url": "https://www.rte.ie/news/business/2026/1202/1601440-cso-unemployment-figures-november-2026/",
+      "datum": "2026-12-02"
+    },
+    {
+      "titel": "RTÉ: Law changes contributed to rise in rent for new tenancies",
+      "url": "https://www.rte.ie/news/business/2026/1203/1601561-rent-rates-law/",
+      "datum": "2026-12-03"
+    },
+    {
+      "titel": "Irish Times: Ireland needs to prepare for its pharma patent cliff",
+      "url": "https://www.irishtimes.com/business/2026/12/21/ireland-needs-to-prepare-for-its-patent-cliff/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026",
+      "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+      "datum": "2026-11-12"
+    },
+    {
+      "titel": "RTÉ: Union says 'Christmas saved' after Aer Lingus strikes suspended",
+      "url": "https://www.rte.ie/news/ireland/2026/1218/1603323-aer-lingus-forsa/",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Irish Times: Thousands rally for Irish neutrality at Dublin protest",
+      "url": "https://www.irishtimes.com/ireland/2026/11/21/we-are-at-an-inflection-point-thousands-rally-for-irish-neutrality-at-dublin-protest/",
+      "datum": "2026-11-21"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 22.12.2026 (Länder-Skeptiker-2). Originale gelesen: RTÉ Haushalt 2027 (8,65 Mrd., 1,65 Mrd. Steuersenkungen, Mindestlohn knapp 15 Euro, Überschuss 2 % -> 3 %, Investitionen fast 23 Mrd.), RTÉ Arbeitsmarkt (4,7 %, acht Monate unter 5 %, Jugend 11,7 %), RTÉ Mieten (1.953/1.548 Euro, Q2 2026, -31 % Kündigungen), Irish Times Pharma (7,3 Mrd./22 % in 2025, Patente 2028–2031, Zollausnahmen bis Anfang 2029, 15 %, 18,8 Mrd. vorübergehend), RTÉ zu Martin (Wahl 'spätestens 2029', Unruhe 2025) und zur EU/UK-Haltung, Euronews (Strom 38,7 Euro, EU-Höchstwert). Regierung (Martin/Harris) über RTÉ bestätigt. Steuern 23/40/12,5 laut PwC. Geändert: Inflation auf November-Schnellschätzung aktualisiert (4 %, Energie +15,7 %, Benzin >1,90/Diesel >2,10 Euro) statt Oktober-Werten; 'Iran-Krise' durch Quellenwortlaut 'Krise im Nahen Osten' ersetzt; Mietzahlen dem 2. Quartal 2026 zugeordnet; 18,8 Mrd. der Irish Times statt RTÉ zugeordnet; 'überstürzt' durch Zitat 'nach Brexit-Art ohne klaren Plan' ersetzt; Steuerhinweis zu USC/PRSI ergänzt. Sozialer Frieden: Suche fand Neutralitäts-Demo (21.11., friedlich), Bauernproteste und abgewendeten Aer-Lingus-Streik – Wert 4 bleibt, jetzt mit Belegen. Unsicher: Wahljahr – RTÉ nennt 2029; nach der Fünfjahresfrist ab erster Sitzung (Dez. 2024) wäre auch Anfang 2030 denkbar. Oktober-Inflation wurde später teils mit 4,2 % gemeldet."
+}

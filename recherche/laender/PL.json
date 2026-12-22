@@ -1,0 +1,73 @@
+{
+  "iso2": "PL",
+  "land": "Polen",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Polen wächst weiter stärker als die meisten EU-Länder (EU-Kommission: 3,5 % in 2026), aber das Staatsdefizit ist mit rund 7 % des BIP sehr hoch und die Schulden steigen schnell. Politisch blockieren sich die Regierung von Donald Tusk und Präsident Karol Nawrocki gegenseitig, dazu kommt ein Streit um das Verfassungsgericht. Im Herbst 2027 wird ein neues Parlament gewählt, der Ausgang gilt als offen.",
+  "regierung": {
+    "regierung": "Koalition aus Bürgerkoalition (KO), Polnischer Volkspartei (PSL), Neuer Linken, Polen 2050 und Centrum (2026 von Polen 2050 abgespalten); Ministerpräsident Donald Tusk (seit Dezember 2023). Präsident ist Karol Nawrocki.",
+    "naechste_wahl": "2027",
+    "hinweis": "Parlamentswahl im Herbst 2027, laut bne IntelliNews spätestens am 11. November. Die Regierung überstand im November 2026 ein konstruktives Misstrauensvotum mit 242 zu 200 Stimmen (Anadolu)."
+  },
+  "themen": [
+    {"thema": "Machtkampf Regierung gegen Präsident", "einschaetzung": "Präsident Nawrocki hat per Veto Gesetze der Regierung gestoppt, z. B. zur Lockerung des Abtreibungsrechts und zur eingetragenen Partnerschaft. Ende Oktober 2026 eskalierte der Streit um das Verfassungsgericht: Ein Teil der Richter suspendierte den Präsidenten und den Vizepräsidenten des Gerichts; vor dem Gericht protestieren seitdem Anhänger der rechten Opposition. Von 100 Versprechen für die ersten 100 Tage sind laut Faktencheckern (Demagog) 17 ganz und 40 teilweise umgesetzt.", "wirkung": -1},
+    {"thema": "Staatsfinanzen", "einschaetzung": "Die EU-Kommission erwartet ein Defizit von 7,1 % des BIP in 2026 und 2027. Die Staatsschulden steigen von 59,6 % (2025) auf 73,5 % des BIP (2028). Die Schuldengrenze der Verfassung (60 %, nationale Berechnung) rückt näher; ING hält laut bne IntelliNews eine Überschreitung für möglich. Das Parlament hat den Haushalt 2027 am 18.12. endgültig beschlossen; der Präsident kann ihn nicht per Veto stoppen, aber dem Verfassungsgericht vorlegen.", "wirkung": -1},
+    {"thema": "Wirtschaftswachstum und Arbeitsmarkt", "einschaetzung": "Die EU-Kommission erwartet 3,5 % Wachstum in 2026 und 2,7 % in 2027. Die Arbeitslosenquote bleibt bei etwa 3 %. EU-Fördergelder und Bauinvestitionen tragen das Wachstum 2026; 2027 sollen die öffentlichen Investitionen laut Kommission sinken.", "wirkung": 1},
+    {"thema": "Inflation und Zinsen", "einschaetzung": "Die Inflation lag im November 2026 bei 3,1 % (Oktober 3,5 %). Die Zentralbank hält den Leitzins seit März 2026 bei 3,75 %; ihr Chef warnte im November vor einer möglichen Erhöhung Anfang 2027. Die EU-Kommission erwartet für 2027 wieder 4,4 % Inflation, weil Energiehilfen auslaufen sollen; die Zentralbank rechnet mit 4,2 %.", "wirkung": 0},
+    {"thema": "Verteidigung", "einschaetzung": "Der Haushalt 2027 sieht rund 198 Mrd. Złoty für Verteidigung vor, das sind etwa 4,5 % des BIP. Das stützt die Rüstungsindustrie, belastet aber den Haushalt.", "wirkung": 0},
+    {"thema": "Geplante Steuerreform", "einschaetzung": "Die Regierung beschloss im September 2026 einen Entwurf: neue mittlere Einkommensteuerstufe, Solidaritätsabgabe für Spitzenverdiener von 4 % auf 5 %, höhere Körperschaftsteuer für große Firmen. Ob und wann das in Kraft tritt, ist offen (Quelle vom September, kein neuerer Stand gefunden).", "wirkung": 0},
+    {"thema": "Wahl 2027", "einschaetzung": "Die Regierungskoalition trifft auf ein rechtes Lager, das laut bne IntelliNews eine gemeinsame Liste mit dem rechtsextremen Grzegorz Braun erwägt, unterstützt von Präsident Nawrocki. Manche Sitzprojektionen sehen eine Mehrheit für eine vereinte Rechte.", "wirkung": 0}
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Wirtschaft wächst solide und die Arbeitslosigkeit ist niedrig. Dagegen stehen ein sehr hohes Defizit, schnell steigende Schulden und eine Blockade zwischen Regierung und Präsident samt Streit um das Verfassungsgericht. Es gibt Proteste (vor dem Verfassungsgericht, Protestaktion im Handel vor Weihnachten), aber keine landesweiten Unruhen. Das Wahljahr 2027 bringt zusätzliche Unsicherheit.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 23.0,
+    "einkommensteuer_spitze_prozent": 32.0,
+    "koerperschaftsteuer_prozent": 19.0,
+    "stand": "2026",
+    "quellen_idx": [0, 1, 2]
+  },
+  "kosten_hinweise": [
+    {"thema": "Energie", "text": "Der Haushaltsstrompreis im Tarif G11 bleibt 2027 laut Regulierer URE unverändert bei netto 495,16 Złoty pro MWh, die Rechnung sinkt um etwa 0,56 %. Kaufkraftbereinigt war Strom für Haushalte im 1. Halbjahr 2026 mit 41,1 KKS je 100 kWh der zweithöchste Wert der EU (EU: 28,4).", "quellen_idx": [9, 10]},
+    {"thema": "Lebensmittel", "text": "Im November 2026 lagen die Lebensmittelpreise 0,3 % über dem Vorjahr; Strom, Gas und Brennstoffe waren 6,2 % teurer, Dienstleistungen 5,3 %.", "quellen_idx": [7]},
+    {"thema": "Wohnen", "text": "Der Wohnungsmarkt teilt sich: Im September 2026 stieg der landesweite Preisindex (Cenatorium), in Warschau fiel er leicht. Die Banken vergaben 30,6 % mehr Wohnungskredite als ein Jahr zuvor.", "quellen_idx": [12]}
+  ],
+  "risiken": [
+    "Sehr hohes Staatsdefizit (über 7 % des BIP) und schnell steigende Schulden",
+    "Blockade zwischen Regierung und Präsident, Streit um das Verfassungsgericht",
+    "Unsicherer Ausgang der Parlamentswahl 2027",
+    "Inflation könnte 2027 wieder steigen, Zinserhöhung möglich"
+  ],
+  "chancen": [
+    "Eine der höchsten Wachstumsraten in der EU",
+    "Sehr niedrige Arbeitslosigkeit (rund 3 %)",
+    "EU-Fördergelder und hohe Ausgaben für Verteidigung stützen Investitionen",
+    "Haushaltsstrompreis im Standardtarif 2027 unverändert"
+  ],
+  "quellen": [
+    {"titel": "PwC Worldwide Tax Summaries: Poland – Taxes on personal income (32 %, zusätzlich 4 % Solidaritätsabgabe auf Einkommen über 1 Mio. PLN)", "url": "https://taxsummaries.pwc.com/poland/individual/taxes-on-personal-income", "datum": "2026-08-11"},
+    {"titel": "PwC Worldwide Tax Summaries: Poland – Taxes on corporate income", "url": "https://taxsummaries.pwc.com/poland/corporate/taxes-on-corporate-income", "datum": "2026-08-11"},
+    {"titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen, Polen 23 %)", "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates", "datum": "2026-12-22"},
+    {"titel": "Polskie Radio: Poland's Tusk marks three years in power with mixed record", "url": "https://www.polskieradio.pl/395/7784/Artykul/3763209,polands-tusk-marks-three-years-in-power-with-mixed-record", "datum": "2026-12-13"},
+    {"titel": "Anadolu: Polish government survives no-confidence vote amid constitutional crisis", "url": "https://www.aa.com.tr/en/europe/polish-government-survives-no-confidence-vote-amid-constitutional-crisis/4128451", "datum": "2026-11-18"},
+    {"titel": "Europäische Kommission: Economic forecast for Poland (Herbst 2026)", "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/poland/economic-forecast-poland_en", "datum": "2026-11-17"},
+    {"titel": "bne IntelliNews: Poland's economists split on 2027 rates as debt nears constitutional limit", "url": "https://www.intellinews.com/polands-economists-split-on-2027-rates-as-debt-nears-constitutional-limit/", "datum": "2026-12-13"},
+    {"titel": "bne IntelliNews: Poland's services inflation rebounds to 5.3% as headline rate eases to 3.1%", "url": "https://www.intellinews.com/polands-services-inflation-rebounds-to-5-3-as-headline-rate-eases-to-3-1/", "datum": "2026-12-15"},
+    {"titel": "Polskie Radio: Poland's cabinet approves 2027 budget and tax reform plan", "url": "https://www.polskieradio.pl/395/7786/Artykul/3736818,polands-cabinet-approves-2027-budget-and-tax-reform-plan", "datum": "2026-09-29"},
+    {"titel": "PAP Biznes: Household electricity prices to remain unchanged in 2027, with bills set to fall slightly", "url": "https://biznes.pap.pl/wiadomosci/gospodarka/household-electricity-prices-remain-unchanged-2027-bills-set-fall-slightly", "datum": "2026-12-18"},
+    {"titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026", "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most", "datum": "2026-11-12"},
+    {"titel": "bne IntelliNews: Europe braces for pivotal 2027 elections as nationalist right advances", "url": "https://www.intellinews.com/europe-braces-for-pivotal-2027-elections-as-nationalist-right-advances/", "datum": "2026-12-19"},
+    {"titel": "Warsaw Business Journal: Housing prices divide Poland. Warsaw sees slight decline", "url": "https://wbj.pl/real-estate/housing-prices-divide-poland-warsaw-sees-slight-decline-1034072", "datum": "2026-11-16"},
+    {"titel": "Polskie Radio: Polish parliament approves 2027 budget in final vote", "url": "https://www.polskieradio.pl/395/7786/Artykul/3765298,polish-parliament-approves-2027-budget-in-final-vote", "datum": "2026-12-18"},
+    {"titel": "PAP: Polish retail workers start protest over tough working conditions", "url": "https://www.pap.pl/en/news/polish-retail-workers-start-protest-over-tough-working-conditions", "datum": "2026-12-20"},
+    {"titel": "PAP: Appellate court upholds ruling allowing further protest at Poland's top court", "url": "https://www.pap.pl/en/news/appellate-court-upholds-ruling-allowing-further-protest-polands-top-court", "datum": "2026-11-29"},
+    {"titel": "Polskie Radio: Polish inflation at 3.1% in November: stats office (inkl. Zentralbank-Prognose 4,2 % für 2027)", "url": "https://www.polskieradio.pl/395/7786/Artykul/3764911,polish-inflation-at-31-in-november-stats-office", "datum": "2026-12-17"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): EU-Kommission Herbstprognose (Wachstum 3,5/2,7 %, Defizit 7,1 %, Schulden 59,6 % -> 73,5 %, Inflation 2027 4,4 %) – bestätigt. Koalition (KO, PSL, Neue Linke, Polen 2050, Centrum), Vetos und Demagog-Zahlen über Polskie Radio bestätigt. Misstrauensvotum 242:200 über Anadolu bestätigt; Datum auf 'November 2026' entschärft (Artikel vom 18.11.). Wahltermin 'spätestens 11. November 2027' jetzt mit bne IntelliNews belegt. Inflation 3,1 %: Yahoo-Nachdruck ersetzt durch bne IntelliNews und Polskie Radio (Statistikamt); Energie-Wert von 6,5 % (Schnellschätzung) auf endgültige 6,2 % korrigiert. Strompreis G11 (PAP/URE), Strom in KKS (Euronews/Eurostat), Wohnungsmarkt (WBJ) geprüft. Neu: Haushalt 2027 am 18.12. endgültig beschlossen (Polskie Radio); Verfassungsgerichts-Streit seit 30.10. mit Dauerprotest (PAP); Protestaktion der Handelsbeschäftigten 20.–23.12. (PAP, Arbeit wird nicht niedergelegt). sozialer_frieden bleibt 3, jetzt mit Belegen statt 'keine Berichte'. Unsicher: Steuerreform-Stand nur aus September-Quelle; Zahl 'Regierung meldet mehr Investitionen' gestrichen (nicht belegt). Spitzensteuer 32 % ohne 4 % Solidaritätsabgabe (in Quellentitel vermerkt)."
+}

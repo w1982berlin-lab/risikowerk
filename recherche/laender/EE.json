@@ -1,0 +1,177 @@
+{
+  "iso2": "EE",
+  "land": "Estland",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Estland wählt im März 2027 ein neues Parlament. Die Regierung aus Reformpartei und Eesti 200 ist in Umfragen sehr schwach, Premier Kristen Michal tritt nicht mehr als Kandidat für das Amt des Regierungschefs an. Seit dem 1. Dezember 2026 sind alle Landgrenzübergänge nach Russland geschlossen; die Regierung wirft Russland einen versuchten Brandanschlag vor, der Kreml bestreitet das. Die Wirtschaft wächst wieder, die Inflation ist aber auf über 4 % gestiegen.",
+  "regierung": {
+    "regierung": "Koalition aus Reformpartei und Eesti 200 unter Premier Kristen Michal (Reformpartei), der Parteichef und Premier bleibt. Kandidat der Reformpartei für das Amt des Premiers bei der Wahl 2027 ist auf Michals Vorschlag der Europaabgeordnete und Ex-Außenminister Urmas Paet.",
+    "naechste_wahl": "2027-03",
+    "hinweis": "In der Emor-Umfrage für ERR (Dezember 2026) führen Oppositionsparteien: Zentrumspartei 26,8 %, Sozialdemokraten 20 %, Isamaa 18,2 %. Die Reformpartei liegt bei 12,5 %, beide Regierungsparteien zusammen bei 14 %. Eesti 200 tritt zur Wahl nicht an. Die Vorsitzenden von Zentrum und Isamaa schließen eine Regierung mit der Reformpartei aus."
+  },
+  "themen": [
+    {
+      "thema": "Wahl 2027",
+      "einschaetzung": "Laut Umfragen ist ein Regierungswechsel wahrscheinlich. Die Zentrumspartei hat in drei Monaten fast 10 Prozentpunkte gewonnen. Unter Wählern nicht estnischer Herkunft kommt sie auf rund zwei Drittel, im Dezember wuchs sie aber vor allem bei estnischsprachigen Wählern. Welche Koalition entsteht, ist offen.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Grenze zu Russland",
+      "einschaetzung": "Seit dem 1.12.2026 sind alle Landgrenzübergänge nach Russland für mindestens sechs Monate geschlossen. Estland wirft Russland einen versuchten Brandanschlag vor, der Kreml bestreitet das (Reuters). In Narva entlassen Hotels und Restaurants Personal; der Staat hat ein Hilfspaket von 1,4 Mio. Euro aufgelegt, das laut den Inhabern bei ihnen kaum ankommt.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Verteidigung",
+      "einschaetzung": "Die Verteidigungsausgaben bleiben laut Haushalt über 5 % des BIP, 2027 sind 2,2 Mrd. Euro eingeplant. Gleichzeitig wird die Fertigstellung der Bahnstrecke Rail Baltica verschoben.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Haushalt",
+      "einschaetzung": "Für 2027 ist ein Defizit von 4 % des BIP geplant (nach EU-Regeln wären wegen der Verteidigung 4,5 % erlaubt). Die Staatsschulden bleiben laut Regierung unter den niedrigsten in Europa. Die Kürzung der Staatsausgaben um 10 % (2025–2027) läuft weiter.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wachstum",
+      "einschaetzung": "Im 3. Quartal 2026 wuchs die Wirtschaft um 3,2 % zum Vorjahr, getragen von Investitionen. Ökonomen warnen vor hohen Energiepreisen und einem drohenden Überangebot an Büros und Wohnungen.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Die Verbraucherpreise stiegen im November 2026 laut Statistikamt um 4,6 % zum Vorjahr (nach EU-Methode HVPI: 4,3 %). Treiber waren Strom (+15,5 %), Netzgas (+81,1 %) und Diesel (+42,2 %); Lebensmittel waren dagegen 0,1 % billiger.",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 0,
+    "begruendung": "Die Institutionen sind stabil. Die Regierung liegt in Umfragen aber weit hinten, und die Wahl im März 2027 dürfte einen Wechsel mit offenem Ausgang bringen. Die Wirtschaft erholt sich bei niedrigen Schulden. Belastend sind die Spannungen mit Russland (geschlossene Grenze, Sabotagevorwürfe) und die gestiegenen Energiepreise. Größere Proteste oder Streiks sind in den letzten zwei Monaten nicht belegt.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 24.0,
+    "einkommensteuer_spitze_prozent": 22.0,
+    "koerperschaftsteuer_prozent": 22.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      14
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Im November 2026 kostete Strom 15,5 % mehr als ein Jahr zuvor, Netzgas 81,1 % mehr, Diesel 42,2 % und Benzin 14,8 % mehr (Statistikamt Estland).",
+      "quellen_idx": [
+        10
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Lebensmittel waren im November 2026 um 0,1 % billiger als im Vorjahr, vor allem wegen günstigerer Milchprodukte. Gemüse wurde dagegen 9,9 % teurer.",
+      "quellen_idx": [
+        10
+      ]
+    },
+    {
+      "thema": "Wohnen",
+      "text": "Ein Analyst sieht ein wachsendes Risiko eines Überangebots bei Wohnungen, besonders bei Neubauten: Es gibt schon mehr Wohnungen als Käufer.",
+      "quellen_idx": [
+        8
+      ]
+    }
+  ],
+  "risiken": [
+    "Hybride Bedrohungen und Sabotage durch Russland, Grenze geschlossen",
+    "Unsicherer Regierungswechsel nach der Wahl im März 2027",
+    "Hohe Energiepreise belasten Exporte und Haushalte",
+    "Überangebot am Immobilienmarkt, schwacher Bau"
+  ],
+  "chancen": [
+    "Wachstum zieht an (3,2 % im 3. Quartal 2026), mehr Investitionen",
+    "Staatsschulden laut Regierung unter den niedrigsten in Europa",
+    "Einbehaltene Unternehmensgewinne sind steuerfrei (Steuer erst bei Ausschüttung)",
+    "Hohe Verteidigungsausgaben (über 5 % des BIP)"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Value-added tax (VAT) rates (Estonia)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-05-29"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Corporate income tax (CIT) rates (Estonia)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-05-29"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Personal income tax (PIT) rates (Estonia)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-05-29"
+    },
+    {
+      "titel": "Reuters via The Straits Times (lizenzierte Übernahme): Estonia's Prime Minister Michal says he won't seek new term in 2027 election",
+      "url": "https://www.straitstimes.com/world/europe/estonias-prime-minister-michal-says-he-wont-seek-new-term-as-pm-in-2027-election",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "ERR News: Kristen Michal will not be Reform's prime minister candidate in 2027 election",
+      "url": "https://news.err.ee/1610223775/kristen-michal-will-not-be-reform-s-prime-minister-candidate-in-2027-election",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "ERR News: Emor ratings – Center Party consolidates its lead",
+      "url": "https://news.err.ee/1610225734/emor-ratings-center-party-consolidates-its-lead",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "ERR News: Estonia closes land border crossing points with Russia",
+      "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "IntelliNews: Estonia’s border closure hits Narva as Finland’s lost Russia trade offers warning",
+      "url": "https://www.intellinews.com/estonias-border-closure-hits-narva-as-finlands-lost-russia-trade-offers-warning/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "ERR News: Economist – Estonia's economy has regained footing, but risks remain",
+      "url": "https://news.err.ee/1610211148/economist-estonia-s-economy-has-regained-footing-but-risks-remain",
+      "datum": "2026-11-29"
+    },
+    {
+      "titel": "ERR News: Estonia prioritizes national defense, postpones Rail Baltica completion in 2027 budget",
+      "url": "https://news.err.ee/1610150491/estonia-prioritizes-national-defense-postpones-rail-baltica-completion-in-2027-budget",
+      "datum": "2026-09-27"
+    },
+    {
+      "titel": "ERR News: Prices rise by 4.6% in November on year",
+      "url": "https://news.err.ee/1610217376/prices-rise-by-4-6-in-november-on-year",
+      "datum": "2026-12-06"
+    },
+    {
+      "titel": "ERR News: Eesti 200 to sit out Riigikogu elections in March",
+      "url": "https://news.err.ee/1610222968/eesti-200-to-sit-out-riigikogu-elections-in-march",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "ERR News: Center Party head – Our voters do not want to see the Reform Party in the next government",
+      "url": "https://news.err.ee/1610224621/center-party-head-our-voters-do-not-want-to-see-the-reform-party-in-the-next-government",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "Eurostat Euro indicators: Annual inflation down to 3.7% in the euro area (November 2026)",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Europäische Union – Your Europe: VAT rates in EU countries (Stand der Seite: 13.07.2026)",
+      "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "datum": "2026-07-13"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): ERR News (Emor-Umfrage, Grenzschließung, Wirtschaft, Haushalt 2027, Inflation, Eesti 200, Michal/Paet, Kõlvart/Reinsalu), Reuters (über Straits Times), IntelliNews, Eurostat (HVPI), PwC, EU-Portal Your Europe. Bestätigt: Wahl im März 2027; Michal tritt nicht als Premierkandidat an (Paet statt seiner), bleibt Premier und Parteichef; alle Landgrenzübergänge zu Russland seit 1.12.2026 für mindestens sechs Monate geschlossen; Inflation 4,6 % (Statistikamt) bzw. 4,3 % (HVPI); Steuern 24/22/22 % (Körperschaftsteuer nur bei Ausschüttung, Einkommensteuer Pauschalsatz ohne Sozialabgaben). Geändert: Fakti.bg-Spiegel durch ERR-Originale ersetzt; Fehldeutung korrigiert – nicht 'zwei Drittel der Zentrumswähler sind nicht estnischer Herkunft', sondern die Zentrumspartei erreicht rund zwei Drittel unter den Wählern anderer Herkunft; Aussage zur Ablehnung einer Koalition mit Reform jetzt mit ERR belegt; 'Dafür' (Rail Baltica) neutraler formuliert; unbelegte 'Nachfrage nach Drohnentechnik' gestrichen; 'sehr niedrige Schulden' als Regierungsaussage gekennzeichnet. Spiegel: Reuters nur über Straits Times (lizenzierte Übernahme). Unsicher: Wahltermin 7.3.2027 nur über Fakti.bg belegt, daher nur '2027-03' angegeben. Keine größeren Proteste/Streiks in den letzten zwei Monaten gefunden."
+}

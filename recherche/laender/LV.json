@@ -1,0 +1,178 @@
+{
+  "iso2": "LV",
+  "land": "Lettland",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Nach der Parlamentswahl vom 3. Oktober 2026 regiert Premier Andris Kulbergs mit einer neuen Koalition aus Vereinigter Liste und Nationaler Allianz. Sie hat nur eine Stimme Mehrheit. Die Regierung will Bürokratie abbauen, die Wirtschaft ankurbeln und die Verteidigungsausgaben über 5 % des BIP bringen. Dafür gibt es 2027 ein Sparpaket mit Lohnstopp im Staatsdienst und einigen Steuererhöhungen. Die Notenbank hat ihre Wachstumsprognose angehoben.",
+  "regierung": {
+    "regierung": "Koalition aus Vereinigter Liste (AS, 41 Sitze) und Nationaler Allianz (NA, 10 Sitze), zusammen 51 von 100 Sitzen. Premier ist Andris Kulbergs (formal parteilos, für die AS); das Parlament billigte seine zweite Regierung am 17.11.2026. Laut OSW stützen etwa sieben der 17 Abgeordneten der Oppositionspartei 'Lettland zuerst' (LPV) die Regierung stillschweigend.",
+    "naechste_wahl": "2030",
+    "hinweis": "Nächste Saeima-Wahl spätestens 2030 (aus Legislaturperiode abgeleitet: vier Jahre laut Verfassung Art. 10, letzte Wahl am 3.10.2026). Laut Reuters hat bisher keine lettische Regierung eine volle Wahlperiode überstanden. Kulbergs ist seit Mai 2026 Premier: Damals zerbrach die vorige Koalition am Streit um den Umgang mit verirrten ukrainischen Militärdrohnen im lettischen Luftraum."
+  },
+  "themen": [
+    {
+      "thema": "Knappe Mehrheit",
+      "einschaetzung": "Die Regierung hat nur eine Stimme Mehrheit, ist laut OSW aber geschlossener als die vorige Koalition. Sie braucht zum Teil Stimmen der Opposition (LPV). Pro-russische Parteien haben bei der Wahl zugelegt, bleiben laut Analysten (Reuters) aber ohne Einfluss.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Verteidigung und Sicherheit",
+      "einschaetzung": "Verteidigungsausgaben laut OSW derzeit 4,73 % des BIP, 2027 voraussichtlich über 5 %. Lettland bleibt pro-europäisch, unterstützt die Ukraine und vertritt eine harte Linie gegenüber Moskau. Aus dem EU-Programm SAFE (Kredite) hat Lettland 2026 über 757 Mio. Euro erhalten (Zuteilung insgesamt fast 3,5 Mrd.).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Haushalt 2027",
+      "einschaetzung": "Das Sparpaket umfasst 299,1 Mio. Euro: 167,5 Mio. Mehreinnahmen und 131,7 Mio. Kürzungen. Die Gehälter im Staatsdienst werden 2027 eingefroren (LSM), ebenso die Bezüge gewählter Amtsträger; das Klima- und Energieministerium wird abgeschafft. Laut OSW könnte das Defizit 2027 über 3 % des BIP liegen. Die Notenbank erwartet, dass die Staatsschulden wegen der Verteidigungsausgaben bis zum Ende ihres Prognosezeitraums über 50 % des BIP steigen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Steueränderungen",
+      "einschaetzung": "Ab 1.4.2027 gilt für frisches Obst, Beeren und Gemüse der normale Mehrwertsteuersatz von 21 % statt 12 %. Für in den Jahren 2018–2026 einbehaltene Gewinne, die vom 1.7.2027 bis 30.6.2029 ausgeschüttet werden, gelten niedrigere Körperschaftsteuersätze: 15 % für große, 10 % für andere Firmen. Geplant ist eine Pauschalsteuer für Personen, die ihren Steuerwohnsitz nach Lettland verlegen.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wachstum",
+      "einschaetzung": "Die Notenbank erwartet 2,9 % Wachstum für 2026 (im Juni waren es noch 2,0 %), 2,3 % für 2027 und 3,0 % für 2028. Lettlands Wirtschaft hinkt den baltischen Nachbarn laut Reuters seit über zehn Jahren hinterher.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Inflation im November 2026: 3,5 % (Statistikamt und Eurostat). Die Notenbank erwartet für 2027 einen Anstieg auf 4,3 %, vor allem wegen Energie, Lebensmitteln und der Anpassung staatlich regulierter Tarife.",
+      "wirkung": -1
+    },
+    {
+      "thema": "airBaltic",
+      "einschaetzung": "Die staatliche Fluggesellschaft ist seit dem 14.9.2026 in einem US-Insolvenzverfahren (Chapter 11). Das Parlament hat eine Staatsgarantie bis 175 Mio. Euro genehmigt, damit airBaltic weitere private Finanzierung bekommt und der Flugbetrieb nicht eingestellt werden muss.",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 0,
+    "begruendung": "Die neue Regierung ist geschlossener als ihre Vorgängerin, hat aber nur eine Stimme Mehrheit, und bisher hat keine lettische Regierung eine volle Amtszeit überstanden. Die Wachstumsprognose wurde angehoben. Dagegen stehen das Sparpaket, steigende Schulden für die Verteidigung, die für 2027 erwartete höhere Inflation und die Lage bei airBaltic. Die Nähe zu Russland und Belarus bleibt ein Sicherheitsrisiko. Größere Proteste sind in den letzten zwei Monaten nicht belegt. Insgesamt neutral.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 21.0,
+    "einkommensteuer_spitze_prozent": 36.0,
+    "koerperschaftsteuer_prozent": 20.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      13,
+      14
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Wohnen und Nebenkosten waren im November 2026 um 9,7 % teurer als im Vorjahr, der Bereich Verkehr um 10,4 % (vorläufige Daten des Statistikamts).",
+      "quellen_idx": [
+        8
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Lebensmittel und alkoholfreie Getränke waren im November 2026 um 3,9 % billiger als im Vorjahr. Ab April 2027 steigt die Mehrwertsteuer auf frisches Obst und Gemüse von 12 % auf 21 %.",
+      "quellen_idx": [
+        8,
+        6
+      ]
+    }
+  ],
+  "risiken": [
+    "Nur eine Stimme Mehrheit, Abhängigkeit von Teilen der Opposition",
+    "Steigende Staatsschulden durch kreditfinanzierte Verteidigung",
+    "Höhere Inflation 2027 durch Energie, Lebensmittel und Steuern",
+    "Sanierungsfall airBaltic mit Staatsgarantie",
+    "Sicherheitslage an der Grenze zu Russland und Belarus"
+  ],
+  "chancen": [
+    "Wachstumsprognose angehoben (2,9 % 2026, 3,0 % 2028)",
+    "Niedrigere Körperschaftsteuer für ausgeschüttete einbehaltene Gewinne (Juli 2027 bis Juni 2029)",
+    "Geplante Pauschalsteuer für Zuziehende",
+    "Bürokratieabbau und Verwaltungsreform als Ziel der Regierung"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Value-added tax (VAT) rates (Latvia)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Corporate income tax (CIT) rates (Latvia)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Personal income tax (PIT) rates (Latvia)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "OSW Centre for Eastern Studies: Latvia – New government, same prime minister. Kulbergs’s second cabinet",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-11-20/latvia-new-government-same-prime-minister-kulbergss-second-cabinet",
+      "datum": "2026-11-20"
+    },
+    {
+      "titel": "Reuters via Internazionale (lizenzierter Reuters-Dienst): Latvia’s parliament backs new government, focus on economy",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/17/latvia-s-prime-minister-pledges-to-boost-economy-cut-public-sector",
+      "datum": "2026-11-17"
+    },
+    {
+      "titel": "LSM: Government drafts Latvian 2027 budget project",
+      "url": "https://eng.lsm.lv/article/economy/economy/22.12.2026-government-drafts-latvian-2027-budget-project.a677208/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "BNN: Tax changes, ministry abolition and salary freezes – Latvian government agrees on 2027 budget measures",
+      "url": "https://bnn-news.com/politics/tax-changes-ministry-abolition-and-salary-freezes-latvian-government-agrees-on-2027-budget-measures-wbybfgr",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "LSM: Latvian central bank ramps up GDP growth forecast",
+      "url": "https://eng.lsm.lv/article/economy/economy/22.12.2026-latvian-central-bank-ramps-up-gdp-growth-forecast.a677242/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "RTTNews: Latvia Inflation Rises To 6-month High",
+      "url": "https://www.rttnews.com/3721330/latvia-inflation-rises-to-6-month-high.aspx",
+      "datum": "2026-12-08"
+    },
+    {
+      "titel": "AeroTime: airBaltic gets Latvian parliament backing for state guarantee",
+      "url": "https://www.aerotime.aero/articles/latvia-parliament-airbaltic-state-guarantee",
+      "datum": "2026-11-26"
+    },
+    {
+      "titel": "Europäische Kommission (DG DEFIS): Latvia, Lithuania, and Romania receive payments worth over €2.1 billion under SAFE instrument",
+      "url": "https://defence-industry-space.ec.europa.eu/latvia-lithuania-and-romania-receive-payments-worth-over-eur21-billion-under-safe-instrument-2026-12-15_en",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "Verfassung der Republik Lettland (englisch, Constitute Project), Art. 10",
+      "url": "https://www.constituteproject.org/constitution/Latvia_2016",
+      "datum": "2016-01-01"
+    },
+    {
+      "titel": "Eurostat Euro indicators: Annual inflation down to 3.7% in the euro area (November 2026)",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Europäische Union – Your Europe: VAT rates in EU countries (Stand der Seite: 13.07.2026)",
+      "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "datum": "2026-07-13"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Latvia, Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/latvia/individual/taxes-on-personal-income",
+      "datum": "2026-06-30"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): OSW, Reuters (über Internazionale, lizenzierter Reuters-Dienst), LSM (Haushalt, Notenbank – per WebFetch, curl blockiert), BNN (per WebFetch), RTTNews, AeroTime, EU-Kommission (SAFE), Eurostat (HVPI), PwC (Quick Charts + Einzelseite Einkommensteuer), EU-Portal Your Europe. Bestätigt: Koalition Kulbergs II seit 17.11.2026 mit 51 von 100 Sitzen (AS 41, NA 10), stille Unterstützung von ca. 7 LPV-Abgeordneten; Wachstumsprognose 2,9/2,3/3,0 %; Inflation 3,5 %; Steuern 21/36/20 %. Geändert: Kürzungen 131,7 statt 131,6 Mio. Euro; Gewinnrücklagen-Regel präzisiert (Gewinne 2018–2026); Schulden-Aussage an Notenbank-Formulierung angepasst ('Ende des Prognosezeitraums' statt fest '2029'); Steuer-Hinweis: 36 % = 33 % (über 105.300 Euro) plus 3 % Zuschlag auf Einkommen über 200.000 Euro; Körperschaftsteuer 20 % nur bei Ausschüttung; Sozialabgaben nicht enthalten. Wahljahr 2030 aus vierjähriger Wahlperiode (Verfassung Art. 10, Constitute Project) abgeleitet; Constitute-'datum' 2016-01-01 ist nur eine Näherung (Textstand). Spiegel: Reuters nur über Internazionale, Original nicht frei abrufbar (US News blockiert). Keine größeren Proteste in den letzten zwei Monaten gefunden."
+}

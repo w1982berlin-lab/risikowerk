@@ -1,0 +1,160 @@
+{
+  "iso2": "SE",
+  "land": "Schweden",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Nach der Wahl im September 2026 und 78 Tagen ohne neue Regierung wurde Ulf Kristersson (Moderate) am 30. November erneut zum Ministerpräsidenten gewählt. Seine Vier-Parteien-Minderheitsregierung hat laut AFP 136 von 349 Sitzen und braucht für manche Gesetze die Stimmen der Schwedendemokraten. Die Arbeitslosigkeit sinkt leicht (8,5 % im November), die Riksbank hält den Leitzins bei 2 %. Für den Winter werden im Süden sehr hohe Strompreise erwartet.",
+  "regierung": {
+    "regierung": "Minderheitskoalition aus Moderaten, Zentrumspartei, Christdemokraten und Liberalen unter Ministerpräsident Ulf Kristersson; Unterstützung von außen durch die Schwedendemokraten.",
+    "naechste_wahl": "2030-09",
+    "hinweis": "Die nächste Reichstagswahl ist für den 8. September 2030 vorgesehen (Wikipedia, regulärer Wahltermin). Kommentatoren (z. B. Sydsvenskan laut Eurotopics) fragen, wie viele Rückschläge die Regierung in dieser Amtszeit aushält."
+  },
+  "themen": [
+    {
+      "thema": "Regierungsbildung",
+      "einschaetzung": "Bei der Wahl im September 2026 kam das Mitte-links-Lager auf 176 Sitze, das rechte Lager auf 173; die Sozialdemokraten fanden aber keine Regierungsmehrheit. Die Zentrumspartei wechselte die Seite (intern 36 zu 23 Stimmen) und ermöglichte Kristersson eine zweite Amtszeit. Die Regierung hat 136 von 349 Sitzen. Kritiker werfen der Zentrumspartei Wortbruch vor; es gab mindestens einen Rücktritt in der Partei.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Regierungsprogramm",
+      "einschaetzung": "Laut Presseschau (Eurotopics) setzt die Regierung auf Wachstum und Wohlstand durch Steuersenkungen und eine wirtschaftsfreundliche Politik. Kritiker (Aftonbladet) befürchten mehr Privatisierung im Sozialbereich.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Zinsen und Inflation",
+      "einschaetzung": "Die Riksbank erhöhte den Leitzins im November erstmals seit 2023 auf 2 % und ließ ihn am 16. Dezember unverändert. Eine Erhöhung Anfang 2027 gilt laut Riksbank nun als etwas weniger wahrscheinlich. Etwa 75 % der Haushalte haben Hypotheken mit variablem Zins (RTÉ).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Arbeitsmarkt",
+      "einschaetzung": "Die saisonbereinigte Arbeitslosenquote sank im November auf 8,5 % (Oktober 8,6 %); die Erwerbstätigenquote lag bei 69,5 %. Statistik Schweden sieht 'positive Zeichen'.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Energie",
+      "einschaetzung": "Der Versorger Bixia erwartet für Dezember bis Februar im Schnitt 1,70 Kronen je kWh – etwas mehr als im Krisenwinter 2022/23 –, im Süden (SE4) 1,80 Kronen, im Norden etwa 0,70 Kronen; die Unsicherheit ist laut Bixia ungewöhnlich hoch. Gas war im 1. Halbjahr 2026 laut Eurostat in Schweden am teuersten in Europa (22 Euro je 100 kWh).",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die neue Regierung ist eine Minderheitsregierung und braucht für manche Gesetze die Schwedendemokraten; die Stimmung zwischen den Lagern ist angespannt. Am Arbeitsmarkt gibt es leichte Verbesserungen, aber die Arbeitslosigkeit ist hoch und die Strompreise im Süden belasten Haushalte. Zu größeren Streiks oder Protesten in den letzten zwei Monaten wurden keine Berichte gefunden. Insgesamt eine mittlere Lage.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 25.0,
+    "einkommensteuer_spitze_prozent": 52.0,
+    "koerperschaftsteuer_prozent": 20.6,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Prognose von Bixia für Dezember 2026 bis Februar 2027: Strom im Schnitt 1,70 Kronen je kWh, im Süden (SE4) 1,80 Kronen, im Raum Stockholm/Göteborg (SE3) 1,50 Kronen, im Norden 0,70 Kronen. Die Unsicherheit ist laut Bixia ungewöhnlich hoch.",
+      "quellen_idx": [
+        9
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Laut Eurostat kostete Strom für Haushalte im 1. Halbjahr 2026 30,6 Euro je 100 kWh (EU-Schnitt 28,3) und Gas 22 Euro je 100 kWh – der höchste Gaspreis in Europa.",
+      "quellen_idx": [
+        10
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Der Spitzensatz von 52 % bei der Einkommensteuer setzt sich laut PwC aus 20 % staatlicher Steuer (ab ca. 643.000 Kronen zu versteuerndem Einkommen, 2026) und durchschnittlich 32 % Kommunalsteuer zusammen; die Kommunalsteuer schwankt je nach Gemeinde.",
+      "quellen_idx": [
+        1
+      ]
+    }
+  ],
+  "risiken": [
+    "Minderheitsregierung, für manche Gesetze auf die Schwedendemokraten angewiesen",
+    "Sehr hohe Strompreise im Winter, besonders in Südschweden",
+    "Hohe Arbeitslosigkeit (8,5 %)",
+    "Viele Haushalte mit variablen Hypothekenzinsen reagieren stark auf Zinserhöhungen"
+  ],
+  "chancen": [
+    "Arbeitslosigkeit sinkt leicht, Arbeitsstunden steigen",
+    "Regierung setzt laut Presseschau auf Steuersenkungen und Wachstum",
+    "Riksbank sieht geringeres Risiko für zu hohe Inflation"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Sweden – Individual taxes on personal income (2026: 20 % staatlich ab 643.000 SEK + Ø 32 % kommunal; geprüft 22.12.2026)",
+      "url": "https://taxsummaries.pwc.com/sweden/individual/taxes-on-personal-income",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Courthouse News: Swedish parliament votes in center-right government",
+      "url": "https://www.courthousenews.com/swedish-parliament-votes-in-center-right-government/",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "Malay Mail: Sweden's conservatives win support to form minority government",
+      "url": "https://www.malaymail.com/news/world/2026/11/30/swedens-conservatives-win-support-to-form-minority-government/245294",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "Eurotopics: Sweden: what does Kristersson's new government stand for?",
+      "url": "https://www.eurotopics.net/en/368086/sweden-what-does-kristerssons-new-government-stand-for",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "The Local Sweden: Sweden's Riksbank leaves interest rate unchanged at 2 percent",
+      "url": "https://www.thelocal.se/20261216/swedens-riksbank-leaves-interest-rate-unchanged-at-2-percent",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "RTÉ: Sweden's central bank starts hiking cycle, seen tightening cautiously ahead",
+      "url": "https://www.rte.ie/news/business/2026/1104/1597925-sweden-raises-interest-rates/",
+      "datum": "2026-11-04"
+    },
+    {
+      "titel": "The Local Sweden: 'Positive signs': Unemployment falls in Sweden, new data shows",
+      "url": "https://www.thelocal.se/20261218/positive-signs-unemployment-falls-in-sweden-new-data-shows",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "The Local Sweden: Swedish electricity prices could edge above 2022 energy crisis levels this winter",
+      "url": "https://www.thelocal.se/20261117/swedish-electricity-prices-could-edge-above-2022-energy-crisis-levels-this-winter",
+      "datum": "2026-11-17"
+    },
+    {
+      "titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026",
+      "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+      "datum": "2026-11-12"
+    },
+    {
+      "titel": "Wikipedia: Next Swedish general election (abgerufen)",
+      "url": "https://en.wikipedia.org/wiki/Next_Swedish_general_election",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "France 24: Sweden's outgoing PM moves closer to securing second term (Vier-Parteien-Minderheitsregierung)",
+      "url": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
+      "datum": "2026-11-29"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 22.12.2026 (Länder-Skeptiker-2). Regierung: Courthouse News, Malay Mail (AFP, 136/349 Sitze, vier Parteien) und zusätzlich France 24 bestätigen Kristersson-Wiederwahl am 30.11. und die Vier-Parteien-Minderheitsregierung (M, C, KD, L) mit Duldung der Schwedendemokraten; Zentrums-Abstimmung 36:23 laut Courthouse News. Wahltermin 8.9.2030 nur über Wikipedia (regulärer Termin, stabiler Fakt). Geändert: 'fast drei Monate Patt' -> 78 Tage; Sitzverteilung 176:173 ergänzt; 'härtere Strafen und strengere Migrationspolitik' gestrichen (nicht in der Quelle belegt); 'Rücktritte' -> 'mindestens ein Rücktritt'; 75 % variable Hypotheken jetzt der RTÉ-Quelle zugeordnet (stand nicht im Local-Artikel); Bixia-Vergleich mit 2022/23 korrekt auf den Landesschnitt bezogen. Zahlen 8,5 %/8,6 %/69,5 % (SCB via The Local), Riksbank 2 %, Eurostat-Strom/Gas (Euronews) geprüft und korrekt. Steuern: MwSt 25 %, KSt 20,6 % (PwC-Übersicht), Einkommensteuer 52 % = 20 % Staat + Ø 32 % Kommune (PwC-Länderseite, Stand 2026) – Erklärung als Kosten-Hinweis ergänzt. Sozialer Frieden: kurze Suche (Bing News) ergab keine größeren Streiks/Proteste in den letzten zwei Monaten -> Mitte (3) beibehalten. Unsicher: Sitzzahl 136 nur aus einer Agenturquelle (AFP); The Local ist ein englischsprachiges Nachrichtenportal, keine Primärquelle (SCB/Riksbank nicht direkt abgerufen)."
+}

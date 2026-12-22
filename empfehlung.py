@@ -2245,7 +2245,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
  <header>
   <div class="top">
    <div><h1 class="logo">RISIKO<span>WERK</span></h1><div class="mission">Mission: Marktanalyse · Profil „{e(profil['name'])}“</div></div>
-   <div class="zeit"><b>{jetzt:%d.%m.%Y}</b>{jetzt:%H:%M} Uhr · Kurse bis {datum(kurse_bis)}<br><a class="zentrale" href="../agenten/zentrale.html">▸ Agenten-Zentrale</a><a class="zentrale" href="../erklaerung.html">? So funktioniert's</a></div>
+   <div class="zeit"><b>{jetzt:%d.%m.%Y}</b>{jetzt:%H:%M} Uhr · Kurse bis {datum(kurse_bis)}<br><a class="zentrale" href="../agenten/zentrale.html">▸ Agenten-Zentrale</a><a class="zentrale" href="laender.html">◈ Länder-Radar</a><a class="zentrale" href="../erklaerung.html">? So funktioniert's</a></div>
   </div>
   {panel(f'''<div class="status"><span class="on">SYSTEME ONLINE</span>
    <span><b>{n_geladen}</b>/{n_anlagen} Anlagen gescannt</span><span><b>{n_bewertet}</b> bewertet</span>

@@ -1,0 +1,160 @@
+{
+  "iso2": "FI",
+  "land": "Finnland",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Finnland wird von einer Vier-Parteien-Koalition unter Petteri Orpo (Nationale Sammlungspartei) regiert; am 18. April 2027 wird ein neues Parlament gewählt. Die Regierung ist unbeliebt: In einer Umfrage für Helsingin Sanomat bewerten 61 % Orpos Arbeit als schlecht. Die Wirtschaft erholt sich langsam (Bank of Finland: +1,3 % in 2026, +1,6 % in 2027), aber die Arbeitslosigkeit ist mit 9,6 % sehr hoch und die Staatsschulden steigen.",
+  "regierung": {
+    "regierung": "Koalition aus Nationaler Sammlungspartei, Finnen-Partei, Schwedischer Volkspartei und Christdemokraten unter Ministerpräsident Petteri Orpo (seit 2023); Finanzministerin und Vize-Regierungschefin ist Riikka Purra (Finnen-Partei).",
+    "naechste_wahl": "2027-04",
+    "hinweis": "Parlamentswahl am 18. April 2027 (Helsinki Times/HS). In der Yle-Umfrage vom 3. Dezember führen die oppositionellen Sozialdemokraten mit 21,7 % (−1,2 Punkte); die Finnen-Partei liegt bei etwa 16,9 %, die Nationale Sammlungspartei bei 16,0 %. Zusammensetzung der Koalition laut Wikipedia (stabiler Fakt)."
+  },
+  "themen": [
+    {
+      "thema": "Politik vor der Wahl",
+      "einschaetzung": "Laut einer Verian-Umfrage für Helsingin Sanomat bewerten 61 % Orpos Amtsführung als schlecht, 58 % die Regierung (Juni: 52 %). Laut Yle ist die gemeinsame Unterstützung der Regierungsparteien seit Langem schwach. Die Sozialdemokraten führen, verlieren aber etwas; das Zentrum legt zu.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Haushalt und Schulden",
+      "einschaetzung": "Der Haushaltsentwurf 2027 sieht ein Defizit von etwa 12,5 Mrd. Euro vor. Laut Regierung wurde die Steuer auf Arbeit in dieser Wahlperiode um insgesamt 1,5 Mrd. Euro gesenkt; die Opposition kritisiert, dass dies die Staatsfinanzen schwächt. Die Bank of Finland erwartet, dass die Schuldenquote ohne weitere Maßnahmen von etwa 90 % auf einen Rekord von 96 % des BIP bis 2029 steigt.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wachstum",
+      "einschaetzung": "Die Bank of Finland hat ihre Prognose angehoben: BIP +1,3 % (2026), +1,6 % (2027), danach etwa 1,5 % pro Jahr, getragen von Exporten und Investitionen. Die Inflation soll von 2,5 % (2026) auf 1,7 % (2027) fallen.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Arbeitsmarkt",
+      "einschaetzung": "Die Arbeitslosenquote (15–74 Jahre) lag im November bei 9,6 % (274.000 Arbeitslose), kaum verändert zum Vorjahr. Laut Eurostat hatte Finnland im Oktober 2026 mit 10,5 % die höchste Arbeitslosenquote in der EU (vor Spanien mit 10,3 %); auf Platz 1 liegt Finnland laut Yle seit November 2025. Die Jugendarbeitslosigkeit lag im September bei 25,2 %, laut Yle der höchste Wert in der OECD. Die Bank of Finland erwartet 9,9 % für 2027 und danach einen Rückgang.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Die Inflation stieg im November auf 3,2 % (Oktober 3,1 %), vor allem wegen teurerem Benzin, Diesel und höheren Hypothekenzinsen. Die Kerninflation lag bei 2,3 %.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Koalition hält, ist aber sehr unbeliebt; die Wahl im April 2027 kann einen Regierungswechsel bringen. Die Wirtschaft erholt sich langsam, doch Finnland hat die höchste Arbeitslosigkeit der EU und steigende Schulden. Zu größeren Streiks oder Protesten in den letzten zwei Monaten wurden keine Berichte gefunden. Chancen und Risiken halten sich in etwa die Waage.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 25.5,
+    "einkommensteuer_spitze_prozent": 45.0,
+    "koerperschaftsteuer_prozent": 20.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Lebenshaltung",
+      "text": "Die Inflation lag im November 2026 bei 3,2 %; Treiber waren Benzin, Diesel und Hypothekenzinsen. Billiger wurden u. a. Anteile an Wohnungsgesellschaften und verschreibungspflichtige Medikamente.",
+      "quellen_idx": [
+        9
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Einkommensteuer: Laut PwC beträgt der staatliche Spitzensatz 2026 37,5 % (ab 52.100 Euro), dazu kommt die Gemeindesteuer (4,7 % bis 10,9 %, im Schnitt etwa 7,5 %) – zusammen rund 45 %. Rechnet man Kirchensteuer (1 % bis 2,25 %, nur für Mitglieder) und Sozialbeiträge der Arbeitnehmer dazu, nennt PwC 'bis etwa 52 %'.",
+      "quellen_idx": [
+        1,
+        3
+      ]
+    }
+  ],
+  "risiken": [
+    "Höchste Arbeitslosenquote der EU und sehr hohe Jugendarbeitslosigkeit",
+    "Steigende Staatsschulden (Prognose 96 % des BIP bis 2029)",
+    "Mögliche Kursänderung nach der Wahl im April 2027",
+    "Höhere Hypothekenzinsen belasten Haushalte"
+  ],
+  "chancen": [
+    "Bank of Finland erwartet stärkeres Wachstum durch Exporte und Investitionen",
+    "Körperschaftsteuer sinkt laut PwC 2027 von 20 % auf 18 %",
+    "Inflation soll 2027 unter 2 % fallen"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates – Finnland 'bis etwa 52 %' (inkl. Kirchensteuer und Sozialbeiträge; geprüft 22.12.2026)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates – 20 %, ab 2027 18 % (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Finland – Individual taxes on personal income (2026: staatlich bis 37,5 %, Gemeindesteuer 4,7–10,9 %, Ø 7,5 %; geprüft 22.12.2026)",
+      "url": "https://taxsummaries.pwc.com/finland/individual/taxes-on-personal-income",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Helsinki Times: Bank of Finland forecasts stronger economic growth but warns of rising public debt",
+      "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29621-bank-of-finland-forecasts-stronger-economic-growth-but-warns-of-rising-public-debt.html",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "Yle: Yle poll: SDP support dips as Finns Party, Centre gain ground",
+      "url": "https://yle.fi/a/74-20260320",
+      "datum": "2026-12-03"
+    },
+    {
+      "titel": "Helsinki Times: HS polls: 61% dissatisfied with Orpo, National Coalition support falls in Helsinki",
+      "url": "https://www.helsinkitimes.com/finland/finland-news/politics/29631-hs-polls-61-dissatisfied-with-orpo-national-coalition-support-falls-in-helsinki.html",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Yle: Finland's unemployment rate stabilises, but youth joblessness still rising",
+      "url": "https://yle.fi/a/74-20263709",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Yle: Finland tops OECD youth unemployment",
+      "url": "https://yle.fi/a/74-20260224",
+      "datum": "2026-12-02"
+    },
+    {
+      "titel": "Yle: Finland's inflation rate ticks up to 3.2% in November",
+      "url": "https://yle.fi/a/74-20262313",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Verkkouutiset: Petteri Orpo accuses Social Democrats of major U-turn on spending cuts",
+      "url": "https://www.verkkouutiset.fi/a/en/petteri-orpo-accuses-social-democrats-of-major-u-turn-on-spending-cuts/",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Yle: Finland's unemployment again ranks highest in EU (August-Daten; seit November 2025 auf Platz 1 – ältere Referenz)",
+      "url": "https://yle.fi/a/74-20249303",
+      "datum": "2026-10-01"
+    },
+    {
+      "titel": "Anadolu Agency: Eurozone jobless rate rises to 6.6%, EU holds steady at 6.2% in October (Eurostat: Finnland 10,5 %)",
+      "url": "https://www.aa.com.tr/en/europe/eurozone-jobless-rate-rises-to-66-eu-holds-steady-at-62-in-october/4145459",
+      "datum": "2026-12-02"
+    },
+    {
+      "titel": "Wikipedia: Orpo cabinet (Zusammensetzung der Koalition; abgerufen)",
+      "url": "https://en.wikipedia.org/wiki/Orpo_cabinet",
+      "datum": "2026-12-22"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 22.12.2026 (Länder-Skeptiker-2). Wahltermin 18.4.2027 durch Helsinki Times (HS-Umfrage) bestätigt, Koalition (KOK, PS, RKP/SFP, KD; Purra Finanzministerin) über Wikipedia (stabiler Fakt) ergänzt – vorher waren die Partner nicht genannt. Alle Zahlen gegen die Quellen geprüft: Bank of Finland (1,3/1,6 %, Inflation 2,5/1,7 %, Arbeitslosigkeit 9,9 %, Schulden 90 -> 96 %), Yle (9,6 %, 274.000; Jugend 25,2 %; Inflation 3,2 %, Kern 2,3 %), HS-Umfrage (61 %/58 %/52 %), Verkkouutiset (12,5 Mrd. Defizit, 1,5 Mrd. Steuersenkung 'in der Wahlperiode' präzisiert). Datum Yle-Umfrage korrigiert (3.12. statt 2.12.). Veraltete EU-Arbeitslosen-Angabe (August, 10,3 %) durch Eurostat-Oktoberwert 10,5 % (Anadolu, 2.12.) ersetzt. Steuern: Einkommensteuer-Spitze von 52 auf 45,0 % geändert = 37,5 % staatlich + Ø 7,5 % Gemeindesteuer (PwC-Länderseite); die 52 % der PwC-Übersicht enthalten zusätzlich Kirchensteuer und Sozialbeiträge – Erklärung als Kosten-Hinweis ergänzt. MwSt 25,5 %, KSt 20 % (ab Steuerjahr 2027: 18 %) laut PwC-Übersicht. Sozialer Frieden: keine Berichte über größere Streiks/Proteste in den letzten zwei Monaten gefunden -> 3 beibehalten. Unsicher: Ø-Gemeindesteuer 7,5 % nennt PwC im Zusammenhang mit Nicht-Ansässigen; der tatsächliche Schnitt kann leicht abweichen. Helsinki Times und Verkkouutiset sind Sekundärquellen (Bank of Finland/Statistics Finland nicht direkt abgerufen)."
+}

@@ -1,0 +1,163 @@
+{
+  "iso2": "FR",
+  "land": "Frankreich",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Frankreich hat nach monatelangem Streit einen Haushalt für 2027: Die Regierung von Premierminister Sébastien Lecornu hat ihn mit dem Verfassungsartikel 49.3 ohne normale Abstimmung durchgesetzt und alle Misstrauensanträge überstanden; am 18.12. wurde er endgültig angenommen. Die Wirtschaft wächst kaum (Banque de France: 0,2 % in 2026, 0,5 % in 2027), die Staatsschulden liegen bei rund 120 % des BIP. Seit Oktober gibt es Proteste gegen hohe Lebenshaltungskosten. Im April/Mai 2027 wird ein neuer Präsident gewählt; Macron darf nicht mehr antreten.",
+  "regierung": {
+    "regierung": "Präsident Emmanuel Macron; Premierminister Sébastien Lecornu führt eine Regierung ohne eigene Mehrheit im Parlament.",
+    "naechste_wahl": "2027-04",
+    "hinweis": "Präsidentschaftswahl: entweder 11./25. April oder 18. April/2. Mai 2027 – laut Innenminister soll das Datum 'in den nächsten Tagen' festgelegt werden (Stand 20.12.). In Umfragen zur ersten Runde liegt Marine Le Pen (Rassemblement National) vorn; David Lisnard hat in Beliebtheitsumfragen zugelegt."
+  },
+  "themen": [
+    {
+      "thema": "Haushalt und Schulden",
+      "einschaetzung": "Der Haushalt 2027 wurde mit dem Verfassungsartikel 49.3 ohne Abstimmung durchgesetzt; der Rassemblement National hat sich den Misstrauensanträgen nicht angeschlossen, alle scheiterten. Ziel ist ein Defizit von 5 % des BIP (2026 erwartet: 5,4 %). Die Schulden steigen laut ING trotzdem von 119,5 % (2026) auf etwa 122 % des BIP (2027). Die Steuer- und Abgabenquote steigt auf 44,4 % des BIP (2026: 43,9 %); eine Sonderabgabe großer Unternehmen soll 6,25 Mrd. Euro bringen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wirtschaft",
+      "einschaetzung": "Die Banque de France hat am 18.12. ihre Prognose gesenkt: BIP +0,2 % (2026), +0,5 % (2027), +1,0 % (2028); im 3. Quartal 2026 schrumpfte das BIP um 0,2 %. Inflation 2027: 2,9 % (September-Prognose: 1,9 %). Die Arbeitslosigkeit soll 2027 auf 8,4 % steigen. Gründe laut Notenbank: höhere Öl- und Gaspreise, höhere Finanzierungskosten und politische Unsicherheit vor der Wahl.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Proteste und sozialer Frieden",
+      "einschaetzung": "Am 17. Oktober gingen laut Polizei rund 550.000 Menschen auf die Straße (Veranstalter: bis zu 800.000); es gab schwere Ausschreitungen und rund 1.200 Festnahmen. Am 19. Dezember waren es laut Innenministerium noch 73.000; 662 Festnahmen, rund 70.000 Polizisten und Gendarmen im Einsatz, Demonstrationen in Innenstädten waren verboten. Thema ist vor allem die Teuerung; aufgerufen hatten u. a. 'Gelbwesten' sowie Schüler- und Studentenorganisationen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Präsidentschaftswahl 2027",
+      "einschaetzung": "Das Bewerberfeld ist groß. In Umfragen zur ersten Runde liegt Marine Le Pen (RN) vorn; für die Stichwahl wird sie laut Umfragen von einem Kandidaten der Rechten herausgefordert. David Lisnard (Bürgermeister von Cannes) stieg im Odoxa-Barometer vom 15.12. auf Platz 3 der beliebtesten Politiker. Ein Machtwechsel kann die Wirtschafts- und EU-Politik deutlich verändern.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Energie",
+      "einschaetzung": "Laut Eurostat (über Euronews) zahlten Haushalte im 1. Halbjahr 2026 für Strom 24,9 Euro je 100 kWh, weniger als der EU-Schnitt von 28,3 Euro. Die Banque de France erwartet aber wegen höherer Öl- und Gaspreise mehr Inflation in 2027.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 2,
+    "wirtschaftsausblick": -1,
+    "sozialer_frieden": 2,
+    "ki_gesamt": -1,
+    "begruendung": "Die Regierung hat keine Mehrheit und konnte den Haushalt nur mit Sonderregeln durchsetzen; die Präsidentschaftswahl 2027 ist offen. Die Wirtschaft stagniert, Schulden und Steuerlast steigen, und die Proteste gegen die Teuerung sind zwar kleiner geworden, aber nicht beendet (Oktober mit schweren Ausschreitungen). Insgesamt ist die Lage für Leben und Investieren eher unsicher.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 20.0,
+    "einkommensteuer_spitze_prozent": 45.0,
+    "koerperschaftsteuer_prozent": 25.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Strom für Haushalte kostete im 1. Halbjahr 2026 laut Eurostat 24,9 Euro je 100 kWh (EU-Schnitt 28,3), Gas 13,5 Euro je 100 kWh (EU-Schnitt 11).",
+      "quellen_idx": [
+        9
+      ]
+    },
+    {
+      "thema": "Lebenshaltung",
+      "text": "Die Banque de France erwartet für 2027 eine Inflation von 2,9 % (im September noch 1,9 %), vor allem wegen höherer Öl- und Gaspreise.",
+      "quellen_idx": [
+        8
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Der Spitzensteuersatz der Einkommensteuer beträgt 45 %; dazu kommen laut PwC Zuschläge für hohe Einkommen und Sozialabgaben. Körperschaftsteuer 25 %, für große Firmen zusätzlich eine befristete Sonderabgabe.",
+      "quellen_idx": [
+        0,
+        1,
+        5
+      ]
+    }
+  ],
+  "risiken": [
+    "Offene Präsidentschaftswahl im Frühjahr 2027 mit möglichem politischem Kurswechsel",
+    "Hohe und steigende Staatsschulden (rund 120 % des BIP) und Defizit über den EU-Regeln",
+    "Weitere Proteste gegen die Teuerung, teils mit Gewalt",
+    "Schwaches Wachstum und steigende Arbeitslosigkeit (Prognose 8,4 % in 2027)",
+    "Höhere Steuern für Unternehmen, u. a. Sonderabgabe für große Firmen"
+  ],
+  "chancen": [
+    "Haushalt 2027 steht – laut ING zum ersten Mal seit drei Jahren ohne Notgesetz",
+    "Banque de France erwartet ab 2028 wieder etwas mehr Wachstum (1,0 %)",
+    "Strompreise für Haushalte unter dem EU-Durchschnitt"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: France – Corporate taxes on income (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/france/corporate/taxes-on-corporate-income",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: France – Individual taxes on personal income (abgerufen)",
+      "url": "https://taxsummaries.pwc.com/france/individual/taxes-on-personal-income",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (abgerufen; Frankreich zuletzt geprüft 24.04.2026)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Le Figaro: Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France",
+      "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "Le Dauphiné: 17 octobre : jusqu'à 800 000 manifestants, 1 200 interpellations (ältere Quelle, Oktober)",
+      "url": "https://www.ledauphine.com/social/2026/10/17/mobilisation-du-17-octobre-gilets-jaunes-lyceens-c-est-parti-pour-un-samedi-a-haut-risque",
+      "datum": "2026-10-17"
+    },
+    {
+      "titel": "ING Think: France's 2027 budget looks set to pass, but offers no fiscal turnaround",
+      "url": "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/",
+      "datum": "2026-12-13"
+    },
+    {
+      "titel": "France 24: Macron asks for 'consultations' regarding presidential election dates",
+      "url": "https://www.france24.com/en/france/20261209-macron-asks-for-consultations-regarding-french-presidential-election-dates",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Le Monde: Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
+      "datum": "2026-12-20"
+    },
+    {
+      "titel": "Banque de France: Macroeconomic projections – December 2026",
+      "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/macroeconomic-projections-december-2026",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026",
+      "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+      "datum": "2026-11-12"
+    },
+    {
+      "titel": "Midi Libre: Budget 2027 : loi de finances et loi de financement de la Sécurité sociale définitivement adoptées après l'échec des motions de censure",
+      "url": "https://www.midilibre.fr/2026/12/18/en-direct-budget-2027-les-deux-dernieres-motions-de-censures-examinees-ce-vendredi-le-gouvernement-de-sebastien-lecornu-va-t-il-etre-renverse-13709110.php",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Linternaute: Marine Le Pen – derniers sondages, tableau de bord de la présidentielle 2027",
+      "url": "https://www.linternaute.com/actualite/politique/11314145-marine-le-pen-resultat-des-derniers-sondages-popularite-le-tableau-de-bord-de-la-presidentielle-2027/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "La Dépêche: David Lisnard grimpe à la 3e place du baromètre Odoxa-Mascaret",
+      "url": "https://www.ladepeche.fr/2026/12/15/presidentielle-2027-sondage-david-lisnard-grimpe-a-la-3e-place-du-barometre-des-personnalites-politiques-preferees-des-francais-edouard-philippe-13702462.php",
+      "datum": "2026-12-15"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 22.12.2026 (Länder-Skeptiker-2). Bestätigt: Haushalt 2027 per 49.3, alle Misstrauensanträge gescheitert, RN schloss sich nicht an, endgültige Annahme am 18.12. (mehrere französische Medien); ING-Zahlen (Defizit 5 %/5,4 %, Schulden 119,5 % -> 122 %, Abgabenquote 44,4 %, erster Haushalt seit drei Jahren ohne Notgesetz) im Original gelesen; Banque-de-France-Prognose (0,2/0,5/1,0 %, Inflation 2,9 %, Arbeitslosigkeit 8,4 %) direkt bei der Notenbank geprüft; Strom/Gas-Preise im Euronews-Original; Proteste 19.12. (73.000, 662 Festnahmen, 70.000 Einsatzkräfte) über Le Figaro/TF1, 17.10. (550.000 laut Polizei, bis 800.000 laut Veranstaltern, 1.200 Festnahmen) über Le Dauphiné; zwei mögliche Wahltermine über Le Monde; Steuern 20/45/25 laut PwC. Geändert/entfernt: Wettmarkt-Aussage (Polymarket) gestrichen und durch Umfragen ersetzt; Zahl der Studentengewerkschaft (100.000) und 'will nach den Feiertagen weitermachen' gestrichen (nur Rio Times); 'zwei Drittel der Inflationserhöhung durch Energie' gestrichen (nicht im Original gefunden); unbelegte Programm-Aussagen zu Le Pen/Lisnard gestrichen; BIP-Rückgang Q3 (-0,2 %) ergänzt; Steuerhinweis (Zuschläge, Sonderabgabe) ergänzt. Ersetzt: Rio Times (2x) -> Le Figaro, Le Monde; The Local -> Le Dauphiné; Ideal Investisseur -> Banque de France. Unsicher: Umfragen zur Wahl schwanken; Wahltermin noch nicht festgelegt; Le-Dauphiné-Quelle ist zwei Monate alt."
+}

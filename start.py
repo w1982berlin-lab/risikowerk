@@ -19,6 +19,7 @@ import daten  # stellt auch die Umlaute in der Konsole richtig ein
 import backtest
 import bewertung
 import empfehlung
+import laender
 import lernen
 import risiko
 import szenarien
@@ -57,6 +58,15 @@ def kurse_aus_speicher():
     return vorhanden
 
 
+def laender_radar(schnell):
+    """Länder-Radar Europa bauen (ausgabe/laender.html). Im Schnell-Modus ohne Download."""
+    war_offline = daten.ist_offline()
+    try:
+        laender.main(["--offline"] if schnell or war_offline else [])
+    finally:
+        daten.setze_offline(war_offline)   # laender.main setzt den Netz-Schalter selbst
+
+
 def main():
     t0 = time.time()
     schnell = "--schnell" in sys.argv
@@ -77,15 +87,18 @@ def main():
         ("Bewertung", bewertung.main),
         ("Prüf-Abteilung", backtest.main),
         ("Empfehlungen", lambda: empfehlung.main(tagebuch_schreiben=True)),
+        ("Länder-Radar", lambda: laender_radar(schnell)),
     ]
     # Ohne diese Schritte geht es trotzdem weiter (der Bericht zeigt dann einen Hinweis)
-    freiwillig = {"Prüf-Abteilung", "Lern-Abteilung"}
+    freiwillig = {"Prüf-Abteilung", "Lern-Abteilung", "Länder-Radar"}
     for name, f in schritte:
         try:
             f()
         except SystemExit as e:
             print(f"\nABBRUCH bei '{name}': {e}")
-            return 1
+            if name not in freiwillig:
+                return 1
+            print(f"   -> '{name}' wird übersprungen, der Rest läuft weiter.")
         except Exception:
             print(f"\nFEHLER bei '{name}'. Technische Details:")
             traceback.print_exc()

@@ -1,0 +1,204 @@
+{
+  "iso2": "BG",
+  "land": "Bulgarien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Nach Massenprotesten gegen Korruption trat im Dezember 2025 die GERB-geführte Regierung zurück. Bei der vorgezogenen Wahl im April 2026 gewann die neue Partei 'Progressives Bulgarien' von Ex-Präsident Rumen Radev deutlich, er führt seitdem eine Alleinregierung. Bulgarien ist seit Januar 2026 Euro-Mitglied. Im Dezember 2026 stellten die EU-Finanzminister fest, dass das Land sein zu hohes Defizit nicht wirksam korrigiert; die EU-Kommission will deshalb Anfang 2027 erstmals eine Geldstrafe vorschlagen. Die Inflation gehört zu den höchsten im Euroraum.",
+  "regierung": {
+    "regierung": "Alleinregierung der Partei 'Progressives Bulgarien' (PB) unter Ministerpräsident Rumen Radev. Finanzminister und Vize-Premier: Galab Donev. Staatspräsidentin: Iliana Jotowa (bisher Vizepräsidentin unter Radev), im November 2026 bei 29,1 % Wahlbeteiligung zur Präsidentin gewählt.",
+    "naechste_wahl": "2030",
+    "hinweis": "Parlamentswahl spätestens 2030 (aus Legislaturperiode abgeleitet: letzte Wahl im April 2026, Wahlperiode laut Verfassung Art. 64 vier Jahre). Die Wahl im April 2026 war die achte in fünf Jahren. Die Zustimmung zur Regierung ist gesunken: 31 % positiv, 40 % negativ (Alpha Research, November 2026)."
+  },
+  "themen": [
+    {
+      "thema": "Politische Lage",
+      "einschaetzung": "Nach Jahren kurzlebiger Koalitionen gibt es eine Alleinregierung. Beobachter sagen aber, die Strukturen hinter der Korruption seien geblieben. Bei der Präsidentschaftswahl im November 2026 lag die Beteiligung nur bei 29,1 % (Parlamentswahl im April: rund 51 %).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Euro und Defizit",
+      "einschaetzung": "Seit Januar 2026 ist Bulgarien das 21. Euro-Land. Am 11.12.2026 stellten die EU-Finanzminister fest, dass Bulgarien sein übermäßiges Defizit nicht wirksam korrigiert. Die Kommission will Anfang 2027 eine Strafe von bis zu 0,02 % des BIP vorschlagen (laut Reuters bis zu rund 23 Mio. Euro, alle sechs Monate erneut). Für das Defizit 2026 nennen die Quellen 5,0 % (Prognose der EU-Kommission vom November, laut Reuters) bis 5,5 % (Erwartung im Haushaltsentwurf laut Capital.bg). Der Haushalt 2027 sieht 3,5 % vor, die Kommission erwartete im November 4,0 %.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Inflation im November 2026: 5,9 % (Statistikamt NSI) bzw. 6,0 % (Eurostat), gemeinsam mit Litauen der höchste Wert im Euroraum. Seit Juli (4,4 % nach Eurostat) ist sie gestiegen, Haupttreiber sind Energie und Dienstleistungen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wachstum",
+      "einschaetzung": "Im 3. Quartal 2026 wuchs die Wirtschaft laut NSI um 2,5 % zum Vorjahr, so langsam wie seit Anfang 2024 nicht mehr. Exporte gingen um 6,9 % zurück, Investitionen stiegen kaum (+0,2 %).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Sicherheit / Schwarzes Meer",
+      "einschaetzung": "Seit Oktober 2026 wurden in Bulgariens Wirtschaftszone im Schwarzen Meer mehrfach Handelsschiffe von Drohnen getroffen (bis Mitte November sieben Angriffe). Premier Radev sagt, Bulgarien könne solche Drohnen aus technischen Gründen derzeit nicht abschießen. Demonstranten werfen ihm vor, Russland nicht als mutmaßlichen Täter zu benennen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Lebenshaltungskosten und Stimmung",
+      "einschaetzung": "66 % der Befragten meinen, die wirtschaftliche Lage verschlechtere sich (Alpha Research). Die Lebenshaltungskosten gelten als größtes Problem. Es gibt kleinere Proteste wegen der Preise; im Dezember 2026 protestierten in Sofia Anwohner und Studierende wegen Ausfällen der Fernwärme.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Arbeitskosten",
+      "einschaetzung": "Ab 2027 steigen die Mindest-Beitragsgrundlagen für Sozialbeiträge um 6,4 %, passend zur geplanten Mindestlohnerhöhung, und die Höchstgrenze für Sozialbeiträge von 2.300 auf 2.400 Euro im Monat. Für Unternehmen steigen damit die Lohnkosten.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Erstmals seit Jahren gibt es eine Alleinregierung, das bringt mehr Berechenbarkeit. Ihre Zustimmung sinkt aber, und Korruption bleibt ein Grundproblem. Die Wirtschaft wächst noch ordentlich, aber langsamer, und Bulgarien hat niedrige Steuersätze. Dagegen stehen hohe Inflation, das EU-Defizitverfahren mit drohender Strafe und die Drohnenangriffe im Schwarzen Meer. Insgesamt neutral.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 20.0,
+    "einkommensteuer_spitze_prozent": 10.0,
+    "koerperschaftsteuer_prozent": 10.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      18
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Laut Capital.bg (NSI-Daten) sind Energie und Dienstleistungen 2026 die Haupttreiber der Inflation. Wohnen, Wasser, Strom und Gas wurden im November gegenüber Oktober um 1 % teurer.",
+      "quellen_idx": [
+        12,
+        11
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Lebensmittel stiegen im November 2026 gegenüber dem Vormonat um 0,3 % (NSI). Über fünf Jahre (Nov. 2021 – Nov. 2026) sind die Verbraucherpreise insgesamt um 40 % gestiegen.",
+      "quellen_idx": [
+        11
+      ]
+    },
+    {
+      "thema": "Wohnkredite",
+      "text": "Die Notenbank verschärft ab 1.2.2027 die Regeln für Hypotheken: maximal 80 % Beleihung statt 85 %, die Kreditrate darf höchstens 45 % des Einkommens betragen statt 50 %.",
+      "quellen_idx": [
+        7
+      ]
+    }
+  ],
+  "risiken": [
+    "EU-Strafe wegen übermäßigen Defizits und neue Sparvorgaben",
+    "Hohe Inflation, die die Kaufkraft schwächt",
+    "Drohnenangriffe auf Schiffe im Schwarzen Meer und unklare Haltung zu Russland",
+    "Korruption und schwache Institutionen",
+    "Sinkende Zustimmung zur Regierung"
+  ],
+  "chancen": [
+    "Alleinregierung statt ständiger Neuwahlen; reguläre Wahlperiode bis spätestens 2030",
+    "Euro seit 2026: kein Wechselkursrisiko mehr gegenüber dem Euro",
+    "Niedrige Steuersätze (je 10 % Einkommen- und Körperschaftsteuer)",
+    "Wachstum von 2,5 % im 3. Quartal 2026"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Value-added tax (VAT) rates (Bulgaria)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-08-02"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Corporate income tax (CIT) rates (Bulgaria)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-08-02"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Personal income tax (PIT) rates (Bulgaria)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-08-02"
+    },
+    {
+      "titel": "Eurasia Review / BIRN: After The Protests: Bulgaria As A Cautionary Tale – Analysis",
+      "url": "https://www.eurasiareview.com/16112026-after-the-protests-bulgaria-as-a-cautionary-tale-analysis/",
+      "datum": "2026-11-16"
+    },
+    {
+      "titel": "Novinite: Survey – Cabinet Rating Falls as 66% See Bulgaria's Financial Situation Worsening",
+      "url": "https://www.novinite.com/articles/241912/Survey%3A+Cabinet+Rating+Falls+as+66+See+Bulgaria%27s+Financial+Situation+Worsening",
+      "datum": "2026-12-03"
+    },
+    {
+      "titel": "The Sofia Globe: Bulgaria a step closer to being fined by EU over excessive deficit",
+      "url": "https://sofiaglobe.com/2026/12/11/bulgaria-a-step-closer-to-being-fined-by-eu-over-excessive-deficit/",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "Reuters via MSN (lizenzierte Übernahme): EU ministers back censure of Bulgaria over deficit to clear way for first EU fine",
+      "url": "https://www.msn.com/en-us/news/other/eu-ministers-back-censure-of-bulgaria-over-deficit-to-clear-way-for-first-eu-fine/ar-AA2jm1Hx",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "Capital.bg: The Week – Bulgaria’s 2027 budget decoded",
+      "url": "https://www.capital.bg/en/politics_and_society/2026/12/11/4990872_the_week_bulgarias_2027_budget_decoded_second_large/",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "Novinite: Bulgaria and Lithuania Record Eurozone's Highest Annual Inflation",
+      "url": "https://www.novinite.com/articles/242137/Bulgaria+and+Lithuania+Record+Eurozone%27s+Highest+Annual+Inflation",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Novinite: Bulgaria Records Slowest Annual GDP Growth Since Early 2024",
+      "url": "https://www.novinite.com/articles/241942/Bulgaria+Records+Slowest+Annual+GDP+Growth+Since+Early+2024",
+      "datum": "2026-12-05"
+    },
+    {
+      "titel": "Novinite: Radev – Bulgaria Cannot Shoot Down Black Sea Drones for Technical Reasons",
+      "url": "https://www.novinite.com/articles/241700/Radev%3A+Bulgaria+Cannot+Shoot+Down+Black+Sea+Drones+for+Technical+Reasons",
+      "datum": "2026-11-19"
+    },
+    {
+      "titel": "Novinite: Bulgaria's Annual Inflation Slows to 5.9% in November",
+      "url": "https://www.novinite.com/articles/242085/Bulgaria%27s+Annual+Inflation+Slows+to+5.9+in+November",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "Capital.bg: Inflation in Bulgaria remains high in November at 5.9% year-on-year",
+      "url": "https://www.capital.bg/en/economy/2026/11/30/4986380_inflation_in_bulgaria_remains_high_in_november_at_59/",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "Fakti.bg: Bulgaria will be fined for its deficit but will not lose EU funds",
+      "url": "https://fakti.bg/en/bulgaria/1112656-bulgaria-will-be-fined-for-its-deficit-but-will-not-lose-eu-funds",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Verfassung der Republik Bulgarien (englisch, Constitute Project), Art. 64",
+      "url": "https://www.constituteproject.org/constitution/Bulgaria_2015",
+      "datum": "2015-01-01"
+    },
+    {
+      "titel": "Eurostat Euro indicators: Annual inflation down to 3.7% in the euro area (November 2026)",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Rat der EU, Pressemitteilung: Stability and growth pact – Council adopts decisions regarding Bulgaria and Hungary under the excessive deficit procedure (Seite blockiert, nur Titel/Vorschau geprüft)",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/stability-and-growth-pact-council-adopts-decisions-regarding-bulgaria-and-hungary-under-the-excessive-deficit-procedure/",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "Fakti.bg: Protest outside Sofia Municipality over the heating crisis",
+      "url": "https://fakti.bg/en/bulgaria/1109859-protest-outside-sofia-municipality-over-the-heating-crisis",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "Europäische Union – Your Europe: VAT rates in EU countries (Stand der Seite: 13.07.2026)",
+      "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "datum": "2026-07-13"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): Eurasia Review/BIRN, Novinite, Sofia Globe (Dombrovskis-Zitate), Reuters (über MSN), Capital.bg, Fakti.bg, Eurostat (HVPI), PwC, EU-Portal Your Europe; Pressemitteilung des Rats der EU (11.12.2026) nur über Titel/Vorschau (Seite 403). Bestätigt: Alleinregierung 'Progressives Bulgarien' unter Radev nach der Wahl im April 2026; Euro seit 1.1.2026; Feststellung 'keine wirksamen Maßnahmen' am 11.12.2026, Strafvorschlag bis 0,02 % des BIP Anfang 2027; Inflation 5,9 % (NSI) / 6,0 % (Eurostat); Steuern 20/10/10 %. Geändert: Defizit 2026 als Spanne 5,0 % (Kommissionsprognose laut Reuters, auch AFP nannte 5 %) bis 5,5 % (Haushaltsentwurf laut Capital.bg); Kommissionsprognose 2027 (4,0 %) ergänzt; AFP-Spiegel (Free Malaysia Today) durch Reuters über MSN ersetzt; Präsidentin Jotowa präzisiert; unbelegte Aussage zu Treibstoffen gestrichen; Sozialbeitragsgrenze 2.300 -> 2.400 Euro; Fernwärme-Protest in Sofia ergänzt. Wahljahr 2030 aus vierjähriger Wahlperiode (Verfassung Art. 64) abgeleitet; Constitute-'datum' 2015-01-01 ist nur eine Näherung (Textstand). Ob die Alleinregierung eine eigene Mehrheit hat, steht in den Quellen nicht ausdrücklich. Nur kleinere Proteste, sozialer_frieden 3 bleibt."
+}

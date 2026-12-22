@@ -1,0 +1,70 @@
+{
+  "iso2": "SK",
+  "land": "Slowakei",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Die Slowakei wird von Ministerpräsident Robert Fico (Smer-SD) mit Hlas-SD und SNS regiert; die Koalition hat im Parlament nur eine knappe, wackelige Mehrheit. Die Wirtschaft wächst 2026 kaum, das Defizit steigt und die Notenbank warnt vor weiter wachsenden Schulden. Es gibt regelmäßig Proteste gegen die Regierung und Streit mit der EU; im Herbst 2027 wird gewählt.",
+  "regierung": {
+    "regierung": "Koalition aus Smer-SD, Hlas-SD und SNS unter Ministerpräsident Robert Fico (Smer-SD).",
+    "naechste_wahl": "2027",
+    "hinweis": "Parlamentswahl laut bne IntelliNews im Herbst 2027. Im November 2026 scheiterte laut Euronews eine Strafrechtsänderung der Regierung, weil der Koalition die Mehrheit fehlte; es gab Rufe nach vorgezogenen Wahlen. Im Dezember brachte die Koalition eine neue Fassung mit 77 von 150 Stimmen durch (Slovak Spectator). In einer Umfrage von Infostat (7.–11.12.) liegt das Bündnis aus Progressiver Slowakei und Demokraten mit 21,2 % vor Smer-SD (18,9 %); die drei Regierungsparteien kämen zusammen auf 31,1 %."
+  },
+  "themen": [
+    {"thema": "Schwaches Wachstum", "einschaetzung": "Die EU-Kommission erwartet nur 0,8 % Wachstum in 2026 und 1,6 % in 2027. Ein neues Autowerk soll laut Kommission ab 2027 die Exporte stützen (Volvo baut bei Košice ein Werk und hat mit Testproduktion begonnen).", "wirkung": -1},
+    {"thema": "Staatsfinanzen", "einschaetzung": "Der Haushalt 2027 plant ein Defizit von 4,94 % des BIP, die Schulden steigen 2027 auf 66,3 %. Die Notenbank NBS warnt, der Haushalt stabilisiere die Schulden nicht; nötig seien mehrere Jahre lang Einsparungen von etwa 0,7 % des BIP pro Jahr.", "wirkung": -1},
+    {"thema": "Inflation und Arbeitsmarkt", "einschaetzung": "Die Inflation sank im November 2026 auf 2,4 % (Statistikamt). Die EU-Kommission erwartet im Jahresschnitt 3,8 % in 2026, 3,2 % in 2027 und wieder 4,0 % in 2028, wenn Preisdeckel für Gas und Strom enden und der neue CO2-Handel startet. Die Arbeitslosenquote bleibt bei etwa 5,7 %.", "wirkung": 0},
+    {"thema": "Wahlrecht für Auslandsslowaken", "einschaetzung": "Das Parlament beschloss am 24.11.2026 mit 79 zu 71 Stimmen, die Briefwahl aus dem Ausland bei Parlamentswahlen abzuschaffen; gewählt werden soll nur noch in Botschaften. Präsident Pellegrini unterschrieb das Gesetz am 2.12., die Opposition will vor das Verfassungsgericht. 2023 wählten rund 59.000 Bürger per Brief, die große Mehrheit davon heutige Oppositionsparteien. Kritiker sehen ein politisches Motiv.", "wirkung": -1},
+    {"thema": "Verhältnis zu EU und Russland", "einschaetzung": "Fico lehnt Militärhilfe und weitere EU-Kredite für die Ukraine ab und pflegt Kontakte zu Russland; das führt immer wieder zu Konflikten mit der EU.", "wirkung": -1},
+    {"thema": "Proteste", "einschaetzung": "Am 17.11.2026 demonstrierten in Bratislava laut der Oppositionspartei Progressive Slowakei rund 25.000 Menschen gegen die Regierung, weitere Kundgebungen gab es u. a. in Košice und Banská Bystrica.", "wirkung": -1}
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 2,
+    "wirtschaftsausblick": -1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": -1,
+    "begruendung": "Die Regierung hat nur eine knappe, unsichere Mehrheit, die Gesellschaft ist stark gespalten und es gibt Konflikte mit der EU. Die Wirtschaft wächst kaum, Defizit und Schulden steigen und die Notenbank fordert weitere Sparmaßnahmen. Proteste sind regelmäßig, verlaufen aber friedlich. Die Wahl im Herbst 2027 kann den Kurs deutlich ändern, die Richtung ist offen.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 23.0,
+    "einkommensteuer_spitze_prozent": 35.0,
+    "koerperschaftsteuer_prozent": 24.0,
+    "stand": "2026",
+    "quellen_idx": [0, 1, 2]
+  },
+  "kosten_hinweise": [
+    {"thema": "Miete", "text": "Die Mieten stiegen vom 2. Quartal 2025 bis zum 2. Quartal 2026 um 5,3 % (Eurostat, EU: 3 %).", "quellen_idx": [9]},
+    {"thema": "Energie", "text": "Die EU-Kommission erwartet für 2028 einen Anstieg der Inflation auf 4,0 %, weil die Preisdeckel für Gas und Strom ganz wegfallen und der CO2-Handel für Gebäude und Verkehr (ETS2) beginnt.", "quellen_idx": [5]},
+    {"thema": "Steuern", "text": "Körperschaftsteuer gestaffelt: 10 % bis 100.000 Euro Gewinn, 21 % bis 5 Mio. Euro, 24 % darüber (seit 2025). Einkommensteuer gestaffelt 19 %, 25 %, 30 % und 35 % (seit 2026).", "quellen_idx": [0, 1]},
+    {"thema": "Allgemein", "text": "Die Inflation lag im November 2026 bei 2,4 % zum Vorjahr (Statistikamt).", "quellen_idx": [4]}
+  ],
+  "risiken": [
+    "Knappe, unsichere Mehrheit der Regierung und stark polarisierte Politik",
+    "Steigende Schulden, weitere Sparpakete wahrscheinlich",
+    "Konflikte mit der EU über Rechtsstaat und Ukraine-Politik",
+    "Schwaches Wachstum, Abhängigkeit von der Autoindustrie"
+  ],
+  "chancen": [
+    "Neues Autowerk (Volvo bei Košice) soll ab 2027 die Exporte stützen",
+    "EU-Gelder stützen öffentliche Investitionen",
+    "Inflation zuletzt auf 2,4 % gesunken"
+  ],
+  "quellen": [
+    {"titel": "PwC Worldwide Tax Summaries: Slovak Republic – Taxes on personal income (19/25/30/35 %)", "url": "https://taxsummaries.pwc.com/slovak-republic/individual/taxes-on-personal-income", "datum": "2026-09-09"},
+    {"titel": "PwC Worldwide Tax Summaries: Slovak Republic – Taxes on corporate income (10/21/24 %)", "url": "https://taxsummaries.pwc.com/slovak-republic/corporate/taxes-on-corporate-income", "datum": "2026-09-09"},
+    {"titel": "PwC Worldwide Tax Summaries: Slovak Republic – Other taxes (VAT)", "url": "https://taxsummaries.pwc.com/slovak-republic/corporate/other-taxes", "datum": "2026-09-09"},
+    {"titel": "TASR: NBS – Approved Budget Doesn't Stabilise Debt, Another Consolidation Needed", "url": "https://www.tasr.sk/tasr-clanok/TASR:2026121800000486", "datum": "2026-12-18"},
+    {"titel": "bne IntelliNews: Slovak inflation refined to 2.4% y/y in November", "url": "https://www.intellinews.com/slovak-inflation-refined-to-2-4-y-y-in-november/", "datum": "2026-12-15"},
+    {"titel": "Europäische Kommission: Economic forecast for Slovakia (Herbst 2026)", "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/slovakia/economic-forecast-slovakia_en", "datum": "2026-11-17"},
+    {"titel": "Euronews: Thousands rally in Slovakia against PM Robert Fico perceived as too pro-Russia", "url": "https://www.euronews.com/2026/11/18/thousands-rally-in-slovakia-against-pm-robert-fico-perceived-as-too-pro-russia", "datum": "2026-11-18"},
+    {"titel": "EUobserver: Fico's coalition targets postal voting by Slovaks abroad, as opposition cries foul", "url": "https://euobserver.com/251060/ficos-coalition-targets-postal-voting-by-slovaks-abroad-as-opposition-cries-foul/", "datum": "2026-11-24"},
+    {"titel": "bne IntelliNews: Europe braces for pivotal 2027 elections as nationalist right advances", "url": "https://www.intellinews.com/europe-braces-for-pivotal-2027-elections-as-nationalist-right-advances/", "datum": "2026-12-19"},
+    {"titel": "Euronews: Which European countries are hit the hardest by annual rent inflation and why?", "url": "https://www.euronews.com/2026/10/12/which-european-countries-are-hit-the-hardest-by-annual-rent-inflation-and-why", "datum": "2026-10-12"},
+    {"titel": "Euronews: Slovakia moves to scrap postal voting for citizens living abroad (79:71)", "url": "https://www.euronews.com/2026/11/24/slovakia-moves-to-scrap-postal-voting-for-citizens-living-abroad", "datum": "2026-11-24"},
+    {"titel": "Aktuality.sk: Prezident Pellegrini podpísal zrušenie voľby poštou zo zahraničia", "url": "https://www.aktuality.sk/clanok/Bp6ApcI/volba-postou-zo-zahranicia-konci-prezident-pellegrini-zakon-podpisal-vyzvy-slovakov-v-zahranici-nevypocul/", "datum": "2026-12-02"},
+    {"titel": "TASR: Poll – PS-Democrats Coalition Election Winner in December, Followed by Smer-SD (Infostat)", "url": "https://www.tasr.sk/tasr-clanok/TASR:2026121800000382", "datum": "2026-12-18"},
+    {"titel": "The Slovak Spectator: Fico calls former justice minister a 'monster in a woman's skirt' as MPs approve changes to corruption law (77 Stimmen)", "url": "https://spectator.sme.sk/politics-and-society/c/coalition-rushes-through-criminal-code-amendment-in-less-than-24-hours", "datum": "2026-12-12"},
+    {"titel": "The Slovak Spectator: Volvo begins making test cars in Košice as first shift starts", "url": "https://spectator.sme.sk/business/c/volvo-kosice-test-production-slovakia", "datum": "2026-09-21"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): EU-Herbstprognose (Wachstum 0,8/1,6 %, Inflation 3,8/3,2/4,0 %, Arbeitslosigkeit 5,7 %, Schulden 66,3 % in 2027) und NBS-Bewertung (TASR: Defizit 4,94 %, Konsolidierung ~0,7 % BIP/Jahr) bestätigt. FXStreet ersetzt: Inflation November von 2,2 % auf 2,4 % korrigiert (Statistikamt über bne IntelliNews); Q3-Wachstum 0,3 % gestrichen (widersprüchliche Angaben, Eurostat-Meldung nannte 0,5 %). 'Keine sichere Mehrheit mehr' präzisiert: im November scheiterte eine Strafrechtsänderung (Euronews), im Dezember setzte die Koalition eine neue Fassung mit 77 von 150 Stimmen durch (Slovak Spectator) – also knappe, wackelige Mehrheit. Koalitionsparteien Smer-SD/Hlas-SD/SNS und Umfrage über TASR (Infostat) belegt. Briefwahl-Abschaffung: Beschluss 79:71 (Euronews) und Unterschrift des Präsidenten am 2.12. (Aktuality.sk) ergänzt; Anteil '62 %' ersetzt durch 'große Mehrheit für heutige Opposition' (Quellen nennen 62 % für eine Partei bzw. über 80 % für alle Oppositionsparteien). Satz zu Verfassungsänderungen (nationales vor EU-Recht) gestrichen, da in keiner Quelle belegt. Protest 17.11. mit Zahlenquelle (Progressive Slowakei) versehen. Steuern: Körperschaftsteuer-Staffel 10/21/24 % und Einkommensteuer-Staffel aus PwC ergänzt. sozialer_frieden bleibt 3 (regelmäßige, friedliche Proteste). Volvo: Kommission nennt nur 'neues Autowerk'; Zuordnung zu Volvo über Slovak Spectator (September-Quelle)."
+}

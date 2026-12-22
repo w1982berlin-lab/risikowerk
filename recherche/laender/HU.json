@@ -1,0 +1,69 @@
+{
+  "iso2": "HU",
+  "land": "Ungarn",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Nach dem klaren Wahlsieg am 12. April 2026 regiert seit Mai 2026 Péter Magyar mit seiner Partei Tisza und einer Zweidrittelmehrheit (141 von 199 Sitzen). Die neue Regierung hat viele Rechtsstaats-Reformen beschlossen, die EU gibt eingefrorene Gelder weitgehend frei, und frühere Minister wurden in Korruptionsverfahren festgenommen. Größte Baustelle ist das sehr hohe Haushaltsdefizit; Ziel ist der Euro, ein Beitritt wäre frühestens 2032 möglich.",
+  "regierung": {
+    "regierung": "Alleinregierung der Partei Tisza mit Zweidrittelmehrheit (141 von 199 Sitzen); Ministerpräsident Péter Magyar (vereidigt am 9. Mai 2026, Wahl am 12. April 2026).",
+    "naechste_wahl": "2030",
+    "hinweis": "Spätestens 2030 (aus Legislaturperiode abgeleitet: vier Jahre, letzte Wahl am 12.04.2026). Laut Balkan Insight begrenzt eine Verfassungsänderung vom Juli 2026 Regierungschefs auf zwei Amtszeiten; Viktor Orbán kann daher nicht mehr Ministerpräsident werden. In Umfragen lag Fidesz zuletzt bei rund 16 %, Tisza bei 55 % (Balkan Insight, November 2026)."
+  },
+  "themen": [
+    {"thema": "Rechtsstaat und EU-Gelder", "einschaetzung": "Das Parlament änderte im Sommer 2026 über 100 Gesetze, vor allem zu Justiz und Korruptionsbekämpfung. Die EU-Kommission sah 126 von 127 Bedingungen für 10 Mrd. Euro Wiederaufbaugeld als erfüllt an. Rund 2,2 Mrd. Euro Kohäsionsgeld bleiben wegen Fragen zu Wissenschaftsfreiheit und LGBTI-Rechten blockiert.", "wirkung": 1},
+    {"thema": "Aufarbeitung der Orbán-Zeit", "einschaetzung": "Laut Balkan Insight wurden drei frühere Minister in Korruptionsverfahren festgenommen. Fidesz ist in Umfragen stark geschwächt. Das verschärft den politischen Streit zwischen Regierung und Opposition.", "wirkung": 0},
+    {"thema": "Haushaltsdefizit", "einschaetzung": "Die EU-Kommission erwartet 7,3 % Defizit in 2026 und 5,2 % in 2027; der beschlossene Haushalt 2027 zielt auf 4,9 %. Die EU-Finanzminister stellten am 11.12.2026 fest, dass Ungarn im Defizitverfahren nicht wirksam gehandelt hat. Die Kommission soll nun einen neuen Korrekturpfad vorschlagen; über die sogenannte makroökonomische Konditionalität können EU-Gelder an Bedingungen geknüpft werden.", "wirkung": -1},
+    {"thema": "Wirtschaft", "einschaetzung": "Laut EU-Kommission (Herbstprognose) wächst die Wirtschaft um 1,8 % in 2026 und 2,8 % in 2027. Die Inflation lag im November 2026 bei 2,2 % (Statistikamt KSH); die Kommission erwartet für 2027 3,4 %, vor allem wegen Energie- und Lebensmittelpreisen.", "wirkung": 1},
+    {"thema": "Steuern und Sozialleistungen 2027", "einschaetzung": "Der Haushalt 2027 bringt eine Vermögensteuer (1 % auf Vermögen über 1 Mrd. Forint, 1,5 % über 100 Mrd. Forint), eine Werbesteuer und eine höhere Körperschaftsteuer für große Firmen (der genaue Satz war in den zugänglichen Quellen nicht zu finden). Das Kindergeld wird verdoppelt, die Mindestrente steigt auf 120.000 Forint.", "wirkung": 0},
+    {"thema": "Euro-Einführung", "einschaetzung": "Die Regierung will die Euro-Kriterien bis 2030 erfüllen. Fitch hält das für möglich, aber schwierig. Ein Beitritt zur Eurozone wäre frühestens 2032 möglich.", "wirkung": 1}
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 4,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 1,
+    "begruendung": "Die Regierung hat eine stabile Zweidrittelmehrheit, das Verhältnis zur EU hat sich deutlich verbessert und Milliarden an EU-Geldern fließen wieder. Die Wirtschaft erholt sich langsam. Risiken sind das sehr hohe Defizit, das verschärfte EU-Defizitverfahren und neue Steuern für Vermögende und große Firmen. Große Proteste wurden nicht gefunden; Zahnärzte im öffentlichen Gesundheitsdienst kündigten einen zweitägigen Streik für den 29./30.12. an.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 27.0,
+    "einkommensteuer_spitze_prozent": 15.0,
+    "koerperschaftsteuer_prozent": 9.0,
+    "stand": "2026",
+    "quellen_idx": [0, 1, 2]
+  },
+  "kosten_hinweise": [
+    {"thema": "Energie", "text": "Ungarn hatte im 1. Halbjahr 2026 laut Eurostat die niedrigsten Haushaltspreise der EU: Strom 11,4 Euro je 100 kWh (EU: 28,3) und Gas 3,3 Euro je 100 kWh (EU: 11).", "quellen_idx": [11]},
+    {"thema": "Lebensmittel", "text": "Die EU-Kommission erwartet 2027 eine höhere Inflation (3,4 %), getrieben vor allem von Energie- und Lebensmittelpreisen.", "quellen_idx": [5]},
+    {"thema": "Allgemein", "text": "Die Inflation lag im November 2026 bei 2,2 % (Oktober: 2,0 %), dem höchsten Wert seit Dezember 2025.", "quellen_idx": [10]}
+  ],
+  "risiken": [
+    "Sehr hohes Haushaltsdefizit; verschärftes EU-Defizitverfahren, EU-Gelder können an Bedingungen geknüpft werden",
+    "Hohe Staatsschulden; Fitch erwartet einen Höchststand von 77,7 % des BIP in 2027/28",
+    "Neue Steuern für Vermögende und große Unternehmen ab 2027",
+    "Scharfer politischer Konflikt bei der Aufarbeitung der Orbán-Zeit"
+  ],
+  "chancen": [
+    "EU-Wiederaufbaugelder weitgehend freigegeben",
+    "Stabile Mehrheit und bessere Beziehungen zur EU",
+    "Weg zum Euro mit Ziel 2030 für die Kriterien",
+    "Wirtschaftliche Erholung, laut EU-Kommission 2,8 % Wachstum in 2027"
+  ],
+  "quellen": [
+    {"titel": "PwC Worldwide Tax Summaries: Hungary – Taxes on personal income (Stand: zuletzt geprüft 01.07.2026)", "url": "https://taxsummaries.pwc.com/hungary/individual/taxes-on-personal-income", "datum": "2026-07-01"},
+    {"titel": "PwC Worldwide Tax Summaries: Hungary – Taxes on corporate income (9 %, Stand 2026; Erhöhung für große Firmen ab 2027 noch nicht enthalten)", "url": "https://taxsummaries.pwc.com/hungary/corporate/taxes-on-corporate-income", "datum": "2026-07-01"},
+    {"titel": "PwC Worldwide Tax Summaries: Hungary – Other taxes (VAT)", "url": "https://taxsummaries.pwc.com/hungary/corporate/other-taxes", "datum": "2026-07-01"},
+    {"titel": "Euronews: EU Commission partially clears Hungary's €10bn recovery fund payment after rule of law reforms", "url": "https://www.euronews.com/2026/11/20/eu-commission-partially-clears-hungarys-10bn-recovery-fund-payment-after-rule-of-law-refor", "datum": "2026-11-20"},
+    {"titel": "The Daily Star (AFP): Magyar to become Hungary's 'regime change' PM (Vereidigung 9.5.2026, 141 von 199 Sitzen)", "url": "https://www.thedailystar.net/news/world/news/magyar-become-hungarys-regime-change-pm-4171386", "datum": "2026-05-09"},
+    {"titel": "Europäische Kommission: Economic forecast for Hungary (Herbst 2026)", "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/hungary/economic-forecast-hungary_en", "datum": "2026-11-17"},
+    {"titel": "Daily News Hungary: Hungary's parliament approves 2027 budget", "url": "https://dailynewshungary.com/parliament-approves-2027-budget-hungary/", "datum": "2026-12-14"},
+    {"titel": "Sofia Globe: Bulgaria a step closer to being fined by EU over excessive deficit (auch Ungarn: kein wirksames Handeln, Beschluss vom 11.12.2026)", "url": "https://sofiaglobe.com/2026/12/11/bulgaria-a-step-closer-to-being-fined-by-eu-over-excessive-deficit/", "datum": "2026-12-11"},
+    {"titel": "Euronews: Fitch Ratings – Hungary could meet eurozone entry criteria by 2030", "url": "https://www.euronews.com/2026/10/23/fitch-ratings-hungary-could-meet-eurozone-entry-criteria-by-2030", "datum": "2026-10-23"},
+    {"titel": "Balkan Insight: Cash Scandals, Arrests, Shrinking Alliances – Can Hungary's Fidesz Survive?", "url": "https://balkaninsight.com/2026/11/23/cash-scandals-arrests-shrinking-alliances-can-hungarys-fidesz-survive/", "datum": "2026-11-23"},
+    {"titel": "bne IntelliNews: Hungary inflation rises to 2.2% in November", "url": "https://www.intellinews.com/datawatch-hungary-inflation-rises-to-2-2-in-november/", "datum": "2026-12-10"},
+    {"titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026", "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most", "datum": "2026-11-12"},
+    {"titel": "Euronews: Hungary's economy minister backs controversial wealth tax", "url": "https://www.euronews.com/2026/12/04/hungarys-economy-minister-backs-controversial-wealth-tax-pledges-to-pay-it-with-great-plea", "datum": "2026-12-04"},
+    {"titel": "Xpatloop: Public Dentists in Hungary to Strike for Two Days at Year-End", "url": "https://xpatloop.com/channels/2026/12/hungary-public-dentists-two-day-strike-december.html", "datum": "2026-12-21"}
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-2). Bestätigt: Wahl 12.04.2026, Vereidigung Magyar 09.05.2026, Tisza 141/199 Sitze (AFP über Daily Star, dazu Bing-Treffer Polskie Radio); 100+ Gesetze, 126/127 Meilensteine, 10 Mrd. bzw. 2,2 Mrd. Euro (Euronews); drei frühere Minister festgenommen, Amtszeitbegrenzung und Umfragen (Balkan Insight); EU-Herbstprognose (1,8/2,8 % Wachstum, Inflation 2027 3,4 %, Defizit 7,3 % 2026); Haushalt 2027 mit 4,9 %-Ziel, Kindergeld, Mindestrente 120.000 HUF (Daily News Hungary); Inflation Nov. 2,2 % (bne/KSH); Energiepreise (Euronews/Eurostat); Fitch-Aussagen. Steuern: MwSt 27, ESt 15, KSt 9 mit PwC-Übersicht abgeglichen. Geändert: Defizit 2027 laut Kommission (5,2 %) ergänzt; Brussels Signal durch Sofia Globe ersetzt und 'Aussetzung von EU-Geldern' abgeschwächt; Kyiv-Post-Quelle (nicht genutzt) durch AFP-Quelle zur Vereidigung ersetzt; Schuldenangabe 'rund 77 %' durch Fitch-Wert 77,7 % (Höchststand 2027/28) ersetzt; 'neue Verbrauchsteuern' als Inflationstreiber gestrichen (nicht so in der Quelle); Vermögensteuer-Sätze ergänzt (Euronews); Zahnärzte-Streik als einzige gefundene Arbeitskampf-Meldung ergänzt. Unsicher: Satz der höheren Körperschaftsteuer für große Firmen 2027 (nur Bing-Ausschnitt von Law360 nannte 15 %, nicht bestätigt, daher weggelassen; Tabelle zeigt weiter 9 % Stand 2026). Zahnärzte-Streik nur über Xpatloop/Aggregatoren belegt. naechste_wahl aus Legislaturperiode abgeleitet."
+}

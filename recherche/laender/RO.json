@@ -1,0 +1,227 @@
+{
+  "iso2": "RO",
+  "land": "Rumänien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Nach dem Sturz der Regierung Bolojan im Mai 2026 hatte Rumänien fast sechs Monate keine voll handlungsfähige Regierung. Seit dem 20. Oktober 2026 regiert eine Minderheitsregierung unter dem parteilosen Premier Luca Niculescu. Rumänien hat eines der höchsten Haushaltsdefizite der EU und im November 2026 die höchste Inflation der EU (6,7 %); der Sparkurs geht weiter, für 2027 ist ein Lohnstopp im Staatsdienst geplant. Dazu kommen Drohnenangriffe auf Handelsschiffe im Schwarzen Meer vor der rumänischen Küste, für die Präsident Dan Russland verantwortlich macht.",
+  "regierung": {
+    "regierung": "Minderheitsregierung aus Sozialdemokraten (PSD, 11 Minister) und 7 parteilosen Ministern unter Premier Luca Niculescu (parteilos), bestätigt am 20.10.2026 mit 280 Stimmen (nötig waren 233). Laut Balkan Insight stimmten auch die Liberalen (PNL) und kleinere Gruppen zu; die PNL stellt aber keine eigenen Minister. Staatspräsident: Nicușor Dan.",
+    "naechste_wahl": "2028",
+    "hinweis": "Parlamentswahl spätestens Ende 2028 (laut Reuters); Rumänien hatte noch nie eine vorgezogene Wahl. Die PSD will ihre Unterstützung nach sechs Monaten neu prüfen; zwei Mitte-rechts-Parteien der früheren Koalition haben zugesagt, vor März 2027 keinen Misstrauensantrag zu stellen. Die EU-kritische Oppositionspartei AUR führt die Umfragen an: laut Reuters im Oktober 2026 mit rund 40 %, in Umfragen vom Dezember 2026 mit 33 % (ACTMedia) bzw. 36,6 % (Poll/Int laut Agerpres)."
+  },
+  "themen": [
+    {
+      "thema": "Regierungskrise",
+      "einschaetzung": "Die Regierung Bolojan fiel am 5. Mai 2026 durch ein Misstrauensvotum. Drei Kandidaten für das Amt des Premiers zogen zurück oder scheiterten im Parlament, erst der vierte Versuch klappte. Analysten halten die neue Regierung laut Reuters für möglicherweise kurzlebig.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Haushalt und Schulden",
+      "einschaetzung": "Das Ziel für das Defizit 2026 liegt bei 6,2 % des BIP (2024: über 9 %), für 2027 sind 5,3 % geplant. Der Fiskalrat hält 6,2 % für erreichbar, das Ziel für 2027 aber für 'sehr schwierig'. Die Staatsschulden liegen über 60 % des BIP, die Zinskosten 2027 bei 69,5 Mrd. Lei und damit höher als der gesamte Bildungshaushalt. Bis 2030 soll das Defizit unter 3 % fallen (Plan: 2,8 %).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Kreditwürdigkeit",
+      "einschaetzung": "Rumänien steht laut Reuters bei allen großen Ratingagenturen auf der untersten Stufe des Investment-Grade-Bereichs. Gerät der Sparkurs ins Stocken, droht eine Herabstufung; alle drei Agenturen prüfen Rumänien Anfang 2027.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Inflation im November 2026: 6,7 % (Statistikamt INS und Eurostat), der höchste Wert in der EU. Die Notenbank erwartet 7,4 % zum Jahresende 2026 und 3,7 % Ende 2027; Treiber sind vor allem Energie- und Treibstoffpreise.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wachstum",
+      "einschaetzung": "Laut Finanzministerium schrumpft die Wirtschaft 2026 leicht (−0,2 %). Der Fiskalrat erwartet für 2027 1,5–2 % Wachstum, der Haushaltsentwurf plant mit 1,9 %. EU-Gelder finanzierten laut Fiskalrat etwa zwei Drittel der öffentlichen Investitionen.",
+      "wirkung": 0
+    },
+    {
+      "thema": "EU-Gelder",
+      "einschaetzung": "Aus dem Wiederaufbaufonds (PNRR) sollen insgesamt 17,47 Mrd. Euro fließen, das sind 86,88 % der Zuteilung von 20,11 Mrd. Euro. 2,17 Mrd. Euro hält die Kommission vorerst zurück, weil 29 Ziele nicht erfüllt sind. 2027 ist das erste Jahr nach dem PNRR; die öffentlichen Investitionen sollen laut Fiskalrat um 22,9 % sinken.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Sicherheit / Russland",
+      "einschaetzung": "Am 18.12.2026 trafen Drohnen drei Handelsschiffe in rumänischen Gewässern. Präsident Dan macht Russland verantwortlich, Moskau bestreitet jede Beteiligung. Am 19.12. schoss ein rumänischer F-16 eine Drohne im rumänischen Luftraum ab. Aus dem EU-Verteidigungsprogramm SAFE (Kredite) hat Rumänien 2026 fast 3,5 Mrd. Euro erhalten (Zuteilung insgesamt fast 16,8 Mrd.).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Sparkurs und Stimmung",
+      "einschaetzung": "Laut Entwurf sollen die Grundgehälter im Staatsdienst 2027 das dritte Jahr in Folge eingefroren bleiben, Neueinstellungen werden begrenzt. Gewerkschaften im Gesundheitswesen lehnen das ab und drohen mit einem Arbeitskonflikt. In einer Umfrage (Poll/Int, Dezember 2026) meinten über 71 %, das Land gehe in die falsche Richtung.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Steuern für Firmen",
+      "einschaetzung": "Die Mindest-Umsatzsteuer (IMCA) für große Unternehmen (Umsatz über 50 Mio. Euro) soll ab 2027 entfallen. Geplant sind außerdem eine Steuergutschrift für Forschung und Förderprogramme von über 11 Mrd. Lei.",
+      "wirkung": 1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 2,
+    "wirtschaftsausblick": -1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": -1,
+    "begruendung": "Die Regierung ist neu und hat keine eigene Mehrheit; die EU-kritische AUR führt die Umfragen an. Das Defizit ist sehr hoch, die Inflation die höchste der EU, und das Rating hängt am Sparkurs. Positiv sind hohe EU-Verteidigungskredite (SAFE), der geplante Wegfall der Mindeststeuer und die Wachstumsprognose für 2027. Große Proteste sind in den letzten zwei Monaten nicht belegt, es gibt aber Unmut bei Gewerkschaften, und die Stimmung ist schlecht.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 21.0,
+    "einkommensteuer_spitze_prozent": 10.0,
+    "koerperschaftsteuer_prozent": 16.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      19,
+      20
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Im Verbraucherpreisindex des Statistikamts (INS) stieg die Position 'Mieten' im November 2026 um 37,87 % zum Vorjahr, der stärkste Anstieg bei den Dienstleistungen. Das ist eine einzelne Position im Preisindex; ob sie typische Marktmieten abbildet, ist aus den Quellen nicht erkennbar.",
+      "quellen_idx": [
+        11,
+        17
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Laut Eurostat (über Euronews) hatte Rumänien im ersten Halbjahr 2026 kaufkraftbereinigt die höchsten Strompreise für Haushalte unter den verglichenen europäischen Ländern; in Euro gerechnet 51,9 % mehr als ein Jahr zuvor. Diesel kostete im November 2026 laut INS 35,35 % mehr als im Vorjahr.",
+      "quellen_idx": [
+        13,
+        11
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Lebensmittel waren im November 2026 laut INS um 3,54 % teurer als ein Jahr zuvor, Dienstleistungen um 10,77 %.",
+      "quellen_idx": [
+        5
+      ]
+    }
+  ],
+  "risiken": [
+    "Neue Regierungskrise: Die PSD prüft ihre Unterstützung nach sechs Monaten neu, die Zusagen gegen Misstrauensanträge gelten nur bis März 2027",
+    "Herabstufung unter Investment-Grade, falls der Sparkurs scheitert",
+    "Hohe und steigende Zinskosten, mehr als die Hälfte der Staatsschulden in Fremdwährung",
+    "Drohnenangriffe auf Schiffe im Schwarzen Meer",
+    "Ende der PNRR-Investitionen ab 2027, 2,17 Mrd. Euro vorerst zurückgehalten",
+    "Unmut über den Lohnstopp im Staatsdienst"
+  ],
+  "chancen": [
+    "Haushaltsentwurf 2027 liegt vor: Das Defizit soll das dritte Jahr in Folge sinken (auf 5,3 %)",
+    "Wachstumsprognose der Regierung für 2027: 1,9 %; die Notenbank erwartet bis Ende 2027 3,7 % Inflation",
+    "Wegfall der Mindest-Umsatzsteuer und Förderprogramme für Industrie und Forschung",
+    "Hohe EU-Verteidigungskredite (SAFE)"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Value-added tax (VAT) rates (Romania)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-09-25"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Corporate income tax (CIT) rates (Romania)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-09-25"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Personal income tax (PIT) rates (Romania)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-09-25"
+    },
+    {
+      "titel": "Balkan Insight: Romanian Parliament Backs New Government After Months of Crisis",
+      "url": "https://balkaninsight.com/2026/10/20/romanian-parliament-backs-new-government-after-months-of-crisis/bi/",
+      "datum": "2026-10-20"
+    },
+    {
+      "titel": "Reuters via The Straits Times (lizenzierte Übernahme): Romanian parliament confirms new prime minister after months of deadlock",
+      "url": "https://www.straitstimes.com/world/europe/romanian-parliament-confirms-new-prime-minister-after-months-of-deadlock",
+      "datum": "2026-10-20"
+    },
+    {
+      "titel": "Agerpres: Annual inflation rate falls to 6.74% in November",
+      "url": "https://agerpres.ro/english/2026/12/14/annual-inflation-rate-falls-to-6-74-in-november--1622027",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Agerpres: Romania to pay RON 69.5 billion in interest in 2027, exceeding education budget",
+      "url": "https://agerpres.ro/english/2026/12/21/romania-to-pay-ron-69-5-billion-in-interest-in-2027-exceeding-education-budget--1624431",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "ACTMedia: Fiscal Council warns reducing Romania's budget deficit to 5.3% in 2027 very difficult",
+      "url": "https://actmedia.eu/daily/fiscal-council-warns-reducing-romania-s-budget-deficit-to-5.3-in-2027-very-difficult/123290",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Agerpres: Romania receives EC confirmation on 86.88% of total allocation under PNRR",
+      "url": "https://agerpres.ro/english/2026/12/12/romania-receives-ec-confirmation-on-86-88-of-total-allocation-under-pnrr--1621751",
+      "datum": "2026-12-12"
+    },
+    {
+      "titel": "Europäische Kommission (DG DEFIS): Latvia, Lithuania, and Romania receive payments worth over €2.1 billion under SAFE instrument",
+      "url": "https://defence-industry-space.ec.europa.eu/latvia-lithuania-and-romania-receive-payments-worth-over-eur21-billion-under-safe-instrument-2026-12-15_en",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "CBS News/AP: Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+      "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+      "datum": "2026-12-20"
+    },
+    {
+      "titel": "Spotmedia: Inflation eased to 6.7% in November – rents are nearly 38% higher than a year ago",
+      "url": "https://spotmedia.ro/en/news/business/inflation-eased-to-6-7-in-november-fuel-prices-dropped-but-rents-are-nearly-38-higher-than-a-year-ago",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "IntelliNews: Romania’s government plans to keep public sector wages frozen for third consecutive year in 2027",
+      "url": "https://www.intellinews.com/romanias-government-plans-to-keep-public-sector-wages-frozen-for-third-consecutive-year-in-2027/",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "Euronews: EU household electricity and gas prices fell in the first half of 2026 – who pays the most?",
+      "url": "https://www.euronews.com/2026/11/12/eu-household-electricity-and-gas-prices-fell-in-the-first-half-of-2026-who-pays-the-most",
+      "datum": "2026-11-12"
+    },
+    {
+      "titel": "Agerpres: Sondaj Poll/Int Romania – peste 71% dintre români consideră că țara se îndreaptă într-o direcție greșită",
+      "url": "https://agerpres.ro/social/2026/12/09/sondaj-poll-int-romania-peste-71-dintre-romani-considera-ca-tara-se-indreapta-intr-o-directie-gresit--1620684",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Eurostat Euro indicators: Annual inflation down to 3.7% in the euro area (November 2026)",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "ACTMedia: Opinion poll – AUR leads parliamentary voting intentions with 33%, followed by PSD and PNL (Bezahlschranke, nur Vorspann gelesen)",
+      "url": "https://actmedia.eu/daily/opinion-poll-aur-leads-parliamentary-voting-intentions-with-33-followed-by-psd-and-pnl/123286",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Economica.net (Agerpres): Top scumpiri noiembrie 2026 – date inflaţie INS",
+      "url": "https://www.economica.net/top-scumpiri-noiembrie-2026-date-inflatie-ins_1004586.html",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Bursa: Healthcare unions demand salary increases starting January 1, 2027, and reject the proposal to freeze earnings",
+      "url": "https://www.bursa.ro/healthcare-unions-demand-salary-increases-starting-january-1-2027-and-reject-the-proposal-to-freeze-earnings-82244169",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "Europäische Union – Your Europe: VAT rates in EU countries (Stand der Seite: 13.07.2026)",
+      "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "datum": "2026-07-13"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Romania, Corporate – Taxes on corporate income (IMCA)",
+      "url": "https://taxsummaries.pwc.com/romania/corporate/taxes-on-corporate-income",
+      "datum": "2026-09-25"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft (22.12.2026): Balkan Insight, Reuters (über Straits Times), Agerpres, ACTMedia, EU-Kommission (SAFE), CBS/AP, Spotmedia, IntelliNews, Euronews, Eurostat (HVPI Nov. 2026), PwC, EU-Portal Your Europe. Bestätigt: Minderheitsregierung Niculescu seit 20.10.2026 (280 Stimmen; 11 PSD-Minister + 7 Parteilose; PNL stimmte zu, stellt aber keine Minister); Defizitziel 2026 6,2 %; Inflation 6,7 % (INS und Eurostat, höchster EU-Wert); Steuern 21/10/16 %. Geändert: AUR-Wert ergänzt (Reuters Okt. ~40 %, Dez. 33-37 %); Miete präzisiert: +37,87 % ist die INS-Preisindex-Position 'chirii' (über Agerpres/Economica aus dem INS-Kommentar bestätigt), keine Aussage über Marktmieten; 'Haushalt früh beschlossen' korrigiert (nur Entwurf); 'steigende EU-Mittel' und 'NATO-Unterstützung' gestrichen; IMCA nur für Firmen > 50 Mio. Euro Umsatz; Gewerkschafts-Unmut ergänzt. Einkommensteuer 10 % = Pauschalsatz ohne Sozialbeiträge. Reuters nur über Straits Times (lizenzierte Übernahme), Original nicht frei abrufbar. Unsicher: insse.ro blockiert (503), INS-Originaltabelle und Gewicht der Mietposition nicht direkt geprüft; ACTMedia-Umfrage nur Vorspann (Bezahlschranke). Keine großen Proteste in den letzten zwei Monaten gefunden, sozialer_frieden 3 bleibt."
+}
