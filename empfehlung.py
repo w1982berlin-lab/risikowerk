@@ -1084,7 +1084,7 @@ def podest_html(plaetze, im_paket, tipps):
             marken += f'<span class="mpaket">★ {im_paket[t]} %</span>'
         if t in tipps:
             marken += '<span class="mtipp">🎯 Tipp</span>'
-        tip = (f"{p['name']} ({t})\nScore {zahl(p['score'])} · Platz {p.get('platz_gesamt') or '–'} von allen"
+        tip = (f"{p['name']} ({t})\nScore {zahl(p["score"], 2)} · Platz {p.get('platz_gesamt') or '–'} von allen"
                + "".join(f"\n▲ {x['name']} {x['note']}/100" for x in p["staerken"])
                + "".join(f"\n▼ {('−' + zahl(a['punkte'], 0) + ' Punkte: ') if a['punkte'] else ''}{a['grund']}" for a in p["abzuege"])
                + (f"\nIm Paket mit {im_paket[t]} %" if t in im_paket else ""))
@@ -2301,7 +2301,7 @@ def main(tagebuch_schreiben=False):
 
     print("   ----------------------------------------------------------")
     for i, t in enumerate(gewaehlt):
-        print(f"   #{i+1}  {w[i]:>3} %  {t:<9} {kz['anlagen'][t]['name']}  ({kz['anlagen'][t]['klasse']}, Score {final[t]['score']})")
+        print(f"   #{i+1}  {w[i]:>3} %  {t:<9} {kz['anlagen'][t]['name']}  ({kz['anlagen'][t]['klasse']}, Score {final[t]['score']:.1f})")
     print(f"   Summe: {sum(w)} %")
     k = paket["kennzahlen"]
     print(f"   Paket: Schwankung {pct(k['vola_pa'])}, größter Verlust {pct(k['max_drawdown'])}, "

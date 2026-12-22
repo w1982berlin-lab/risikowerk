@@ -352,8 +352,8 @@ def bewerte(kz, profil, recherche, sz=None):
         ergebnis[t]["teile"] = teile
         ergebnis[t]["mittlere_korrelation_andere_klassen"] = mittel_korr
         ergebnis[t]["abzuege"] = abzuege_fuer(anlagen[t], profil)
-        ergebnis[t]["score_ohne_abzug"] = round(gesamt_score(teile, g), 1)
-        ergebnis[t]["score"] = round(gesamt_score(teile, g, ergebnis[t]["abzuege"]), 1)
+        ergebnis[t]["score_ohne_abzug"] = round(gesamt_score(teile, g), 4)
+        ergebnis[t]["score"] = round(gesamt_score(teile, g, ergebnis[t]["abzuege"]), 4)  # intern genau, Anzeige rundet selbst
         sch = sz["anlagen"].get(t, {}).get("schlimmstes")
         ergebnis[t]["schlimmstes"] = sch
     for t, e in ergebnis.items():
