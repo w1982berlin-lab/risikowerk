@@ -148,7 +148,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   mit Gelerntem, später Abruf datierte auf morgen. Bewusst gelassen: Rücknahme zählt als Lern-Termin (vom Lern-Prüfer so
   entschieden, verhindert sofortiges Wieder-Übernehmen). 345 Tests, Lauf ok, README/Bild aktualisiert, Push.
   Nächste Runde: Länder-Zahlen gegen offizielle Quellen (Stichprobe) -> docs/plausibilitaet_laender.md.
-- 19:24 Länder-Plausi: 72 Zahlen (8 Länder) + 24 Steuersätze = amtliche Quellen (Eurostat/ONS/IMF/Weltbank/UNDP/PwC), Abweichung 0;
+- 19:21 Länder-Plausi: 72 Zahlen (8 Länder) + 24 Steuersätze = amtliche Quellen (Eurostat/ONS/IMF/Weltbank/UNDP/PwC), Abweichung 0;
   LQ-Index für DE/RO/GB von Hand nachgerechnet = Seite. Stichprobe selbst gegen statistik.json geprüft. Fußnote „I“ nennt jetzt
   IMF-Definition der Schulden (nicht Maastricht). docs/plausibilitaet_laender.md. Tests ok, Push.
 
