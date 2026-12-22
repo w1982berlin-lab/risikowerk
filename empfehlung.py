@@ -1428,7 +1428,36 @@ def lern_test(titel, teil, erg):
             f'<tr><td>Schlimmster Absturz</td><td>{pct(a["schlimmster_absturz"], 1)}</td><td>{pct(k["schlimmster_absturz"], 1)}</td></tr>'
             f'<tr><td>Ø größter Verlust</td><td>{pct(a.get("verlust_mittel"), 1)}</td><td>{pct(k.get("verlust_mittel"), 1)}</td></tr>'
             f'<tr><td>Ø Ergebnis in 12 Monaten</td><td>{pct(a["rendite_mittel"], 1, True)}</td><td>{pct(k["rendite_mittel"], 1, True)}</td></tr>'
-            f'</table>{f"<ul class=liste-klein>{gruende}</ul>" if gruende else ""}</div>')
+            f'</table>{lern_rauschen(t.get("rausch_pruefung"))}{f"<ul class=liste-klein>{gruende}</ul>" if gruende else ""}</div>')
+
+
+def lern_rauschen(pr):
+    """Bild zur Zufalls-Prüfung eines Tests: Balken „Verbesserung“ mit Strich bei „nötig“, darunter die Jahrgänge
+    als Punkte (grün = besser, grau = gleich, rot = schlechter). Alte Lern-Runden ohne diese Prüfung: nichts."""
+    if not pr or pr.get("verbesserung") is None:
+        return ""
+    plus, noetig = float(pr["verbesserung"]), float(pr["noetig"])
+    gross = max(noetig, plus, 1e-9) * 1.15
+    ok = plus >= noetig - 1e-9
+    zufall = pr.get("rauschen")
+    tip = (f"Verbesserung der Ziel-Punkte: {zahl(plus, 2)}. Nötig: mindestens {zahl(noetig, 2)}. "
+           + (f"Die Ziel-Punkte schwanken in diesem Test schon durch Zufall um etwa ±{zahl(zufall, 2)} "
+              f"(geschätzt, indem die Test-Jahre viele Male neu gemischt wurden). Verlangt wird das {zahl(pr.get('faktor', 2), 1)}-Fache, "
+              f"mindestens aber {zahl(pr.get('mindest', 0.05), 2)}." if zufall is not None else ""))
+    leiste = (f'<div class="lrausch" data-tip="{e(tip)}"><div class="lrkopf"><span>Mehr als Zufall?</span>'
+              f'<b class="{"ja" if ok else "nein"}">{"ja" if ok else "nein"}</b></div>'
+              f'<div class="lmeter"><i class="{"ja" if ok else "nein"}" style="width:{max(0.0, plus) / gross * 100:.1f}%"></i>'
+              f'<u style="left:{noetig / gross * 100:.1f}%"></u></div>'
+              f'<div class="lrtext">Verbesserung {"+" if plus > 0 else ""}{zahl(plus, 2)} · nötig {zahl(noetig, 2)}'
+              + (f' (Zufall ±{zahl(zufall, 2)})' if zufall is not None else "") + '</div></div>')
+    j = pr.get("jahrgaenge")
+    if j and j.get("bloecke"):
+        wort = {"besser": "besser", "gleich": "gleich (dieselben Anlagen oder fast gleiches Ergebnis)", "schlechter": "schlechter"}
+        punkte = "".join(f'<i class="lj {e(b["ergebnis"])}" data-tip="{e(datum(b["von"]) + " bis " + datum(b["bis"]) + ": Variante " + wort.get(b["ergebnis"], b["ergebnis"]))}"></i>'
+                         for b in j["bloecke"])
+        leiste += (f'<div class="ljahre"><span>Jahrgänge besser: <b>{j["besser"]} von {j["anzahl"]}</b>'
+                   f'{" (nötig " + str(j["noetig"]) + ")" if pr.get("mehrheit") else ""}</span>{punkte}</div>')
+    return leiste
 
 
 def lern_zeitleiste(erg):
@@ -1477,9 +1506,23 @@ def lernen_html(historie, profil):
     streifen = "".join(f'<i class="{"sieg" if h.get("entscheidung") == "uebernommen" else "grau"}" '
                        f'data-tip="{e(datum(h.get("datum")) + chr(10) + (h.get("grund") or ""))}"></i>' for h in historie[-40:])
     r = erg.get("regel") or {}
-    fuss = (f'<p class="erkl">Regel: übernommen wird nur, wenn die Variante in beiden Tests mindestens <b>{zahl(r.get("schwelle_ziel", 0.05), 2)}</b> '
-            f'Ziel-Punkte mehr hat und weder der schlimmste Absturz noch der typische Verlust um mehr als {pct(r.get("toleranz_absturz", 0.01), 0)}-Punkt '
-            f'größer wird. Bisher {len(historie)} Lern-Runde{"n" if len(historie) != 1 else ""}, {n_ae} Änderung{"en" if n_ae != 1 else ""}. '
+    jetzt = lernen.einstellungen(profil)
+    zufall_text = (f'Weil sich die 12-Monats-Zeiträume überschneiden (alle 3 Monate startet einer, jeder läuft 12 Monate), '
+                   f'schwanken die Ziel-Punkte schon durch Zufall stark. Darum misst RisikoWerk in jedem Test, wie groß diese '
+                   f'Zufalls-Schwankung ist, und verlangt eine Verbesserung von mindestens dem <b>{zahl(jetzt["rauschen_faktor"], 1)}-Fachen</b> '
+                   f'davon (nie weniger als {zahl(jetzt["schwelle_ziel"], 2)} Punkte)'
+                   + (' – und die neue Regel muss in der <b>Mehrheit der Jahrgänge</b> besser sein, nicht nur in einem.'
+                      if jetzt["mehrheit_jahre"] else '.'))
+    if "rauschen_faktor" in r:
+        regel_text = (f'Regel: übernommen wird nur, was in beiden Tests klar mehr ist als Zufall. {zufall_text} Außerdem darf weder der '
+                      f'schlimmste Absturz noch der typische Verlust um mehr als {pct(r.get("toleranz_absturz", 0.01), 0)}-Punkt größer werden. ')
+    else:
+        regel_text = (f'Regel dieser Lern-Runde: übernommen wurde, wenn die Variante in beiden Tests mindestens '
+                      f'<b>{zahl(r.get("schwelle_ziel", 0.05), 2)}</b> Ziel-Punkte mehr hatte und weder der schlimmste Absturz noch der '
+                      f'typische Verlust um mehr als {pct(r.get("toleranz_absturz", 0.01), 0)}-Punkt größer wurde. '
+                      f'<b>Ab der nächsten Lern-Runde gilt eine strengere Regel:</b> {zufall_text} ')
+    fuss = (f'<p class="erkl">{regel_text}'
+            f'Bisher {len(historie)} Lern-Runde{"n" if len(historie) != 1 else ""}, {n_ae} Änderung{"en" if n_ae != 1 else ""}. '
             f'Nächste Lern-Runde: ab {datum(naechste)} (alle {abstand} Tage, oder sofort mit <b>python lernen.py</b>). '
             f'Alle Entscheidungen stehen in lernen/historie.jsonl.</p>'
             f'<div class="lverlauf" aria-label="Verlauf der Lern-Runden"><span>Lern-Runden bisher (grün = Regel geändert):</span>{streifen}</div>')
@@ -1804,6 +1847,17 @@ table.tagebuch .chips{min-width:230px}
 .ltkopf b{font:700 14px var(--sans)}
 .ltest .lzeile{grid-template-columns:86px 1fr}
 .ltest .lb{grid-template-columns:1fr 48px}
+.lrausch{margin-top:4px;padding-top:6px;border-top:1px dashed rgba(139,156,255,.35);cursor:help}
+.lrkopf{display:flex;justify-content:space-between;font-size:12.5px;color:var(--text2)}
+.lrkopf b{font:700 12px var(--mono)}.lrkopf b.ja{color:var(--green)}.lrkopf b.nein{color:var(--red)}
+.lmeter{position:relative;height:10px;background:rgba(255,255,255,.06);margin:4px 0}
+.lmeter i{position:absolute;left:0;top:0;bottom:0}.lmeter i.ja{background:var(--green)}.lmeter i.nein{background:#5b6b8c}
+.lmeter u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--amber);box-shadow:0 0 6px var(--amber)}
+.lrtext{font:12px var(--mono);color:var(--text2)}
+.ljahre{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12.5px;color:var(--text2)}
+.ljahre span{margin-right:4px}
+.lj{display:inline-block;width:12px;height:12px;border-radius:50%;cursor:help}
+.lj.besser{background:var(--green)}.lj.gleich{background:#5b6b8c}.lj.schlechter{background:var(--red)}
 .badge{font:700 11px var(--mono);padding:2px 7px;border:1px solid currentColor;white-space:nowrap}
 .kb{display:inline-flex;align-items:center;gap:4px;font:700 10.5px/1.5 var(--mono);padding:0 5px;white-space:nowrap;vertical-align:middle;letter-spacing:.02em}
 .kb.ja{color:#9cc2ff;border:1px solid rgba(79,140,255,.55);background:rgba(29,79,196,.16)}

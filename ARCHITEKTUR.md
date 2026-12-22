@@ -150,6 +150,16 @@ Training = Zeiträume, die vor dem ersten Bestätigungs-Stichtag enden (Sicherhe
 Ziel = Sharpe der 12-Monats-Ergebnisse über dem Euro-Zins + 1,0 × schlimmster Absturz. Auswahl nur im Training (nur
 Varianten ohne mehr Verlust-Risiko), dann genau ein Blick in die Bestätigung: übernommen bei ≥ +0,05 Ziel in beiden Tests
 und weder schlimmster Absturz noch Ø größter Verlust um mehr als 1 %-Punkt größer. Einstellungen: profil.json → "lernen".
+**Rausch-Schwelle (seit 22.12.2026):** Quartals-Stichtage mit 12 Monaten Haltedauer überlappen (je 4 Nachbarn), die
+Bestätigung (11 Stichtage) hat nur ~3 unabhängige Jahre, Sharpe-Werte > 3 sind aufgebläht und springen stark. Darum je Test:
+Standardfehler der DIFFERENZ Ziel neu − alt per gepaartem Kreis-Block-Bootstrap (`lernen.rauschen`, Blöcke ≥ Haltedauer/Abstand
+= 4 Stichtage, 1000 Ziehungen, fester Seed; robuste Schätzung = halbe Breite des 68-%-Bereichs); nötig =
+max(`schwelle_ziel`, `rauschen_faktor` (2,0) × Standardfehler). Zusätzlich (`mehrheit_jahre`) muss die Variante in der
+Mehrheit der „Jahrgänge“ besser sein (`lernen.jahrgaenge`: je 4 aufeinanderfolgende Stichtage, Wert je Zeitraum = Ertrag
+über Zins + Strafe × größter Verlust; Gleichstand zählt nicht). Die Kennzahl selbst bleibt (vergleichbar mit der Historie;
+eine Sharpe nur aus nicht überlappenden Zeiträumen hätte in der Bestätigung 3 Werte). Neue Historien-Felder:
+`schwelle_rauschen`, `training/bestaetigung.rausch_pruefung`, `regel.rauschen_*`, `top5_training[].training_noetig`.
+Dashboard zeigt je Test „Mehr als Zufall?“ (Balken mit Strich bei „nötig“) und Jahrgangs-Punkte. Tests: `TestRauschSchwelle`.
 
 ### Ablauf einer neuen Analyse (Befehl /analyse in Claude Code)
 1. Kurse laden + Ranglisten je Abteilung  2. Fach-Agenten recherchieren (parallel)
