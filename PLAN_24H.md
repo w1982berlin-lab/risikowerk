@@ -136,4 +136,4 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   Behoben mit daten.devisen_abend (Abendkurs = nächster Devisen-Tag früh). 329 Tests, Paket unverändert, Zeitmaschine Ø 8,2 %, Sharpe 0,67.
 - 18:09 Design-Prüfer brach ab (Verbindungsfehler); seine Änderungen geprüft (nur CSS/HTML), Hilfsserver Port 8799 beendet,
   Länder-Formeltabelle selbst behoben. Messung im echten 390-px-Rahmen: alle 4 Seiten ohne Überlauf; Handy-Bilder angesehen.
-  README: Zahlen nach Wechselkurs-Fix (Ø 8,2 %, 18.915 €), Dashboard-Bild ohne Schnell-Band, Zeitmaschine-Bild neu. 330 Tests ok.
+  README: Zahlen nach Wechselkurs-Fix (Ø 8,2 %, 18.915 €), Dashboard-Bild ohne Schnell-Band, Zeitmaschine-Bild neu. 329 Tests ok.
