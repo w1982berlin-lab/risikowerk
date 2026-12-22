@@ -61,10 +61,10 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] Zeitmaschine + Lern-Abteilung neu rechnen, ehrlich berichten
 
 ### Phase 9 – Länder-Radar Europa (Wunsch 15:50) – 30 Länder
-- [~] laender.py: amtliche Zahlen (Eurostat/Weltbank/UNDP) + Kartengeometrie (Natural Earth) + Seite ausgabe/laender.html
+- [x] laender.py: amtliche Zahlen (Eurostat/Weltbank/UNDP) + Kartengeometrie (Natural Earth) + Seite ausgabe/laender.html
 - [x] 5 Länder-Agenten recherchieren Politik/Lage/Steuern/Kosten (recherche/laender/*.json)
-- [~] 3 Skeptiker prüfen die Länder-Dateien (12 + 13 + 5)
-- [ ] Einbau: Links aus Dashboard/Zentrale/Erklär-Seite, Tests, Screenshot-Prüfung, Push
+- [~] 3 Skeptiker prüfen die Länder-Dateien (12 + 13 + 5) – 18/30 geprüft, Skeptiker-1 (Mitte+Süd) läuft
+- [x] Einbau: Links aus Dashboard/Zentrale/Erklär-Seite, Tests, Screenshot-Prüfung, Push
 
 ### Phase 8 – Qualitätsschleifen (bis Ende der 24 h wiederholen)
 - [ ] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
@@ -107,7 +107,10 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 16:02 Länder: Süd (6, 96 Q.), Mitte (6, 69 Q.), Mittelost (6, 68 Q.) fertig; Länder-Skeptiker-1 prüft Mitte+Süd. Warten auf West-Nord, Ost.
 - 16:03 West-Nord fertig (7 Länder, 78 Q.). Länder-Skeptiker-2 prüft West-Nord + Mittelost (13). Ost läuft noch.
 - 16:06 Ost fertig (5 Länder, 69 Q.) -> alle 30 Länder recherchiert (380 Quellen). Länder-Skeptiker-3 prüft Ost.
-- 16:40 Phase 7b geprüft: 242 Tests, Paket IWDA.AS 40 / EXHE.DE 40 / 4GLD.DE 20 (alle kaufbar IE/DE), Karten-Screenshot ok
+- 16:26 Phase 7b geprüft: 242 Tests, Paket IWDA.AS 40 / EXHE.DE 40 / 4GLD.DE 20 (alle kaufbar IE/DE), Karten-Screenshot ok
   (Gold-Karte blass = Einblende-Animation, mit Wartezeit geprüft). Zeitmaschine: 10/32 vs MSCI World, Ø +8,6 %, Sharpe 0,83.
   Lern-Runde übernahm neue Gewichte. Offen Phase 8: Lern-Schwelle 0,05 zu klein (Sharpe-Werte >3 durch überlappende Zeiträume) -> robuster machen;
   Ermessen "eng" für S&P 500 (SPY/SXR8) dokumentiert.
+- 16:34 Phase 9: laender.py fertig (360/360 amtliche Zahlen, Eurostat ECOICOP 2 + Weltbank/IMF/ONS/UNDP, Karte 60 KB, 37 Tests).
+  Skeptiker Ost (5) + West-Nord/Mittelost (13) fertig: u. a. FI-Spitzensteuer 52->45 %, LT 3. Premier, EE-Wählerzahl korrigiert, RO-Miete +37,87 % = INS-Indexposition.
+  start.py baut Länder-Radar mit (freiwilliger Schritt, --schnell = offline), Links in Dashboard/Zentrale/Erklärung. 280 Tests ok, Screenshots ok. Push 8378cbf.
