@@ -241,7 +241,8 @@ https://www.justetf.com/uk/news/etf/us-domiciled-etfs.html – dort auch: US-Fon
 - Bericht: Badge „EU-Flagge kaufbar“ / „nicht in der EU kaufbar“ an Aufteilung, Karten, Podest, Abteilungs-Liste, Tabelle;
   je eine Spielregel.
 - `breite`: S&P 500 (SPY, SXR8.DE) und US-REITs (VNQ) sind jetzt „eng“ (nur ein Land) – so steht es in der Definition
-  in universum.json/profil.json, und der DAX war schon „eng“. Folge: SXR8.DE (58,7) liegt hinter IWDA.AS (65,2).
+  in universum.json/profil.json, und der DAX war schon „eng“. Folge: SXR8.DE liegt hinter IWDA.AS (Score bei Einführung 58,7 gegen 65,2;
+  Stand 22.12.2026, Lauf 20:13: 58,1 gegen 65,6 – aktuelle Werte im Dashboard).
 
 Geprüft am 22.12.2026 (Domizil, ISIN, TER; Yahoo-Ticker mit Tageskursen über die Chart-API):
 
