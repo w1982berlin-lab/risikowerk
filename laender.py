@@ -1577,6 +1577,8 @@ table.laender tr.sel td{background:rgba(163,230,53,.10)}
 .formel table{border-collapse:collapse;margin:8px 0;font:13px var(--mono)}
 .formel td,.formel th{border:1px solid var(--line);padding:4px 12px;text-align:left}
 .formel th{color:var(--cyan)}
+.formtab{overflow-x:auto;max-width:100%}
+@media (max-width:600px){.formel td,.formel th{padding:4px 7px;white-space:normal}}
 .ehrlich{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .ehrlich .inner{border-left:4px solid var(--amber);background:repeating-linear-gradient(135deg,rgba(251,191,36,.05) 0 12px,transparent 12px 24px),var(--panel)}
 .ehrlich h3{margin:0 0 6px;font:700 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
@@ -1799,7 +1801,7 @@ Kleine Schrift = Zeitraum der Zahl – die Länder melden unterschiedlich schnel
 <div class="frame cut" style="--k:var(--lime)"><div class="inner formel">
  Jeder Teil wird in <b>0 bis 100 Punkte</b> umgerechnet: <code>Punkte = (Wert − Untergrenze) ÷ (Obergrenze − Untergrenze) × 100</code>
  (unter der Untergrenze 0, über der Obergrenze 100). Der Index ist der <b>Durchschnitt der Teile</b> – alle zählen gleich viel.
- <table><tr><th>Teil</th><th>Untergrenze = 0 Punkte</th><th>Obergrenze = 100 Punkte</th></tr>{lq_zeilen}</table>
+ <div class="formtab"><table><tr><th>Teil</th><th>Untergrenze = 0 Punkte</th><th>Obergrenze = 100 Punkte</th></tr>{lq_zeilen}</table></div>
  Die Grenzen sind fest und hängen nicht von den anderen Ländern ab – so ändert sich der Wert eines Landes nicht, nur weil ein
  anderes dazukommt. Fehlt ein Teil oder ist er älter als {LQ_MAX_ALTER} Jahre, wird aus den übrigen gerechnet (mindestens
  {LQ_MIN_TEILE} von 3; in der Tabelle steht dann „2 von 3“). Beispiel: Zufriedenheit 7,5 → (7,5 − 5,5) ÷ 3 × 100 = 66,7 Punkte.

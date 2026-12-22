@@ -377,7 +377,7 @@ def svg_linien(serien, titel_y="Wert (Start = 100)"):
     y0, y1 = y0 - pad, y1 + pad
     fx = lambda d: L + (d - x0) / max(x1 - x0, 1) * (W - L - R)
     fy = lambda v: T + (1 - (v - y0) / (y1 - y0)) * (H - T - B)
-    o = [f'<svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Kursverlauf">']
+    o = [f'<div class="chartwrap"><svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Kursverlauf">']
     for v in ticks(y0, y1, 6):
         y = fy(v)
         o.append(f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/>'
@@ -421,7 +421,7 @@ def svg_linien(serien, titel_y="Wert (Start = 100)"):
         o.append(f'<rect x="{xa - breite/2:.1f}" y="{T}" width="{max(breite, 1):.1f}" height="{H-T-B}" class="hit"'
                  f' data-x="{xa:.1f}" data-tip="{e(chr(10).join(zeilen))}"/>')
     o.append(f'<line class="xhair" x1="0" x2="0" y1="{T}" y2="{H-B}"/></svg>')
-    return "".join(o)
+    return "".join(o) + "</div>"
 
 
 def form_svg(form, x, y, r, farbe, extra=""):
@@ -451,7 +451,7 @@ def svg_karte(kz, bw, gewaehlt):
     plot_r = W - R - ZONE
     fx = lambda v: L + (v - x0) / (x1 - x0) * (plot_r - L)
     fy = lambda v: T + (1 - (min(max(v, y0), y1) - y0) / (y1 - y0)) * (H - T - B)
-    o = [f'<svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Risiko-Rendite-Karte">']
+    o = [f'<div class="chartwrap"><svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Risiko-Rendite-Karte">']
     for v in ticks(y0, y1, 6):
         y = fy(v)
         o.append(f'<line x1="{L}" x2="{plot_r}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/>'
@@ -506,7 +506,7 @@ def svg_karte(kz, bw, gewaehlt):
                 o.append(f'<text x="{x+dx:.1f}" y="{y+dy:.1f}" class="lbl {"strong" if gew else "dim"}" text-anchor="{anker}">{e(text)}</text>')
                 break
     o.append("</svg>")
-    return "".join(o)
+    return "".join(o) + "</div>"
 
 
 def farbe_korr(v):
@@ -525,7 +525,7 @@ def svg_heatmap(kz, gewaehlt):
     n = len(tk)
     Z, L, T = 22, 84, 76
     W, H = L + n * Z + 40, T + n * Z + 56
-    o = [f'<svg viewBox="0 0 {W} {H}" class="chart heat" role="img" aria-label="Korrelations-Heatmap">']
+    o = [f'<div class="chartwrap"><svg viewBox="0 0 {W} {H}" class="chart heat" role="img" aria-label="Korrelations-Heatmap">']
     for i, a in enumerate(tk):
         kl = kz["anlagen"][a]["klasse"]
         cls = "lbl strong" if a in gewaehlt else "lbl dim"
@@ -549,7 +549,7 @@ def svg_heatmap(kz, gewaehlt):
     o.append(f'<text x="{L}" y="{ly+26}" class="ax">−1 gegenläufig</text>'
              f'<text x="{L+lw/2}" y="{ly+26}" class="ax" text-anchor="middle">0</text>'
              f'<text x="{L+lw}" y="{ly+26}" class="ax" text-anchor="end">+1 gleichlaufend</text></svg>')
-    return "".join(o)
+    return "".join(o) + "</div>"
 
 
 def svg_faecher(mc, start, jahre):
@@ -561,7 +561,7 @@ def svg_faecher(mc, start, jahre):
     y1 = werte["p95"].max() * 1.04
     fx = lambda v: L + v / jahre * (W - L - R)
     fy = lambda v: T + (1 - (v - y0) / (y1 - y0)) * (H - T - B)
-    o = [f'<svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Monte-Carlo-Fächer">']
+    o = [f'<div class="chartwrap"><svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Monte-Carlo-Fächer">']
     for v in ticks(y0, y1, 6):
         y = fy(v)
         o.append(f'<line x1="{L}" x2="{W-R}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/>'
@@ -597,7 +597,7 @@ def svg_faecher(mc, start, jahre):
                f"Eher schlecht (25 %): {euro(werte['p25'][i])}\nSchlecht (5 %): {euro(werte['p5'][i])}")
         o.append(f'<rect x="{xa-bw_/2:.1f}" y="{T}" width="{bw_:.1f}" height="{H-T-B}" class="hit" data-x="{xa:.1f}" data-tip="{e(tip)}"/>')
     o.append(f'<line class="xhair" x1="0" x2="0" y1="{T}" y2="{H-B}"/></svg>')
-    return "".join(o)
+    return "".join(o) + "</div>"
 
 
 def svg_gauge(wert, max_wert=0.40):
@@ -791,7 +791,7 @@ def svg_tacho(vola):
         th = math.pi * (1 - a)
         return cx + rr * math.cos(th), cy - rr * math.sin(th)
 
-    o = ['<svg viewBox="0 0 260 160" class="bildsvg" role="img" aria-label="Schwankung des Pakets auf einer Skala ruhig, mittel, wild">']
+    o = ['<svg viewBox="-18 0 296 160" class="bildsvg" role="img" aria-label="Schwankung des Pakets auf einer Skala ruhig, mittel, wild">']
     zonen = [(0, 1 / 3, "#34d399", "ruhig"), (1 / 3, 2 / 3, "#fbbf24", "mittel"), (2 / 3, 1, "#ff5d6c", "wild")]
     a_jetzt = max(0.0, min(1.0, anteil(vola)))
     for lo, hi, c, wort in zonen:
@@ -1796,7 +1796,8 @@ clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
 .erkl{font-size:13px;color:var(--text2);margin:8px 0 0}
 .zwei{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .abstand{height:18px}
-.tabwrap{overflow-x:auto}
+.tabwrap,.chartwrap{overflow-x:auto}
+.zwei>*{min-width:0}
 table.alle{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
 table.alle th{position:sticky;top:0;background:#0f1b30;color:var(--cyan);font:700 11px var(--mono);letter-spacing:.08em;
 text-transform:uppercase;text-align:right;padding:8px 7px;border-bottom:1px solid var(--cyan);cursor:pointer;user-select:none}
@@ -1810,6 +1811,8 @@ table.alle tr.aus td{color:var(--muted)}
 table.alle tr.vgl td{color:var(--muted);opacity:.62}
 table.alle tr.vgl:hover td{opacity:1}
 table.alle td .kb{margin-top:3px}
+table.alle td:nth-child(3){white-space:normal;min-width:170px;max-width:230px}
+.tabwrap.breit::before{content:"◂ breite Tabelle – seitlich scrollen ▸";position:sticky;left:0;display:block;width:max-content;font:700 10.5px var(--mono);letter-spacing:.14em;color:var(--cyan);opacity:.75;padding:2px 0 6px}
 .neg{color:#ff8a95}.pos{color:#86efac}
 .tag{display:inline-block;padding:1px 7px;font:700 11px var(--mono);letter-spacing:.06em;border:1px solid currentColor}
 .dot{display:inline-block;width:9px;height:9px;margin-right:7px;transform:rotate(45deg)}
@@ -1827,7 +1830,7 @@ table.alle td .kb{margin-top:3px}
 .system .inner{border-left:4px solid var(--amber);background:repeating-linear-gradient(135deg,rgba(251,191,36,.06) 0 12px,transparent 12px 24px),var(--panel)}
 .system b{color:var(--amber);letter-spacing:.2em}
 #tip{position:fixed;z-index:100;pointer-events:none;opacity:0;white-space:pre-line;background:rgba(5,8,15,.96);left:0;top:0;
-border:1px solid var(--cyan);box-shadow:0 0 14px rgba(34,211,238,.45);color:var(--text);font:12.5px/1.45 var(--mono);padding:8px 10px;max-width:340px}
+border:1px solid var(--cyan);box-shadow:0 0 14px rgba(34,211,238,.45);color:var(--text);font:12.5px/1.45 var(--mono);padding:8px 10px;max-width:min(340px,calc(100vw - 16px))}
 .fade{animation:einblenden .7s ease-out both}
 .d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.31s}
 .karte.nr1{animation:einblenden .7s ease-out both,puls 3.2s ease-in-out .8s infinite}
@@ -1925,7 +1928,7 @@ font:600 16px/1.45 var(--sans);background:repeating-linear-gradient(135deg,rgba(
 .qkopf{display:flex;align-items:center;gap:8px;font:700 12px var(--mono);color:var(--text2);margin-bottom:5px}
 .qkopf>span:first-child{letter-spacing:.12em}
 .qerg{font:800 15px var(--mono);margin-left:auto;cursor:help}
-.qvs{font:700 11px var(--mono);padding:1px 5px;border:1px solid currentColor;cursor:help}
+.qvs{font:700 11px var(--mono);padding:1px 5px;border:1px solid currentColor;cursor:help;white-space:nowrap}
 .qvs.sieg{color:var(--green)}.qvs.nieder{color:var(--red)}
 .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .chip{display:flex;flex-direction:column;align-items:center;gap:1px;padding:4px 2px;background:rgba(0,0,0,.25);border-bottom:2px solid var(--k)}
@@ -2093,8 +2096,10 @@ border-top:3px solid var(--kk,var(--k));clip-path:polygon(8% 0,92% 0,100% 100%,0
 .aregel.an{color:var(--amber)}
 .offline.schnell{border-color:var(--cyan);color:var(--cyan);background:repeating-linear-gradient(135deg,rgba(34,211,238,.10) 0 12px,rgba(34,211,238,.03) 12px 24px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle,.abteilungen,.abteil.breit .ateile{grid-template-columns:1fr}.paket{grid-template-columns:1fr}.top{grid-template-columns:1fr}.zeit{text-align:left}
-.kacheln,.quartale,.ltests{grid-template-columns:1fr 1fr}.lzeile{grid-template-columns:140px 1fr}}
+@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle,.abteilungen,.abteil.breit .ateile{grid-template-columns:minmax(0,1fr)}.paket{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.zeit{text-align:left}
+.kacheln,.quartale,.ltests{grid-template-columns:repeat(2,minmax(0,1fr))}.lzeile{grid-template-columns:140px minmax(0,1fr)}}
+/* Handy: alles in eine Spalte, breite Diagramme/Tabellen seitlich wischbar statt Seite sprengen */
+@media (max-width:600px){.wrap{padding:16px 12px 50px}.frame>.inner{padding:14px 14px}.jahr{grid-template-columns:minmax(0,1fr);gap:6px}.jz{place-items:start;border-right:0;border-bottom:2px solid var(--cyan);font-size:17px;padding-bottom:2px}.quartale{gap:8px}.qkopf{flex-wrap:wrap;gap:3px 8px}.qkarte{padding:6px 7px}.pick{grid-template-columns:46px minmax(0,1fr);gap:4px 12px}.pick>div:last-child{grid-column:1/-1}.pick .pz{font-size:34px}.ltests{grid-template-columns:minmax(0,1fr)}.lzeile{grid-template-columns:118px minmax(0,1fr)}.lz{display:block;line-height:30px;text-align:center;text-overflow:ellipsis;padding:0 3px;font-size:10px;letter-spacing:0}.chartwrap .chart{min-width:640px}.chartwrap .chart.heat{min-width:600px}.chartwrap::before,.tabwrap::before{content:"◂ seitlich wischen ▸";position:sticky;left:0;display:block;width:max-content;font:700 10.5px var(--mono);letter-spacing:.14em;color:var(--cyan);opacity:.75;padding:2px 0 6px}}
 @media print{body::after{display:none}}
 """
 
@@ -2109,7 +2114,7 @@ document.addEventListener('mousemove',function(ev){
   var r=tip.getBoundingClientRect(),x=ev.clientX+16,y=ev.clientY+16;
   if(x+r.width>innerWidth-8)x=ev.clientX-r.width-16;
   if(y+r.height>innerHeight-8)y=ev.clientY-r.height-16;
-  tip.style.left=x+'px';tip.style.top=y+'px';
+  tip.style.left=Math.max(8,x)+'px';tip.style.top=Math.max(8,y)+'px';
   if(t.hasAttribute('data-x')){var svg=t.ownerSVGElement,l=svg&&svg.querySelector('.xhair');
     if(l){l.setAttribute('x1',t.getAttribute('data-x'));l.setAttribute('x2',t.getAttribute('data-x'));l.style.opacity=1;}}
 });
@@ -2306,7 +2311,7 @@ def tabelle_html(kz, bw, gewaehlt):
             + zelle(z["datenjahre"], zahl(z["datenjahre"], 1))
             + f'<td data-v="{cls}">{status}</td></tr>')
     return panel(
-        f'<div class="tabwrap"><table class="alle"><thead><tr>{kopf}</tr></thead><tbody>{"".join(reihen)}</tbody></table></div>'
+        f'<div class="tabwrap breit"><table class="alle"><thead><tr>{kopf}</tr></thead><tbody>{"".join(reihen)}</tbody></table></div>'
         '<p class="erkl">Alle Zahlen in Euro. Maus auf einen Spaltenkopf = Erklärung, Klick = sortieren. Ø Gewinn/Jahr (Rendite p. a.) = '
         'durchschnittlicher Jahresgewinn. Schwankung (Volatilität) = wie stark der Kurs im Jahr hoch und runter springt. '
         'Ertrag/Risiko (Sharpe): höher ist besser. Größter Verlust (Drawdown) = tiefster Fall vom letzten Hoch. '
