@@ -76,7 +76,9 @@ def auswahl(bw, kz, profil):
     gruppen = [set(regeln.get("mindestens_eine_aus_wachstum", [])),
                set(regeln.get("mindestens_eine_aus_stabilitaet", []))]
     gruppen = [x for x in gruppen if x]
-    kandidaten = [t for t in bw["rangliste"] if not bw["anlagen"][t]["ausgeschlossen"]]
+    # Kaufbarkeits-Regel: "nur_vergleich" (in der EU meist nicht kaufbar) wird nie empfohlen – steht aber in den Tabellen
+    kandidaten = [t for t in bw["rangliste"] if not bw["anlagen"][t]["ausgeschlossen"]
+                  and not bw["anlagen"][t].get("nur_vergleich")]
     gewaehlt, protokoll, doppelt, hinweise = [], [], [], []
     # Regel: unter dem sicheren Zins nur, wenn es in der Klasse nichts Besseres gibt
     if profil["filter"].get("unter_sicherem_zins_nur_wenn_keine_alternative", True):
@@ -163,7 +165,10 @@ def auswahl(bw, kz, profil):
         b = bw["anlagen"][t]
         if b.get("unter_sicherem_zins"):
             name = KLASSEN_INFO[b["klasse"]]["name"]
-            hinweise.append(f"{name}: Keine Anlage dieser Klasse hat in 10 Jahren mehr als den sicheren Zins verdient – "
+            wie = ("bietet heute (Rendite bis Fälligkeit) mehr als den sicheren Zins"
+                   if (b.get("zins_test") or {}).get("basis") == "rendite_bis_faelligkeit"
+                   else "hat in den letzten Jahren mehr als den sicheren Zins verdient")
+            hinweise.append(f"{name}: Keine wählbare Anlage dieser Klasse {wie} – "
                             f"{t} ist die beste verfügbare. Sie steht hier als Stoßdämpfer, nicht als Gewinnbringer.")
     eindeutig = {d["ticker"]: d for d in doppelt}
     return gewaehlt, final, protokoll, list(eindeutig.values()), hinweise
@@ -291,7 +296,12 @@ def texte(t, kz, bw, gewaehlt, final):
     if z["vola_pa"] > 0.15:
         contra.append((min(1, z["vola_pa"] / 0.4), f"Starke Schwankungen: typisch ±{pct(z['vola_pa'], 0)} im Jahr"))
     if z["rendite_pa"] < z["risikofrei"]:
-        contra.append((0.85, f"Ertrag ({pct(z['rendite_pa'])} p. a.) lag unter dem sicheren Zins (~{pct(z['risikofrei'])})"))
+        contra.append((0.85, f"Ertrag der letzten Jahre ({pct(z['rendite_pa'])} p. a.) lag unter dem sicheren Zins im selben "
+                             f"Zeitraum (~{pct(z['risikofrei'])})"))
+    zt = b.get("zins_test") or {}
+    if zt.get("basis") == "rendite_bis_faelligkeit" and zt["ertrag"] >= zt["zins"]:
+        pro.append((0.9, f"Heute: Rendite bis Fälligkeit {zahl(zt['ertrag'] * 100, 2)} % (Anbieter, Stand {datum(zt['stand'])}) – "
+                         f"über dem sicheren Zins von heute ({zahl(zt['zins'] * 100, 2)} %)"))
     if (z.get("trend_200") or 0) < 0:
         contra.append((0.7, f"Abwärtstrend: Kurs {pct(z['trend_200'], 0)} unter dem 200-Tage-Schnitt"))
     if z["waehrung_original"] == "USD":
@@ -654,6 +664,29 @@ ROLLE = {"aktien": "Motor · zum Wachsen", "anleihen": "Stoßdämpfer · macht r
          "immobilien": "Mieten-Ertrag", "krypto": "Turbo · sehr riskant"}
 
 
+def _eu_flagge():
+    """Kleine EU-Flagge als SVG (Flaggen-Emojis zeigt Windows nur als Buchstaben 'EU')."""
+    # 12 gelbe Sterne im Kreis, sparsam als gestrichelter Kreis (Umfang 2·π·3,6 ≈ 22,6 -> 12 Striche)
+    return ('<svg class="euf" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" rx="1.6" fill="#1d4fc4"/>'
+            '<circle cx="9" cy="6" r="3.6" fill="none" stroke="#ffd400" stroke-width="1.2" stroke-dasharray="0.8 1.085"/></svg>')
+
+
+EU_FLAGGE = _eu_flagge()
+
+
+def kauf_badge(b, tip=True):
+    """Badge „🇪🇺 kaufbar“ / „nicht in der EU kaufbar“. b: Eintrag aus bewertung.json oder ein Podest-Platz
+    (Felder kaufbar_eu, kaufbar_hinweis, domizil). tip=False, wenn das umgebende Element schon eine Erklärung hat."""
+    kaufbar = b.get("kaufbar_eu", True) is not False
+    land = {"US": "USA", "IE": "Irland", "DE": "Deutschland", "LU": "Luxemburg", "NL": "Niederlande"}.get(b.get("domizil"), "")
+    txt = (b.get("kaufbar_hinweis") or ("In der EU für Privatanleger kaufbar." if kaufbar else
+                                       "In der EU für Privatanleger meist nicht kaufbar.")) + (f" Fondssitz: {land}." if land else "")
+    attr = f' data-tip="{e(txt)}" tabindex="0"' if tip else ""
+    if kaufbar:
+        return f'<span class="kb ja"{attr} aria-label="in der EU kaufbar">{EU_FLAGGE}kaufbar</span>'
+    return f'<span class="kb nein"{attr} aria-label="nicht in der EU kaufbar">nicht in der EU kaufbar</span>'
+
+
 def hilfe(schluessel_oder_text):
     """Kleines „?“ – zeigt beim Drüberfahren oder Antippen eine Erklärung im Alltags-Deutsch."""
     txt = HILFE.get(schluessel_oder_text, schluessel_oder_text)
@@ -810,7 +843,7 @@ def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
         zeilen.append(
             f'<div class="pick" style="--k:{info["farbe"]}">{icon(z["klasse"])}<div class="pz">{w[i]} %</div>'
             f'<div><div class="rolle">{e(info["name"])} · {e(ROLLE.get(z["klasse"], ""))}</div>'
-            f'<div class="pn">{e(z["name"])} <span class="ticker">{e(t)}</span></div>'
+            f'<div class="pn">{e(z["name"])} <span class="ticker">{e(t)}</span> {kauf_badge(bw["anlagen"][t])}</div>'
             f'<div class="geld">= {euro(start * w[i] / 100)} von {euro(start)}</div>'
             f'<div class="warum"><b>Warum?</b> {e(warum(t, kz, gewaehlt))}</div></div></div>')
     teil1 = panel(f'<h3 class="titel">So würde RisikoWerk {euro(start)} aufteilen</h3>'
@@ -865,6 +898,14 @@ def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
         ("var(--green)", "Besser als Tagesgeld",
          "Was weniger brachte als der sichere Zins, kommt nur rein, wenn es in seiner Klasse nichts Besseres gibt."),
     ]
+    if bewertung.nur_kaufbare_empfehlen(profil):
+        regeln.append(("#4f8cff", "Nur was du kaufen kannst",
+                       "Empfohlen wird nur, was Privatanleger in der EU kaufen können. US-Fonds ohne Basisinformationsblatt "
+                       "(z. B. SPY, AGG) stehen nur grau zum Vergleich da."))
+    if (profil.get("filter") or {}).get("anleihen_rendite_bis_faelligkeit_nutzen", True) is not False:
+        regeln.append(("var(--cyan)", "Anleihen: was sie heute bringen",
+                       "Bei Euro-Anleihen zählt für „besser als Tagesgeld“ die heutige Rendite bis Fälligkeit (vom Anbieter, "
+                       "geprüft) – nicht der Rückblick mit dem Zinsschock 2022. Die Zeitmaschine nutzt nur die Vergangenheit."))
     regel_html = "".join(f'<div class="regel" style="--k:{c}"><div class="nr">{i + 1}</div><div><b>{e(n)}</b><br>{e(txt)}</div></div>'
                          for i, (c, n, txt) in enumerate(regeln))
     hin = "".join(f'<div class="warn">⚠ {e(h)}</div>' for h in hinweise)
@@ -884,7 +925,7 @@ PRUEF_KURZ = {"risikowerk": "RisikoWerk", "welt": "Weltmarkt", "mischung": "Glei
 PRUEF_ERKL = {
     "risikowerk": "Die 3 Empfehlungen, die RisikoWerk am Stichtag gegeben hätte.",
     "welt": "Nur MSCI World: rund 1.400 große Firmen aus Industrieländern (in Euro).",
-    "mischung": "Jede Anlage-Klasse gleich viel (auch Krypto!), darin alle Anlagen gleich verteilt.",
+    "mischung": "Jede Anlage-Klasse gleich viel (auch Krypto!), darin alle in der EU kaufbaren Anlagen gleich verteilt.",
     "sechzig_vierzig": "Klassiker: 60 % Weltaktien, 40 % Euro-Staatsanleihen.",
 }
 QUARTAL = {"01": "Q1", "04": "Q2", "07": "Q3", "10": "Q4"}
@@ -907,7 +948,8 @@ def pruefung_urteil(pr):
     if k.get("risikowerk") and k.get("welt"):
         a, b = k["risikowerk"]["max_drawdown"], k["welt"]["max_drawdown"]
         if a > b + 0.005:
-            saetze.append(f"Dafür war der größte Absturz deutlich kleiner: {pct(a, 0)} statt {pct(b, 0)}.")
+            wie = "deutlich" if a > b + 0.05 else "etwas"          # erst ab 5 %-Punkten "deutlich"
+            saetze.append(f"Dafür war der größte Absturz {wie} kleiner: {pct(a, 0)} statt {pct(b, 0)}.")
         else:
             saetze.append(f"Und auch der größte Absturz war nicht kleiner: {pct(a, 0)} gegen {pct(b, 0)}.")
     saetze.append(f"Gegen die ähnlich vorsichtige Mischung 60/40 gewann RisikoWerk {tq['sechzig_vierzig']['besser']} von {n} Mal "
@@ -1087,10 +1129,11 @@ def podest_html(plaetze, im_paket, tipps):
         tip = (f"{p['name']} ({t})\nScore {zahl(p["score"], 2)} · Platz {p.get('platz_gesamt') or '–'} von allen"
                + "".join(f"\n▲ {x['name']} {x['note']}/100" for x in p["staerken"])
                + "".join(f"\n▼ {('−' + zahl(a['punkte'], 0) + ' Punkte: ') if a['punkte'] else ''}{a['grund']}" for a in p["abzuege"])
-               + (f"\nIm Paket mit {im_paket[t]} %" if t in im_paket else ""))
+               + (f"\nIm Paket mit {im_paket[t]} %" if t in im_paket else "")
+               + ("\nIn der EU kaufbar" if p.get("kaufbar_eu", True) is not False else "\nIn der EU meist nicht kaufbar"))
         stufen.append(f'<div class="stufe s{nr}{" impaket" if t in im_paket else ""}" style="--kk:{KLASSEN_INFO[p["klasse"]]["farbe"]}" '
                       f'data-tip="{e(tip)}"><div class="marken">{marken}</div>'
-                      f'<div class="pticker">{e(t.replace("-USD", ""))}</div><div class="pscore">{zahl(p["score"])}</div>'
+                      f'<div class="pticker">{e(t.replace("-USD", ""))}</div>{kauf_badge(p, tip=False)}<div class="pscore">{zahl(p["score"])}</div>'
                       f'<div class="block"><b>{nr}</b></div></div>')
     return f'<div class="podest">{"".join(stufen)}</div>'
 
@@ -1101,9 +1144,25 @@ def abteilung_liste(plaetze):
         st = " · ".join(f"{e(x['name'])} {x['note']}" for x in p["staerken"]) or "keine Teil-Note über dem Durchschnitt"
         abz = "".join(f'<div class="abzug">▼ {("−" + zahl(a["punkte"], 0) + " · ") if a["punkte"] else ""}{e(a["grund"])}</div>'
                       for a in p["abzuege"])
-        zeilen.append(f'<li><b class="pl">{p["platz"]}</b><div><div class="an">{e(p["name"])} <span class="ticker">{e(p["ticker"])}</span></div>'
+        zeilen.append(f'<li><b class="pl">{p["platz"]}</b><div><div class="an">{e(p["name"])} <span class="ticker">{e(p["ticker"])}</span> {kauf_badge(p)}</div>'
                       f'<div class="ast">▲ {st}</div>{abz}</div></li>')
     return f'<ol class="aliste">{"".join(zeilen)}</ol>' if zeilen else '<p class="leer">keine geeignete Anlage</p>'
+
+
+def abteilung_vergleich(plaetze, rangliste_klasse):
+    """Graue Zeile unter dem Podest: Anlagen der Klasse, die in der EU meist nicht kaufbar sind (nie empfohlen)."""
+    if not plaetze:
+        return ""
+    chips = []
+    for p in plaetze:
+        vor = sum(1 for x in rangliste_klasse if (x.get("score") or 0) > (p.get("score") or 0))
+        tip = (f"{p['name']} ({p['ticker']})\nScore {zahl(p['score'], 1)} – wäre Platz {vor + 1} der kaufbaren Anlagen"
+               + "".join(f"\n▼ {a['grund']}" for a in p["abzuege"] if a["art"] != "kaufbar")
+               + f"\n{bewertung.NICHT_KAUFBAR_TEXT}")
+        chips.append(f'<span class="vchip" data-tip="{e(tip)}" tabindex="0">{e(p["ticker"].replace("-USD", ""))} '
+                     f'<i>{zahl(p["score"])}</i></span>')
+    return (f'<div class="avgl"><div class="avgl-t">{kauf_badge({"kaufbar_eu": False}, tip=False)} Zum Vergleich '
+            f'(werden nie empfohlen):</div>{"".join(chips)}</div>')
 
 
 def abteilung_tipp(tipp, im_paket, schwelle):
@@ -1161,6 +1220,8 @@ def abteilungen_html(ab, gewaehlt, w, final, bw, profil):
                 t = tipp["ticker"]
                 if t in im_paket:
                     grund = "der Tipp lag ohnehin vorn."
+                elif (bw["anlagen"].get(t) or {}).get("nur_vergleich"):
+                    grund = "der Tipp ist in der EU meist nicht kaufbar und darf darum nicht empfohlen werden."
                 elif (bw["anlagen"].get(t) or {}).get("unter_sicherem_zins"):
                     grund = "der Tipp ist nicht wählbar (Ertrag unter dem sicheren Zins, die Klasse hat Besseres)."
                 else:
@@ -1170,8 +1231,9 @@ def abteilungen_html(ab, gewaehlt, w, final, bw, profil):
             tipp_html = (abteilung_tipp(tipp, im_paket, schwelle) if tipp else
                          '<div class="atipp leer">🎯 Noch kein Tipp der Abteilung – kommt mit der nächsten Recherche '
                          '(<b>/analyse</b> in Claude Code).</div>')
+            vgl = abteilung_vergleich((a.get("vergleich") or {}).get(kl, []), plaetze)
             teile.append(f'<div class="ateil">{titel}{podest_html(plaetze, im_paket, tipp_ticker)}{abteilung_liste(plaetze)}'
-                         f'{tipp_html}{regel}</div>')
+                         f'{vgl}{tipp_html}{regel}</div>')
         icons = "".join(f'<span style="--k:{KLASSEN_INFO[kl]["farbe"]}">{icon(kl)}</span>' for kl in a["klassen"])
         aus = ('<div class="notiz">Ausgeschlossen: ' + ", ".join(f'{e(x["ticker"])} ({e(x["grund"])})' for x in a["ausgeschlossen"])
                + "</div>") if a["ausgeschlossen"] else ""
@@ -1184,7 +1246,8 @@ def abteilungen_html(ab, gewaehlt, w, final, bw, profil):
             'Jede schaut nur auf ihren Markt und zeigt ihre besten 3 nach Score (Podest). Die Fach-Agenten recherchieren dazu und '
             'geben einen <b>Tipp</b> ab (Vertrauen 1–5 Sterne). Der Tipp ist nur <b>Zünglein an der Waage</b>: Liegen zwei Anlagen '
             f'derselben Klasse höchstens <b>{zahl(schwelle, 1)} Punkte</b> auseinander, gewinnt der Tipp – sonst entscheidet allein der Score. '
-            'Zählen darf ein Tipp erst, wenn der Skeptiker die Recherche geprüft hat. Am Ende wählt der Chef 3 Anlagen aus 3 verschiedenen Klassen.</p></div>')
+            'Zählen darf ein Tipp erst, wenn der Skeptiker die Recherche geprüft hat. Am Ende wählt der Chef 3 Anlagen aus 3 verschiedenen Klassen. '
+            'Aufs Podest kommen nur Anlagen, die man in der EU kaufen kann; US-Fonds stehen grau darunter zum Vergleich.</p></div>')
     urteil = (f'<div class="urteil orange">{n_im} von {len(ab)} Abteilungen sind im Paket vertreten.'
               '<small>★ = im Paket (mit Anteil) · 🎯 = Tipp der Abteilung · Maus auf einen Podest-Platz = Gründe und Abzüge</small></div>')
     return (panel(f'<h3 class="titel">So arbeiten die Abteilungen</h3>{kopf}{urteil}', "#ff9f43", glow=False)
@@ -1553,6 +1616,9 @@ table.alle td:nth-child(-n+4){text-align:left;font-family:var(--sans)}
 table.alle tr:hover td{background:rgba(34,211,238,.07)}
 table.alle tr.empf td{background:rgba(163,230,53,.08)}
 table.alle tr.aus td{color:var(--muted)}
+table.alle tr.vgl td{color:var(--muted);opacity:.62}
+table.alle tr.vgl:hover td{opacity:1}
+table.alle td .kb{margin-top:3px}
 .neg{color:#ff8a95}.pos{color:#86efac}
 .tag{display:inline-block;padding:1px 7px;font:700 11px var(--mono);letter-spacing:.06em;border:1px solid currentColor}
 .dot{display:inline-block;width:9px;height:9px;margin-right:7px;transform:rotate(45deg)}
@@ -1614,7 +1680,7 @@ border:1px solid var(--line);padding:6px 12px;background:rgba(255,255,255,.03)}
 .t-klein{font:11.5px var(--mono);fill:var(--text2)}
 .t-legende{font:12px var(--mono);color:var(--text2);text-align:center;display:flex;gap:8px;align-items:center;justify-content:center}
 .gross{font:800 28px/1.1 var(--mono);letter-spacing:.08em;text-align:center}
-.regeln{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.regeln{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .regel{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.03);padding:10px 12px;border-left:3px solid var(--k);font-size:14px;color:var(--text2)}
 .regel b{color:var(--text)}
 .regel .nr{font:800 22px/1 var(--mono);color:var(--k);min-width:18px}
@@ -1739,6 +1805,15 @@ table.tagebuch .chips{min-width:230px}
 .ltest .lzeile{grid-template-columns:86px 1fr}
 .ltest .lb{grid-template-columns:1fr 48px}
 .badge{font:700 11px var(--mono);padding:2px 7px;border:1px solid currentColor;white-space:nowrap}
+.kb{display:inline-flex;align-items:center;gap:4px;font:700 10.5px/1.5 var(--mono);padding:0 5px;white-space:nowrap;vertical-align:middle;letter-spacing:.02em}
+.kb.ja{color:#9cc2ff;border:1px solid rgba(79,140,255,.55);background:rgba(29,79,196,.16)}
+.kb.nein{color:var(--muted);border:1px dashed #5b6b86}
+.kb .euf{width:16px;height:11px;flex:none}
+.stufe .kb{margin:1px 0 2px;font-size:9.5px;padding:0 3px}
+.avgl{margin-top:8px;padding:6px 8px;border:1px dashed #3a4a66;opacity:.8;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.avgl-t{font-size:12px;color:var(--muted);width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.vchip{font:700 12px var(--mono);color:var(--muted);border:1px solid #3a4a66;padding:0 6px;cursor:help;white-space:nowrap}
+.vchip i{font-style:normal;font-weight:400;opacity:.8}
 .badge.gruen{color:var(--green)}.badge.rot{color:var(--red)}.badge.grau{color:var(--muted)}
 table.lwerte{width:100%;border-collapse:collapse;font:12px var(--mono);color:var(--text2)}
 table.lwerte th{font-weight:700;text-align:right;color:var(--text2);padding:2px 4px}
@@ -1876,7 +1951,7 @@ def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
         f'<em>{teile[k]*100:.0f}</em></div>' for n, k, h in stat_namen)
     abzug = "".join(f'<div class="abzug">−{zahl(a["punkte"], 0)} Punkte: {e(a["grund"])}</div>' for a in b.get("abzuege") or [])
     if b.get("unter_sicherem_zins"):
-        abzug += (f'<div class="abzug">Ertrag lag unter dem sicheren Zins (~{pct(z["risikofrei"])}) – gewählt, weil die Klasse '
+        abzug += (f'<div class="abzug">{e(bewertung.zins_test_text(b))} – gewählt, weil die Klasse '
                   f'keine bessere Anlage hat.</div>')
     hp = ""
     if sch:
@@ -1896,7 +1971,7 @@ def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
 <div class="karte glow fade d{nr}{' nr1' if nr == 1 else ''}" style="--k:{info['farbe']}">
  <div class="frame cut" style="height:100%"><div class="inner cut">
   <div class="kopf"><div class="rang">#{nr}</div>{icon(z['klasse'])}
-   <div><div class="klasse">{e(info['name'])}</div><div class="ticker">{e(t)} · {e(z['region'])}</div></div>
+   <div><div class="klasse">{e(info['name'])}</div><div class="ticker">{e(t)} · {e(z['region'])}</div>{kauf_badge(b)}</div>
    <div class="lvl">LEVEL{hilfe("score")}<b>{zahl(final[t]['score'], 0)}</b>Note / 100</div></div>
   <h3 class="name">{e(z['name'])}</h3>
   <div class="anteil"><b>{anteil} %</b><span>Anteil im Paket<br>erlaubt: höchstens {b['max_anteil']} %</span></div>
@@ -1982,6 +2057,9 @@ def tabelle_html(kz, bw, gewaehlt):
             status, cls = '<span class="tag" style="color:var(--lime)">EMPFOHLEN</span>', "empf"
         elif b["ausgeschlossen"]:
             status, cls = f'<span class="tag" style="color:var(--muted)" title="{e(b["grund"])}">AUSGESCHLOSSEN</span>', "aus"
+        elif b.get("nur_vergleich"):
+            status, cls = (f'<span class="tag" style="color:var(--muted)" data-tip="{e(bewertung.NICHT_KAUFBAR_TEXT)}">'
+                           'VERGLEICH</span>'), "vgl"
         else:
             status, cls = "", ""
 
@@ -1992,7 +2070,7 @@ def tabelle_html(kz, bw, gewaehlt):
         cvar = None if cvar is None else -cvar
         reihen.append(
             f'<tr class="{cls}"><td data-v="{b.get("platz") or 999}">{b.get("platz") or "–"}</td>'
-            f'<td data-v="{e(t)}"><b>{e(t)}</b></td><td data-v="{e(z["name"])}">{e(z["name"])}</td>'
+            f'<td data-v="{e(t)}"><b>{e(t)}</b><br>{kauf_badge(b)}</td><td data-v="{e(z["name"])}">{e(z["name"])}</td>'
             f'<td data-v="{e(z["klasse"])}"><span class="dot" style="background:{info["farbe"]}"></span>{e(info["name"])}</td>'
             + zelle(b.get("score"), zahl(b.get("score"), 1))
             + (f'<td data-v="{-sum(a["punkte"] for a in b.get("abzuege") or [])}" class="neg" '
@@ -2017,7 +2095,9 @@ def tabelle_html(kz, bw, gewaehlt):
         'durchschnittlicher Jahresgewinn. Schwankung (Volatilität) = wie stark der Kurs im Jahr hoch und runter springt. '
         'Ertrag/Risiko (Sharpe): höher ist besser. Größter Verlust (Drawdown) = tiefster Fall vom letzten Hoch. '
         'Sehr schl. Monat (CVaR) = Schnitt der schlimmsten 5 % aller Monate. Mit Weltmarkt (Beta): 1 = läuft genau wie der '
-        'MSCI World. Abzug = Punkte für Wechselkurs-Risiko (Anleihen in Dollar) oder wenig Streuung.</p>',
+        'MSCI World. Abzug = Punkte für Wechselkurs-Risiko (Anleihen in Dollar) oder wenig Streuung. '
+        'Grau mit „VERGLEICH“ = in der EU für Privatanleger meist nicht kaufbar (US-Fonds ohne Basisinformationsblatt) – '
+        'wird nie empfohlen, steht nur zum Vergleich da.</p>',
         glow=False)
 
 
@@ -2032,7 +2112,13 @@ def recherche_html(bw):
             continue
         makro = "".join(f'<li><b>{e(m["thema"])}</b> (Wirkung {m["wirkung"]:+d}): {e(m["einschaetzung"])}</li>'
                         for m in r.get("makro", []))
-        anl = "".join(f'<li><b>{e(t)}</b> Stimmung {a["stimmung"]:+d}: {e(a["begruendung"])}</li>'
+        def ytm_txt(a):
+            y = a.get("rendite_bis_faelligkeit")
+            if not y:
+                return ""
+            return (f' <span class="ok2">· Rendite bis Fälligkeit {zahl(y["wert"], 2)} % (Stand {datum(y["stand"])}, '
+                    f'<a href="{e(y["quelle_url"])}" target="_blank" rel="noopener noreferrer">Quelle</a>)</span>')
+        anl = "".join(f'<li><b>{e(t)}</b> Stimmung {a["stimmung"]:+d}: {e(a["begruendung"])}{ytm_txt(a)}</li>'
                       for t, a in r.get("anlagen", {}).items())
         qs = []
         for q in r.get("quellen", []):
@@ -2094,6 +2180,12 @@ def regel_saetze(profil):
                    f"wird ruhigere Schwankung nicht mehr bestraft (Sharpe nach Israelsen).")
     if profil["filter"].get("unter_sicherem_zins_nur_wenn_keine_alternative", True):
         out.append("Anlagen mit weniger Ertrag als der sichere Zins werden nur empfohlen, wenn ihre Klasse keine bessere hat.")
+    if profil["filter"].get("anleihen_rendite_bis_faelligkeit_nutzen", True) is not False:
+        out.append("Bei Euro-Anleihen-ETFs zählt dafür im echten Lauf die vom Skeptiker geprüfte heutige Rendite bis Fälligkeit "
+                   "(höchstens 45 Tage alt) im Vergleich zum heutigen sicheren Zins; die Zeitmaschine nutzt nur die Vergangenheit.")
+    if bewertung.nur_kaufbare_empfehlen(profil):
+        out.append("Empfohlen werden nur Anlagen, die Privatanleger in der EU kaufen können (kaufbar_eu in universum.json); "
+                   "US-Fonds ohne Basisinformationsblatt bleiben grau als Vergleich sichtbar.")
     return " ".join(out)
 
 
@@ -2312,6 +2404,9 @@ def main(tagebuch_schreiben=False):
            "empfehlungen": [{"platz": i + 1, "ticker": t, "name": kz["anlagen"][t]["name"],
                              "klasse": kz["anlagen"][t]["klasse"], "anteil_prozent": w[i],
                              "score": final[t]["score"], "teile": final[t]["teile"],
+                             "kaufbar_eu": bw["anlagen"][t].get("kaufbar_eu", True),
+                             "domizil": bw["anlagen"][t].get("domizil", ""),
+                             "zins_test": bw["anlagen"][t].get("zins_test"),
                              "gruende": texte_je[t][0], "gegenargumente": texte_je[t][1],
                              "schlimmstes_szenario": sz["anlagen"][t]["schlimmstes"],
                              "monte_carlo": ohne_faecher(sz["anlagen"][t]["monte_carlo"])}

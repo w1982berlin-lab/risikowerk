@@ -51,6 +51,9 @@ HINWEISE = [
     "unabhängig voneinander. Die Ketten-Kurve nutzt deshalb nur einen Zeitraum pro Jahr.",
     "Wer am Stichtag noch keine 3 Jahre Kurse hatte (z. B. Solana vor Mitte 2023), konnte nicht gewählt werden "
     "– genau wie im echten Lauf.",
+    "Nur in der EU kaufbare Anlagen (Kaufbarkeits-Regel): US-Fonds ohne Basisinformationsblatt werden auch in der "
+    "Vergangenheit nie gewählt und zählen nicht zur Gleich-Mischung. Anleihen werden hier nur nach ihrem vergangenen "
+    "Ertrag beurteilt – die heutige Rendite bis Fälligkeit kannte man damals nicht.",
 ]
 
 
@@ -109,7 +112,9 @@ def auswahl_am(kurse, uni, profil, stichtag, jahre=daten.RUECKBLICK_JAHRE, kz=No
     recherche = {kl: bewertung.leere_recherche(kl) for kl in bewertung.KLASSEN}
     anlagen, rangliste = bewertung.bewerte(kz, profil, recherche)
     bw = {"anlagen": anlagen, "rangliste": rangliste}
-    erg = {"stichtag": str(stichtag), "geeignet": list(rangliste), "picks": [], "fehler": None,
+    erg = {"stichtag": str(stichtag), "geeignet": list(rangliste),
+           "empfehlbar": [t for t in rangliste if not anlagen[t].get("nur_vergleich")],   # Kaufbarkeits-Regel
+           "picks": [], "fehler": None,
            "hinweise": [], "klassen": {t: anlagen[t]["klasse"] for t in rangliste}}
     try:
         gewaehlt, w, final, _, _, hinweise = empfehlung.paket_waehlen(bw, kz, profil)
@@ -165,7 +170,8 @@ def vergleichs_gewichte(auswahl, einst, kurse, uni):
     anl = einst.get("vergleich_anleihen", "EUNH.DE")
     a = float(einst.get("anteil_aktien_60_40", 60)) / 100
     klassen = {}
-    for t in auswahl["geeignet"]:
+    # Gleich-Mischung nur aus Anlagen, die ein Anleger in der EU auch kaufen kann (Kaufbarkeits-Regel)
+    for t in auswahl.get("empfehlbar", auswahl["geeignet"]):
         klassen.setdefault(auswahl["klassen"][t], []).append(t)
     mischung = {}
     for kl, liste in klassen.items():

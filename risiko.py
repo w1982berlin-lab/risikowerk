@@ -162,6 +162,17 @@ def risikofreier_zins(von, bis):
     return float(w[i]) / 100, f"{name}, letzter Wert"
 
 
+def aktueller_zins(bis):
+    """Letzter Wert des sicheren Zinses, der am Tag `bis` schon bekannt war (Dezimalzahl), oder None.
+    Für den Vergleich mit einer HEUTIGEN Rendite bis Fälligkeit (Anleihen) – nie ein Wert aus der Zukunft."""
+    z = lade_zinsreihe()
+    if not z:
+        return None
+    t, w, _ = z
+    i = int(np.searchsorted(t, np.datetime64(bis, "D"), side="right")) - 1
+    return float(w[i]) / 100 if i >= 0 else None
+
+
 def kurs_vor(tage, preise, tage_zurueck):
     ziel = tage[-1] - np.timedelta64(tage_zurueck, "D")
     i = np.searchsorted(tage, ziel, side="right") - 1
@@ -274,7 +285,11 @@ def berechne(kurse, uni, uebersprungen=None, melde=None):
         a = info[t]
         z.update({"ticker": t, "name": a["name"], "klasse": a["klasse"], "region": a.get("region", ""),
                   "beschreibung": a.get("beschreibung", ""), "waehrung_original": k["waehrung_original"],
-                  "breite": a.get("breite", "breit")})
+                  "breite": a.get("breite", "breit"), "domizil": a.get("domizil", ""),
+                  # fehlt das Feld (alte Listen, Tests), gilt die Anlage als kaufbar – wie vor der Regel
+                  "kaufbar_eu": a.get("kaufbar_eu", True) is not False,
+                  "kaufbar_hinweis": a.get("kaufbar_hinweis", ""),
+                  "risikofrei_aktuell": aktueller_zins(k["tage"][-1])})
         anlagen[t] = z
         if melde:
             melde(z)

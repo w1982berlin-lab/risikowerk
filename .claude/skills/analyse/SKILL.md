@@ -41,7 +41,9 @@ date +%F    # = HEUTE, use it in all prompts
 python start.py
 ```
 Must end with `FERTIG`. Then read `ausgabe/abteilungen.json`: for each department `abteilungen[i].je_klasse[<klasse>]`
-holds the top 3 (ticker, name, score, staerken, abzuege). If the run printed `OFFLINE-MODUS`, stop and tell the user
+holds the top 3 (ticker, name, score, staerken, abzuege) – only assets an EU private investor can buy (`kaufbar_eu` in
+universum.json). `abteilungen[i].vergleich[<klasse>]` lists the non-buyable ones (mostly US funds without PRIIPs-KID):
+comparison only, they are never recommended. If the run printed `OFFLINE-MODUS`, stop and tell the user
 (no internet → no research possible).
 
 ## Step b – 4 department research agents IN PARALLEL
@@ -55,7 +57,8 @@ Send **one message with 4 Agent calls** (subagent_type `general-purpose`). Depar
 | Abteilung-Immobilien | Immobilien | `recherche/immobilien.json` | `je_klasse.immobilien` |
 | Abteilung-Anleihen-Gold | Anleihen & Gold | `recherche/anleihen.json` + `recherche/gold.json` | `je_klasse.anleihen`, `je_klasse.gold` |
 
-Fill the template (replace every `{…}`; paste the top 3 as a short list "TICKER – Name – Score – Stärken – Abzüge"):
+Fill the template (replace every `{…}`; paste the top 3 as a short list "TICKER – Name – Score – Stärken – Abzüge";
+keep the `{NUR_ANLEIHEN: …}` paragraph (without the braces) only for Abteilung-Anleihen-Gold, delete it for the others):
 
 ```text
 You are "{AGENT_NAME}", the research department "{ABTEILUNG}" of RisikoWerk (folder c:\Users\webra\Documents\risikowerk,
@@ -69,6 +72,15 @@ Your top 3 by score (computed by Python from prices – do NOT change scores):
 {TOP3_LISTE}
 Research these 3 in depth (news of the last 4 weeks, risks, chances, costs/structure of the fund), plus the macro topics
 that drive the class (rates, inflation, currency, regulation, ...). Other tickers of the class: short entry only if you have a source.
+All 3 are buyable for EU private investors. Tickers with "kaufbar_eu": false in universum.json (US funds without PRIIPs-KID)
+are comparison only: never tip them (such a tip never counts).
+{NUR_ANLEIHEN: For every EUR bond ETF of class anleihen whose issuer page shows the current yield to maturity
+("Durchschnittliche Endfälligkeitsrendite" / "Rendite bis Fälligkeit"), add to its "anlagen" entry
+  "rendite_bis_faelligkeit": {"wert": <percent, e.g. 3.43>, "stand": "<as-of date on the page, YYYY-MM-DD>", "quelle_url": "<issuer page>"}
+Read the number yourself on the issuer page (never estimate). NOT for funds traded in USD and NOT for currency-hedged funds
+(e.g. "EUR Hedged": the shown yield ignores the hedging cost). In the live run RisikoWerk compares this yield with today's
+safe rate (3M Euribor) instead of the backward-looking return; it is ignored if older than 45 days, outside 0–15 % or not
+skeptic-checked. The time machine never uses it.}
 
 Source rules: every statement needs a source with "titel", "url", "datum" (YYYY-MM-DD, publication date). Never invent numbers,
 quotes or dates; if unsure leave it out. Prefer primary sources (central banks, issuers, statistics offices, regulators) and
@@ -89,7 +101,9 @@ Write each file as UTF-8 JSON exactly in this form:
   "zusammenfassung": "2-4 Sätze Marktlage",
   "makro": [{"thema": "...", "einschaetzung": "... (mit Zahlen nur aus Quellen)", "wirkung": -1|0|1}],
   "anlagen": [{"ticker": "<exactly as in universum.json>", "stimmung": -2..2, "begruendung": "...",
-               "risiken": ["..."], "chancen": ["..."]}],
+               "risiken": ["..."], "chancen": ["..."],
+               "rendite_bis_faelligkeit": {"wert": 3.43, "stand": "YYYY-MM-DD", "quelle_url": "https://..."}}],
+  (rendite_bis_faelligkeit: optional, only EUR bond ETFs – see above; leave it out everywhere else)
   "quellen": [{"titel": "...", "url": "https://...", "datum": "YYYY-MM-DD"}],
   "abteilungs_empfehlung": {"ticker": "<one ticker of THIS class, normally one of your top 3>",
                             "begruendung": "why this one (numbers + research, 2-4 Sätze)",
@@ -131,18 +145,20 @@ Checklist (for each file):
    confirmed elsewhere.
 4. "stimmung": cautious and consistent with the text (+2/-2 only with several strong, independent sources; unclear → 0).
 5. Tickers exist in universum.json and belong to the file's class.
-6. abteilungs_empfehlung: ticker of this class; begruendung matches the numbers in ausgabe/abteilungen.json and the sources;
+6. rendite_bis_faelligkeit (anleihen only): open each quelle_url and check "wert" and "stand" against the issuer page;
+   remove the field if it does not match, if the fund trades in USD or is currency-hedged, or if it is older than 45 days.
+7. abteilungs_empfehlung: ticker of this class and buyable in the EU ("kaufbar_eu": true in universum.json); begruendung matches the numbers in ausgabe/abteilungen.json and the sources;
    gegenargumente are real and not trivial; "vertrauen" not inflated (lower it if the case is thin). If the tip is not
    defensible, replace it by a better one of the class or remove the field.
-7. Simple German, no advice wording ("kaufen!"), no personal data anywhere.
-8. Contradictions between files (e.g. different rate numbers in aktien vs. anleihen) → align to the primary source.
+8. Simple German, no advice wording ("kaufen!"), no personal data anywhere.
+9. Contradictions between files (e.g. different rate numbers in aktien vs. anleihen) → align to the primary source.
 Then set "geprueft_von_skeptiker": true and write "skeptiker_notizen" (what you checked, what you changed, what stays unsure).
 If a file cannot be made trustworthy, leave geprueft_von_skeptiker false and explain why in skeptiker_notizen.
 
 Log: python agenten/log.py "{SKEPTIKER}" "Faktenprüfer" pruefung "<file>: <n> Quellen geprüft, <m> korrigiert" ["<url>"]
      ... and at the end status "fertig".
 Validate: python -c "import bewertung as b; [print(k, b.lade_recherche(k)['warnungen']) for k in <your classes>]"
-→ no "ignoriert", no "ohne Datum", no "nicht vom Skeptiker geprüft".
+→ no "ignoriert", no "ohne Datum", no "nicht vom Skeptiker geprüft", no "in der EU meist nicht kaufbar".
 Report back: per file what was corrected or removed, and the final tip + vertrauen.
 ```
 
@@ -160,6 +176,7 @@ r = e["empfehlungen"]
 assert len(r) == 3, "nicht genau 3 Empfehlungen"
 assert len({x["klasse"] for x in r}) == 3, "nicht 3 verschiedene Klassen"
 assert sum(x["anteil_prozent"] for x in r) == 100, "Summe nicht 100 %"
+assert all(x.get("kaufbar_eu", True) for x in r), "nicht kaufbare Anlage empfohlen"
 for x in r:
     assert x["anteil_prozent"] <= b["anlagen"][x["ticker"]]["max_anteil"], f"Obergrenze verletzt: {x['ticker']}"
     assert x["anteil_prozent"] <= p["max_anteil_klasse"][x["klasse"]], f"Klassen-Grenze verletzt: {x['ticker']}"
@@ -177,7 +194,8 @@ mkdir -p /c/Users/webra/AppData/Local/Temp/rw_shots
 Close-up of one area (e.g. Abteilungen, ~1480 px from the top): write a small HTML file with
 `<iframe src='file:///C:/Users/webra/Documents/risikowerk/ausgabe/bericht.html' style='position:absolute;top:-1480px;left:0;width:1440px;height:20000px;border:0'>`
 inside `<body style='margin:0;overflow:hidden'>` and screenshot that file with `--window-size=1440,1300`.
-Check: Abteilungs-Karten show the tips with stars, "IM PAKET" badges, no overlapping text, no "OFFLINE" band.
+Check: Abteilungs-Karten show the tips with stars, "IM PAKET" badges, the EU "kaufbar" badges and the grey
+"Zum Vergleich" row (US funds), no overlapping text, no "OFFLINE" band.
 Any red flag (test failure, invariant error, broken layout) → fix the cause or report it; never hide it.
 
 ## Step e – commit
@@ -196,15 +214,15 @@ Compare with `$TEMP/rw_analyse/empfehlung_vorher.json` / `tagebuch_vorher.jsonl`
 🧭 Neue Analyse vom {DATUM}
 
 🥧 Dein Paket (10.000 € Beispiel)
-  📈 IWDA.AS  ████████████████░░░░  41 %   (vorher 41 %)
-  🛡️ AGG      ███████████████░░░░░  39 %   (vorher 39 %)
+  📈 IWDA.AS  ████████████████░░░░  40 %   (vorher 40 %)
+  🛡️ EXHE.DE  ████████████████░░░░  40 %   (vorher 40 %)
   🥇 4GLD.DE  ████████░░░░░░░░░░░░  20 %   (vorher 20 %)
 
 🏢 Abteilungen – Tipp (Vertrauen)
   📈 Aktien & ETFs   IWDA.AS ★★★★☆  ✔ im Paket
   ₿  Krypto          BTC-USD ★★☆☆☆  ✖
-  🏠 Immobilien      REET    ★★★☆☆  ✖
-  🛡️🥇 Anleihen & Gold  AGG ★★★☆☆ / 4GLD.DE ★★★★☆  ✔
+  🏠 Immobilien      IQQ6.DE ★★★☆☆  ✖
+  🛡️🥇 Anleihen & Gold  EXHE.DE ★★★☆☆ / 4GLD.DE ★★★☆☆  ✔
   ⚖️ Gleichstand-Regel: nicht gebraucht | angewendet: X statt Y (0,2 Punkte)
 
 🔄 Was hat sich geändert? (gegenüber {DATUM_VORHER})

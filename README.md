@@ -51,11 +51,14 @@ Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 
 ## Anpassen
 
-- `universum.json` – welche Anlagen geprüft werden (Ticker wie bei Yahoo Finance).
+- `universum.json` – welche Anlagen geprüft werden (Ticker wie bei Yahoo Finance), mit Fondssitz (`domizil`) und
+  `kaufbar_eu` (true = für Privatanleger in der EU kaufbar; US-Fonds ohne Basisinformationsblatt = false, nur Vergleich).
 - `profil.json` – Gewichte des Scores, Höchstanteile je Klasse (Aktien 60 %, Anleihen 40 %, Immobilien 25 %, Gold 20 %, Krypto 10 %),
   Währungsregel, sicherer Zins (`sicherer_zins`, Standard Euribor 3 Monate, Ersatz ^IRX), Konzentrations-Abzug,
   Rückblick-Mischung (10/5 Jahre), Szenarien, Monte-Carlo, Prüf-Abteilung (`pruefung`: erster Stichtag, Abstand, Haltedauer, Vergleiche),
-  Lern-Abteilung (`lernen`: Abstand in Tagen, Anzahl Varianten, Schwelle, Toleranz).
+  Lern-Abteilung (`lernen`: Abstand in Tagen, Anzahl Varianten, Schwelle, Toleranz),
+  Kaufbarkeits-Regel (`kaufbarkeit.nur_kaufbare_empfehlen`, Standard an) und Anleihen-Regel
+  (`filter.anleihen_rendite_bis_faelligkeit_nutzen`: geprüfte heutige Rendite bis Fälligkeit statt Rückblick, nur im echten Lauf).
 
 ## Gut zu wissen
 
@@ -64,3 +67,5 @@ Benötigt: Python 3 mit `numpy`. Kein API-Schlüssel, kein Konto.
 - Die Monte-Carlo-Simulation nutzt die letzten 5 Jahre. Waren diese besonders gut, ist sie eher zu optimistisch.
 - Sicherer Zins = 3-Monats-Euribor (EZB, Monatsdurchschnitt), passend für einen Euro-Anleger.
 - Steuern, Gebühren und Inflation sind nicht eingerechnet.
+- Empfohlen wird nur, was man in der EU als Privatanleger kaufen kann. US-ETFs (z. B. SPY, AGG, GLD) haben meist kein
+  Basisinformationsblatt (PRIIPs) und stehen darum nur grau zum Vergleich im Bericht.

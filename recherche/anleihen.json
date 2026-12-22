@@ -72,7 +72,12 @@
         "Sehr ruhig: 2026 größter Rückgang vom Hoch nur etwa 3 % (Yahoo)",
         "Rendite (3,43 %) heute über dem sicheren Zins – anders als in den letzten Jahren",
         "VDP-Mitglieder erwarten starke Investorennachfrage nach Pfandbriefen im 1. Halbjahr 2027 (Score +56)"
-      ]
+      ],
+      "rendite_bis_faelligkeit": {
+        "wert": 3.43,
+        "stand": "2026-12-18",
+        "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251778/ishares-pfandbriefe-ucits-etf-de-fund"
+      }
     },
     {
       "ticker": "EUNH.DE",
@@ -89,7 +94,12 @@
         "Rendite 3,66 % über dem 3-Monats-Euribor (2,79 %)",
         "Kursgewinne, falls die Konjunktur im Euroraum schwach bleibt (EZB: 1,1 % Wachstum 2026) und die Zinsen später sinken",
         "Sicherer Hafen bei Börsenunruhe (Economic Times)"
-      ]
+      ],
+      "rendite_bis_faelligkeit": {
+        "wert": 3.66,
+        "stand": "2026-12-18",
+        "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251740/ishares-euro-government-bond-ucits-etf"
+      }
     },
     {
       "ticker": "TLT",
@@ -121,6 +131,42 @@
         "Weniger zinsempfindlich als lange Anleihen",
         "Von BlackRock bevorzugter Laufzeitbereich (Meinung)"
       ]
+    },
+    {
+      "ticker": "EXX6.DE",
+      "stimmung": 0,
+      "begruendung": "Nur Kennzahl ergänzt (Kaufbarkeits-Prüfer, 22.12.2026): Rendite bis Fälligkeit laut iShares 3,51 % (Stand 18.12.2026), Fonds in Euro. Keine eigene Nachrichten-Einschätzung – neutral.",
+      "risiken": [],
+      "chancen": [],
+      "rendite_bis_faelligkeit": {
+        "wert": 3.51,
+        "stand": "2026-12-18",
+        "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251775/ishares-ebrexx-government-germany-105yr-ucits-etf-de-fund"
+      }
+    },
+    {
+      "ticker": "IBGL.AS",
+      "stimmung": 0,
+      "begruendung": "Nur Kennzahl ergänzt (Kaufbarkeits-Prüfer, 22.12.2026): Rendite bis Fälligkeit laut iShares 4,29 % (Stand 18.12.2026), Fonds in Euro. Keine eigene Nachrichten-Einschätzung – neutral.",
+      "risiken": [],
+      "chancen": [],
+      "rendite_bis_faelligkeit": {
+        "wert": 4.29,
+        "stand": "2026-12-18",
+        "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251735/ishares-euro-government-bond-1530yr-ucits-etf"
+      }
+    },
+    {
+      "ticker": "EUN4.DE",
+      "stimmung": 0,
+      "begruendung": "Nur Kennzahl ergänzt (Kaufbarkeits-Prüfer, 22.12.2026): Rendite bis Fälligkeit laut iShares 3,74 % (Stand 18.12.2026), Fonds in Euro. Keine eigene Nachrichten-Einschätzung – neutral.",
+      "risiken": [],
+      "chancen": [],
+      "rendite_bis_faelligkeit": {
+        "wert": 3.74,
+        "stand": "2026-12-18",
+        "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251725/ishares-euro-aggregate-bond-ucits-etf"
+      }
     }
   ],
   "quellen": [
@@ -238,6 +284,21 @@
       "titel": "Yahoo Finance: Kursdaten 1 Jahr (eigene Abfrage: AGG, EXHE.DE, EUNH.DE, TLT, IEF, ^TNX, ^TYX, EURUSD=X)",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/AGG?range=1y&interval=1d",
       "datum": "2026-12-22"
+    },
+    {
+      "titel": "iShares: iShares € Germany Govt Bond 10+yr UCITS ETF (DE) – Durchschnittliche Endfälligkeitsrendite 3,51 % (Stand 18.12.2026)",
+      "url": "https://www.ishares.com/de/privatanleger/de/produkte/251775/ishares-ebrexx-government-germany-105yr-ucits-etf-de-fund",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "iShares: iShares € Govt Bond 15-30yr UCITS ETF – Durchschnittliche Endfälligkeitsrendite 4,29 % (Stand 18.12.2026)",
+      "url": "https://www.ishares.com/de/privatanleger/de/produkte/251735/ishares-euro-government-bond-1530yr-ucits-etf",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "iShares: iShares € Aggregate Bond ESG SRI UCITS ETF – Durchschnittliche Endfälligkeitsrendite 3,74 % (Stand 18.12.2026)",
+      "url": "https://www.ishares.com/de/privatanleger/de/produkte/251725/ishares-euro-aggregate-bond-ucits-etf",
+      "datum": "2026-12-18"
     }
   ],
   "abteilungs_empfehlung": {
@@ -252,5 +313,5 @@
     ]
   },
   "geprueft_von_skeptiker": true,
-  "skeptiker_notizen": "Geprüft (22.12.2026): alle 23 URLs abgerufen. Fed-Beschluss und Projektionen (18 Teilnehmer, Median 2027 4,6 %, PCE 3,7/2,4 %), EZB (2,75 %, 3,1 % Inflation 2027), EZB-Daten (3M-Euribor Nov. 2,79 %, AAA 2 J. 2,98 %, 10 J. 3,26 %, EUR/USD 1,0707) und BLS (3,7 %/2,9 %, jetzt Pressemitteilung statt Startseite) bestätigt. iShares: EXHE 3,43 %/Duration 4,0/+0,55 %, EUNH 3,66 %/6,78/−0,45 %, AGG 5,37 %, SEC 5,04 %, BBB 11,49 % stimmen. Yahoo nachgerechnet: AGG Kurs −4,6 % in USD, in EUR +5,0 % (vorher +4,7 %), mit Ausschüttungen −0,4 % bzw. +9,4 %. Geändert: 'Dollar +9 %' in 'Euro −9 %' korrigiert (Dollar eigentlich +9,7 %); OAS ist Fondsdurchschnitt, nicht nur Firmenanleihen; 'Deutsche-Bank-Analyst' Blumenroth gestrichen (nicht belegt); LBBW-Satz zur Rückzahlung gestrichen; FedWatch 83–85 %; Score-Vergleich AGG/EXHE präzisiert (57,0 vs 47,0 vor Abzug). Die 2-jährige Bundrendite 2,09 % (Reuters) bleibt weg: widerspricht der EZB-Kurve (2,98 %). Unsicher: Paywall-freie Reuters-Originale nicht geprüft, nur Economic Times."
+  "skeptiker_notizen": "Geprüft (22.12.2026): alle 23 URLs abgerufen. Fed-Beschluss und Projektionen (18 Teilnehmer, Median 2027 4,6 %, PCE 3,7/2,4 %), EZB (2,75 %, 3,1 % Inflation 2027), EZB-Daten (3M-Euribor Nov. 2,79 %, AAA 2 J. 2,98 %, 10 J. 3,26 %, EUR/USD 1,0707) und BLS (3,7 %/2,9 %, jetzt Pressemitteilung statt Startseite) bestätigt. iShares: EXHE 3,43 %/Duration 4,0/+0,55 %, EUNH 3,66 %/6,78/−0,45 %, AGG 5,37 %, SEC 5,04 %, BBB 11,49 % stimmen. Yahoo nachgerechnet: AGG Kurs −4,6 % in USD, in EUR +5,0 % (vorher +4,7 %), mit Ausschüttungen −0,4 % bzw. +9,4 %. Geändert: 'Dollar +9 %' in 'Euro −9 %' korrigiert (Dollar eigentlich +9,7 %); OAS ist Fondsdurchschnitt, nicht nur Firmenanleihen; 'Deutsche-Bank-Analyst' Blumenroth gestrichen (nicht belegt); LBBW-Satz zur Rückzahlung gestrichen; FedWatch 83–85 %; Score-Vergleich AGG/EXHE präzisiert (57,0 vs 47,0 vor Abzug). Die 2-jährige Bundrendite 2,09 % (Reuters) bleibt weg: widerspricht der EZB-Kurve (2,98 %). Unsicher: Paywall-freie Reuters-Originale nicht geprüft, nur Economic Times. Nachtrag Kaufbarkeits-Prüfer (22.12.2026): Feld rendite_bis_faelligkeit für EXHE.DE 3,43 %, EUNH.DE 3,66 %, EXX6.DE 3,51 %, IBGL.AS 4,29 % und EUN4.DE 3,74 % ('Durchschnittliche Endfälligkeitsrendite' per 18.12.2026) selbst auf den iShares-Produktseiten abgelesen (Adresse jeweils in quelle_url). Nicht eingetragen: AGG (US-Dollar, mit dem Euro-Zins nicht vergleichbar) und EUNA.DE (währungsgesichert – die angezeigte Rendite enthält die Kosten der Absicherung nicht)."
 }

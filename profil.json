@@ -20,7 +20,13 @@
     "min_datenjahre": 3,
     "drawdown_grenze": -0.6,
     "max_anteil_bei_drawdown": 10,
-    "unter_sicherem_zins_nur_wenn_keine_alternative": true
+    "unter_sicherem_zins_nur_wenn_keine_alternative": true,
+    "anleihen_rendite_bis_faelligkeit_nutzen": true,
+    "anleihen_hinweis": "Anleihen-ETFs: Gibt es in recherche/anleihen.json eine vom Skeptiker geprüfte aktuelle Rendite bis Fälligkeit (Feld rendite_bis_faelligkeit, höchstens 45 Tage alt, Fonds in Euro), wird sie im echten Lauf statt des vergangenen Ertrags mit dem heutigen sicheren Zins verglichen. Die Prüf-Abteilung (Zeitmaschine) nutzt immer nur die Vergangenheit."
+  },
+  "kaufbarkeit": {
+    "hinweis": "Nur Anlagen mit kaufbar_eu = true in universum.json dürfen empfohlen werden (US-Fonds haben meist kein Basisinformationsblatt und sind für Privatanleger in der EU nicht kaufbar). Die anderen bleiben in Tabellen und Abteilungen als Vergleich sichtbar. Gilt auch in der Prüf-Abteilung. false = Regel aus.",
+    "nur_kaufbare_empfehlen": true
   },
   "waehrungsregel": {
     "hinweis": "Anleger rechnet in Euro. Anleihen sollen das Paket beruhigen – in US-Dollar schwankt aber der Wechselkurs mit (oft stärker als die Anleihe selbst). Darum Abzug vom Score für Anleihen in fremder Währung.",

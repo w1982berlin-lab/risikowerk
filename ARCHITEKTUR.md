@@ -33,7 +33,8 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
   kürzt mit `daten.kuerzen` auf die letzten 10 Jahre, die Prüf-Abteilung auf das Fenster vor dem Stichtag.
 
 ## Anlage-Universum (`universum.json`, erweiterbar)
-Jede Anlage: `ticker, name, klasse (aktien|krypto|immobilien|anleihen|gold), region, beschreibung`.
+Jede Anlage: `ticker, name, klasse (aktien|krypto|immobilien|anleihen|gold), region, beschreibung`,
+dazu `breite` (breit|eng), `domizil`, `isin`, `kaufbar_eu`, `kaufbar_hinweis` (siehe Erweiterung 2b).
 Startliste u. a.: URTH (MSCI World), SPY, EXS1.DE (DAX), EEM, VGK, QQQ, BTC-USD, ETH-USD, SOL-USD,
 VNQ (US-REITs), VNA.DE (Vonovia), REET (globale REITs), TLT, IEF, IBGL/ Bund-ETF (z. B. EXHE.DE), GLD, IAU.
 Benchmark für Beta: URTH.
@@ -154,3 +155,70 @@ und weder schlimmster Absturz noch Ø größter Verlust um mehr als 1 %-Punkt gr
 1. Kurse laden + Ranglisten je Abteilung  2. Fach-Agenten recherchieren (parallel)
 3. Skeptiker prüfen  4. Bewertung + 3 Empfehlungen  5. Prüf-Abteilung  6. Lern-Abteilung
 7. Dashboard + Tagebuch-Eintrag. Alles live in der Agenten-Zentrale sichtbar.
+
+---
+
+## Erweiterung 2b: Kaufbarkeit (PRIIPs/KID) und Anleihen-Zins nach vorn (Phase 7b, 2026-12-22)
+
+### Kaufbarkeit
+US-ETFs haben kein Basisinformationsblatt (PRIIPs-KID); seit 2018 bieten EU-Broker sie Privatanlegern meist nicht mehr an
+(justETF, 06.03.2023: https://www.justetf.com/de/news/etf/etfs-aus-den-usa.html; justETF UK, 28.03.2018:
+https://www.justetf.com/uk/news/etf/us-domiciled-etfs.html – dort auch: US-Fonds gelten in der EU als AIF).
+- `universum.json`: jede Anlage hat `domizil` (US, IE, DE, … ; "-" = kein Fonds), `isin` (wo geprüft), `kaufbar_eu` (true/false)
+  und `kaufbar_hinweis`. Krypto: kein Fonds → kein KID nötig, bei MiCA-zugelassenen Anbietern kaufbar → true
+  (ESMA-MiCA-Seite: https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica).
+  Vonovia ist eine Aktie (für Aktien gibt es keine KID-Pflicht) → true.
+- Regel `profil.json` → `kaufbarkeit.nur_kaufbare_empfehlen` (Standard true): `bewertung.bewerte` setzt `nur_vergleich`,
+  `empfehlung.auswahl` nimmt solche Anlagen nie (auch nicht über den Abteilungs-Tipp). Sie bleiben in der Rangliste,
+  in `bewertung.json` und in der Tabelle (grau, „VERGLEICH“); in `abteilungen.json` stehen sie unter `vergleich[klasse]`,
+  aufs Podest (`je_klasse`, `top3`) kommen nur kaufbare. Gilt auch in der Prüf-Abteilung (Picks und Gleich-Mischung).
+  Fehlt das Feld (alte Listen/Tests), gilt die Anlage als kaufbar.
+- Bericht: Badge „EU-Flagge kaufbar“ / „nicht in der EU kaufbar“ an Aufteilung, Karten, Podest, Abteilungs-Liste, Tabelle;
+  je eine Spielregel.
+- `breite`: S&P 500 (SPY, SXR8.DE) und US-REITs (VNQ) sind jetzt „eng“ (nur ein Land) – so steht es in der Definition
+  in universum.json/profil.json, und der DAX war schon „eng“. Folge: SXR8.DE (58,7) liegt hinter IWDA.AS (65,2).
+
+Geprüft am 22.12.2026 (Domizil, ISIN, TER; Yahoo-Ticker mit Tageskursen über die Chart-API):
+
+| Ticker | Domizil | ISIN | TER | Quelle |
+|---|---|---|---|---|
+| URTH, AGG, TLT, IEF, EEM, IAU, REET | US | US4642863926, US4642872265, US4642874329, US4642874402, US4642872349, US4642852044, US46434V6478 | – | iShares-US-Produktdaten (`ishares.com/us/product-screener/...`, Felder isin/cusip) und Produktseiten z. B. https://www.ishares.com/us/products/239458/ |
+| SPY | US | US78462F1030 | – | https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy (UIT, NYSE Arca) |
+| GLD | US | US78463V1070 | – | https://www.spdrgoldshares.com/usa/gld/ |
+| QQQ | US | US46090E1038 (aus CUSIP 46090E103) | – | https://www.invesco.com/qqq-etf/en/about.html |
+| VNQ, VGK | US | US9229085538, US9220428745 (aus CUSIP 922908553, 922042874) | – | https://investor.vanguard.com/investment-products/etfs/profile/vnq bzw. /vgk |
+| IWDA.AS | IE | IE00B4L5Y983 | 0,20 % | https://www.ishares.com/de/privatanleger/de/produkte/251882/ |
+| EXS1.DE | DE | DE0005933931 | 0,16 % | https://www.ishares.com/de/privatanleger/de/produkte/251464/ |
+| IQQ6.DE | IE | IE00B1FZS350 | 0,59 % | https://www.ishares.com/de/privatanleger/de/produkte/251801/ |
+| EUNH.DE | IE | IE00B4WXJJ64 | 0,07 % | https://www.ishares.com/de/privatanleger/de/produkte/251740/ |
+| EXX6.DE | DE | DE000A0D8Q31 | 0,16 % | https://www.ishares.com/de/privatanleger/de/produkte/251775/ |
+| IBGL.AS | IE | IE00B1FZS913 | 0,15 % | https://www.ishares.com/de/privatanleger/de/produkte/251735/ |
+| EXHE.DE | DE | DE0002635265 | 0,10 % | https://www.ishares.com/de/privatanleger/de/produkte/251778/ |
+| 4GLD.DE | DE | DE000A0S9GB0 | 0,00 % (justETF) | https://www.justetf.com/de/etf-profile.html?isin=DE000A0S9GB0 (Emittent Deutsche Börse Commodities GmbH) |
+| VNA.DE | DE | DE000A1ML7J1 (WKN A1ML7J) | Aktie | https://investoren.vonovia.de/de/aktie/ |
+| **neu** SXR8.DE (S&P 500) | IE | IE00B5BMR087 | 0,07 % | https://www.ishares.com/de/privatanleger/de/produkte/253743/ |
+| **neu** SXRV.DE (Nasdaq-100) | IE | IE00B53SZB19 | 0,30 % | https://www.ishares.com/de/privatanleger/de/produkte/253741/ |
+| **neu** EUNK.DE (MSCI Europe) | IE | IE00B4K48X80 | 0,12 % | https://www.ishares.com/de/privatanleger/de/produkte/251861/ |
+| **neu** IS3N.DE (EM IMI) | IE | IE00BKM4GZ66 | 0,18 % | https://www.ishares.com/de/privatanleger/de/produkte/264659/ |
+| **neu** SPYJ.DE (globale REITs) | IE | IE00B8GF1M35 | 0,40 % | https://www.ssga.com/de/de/intermediary/etfs/spdr-dow-jones-global-real-estate-ucits-etf-spyj-gy |
+| **neu** EUNA.DE (Global Aggregate, EUR-hedged) | IE | IE00BDBRDM35 | 0,10 % | https://www.ishares.com/de/privatanleger/de/produkte/291770/ |
+| **neu** EUN4.DE (Euro Aggregate ESG SRI) | IE | IE00B3DKXQ41 | 0,16 % | https://www.ishares.com/de/privatanleger/de/produkte/251725/ |
+
+Alle IE/DE-Angaben zusätzlich mit justETF gegengeprüft (`https://www.justetf.com/de/etf-profile.html?isin=<ISIN>`).
+Yahoo-Kurse ab: EUNA.DE 11/2017, EUN4.DE 2009, SXR8.DE 2010, SXRV.DE 2010, EUNK.DE 2009, IS3N.DE 2014, SPYJ.DE 2012.
+Verworfen: AGGH.AS (erst ab 2021), EWG2.DE (kein Yahoo-Ticker), PPFB.DE (erst ab 2021), H4ZL.DE (erst ab 2023).
+
+### Anleihen: „unter dem sicheren Zins“ nach vorn schauen (nur echter Lauf)
+Optionales Feld je Anlage in `recherche/anleihen.json`:
+`"rendite_bis_faelligkeit": {"wert": 3.43, "stand": "YYYY-MM-DD", "quelle_url": "https://..."}`.
+`bewertung.lade_recherche` prüft: nur Klasse anleihen, Zahl 0–15 (Prozent), Datum gültig, nicht in der Zukunft und höchstens
+45 Tage alt, `quelle_url` http(s), Datei vom Skeptiker geprüft – sonst ignoriert mit Warnung.
+`bewertung.zins_test`: Für Anleihen in Anlegerwährung (EUR) mit gültigem Feld gilt im Test „unter sicherem Zins“
+Rendite bis Fälligkeit < **heutiger** sicherer Zins (`risiko.aktueller_zins` = letzter am letzten Kurstag bekannter
+Euribor-Monatswert, Feld `risikofrei_aktuell`). Sonst wie bisher: vergangener Ertrag p. a. < Durchschnittszins desselben
+Zeitraums. Score, Sharpe usw. bleiben unverändert. Schalter: `profil.json` → `filter.anleihen_rendite_bis_faelligkeit_nutzen`.
+Nicht eingetragen werden USD-Fonds (mit dem Euro-Zins nicht vergleichbar) und währungsgesicherte Fonds (Absicherungskosten
+fehlen in der angezeigten Rendite). Die Prüf-Abteilung nutzt nie Recherche (`leere_recherche`) → immer nur die Vergangenheit
+(Test `tests/test_kaufbarkeit.py`, Klasse `TestZeitmaschineOhneZukunftsRendite`).
+Eingetragen am 22.12.2026 (iShares, „Durchschnittliche Endfälligkeitsrendite“ per 18.12.2026): EXHE.DE 3,43 %,
+EUNH.DE 3,66 %, EXX6.DE 3,51 %, IBGL.AS 4,29 %, EUN4.DE 3,74 %; Euribor 3M November 2026: 2,79 %.

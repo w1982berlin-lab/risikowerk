@@ -19,6 +19,11 @@ import daten
 
 KLASSEN = ["aktien", "krypto", "immobilien", "anleihen", "gold"]
 MAX_TEXT = 600
+# Rendite bis Fälligkeit (Anleihen-ETFs, Feld in recherche/anleihen.json): erlaubter Bereich in Prozent
+# und höchstes Alter. Älter, unplausibel oder ungeprüft -> ignoriert (Warnung), dann zählt die Vergangenheit.
+YTM_MIN, YTM_MAX = 0.0, 15.0
+YTM_MAX_ALTER_TAGE = 45
+NICHT_KAUFBAR_TEXT = "Vergleich – in der EU meist nicht kaufbar"
 
 # Fach-Abteilungen: je Markt eine. "Anleihen & Gold" betreut zwei Klassen (zwei Recherche-Dateien).
 ABTEILUNGEN = [
@@ -142,6 +147,41 @@ def _abteilungs_empfehlung(roh, klasse, r, uni_klassen):
             "gegenargumente": _textliste(gegen), "zaehlt": zaehlt}
 
 
+def _rendite_bis_faelligkeit(x, ticker, klasse, r):
+    """Feld 'rendite_bis_faelligkeit' einer Anlage prüfen: {"wert": 3.43, "stand": "YYYY-MM-DD", "quelle_url": "https://..."}.
+    Gilt nur für Anleihen, nur nach Skeptiker-Prüfung, Wert 0–15 %, Stand höchstens 45 Tage alt und nicht in der
+    Zukunft. Alles andere -> None + Warnung (dann zählt im Zins-Test wie bisher die Vergangenheit)."""
+    if x is None:
+        return None
+
+    def weg(grund):
+        r["warnungen"].append(f"Rendite bis Fälligkeit für {_text(ticker, 20)} ignoriert: {grund}")
+        return None
+    if klasse != "anleihen":
+        return weg("nur für Anleihen")
+    if not isinstance(x, dict):
+        return weg("kein Objekt")
+    w = x.get("wert")
+    if isinstance(w, bool) or not isinstance(w, (int, float)) or not np.isfinite(w):
+        return weg("Wert ist keine Zahl")
+    if not YTM_MIN <= w <= YTM_MAX:
+        return weg(f"Wert {w} liegt nicht zwischen {YTM_MIN:g} und {YTM_MAX:g} %")
+    stand = _datum(x.get("stand"))
+    if not stand:
+        return weg("Datum fehlt oder ist falsch (YYYY-MM-DD)")
+    alter = (dt.date.today() - dt.date.fromisoformat(stand)).days
+    if alter < 0:
+        return weg(f"Datum {stand} liegt in der Zukunft")
+    if alter > YTM_MAX_ALTER_TAGE:
+        return weg(f"Stand {stand} ist {alter} Tage alt (höchstens {YTM_MAX_ALTER_TAGE})")
+    url = x.get("quelle_url")
+    if not isinstance(url, str) or not re.match(r"^https?://\S+$", url.strip()):
+        return weg("Quelle (quelle_url) fehlt")
+    if not r["geprueft_von_skeptiker"]:
+        return weg("Datei nicht vom Skeptiker geprüft")
+    return {"wert": float(w), "stand": stand, "quelle_url": url.strip()}
+
+
 def lade_recherche(klasse, uni=None):
     """Liest recherche/{klasse}.json und prüft jedes Feld. Kaputtes wird
     weggelassen und als Warnung vermerkt – das Programm bricht nie ab.
@@ -184,7 +224,7 @@ def lade_recherche(klasse, uni=None):
         r["warnungen"].append(f"{ohne_datum} Quelle(n) ohne Datum")
 
     r["geprueft_von_skeptiker"] = roh.get("geprueft_von_skeptiker") is True
-    r["skeptiker_notizen"] = _text(roh.get("skeptiker_notizen"), 1200)
+    r["skeptiker_notizen"] = _text(roh.get("skeptiker_notizen"), 2000)
     if not r["geprueft_von_skeptiker"]:
         r["warnungen"].append("nicht vom Skeptiker geprüft – Stimmung höchstens ±1")
 
@@ -201,10 +241,24 @@ def lade_recherche(klasse, uni=None):
             s = 0
         elif not r["geprueft_von_skeptiker"]:
             s = max(-1, min(1, s))
-        r["anlagen"][a["ticker"].strip().upper()] = {
-            "stimmung": s, "begruendung": _text(a.get("begruendung")),
-            "risiken": _textliste(a.get("risiken")), "chancen": _textliste(a.get("chancen"))}
+        eintrag = {"stimmung": s, "begruendung": _text(a.get("begruendung")),
+                   "risiken": _textliste(a.get("risiken")), "chancen": _textliste(a.get("chancen"))}
+        ytm = _rendite_bis_faelligkeit(a.get("rendite_bis_faelligkeit"), a["ticker"].strip(), klasse, r)
+        if ytm:
+            eintrag["rendite_bis_faelligkeit"] = ytm
+        r["anlagen"][a["ticker"].strip().upper()] = eintrag
     r["abteilungs_empfehlung"] = _abteilungs_empfehlung(roh, klasse, r, universum_klassen(uni))
+    ae = r["abteilungs_empfehlung"]
+    if ae:
+        if uni is None:
+            try:
+                uni = daten.lade_universum()
+            except SystemExit:
+                uni = None
+        info = next((x for x in (uni or {}).get("anlagen", []) if isinstance(x, dict) and x.get("ticker") == ae["ticker"]), {})
+        if info.get("kaufbar_eu") is False:
+            r["warnungen"].append(f"Tipp {ae['ticker']} ist in der EU meist nicht kaufbar – wird nicht empfohlen, "
+                                  "solange die Kaufbarkeits-Regel (profil.json) an ist")
     return r
 
 
@@ -265,6 +319,46 @@ def abzuege_fuer(z, profil):
     return out
 
 
+def nur_kaufbare_empfehlen(profil):
+    """Kaufbarkeits-Regel aus profil.json (Standard: an). Nur ein echtes false schaltet sie aus."""
+    return (profil.get("kaufbarkeit") or {}).get("nur_kaufbare_empfehlen", True) is not False
+
+
+def zins_test(z, eintrag, profil):
+    """Womit wird 'unter dem sicheren Zins' geprüft?
+    Standard (und immer in der Prüf-Abteilung, die keine Recherche hat): vergangener Ertrag p. a. gegen den
+    Durchschnitt des sicheren Zinses im selben Zeitraum. Für Anleihen-ETFs im echten Lauf: Gibt es eine geprüfte
+    aktuelle Rendite bis Fälligkeit (lade_recherche hat sie schon geprüft) und wird der Fonds in der Anleger-Währung
+    gehandelt, zählt sie – verglichen mit dem HEUTIGEN sicheren Zins. Denn bei Anleihen sagt die Rendite bis
+    Fälligkeit mehr über die nächsten Jahre als ein Rückblick mit dem Zinsschock 2022."""
+    vergangen = {"basis": "vergangenheit", "ertrag": z["rendite_pa"], "zins": z.get("risikofrei", 0)}
+    ytm = (eintrag or {}).get("rendite_bis_faelligkeit")
+    f = profil.get("filter") or {}
+    waehrung = (profil.get("waehrungsregel") or {}).get("anlegerwaehrung", "EUR")
+    if (not ytm or f.get("anleihen_rendite_bis_faelligkeit_nutzen", True) is False or z.get("klasse") != "anleihen"
+            or z.get("waehrung_original") != waehrung or z.get("risikofrei_aktuell") is None):
+        return vergangen
+    return {"basis": "rendite_bis_faelligkeit", "ertrag": ytm["wert"] / 100, "zins": z["risikofrei_aktuell"],
+            "stand": ytm["stand"], "quelle_url": ytm["quelle_url"],
+            "ertrag_vergangenheit": z["rendite_pa"], "zins_vergangenheit": z.get("risikofrei", 0)}
+
+
+def zins_test_text(b):
+    """Ein Satz für Bericht/Abteilungen: warum 'unter dem sicheren Zins' (oder nicht)."""
+    zt = b.get("zins_test") or {}
+
+    def p(x, d):
+        return f"{x * 100:.{d}f}".replace(".", ",").replace("-", "−")
+    if zt.get("basis") == "rendite_bis_faelligkeit":
+        s = zt["stand"]
+        return (f"Rendite bis Fälligkeit heute {p(zt['ertrag'], 2)} % (Anbieter, Stand {s[8:10]}.{s[5:7]}.{s[:4]}) "
+                f"{'unter' if zt['ertrag'] < zt['zins'] else 'über'} dem sicheren Zins von heute ({p(zt['zins'], 2)} %)")
+    if zt:
+        return (f"Ertrag der letzten Jahre {p(zt['ertrag'], 1)} % p. a. "
+                f"{'unter' if zt['ertrag'] < zt['zins'] else 'über'} dem sicheren Zins im selben Zeitraum ({p(zt['zins'], 1)} %)")
+    return ""
+
+
 def bewerte(kz, profil, recherche, sz=None):
     """Score und Profil-Filter für alle Anlagen in kz – reine Rechnung ohne Dateien.
     Wird vom normalen Lauf und von der Prüf-Abteilung (mit neutraler Recherche) benutzt.
@@ -272,6 +366,7 @@ def bewerte(kz, profil, recherche, sz=None):
     sz = sz or {"anlagen": {}}
     g = profil["score_gewichte"]
     f = profil["filter"]
+    nur_kaufbare = nur_kaufbare_empfehlen(profil)
     anlagen = kz["anlagen"]
     ergebnis = {}
     geeignet = []
@@ -297,7 +392,12 @@ def bewerte(kz, profil, recherche, sz=None):
             e["stimmung"] = 0
             e["recherche_notiz"] = "keine Recherche" if not r["vorhanden"] else "keine Einschätzung zu dieser Anlage"
             e["chancen"], e["risiken"] = [], []
-        e["unter_sicherem_zins"] = bool(z["rendite_pa"] < z.get("risikofrei", 0))
+        e["domizil"] = z.get("domizil", "")
+        e["kaufbar_eu"] = z.get("kaufbar_eu", True) is not False
+        e["kaufbar_hinweis"] = z.get("kaufbar_hinweis", "")
+        e["nur_vergleich"] = nur_kaufbare and not e["kaufbar_eu"]       # bleibt sichtbar, wird nie empfohlen
+        e["zins_test"] = zins_test(z, eintrag, profil)
+        e["unter_sicherem_zins"] = bool(e["zins_test"]["ertrag"] < e["zins_test"]["zins"])
         ergebnis[t] = e
         if not e["ausgeschlossen"]:
             geeignet.append(t)
@@ -378,13 +478,18 @@ def _abteilungs_platz(b, nr):
     abzuege = [{"art": a["art"], "punkte": a["punkte"], "grund": a["grund"]} for a in b.get("abzuege") or []]
     if b.get("unter_sicherem_zins"):
         abzuege.append({"art": "zins", "punkte": 0.0,
-                        "grund": "Ertrag unter dem sicheren Zins – nur wählbar, wenn die Klasse nichts Besseres hat"})
+                        "grund": "Ertrag unter dem sicheren Zins – nur wählbar, wenn die Klasse nichts Besseres hat"
+                                 + (f" ({zins_test_text(b)})" if b.get("zins_test") else "")})
+    if b.get("nur_vergleich"):
+        abzuege.append({"art": "kaufbar", "punkte": 0.0,
+                        "grund": f"{NICHT_KAUFBAR_TEXT}: {b.get('kaufbar_hinweis') or 'kein Basisinformationsblatt'}"})
     if str(b.get("max_anteil_grund", "")).startswith("größter Verlust"):
         abzuege.append({"art": "grenze", "punkte": 0.0,
                         "grund": f"höchstens {b['max_anteil']} % Anteil: {b['max_anteil_grund']}"})
     return {"platz": nr, "ticker": b["ticker"], "name": b["name"], "klasse": b["klasse"], "score": b["score"],
             "score_ohne_abzug": b.get("score_ohne_abzug"), "platz_gesamt": b.get("platz"),
-            "max_anteil": b.get("max_anteil"),
+            "max_anteil": b.get("max_anteil"), "kaufbar_eu": b.get("kaufbar_eu", True) is not False,
+            "domizil": b.get("domizil", ""), "zins_basis": (b.get("zins_test") or {}).get("basis"),
             "staerken": [{"teil": k, "name": TEIL_NAMEN[k], "note": int(round(100 * v))} for k, v in staerken],
             "abzuege": abzuege}
 
@@ -393,31 +498,39 @@ def abteilungen(ergebnis, rangliste, recherche):
     """Rangliste je Fach-Abteilung (Top 3 nach Score) – nur aus den fertigen Bewertungs-Ergebnissen,
     es wird nichts neu gerechnet. "je_klasse" = Top 3 jeder Klasse (wichtig für "Anleihen & Gold":
     zwei Klassen, zwei Recherche-Dateien). Dazu je Klasse der Tipp der Fach-Agenten aus der Recherche.
+    Kaufbarkeits-Regel an: aufs Podest kommen nur empfehlbare (in der EU kaufbare) Anlagen; die anderen stehen
+    unter "vergleich" (je Klasse, nach Score) – sichtbar, aber nie empfohlen.
     ergebnis/rangliste wie von bewerte(); recherche: {klasse: lade_recherche(...)}."""
     out = []
     for ab in ABTEILUNGEN:
         klassen = ab["klassen"]
-        liste = [t for t in rangliste if ergebnis[t]["klasse"] in klassen]
-        je_klasse = {}
+        alle = [t for t in rangliste if ergebnis[t]["klasse"] in klassen]
+        liste = [t for t in alle if not ergebnis[t].get("nur_vergleich")]
+        je_klasse, vergleich = {}, {}
         for k in klassen:
-            lk = [t for t in rangliste if ergebnis[t]["klasse"] == k]
+            lk = [t for t in liste if ergebnis[t]["klasse"] == k]
             je_klasse[k] = [_abteilungs_platz(ergebnis[t], nr) for nr, t in enumerate(lk[:3], 1)]
+            vergleich[k] = [_abteilungs_platz(ergebnis[t], None) for t in alle
+                            if ergebnis[t]["klasse"] == k and ergebnis[t].get("nur_vergleich")]
         tipps = []
         for k in klassen:
             ae = (recherche.get(k) or {}).get("abteilungs_empfehlung")
             if isinstance(ae, dict) and ae.get("ticker"):
-                lk = [t for t in rangliste if ergebnis[t]["klasse"] == k]
-                tipps.append(dict(ae, klasse=k, platz_in_klasse=lk.index(ae["ticker"]) + 1 if ae["ticker"] in lk else None))
-        out.append({"id": ab["id"], "name": ab["name"], "klassen": klassen, "anzahl_bewertet": len(liste),
+                lk = [t for t in liste if ergebnis[t]["klasse"] == k]
+                b = ergebnis.get(ae["ticker"]) or {}
+                tipps.append(dict(ae, klasse=k, platz_in_klasse=lk.index(ae["ticker"]) + 1 if ae["ticker"] in lk else None,
+                                  nur_vergleich=bool(b.get("nur_vergleich"))))
+        out.append({"id": ab["id"], "name": ab["name"], "klassen": klassen, "anzahl_bewertet": len(alle),
                     "top3": [_abteilungs_platz(ergebnis[t], nr) for nr, t in enumerate(liste[:3], 1)],
-                    "je_klasse": je_klasse,
+                    "je_klasse": je_klasse, "vergleich": vergleich,
                     "ausgeschlossen": [{"ticker": t, "grund": b["grund"]} for t, b in ergebnis.items()
                                        if b["klasse"] in klassen and b["ausgeschlossen"]],
                     "abteilungs_empfehlungen": tipps})
     return out
 
 
-ABTEILUNGEN_DATEI_HINWEIS = ("Rangliste je Fach-Abteilung (Top 3 nach Score aus bewertung.json). "
+ABTEILUNGEN_DATEI_HINWEIS = ("Rangliste je Fach-Abteilung (Top 3 nach Score aus bewertung.json, nur in der EU kaufbare; "
+                             "'vergleich' = in der EU meist nicht kaufbar, nie empfohlen). "
                              "abteilungs_empfehlungen = Tipp der Fach-Agenten aus recherche/{klasse}.json; "
                              "zaehlt=true nur nach Skeptiker-Prüfung. Wirkung: nur bei Gleichstand "
                              "(profil.json -> abteilungen.gleichstand_punkte).")
@@ -467,14 +580,17 @@ def main():
         e = ergebnis[t]
         abz = ", ".join(f"-{a['punkte']:.0f} {a['art']}" for a in e["abzuege"])
         print(f"   {e['platz']:>2}. {t:<9} {e['klasse']:<10} Score {e['score']:5.1f}   max. Anteil {e['max_anteil']} %"
-              + (f"   ({abz})" if abz else ""))
+              + (f"   ({abz})" if abz else "") + ("   [nur Vergleich: in der EU meist nicht kaufbar]" if e["nur_vergleich"] else ""))
+    for t, e in ergebnis.items():
+        if e.get("zins_test", {}).get("basis") == "rendite_bis_faelligkeit":
+            print(f"   Zins-Test {t:<9} {zins_test_text(e)}")
     for t, e in ergebnis.items():
         if e["ausgeschlossen"]:
             print(f"   –  {t:<9} ausgeschlossen: {e['grund']}")
 
     out = {"stand": daten.heute(), "profil": profil["name"], "gewichte": g, "filter": f,
            "rueckblick": rb, "waehrungsregel": profil.get("waehrungsregel"),
-           "konzentration": profil.get("konzentration"),
+           "konzentration": profil.get("konzentration"), "kaufbarkeit": profil.get("kaufbarkeit"),
            "anlagen": ergebnis, "rangliste": rangliste, "recherche": recherche}
     daten.schreib_json(os.path.join(daten.AUSGABE, "bewertung.json"), out)
     ab = abteilungen(ergebnis, rangliste, recherche)
