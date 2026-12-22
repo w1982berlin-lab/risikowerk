@@ -63,7 +63,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 ### Phase 9 – Länder-Radar Europa (Wunsch 15:50) – 30 Länder
 - [x] laender.py: amtliche Zahlen (Eurostat/Weltbank/UNDP) + Kartengeometrie (Natural Earth) + Seite ausgabe/laender.html
 - [x] 5 Länder-Agenten recherchieren Politik/Lage/Steuern/Kosten (recherche/laender/*.json)
-- [~] 3 Skeptiker prüfen die Länder-Dateien (12 + 13 + 5) – 18/30 geprüft, Skeptiker-1 (Mitte+Süd) läuft
+- [x] 3 Skeptiker prüfen die Länder-Dateien (12 + 13 + 5) – 30/30 geprüft
 - [x] Einbau: Links aus Dashboard/Zentrale/Erklär-Seite, Tests, Screenshot-Prüfung, Push
 
 ### Phase 8 – Qualitätsschleifen (bis Ende der 24 h wiederholen)
@@ -114,3 +114,5 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 16:34 Phase 9: laender.py fertig (360/360 amtliche Zahlen, Eurostat ECOICOP 2 + Weltbank/IMF/ONS/UNDP, Karte 60 KB, 37 Tests).
   Skeptiker Ost (5) + West-Nord/Mittelost (13) fertig: u. a. FI-Spitzensteuer 52->45 %, LT 3. Premier, EE-Wählerzahl korrigiert, RO-Miete +37,87 % = INS-Indexposition.
   start.py baut Länder-Radar mit (freiwilliger Schritt, --schnell = offline), Links in Dashboard/Zentrale/Erklärung. 280 Tests ok, Screenshots ok. Push 8378cbf.
+- 16:42 Phase 9 fertig: Skeptiker Mitte+Süd (12) geprüft – u. a. PT-Mieten +300 % -> ~+200 %, AT-Handelsstreiks ergänzt, IT-Inflation 5,4 %, ES-Festnahmen korrigiert.
+  Radar: 30/30 geprüft, Screenshot ok, 280 Tests ok. Phase 8 läuft: Lern-Schwelle robust + unabhängige Code-Prüfung (Agenten).
