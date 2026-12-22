@@ -67,14 +67,14 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] Einbau: Links aus Dashboard/Zentrale/Erklär-Seite, Tests, Screenshot-Prüfung, Push
 
 ### Phase 8 – Qualitätsschleifen (bis Ende der 24 h wiederholen)
-- [~] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
+- [x] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
   - [x] Euro-Dollar-Datum (Sommerzeit), quellen_idx 1.0, BOM, Backtest-Fingerabdruck, Stimmung nur Zahlen, live.py nur Freigaben
   - [x] Kurse mit --neu neu laden (EURUSD), danach Voll-Lauf
-  - [ ] Zeitmaschine: Hinweis „Gewichte auf diesen Zeiträumen gelernt“; Stresstest None ≠ 0 %; fester Satz „letzte 5 Jahre gut (Gold)“; ARCHITEKTUR-Abgleich
+  - [x] Zeitmaschine: Hinweis „Gewichte auf diesen Zeiträumen gelernt“; Stresstest None ≠ 0 %; fester Satz „letzte 5 Jahre gut (Gold)“; ARCHITEKTUR-Abgleich
 - [x] Lern-Schwelle robust: Rausch-Schwelle (Block-Bootstrap, 2×) + Mehrheit der Jahrgänge → Übernahme 16:08 nicht gestützt → zurückgenommen 16:55 (ee7927b)
-- [ ] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben
+- [~] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben
 - [ ] Rechen-Plausibilität gegen unabhängige Werte prüfen
-- [ ] README mit Bildern für den Nutzer
+- [~] README mit Bildern für den Nutzer
 
 ## Protokoll (Chef trägt nach jedem Meilenstein ein)
 - 21:45 Plan erstellt. Stand: Pipeline, Gaming-Dashboard, geprüfte Recherche (85 Quellen),
@@ -127,3 +127,5 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   Paket unverändert IWDA.AS 40 / EXHE.DE 40 / 4GLD.DE 20. Zeitmaschine mit alten Gewichten schlechter: 2021/22 Nasdaq 50 % + BTC 10 % -> 2022-01 −28,1 %,
   Kette Sharpe 0,65 (MSCI World 0,68), 17/32 besser als 60/40. Ehrlich: gelernte Gewichte vermieden das, aber nur im Trainingszeitraum.
   Protokoll 'Platz' -> 'Auswahl-Schritt' (war Wahl-Reihenfolge, keine Rangliste). Feinschliff-Agent für Restfunde gestartet.
+- 17:19 Restfunde behoben (cbaedfb): Lern-Hinweis in Zeitmaschine (nur wenn Übernahme wirksam), Stresstest None = unvollständig, Gold-Satz aus Daten, VaR None.
+  328 Tests ok, Demo-Screenshots geprüft. Gestartet: Design-Prüfer (Desktop+Handy, 4 Seiten) + README-Bauer (Bilder in docs/bilder).
