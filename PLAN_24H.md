@@ -151,7 +151,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 19:21 Länder-Plausi: 72 Zahlen (8 Länder) + 24 Steuersätze = amtliche Quellen (Eurostat/ONS/IMF/Weltbank/UNDP/PwC), Abweichung 0;
   LQ-Index für DE/RO/GB von Hand nachgerechnet = Seite. Stichprobe selbst gegen statistik.json geprüft. Fußnote „I“ nennt jetzt
   IMF-Definition der Schulden (nicht Maastricht). docs/plausibilitaet_laender.md. Tests ok, Push.
-- 19:52 Daten-Prüfung (89af49d): Yahoo-EURUSD hatte 2008 Fantasiewerte (selbst gegen EZB geprüft: 08.12.2008 Yahoo 1,4918, EZB 1,2854)
+- 19:49 Daten-Prüfung (89af49d): Yahoo-EURUSD hatte 2008 Fantasiewerte (selbst gegen EZB geprüft: 08.12.2008 Yahoo 1,4918, EZB 1,2854)
   -> Scheinstürze bei allen Dollar-Anlagen; SXR8/SXRV vor 11/2010 unbrauchbar (Kurs tagelang gleich, dann −25 %), IWDA-Füllwerte 2009,
   VNA.DE Sprung 05/2022 (VONOY-Gegenprobe). Bereinigung beim Laden (Cache unverändert), Funde in ausgabe/datenpruefung.json + Dashboard.
   Echte Crashs bleiben (getestet). 375 Tests, Lauf ok, Paket unverändert. Zeitmaschine: Ø 9,0 %, 11/32 vs Welt, 19/32 vs 60/40,
