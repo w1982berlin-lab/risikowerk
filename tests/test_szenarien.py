@@ -156,9 +156,29 @@ if __name__ == "__main__":
 
 
 class TestMainOhneMonteCarlo(unittest.TestCase):
-    """Regressionstest: szenarien.main() darf nicht abbrechen, wenn monte_carlo() None liefert."""
+    """Regressionstest (Fehler vom 21.12.2026): szenarien.main() darf nicht abbrechen,
+    wenn monte_carlo() für eine Anlage None liefert (zu wenig Kurse)."""
 
-    def test_ausgabezeile_ohne_mc(self):
-        import inspect
-        quelle = inspect.getsource(szenarien.main)
-        self.assertIn("if m else", quelle)
+    def test_main_laeuft_ohne_monte_carlo_durch(self):
+        from unittest import mock
+        tage = np.arange(np.datetime64("2024-01-01"), np.datetime64("2024-03-01"))   # nur 60 Tage
+        preise = np.linspace(100, 110, len(tage))
+        profil = {"szenarien": {"historisch": [{"name": "Test", "von": "2024-01-10", "bis": "2024-01-20"}],
+                                "hypothetisch": {"aktien_crash": -0.35, "krypto_crash": -0.7,
+                                                 "zins_anstieg_prozentpunkte": 2}},
+                  "monte_carlo": {"jahre": 5, "pfade": 100, "blocklaenge_tage": 20, "zufallszahl_start": 1}}
+        kz = {"anlagen": {"AAA": {"beta": 1.0, "handelstage_pro_jahr": 252}}}
+        geschrieben = {}
+        with mock.patch.object(szenarien.daten, "lade_profil", lambda: profil), \
+                mock.patch.object(szenarien.daten, "lies_json", lambda pfad: kz), \
+                mock.patch.object(szenarien.daten, "lade_kurse_eur",
+                                  lambda *a, **k: ({"AAA": {"tage": tage, "preise": preise}}, [])), \
+                mock.patch.object(szenarien.daten, "lade_reihe", lambda t: None), \
+                mock.patch.object(szenarien.daten, "schreib_json",
+                                  lambda pfad, inhalt: geschrieben.update(inhalt=inhalt)), \
+                mock.patch.object(szenarien, "monte_carlo", lambda *a, **k: None), \
+                mock.patch("builtins.print") as ausgabe:
+            out = szenarien.main()
+        self.assertIsNone(out["anlagen"]["AAA"]["monte_carlo"])
+        self.assertIn("inhalt", geschrieben)
+        self.assertTrue(any("zu wenig Daten" in str(c) for c in ausgabe.call_args_list))
