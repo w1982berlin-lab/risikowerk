@@ -173,3 +173,8 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   Dazu: Rücksprung zählt nur bis 4 Kalendertage. Ohne Partner entscheidet allein die Rücksprung-Regel – bleibt so
   (EURUSD-Fälle gegen EZB geprüft), steht jetzt ehrlich in ARCHITEKTUR.md. 5 neue Tests (alle rot ohne Fix, grün mit),
   381 Tests ok, datenpruefung.json vorher = nachher (236 Funde gleich), Schnell-Lauf ok, Dashboard-Bild angesehen.
+- 20:46 Neuling-Test (Agent, frische Kopie in %TEMP%, nur README befolgt): klappt – 1. Lauf FERTIG in 77 s mit Internet,
+  360/360 Länderzahlen, gleiches Paket 40/40/20 (Scores ±0,1 durch frischere Kurse), 381 Tests ok. README ergänzt:
+  „Erste Installation“ (clone, pip install numpy, 1. Lauf ~1–2 min), --schnell erst nach normalem Lauf, Tagebuch-Datei
+  ändert sich gewollt, Tests: 17 übersprungen ohne Kurse (selbst in frischer Kopie nachgezählt: OK skipped=17).
+  Bewusst gelassen: /analyse-Skill nennt den eigenen Ordnerpfad (nur für diesen PC gedacht).

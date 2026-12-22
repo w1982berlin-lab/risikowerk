@@ -22,7 +22,7 @@ KI-Agenten lesen dazu die Nachrichten im Internet – am Ende stehen **genau 3 E
 | Was du willst | Befehl (im Ordner `risikowerk`) |
 |---|---|
 | Alles rechnen (Kurse höchstens 1 Tag alt) | `python start.py` |
-| ⚡ Nur neu rechnen, **ohne Internet** (gespeicherte Kurse) | `python start.py --schnell` |
+| ⚡ Nur neu rechnen, **ohne Internet** (gespeicherte Kurse – geht erst nach einem normalen Lauf) | `python start.py --schnell` |
 | 🔄 Kurse auf jeden Fall frisch laden | `python start.py --neu` |
 | 🛰️ Nur die Agenten-Zentrale (Live-Ansicht) | `python live.py` (Beenden: Strg+C) |
 | 🗺️ Nur das Länder-Radar neu bauen | `python laender.py` (`--neu`, `--offline`) |
@@ -30,6 +30,16 @@ KI-Agenten lesen dazu die Nachrichten im Internet – am Ende stehen **genau 3 E
 
 Danach `ausgabe/bericht.html` doppelklicken – funktioniert auch ohne Internet.
 Benötigt: Python 3 mit `numpy`. **Kein API-Schlüssel, kein Konto.**
+
+**Erste Installation** (einmalig, auf einem neuen PC):
+```
+git clone https://github.com/w1982berlin-lab/risikowerk.git
+cd risikowerk
+pip install numpy
+python start.py        # 1. Lauf lädt alle Kurse: braucht Internet, ca. 1–2 Minuten
+```
+Jeder Lauf schreibt den Tages-Eintrag in `lernen/tagebuch.jsonl` neu (das Gedächtnis der Prüf-Abteilung) –
+dass `git status` diese Datei danach als geändert zeigt, ist gewollt.
 
 ### 🕵️ `/analyse` – was passiert da?
 
@@ -200,6 +210,7 @@ risikowerk/
 ```
 python -m unittest discover -s tests
 ```
-Brauchen kein Internet und laufen in wenigen Sekunden. Mehr dazu in `tests/README.md`.
+Brauchen kein Internet und laufen in ca. 10–20 Sekunden. In einer frischen Kopie ohne gespeicherte Kurse werden
+17 Tests übersprungen (sie prüfen die echten Kurse), bis einmal `python start.py` lief. Mehr dazu in `tests/README.md`.
 
 Technische Details (Formeln, Gewichte, Filter, Schemas): **[ARCHITEKTUR.md](ARCHITEKTUR.md)**.
