@@ -999,7 +999,8 @@ def e(x):
 
 
 QUELLE_ZEICHEN = {"weltbank": ("W", "Weltbank"), "ons": ("O", "ONS, britisches Statistikamt"),
-                  "imf": ("I", "IMF World Economic Outlook")}
+                  "imf": ("I", "IMF World Economic Outlook – Schulden nach IMF-Definition (Gesamtstaat brutto), "
+                              "nicht nach EU-Regel (Maastricht) – mit den EU-Ländern nur eingeschränkt vergleichbar")}
 KI_WORT = {-2: "deutlich negativ", -1: "eher negativ", 0: "neutral", 1: "eher positiv", 2: "deutlich positiv"}
 PFEIL = {-2: "▼▼", -1: "▼", 0: "●", 1: "▲", 2: "▲▲"}
 # Feste Hinweise zum Steuersystem (Aufbau, keine Zahlen) – gelten unabhängig von der Recherche
