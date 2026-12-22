@@ -150,7 +150,9 @@ def auswahl(bw, kz, profil):
                              f"(Grenze {schwelle:.1f}) – Tipp der Fach-Abteilung bekommt den Vorzug")
             bester, bester_score = tipp, scores[tipp]
         gewaehlt.append(bester)
-        protokoll.append(f"Platz {len(gewaehlt)}: {bester} (Score {bester_score:.1f}) aus {len(pool)} Kandidaten")
+        # "Schritt", nicht "Platz": Reihenfolge der Auswahl; Score inkl. Streuung zu den schon gewählten
+        protokoll.append(f"Auswahl-Schritt {len(gewaehlt)}: {bester} (Score {bester_score:.1f} passend zu "
+                         f"{', '.join(gewaehlt[:-1]) or 'noch keiner Wahl'}) aus {len(pool)} Kandidaten")
     if len(gewaehlt) < anzahl:
         raise SystemExit("FEHLER: Nicht genug geeignete Anlagen aus verschiedenen Klassen gefunden.")
     # Endgültige Scores: Diversifikation gegenüber den anderen beiden Empfehlungen
@@ -2475,7 +2477,7 @@ def main(tagebuch_schreiben=False):
 
     print("   ----------------------------------------------------------")
     for i, t in enumerate(gewaehlt):
-        print(f"   #{i+1}  {w[i]:>3} %  {t:<9} {kz['anlagen'][t]['name']}  ({kz['anlagen'][t]['klasse']}, Score {final[t]['score']:.1f})")
+        print(f"   #{i+1}  {w[i]:>3} %  {t:<9} {kz['anlagen'][t]['name']}  ({kz['anlagen'][t]['klasse']}, End-Score {final[t]['score']:.1f})")
     print(f"   Summe: {sum(w)} %")
     k = paket["kennzahlen"]
     print(f"   Paket: Schwankung {pct(k['vola_pa'])}, größter Verlust {pct(k['max_drawdown'])}, "
