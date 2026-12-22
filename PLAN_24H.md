@@ -143,3 +143,9 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 18:32 Fortschritt-Panel geprüft: 340 Tests, normaler Lauf 22 s, fortschritt.json 9/9 fertig, Screenshot über live.py ok.
   Logbuch: Design-Prüfer als abgebrochen vermerkt (stand fälschlich auf „aktiv“). Alle Plan-Punkte erledigt -> Phase 8 Runde 2:
   zweite unabhängige Code-Prüfung nur der heute neuen Teile (laender.py, Lern-Regel/Rücknahme, devisen_abend, Fortschritt, live.py-Freigabe).
+- 19:01 Code-Prüfung 2 (heutige Teile): 5 Funde, 4 behoben + getestet: Zeitmaschine kannte am Stichtag späteren Wechselkurs
+  (2/32 Auswahlen anders, beide zu Ungunsten -> Ø 8,1 %), Länder-Seite durch <!-- lahmlegbar, „ehrlicher Teil“ überschnitt sich
+  mit Gelerntem, später Abruf datierte auf morgen. Bewusst gelassen: Rücknahme zählt als Lern-Termin (vom Lern-Prüfer so
+  entschieden, verhindert sofortiges Wieder-Übernehmen). 345 Tests, Lauf ok, README/Bild aktualisiert, Push.
+  Nächste Runde: Länder-Zahlen gegen offizielle Quellen (Stichprobe) -> docs/plausibilitaet_laender.md.
+
