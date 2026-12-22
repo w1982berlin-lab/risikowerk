@@ -1,11 +1,11 @@
 {
   "klasse": "krypto",
-  "stand": "2026-12-21",
-  "zusammenfassung": "Krypto steckt in einem harten Bärenmarkt. Bitcoin liegt bei rund 45.000 US-Dollar, etwa 64 % unter dem Rekordhoch vom Oktober 2025, und steuert auf das erste Jahr mit Verlust nach einem Verlustjahr zu. Gründe: steigende Leitzinsen (Fed und EZB), Abflüsse aus Bitcoin-ETFs, ein Rekord bei Hacks und im Dezember Angst vor Angriffen auf die Verschlüsselung (KI- und Quanten-Sorge). Ether und Solana liegen noch weiter unter ihren Rekordhochs als Bitcoin. Ein Boden ist nicht bestätigt.",
+  "stand": "2026-12-22",
+  "zusammenfassung": "Krypto steckt weiter in einem harten Bärenmarkt. Bitcoin liegt am 22.12.2026 bei rund 45.000 US-Dollar, etwa 64 % unter dem Rekordhoch vom Oktober 2025, und steuert erstmals auf zwei Verlustjahre in Folge zu. Gründe: steigende Leitzinsen (Fed und EZB), ein starker US-Dollar, anhaltende Abflüsse aus Bitcoin-ETFs, ein Rekord bei Hacks und die Sorge um die Verschlüsselung (KI- und Quanten-Sorge). Kleine Lichtblicke: Ether-ETFs haben wieder Zuflüsse, und bei den quantensicheren Bitcoin-Vorschlägen gibt es Fortschritte; ein Boden ist aber nicht bestätigt.",
   "makro": [
     {
-      "thema": "Zinsen USA (Fed)",
-      "einschaetzung": "Die US-Notenbank hat am 9. Dezember 2026 den Leitzins um 0,25 Punkte auf 4,00 bis 4,25 % erhöht, weil die Inflation hoch bleibt. Händler rechnen mit einer weiteren Erhöhung im Januar. Höhere Zinsen machen sichere Anlagen attraktiver und belasten Krypto.",
+      "thema": "Zinsen USA (Fed) und Inflation",
+      "einschaetzung": "Die US-Notenbank hat am 9.12.2026 den Leitzins um 0,25 Punkte auf 4,00 bis 4,25 % erhöht, weil die Inflation hoch bleibt. Händler rechnen mit einer weiteren Erhöhung im Januar (CME FedWatch laut CNBC: 85 %). Am 23.12. kommen die PCE-Inflationsdaten für November: erwartet werden etwa 3,7 % (Oktober 3,8 %), beim Kern 3,2 bis 3,4 % je nach Quelle (Oktober 3,3 % laut BEA). Höhere Zahlen sprächen für weitere Erhöhungen. Höhere Zinsen machen sichere Anlagen attraktiver und belasten Krypto.",
       "wirkung": -1
     },
     {
@@ -14,23 +14,28 @@
       "wirkung": -1
     },
     {
+      "thema": "Starker US-Dollar",
+      "einschaetzung": "Der US-Dollar-Index stieg Mitte Dezember auf den höchsten Stand seit März 2025 (FXStreet), lag am 18.12. bei rund 105,8 und am 22.12. bei rund 106 (Yahoo-Daten). Grund sind vor allem die Erwartungen weiterer Fed-Zinserhöhungen. Ein starker Dollar ist für Krypto meist Gegenwind. Für Euro-Anleger schwächt ein starker Dollar die Verluste in Euro etwas ab.",
+      "wirkung": -1
+    },
+    {
       "thema": "Geldflüsse in Krypto-ETFs",
-      "einschaetzung": "US-Bitcoin-ETFs steuern 2026 auf das erste Jahr mit Netto-Abflüssen zu (bisher rund 7,55 Mrd. US-Dollar), das verwaltete Vermögen hat sich mehr als halbiert. Der November war mit 6,2 Mrd. Dollar Abfluss der schwächste Monat des Jahres. In der Woche bis 18.12. hatten Ether- und Solana-ETFs kleine Zuflüsse, Bitcoin-ETFs weiter Abflüsse.",
+      "einschaetzung": "US-Bitcoin-ETFs steuern 2026 erstmals auf ein Jahr mit Netto-Abflüssen zu (bis 18.12. rund 7,55 Mrd. US-Dollar). Laut Glassnode wurden seit Oktober 2025 rund 14 Mrd. Dollar abgezogen; die Fonds halten noch 1,15 Mio. BTC, der durchschnittliche Käufer liegt rund 40 % im Minus. In der Woche bis 18.12. flossen rund 902 Mio. Dollar ab, am 21.12. weitere 216,6 Mio. (Farside). Ether-ETFs hatten den dritten Tag in Folge Zuflüsse (21.12.: +26,6 Mio.), Solana-ETFs am 21.12. −6,4 Mio.",
       "wirkung": -1
     },
     {
       "thema": "Sicherheit: Hacks und Diebstahl",
-      "einschaetzung": "Laut Chainalysis wurden 2026 Krypto-Werte von rund 10 Mrd. US-Dollar gestohlen, ein Rekord. Allein ein Angriff auf Binance im Oktober brachte 6,3 Mrd. Dollar. Rund 86 % gehen auf Gruppen mit Verbindung zu Nordkorea zurück.",
+      "einschaetzung": "2026 ist ein Rekordjahr bei Krypto-Diebstählen: Chainalysis zählt rund 10 Mrd. US-Dollar, CertiK 9,62 Mrd. Dollar in 850 Fällen (bis 14.12.). Allein der Angriff auf Binance im Oktober brachte rund 6,3 bis 6,4 Mrd. Dollar; das FBI ordnet ihn Nordkorea zu. Auch am Wochenende vor dem 21.12. wurden laut Protos 12 Projekte um zusammen über 19 Mio. Dollar bestohlen. Das trifft vor allem kleinere Projekte und Börsen, nicht die Bitcoin-Technik selbst, belastet aber das Vertrauen.",
       "wirkung": -1
     },
     {
       "thema": "Verschlüsselung: KI- und Quanten-Sorge",
-      "einschaetzung": "Am 2. Dezember drängte die NSA auf eine schnellere Umstellung auf quantensichere Verfahren; KI-Labore meldeten Schwächen in Teilen der Internet-Kryptografie (laut New York Times bei elliptischen Kurven). Ein praktischer Angriff auf Bitcoin ist nicht bekannt, aber der Kurs fiel Anfang Dezember stark. Entwickler arbeiten an Vorschlägen (z. B. BIP-360, BIP-361), Entwürfe sind bis Ende Januar 2027 angekündigt. Ein Upgrade braucht breite Einigung und ist unsicher.",
+      "einschaetzung": "Am 2.12. drängte die NSA auf schnellere quantensichere Verfahren; KI-Labore fanden Schwächen in Teilen der Internet-Kryptografie (laut New York Times bei elliptischen Kurven). Ein praktischer Angriff auf Bitcoin ist nicht bestätigt, der Kurs fiel aber stark. Entwickler legten am 17.12. den Entwurf 'Waystone' (Pieter Wuille u. a.) und am 19.12. 'Hashstone' vor, beide ohne Startdatum. Auf Polymarket stieg die Chance auf ein Upgrade bis Ende 2027 laut Bitwise auf 60 % (Vorwoche ca. 33 %). Unsicher.",
       "wirkung": -1
     },
     {
       "thema": "Regulierung USA",
-      "einschaetzung": "Das große Marktstruktur-Gesetz (CLARITY Act) ist im September im Senat gescheitert. SEC und CFTC entwickeln stattdessen eigene Regeln. Ab Januar haben die Demokraten die Mehrheit in beiden Kammern des Kongresses; wie es mit Krypto-Gesetzen weitergeht, ist offen.",
+      "einschaetzung": "Das große Marktstruktur-Gesetz (CLARITY Act) ist im September im Senat gescheitert. SEC und CFTC entwickeln stattdessen eigene Regeln: Am 8.12.2026 schlug die SEC Regeln vor, mit denen Broker Krypto-Werte für Kunden verwahren dürfen (noch ein Vorschlag mit Kommentarfrist). Ab Januar haben die Demokraten die Mehrheit in beiden Kammern des Kongresses; wie es mit Krypto-Gesetzen weitergeht, ist offen.",
       "wirkung": 0
     },
     {
@@ -43,51 +48,55 @@
     {
       "ticker": "BTC-USD",
       "stimmung": -1,
-      "begruendung": "Bitcoin ist 2026 um rund 46 bis 50 % gefallen und lag am 21.12.2026 bei etwa 44.800 US-Dollar, rund 64 % unter dem Rekord von rund 126.000 Dollar (Oktober 2025). Das Tief lag am 5. Dezember bei etwa 40.900 Dollar. ETF-Abflüsse, steigende Zinsen und die Quanten-Sorge drücken. Es gibt auch stützende Zeichen (Kaufaufträge bei 38.000 bis 41.000 Dollar laut Glassnode, Strategy kauft weiter), deshalb nicht -2. Große Banken haben ihre Kursziele deutlich gesenkt (Meinung, keine Tatsache).",
+      "begruendung": "Bitcoin ist 2026 um rund 46 bis 50 % gefallen und lag am 22.12.2026 bei etwa 45.000 bis 45.600 US-Dollar, rund 64 % unter dem Rekord von rund 126.000 Dollar (Oktober 2025) und rund 23 % tiefer als vor einem Monat. Das Tief lag Anfang Dezember bei etwa 40.800 bis 40.900 Dollar. ETF-Abflüsse, steigende Zinsen, ein starker Dollar und die Quanten-Sorge drücken. Stützend: Kaufaufträge bei 38.000 bis 41.000 Dollar (Glassnode), Strategy kauft weiter, Fortschritte bei quantensicheren Vorschlägen – daher nicht -2. Große Banken senkten ihre Kursziele (Meinung).",
       "risiken": [
         "Erstmals zwei Verlustjahre in Folge; Abwärtstrend nicht gebrochen",
-        "Weitere ETF-Abflüsse (allein in der Woche bis 18.12. rund 900 Mio. US-Dollar)",
-        "Weitere Zinserhöhungen der Fed möglich (Januar wird erwartet)",
-        "Quanten-/Verschlüsselungs-Risiko: Upgrade braucht breite Einigung, Ausgang offen",
-        "Frühere Bärenmärkte brachten Verluste von 77 bis 93 % vom Hoch"
+        "Weitere ETF-Abflüsse (Woche bis 18.12. rund 902 Mio. US-Dollar, am 21.12. weitere 216,6 Mio.); der durchschnittliche ETF-Käufer liegt laut Glassnode rund 40 % im Minus (Kaufpreis im Schnitt ca. 74.000 Dollar)",
+        "Weitere Zinserhöhungen der Fed möglich (Januar wird erwartet); Inflationsdaten am 23.12.",
+        "Quanten-/Verschlüsselungs-Risiko: Upgrade braucht breite Einigung, Vorschläge sind noch Entwürfe",
+        "Frühere Bärenmärkte brachten Verluste von 77 bis 93 % vom Hoch; der Analyst Benjamin Cowen hält 30.000 Dollar für möglich, falls US-Aktien stark fallen (Meinung)"
       ],
       "chancen": [
         "Nach früheren Verlustjahren (2014, 2018, 2022) folgten jeweils Gewinnjahre",
         "Große Kaufaufträge zwischen 38.000 und 41.000 US-Dollar; Panikverkäufe haben laut Glassnode nachgelassen",
-        "Strategy (MicroStrategy) kauft weiter (zuletzt 1.500 BTC zu rund 45.550 US-Dollar)",
-        "Entwickler arbeiten bereits an quantensicheren Lösungen"
+        "Strategy (MicroStrategy) kauft weiter: 1.500 BTC zu durchschnittlich 45.551 US-Dollar in der Woche bis 20.12. (Bitcoin Magazine)",
+        "Quantensichere Vorschläge (Waystone, Hashstone) kommen voran; Polymarket-Chance für Upgrade bis Ende 2027 laut Bitwise bei 60 %",
+        "Stimmung extrem schlecht (Angst-Index 12 bis 14 von 100) – solche Phasen lagen früher oft nahe an Tiefpunkten, das ist aber keine Garantie"
       ]
     },
     {
       "ticker": "ETH-USD",
       "stimmung": -1,
-      "begruendung": "Ether lag am 21.12.2026 bei rund 1.500 US-Dollar, etwa 50 % im Minus seit Jahresbeginn und rund 70 % unter dem Rekord von 4.946 Dollar (August 2025). Die Ether-ETFs hatten nach 11 Wochen Abflüssen zuletzt kleine Zuflüsse, im Dezember sind die Flüsse insgesamt aber weiter negativ (rund -208 Mio. Dollar). Viele Ether verlassen das Staking (Warteschlange rund 1,4 Mio. ETH). Gemischt mit klarem Abwärtstrend, daher -1.",
+      "begruendung": "Ether lag am 22.12.2026 bei rund 1.465 US-Dollar, etwa 51 % im Minus seit Jahresbeginn und rund 70 % unter dem Rekord von 4.946 Dollar (August 2025). Die Ether-ETFs haben nach 11 Wochen Abflüssen wieder Zuflüsse (drei Tage in Folge), im Dezember sind die Flüsse insgesamt aber weiter negativ (rund −173 Mio. Dollar vom 3. bis 21.12.). Der größte Firmen-Käufer Bitmine (rund 6,1 Mio. ETH, 5 % aller Ether) hat seine Käufe beendet. Viele Ether verlassen das Staking (Warteschlange rund 1,38 Mio. ETH). Gemischt mit klarem Abwärtstrend, daher -1.",
       "risiken": [
-        "Großer Abbau beim Staking: rund 1,4 Mio. ETH in der Ausstiegs-Warteschlange",
+        "Größter Firmen-Käufer Bitmine kauft nicht mehr – eine wichtige Nachfrage fällt weg",
+        "Großer Abbau beim Staking: rund 1,38 Mio. ETH in der Ausstiegs-Warteschlange (ca. 25 Tage Wartezeit)",
         "Im Dezember insgesamt weiter Abflüsse aus Ether-ETFs",
         "Hängt stark an Bitcoin und an der Zinsentwicklung",
         "Quanten-Sorge betrifft auch Ethereum; ein eigenes quantensicheres Upgrade ist erst für das 1. Quartal 2027 geplant"
       ],
       "chancen": [
-        "Ether-ETFs hatten nach 11 Wochen Abflüssen wieder Zuflüsse",
-        "Ausstiegs-Warteschlange beim Staking ist seit dem Höchststand am 11.12. um rund 8 % gesunken",
-        "Ether hielt sich in den letzten 7 Tagen etwas besser als Bitcoin (+0,8 % gegen -3,9 %)"
+        "Ether-ETFs hatten nach 11 Wochen Abflüssen wieder Zuflüsse, zuletzt drei Tage in Folge",
+        "Ausstiegs-Warteschlange beim Staking ist seit dem Höchststand am 17.12. um rund 9 % gesunken",
+        "Ether hielt sich in den letzten 7 Tagen bis 21.12. etwas besser als Bitcoin (+0,8 % gegen -3,9 %)"
       ]
     },
     {
       "ticker": "SOL-USD",
       "stimmung": -1,
-      "begruendung": "Solana lag um den 17. bis 21.12.2026 bei rund 57 bis 58 US-Dollar, etwa 80 % unter dem Rekord von 293 Dollar (Januar 2025) und rund 42 % tiefer als vor drei Monaten. Die Solana-ETFs hatten über Wochen Abflüsse, zuletzt nur sehr kleine Zuflüsse. Technisch gab es Fortschritte (Alpenglow seit 21.10.2026, quantensicheres Upgrade für Februar 2027 geplant), aber der Trend ist klar negativ und die Schwankung sehr hoch.",
+      "begruendung": "Solana lag am 22.12.2026 bei rund 57 US-Dollar, etwa 80 % unter dem Rekord von 293 Dollar (Januar 2025) und rund 17 % tiefer als vor 30 Tagen. Die Flüsse der Solana-ETFs sind zuletzt gemischt (Woche bis 18.12. knapp +0,5 Mio., am 21.12. −6,4 Mio. Dollar). Der Handel auf Solana-Börsen hat nachgelassen (Tagesumsatz rund 29 % unter dem Schnitt der Vorwochen). Technisch gab es Fortschritte (Alpenglow seit 21.10.2026, quantensicheres Upgrade für Februar 2027 geplant), aber der Trend ist klar negativ und die Schwankung sehr hoch.",
       "risiken": [
         "Sehr hohe Schwankung; rund 80 % unter dem Rekordhoch",
-        "Mehrere Wochen Netto-Abflüsse aus US-Solana-ETFs vor Mitte Dezember",
-        "Geplantes Quanten-Upgrade im Februar 2027 ist ein Zeitplan, keine Garantie",
-        "Frühere Kursziele großer Banken für Solana waren weit zu hoch (Prognosen unzuverlässig)"
+        "Netto-Abflüsse aus US-Solana-ETFs, zuletzt am 21.12.",
+        "Viel Handel mit Terminkontrakten (Futures-Umsatz rund 11,5-mal so hoch wie der direkte Handel) – Zwangsverkäufe können Rückgänge verstärken",
+        "Weniger Aktivität auf der Solana-Blockchain (Börsenumsatz gesunken)",
+        "Geplantes Quanten-Upgrade im Februar 2027 ist ein Zeitplan, keine Garantie"
       ],
       "chancen": [
         "Alpenglow-Konsens seit Oktober 2026 live (deutlich schnellere Bestätigung angestrebt)",
         "Quantensicheres Upgrade wurde auf Februar 2027 vorgezogen, über 70 Teams beteiligt",
-        "Seit Start der US-ETFs insgesamt rund 1,38 Mrd. US-Dollar Zuflüsse"
+        "Seit Start der US-ETFs insgesamt rund 1,38 Mrd. US-Dollar Zuflüsse",
+        "Kurs am 22.12. rund 4 % höher als eine Woche zuvor"
       ]
     }
   ],
@@ -113,6 +122,16 @@
       "datum": "2026-12-19"
     },
     {
+      "titel": "Crypto ETFs Record $193.5 Million in Outflows as Bitcoin Funds Resume Withdrawals (FinanceFeeds, Farside-Daten 21.12.)",
+      "url": "https://financefeeds.com/crypto-etfs-record-193-5-million-in-outflows-as-bitcoin-funds-resume-withdrawals/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Bitcoin Price Rebounds From $40,800 as Cowen Flags $30K Risk (Blockonomi, Glassnode-Daten; Cowen = Meinung)",
+      "url": "https://blockonomi.com/bitcoin-price-rebounds-from-40800-as-cowen-flags-30k-risk/",
+      "datum": "2026-12-22"
+    },
+    {
       "titel": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' (Decrypt, Glassnode-Daten)",
       "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
       "datum": "2026-12-18"
@@ -121,6 +140,11 @@
       "titel": "Bitcoin is heading for its first-ever back-to-back annual loss (CoinDesk)",
       "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
       "datum": "2026-12-21"
+    },
+    {
+      "titel": "Bitcoin Faces US$12B Christmas Options Expiry (Analytics Insight, CoinMarketCap-Kurs 22.12., -23 % zum Vormonat)",
+      "url": "https://www.analyticsinsight.net/bitcoin/bitcoin-faces-us12b-christmas-options-expiry-could-btc-price-hit-us50000",
+      "datum": "2026-12-22"
     },
     {
       "titel": "Bitcoin faces continued pressure in 2027 as analysts cut price forecasts (Arise, nach Reuters) - Prognosen = Meinung",
@@ -138,8 +162,23 @@
       "datum": "2026-12-19"
     },
     {
+      "titel": "Bitcoin developers propose Waystone to fight quantum threats (crypto.news)",
+      "url": "https://crypto.news/bitcoin-waystone-quantum-security-upgrade-proposal/",
+      "datum": "2026-12-18"
+    },
+    {
       "titel": "Crypto Thefts Reach Record $10bn In 2026 (Silicon UK, nach Chainalysis)",
       "url": "https://www.silicon.co.uk/e-marketing/epayment/crypto-theft-record-632744",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK (Decrypt)",
+      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "Weekend wipeout: 12 crypto projects hacked for nearly $20M (Protos)",
+      "url": "https://protos.com/weekend-wipeout-12-crypto-projects-hacked-for-nearly-20m/",
       "datum": "2026-12-21"
     },
     {
@@ -153,14 +192,39 @@
       "datum": "2026-12-09"
     },
     {
-      "titel": "Ethereum Price Today, 21 December 2026 (Admiral Markets) (per curl 403, per WebFetch lesbar)",
+      "titel": "SEC proposes new broker dealer rules for crypto assets and tokenized securities (Crypto Briefing)",
+      "url": "https://cryptobriefing.com/sec-proposes-broker-dealer-crypto-custody-rules/",
+      "datum": "2026-12-08"
+    },
+    {
+      "titel": "US Dollar Index Price Forecast: DXY flirts with 38.2% Fibo. support near 105.80 (FXStreet)",
+      "url": "https://www.fxstreet.com/news/us-dollar-index-price-forecast-dxy-flirts-with-382-fibo-support-near-10580-202612180708",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "How PCE Data Impacts Crypto Market (TradingKey; Termin und Erwartung PCE 23.12.)",
+      "url": "https://www.tradingkey.com/analysis/cryptocurrencies/btc/262357930-how-pce-data-impacts-crypto-bitcoin-price-outlook-tradingkey",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Ethereum Price Today, 21 December 2026 (Admiral Markets) - Wochenvergleich ETH/BTC",
       "url": "https://admiralmarkets.com/analytics/traders-blog/ethereum-price-today-21-december-2026",
       "datum": "2026-12-21"
+    },
+    {
+      "titel": "Ethereum Price Today, 22 December 2026: The Biggest Corporate Buyer Stops at 5% (Admiral Markets; per curl gesperrt, per WebFetch geprüft; Bitmine-Angaben zusätzlich bei crypto.news bestätigt)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/ethereum-price-today-22-december-2026",
+      "datum": "2026-12-22"
     },
     {
       "titel": "Solana (SOL) Price Prediction 2027 (The Crypto Times) - nur Fakten-Teil genutzt, Prognosen = Meinung - auch Beleg für ETH-Quanten-Upgrade Q1 2027",
       "url": "https://www.cryptotimes.io/insights/solana-sol-price-prediction-2027/",
       "datum": "2026-12-20"
+    },
+    {
+      "titel": "Why is Solana Price Falling? 3 Critical Levels SOL Investors Should Watch (Analytics Insight; CoinMarketCap, CoinGlass, SoSoValue, DefiLlama)",
+      "url": "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/why-is-solana-price-falling-3-critical-levels-sol-investors-should-watch",
+      "datum": "2026-12-22"
     },
     {
       "titel": "U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum and Solana See Inflows (Bloomingbit)",
@@ -173,11 +237,56 @@
       "datum": "2026-12-21"
     },
     {
-      "titel": "CoinGecko API: aktuelle Kurse BTC, ETH, SOL (abgerufen)",
+      "titel": "CoinGecko API: aktuelle Kurse BTC, ETH, SOL (abgerufen 22.12.: BTC 45.160 USD, ETH 1.464 USD, SOL 57,12 USD)",
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd,eur",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% (Bitcoin Magazine, nach Bitwise 'Weekly Crypto Market Compass' Woche 52)",
+      "url": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
       "datum": "2026-12-21"
+    },
+    {
+      "titel": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551 (Bitcoin Magazine)",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Tom Lee confirms BitMine will stop buying Ethereum (crypto.news; 6.115.953 ETH, ca. 5 % des Angebots)",
+      "url": "https://crypto.news/tom-lee-confirms-bitmine-will-stop-buying-ethereum/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "BEA: PCE-Preisindex ohne Energie und Nahrung – Oktober 2026 +3,3 % (nächste Veröffentlichung 23.12.)",
+      "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "investingLive: US PCE preview (Konsens Kern 3,2–3,3 %, gesamt ca. 3,7 %)",
+      "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
+      "datum": "2026-12-20"
+    },
+    {
+      "titel": "alternative.me: Crypto Fear & Greed Index (API, 22.12.: 12, Vortage 13–14)",
+      "url": "https://api.alternative.me/fng/?limit=3",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Yahoo Finance: US-Dollar-Index DX-Y.NYB (eigene Abfrage, 22.12. rund 106,1; Hoch 16.12. 106,6 = höchster Schlusskurs seit März 2025)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=2y&interval=1d",
+      "datum": "2026-12-22"
     }
   ],
+  "abteilungs_empfehlung": {
+    "ticker": "BTC-USD",
+    "begruendung": "Bitcoin hat in der Klasse den höchsten Score (35,8 gegen 31,8 bei Solana und 23,0 bei Ether) und das beste Verhältnis von Ertrag zu Risiko (61). Er ist weniger tief gefallen als Solana (rund 64 % gegen rund 80 % unter dem Rekord) und ist die größte und am meisten gehandelte Kryptowährung. Wenn überhaupt Krypto (höchstens 10 % im Paket), dann am ehesten Bitcoin. Aber: Die Trend-Note aller drei ist sehr schwach (Bitcoin 4 von 100), ein Boden ist nicht bestätigt – daher nur geringes Vertrauen.",
+    "vertrauen": 2,
+    "gegenargumente": [
+      "Bitcoin-ETFs verlieren weiter Geld, während Ether-ETFs zuletzt Zuflüsse hatten – das Interesse der Großanleger spricht kurzfristig eher gegen Bitcoin",
+      "Die Quanten-Sorge trifft Bitcoin besonders, weil ein Upgrade breite Einigung braucht; Solana hat einen geplanten Termin (Februar 2027)",
+      "Steigende Zinsen und ein starker Dollar belasten alle drei; ein Boden ist nicht bestätigt"
+    ]
+  },
   "geprueft_von_skeptiker": true,
-  "skeptiker_notizen": "Geprüft am 21.12.2026: alle 17 Quellen abgerufen (curl bzw. WebFetch), alle erreichbar, Datum und Inhalt passen; keine Quelle entfernt. Direkt bestätigt: Fed-Erhöhung am 9.12.2026 auf 4-4,25 % (federalreserve.gov), EZB-Erhöhung am 17.12.2026, Einlagesatz 2,75 % ab 23.12. (ecb.europa.eu). BTC rund 44.700-44.900 USD (CoinGecko-API und crypto.news), -64,4 % vom Hoch 126.250 USD laut crypto.news (Bitcoin.com: 126.080 USD, -63,3 %). ETF-Abflüsse 7,55 Mrd. (Crypto Briefing, Bitcoin.com), Woche bis 18.12. 902 Mio. (crypto.news, Bloomingbit), Chainalysis 10 Mrd. inkl. 6,3 Mrd. Binance, 86 % Nordkorea (Silicon UK). Strategy 1.500 BTC zu 45.551 USD und Verlustjahre 2014/2018/2022 (CoinDesk). ETH-Daten (Admiral Markets), SOL-Daten (Crypto Times), Glassnode-Kaufwand (Decrypt). Geändert: 'erstmals Netto-Abflüsse' zu 'steuern auf das erste Jahr mit Abflüssen zu'; November 'Rekord' zu 'schwächster Monat des Jahres'; Tief 'Anfang Dezember' präzisiert auf 5.12.; ETH 'Rekordserie' zu '11 Wochen Abflüsse' (Rekord nicht belegt); ETH-Quanten-Risiko jetzt mit Quelle (Crypto Times); ETH 'besser gehalten' auf 7 Tage eingegrenzt. Regulierung USA: entfernt 'Im Dezember neue Kommissare für SEC/CFTC bestätigt' und 'Regeln leichter änderbar' (nicht in den Quellen); ergänzt: CLARITY Act im September gescheitert, Demokraten ab Januar Mehrheit (Cointelegraph). MiCA: 'Kontoschließungen' entfernt (nicht belegt). KI-Labore haben 'elliptische Kurven' nicht selbst genannt, das berichtete die New York Times - so formuliert. Datum Bloomingbit auf 21.12. korrigiert. Unsicherheiten: viele Krypto-Seiten (crypto.news, Bloomingbit, Crypto Times) sind Branchenmedien bzw. teils KI-gestützt; Kurse schwanken stündlich; CLARITY-Abstimmung (15.9., 49:50) nur aus einer Quelle (Cointelegraph), daher ohne Datum. Stimmung unverändert: BTC -1, ETH -1, SOL -1."
+  "skeptiker_notizen": "Geprüft (22.12.): Fed, EZB, BEA, CNBC, crypto.news, Crypto Briefing, FinanceFeeds/Farside, Blockonomi (Glassnode-Zitate bestätigt), Decrypt (2x), CoinDesk, Bitcoin.com, Arise, Analytics Insight (3x), Silicon UK, Protos, PYMNTS, Cointelegraph, FXStreet, TradingKey, Admiral Markets (2x, per WebFetch), Crypto Times, Bloomingbit; Kurse bei CoinGecko/Yahoo nachgeprüft (stimmen). Korrigiert: Bitwise/Polymarket 60 % jetzt über Bitcoin Magazine statt Aggregator cryptonews.net (Bitwise-Original nicht frei auffindbar); PCE-Kern-Erwartung 3,2–3,4 % je nach Quelle statt nur 3,4 % (TradingKey), angeglichen an aktien.json und BEA; Strategy-Kauf (1.500 BTC zu 45.551 USD) war ohne Quelle – Bitcoin Magazine ergänzt; Bitmine-Stopp zusätzlich bei crypto.news belegt; Solana-ETFs hatten nicht 'über Wochen Abflüsse' (Woche bis 18.12. +0,5 Mio.); Angst-Index 12–14 statt 13 (alternative.me); Dollar-Index 22.12. ergänzt. Vertrauen der BTC-Empfehlung von 3 auf 2 gesenkt (Trend-Note 4/100, kein Boden). Unsicher: Chainalysis ~10 Mrd. und CertiK 9,62 Mrd. zählen unterschiedlich, beide genannt; ETF-Wochenzahl Decrypt 915 Mio. vs. Farside 902 Mio.; Quanten-Upgrades sind Entwürfe/Zeitpläne."
 }

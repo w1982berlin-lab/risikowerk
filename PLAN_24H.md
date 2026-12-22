@@ -52,6 +52,14 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 ### Phase 7 – Erster kompletter /analyse-Lauf
 - [~] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag
 
+### Phase 7b – Kaufbarkeit (Fund der Aktien-Abteilung, 14:45) – HOHE PRIORITÄT
+- [ ] Belegen: US-ETFs (SPY, URTH, AGG, VNQ, GLD, IAU, TLT, IEF, QQQ, EEM, VGK, REET) für EU-Privatanleger wegen PRIIPs/KID meist nicht kaufbar
+- [ ] universum.json: Feld "kaufbar_eu"; Regel: nur kaufbare Anlagen dürfen empfohlen werden (übrige bleiben als Vergleich sichtbar)
+- [ ] UCITS-Ersatz aufnehmen (z. B. Euro-/Global-Aggregate-Anleihen EUR-hedged, UCITS-REIT-ETF), Yahoo-Ticker prüfen
+- [ ] Anleihen: Regel "unter sicherem Zins" schaut nur zurück (10 J., 2022 −13 %) – heute Rendite bis Fälligkeit EXHE 3,43 % / EUNH 3,66 % > Euribor 2,79 %.
+      Lösung: für Anleihen aktuelle Rendite bis Fälligkeit (aus geprüfter Recherche/Anbieter) statt Vergangenheit verwenden; im Backtest weiter nur Vergangenheit (kein Blick in die Zukunft)
+- [ ] Zeitmaschine + Lern-Abteilung neu rechnen, ehrlich berichten
+
 ### Phase 8 – Qualitätsschleifen (bis Ende der 24 h wiederholen)
 - [ ] Unabhängige Code-Prüfung (Agent ohne Vorwissen) → Funde beheben → Tests → Commit
 - [ ] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben
@@ -63,7 +71,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   Agenten-Zentrale, Erklär-Seite fertig. Verbesserer läuft.
 - 22:05 Phase 1 geprüft: neue Empfehlung IWDA.AS 40 % / EXHE.DE 40 % / 4GLD.DE 20 %, Einfach-Modus ok (Screenshot). Erster Push (main).
 - 22:15 Phase 2: 105 Tests von Test-Abteilung, 4 echte Fehler gefunden -> vom Chef behoben, 106 Tests grün, Push.
-  Szenarien-Regressionstest: 14:30 durch echten Mock-Test von main() ersetzt (erledigt).
+  Szenarien-Regressionstest: 14:26 durch echten Mock-Test von main() ersetzt (erledigt).
 - 22:15 Phase 3 gestartet (Prüf-Abteilung + Euro-Zins als sicherer Zins).
 - 23:25 Herzschlag: Prüf-Abteilung läuft noch (Zeitmaschine 32 Zeiträume fertig, baut Bericht). Chef: Missions-Anzeige in Zentrale + Überlauf-Fehler behoben (Screenshot geprüft).
 - 00:25 Prüf-Abteilung geprüft: 132 Tests grün, Screenshot ok. Ergebnis ehrlich: nur 12/32 besser als MSCI World (Ø +8,8 % vs +13,4 %),
@@ -71,12 +79,20 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 00:25–13:40 Lücke: Internet weg (PC-Standby?). Lauf brauchte 1244 s wegen Download-Wiederholungen -> Offline-Modus nötig.
 - 13:45 Phase 4 (Tagebuch + Lern-Abteilung) gestartet; Chef baut Offline-Modus in daten.py.
 - 13:48 Offline-Modus fertig + geprüft (simuliert: 5,7 s; online 9 s), 137 Tests grün, Push. Lern-Abteilung läuft.
-- 14:00 Parallele Downloads gemessen 68 s -> 16,5 s, 27/27 Reihen ok, 137 Tests grün, Push.
-- 14:35 Phase 4 geprüft: 181 Tests grün, Lauf 6 s, Screenshot Lern-Bereich ok. Lern-Runde: 48 Varianten, nichts übernommen
+- 13:52 Parallele Downloads gemessen 68 s -> 16,5 s, 27/27 Reihen ok, 137 Tests grün, Push.
+- 14:10 Phase 4 geprüft: 181 Tests grün, Lauf 6 s, Screenshot Lern-Bereich ok. Lern-Runde: 48 Varianten, nichts übernommen
   (Bestätigung +0,00 < 0,05). Offen für Phase 8: Schwelle 0,05 ist klein gegen das Rauschen (11 überlappende Zeiträume) -> prüfen.
-- 14:35 Phase 5 gestartet (Fach-Abteilungen, /analyse, start.py --schnell).
-- 14:30 Herzschlag: Abteilungs-Bauer läuft. Chef: Szenarien-Regressionstest echt gemacht, commit.
-- 14:55 Phase 5 geprüft: 212 Tests grün, Lauf 7–9 s, Abteilungs-Bereich im Screenshot sauber. --schnell ok (kein Netz).
-  Offen Phase 8: Score-Anzeige 1 Nachkommastelle zeigt AGG/EXHE beide 47,0 (46,95?) -> Gleichstand verständlich darstellen;
+- 14:10 Phase 5 gestartet (Fach-Abteilungen, /analyse, start.py --schnell).
+- 14:26 Herzschlag: Abteilungs-Bauer läuft. Chef: Szenarien-Regressionstest echt gemacht, commit.
+- 14:33 Phase 5 geprüft: 212 Tests grün, Lauf 7–9 s, Abteilungs-Bereich im Screenshot sauber. --schnell ok (kein Netz).
+  Score-Rundung: 14:39 behoben (intern 4 Stellen; AGG 47,014 / EXHE 47,001).
   szenarien.py ~7 s -> Monte-Carlo beschleunigen.
-- 14:55 Phase 7 gestartet: erster kompletter /analyse-Lauf (4 Fach-Agenten parallel).
+- 14:35 Phase 7 gestartet: erster kompletter /analyse-Lauf (4 Fach-Agenten parallel).
+- 14:39 4 Fach-Abteilungen recherchieren parallel. Chef: Score-Rundung behoben (212 Tests grün).
+- 14:45 Abteilung-Aktien fertig (Tipp IWDA.AS 3/5, 31 Quellen). Fund: US-ETFs für EU-Privatanleger meist nicht kaufbar (PRIIPs) -> Phase 7b.
+- 14:46 Abteilung-Krypto fertig (Tipp BTC-USD 3/5, 29 Quellen). Skeptiker-1 (aktien+krypto) gestartet; Immobilien + Anleihen/Gold laufen noch.
+- 14:48 Abteilung-Immobilien fertig (Tipp IQQ6.DE 3/5 statt Score-Erster REET – wegen PRIIPs/Kaufbarkeit; 29 Quellen). Bestätigt Phase 7b. Wartet auf Anleihen/Gold für Skeptiker-2.
+- 14:56 Abteilung-Anleihen-Gold fertig (Tipps EXHE.DE 3/5, 4GLD.DE 4/5; 46 Quellen). Fund: Zins-Regel benachteiligt Euro-Anleihen (rückwärts gerichtet) -> Phase 7b. Skeptiker-2 gestartet.
+- 15:03 Skeptiker-1 fertig: aktien (34 Q.) + krypto (35 Q.) geprüft, 0 Warnungen; BTC-Vertrauen 3->2. Warte auf Skeptiker-2.
+
+- 15:27 Herzschlag: Protokoll-Uhrzeiten an Logbuch angeglichen (waren geschätzt). Skeptiker-2 läuft.

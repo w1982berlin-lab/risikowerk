@@ -1,17 +1,27 @@
 {
   "klasse": "immobilien",
-  "stand": "2026-12-21",
-  "zusammenfassung": "Immobilien leiden unter wieder steigenden Zinsen: Fed und EZB haben im Dezember 2026 erhöht, die 10-jährige US-Rendite liegt über 5 %, die 10-jährige Bundesanleihe bei rund 3,2 %. In Deutschland geben Kaufpreise leicht nach und Käufer bekommen Rabatte, die Bauzinsen sind seit Oktober aber etwas gesunken (gut 4 %). Die Branchenstimmung ist gefallen, Neubau lohnt sich kaum, Angebotsmieten steigen wegen Wohnungsmangel. US-REITs haben 2026 gut abgeschnitten, aber 2027 werden viele Gewerbekredite fällig, vor allem Büros haben Refinanzierungs-Probleme.",
+  "stand": "2026-12-22",
+  "zusammenfassung": "Immobilien leiden unter wieder steigenden Zinsen: Fed, EZB und Bank of Japan haben im Dezember 2026 die Leitzinsen erhöht, die 10-jährige US-Rendite liegt bei rund 5 %, US-Hypotheken kosten gut 7 %. Börsennotierte Immobilienfirmen (REITs) hatten trotzdem ein gutes Jahr 2026 (US-REITs gut 14 % bis Ende November) und sind laut Nareit günstiger bewertet als private Immobilien. In Deutschland geben Kaufpreise leicht nach, Neubau lohnt sich kaum, Büropreise fallen weiter; Mieten steigen wegen Wohnungsmangel. Für 2027 bleiben fällige Gewerbekredite, vor allem bei Büros, das größte Risiko.",
   "makro": [
     {
       "thema": "Zinsen EZB",
-      "einschaetzung": "Die EZB hat am 17.12.2026 den Einlagesatz auf 2,75 % erhöht, die dritte Erhöhung 2026, wegen des Energie-Schocks. Sie legt sich nicht auf weitere Schritte fest. Höhere Zinsen verteuern Kredite und drücken Immobilienwerte.",
+      "einschaetzung": "Die EZB hat am 17.12.2026 beschlossen, den Einlagesatz ab 23.12. auf 2,75 % zu erhöhen, die dritte Erhöhung 2026 (nach Juni und September), wegen höherer Energiepreise und Inflation. Sie legt sich nicht auf weitere Schritte fest. Höhere Zinsen verteuern Kredite und drücken Immobilienwerte.",
       "wirkung": -1
     },
     {
-      "thema": "Zinsen USA und Anleiherenditen",
-      "einschaetzung": "Die Fed hat am 9.12.2026 auf 4,00 bis 4,25 % erhöht. Die 10-jährige US-Rendite liegt bei rund 5,0 %. Händler sehen eine Wahrscheinlichkeit von rund 83 % für eine weitere Erhöhung im Januar. Ein Marktbericht erwartet, dass US-Hypothekenzinsen auch 2027 über 7 % bleiben könnten (Prognose). Das belastet zinsempfindliche REITs.",
+      "thema": "Zinsen USA, Anleiherenditen und US-Hypotheken",
+      "einschaetzung": "Die Fed hat am 9.12.2026 auf 4,00 bis 4,25 % erhöht. Die 10-jährige US-Rendite liegt bei rund 5,0 %; Händler sehen laut CME FedWatch rund 85 % Wahrscheinlichkeit für eine weitere Erhöhung im Januar (CNBC, 21.12.). Der 30-jährige US-Hypothekenzins lag laut Freddie Mac am 17.12.2026 bei 7,15 % (Vorwoche 7,23 %, vor einem Jahr 6,21 %). Prognostiker erwarten auch 2027 Hypothekenzinsen um 7 % (Prognose). Sichere US-Staatsanleihen mit fast 5 % sind starke Konkurrenz für REIT-Dividenden.",
       "wirkung": -1
+    },
+    {
+      "thema": "Zinsen weltweit (Japan)",
+      "einschaetzung": "Die Bank of Japan hat am 18.12.2026 ihren Leitzins auf 1,5 % erhöht (gültig ab 21.12.), die dritte Erhöhung 2026, und lässt Raum für weitere Schritte 2027. Japan ist mit gut 7 % (IQQ6) bzw. knapp 5 % (REET) im Fonds der zweit- bzw. drittgrößte Markt. Damit steigen die Zinsen in allen großen Regionen gleichzeitig.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Bewertung börsennotierter Immobilien",
+      "einschaetzung": "Laut Nareit-Ausblick 2027 stieg der US-REIT-Index (FTSE Nareit All Equity) 2026 bis 30.11. um mehr als 14 %. Die Börsenbewertung der REITs liegt laut Nareit um 1,4 Prozentpunkte Mietrendite über den Gutachter-Werten privater Immobilien, REITs sind also vergleichsweise günstig. Die Mittelzuflüsse aus dem Betrieb (FFO) wuchsen laut Nareit im 1. und 2. Quartal 2026 um 14,8 % bzw. 12,4 % zum Vorjahr. Nareit erwartet, dass sich die Lücke schließt (Meinung eines Branchenverbands).",
+      "wirkung": 1
     },
     {
       "thema": "Bauzinsen Deutschland",
@@ -25,35 +35,74 @@
     },
     {
       "thema": "Stimmung und Neubau in Deutschland",
-      "einschaetzung": "Der Immobilienstimmungsindex von IW und ZIA fiel im 4. Quartal 2026 auf -4,9 Punkte, für Wohnen auf -15,1. Neubau lohnt sich kaum: Vonovia zieht sich aus dem Neubau zurück und wickelt die Tochter Buwog ab. Für 2026 werden nur rund 185.000 (Prognose laut WirtschaftsWoche) bis 190.000 (IW) fertige Wohnungen erwartet, gebraucht würden etwa 320.000 pro Jahr. Die Deutsche Pfandbriefbank erwartet in den nächsten 12 bis 18 Monaten keine nachhaltige Erholung.",
+      "einschaetzung": "Der Immobilienstimmungsindex von IW und ZIA fiel im 4. Quartal 2026 auf -4,9 Punkte, für Wohnen auf -15,1. Neubau lohnt sich kaum: Vonovia wickelt seine Bau-Tochter Buwog ab und kürzt das Neubaugeschäft stark. Das IW erwartet für 2026 nur rund 190.000 fertige Wohnungen (2027: etwa 195.000), gebraucht würden laut BBSR bis 2030 rund 320.000 pro Jahr. Die Deutsche Pfandbriefbank erwartet in den nächsten 12 bis 18 Monaten keine nachhaltige Erholung.",
       "wirkung": -1
     },
     {
-      "thema": "Mieten und Wohnungsmangel",
-      "einschaetzung": "Angebotsmieten lagen im November laut Value AG (im EPX-Bericht) rund 3,2 % über dem Vorjahr; 87 % der befragten Bestandshalter im Wohnsegment der IW/ZIA-Umfrage erwarten steigende Mieten wegen Knappheit. Das stützt die Einnahmen von Vermietern. Gleichzeitig hat der Bundestag am 17.12.2026 strengere Regeln beschlossen (Indexmieten in angespannten Märkten begrenzt, Kurzzeitmiete auf 6 Monate begrenzt, mit Verlängerung um 4 Monate).",
+      "thema": "Mieten, Wohnungsmangel und Mietrecht",
+      "einschaetzung": "Angebotsmieten lagen im November laut Value AG (im EPX-Bericht) 3,16 % über dem Vorjahr; 87 % der befragten Wohn-Bestandshalter (IW/ZIA) erwarten steigende Mieten wegen Knappheit. Das stützt Vermieter. Der Bundestag hat am 17.12.2026 strengere Regeln beschlossen (Indexmieten in angespannten Märkten begrenzt, Kurzzeitmiete auf 6 Monate, verlängerbar um 4 Monate). Das betrifft vor allem deutsche Vermieter wie Vonovia; in IQQ6 ist Deutschland klein (1,4 %).",
       "wirkung": 0
     },
     {
-      "thema": "Gewerbeimmobilien und Refinanzierung",
-      "einschaetzung": "In den USA werden 2027 über 640 Mrd. US-Dollar Gewerbe-Immobilienkredite fällig. Laut CRED iQ können 42 % der getesteten festverzinsten CMBS-Kredite mit Fälligkeit 2027 nicht ohne frisches Eigenkapital refinanziert werden, Büros machen 60 % der Lücke aus. In Deutschland sanken Büropreise im 3. Quartal 2026 um 3,9 % zum Vorjahr. Offene Immobilienfonds hatten 2026 hohe Abflüsse (rund 5,1 Mrd. Euro in neun Monaten).",
+      "thema": "Gewerbeimmobilien, Büros und Refinanzierung",
+      "einschaetzung": "In den USA werden 2027 über 640 Mrd. US-Dollar Gewerbekredite fällig. Laut CRED iQ brauchen 42 % der festverzinsten CMBS-Kredite mit Fälligkeit 2027 frisches Eigenkapital, Büros machen 60 % davon aus. In Deutschland sanken Büropreise im 3. Quartal 2026 um 3,9 %, der Büro-Leerstand der sieben größten Städte lag bei 9 %. JLL erwartet 2027 bis zu 10 % weniger Verkäufe (Prognose). Offene Immobilienfonds hatten Milliardenabflüsse. REET und IQQ6 haben nur rund 5 % Büro-REITs.",
       "wirkung": -1
+    },
+    {
+      "thema": "Kaufbarkeit und Währung für Anleger in Deutschland",
+      "einschaetzung": "Nach der EU-PRIIP-Verordnung brauchen Fonds für Kleinanleger ein Basisinformationsblatt (KID). US-Fonds bieten das fast nie an; viele Online-Broker haben US-ETFs deshalb für Privatanleger gestrichen (justETF, Wikipedia). VNQ und REET sind US-Fonds und daher bei vielen Brokern nicht kaufbar. IQQ6 ist ein irischer UCITS-Fonds mit Basisinformationsblatt und wird in Euro gehandelt. Alle drei rechnen aber in US-Dollar: Wechselkurs-Risiko für Euro-Anleger.",
+      "wirkung": 0
     }
   ],
   "anlagen": [
     {
+      "ticker": "REET",
+      "stimmung": 0,
+      "begruendung": "REET (iShares Global REIT) streut über 311 REITs weltweit, Kosten 0,14 % pro Jahr, Fondsvermögen rund 4,9 Mrd. US-Dollar. USA 73,9 %, Australien 5,5 %, Japan 4,6 %, Großbritannien 3,9 %. Größte Bereiche: Handel 18,8 %, Gesundheit/Pflege 18,4 %, Logistik/Industrie 16,4 %, Rechenzentren 9,7 %, Büros nur 5,1 %. Rendite 2026 bis 18.12.: 9,63 % (in US-Dollar), Ausschüttungsrendite 12 Monate 3,49 %. Gegenwind durch steigende Zinsen in USA, Euroraum und Japan, Rückenwind durch gute Ergebnisse und günstige Bewertung laut Nareit. Gemischt, daher 0.",
+      "risiken": [
+        "Zinserhöhungen in mehreren großen Wirtschaftsräumen gleichzeitig (USA, Euroraum, Japan)",
+        "Sichere US-Staatsanleihen bringen fast 5 %, mehr als die REET-Ausschüttung (3,49 %)",
+        "US-Fonds: für Privatanleger in der EU wegen fehlendem Basisinformationsblatt bei vielen Brokern nicht kaufbar",
+        "Rund drei Viertel USA, also weniger weltweit gestreut als der Name vermuten lässt; Dollar-Wechselkursrisiko"
+      ],
+      "chancen": [
+        "Sehr niedrige Kosten (0,14 %) und breite Streuung über 311 Titel und viele Immobilienarten",
+        "Kaum Büros (5,1 %), dafür Pflege, Logistik und Rechenzentren, die zuletzt stark waren",
+        "REITs laut Nareit günstiger bewertet als private Immobilien; FFO-Wachstum 2026 auf Rekordniveau",
+        "Wenn die Notenbanken pausieren, könnten zinsempfindliche Immobilienwerte profitieren (Ausblick JPMorgan, Meinung)"
+      ]
+    },
+    {
       "ticker": "VNQ",
       "stimmung": 0,
-      "begruendung": "US-REITs erzielten 2026 bis zum 11.12. laut Altus Group eine Gesamtrendite von 14,2 % und lagen damit klar vor dem S&P 500 (4,4 %). Dagegen stehen 10-jährige US-Renditen über 5 %, eine erwartete weitere Fed-Erhöhung und eine große Welle fälliger Gewerbekredite 2027 mit Problemen vor allem bei Büros. Rechenzentrums-REITs waren zuletzt stark. Lage gemischt, daher 0.",
+      "begruendung": "VNQ (Vanguard Real Estate) enthält nur US-Immobilienfirmen: 141 Aktien, Kosten 0,13 % pro Jahr, Fondsvermögen 70,3 Mrd. US-Dollar (Stand 30.11.2026). Größte Einzelaktien: Welltower (Pflegeimmobilien) 9,3 %, Prologis (Logistik) 6,4 %, Equinix (Rechenzentren) 5,2 %, American Tower 4,6 %. Das Kurs-Gewinn-Verhältnis liegt bei 30,2. US-REITs erzielten 2026 bis zum 11.12. laut Altus Group 14,2 % und lagen klar vor dem S&P 500 (4,4 %). Dagegen stehen 10-jährige US-Renditen um 5 %, eine erwartete weitere Fed-Erhöhung und viele fällige Gewerbekredite 2027. Lage gemischt, daher 0.",
       "risiken": [
-        "10-jährige US-Rendite über 5 % macht Anleihen zur starken Konkurrenz für REIT-Dividenden",
-        "Weitere Fed-Zinserhöhung im Januar wird erwartet",
+        "10-jährige US-Rendite um 5 % macht Anleihen zur starken Konkurrenz für REIT-Dividenden",
+        "Weitere Fed-Zinserhöhung im Januar wird erwartet; US-Hypotheken über 7 %",
         "Über 640 Mrd. US-Dollar Gewerbekredite werden 2027 fällig; Büro-Kredite oft nicht refinanzierbar",
-        "Institutionelle Immobilienwerte stiegen im letzten Jahr nur um 0,4 % (NCREIF), die Rendite kam fast nur aus Mieteinnahmen"
+        "Nur ein Land (USA) und hohe Bewertung (KGV 30,2); US-Fonds für EU-Privatanleger bei vielen Brokern nicht kaufbar"
       ],
       "chancen": [
         "REITs schlugen 2026 bis 11.12. den Gesamtmarkt deutlich (14,2 % gegen 4,4 % laut Altus Group)",
-        "Rechenzentrums-REITs zuletzt stark; Industrie-Kredite mit nur 7 % Refinanzierungs-Ausfallquote laut CRED iQ",
-        "Sinken die Anleiherenditen, könnten REIT-Bewertungen profitieren (JPMorgan-Ausblick, Meinung)"
+        "Sehr niedrige Kosten (0,13 %); große Positionen in Pflege, Logistik und Rechenzentren",
+        "Laut Nareit brachten REITs nach starken Zinsanstiegen früher im Schnitt rund 18 % (Vergangenheit, keine Garantie)"
+      ]
+    },
+    {
+      "ticker": "IQQ6.DE",
+      "stimmung": 0,
+      "begruendung": "IQQ6 (iShares Developed Markets Property Yield) ist ein irischer UCITS-ETF mit Basisinformationsblatt, in Deutschland normal kaufbar und in Euro gehandelt. Nur Immobilienfirmen aus Industrieländern mit erwarteter Dividendenrendite ab 2 %: 315 Positionen, USA 66,1 %, Japan 7,3 %, Großbritannien 4,0 %, Australien 3,7 %, Deutschland 1,4 %, Büros 5,4 %. Kosten 0,59 %, Ausschüttungsrendite 12 Monate 3,16 %, Fondsvermögen rund 1,3 Mrd. US-Dollar. Rendite 2026 bis 18.12.: 5,22 % (in US-Dollar), weniger als REET. 2022: −24,3 %. Gemischt, daher 0.",
+      "risiken": [
+        "Deutlich höhere Kosten (0,59 %) als REET (0,14 %) oder VNQ (0,13 %)",
+        "Steigende Zinsen in USA, Euroraum und Japan belasten alle Immobilienaktien",
+        "Fonds rechnet in US-Dollar, zwei Drittel USA: Wechselkursrisiko trotz Euro-Handel",
+        "2026 bisher schwächer als REET (5,22 % gegen 9,63 %); in Zinsjahren starke Verluste möglich (2022: -24,3 %)"
+      ],
+      "chancen": [
+        "Für Privatanleger in Deutschland kaufbar (UCITS, Basisinformationsblatt), Handel in Euro",
+        "Etwas breitere Länderstreuung als REET (USA 66 % statt 74 %, mehr Japan und Asien)",
+        "Regelmäßige Ausschüttungen; nur Firmen mit Dividende von mindestens 2 % (laut Anbieter)",
+        "REITs laut Nareit günstiger bewertet als private Immobilien"
       ]
     },
     {
@@ -71,24 +120,69 @@
         "Bauzinsen seit Oktober um etwa 0,3 Punkte gesunken",
         "Ende des teuren Neubaugeschäfts (BUWOG) kann Kosten senken (Kommentar-Einschätzung)"
       ]
-    },
-    {
-      "ticker": "REET",
-      "stimmung": 0,
-      "begruendung": "REET streut weltweit über viele Immobilien-Aktien, auch US-REITs. Weltweit steigen die Zinsen (Fed, EZB, Bank of Japan auf 1,5 %), was belastet. US-REITs hatten aber ein gutes Jahr 2026, und die breite Streuung über Länder und Sektoren (z. B. Rechenzentren, Logistik) mildert Einzelrisiken. Für einen globalen Gesamtblick fehlen belastbare Daten, daher vorsichtig 0.",
-      "risiken": [
-        "Zinserhöhungen in mehreren großen Wirtschaftsräumen gleichzeitig (USA, Euroraum, Japan)",
-        "Büro- und Gewerbe-Refinanzierung bleibt ein Problem, in den USA und in Europa",
-        "Bewertungen in wenig gehandelten Märkten unsicher (siehe Abschläge bei offenen Immobilienfonds)"
-      ],
-      "chancen": [
-        "Breite Streuung über Länder und Immobilienarten",
-        "US-REITs liefen 2026 besser als der US-Aktienmarkt (laut Altus Group)",
-        "Wenn die Notenbanken pausieren, könnten zinsempfindliche Immobilienwerte profitieren (Ausblick JPMorgan, Meinung)"
-      ]
     }
   ],
   "quellen": [
+    {
+      "titel": "iShares: iShares Global REIT ETF (REET) - Produktseite (Kosten, Länder, Sektoren, Rendite; Daten per 18.-21.12.2026)",
+      "url": "https://www.ishares.com/us/products/268752/ishares-global-reit-etf",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "iShares: iShares Developed Markets Property Yield UCITS ETF (IQQ6) - Produktseite (TER, Länder, Sektoren, Rendite; Daten per 18.-21.12.2026)",
+      "url": "https://www.ishares.com/de/privatanleger/de/produkte/251801/ishares-developed-markets-property-yield-ucits-etf",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Vanguard: Vanguard Real Estate ETF (VNQ) - Fondskennzahlen (Stand 30.11.2026)",
+      "url": "https://investor.vanguard.com/vmf/api/VNQ/characteristic",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "Vanguard: Vanguard Real Estate ETF (VNQ) - Fondsprofil (Kostenquote 0,13 %, Stand 28.05.2026)",
+      "url": "https://investor.vanguard.com/vmf/api/VNQ/profile",
+      "datum": "2026-05-28"
+    },
+    {
+      "titel": "Vanguard: Vanguard Real Estate ETF (VNQ) - größte Positionen (Stand 30.11.2026)",
+      "url": "https://investor.vanguard.com/vmf/api/VNQ/portfolio-holding/stock",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "Freddie Mac: Primary Mortgage Market Survey (30-jährige Hypothek 7,15 %)",
+      "url": "https://www.freddiemac.com/pmms",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Mortgage Professional America: Mortgage rates fall to five-week low despite Fed hike",
+      "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-fall-to-five-week-low-despite-fed-hike/601522",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "CRE Daily via Yahoo Finance: Nareit's 2027 REIT Outlook Leans on Rate and Tech Tailwinds",
+      "url": "https://finance.yahoo.com/real-estate/articles/nareit-2027-reit-outlook-leans-175346340.html",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "The Motley Fool: Treasuries Pay Almost 5%. Are REITs Still Worth Buying in 2027? (Meinung, FFO-Zahlen laut Nareit)",
+      "url": "https://www.fool.com/investing/2026/12/16/treasuries-pay-almost-5-are-reits-still-worth-buying-in-2027/",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "Nation Thailand: Bank of Japan raises interest rate to 1.5%, signals further hikes in 2027 (dritte Erhöhung 2026)",
+      "url": "https://www.nationthailand.com/news/world/40074776",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "FinanzNachrichten.de: Gewerbeimmobilien 2027 - Warum sinkende Kaufpreise nicht zwangsläufig günstigere Mieten bedeuten",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70441727-gewerbeimmobilien-2027-warum-sinkende-kaufpreise-nicht-zwangslaeufig-guenstigere-mieten-bedeuten-222.htm",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Wikipedia: Verordnung (EU) Nr. 1286/2014 (PRIIP-Verordnung) - Folgen für Fonds aus Nicht-EU-Ländern (zuletzt bearbeitet 15.12.2026)",
+      "url": "https://de.wikipedia.org/wiki/PRIIP-Verordnung",
+      "datum": "2026-12-15"
+    },
     {
       "titel": "EZB: Monetary policy decisions, 17 December 2026",
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
@@ -103,11 +197,6 @@
       "titel": "CNBC: 10-year Treasury yield retakes 5%",
       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
       "datum": "2026-12-21"
-    },
-    {
-      "titel": "wallstreet-online: 596 Milliarden Euro - Rekordfinanzierung setzt Bundesanleihen unter Druck (KI-generierter Artikel)",
-      "url": "https://www.wallstreet-online.de/nachricht/21865140-596-milliarden-euro-rekordfinanzierung-bundesanleihen-druck",
-      "datum": "2026-12-20"
     },
     {
       "titel": "Interhyp: Das bedeutet der EZB-Entscheid für die Bauzinsen - Verhandlungsmacht der Käufer steigt (Pressemitteilung)",
@@ -130,17 +219,12 @@
       "datum": "2026-12-21"
     },
     {
-      "titel": "Unternehmeredition: Das Immobilienklima sinkt im vierten Quartal 2026 (IW/ZIA)",
-      "url": "https://www.unternehmeredition.de/das-immobilienklima-sinkt-im-vierten-quartal-2026/",
-      "datum": "2026-12-17"
-    },
-    {
       "titel": "Yahoo Finanzen/Bloomberg: Pfandbriefbank-Chef sieht Immobilienerholung noch in weiter Ferne",
       "url": "https://de.finance.yahoo.com/nachrichten/pfandbriefbank-chef-sieht-immobilienerholung-noch-064313976.html",
       "datum": "2026-12-21"
     },
     {
-      "titel": "Börsen-Zeitung: Was Immobilienfonds wirklich wert sind (Meinung/Analyse)",
+      "titel": "Börsen-Zeitung: Was Immobilienfonds wirklich wert sind (Analyse; Bezahlschranke, Anriss: Milliardenabflüsse, Rücknahmebeschränkungen)",
       "url": "https://www.boersen-zeitung.de/meinung-analyse/was-immobilienfonds-wirklich-wert-sind",
       "datum": "2026-12-21"
     },
@@ -150,7 +234,7 @@
       "datum": "2026-12-16"
     },
     {
-      "titel": "WirtschaftsWoche: Vonovia - Das Neubau-Aus ist kein Untergang für Deutschland (Kommentar) - zuerst am 11.11.2026 erschienen, am 17.12. erneut veröffentlicht",
+      "titel": "WirtschaftsWoche: Vonovia - Das Neubau-Aus ist kein Untergang für Deutschland (Kommentar; Text hinter Bezahlschranke, nur Anriss geprüft: Vonovia wickelt Buwog ab)",
       "url": "https://www.wiwo.de/finanzen/immobilien/vonovia-das-neubau-aus-ist-kein-untergang-fuer-deutschland/100277009.html",
       "datum": "2026-12-17"
     },
@@ -170,16 +254,52 @@
       "datum": "2026-12-21"
     },
     {
-      "titel": "citybiz: Real Estate Stocks Rally as Data Center REITs Surge and 2027 Outlook Brightens (JPMorgan-Ausblick = Meinung) (per curl Fehler 522, per WebFetch lesbar; Hypozins-Aussage = Prognose)",
+      "titel": "citybiz: Real Estate Stocks Rally as Data Center REITs Surge and 2027 Outlook Brightens (JPMorgan-Ausblick = Meinung)",
       "url": "https://www.citybiz.co/article/949493/real-estate-stocks-rally-as-data-center-reits-surge-and-2027-outlook-brightens/",
       "datum": "2026-12-21"
     },
     {
-      "titel": "Bitcoin.com: The Anatomy of Bitcoin's 2026 Bear Market (nur für Leitzins Bank of Japan 1,5 %)",
-      "url": "https://news.bitcoin.com/featured/the-anatomy-of-bitcoins-2026-bear-market-and-the-road-to-2027/",
-      "datum": "2026-12-20"
+      "titel": "Bank of Japan: Change in the Guideline for Money Market Operations (Leitzins rund 1,5 %, gültig ab 21.12.2026)",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "IW Köln: Aktuelle Ergebnisse des ZIA-IW-Immobilienstimmungsindex (ISI) - Immobilienwirtschaft blickt skeptisch auf 2027 (Gutachten mit PDF: -4,9 / Wohnen -15,1 / 87,2 % erwarten steigende Mieten)",
+      "url": "https://www.iwkoeln.de/studien/ralph-henger-michael-voigtlaender-edgar-schmitz-immobilienwirtschaft-blickt-skeptisch-auf-2027.html",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "cash-online: Neubau in der Krise - IW erwartet weniger als 200.000 Wohnungen 2026 (rund 190.000; BBSR-Bedarf 320.000 pro Jahr)",
+      "url": "https://www.cash-online.de/a/neubau-in-der-krise-iw-erwartet-weniger-als-200-000-wohnungen-2026-733810/",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "private banking magazin: JLL-Prognose - Investoren dürften 2027 noch weniger Immobilien kaufen (bis zu 10 % weniger Transaktionsvolumen)",
+      "url": "https://www.private-banking-magazin.de/jll-prognose-immobilien-investmentmarkt-2027/",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "justETF: ETFs aus den USA - Achtung, Stolperfalle? (viele Online-Broker bieten US-ETFs wegen fehlender Basisinformationsblätter nicht mehr an; Hintergrundartikel)",
+      "url": "https://www.justetf.com/de/news/etf/etfs-aus-den-usa.html",
+      "datum": "2023-03-06"
+    },
+    {
+      "titel": "justETF: US-domiciled ETFs - why they are no longer available from many online brokers (PRIIPs/KID; Hintergrundartikel)",
+      "url": "https://www.justetf.com/uk/news/etf/us-domiciled-etfs.html",
+      "datum": "2018-03-28"
     }
   ],
+  "abteilungs_empfehlung": {
+    "ticker": "IQQ6.DE",
+    "begruendung": "Nach Score liegt REET vorn (43,3 vor VNQ 41,7 und IQQ6 40,5), alle drei mit gutem Trend (70) und ohne Abzüge; inhaltlich sind sie ähnlich (zwei Drittel bis drei Viertel USA, rund 5 % Büros, gleiche Zinsrisiken). Entscheidend für Anleger in Deutschland: REET und VNQ sind US-Fonds ohne EU-Basisinformationsblatt und daher wegen der PRIIP-Regeln bei vielen Brokern nicht kaufbar (justETF, Wikipedia). IQQ6 ist ein irischer UCITS-ETF mit KID und Euro-Handel – der umsetzbare Vertreter, obwohl teurer (0,59 % statt 0,14 %) und 2026 schwächer (5,22 % gegen 9,63 %).",
+    "vertrauen": 3,
+    "gegenargumente": [
+      "Niedrigster Score der Top 3 (40,5, also 2,8 Punkte hinter REET) – nach reinen Zahlen ist REET besser",
+      "Gut viermal so hohe Kosten wie REET (0,59 % gegen 0,14 % pro Jahr) und 2026 deutlich schwächere Rendite",
+      "Steigende Zinsen in USA, Euroraum und Japan belasten die ganze Klasse; Dollar-Wechselkursrisiko bleibt",
+      "Ob ein bestimmter Broker REET/VNQ doch anbietet (z. B. für professionelle Kunden), wurde nicht geprüft"
+    ]
+  },
   "geprueft_von_skeptiker": true,
-  "skeptiker_notizen": "Geprüft am 21.12.2026: alle 18 Quellen abgerufen (curl bzw. WebFetch), alle erreichbar und inhaltlich passend; keine Quelle entfernt. Direkt bestätigt: EZB 17.12.2026 Einlagesatz 2,75 %, kein fester Zinspfad (ecb.europa.eu); Fed 9.12.2026 auf 4-4,25 % (federalreserve.gov); US-10J 5,016 % und 83 % Wahrscheinlichkeit Januar-Erhöhung (CNBC); Bund-10J 3,18-3,19 % (wallstreet-online, ftd.de); dritte EZB-Erhöhung 2026 (wallstreet-online, Bloomberg/Yahoo); Interhyp 4,14 %, -0,3 Punkte seit Oktober, Rabatte 3,5 %/5,3 %, knapp 2 % Preisrückgang seit Juli (Presseportal); Topangebote unter 4 % und Dr.-Klein-Prognose (ftd.de); EPX November -0,55/-1,62/-1,64/+1,33 % (cash-online); IW/ZIA -4,9 und Wohnen -15,1, 87,2 % (Unternehmeredition); Altus 14,2 % gegen 4,4 % (Stand 11.12.); CRED iQ 42 %, Büro 60 %, Industrie 7 %, über 640 Mrd. (CRE Daily); Vonovia -26,1 % (Der Aktionär, 16.12.); Mietrechtspaket II am 17.12. (Tagesspiegel); BVI 5,1 Mrd. Abflüsse und vdp-Büropreise -3,9 % (Börsen-Zeitung). Geändert: 'US-Hypothekenzinsen über 7 %' war nicht belegt - jetzt als Prognose ('könnten 2027 über 7 % bleiben', citybiz); Altus-Zahlen auf 'bis 11.12.' präzisiert; 'Immobilienwerte +0,4 %' als NCREIF-Wert für institutionelle Immobilien gekennzeichnet; 185.000 Wohnungen: WiWo-Kommentar vom 11.11.2026 nennt das als Prognose für 2026, IW nennt rund 190.000 (ftd.de) - beides angegeben; '87 % der Firmen' zu '87 % der Bestandshalter im Wohnsegment'; 'Mieten +3 % pro Jahr' zu 'zuletzt rund 3 % über Vorjahr'; Vonovia 'Ausblick gesenkt' zu 'nur untere Hälfte der Spanne'; 'Rechenzentren und Logistik laufen gut' auf belegte Aussagen gekürzt; 'überraschend' entfernt. Quellendaten korrigiert: wallstreet-online 20.12., Börsen-Zeitung 21.12. Unsicherheiten: wallstreet-online und ftd.de sind KI-gestützte Artikel; WiWo-Kommentar ist älter als angegeben; Bank-of-Japan-Satz 1,5 % nur aus Bitcoin.com belegt; für REET gibt es keine eigene globale Datenquelle. Stimmung unverändert: VNQ 0, VNA.DE -1, REET 0."
+  "skeptiker_notizen": "Geprüft (22.12.2026): alle 29 URLs abgerufen. Fed (4–4,25 %), EZB (2,75 % ab 23.12.) und BoJ (1,5 %, ab 21.12.) an Primärquellen bestätigt; BoJ-Mitteilung ergänzt. iShares REET/IQQ6 (Länder aus Seitenquelltext), Vanguard VNQ, Freddie Mac 7,15 %, EPX, Interhyp, Nareit (nur über CRE Daily/Yahoo), Altus, CRED iQ, IW/ZIA (Original-PDF statt gesperrter Unternehmeredition) stimmen. JLL −10 % zusätzlich durch private banking magazin bestätigt. Geändert: 185.000 Wohnungen (WiWo, Bezahlschranke) und 5,1 Mrd. Fondsabflüsse (nicht belegbar) gestrichen; IW 190.000 und BBSR 320.000 jetzt mit cash-online belegt; FedWatch 83 auf 85 % (CNBC); 'drei ETFs 5 % Büros' auf REET/IQQ6 begrenzt; Vonovia 'Rückzug aus Neubau' abgeschwächt; ungenutzte wallstreet-online-Quelle entfernt. PRIIPs: zwei justETF-Artikel (2018/2023, Hintergrund, älter als 4 Wochen) ergänzt; EUR-Lex/Brokerseiten waren nicht abrufbar. Unsicher: ob ein bestimmter Broker REET/VNQ doch anbietet; Vanguard-Kostenquote Stand 28.05.2026; Produktseiten ohne Veröffentlichungsdatum (Datenstand angegeben)."
 }
