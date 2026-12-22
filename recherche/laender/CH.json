@@ -1,0 +1,179 @@
+{
+  "iso2": "CH",
+  "land": "Schweiz",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Die Schweiz bleibt politisch sehr stabil: Der Bundesrat wird nach dem Konkordanzprinzip von allen großen Parteien gebildet, neu kommt Marco Chiesa (SVP) für Guy Parmelin. Die Wirtschaft wächst laut Bund 2026 bis 2028 um je 1,7 %, die Inflation ist mit 1,4 % niedrig, und die Nationalbank hält den Leitzins bei 0 %. Große Streitthemen sind die neuen Verträge mit der EU (Volksabstimmung nicht vor 2028) und mögliche neue US-Zölle von 15 %. Im Oktober 2027 wird das Parlament neu gewählt.",
+  "regierung": {
+    "regierung": "Bundesrat (Allparteienregierung nach Konkordanz) aus SVP, SP, FDP und Mitte; Bundespräsident 2027 Ignazio Cassis (FDP); neu im Bundesrat Marco Chiesa (SVP) als Nachfolger von Guy Parmelin",
+    "naechste_wahl": "2027-10",
+    "hinweis": "Eidgenössische Wahlen am 24. Oktober 2027 (SRF). Im SRG-Wahlbarometer liegt die SVP bei 29,9 %, die SP bei 19,3 %; Mitte und FDP verlieren (swissinfo)."
+  },
+  "themen": [
+    {
+      "thema": "Bundesrat und Parteien",
+      "einschaetzung": "Die Bundesversammlung wählte am 9. Dezember den Tessiner SVP-Ständerat Marco Chiesa im dritten Wahlgang mit 132 Stimmen zum Nachfolger von Guy Parmelin; der Favorit Thomas Aeschi erhielt 78 Stimmen (swissinfo). Die SVP kommt im Wahlbarometer auf einen Rekordwert von 29,9 % (swissinfo).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Verhältnis zur EU",
+      "einschaetzung": "Das EU-Parlament hat dem Vertragspaket Schweiz–EU (Bilaterale III) am 25. November klar zugestimmt (SRF); in der Schweiz berät das Parlament noch, der Parlamentsbeschluss ist für den 19. März 2027 geplant. Die Volksabstimmung kommt nicht vor 2028, die SVP als Hauptgegnerin hat damit mehr Zeit für ihre Kampagne (swissinfo).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Konjunktur",
+      "einschaetzung": "Die Expertengruppe des Bundes (Seco) erwartet für 2026, 2027 und 2028 je 1,7 % BIP-Wachstum, gestützt durch Konsum, Industrie, Bau- und KI-Investitionen sowie einen schwächeren Franken. Die Arbeitslosigkeit soll bis 2028 auf 2,9 % sinken (SRF).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Zinsen und Inflation",
+      "einschaetzung": "Die Nationalbank hält den Leitzins bei 0 %. Die Inflation stieg von 0,8 % im August auf 1,4 % im November, vor allem wegen Energie (SRF). Der Bund erwartet 2027 0,8 % Inflation (SRF/Seco).",
+      "wirkung": 1
+    },
+    {
+      "thema": "US-Zölle",
+      "einschaetzung": "Die US-Regierung schlägt ab nächstem Jahr Zölle von 15 % statt bisher 12,5 % vor; entschieden ist das noch nicht. Der Satz entspricht dem der EU, im Sommer 2025 waren es 39 % nur für die Schweiz (SRF).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Gesundheitskosten",
+      "einschaetzung": "Die mittlere Krankenkassenprämie steigt 2027 um 5,0 %, für Erwachsene auf 487,60 Franken pro Monat (SRF).",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 5,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 1,
+    "begruendung": "Das Konkordanzsystem sorgt für sehr stabile Politik, auch wenn die SVP stärker wird und der Streit um die EU-Verträge zunimmt. Die Wirtschaft wächst solide bei niedriger Inflation und tiefen Zinsen. Risiken sind US-Zölle, die Energiepreise und steigende Gesundheitskosten. Große Streiks oder Unruhen wurden in den Quellen nicht gefunden.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 8.1,
+    "einkommensteuer_spitze_prozent": 11.5,
+    "koerperschaftsteuer_prozent": 20.54,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      14
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Steuern",
+      "text": "Achtung beim Vergleich: Eingetragen sind 11,5 % = nur der Höchstsatz der direkten Bundessteuer. Mit Kantons- und Gemeindesteuern liegt der gesamte Höchstsatz laut PwC je nach Kantonshauptort zwischen 21,9 % und 43,2 %; einen einzelnen Gesamtwert für Zürich nennt PwC nicht (Gemeindefaktoren im Kanton Zürich 0,71 bis 1,28, Stadt Zürich 1,19). Bei Unternehmen liegt der effektive Gesamtsatz (Bund, Kanton, Gemeinde) je nach Standort zwischen 11,66 % und 20,54 %; eingetragen ist der obere Wert.",
+      "quellen_idx": [
+        0,
+        1,
+        14
+      ]
+    },
+    {
+      "thema": "Miete",
+      "text": "Der hypothekarische Referenzzinssatz für Mieten bleibt im Dezember unverändert (1,25 %); laut Marktexperten dürfte er 2027 mindestens einmal steigen, was Mieterhöhungen erlauben würde.",
+      "quellen_idx": [
+        11
+      ]
+    },
+    {
+      "thema": "Gesundheit",
+      "text": "Die Krankenkassenprämien steigen 2027 im Mittel um 5,0 %; am teuersten bleibt das Tessin mit 519,90 Franken pro Monat.",
+      "quellen_idx": [
+        10
+      ]
+    }
+  ],
+  "risiken": [
+    "Neue US-Zölle von 15 % (noch nicht entschieden)",
+    "Unsicherer Ausgang der Volksabstimmung über die EU-Verträge (frühestens 2028)",
+    "Energiepreise und Nahost-Konflikt als Inflationsrisiko",
+    "Steigende Krankenkassenprämien und mögliche Mieterhöhungen 2027"
+  ],
+  "chancen": [
+    "Solides Wachstum von 1,7 % pro Jahr bis 2028 erwartet",
+    "Niedrige Inflation und Leitzins bei 0 %",
+    "Sinkende Arbeitslosigkeit (2,9 % bis 2028)",
+    "Sehr stabile politische Institutionen"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Switzerland: Corporate – Taxes on corporate income",
+      "url": "https://taxsummaries.pwc.com/switzerland/corporate/taxes-on-corporate-income",
+      "datum": "2026-07-01"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Switzerland: Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/switzerland/individual/taxes-on-personal-income",
+      "datum": "2026-07-01"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Switzerland: Corporate – Other taxes (VAT)",
+      "url": "https://taxsummaries.pwc.com/switzerland/corporate/other-taxes",
+      "datum": "2026-07-01"
+    },
+    {
+      "titel": "Seco-Prognose – Schweizer Wirtschaft wächst trotz globaler Risiken (SRF)",
+      "url": "https://www.srf.ch/news/schweiz/seco-prognose-schweizer-wirtschaft-waechst-trotz-globaler-risiken",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Schweizer Geldpolitik – Die SNB hält weiter am Nullzins fest (SRF)",
+      "url": "https://www.srf.ch/news/wirtschaft/schweizer-geldpolitik-die-snb-haelt-weiter-am-nullzins-fest",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "«Lo giuro – ich schwöre es»: Marco Chiesa ist neuer Schweizer Bundesrat (swissinfo)",
+      "url": "https://www.swissinfo.ch/ger/schweizer-politik/im-dritten-wahlgang-marco-chiesa-ist-neuer-schweizer-bundesrat/92510743",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "EU-Verträge erst 2028: Was dieser Aufschub verändert (swissinfo)",
+      "url": "https://www.swissinfo.ch/ger/aussenpolitik/eu-vertr%c3%a4ge-erst-2028-was-dieser-aufschub-ver%c3%a4ndert/92397995",
+      "datum": "2026-11-18"
+    },
+    {
+      "titel": "Was die neu angekündigten US-Zölle für die Schweiz bedeuten (SRF)",
+      "url": "https://www.srf.ch/news/international/erhoehung-bis-zu-15-prozent-was-die-neu-angekuendigten-us-zoelle-fuer-die-schweiz-bedeuten",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "Wahlen 2027 – Grüne Maya Graf tritt 2027 nicht mehr als Ständerätin an (SRF)",
+      "url": "https://www.srf.ch/news/schweiz/wahlen-2027-gruene-maya-graf-tritt-2027-nicht-mehr-als-staenderaetin-an",
+      "datum": "2026-11-19"
+    },
+    {
+      "titel": "SRG-Wahlbarometer: Die Pole gewinnen, die politische Mitte verliert (swissinfo)",
+      "url": "https://www.swissinfo.ch/ger/srg-wahlbarometer%3a-die-pole-gewinnen%2c-die-politische-mitte-verliert/92229501",
+      "datum": "2026-10-16"
+    },
+    {
+      "titel": "Krankenkassenprämien steigen 2027 um 5 Prozent (SRF)",
+      "url": "https://www.srf.ch/news/schweiz/erneuter-anstieg-krankenkassenpraemien-steigen-2027-um-5-prozent",
+      "datum": "2026-09-29"
+    },
+    {
+      "titel": "Schonfrist für Mieterinnen und Mieter beim Referenzzinssatz (finews.ch)",
+      "url": "https://www.finews.ch/news/finanzplatz/74757-referenzzinssatz-dezember-2026-bwo-hypotheken-mieten",
+      "datum": "2026-12-01"
+    },
+    {
+      "titel": "Ignazio Cassis zum Bundespräsidenten gewählt – mit mässigem Resultat (watson)",
+      "url": "https://www.watson.ch/schweiz/bundesrat/812710523-ignazio-cassis-zum-bundespraesidenten-gewaehlt-mit-maessigem-resultat",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Vertragspaket EU-Schweiz – Warum das EU-Parlament klar Ja zum Vertragspaket sagt (SRF)",
+      "url": "https://www.srf.ch/news/international/vertragspaket-eu-schweiz-warum-das-eu-parlament-klar-ja-zum-vertragspaket-sagt",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates (Switzerland: Bund 11,5 %, gesamt 21,9–43,2 % je Kantonshauptort)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-07-01"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Alle Nachrichtenquellen abgerufen: Seco-Prognose (je 1,7 %, Inflation 2027 0,8 %, Arbeitslosigkeit 2,9 % bis 2028), SNB (0 %, Inflation 0,8 %→1,4 %), Chiesa-Wahl (132 Stimmen, Aeschi 78), US-Zölle (15 % statt 12,5 %, 2025: 39 %), Wahlbarometer (SVP 29,9 %, SP 19,3 %), Prämien (+5,0 %, Erwachsene 487,60 Fr., Tessin 519,90 Fr.), Referenzzinssatz 1,25 %, Wahltermin 24.10.2027 – alles bestätigt. Geändert: Aussage 'EU-Parlament hat zugestimmt' war in keiner Quelle belegt → SRF-Quelle vom 25.11. ergänzt (laut SRF nur 13 Gegenstimmen); Daten von drei SRF-Quellen korrigiert (17.12., 19.11., 29.09.). Steuern: PwC nennt keinen kombinierten Zürcher Höchstsatz, daher bleibt 11,5 % (nur Bund) eingetragen, mit deutlichem Hinweis und der PwC-Spanne 21,9–43,2 % (Bund+Kanton+Gemeinde je Kantonshauptort). Politische Stabilität 5 bewusst beibehalten (Konkordanzregierung ohne Koalitionskrisen, geordnete Bundesratswahl). Sozialer Frieden 4: nur Jugend-Klimastreiks im November gefunden. Unsicher: Krankenkassen-Quelle ist älter als 6 Wochen (Hintergrund); 11,5 % ist für Ländervergleiche irreführend niedrig."
+}

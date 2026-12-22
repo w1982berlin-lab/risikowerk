@@ -1,0 +1,197 @@
+{
+  "iso2": "IT",
+  "land": "Italien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Die Regierung von Giorgia Meloni hat ihren letzten Haushalt vor der Parlamentswahl 2027 per Vertrauensabstimmung durch die Abgeordnetenkammer gebracht (Paket von rund 26 Mrd. Euro mit Steuersenkungen); der Senat muss noch zustimmen. Die Wirtschaft wächst nur schwach (Banca d'Italia: 0,7 % für 2027), die Inflation ist wegen hoher Energiepreise hoch (November 5,4 %). Gewerkschaften und Studenten haben im Oktober und November mit Generalstreiks protestiert. Die Mitte-links-Opposition hat sich auf ein gemeinsames Programm geeinigt und liegt in Umfragen knapp vorn.",
+  "regierung": {
+    "regierung": "Rechtskoalition (Fratelli d'Italia, Lega, Forza Italia) unter Ministerpräsidentin Giorgia Meloni (Fratelli d'Italia).",
+    "naechste_wahl": "2027",
+    "hinweis": "Die Legislaturperiode läuft bis September 2027; eine Wahl vor dem 14. April 2027 gilt als sehr unwahrscheinlich (Euronews), ein Termin im Oktober wird nicht ausgeschlossen (la Repubblica). Im Oktober 2026 wurde ein neues Wahlrecht beschlossen, das vom Verfassungsgericht noch gekippt werden könnte. PD und Fünf-Sterne-Bewegung haben am 22.12.2026 ein gemeinsames Wahlprogramm vereinbart (Keystone-SDA)."
+  },
+  "themen": [
+    {
+      "thema": "Haushalt 2027",
+      "einschaetzung": "Die Abgeordnetenkammer stimmte am 21.12.2026 mit 216 zu 134 Stimmen (4 Enthaltungen) in einer Vertrauensabstimmung für den Haushalt; danach muss noch der Senat zustimmen. Das Paket von rund 26 Mrd. Euro enthält Einkommensteuersenkungen (Grenze für den 33-%-Satz steigt von 50.000 auf 55.000 Euro), Steuererleichterungen für Beschäftigte unter 30 und Rente mit 64 für bestimmte Gruppen. Die Opposition kritisiert fehlende Antworten auf Lebenshaltungskosten und Industriekrisen.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wachstum und Arbeitsmarkt",
+      "einschaetzung": "Die Banca d'Italia erwartet 1,0 % Wachstum 2026 (0,9 % arbeitstagbereinigt) und 0,7 % 2027, die OECD 0,8 % für 2026 und 0,6 % für 2027 (ANSA). Die Arbeitslosenquote stieg im Oktober auf 6,5 %, die Jugendarbeitslosigkeit (15–24 Jahre) auf 21,8 %. In einem schweren Energiekrisen-Szenario könnte das Wachstum 2027–29 laut Banca d'Italia insgesamt um 2,5 Prozentpunkte niedriger ausfallen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation und Energie",
+      "einschaetzung": "Die Inflation lag im November laut Istat bei 5,4 % (vorläufig 5,5 %; Oktober 5,5 %), getrieben von Energie (Energiepreise im Oktober +31,9 %). Die Banca d'Italia erwartet 3,4 % für 2026 und 2,8 % für 2027. Laut ENEA steigt Italiens gesamte Energierechnung 2026 auf über 60 Mrd. Euro (+32 %).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Staatsfinanzen",
+      "einschaetzung": "Die EU-Kommission erwartet ein Defizit von 2,9 % des BIP für 2026 (2025: 3,1 %); bestätigen die Endzahlen einen Wert unter 3 %, könnte das EU-Defizitverfahren im Frühjahr 2027 beendet werden. Die Schuldenquote soll 2027 mit 138,8 % ihren Höchststand erreichen. Analysten warnen laut Reuters (Oktober), dass das Wahljahr den Schuldenabbau erschweren kann.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Streiks und Proteste",
+      "einschaetzung": "Am 30.10.2026 und 20.11.2026 gab es landesweite Generalstreiks. Am 30.10. zählte das Innenministerium rund 255.000 Teilnehmer, die Veranstalter über eine Million. Zum Streik am 20.11. rief die Gewerkschaft CGIL auf, mit Kundgebungen auf rund 100 Plätzen im ganzen Land; Schulen und Verkehr waren gestört, in einzelnen Städten gab es Zwischenfälle. Die Gewerkschaften fordern höhere Löhne und mehr Geld für Bildung und Gesundheit.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wohnen und Mieten",
+      "einschaetzung": "Laut Nomisma (13 große Städte) steigen 2026 die Mieten im Schnitt um 3,4 % und die Preise gebrauchter Wohnungen um 2,3 %; die Zahl der Verkäufe sinkt leicht (−1,1 %). Mailand ist die einzige große Stadt mit sinkenden Mieten (−1,1 %).",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Regierung hat eine stabile Mehrheit, und das Defizit soll laut EU-Kommission 2026 unter 3 % fallen; 2027 ist aber Wahljahr und die Opposition liegt in Umfragen knapp vorn. Das Wachstum ist schwach und die Inflation wegen der Energiepreise hoch. Wiederholte Generalstreiks zeigen Unzufriedenheit, die Lage ist aber nicht außer Kontrolle. Insgesamt neutral mit erhöhter Unsicherheit bis zur Wahl.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 22.0,
+    "einkommensteuer_spitze_prozent": 43.0,
+    "koerperschaftsteuer_prozent": 24.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Mieten in den 13 größten Städten 2026 im Schnitt +3,4 % (Genua +6,1 %, Neapel +5,7 %, Mailand −1,1 %), laut Nomisma.",
+      "quellen_idx": [
+        10
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Energie treibt die Inflation: Energiepreise im Oktober 2026 +31,9 % zum Vorjahr; die nationale Energierechnung steigt 2026 laut ENEA auf über 60 Mrd. Euro (+32 %).",
+      "quellen_idx": [
+        6,
+        16
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Zum nationalen Einkommensteuer-Spitzensatz von 43 % (über 50.000 Euro) kommen regionale Zuschläge von meist 1,23–3,33 % und kommunale von 0–0,9 %. Unternehmen zahlen 24 % IRES plus in der Regel 3,9 % regionale Produktionssteuer IRAP; eingetragen sind nur 43 % bzw. 24 % (PwC).",
+      "quellen_idx": [
+        1,
+        2
+      ]
+    }
+  ],
+  "risiken": [
+    "Politische Unsicherheit im Wahljahr 2027, mögliches Kippen des neuen Wahlrechts durch das Verfassungsgericht",
+    "Sehr hohe Staatsschulden (Höchststand 2027 erwartet bei 138,8 % des BIP)",
+    "Energiepreise und Nahost-Konflikt als Belastung für Wachstum und Inflation",
+    "Steigende Arbeitslosigkeit, besonders bei jungen Menschen (21,8 %)"
+  ],
+  "chancen": [
+    "Defizit laut EU-Kommission 2026 unter 3 %, mögliches Ende des EU-Defizitverfahrens im Frühjahr 2027",
+    "Steuerentlastungen für Familien und junge Beschäftigte ab 2027",
+    "Inflation soll laut Banca d'Italia bis 2028 auf 1,7 % sinken"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (Italy)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-07-13"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Italy – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/italy/individual/taxes-on-personal-income",
+      "datum": "2026-07-23"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Italy – Taxes on corporate income",
+      "url": "https://taxsummaries.pwc.com/italy/corporate/taxes-on-corporate-income",
+      "datum": "2026-07-13"
+    },
+    {
+      "titel": "Anadolu: Italian government secures lower house confidence vote on 2027 budget bill",
+      "url": "https://www.aa.com.tr/en/europe/italian-government-secures-lower-house-confidence-vote-on-2027-budget-bill/4166575",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Brussels Signal: Italian Government wins confidence vote on last budget before elections",
+      "url": "https://brusselssignal.eu/2026/12/italian-government-wins-confidence-vote-on-last-budget-before-elections/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Il Sole 24 Ore: Bank of Italy confirms GDP growth for 2026 at 1 per cent",
+      "url": "https://en.ilsole24ore.com/art/bank-of-italy-confirms-2026-gdp-growth-at-1-per-cent-adjusted-for-working-days-to-09-per-cent-AJAj1QqC",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Il Foglio: Inflation rises to 5.5 per cent, but the EU raises its GDP forecasts – Italy could exit the excessive deficit procedure in the spring",
+      "url": "https://www.ilfoglio.it/en/economy/2026/11/17/news/inflation-rises-to-55-per-cent-but-the-eu-raises-its-gdp-forecasts-italy-could-exit-the-excessive-deficit-procedure-in-the-spring--413910",
+      "datum": "2026-11-17"
+    },
+    {
+      "titel": "Yahoo Finance (dpa): Italy's jobless rate rises to 6.5% in October",
+      "url": "https://finance.yahoo.com/economy/articles/italys-jobless-rate-rises-6-123340054.html",
+      "datum": "2026-12-02"
+    },
+    {
+      "titel": "Euronews: Italy approves Meloni's electoral reform in confidence vote ahead of 2027 election",
+      "url": "https://www.euronews.com/2026/10/08/italy-approves-melonis-electoral-reform-in-confidence-vote-ahead-of-2027-election",
+      "datum": "2026-10-08"
+    },
+    {
+      "titel": "bluewin (Keystone-SDA): Center-Left Alliance Forms Ahead of Italian Election to Oppose Meloni",
+      "url": "https://www.bluewin.ch/en/news/center-left-alliance-forms-ahead-of-italian-election-to-oppose-meloni-li.3725120",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Il Sole 24 Ore: Housing: sales expected to fall by 1.1 per cent in 2026. Prices and rents on the rise",
+      "url": "https://en.ilsole24ore.com/art/housing-market-sales-expected-to-fall-by-11-per-cent-by-2026-prices-and-rents-set-to-rise-AJKrd6XC",
+      "datum": "2026-12-01"
+    },
+    {
+      "titel": "Latin Times: Italy's Unrest by Stats – 255,000 strikers on October 30",
+      "url": "https://www.latintimes.com/italy-general-strike-protests-meloni-security-decree-600755",
+      "datum": "2026-11-01"
+    },
+    {
+      "titel": "Euronext (Reuters): Italy's political risks cloud debt reduction hopes amid bond turmoil",
+      "url": "https://live.euronext.com/en/financial-news/italys-political-risks-cloud-debt-reduction-hopes-amid-bond-turmoil",
+      "datum": "2026-10-15"
+    },
+    {
+      "titel": "la Repubblica: The government is banking on the votes of Italians abroad. And it has not ruled out holding elections in October",
+      "url": "https://www.repubblica.it/en/politics/2026/12/19/news/the_government_is_banking_on_the_votes_of_italians_abroad_and_it_has_not_ruled_out_holding_elections_in_october-425809693/",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "B92: Major strike sparks unrest in Italy – incidents in several cities",
+      "url": "https://www.b92.net/english/world/286666/general-strike-in-italy-protests-and-clashes-reported-in-several-cities/vest",
+      "datum": "2026-11-20"
+    },
+    {
+      "titel": "ANSA: Istat – Inflazione novembre a +5,4%, stime riviste al ribasso",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/istat-inflazione-novembre-a-54-stime-riviste-al-ribasso_9354568d-7daa-420a-b1d2-1734f818dde3.html",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "ADI/Prima Pagina News: ENEA – nel 2026 la bolletta energetica italiana supera i 60 miliardi (+32%)",
+      "url": "https://www.primapaginanews.it/adi-news/energia-enea-nel-2026-la-bolletta-energetica-italiana-supera-i-60-miliardi-32-seconda-solo-al-record-del-2022-24479/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "ANSA: L'Ocse – 'L'Italia rallenta nel 2027' (BIP 2026 +0,8 %, 2027 +0,6 %)",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/locse-il-pil-italiano-allo-08-nel-2026-rallenta-allo-06-nel-2027_a2a58b55-607c-465f-b1d6-6043835216c8.html",
+      "datum": "2026-12-04"
+    },
+    {
+      "titel": "Il Messaggero: Meloni vede gli alleati, oggi il vertice di maggioranza (FdI, Lega, Forza Italia)",
+      "url": "https://www.ilmessaggero.it/politica/meloni_manovra_condono_edilizio_banche_lega-9894061.html",
+      "datum": "2026-11-16"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Abgerufen und bestätigt: Anadolu (216:134:4, 26 Mrd., Rente mit 64, unter 30), Brussels Signal (33-%-Grenze 50.000→55.000), Il Sole 24 Ore (Banca d'Italia 1,0/0,9/0,7 %, Inflation 3,4/2,8/1,7 %; Nomisma Mieten +3,4 %, Genua +6,1 %, Neapel +5,7 %, Mailand −1,1 %, Verkäufe −1,1 %), Il Foglio (Oktober-Inflation 5,5 %, Energie +31,9 %, Defizit 2,9 %, Schulden 138,8 %), Yahoo/dpa (6,5 %, Jugend 21,8 %), Euronews (Wahlrecht, Legislatur bis Sept. 2027, 14.04.2027), bluewin/Keystone-SDA (Mitte-links-Programm, knapp vorn), Latin Times (255.000), B92 (CGIL, rund 100 Plätze). Geändert: November-Inflation von 5,5 % auf endgültige 5,4 % korrigiert (Il-Foglio-Quelle betraf Oktober; ANSA/Istat 16.12. ergänzt); zwei MSN-Links (ENEA, OECD) durch Originale ersetzt (Prima Pagina News, ANSA); Reuters-Meldung zur Bankenbesteuerung nicht abrufbar und ohne Zweitquelle → Risiko und Quelle gestrichen; Sun-Sentinel (AP) nicht abrufbar → gestrichen, 'über 100 Städte' auf belegte 'rund 100 Plätze' korrigiert; Koalitionsparteien mit Il Messaggero belegt; Defizit unter 3 % als Prognose formuliert; Steuerhinweis (Regional-/Gemeindezuschläge, IRAP) ergänzt. Unsicher: Euronext/Reuters-Analyse (15.10.) und Wahlrechtsartikel (08.10.) sind älter als 6 Wochen (Hintergrund); Senatsabstimmung zum Haushalt steht noch aus. Arbeitsmarktzahlen über Yahoo-Finance-Kopie einer dpa-Meldung geprüft (Istat-Original nicht separat abgerufen)."
+}

@@ -1,0 +1,164 @@
+{
+  "iso2": "GR",
+  "land": "Griechenland",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Die Regierung von Kyriakos Mitsotakis (Nea Dimokratia) hat eine knappe eigene Mehrheit und hat den Haushalt 2027 mit 158 Stimmen verabschiedet. Neue Aussagen im Prozess um die Spähsoftware Predator setzen die Regierung unter Druck; die Parlamentswahl soll im Frühjahr 2027 stattfinden. Die Wirtschaft wächst um rund 2 % pro Jahr und der Staat erzielt Überschüsse, aber die Inflation ist mit 5,4 % hoch und Wohnen ist im EU-Vergleich besonders teuer.",
+  "regierung": {
+    "regierung": "Alleinregierung der Nea Dimokratia (156 von 300 Sitzen) unter Ministerpräsident Kyriakos Mitsotakis.",
+    "naechste_wahl": "2027",
+    "hinweis": "Mitsotakis kündigte die Wahl am 15.12. für das Frühjahr 2027 an, ohne Datum (Greek Herald); viele seiner Berater erwarten März/April, jedenfalls vor Ostern (Proto Thema). Laut To Vima (14.12., unter Berufung auf Ta Nea) wurden nach den Predator-Aussagen auch vorgezogene Termine im Januar 2027 erwogen. Diskutiert wird eine Wahlrechtsänderung (Sperrklausel 5 % statt 3 %, fester Bonus von 50 Sitzen für den Wahlsieger)."
+  },
+  "themen": [
+    {
+      "thema": "Predator-Abhöraffäre",
+      "einschaetzung": "Der Gründer der Firma Intellexa sagte vor Gericht aus, der Geheimdienst EYP habe die illegale Spähsoftware Predator 2020–2021 gekauft und selbst betrieben. Das widerspricht der bisherigen Darstellung der Regierung. Die Opposition fordert Rücktritte und Misstrauensanträge; ein ND-Abgeordneter kündigte an, nicht mehr anzutreten.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Umfragen",
+      "einschaetzung": "In vier Umfragen vom Dezember liegt die ND klar vorn: 27,7–29 % in den Hochrechnungen (Marc, Palmos Analysis, Metron Analysis), 22,8 % in der Wahlabsicht bei Alco – weit entfernt von einer eigenen Mehrheit. Zweite ist die Partei von Alexis Tsipras (ELAS), dahinter PASOK. PASOK schließt eine Koalition mit der ND aus (Greek Herald). Nach der Wahl könnte deshalb die Regierungsbildung schwierig werden.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wirtschaft und Haushalt",
+      "einschaetzung": "Die Bank of Greece erwartet 2 % Wachstum in jedem Jahr von 2026 bis 2028. Der Haushalt 2027 enthält ein Paket von 2,3 Mrd. Euro mit Steuererleichterungen, Lohnerhöhungen und Hilfen; die EU-Kommission sieht ihn im Einklang mit den Fiskalregeln. Nach dem Auslaufen des EU-Wiederaufbaufonds dürften die Investitionen laut Bank of Greece langsamer wachsen.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation und Energie",
+      "einschaetzung": "Die Inflation lag im November laut ELSTAT bei 5,4 % (Oktober 5,7 %). Erdgas war 100 % teurer als ein Jahr zuvor, Strom 22,2 %, Mieten 7,3 %. Die Bank of Greece erwartet 4,1 % (2026) und 3,4 % (2027).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Streiks",
+      "einschaetzung": "Am 25.11.2026 streikte der öffentliche Dienst (ADEDY) landesweit für höhere Löhne und mehr Geld für Gesundheit und Bildung; Fähren und Flüge fielen aus, in Athen demonstrierten rund 15.000 Menschen. Am Tag der Haushaltsabstimmung gab es weitere Streiks und Proteste.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wohnkosten",
+      "einschaetzung": "Laut Eurostat geben griechische Haushalte 35 % ihres verfügbaren Einkommens für Wohnen aus (EU: 19 %), der höchste Wert in der EU. \"Wohnen\" wurde zum griechischen Wort des Jahres 2026 gewählt.",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Wirtschaft wächst stabil um rund 2 % und der Staat erzielt Haushaltsüberschüsse. Politisch steigt die Unsicherheit: Abhöraffäre, Wahl im Frühjahr 2027 und Umfragen ohne klare Mehrheit. Hohe Inflation und sehr hohe Wohnkosten belasten die Haushalte und führen zu Streiks. Insgesamt neutral.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 24.0,
+    "einkommensteuer_spitze_prozent": 44.0,
+    "koerperschaftsteuer_prozent": 22.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Wohnkosten (Miete/Kredit, Nebenkosten) machen laut Eurostat 35 % des verfügbaren Einkommens aus, fast doppelt so viel wie im EU-Schnitt (19 %). Mieten stiegen im November 2026 um 7,3 % zum Vorjahr.",
+      "quellen_idx": [
+        9,
+        8
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Im November 2026 kostete Erdgas 100 % mehr als ein Jahr zuvor, Strom 22,2 % und Heizöl 23,7 % mehr (ELSTAT).",
+      "quellen_idx": [
+        8
+      ]
+    }
+  ],
+  "risiken": [
+    "Abhöraffäre und mögliche vorgezogene Wahl",
+    "Schwierige Regierungsbildung nach der Wahl 2027, da keine Partei eine Mehrheit erwarten kann",
+    "Hohe Inflation und Energiepreise",
+    "Weniger Investitionen nach dem Ende des EU-Wiederaufbaufonds"
+  ],
+  "chancen": [
+    "Stabiles Wachstum von rund 2 % pro Jahr bis 2028",
+    "Haushaltsüberschüsse und EU-konformer Haushalt 2027",
+    "Entlastungspaket von 2,3 Mrd. Euro für 2027"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (Greece)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-09-08"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates (Greece)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-09-08"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates (Greece)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-09-08"
+    },
+    {
+      "titel": "Greek Herald: Greece approves 2027 budget as PM again rejects calls for early election",
+      "url": "https://greekherald.com.au/news/greece-approves-2027-budget-as-pm-again-rejects-calls-for-early-election/",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "To Vima: Greece Spyware Scandal Puts Mitsotakis Government Under Pressure",
+      "url": "https://www.tovima.com/politics/greece-spyware-scandal-puts-mitsotakis-government-under-pressure/",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Proto Thema: Greece's political landscape through four polls",
+      "url": "https://en.protothema.gr/2026/12/18/greeces-political-landscape-through-four-polls-new-democracy-is-losing-voters-but-neither-tsipras-nor-androulakis-is-winning-them-over/",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Proto Thema: Mitsotakis weighs changes to Greece's electoral law as polls offer clues to election timing",
+      "url": "https://en.protothema.gr/2026/12/21/mitsotakis-weighs-changes-to-greeces-electoral-law-as-polls-offer-clues-to-election-timing-and-government-fortunes/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Euro2day: Bank of Greece – 2% growth through 2028, but challenges remain",
+      "url": "https://www.euro2day.gr/en/article/2385800/bank-of-greece-2-growth-through-2028-but-challenge",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Keep Talking Greece: Inflation in Greece still over 5.4% also in November (ELSTAT)",
+      "url": "https://www.keeptalkinggreece.com/2026/12/09/inflation-greece-november-2026/",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Greek City Times: Greece Leads EU in Housing Costs as Households Spend 35% of Income (Eurostat)",
+      "url": "https://greekcitytimes.com/2026/12/17/greece-housing-costs-highest-eu-35-percent-income/",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Cyprus Mail (Reuters): Thousands demonstrate across Greece in strike over wages, public services",
+      "url": "https://cyprus-mail.com/2026/11/25/thousands-demonstrate-across-greece-in-strike-over-wages-public-services",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "Proto Thema: European Commission gives green light to Greece's 2027 budget",
+      "url": "https://en.protothema.gr/2026/11/24/european-commission-gives-green-light-to-greeces-2027-budget-greece-is-compliant-with-fiscal-rules-reservations-over-investment-growth-and-inflation/",
+      "datum": "2026-11-24"
+    },
+    {
+      "titel": "To Vima: 'Housing' Is Greece's Word of the Year for 2026",
+      "url": "https://www.tovima.com/society/housing-is-greeces-word-of-the-year-for-2026/",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Fakti: Strikes and Protests in Greece on Budget Vote Day",
+      "url": "https://fakti.bg/en/world/1111574-strikes-and-protests-in-greece-on-budget-vote-day",
+      "datum": "2026-12-15"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Abgerufen und bestätigt: Greek Herald (158 Stimmen, 156 ND-Sitze, Wahl im Frühjahr 2027, PASOK schließt Koalition aus), To Vima (Dilian: EYP betrieb Predator Mitte 2020 bis Ende 2021; Januar-Termine erwogen; ND-Abgeordneter tritt nicht mehr an), Proto Thema (vier Umfragen; Wahlrechtsdebatte 5 %/50 Sitze; März/April), Euro2day/Bank of Greece (2 % bis 2028, Inflation 4,1/3,4 %, weniger Investitionen nach RRF), Keep Talking Greece/ELSTAT (5,4 %/5,7 %, Erdgas +100 %, Strom +22,2 %, Mieten +7,3 %, Heizöl +23,7 %), Greek City Times/Eurostat (35 %/19 %), Cyprus Mail/Reuters (ADEDY-Streik, ~15.000 Demonstranten, Fähren/Flüge), EU-Kommission (Haushalt regelkonform), 2,3 Mrd. Paket, Wort des Jahres, Fakti (Streiks am Abstimmungstag). PwC 24/44/22 %. Geändert: Datum Euro2day 20.12.→21.12.; Umfragespanne präzisiert (22,8 % ist Wahlabsicht, nicht Hochrechnung); Wahlhinweis mit Quellen versehen. Unsicher: Lage um Predator-Affäre und Wahltermin kann sich schnell ändern; Fakti.bg und Keep Talking Greece sind kleinere Medien; die ELSTAT-Zahlen wurden nur über Keep Talking Greece geprüft, nicht im ELSTAT-Original."
+}

@@ -1,0 +1,173 @@
+{
+  "iso2": "CY",
+  "land": "Zypern",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Zypern hat ein Präsidialsystem: Präsident Nikos Christodoulides führt die Regierung, die nächste Präsidentenwahl ist 2028. Bei der Parlamentswahl im Mai 2026 legte die rechtsextreme ELAM stark zu, neue Anti-Korruptions- und Protestparteien zogen ein. Die Wirtschaft wächst kräftig (EU-Kommission: 3,4 % für 2026) und der Staat erzielt hohe Überschüsse, der Tourismus litt 2026 aber unter dem Nahost-Krieg. Wohnen wird teurer, die Inflation lag im November bei 4,6 %.",
+  "regierung": {
+    "regierung": "Präsident Nikos Christodoulides (Präsidialsystem, Präsident ist zugleich Regierungschef). Im Parlament (56 Sitze) sind seit Mai 2026 DISY, AKEL, ELAM, DIKO, ALMA und Direkte Demokratie vertreten.",
+    "naechste_wahl": "2028",
+    "hinweis": "2028 ist die Präsidentenwahl; das Parlament wurde am 24.05.2026 gewählt (DISY 27,2 %, AKEL 23,8 %, ELAM 11 %). Der Haushalt 2027 wurde mit 35 zu 18 Stimmen (DISY, DIKO, ELAM, ALMA dafür; AKEL und Direkte Demokratie dagegen) beschlossen."
+  },
+  "themen": [
+    {
+      "thema": "Politik und Parlament",
+      "einschaetzung": "Die Parlamentswahl im Mai 2026 drehte sich um Korruption und Lebenshaltungskosten. ELAM verbesserte sich von 6,8 % auf 11 %, die Anti-Korruptionspartei ALMA erhielt rund 6 %, die Partei des Influencers Fidias Panayiotou 5,4 %. Trotz der Zersplitterung kam der Haushalt 2027 klar durch.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wachstum und Staatsfinanzen",
+      "einschaetzung": "Die EU-Kommission hob ihre Wachstumsprognose für 2026 von 2,3 % auf 3,4 % an, für 2027 erwartet sie 3,0 % (Kiprinform). Die Zentralbank Zyperns ist vorsichtiger (2,9 % für 2026, Politis), Morningstar DBRS rechnet mit 2,7 % (2027) und 2,9 % (2028). Der Haushaltsüberschuss lag 2025 bei 3,6 % des BIP, der höchste im Euroraum; 2026 dürfte das 3-%-Ziel übertroffen werden (Cyprus Mail).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Tourismus",
+      "einschaetzung": "Bis November 2026 kamen 4,124 Mio. Touristen, 5,8 % weniger als im Vorjahr. Die Regierung nennt den Nahost-Konflikt, höhere Preise und Änderungen im Flugverkehr als Gründe. Die Hotelauslastung im Winter sank auf rund 40 %; für 2027 wird vorsichtig mit Erholung gerechnet.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Inflation und Zinsen",
+      "einschaetzung": "Die harmonisierte Inflation sank im November auf 4,6 % (Oktober 5,4 %); die Zentralbank erwartet 3,6 % für 2026 und 2,8 % für 2027. Die EZB hat im Dezember die Zinsen zum dritten Mal 2026 erhöht, das verteuert variable Kredite; nur 10 % der neuen Wohnungskredite im Oktober hatten variable Zinsen (Politis).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wohnen",
+      "einschaetzung": "Die Hauspreise stiegen im 2. Quartal 2026 um 7,9 % zum Vorjahr (EU: 4,7 %), die Mieten bleiben hoch. Laut Eurostat geben zyprische Haushalte allerdings nur 11 % ihres verfügbaren Einkommens für Wohnen aus, der niedrigste Wert in der EU.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Streiks und Zypernfrage",
+      "einschaetzung": "Am 18.12.2026 streikten die Hafenarbeiter in Limassol und Larnaka 24 Stunden wegen eines ausgelaufenen Tarifvertrags; die Handelskammer forderte strengere Streikregeln. In der Zypernfrage berichtet Christodoulides, Erdoğan habe ein Vierertreffen vorgeschlagen und dann wieder zurückgezogen.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 1,
+    "begruendung": "Zypern hat eines der stärksten Wachstums- und Überschussprofile im Euroraum. Politisch ist das Parlament zersplitterter und die rechtsextreme ELAM stärker geworden, der Haushalt kam aber klar durch. Risiken sind die Nähe zum Nahost-Konflikt, der Tourismus-Rückgang und die ungelöste Zypernfrage. Insgesamt leicht positiv.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 19.0,
+    "einkommensteuer_spitze_prozent": 35.0,
+    "koerperschaftsteuer_prozent": 15.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Hauspreise im 2. Quartal 2026 +7,9 % zum Vorjahr (EU: +4,7 %); Mieten bleiben laut Eurostat und Cystat auf hohem Niveau.",
+      "quellen_idx": [
+        10
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Kraftstoffe waren im November 2026 laut Eurostat um 26,1 % teurer als ein Jahr zuvor, obwohl Benzin zuletzt billiger wurde.",
+      "quellen_idx": [
+        14
+      ]
+    }
+  ],
+  "risiken": [
+    "Nähe zum Nahost-Konflikt, Folgen für Tourismus und Energiepreise",
+    "Zersplittertes Parlament und Erstarken der rechtsextremen ELAM",
+    "Ungelöste Zypernfrage",
+    "Steigende Hauspreise"
+  ],
+  "chancen": [
+    "Hohes Wachstum (EU-Kommission: 3,4 % 2026, 3,0 % 2027)",
+    "Größter Haushaltsüberschuss im Euroraum",
+    "Niedrige Wohnkostenbelastung im EU-Vergleich (11 % des Einkommens)"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (Cyprus)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-08-04"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Cyprus – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/cyprus/individual/taxes-on-personal-income",
+      "datum": "2026-08-04"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates (Cyprus: 15 % ab 01.01.2026)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-08-04"
+    },
+    {
+      "titel": "Yahoo News (Reuters): Far right and newcomers make gains in Cyprus election",
+      "url": "https://www.yahoo.com/news/politics/articles/cyprus-votes-parliament-corruption-living-082915036.html",
+      "datum": "2026-05-24"
+    },
+    {
+      "titel": "Politis: Parliament Passes Cyprus' €14.4bn Budget for 2027",
+      "url": "https://en.politis.com.cy/news/economy/1085053/parliament-passes-cyprus-eur144bn-budget-for-2027",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "Kiprinform: Neofytou, presidential candidate, to meet all party leaders ahead of the 2028 election",
+      "url": "https://www.kiprinform.com/en/news/neofytou-presidential-candidate-to-meet-all-party-leaders-ahead-of-the-2028-election/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Kiprinform: Keravnos says Commission raised Cyprus's 2026 growth forecast to 3.4%",
+      "url": "https://www.kiprinform.com/en/news/keravnos-says-commission-raised-cypruss-2026-growth-forecast-to-3-4/",
+      "datum": "2026-11-18"
+    },
+    {
+      "titel": "Cyprus Mail: Cyprus economy forecast to outpace eurozone with growth nearing 3 per cent",
+      "url": "https://cyprus-mail.com/2026/12/22/cyprus-economy-forecast-to-outpace-eurozone-with-growth-nearing-3-per-cent",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Cyprus Mail: Cyprus eyes 2027 tourism rebound after a bruising 2026",
+      "url": "https://cyprus-mail.com/2026/12/22/cyprus-eyes-2027-tourism-rebound-after-a-bruising-2026",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Politis: ECB Rate Hike Signals Inflation Pressures Will Persist in Cyprus",
+      "url": "https://en.politis.com.cy/news/economy/1086607/ecb-rate-hike-signals-inflation-pressures-will-persist-in-cyprus",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "Cyprus Mail: Soaring property prices and stubborn rents push Cyprus housing affordability to the brink",
+      "url": "https://cyprus-mail.com/2026/10/02/soaring-property-prices-and-stubborn-rents-push-cyprus-housing-affordability-to-the-brink",
+      "datum": "2026-10-02"
+    },
+    {
+      "titel": "Greek City Times: Greece Leads EU in Housing Costs (Eurostat; Cyprus lowest with 11%)",
+      "url": "https://greekcitytimes.com/2026/12/17/greece-housing-costs-highest-eu-35-percent-income/",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Cyprus Mail: Port workers go on strike, complaining of being overworked",
+      "url": "https://cyprus-mail.com/2026/12/18/port-workers-go-on-strike-complaining-of-being-overworked",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Kibris Postasi: Christodoulides – Erdoğan Proposed Four-Party Meeting, Then Backtracked",
+      "url": "https://www.kibrispostasi.com/c140-DAILY_NEWS/n623219-christodoulides-erdogan-proposed-fourparty-meeting-then-backtracked",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Cyprus Mail: Petrol prices drop in Cyprus, yet diesel inches up and annual costs stay steep (Eurostat)",
+      "url": "https://cyprus-mail.com/2026/12/22/petrol-prices-drop-in-cyprus-yet-diesel-inches-up-and-annual-costs-stay-steep",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Cyprus Mail: Dockworkers/Limassol port workers to strike for 24 hours on Friday",
+      "url": "https://cyprus-mail.com/2026/12/15/limassol-port-workers-to-strike-for-24-hours-on-friday",
+      "datum": "2026-12-15"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Abgerufen und bestätigt: Yahoo/Reuters zur Wahl vom 24.05.2026 (DISY 27,2 %, AKEL 23,8 %, ELAM 11 % nach 6,8 %, ALMA ~6 %, Direkte Demokratie 5,4 %), Politis (Haushalt 35:18, Abstimmungsverhalten der Parteien; EZB-Zinserhöhung, Inflation 4,6/5,4 %, Prognose 3,6/2,8 %, 10 % variable Kredite), Kiprinform (Präsidentenwahl 2028; Kommission 3,4 %/3,0 %), Cyprus Mail (DBRS 2,7/2,9 %, Überschuss 2025 3,6 % höchster im Euroraum; 4,124 Mio. Touristen −5,8 %, Hotelauslastung ~40 %; Hauspreise +7,9 % vs. EU +4,7 %; Hafenstreik 18.12. und Forderung der Handelskammer Keve; Kraftstoffe +26,1 %), Greek City Times/Eurostat (11 %, niedrigster EU-Wert), Kibris Postasi (Erdoğan-Vorschlag), PwC (19/35/15 %). Geändert: Zentralbankprognose (2,9 %) zur Einordnung ergänzt, EZB-Satz präzisiert (dritte Erhöhung 2026 im Dezember), Quelle zur Hafenstreik-Ankündigung ergänzt. Sozialer Frieden: Kurzsuche fand nur den 24-Stunden-Hafenstreik – Wert 4 beibehalten. Unsicher: Wahlquelle ist Yahoo-Kopie einer Reuters-Meldung (Original nicht abrufbar) und als Hintergrund älter als 6 Wochen; Wohnkosten-Artikel (02.10.) ebenfalls älter."
+}

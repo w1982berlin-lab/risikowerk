@@ -1,0 +1,141 @@
+{
+  "iso2": "LU",
+  "land": "Luxemburg",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Luxemburg wird stabil von einer Koalition aus CSV und DP unter Premier Luc Frieden regiert; 53 % der Wähler bewerten die Regierungsarbeit positiv. Das Statistikamt Statec erwartet 1,9 % Wachstum 2027 und 2,3 % 2028, die Inflation lag im November bei nur 2 %. Größte Sorge der Bevölkerung ist das Wohnen: Kein anderes EU-Land nennt es so oft als wichtigstes Problem. Mit den Gewerkschaften gibt es Streit um Gehaltsabkommen im öffentlichen Dienst.",
+  "regierung": {
+    "regierung": "Koalition aus CSV und DP, Premierminister Luc Frieden (CSV)",
+    "naechste_wahl": "2028",
+    "hinweis": "Nächste Parlamentswahl 2028 (Paperjam). Laut Politmonitor (Ilres für RTL und Luxemburger Wort) bewerten 53 % die Arbeit der Koalition positiv, im Juni waren es 49 %."
+  },
+  "themen": [
+    {
+      "thema": "Regierung",
+      "einschaetzung": "Frieden zieht eine positive Bilanz für 2026 und nennt die politische Stabilität einen Standortvorteil, im Vergleich zu Regierungskrisen in Nachbarländern. Seine persönliche Beliebtheit sinkt aber leicht (Paperjam).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Konjunktur",
+      "einschaetzung": "Statec erwartet nach 1,3 % im Jahr 2026 ein Wachstum von 1,9 % 2027 und 2,3 % 2028. Der Finanzsektor profitiert von Marktbewertungen und höheren Zinsen; Konsum und Investitionen sollen 2027 das Wachstum tragen. Industrie und Bau bleiben schwach, die Arbeitslosigkeit liegt um 6,5 % (L'essentiel).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation und Lohnindexierung",
+      "einschaetzung": "Die Inflation lag im November bei 2 % (Euroraum 4 %). Statec erwartet im Hauptszenario 2,3 % für 2026 und 2,5 % für 2027 und 2028; die nächste Indextranche (automatische Lohnerhöhung) wird im 2. Quartal 2027 erwartet, bei anhaltenden Störungen in der Straße von Hormus schon im 1. Quartal (L'essentiel). Ein Anstieg des Brent-Ölpreises um 7–8 Dollar könnte laut Statec direkt 1 % zusätzliche Inflation bringen; eine Korrektur bei KI-bezogenen Bewertungen wäre ein weiteres Risiko (RTL).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wohnen",
+      "einschaetzung": "64 % der Befragten nennen Wohnen als wichtigstes nationales Problem – der höchste Wert in der EU (Schnitt 17 %). Die Lebenszufriedenheit ist mit 94 % trotzdem sehr hoch (EU 85 %) (Eurobarometer). Kaufpreise stiegen im 3. Quartal 2026 um 2,7 % zum Vorjahr, angebotene Mieten um 2,3 % (Observatoire de l'habitat).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Gewerkschaften und Sozialpartner",
+      "einschaetzung": "Die Gewerkschaft OGBL kritisiert, dass sie von Gehaltsverhandlungen im öffentlichen Dienst ausgeschlossen bleibt, und sieht die Gehälter von 75.000 Beschäftigten (u. a. Gesundheit, Soziales, Gemeinden, Bahn, Post) in Gefahr (L'essentiel). Die Energie-Hilfen aus dem Dialog mit den Sozialpartnern wurden bis Ende 2027 verlängert, der Mindestlohn steigt am 1. Januar um 3,8 % (Paperjam).",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 4,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 4,
+    "ki_gesamt": 1,
+    "begruendung": "Die Koalition ist stabil und wieder mehrheitlich beliebt. Statec erwartet steigendes Wachstum bei moderater Inflation, und die automatische Lohnindexierung schützt die Kaufkraft. Hauptproblem bleiben die sehr hohen Wohnkosten; mit den Gewerkschaften gibt es Streit, aber keine großen Streiks in den Quellen.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 17.0,
+    "einkommensteuer_spitze_prozent": 42.0,
+    "koerperschaftsteuer_prozent": 23.87,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Angebotene Mieten für Wohnungen stiegen im 3. Quartal 2026 um 2,3 % zum Vorjahr (etwas weniger als die Inflation von 2,4 %); möblierte Zimmer +4,2 %, laufende Mietverträge +1,3 % (Observatoire de l'habitat).",
+      "quellen_idx": [
+        6
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Auf die Einkommensteuer (8–42 %) kommt ein Solidaritätszuschlag von 7 % der Steuer (9 % bei hohen Einkommen). Der kombinierte Unternehmenssteuersatz von 23,87 % gilt für Luxemburg-Stadt (16 % Körperschaftsteuer plus Zuschlag plus Gewerbesteuer 6,75 %). Ab 2027 steigt die Steuergutschrift für Mindestlohnempfänger, die CNS-Beiträge steigen von 5,60 % auf 5,85 %.",
+      "quellen_idx": [
+        0,
+        1,
+        9
+      ]
+    }
+  ],
+  "risiken": [
+    "Sehr hohe Wohnkosten, größte Sorge der Bevölkerung",
+    "Energiepreise und Ölpreis als Inflationsrisiko",
+    "Abhängigkeit vom Finanzsektor (Risiko bei Korrektur an den Märkten, auch bei KI-Bewertungen)",
+    "Streit mit Gewerkschaften über Gehälter im öffentlichen Dienst"
+  ],
+  "chancen": [
+    "Stabile Regierung bis zur Wahl 2028",
+    "Wachstum soll auf 1,9 % (2027) und 2,3 % (2028) steigen",
+    "Niedrigere Inflation als im Euroraum, automatische Lohnindexierung",
+    "Steuerentlastungen und höherer Mindestlohn ab 2027"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Luxembourg: Corporate – Taxes on corporate income",
+      "url": "https://taxsummaries.pwc.com/luxembourg/corporate/taxes-on-corporate-income",
+      "datum": "2026-07-31"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Luxembourg: Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/luxembourg/individual/taxes-on-personal-income",
+      "datum": "2026-08-03"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Luxembourg: Corporate – Other taxes (VAT)",
+      "url": "https://taxsummaries.pwc.com/luxembourg/corporate/other-taxes",
+      "datum": "2026-07-31"
+    },
+    {
+      "titel": "Luc Frieden: «2026 a été une bonne année pour le Luxembourg» (Paperjam)",
+      "url": "https://paperjam.lu/article/luc-frieden-2026-a-ete-une-bonne-annee-pour-le-luxembourg",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "PIB, inflation, chômage: le Statec dévoile ses prévisions pour 2027 et 2028 (L'essentiel)",
+      "url": "https://www.lessentiel.lu/fr/story/luxembourg-l-index-pourrait-tomber-des-le-premier-trimestre-2027-103682260",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Le Statec prévoit une croissance proche de 2 % en 2027 et 2028 (RTL Infos)",
+      "url": "https://infos.rtl.lu/news/luxembourg/le-statec-prevoit-une-croissance-proche-de-2-en-2027-et-2028-1359761853",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Marché immobilier résidentiel au 3e trimestre 2026 (Gouvernement du Luxembourg, Observatoire de l'habitat)",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/17-rapports-logement.html",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Eurobaromètre 106 : une forte satisfaction de vie au Luxembourg, néanmoins le logement suscite les plus fortes préoccupations de l'UE (Commission européenne)",
+      "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/eurobarometre-106-une-forte-satisfaction-de-vie-au-luxembourg-neanmoins-le-logement-suscite-les-plus-2026-12-18_fr",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "OGBL contre Wilmes: 75 000 salariés menacés par la remise en question de l'accord (L'essentiel)",
+      "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-75-000-salaries-exclus-l-ogbl-s-en-prend-au-ministre-wilmes-103687674",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Salaire, taxes, transports... On vous explique ce qui change pour vous en 2027 au Luxembourg (RTL Infos)",
+      "url": "https://infos.rtl.lu/news/luxembourg/on-vous-explique-tout-ce-qui-change-pour-vous-en-2027-au-luxembourg-1604473362",
+      "datum": "2026-12-21"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Alle Quellen abgerufen und Zahlen bestätigt: Paperjam (Politmonitor 53 %/49 %, Wahl 2028, Mindestlohn +3,8 %, Energiehilfen bis Ende 2027), L'essentiel/Statec (BIP 1,3/1,9/2,3 %, Inflation 2 % im Nov., Euroraum 4 %, Prognose 2,3/2,5 %, Indextranche Q2 2027, Arbeitslosigkeit ~6,5 %), RTL (Ölpreis +7–8 $ → +1 %, Szenario KI-Korrektur), Observatoire de l'habitat (Kaufpreise +2,7 %, Angebotsmieten +2,3 %, Zimmer +4,2 %, laufende Verträge +1,3 %), Eurobarometer (64 %/17 %, Zufriedenheit 94 %/85 %), OGBL (75.000 Beschäftigte), RTL 2027 (CNS 5,60→5,85 %, Steuergutschrift Mindestlohn steigt), PwC (17/42 % + Solidaritätszuschlag 7/9 %, 23,87 % kombiniert Luxemburg-Stadt). Geändert: nur Präzisierung beim Inflations-Thema (Brent, Hauptszenario, KI-Risiko als belegter Statec-Hinweis). Sozialer Frieden 4: nur Gewerkschaftsstreit (OGBL) um Gehaltsabkommen, keine Streiks in den Quellen. Unsicher: Einkommensteuer-Spitzensatz 42 % ohne Solidaritätszuschlag (mit 9 % Zuschlag effektiv höher) – im Steuerhinweis erklärt."
+}

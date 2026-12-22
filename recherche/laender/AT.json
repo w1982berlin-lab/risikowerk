@@ -1,0 +1,191 @@
+{
+  "iso2": "AT",
+  "land": "Österreich",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Österreich wird von einer Dreierkoalition aus ÖVP, SPÖ und NEOS unter Kanzler Christian Stocker regiert. Die Regierung hat vor Weihnachten Reformen beschlossen (Sozialhilfe, Wehrdienst), bleibt aber unbeliebt; die oppositionelle FPÖ liegt in Umfragen bei knapp 40 %. Die Wirtschaft erholt sich langsam, die Inflation ist mit 3,1 % aber noch hoch, und die realen Einkommen sinken 2026. Das Budget steht unter EU-Aufsicht (Defizitverfahren), liegt laut EU-Kommission aber im Plan.",
+  "regierung": {
+    "regierung": "Koalition aus ÖVP, SPÖ und NEOS, Bundeskanzler Christian Stocker (ÖVP)",
+    "naechste_wahl": "2029",
+    "hinweis": "Nationalratswahl regulär 2029 (IPG-Journal; letzte Wahl 2024, fünfjährige Legislaturperiode). In der SPÖ wechselt die Führung: Laut Heute wird Finanzminister Markus Marterbauer 2027 SPÖ-Vizekanzler, Andreas Babler ist noch im Amt."
+  },
+  "themen": [
+    {
+      "thema": "Regierung und Umfragen",
+      "einschaetzung": "Die FPÖ führt seit Jahren die Umfragen an, zuletzt mit knapp 40 %; ÖVP und SPÖ kommen kaum über 20 % (Der Standard). In der Kanzlerfrage liegt FPÖ-Chef Herbert Kickl bei 33 %, Kanzler Stocker bei 23 % (Unique Research für Heute). Laut NZZ arbeitet die Koalition solide, bleibt aber hinter den eigenen Ansprüchen zurück.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Reformen: Sozialhilfe, Wehrdienst, Migration",
+      "einschaetzung": "Der Nationalrat hat eine bundesweit einheitliche Sozialhilfe beschlossen; Bürger aus Drittstaaten müssen künftig Integrationsbereitschaft nachweisen, um die volle Leistung zu bekommen. Zum sechsmonatigen Grundwehrdienst kommen wieder drei Monate Truppenübungen (NZZ). Die FPÖ lehnt beide Reformen ab (ORF).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Konjunktur",
+      "einschaetzung": "WIFO und IHS erwarten für 2026 0,9 bzw. 0,8 % Wachstum und für 2027 1,4 % (WIFO) bzw. 1,0 % (IHS). Exporte und Industrie tragen die Erholung; die real verfügbaren Haushaltseinkommen sinken 2026 laut WIFO um 1,8 % (ORF).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Inflation und Energie",
+      "einschaetzung": "Die Inflation lag im November bei 3,1 % (Oktober 3,6 %). Wohnen, Wasser und Energie stiegen um 5,1 %, Gas um 17,3 %, Heizöl um 55,6 %; Strom wurde 6,3 % billiger (Statistik Austria laut Salzburg24). WIFO erwartet 2027 2,4 %, IHS 2,6 % Inflation; Gas- und Stromtarife für Haushalte verteuern sich erst 2027 (ORF). Die Spritpreisbremse ist im Dezember ausgelaufen (Der Standard).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Arbeitsmarkt",
+      "einschaetzung": "Die Arbeitslosenquote (nationale Definition) stieg seit 2023 von 6,4 % auf 7,6 % im Jahr 2026. WIFO und IHS erwarten für 2027 einen leichten Rückgang auf 7,5 bzw. 7,4 % (ORF).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Staatsfinanzen",
+      "einschaetzung": "Österreich ist im EU-Defizitverfahren. Die EU-Kommission sieht das Land auf Kurs und plant keine weiteren Schritte; sie erwartet ein Defizit von 4,0 % des BIP 2026 und 3,6 % 2027 und 2028 (ORF). Der Fiskalrat empfiehlt erstmals, das Pensionsantrittsalter an die Lebenserwartung zu koppeln; die Pensionsausgaben steigen bis 2031 auf 43,5 Mrd. Euro (Kurier).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Tarifkonflikt im Handel",
+      "einschaetzung": "Nach gescheiterten Kollektivvertragsverhandlungen gab es Anfang Dezember österreichweit ein- bis dreistündige Warnstreiks im Handel (rund 420.000 Angestellte betroffen). Am 15. Dezember einigten sich die Sozialpartner auf ein Gehaltsplus von 2,9 % ab Jänner 2027 (ORF).",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Koalition arbeitet und beschließt Reformen, ist aber unbeliebt, während die FPÖ bei knapp 40 % liegt und laut IPG-Journal bei der Wahl 2029 als Favoritin gilt. Die Wirtschaft erholt sich nur langsam, die Inflation liegt noch über 3 %, und die realen Einkommen sinken. Das Budget muss weiter saniert werden. Im Handel gab es im Dezember kurze Warnstreiks, der Konflikt wurde aber mit einem Kompromiss beendet; größere Unruhen wurden nicht gefunden.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 20.0,
+    "einkommensteuer_spitze_prozent": 55.0,
+    "koerperschaftsteuer_prozent": 23.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Mieten samt Neuvermietungen waren im November 4,3 % teurer als ein Jahr zuvor; Wohnen ist laut Statistik Austria der wichtigste Preistreiber.",
+      "quellen_idx": [
+        7
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Haushaltsenergie verteuerte sich im November um 7 % (Gas +17,3 %, Heizöl +55,6 %), Strom wurde 6,3 % billiger. Laut WIFO/IHS steigen Gas- und Stromtarife für Haushalte erst 2027.",
+      "quellen_idx": [
+        7,
+        3
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Seit 1. Juli 2026 gilt ein ermäßigter Mehrwertsteuersatz von 4,9 % auf bestimmte Grundnahrungsmittel wie Milchprodukte, Eier, Gemüse und Obst.",
+      "quellen_idx": [
+        2
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Der Einkommensteuer-Spitzensatz von 55 % gilt nur für Einkommen über 1 Mio. Euro; zwischen rund 104.900 Euro und 1 Mio. Euro gilt 50 %. Lokale Einkommensteuern gibt es nicht. Körperschaftsteuer 23 %, Mehrwertsteuer 20 % (PwC).",
+      "quellen_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "risiken": [
+    "Regierung unbeliebt, FPÖ in Umfragen bei knapp 40 %",
+    "Inflation über 3 %, sinkende Realeinkommen",
+    "EU-Defizitverfahren und weiterer Sparbedarf (Pensionen, Gesundheit)",
+    "Steigende Gas- und Stromtarife für Haushalte 2027"
+  ],
+  "chancen": [
+    "WIFO erwartet 2027 1,4 % Wachstum, getragen von Export und Industrie",
+    "Inflation soll 2027 auf etwa 2,4–2,6 % sinken",
+    "Leichter Rückgang der Arbeitslosigkeit erwartet",
+    "EU-Kommission sieht Budgetpfad im Plan"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Austria: Corporate – Taxes on corporate income",
+      "url": "https://taxsummaries.pwc.com/austria/corporate/taxes-on-corporate-income",
+      "datum": "2026-07-23"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Austria: Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/austria/individual/taxes-on-personal-income",
+      "datum": "2026-07-23"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Austria: Corporate – Other taxes (VAT)",
+      "url": "https://taxsummaries.pwc.com/austria/corporate/other-taxes",
+      "datum": "2026-07-23"
+    },
+    {
+      "titel": "WIFO und IHS: Wirtschaft auf leichtem Erholungskurs (ORF)",
+      "url": "https://orf.at/stories/3451294/",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Kommission sieht Österreich in Defizitverfahren auf Schiene (ORF)",
+      "url": "https://orf.at/stories/3449163/",
+      "datum": "2026-11-24"
+    },
+    {
+      "titel": "Österreichs Regierung lobt ihre Reformen – doch die Wähler wenden sich ab (NZZ)",
+      "url": "https://www.nzz.ch/international/oesterreichs-regierung-lobt-ihre-reformen-doch-die-waehler-wenden-sich-ab-ld.10092133",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "Die blaue Welle rollt: Die FPÖ ist auch in den Ländern auf dem Vormarsch (Der Standard)",
+      "url": "https://www.derstandard.at/story/3000000352138/die-blaue-welle-rollt-die-fpoe-ist-auch-in-den-laendern-auf-dem-vormarsch",
+      "datum": "2026-12-03"
+    },
+    {
+      "titel": "Inflation sinkt im November auf 3,1 Prozent – doch bei Wohnen und Energie explodieren die Preise weiter (Salzburg24)",
+      "url": "https://www.salzburg24.at/news/oesterreich/inflation-sinkt-im-november-auf-31-prozent-doch-bei-wohnen-und-energie-explodieren-die-preise-weiter-art-348195",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Fiskalrat empfiehlt erstmals Anhebung des Pensionsalters (Kurier)",
+      "url": "https://kurier.at/politik/inland/fiskalrat-bericht-anhebung-pensionsantrittsalter-empfehlung/403211672",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Kanzler-Direktwahl: Marterbauer ist an Stocker dran (Heute)",
+      "url": "https://www.heute.at/s/kanzler-direktwahl-marterbauer-ist-an-stocker-dran-120294820",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "AfD an der Macht: Was Deutschland von Österreich lernen kann (IPG-Journal)",
+      "url": "https://www.ipg-journal.de/rubriken/demokratie-und-gesellschaft/artikel/na-bist-deppert-9476/",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "Scharfe FPÖ-Kritik an Regierungsarbeit 2026 (ORF)",
+      "url": "https://orf.at/stories/3449998/",
+      "datum": "2026-12-03"
+    },
+    {
+      "titel": "Inflation bei 3,1 Prozent: Teure Treibstoffe bescheren Ölkonzernen üppige Gewinne (Der Standard)",
+      "url": "https://www.derstandard.at/story/3000000354529/inflation-bei-31-prozent-teure-treibstoffe-bescheren-oelkonzernen-ueppige-gewinne",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "KV-Einigung: Gehälter im Handel steigen um 2,9 Prozent (ORF)",
+      "url": "https://orf.at/stories/3451128/",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "Handels-KV: Erste Warnstreiks von 2. bis 4. Dezember (OÖNachrichten)",
+      "url": "https://www.nachrichten.at/wirtschaft/handels-kv-erste-warnstreiks-von-2-bis-4-dezember;art15,4238816",
+      "datum": "2026-12-01"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Alle Nachrichtenquellen abgerufen: WIFO/IHS-Prognose (0,9/0,8 %, 2027 1,4/1,0 %, Realeinkommen −1,8 %, Arbeitslosenquote 7,6 %→7,5/7,4 %, Inflation 2027 2,4/2,6 %), EU-Kommission Defizit 4,0/3,6 %, Statistik Austria laut Salzburg24 (3,1 %, Wohnen 5,1 %, Mieten 4,3 %, Haushaltsenergie 7 %, Gas 17,3 %, Heizöl 55,6 %, Strom −6,3 %), NZZ (Sozialhilfe, 3 Monate Truppenübungen), Kurier 43,5 Mrd., Heute (Kickl 33 %, Stocker 23 %), Der Standard (knapp 40 %), PwC (20/55/23 %, 4,9 % auf Grundnahrungsmittel seit 1.7.2026) – alles bestätigt. Geändert: Wahltermin-Hinweis um Herleitung ergänzt; Steuerhinweis ergänzt (55 % nur über 1 Mio. Euro). Sozialer Frieden: Kurzsuche fand Handels-Warnstreiks Anfang Dezember (Einigung 15.12.) – neues Thema mit ORF-Quelle, Aussage 'keine Streiks gefunden' korrigiert, Wert 3 beibehalten. Unsicher: Der-Standard-Artikel (FPÖ knapp 40 %) nur teilweise frei lesbar (Anriss bestätigt die Zahl); Umfragen schwanken."
+}

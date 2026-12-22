@@ -1,0 +1,189 @@
+{
+  "iso2": "ES",
+  "land": "Spanien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Bei der vorgezogenen Wahl am 29.11.2026 haben die konservative PP und die rechtsextreme Vox zusammen eine absolute Mehrheit gewonnen; Pedro Sánchez (PSOE) regiert nur noch geschäftsführend. PP-Chef Alberto Núñez Feijóo soll Regierungschef werden; Vox hat seine Stimmen zugesagt, ein gemeinsames Programm und ein Abstimmungstermin fehlen aber noch. Die Wirtschaft wächst stark (Banco de España: 2,6 % für 2026), aber die Wohnungskrise hat zum ersten Generalstreik seit 2012 geführt.",
+  "regierung": {
+    "regierung": "Geschäftsführende Regierung von Pedro Sánchez (PSOE) bis zur Wahl eines neuen Regierungschefs; voraussichtlich folgt Alberto Núñez Feijóo (PP), gestützt von Vox.",
+    "naechste_wahl": "2030",
+    "hinweis": "Parlamentswahl war am 29.11.2026. Vox erhielt 52 von 350 Sitzen; PP und Vox haben zusammen mehr als die nötigen 176 Sitze. Die genaue PP-Sitzzahl wird in den Quellen unterschiedlich angegeben (132 bis 135; Wikipedia: 134, PSOE 117). Ein Termin für die Wahl Feijóos steht nicht fest; sein Lager plant laut Rio Times mit dem 11.01.2027. Nächste reguläre Wahl spätestens 2030 (aus der vierjährigen Wahlperiode abgeleitet, laut Wikipedia)."
+  },
+  "themen": [
+    {
+      "thema": "Regierungswechsel",
+      "einschaetzung": "Die PP wurde mit rund 33 % stärkste Kraft vor der PSOE (rund 29 %) und Vox (rund 16 %); Vox gewann 52 Sitze (+19). PP und Vox haben sich auf die Verteilung der Parlamentsposten geeinigt (PP stellt die Präsidenten von Kongress und Senat), die Zusammensetzung der Regierung ist offen. Die geschäftsführende Regierung kann keine weitreichenden Zusagen machen; deshalb wurden die EU-Haushaltsverhandlungen auf die zweite Januarhälfte 2027 verschoben (EUobserver).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wirtschaftswachstum",
+      "einschaetzung": "Die Banco de España erwartet 2,6 % Wachstum 2026 und 2,2 % 2027, deutlich mehr als im Euroraum. Gleichzeitig hat sie ihre Arbeitslosenprognose verschlechtert: 10,2 % (2026) und 10,1 % (2027). Spanien empfing in den ersten neun Monaten 2026 einen Rekord von 80,5 Mio. internationalen Touristen (+5,2 %).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation und Staatsfinanzen",
+      "einschaetzung": "Die harmonisierte Inflation sank im November auf 4,1 % (nationaler Index 4,0 %). Die Banco de España erwartet 3,6 % für 2026 und 3,1 % für 2027. Das Defizit soll von 2,7 % des BIP 2026 auf 2,3 % 2027 sinken, vor allem weil befristete Hilfen gegen die Folgen des Nahost-Kriegs auslaufen; die Schuldenquote soll 98,6 % (2026) bzw. 96,3 % (2027) betragen. Der Staatshaushalt von 2023 wird 2027 erneut verlängert, weil 2024–2026 kein neuer beschlossen wurde (Demócrata).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wohnungskrise",
+      "einschaetzung": "Die Mieten haben sich laut Idealista in zehn Jahren fast verdoppelt. Im Oktober lehnte das Parlament Mieterschutz-Dekrete ab, darauf folgten Proteste in über 50 Städten und die vorgezogene Wahl. Laut Banco de España fehlen rund 750.000 Wohnungen (ABC/Euronews).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Generalstreik",
+      "einschaetzung": "Am 11.11.2026 gab es den ersten landesweiten Generalstreik seit 2012, laut Gewerkschaften mit rund vier Millionen Teilnehmern. Es kam zu Ausschreitungen; die Polizei meldete bis Mittag 40 Festnahmen bei 476 Vorfällen. BBVA Research schätzte die Kosten auf 0,1–0,2 % des Jahres-BIP (ABC/Reuters).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Löhne",
+      "einschaetzung": "Trotz starkem Wachstum lagen die realen Durchschnittslöhne 2025 laut OECD-Daten noch rund 1 % unter dem Höchststand von 2009; der Mindestlohn stieg seit 2018 um 66 %.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 2,
+    "ki_gesamt": 0,
+    "begruendung": "Die Wirtschaft gehört zu den stärksten im Euroraum und die Staatsfinanzen verbessern sich. Politisch ist das Land im Übergang: Die neue Regierung hängt von Vox ab und ein gemeinsames Programm fehlt noch. Die Wohnungskrise hat zu Massenprotesten und einem Generalstreik geführt und bleibt ein großes Thema. Daher insgesamt neutral.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 21.0,
+    "einkommensteuer_spitze_prozent": 47.0,
+    "koerperschaftsteuer_prozent": 25.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Durchschnittsmiete rund 1.176 Euro im Monat; das entspricht laut spanischem Jugendrat etwa 98,7 % eines durchschnittlichen Monatslohns junger Menschen.",
+      "quellen_idx": [
+        7
+      ]
+    },
+    {
+      "thema": "Miete",
+      "text": "Angebotsmieten haben sich laut Idealista in den letzten zehn Jahren fast verdoppelt, Kaufpreise stiegen um rund 90 %.",
+      "quellen_idx": [
+        8
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Lebensmittelpreise stiegen von 2015 bis 2025 um 45 %.",
+      "quellen_idx": [
+        9
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Der Einkommensteuer-Spitzensatz von 47 % ist der staatliche Höchstsatz der Quellensteuer-Tabelle; je nach Region (autonome Gemeinschaft) liegt der Spitzensatz bis 54 %. Körperschaftsteuer 25 %, Mehrwertsteuer 21 % (PwC).",
+      "quellen_idx": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "risiken": [
+    "Neue Regierung abhängig von Vox, Programm und Ministerposten noch offen",
+    "Wohnungskrise und hohe Mieten mit Potenzial für weitere Proteste und Streiks",
+    "Arbeitslosigkeit bleibt laut Banco de España über 10 %",
+    "Seit 2023 kein neuer Staatshaushalt; 2027 startet erneut mit verlängertem Haushalt"
+  ],
+  "chancen": [
+    "Starkes Wachstum (2,6 % 2026, 2,2 % 2027) über dem Euroraum-Schnitt",
+    "Rekord im Tourismus",
+    "Inflation soll 2027 sinken, Schuldenquote fällt"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (Spain)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates (Spain: 47 %, je nach Region bis 54 %)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Corporate income tax (CIT) rates (Spain)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "teleSUR: Popular Party Wins Spain's Elections, Feijóo Can Govern With Vox Support",
+      "url": "https://www.telesurenglish.net/popular-party-wins-spain-election-feijoo/",
+      "datum": "2026-11-29"
+    },
+    {
+      "titel": "EU Today: Spain's Conservatives Reach Parliamentary Agreement with Vox as Government Talks Advance",
+      "url": "https://eutoday.net/spain-pp-vox-parliamentary-agreement-government-talks/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "EUobserver: Crunch EU budget talks delayed to January, after Spain's outgoing PM Sánchez says he can't 'legally' negotiate",
+      "url": "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate/",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "El Conciso: El Banco de España rebaja la previsión de inflación al 3,1% en 2027 y mantiene la del PIB",
+      "url": "https://www.elconciso.es/coyuntura/banco-espana-previsiones-pib-inflacion_0_2008770192.html",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "ABC News (Australia): Four million Spaniards stage general strike over national housing crisis",
+      "url": "https://www.abc.net.au/news/2026-11-12/spain-protests-housing-election/107375816",
+      "datum": "2026-11-12"
+    },
+    {
+      "titel": "Euronews: Spain faces housing protests in more than 50 cities after parliament rejects tenant protections",
+      "url": "https://www.euronews.com/2026/10/03/spain-faces-housing-protests-in-more-than-50-cities-after-parliament-rejects-tenant-protec",
+      "datum": "2026-10-03"
+    },
+    {
+      "titel": "Euronews: Spain's economy is booming. Why are real wages still below their 2009 peak?",
+      "url": "https://www.euronews.com/2026/11/25/spains-economy-is-booming-why-are-real-wages-still-below-their-2009-peak",
+      "datum": "2026-11-25"
+    },
+    {
+      "titel": "VnExpress: Spain receives record 80.5 million tourists in nine months",
+      "url": "https://e.vnexpress.net/news/places/world-s-second-most-visited-country-receives-record-80-5-million-tourists-in-nine-months-5140963.html",
+      "datum": "2026-11-06"
+    },
+    {
+      "titel": "Rio Times: Spain's Right Pledges Votes for New PM",
+      "url": "https://www.riotimesonline.com/spain-vox-backs-conservative-leader-as-pm/",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Bolsamanía (Europa Press): El IPC se modera en noviembre hasta el 4%; IPCA 4,1%",
+      "url": "https://www.bolsamania.com/noticias/economia/economiaipc--amp-2-el-ipc-se-modera-una-decima-mas-de-lo-esperado-en-noviembre-hasta-el-4-por-las-gasolinas--24458343.html",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "CNA (Reuters): Spain's PP wins election, may bring far right into government for first time since Franco",
+      "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "2026 Spanish general election (Wikipedia EN)",
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Demócrata: El Gobierno fija los criterios para prorrogar en 2027 los Presupuestos de 2023",
+      "url": "https://www.democrata.es/economia/el-gobierno-fija-los-criterios-para-prorrogar-en-2027-los-presupuestos-de-2023/",
+      "datum": "2026-12-21"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Abgerufen und bestätigt: Banco de España via El Conciso (BIP 2,6/2,2 %, Arbeitslosigkeit 10,2/10,1 %, Inflation 3,6/3,1 %, Defizit 2,7→2,3 %, Schulden 98,6/96,3 %), EUobserver (EU-Haushaltsgespräche auf Januar verschoben), EU Today (Einigung über Parlamentsposten), Rio Times (Vox sagt Stimmen zu, kein Programm, kein Termin), ABC Australia (4 Mio. laut Gewerkschaften, erster Generalstreik seit 2012, BBVA 0,1–0,2 %, 750.000 fehlende Wohnungen, Miete 1.176 Euro/98,7 %), Euronews (über 50 Städte, Idealista; Reallöhne 1 % unter 2009, Mindestlohn +66 %, Lebensmittel +45 %), VnExpress (80,5 Mio. Touristen), PwC (21/47/25 %). Geändert: Wahlergebnis – Quellen widersprechen sich (teleSUR bei 80 % Auszählung: PP 133; CNA/Reuters bei 98 %: PP 135; Rio Times: 132; Wikipedia: 134, PSOE 117) → nur gerundete Prozentwerte und die übereinstimmenden 52 Vox-Sitze genannt, Wahlbeteiligung gestrichen. 'Mindestens 115 Festnahmen' nicht belegt → 40 bis Mittag laut ABC/Polizei. Defizit 'steigt wegen Wahlmaßnahmen' widersprach der Quelle → korrigiert. Amtsübernahme 'Woche ab 11.01.' war kein fester Termin → präzisiert. Inflations-Quelle (MSN) durch Europa-Press-Meldung ersetzt; Reuters (nicht abrufbar) und IBTimes (404) entfernt, Haushaltsverlängerung mit Demócrata belegt; falscher Quellentitel (Banco de España senkt die Inflationsprognose, nicht 'revisa al alza') korrigiert. naechste_wahl 2030 als abgeleitet gekennzeichnet (Wikipedia: Wahlperiode vier Jahre). Unsicher: endgültige Sitzverteilung; Rio Times und teleSUR sind keine erstklassigen Quellen (durch CNA/Reuters und Wikipedia abgesichert)."
+}

@@ -1,0 +1,154 @@
+{
+  "iso2": "NL",
+  "land": "Niederlande",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Die Niederlande werden von einem Minderheitskabinett aus D66, VVD und CDA unter Premier Rob Jetten (D66) regiert, das nur 66 der 150 Sitze hat. Im November wäre es fast am Streit über den Steuerplan zerbrochen, inzwischen sind aber alle Haushalte für 2027 mit Hilfe der Opposition beschlossen. Die Wirtschaft wächst laut Zentralbank DNB deutlich stärker als erwartet (1,8 %), die Inflation bleibt mit 3,4 % aber hoch. In Umfragen ist die linke Partei PRO vorn, das rechte Lager zersplittert weiter.",
+  "regierung": {
+    "regierung": "Minderheitskabinett aus D66, VVD und CDA, Premier Rob Jetten (D66), Vizepremiers Dilan Yeşilgöz (VVD) und Bart van den Brink (CDA)",
+    "naechste_wahl": "2030",
+    "hinweis": "Regulär spätestens 2030 (aus der vierjährigen Legislaturperiode abgeleitet; letzte Wahl am 29.10.2025, Kabinett Jetten seit 23.02.2026, laut Wikipedia). Das Kabinett hat nur 66 von 150 Sitzen und ist bei jeder Abstimmung auf Oppositionsstimmen angewiesen; eine vorgezogene Wahl ist möglich, aber nicht angekündigt."
+  },
+  "themen": [
+    {
+      "thema": "Regierung und Koalitionskrise",
+      "einschaetzung": "Im November halfen D66 und CDA einem Vorschlag von PRO und Volt zur Mehrheit: 1 Mrd. Euro Steuersenkung für Arbeitende, bezahlt durch höhere Abgaben für Vermögende. Die VVD war dagegen, nach Krisengesprächen blieb das Kabinett aber zusammen (Hart van Nederland). Für die 15 Haushalte für 2027 (fast 517 Mrd. Euro) schloss das Kabinett Deals mit der Opposition (NOS); laut EenVandaag wurden Steuerplan und Haushalte mit breiter Mehrheit angenommen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Asyl, Stickstoff, Vermögensbesteuerung",
+      "einschaetzung": "Laut EenVandaag hat das Kabinett die Asylgesetze und den Migrationspakt durch beide Kammern gebracht (laut dem Kommentator Joost Vullings die strengste Asylpolitik bisher), eine Mehrheit für Stickstoffpläne gefunden und die neue Steuer auf tatsächliche Vermögensgewinne durch beide Kammern gebracht. Ob die Pläne in der Praxis wirken, ist noch offen.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Umfragen",
+      "einschaetzung": "In der Ipsos-I&O-Umfrage vom 16. Dezember ist PRO mit 28 virtuellen Sitzen stärkste Kraft, vor PVV (19), JA21 (16), D66 (15), VVD (14) und CDA (13). Die neue Partei Vooruit CVN von Mona Keijzer kommt auf 6 Sitze.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Konjunktur und Staatsfinanzen",
+      "einschaetzung": "DNB erwartet 1,8 % Wachstum 2026 (im Sommer noch 0,8 %) und ebenfalls 1,8 % 2027, getragen von Exporten (u. a. Chipindustrie), Konsum und Staatsausgaben für Pflege und Verteidigung. Das Haushaltsdefizit soll 2,8 % des BIP 2026 und 2,0 % 2027 betragen (NOS).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Die Inflation lag im November bei 3,4 % (Oktober 3,7 %), gesunken vor allem wegen Kraftstoffpreisen (CBS). DNB erwartet im Jahresschnitt 2,8 % für 2026 und 2,9 % für 2027, vor allem wegen hoher Energiepreise (NOS).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Streiks",
+      "einschaetzung": "Am 10. Dezember streikten Beschäftigte der psychiatrischen Versorgung (GGZ) landesweit für bessere Arbeitsbedingungen; laut Beschäftigten der größte GGZ-Streik bisher, Notfallversorgung lief weiter (RTV Drenthe). Große politische Proteste wurden nicht gefunden.",
+      "wirkung": 0
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Das Minderheitskabinett hat eine schwere Krise überstanden und seine Haushalte durchgebracht, bleibt aber fragil und von der Opposition abhängig. Die Wirtschaft wächst stärker als erwartet und das Defizit sinkt, die Inflation bleibt aber über 3 %. Es gab Branchenstreiks (z. B. psychiatrische Versorgung), aber keine großen Proteste, daher mittlere Bewertung beim sozialen Frieden.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 21.0,
+    "einkommensteuer_spitze_prozent": 49.5,
+    "koerperschaftsteuer_prozent": 25.8,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Die Wohnungsmieten stiegen bis Juli 2026 im Schnitt um 4,4 % (2025: 4,9 %, 2024: 5,4 %); Sozialwohnungen +4,3 %, freier Sektor +4,5 % (CBS).",
+      "quellen_idx": [
+        8
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Körperschaftsteuer: 19 % auf die ersten 200.000 Euro Gewinn, darüber 25,8 %. Der Einkommensteuer-Spitzensatz von 49,5 % gilt für Arbeitseinkommen (Box 1).",
+      "quellen_idx": [
+        0,
+        1
+      ]
+    }
+  ],
+  "risiken": [
+    "Minderheitskabinett mit nur 66 von 150 Sitzen, Koalitionsstreit mit der VVD",
+    "Inflation über 3 %, laut DNB auch 2027 bei 2,9 %",
+    "Zersplitterte Parteienlandschaft erschwert Mehrheiten",
+    "Steigende Mieten"
+  ],
+  "chancen": [
+    "Starkes Wachstum (DNB: 1,8 % 2026 und 2027), u. a. durch Exporte der Chipindustrie",
+    "Sinkendes Haushaltsdefizit (DNB: 2,0 % 2027)",
+    "Blockaden bei Asyl und Stickstoff politisch gelöst"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Netherlands: Corporate – Taxes on corporate income",
+      "url": "https://taxsummaries.pwc.com/netherlands/corporate/taxes-on-corporate-income",
+      "datum": "2026-05-29"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Netherlands: Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/netherlands/individual/taxes-on-personal-income",
+      "datum": "2026-05-29"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Netherlands: Corporate – Other taxes (VAT)",
+      "url": "https://taxsummaries.pwc.com/netherlands/corporate/other-taxes",
+      "datum": "2026-05-29"
+    },
+    {
+      "titel": "Kabinet-Jetten is veel productiever dan vorige kabinetten, 'maar beeld van ruziekabinet blijft hangen' (EenVandaag)",
+      "url": "https://eenvandaag.avrotros.nl/artikelen/kabinet-jetten-is-veel-productiever-dan-vorige-kabinetten-maar-beeld-van-ruziekabinet-blijft-hangen-165681",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Alle begrotingen minderheidskabinet rond, nog slag om de beeldvorming (NOS)",
+      "url": "https://nos.nl/artikel/2643073-alle-begrotingen-minderheidskabinet-rond-nog-slag-om-de-beeldvorming",
+      "datum": "2026-12-09"
+    },
+    {
+      "titel": "Kabinetsval lijkt van de baan: 'VVD blijft aan boord' (Hart van Nederland)",
+      "url": "https://www.hartvannederland.nl/politiek/debat/artikelen/kabinet-jetten-crisisoverleg-vvd-ministerraad-uitgesteld-belastingplan",
+      "datum": "2026-11-13"
+    },
+    {
+      "titel": "Inflatie daalt naar 3,4 procent in november (CBS)",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/50/inflatie-daalt-naar-3-4-procent-in-november",
+      "datum": "2026-12-08"
+    },
+    {
+      "titel": "Ipsos I&O zetelpeiling: Entrée Vooruit CVN doet versplintering op rechts toenemen",
+      "url": "https://www.ipsos-publiek.nl/actueel/ipsos-io-zetelpeiling-entree-vooruit-cvn-doet-versplintering-op-rechts-toenemen/",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Woninghuur stijgt gemiddeld met 4,4 procent (CBS)",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent",
+      "datum": "2026-09-04"
+    },
+    {
+      "titel": "Economie trekt zich weinig aan van energiecrisis: hogere groei dan verwacht (NOS, DNB-Najaarsraming)",
+      "url": "https://nos.nl/artikel/2644485-economie-trekt-zich-weinig-aan-van-energiecrisis-hogere-groei-dan-verwacht",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Tweede Kamerverkiezingen 2025 (Wikipedia NL)",
+      "url": "https://nl.wikipedia.org/wiki/Tweede_Kamerverkiezingen_2025",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Grootste GGZ-staking ooit heeft gevolgen: 'Afspraken worden verplaatst' (RTV Drenthe)",
+      "url": "https://www.rtvdrenthe.nl/nieuws/19001544/grootste-ggz-staking-ooit-heeft-gevolgen-afspraken-worden-verplaatst",
+      "datum": "2026-12-09"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Abgerufen und bestätigt: EenVandaag (66 Sitze, Asylgesetze/Migrationspakt durch beide Kammern, Vermögenszuwachssteuer), NOS (15 Haushalte, fast 517 Mrd.), Hart van Nederland (1 Mrd. Steuersenkung, Vizepremiers Yeşilgöz/Van den Brink), CBS (3,4 %/3,7 %; Mieten 4,4/4,3/4,5 %), Ipsos I&O vom 16.12. (PRO 28, PVV 19, JA21 16, D66 15, VVD 14, CDA 13, Vooruit CVN 6), PwC (21/49,5/25,8 %). Geändert: Quelle Risk en Business war nicht abrufbar (Bot-Schutz) → durch NOS-Bericht zur DNB-Prognose ersetzt; Inflationsprognose präzisiert (2,8 % 2026, 2,9 % 2027 im Jahresschnitt statt 'Anstieg auf 2,9 %'); 'KI-Investitionen' in Chancen durch belegte Chipexporte ersetzt; nächste Wahl von 'offen' auf 'spätestens 2030 (abgeleitet)' mit Wikipedia-Beleg geändert. Sozialer Frieden: Kurzsuche fand GGZ-Streik (10.12.), Regionalverkehrs- und Reinigungsstreiks – Wert 3 beibehalten, Thema ergänzt. Unsicher: CBS-Mietzahl stammt vom 04.09.2026 (älter als 6 Wochen, jährliche Statistik); Wahltermin 2030 ist abgeleitet."
+}

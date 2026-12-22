@@ -1,0 +1,171 @@
+{
+  "iso2": "MT",
+  "land": "Malta",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Malta wird nach der Parlamentswahl vom Mai 2026 weiter von der Labour Party unter Robert Abela regiert, die in Umfragen vor der Nationalist Party liegt. Die Wirtschaft wächst sehr stark (Zentralbank: 4,3 % für 2026), die Arbeitslosigkeit ist niedrig und die Inflation moderat. Kritik gibt es an zu hohen Staatsausgaben und an Schwächen beim Rechtsstaat; der Freispruch im Mordprozess Caruana Galizia löste im September große Proteste aus.",
+  "regierung": {
+    "regierung": "Labour Party (PL) unter Premierminister Robert Abela; Oppositionsführer ist Alex Borg (Nationalist Party).",
+    "naechste_wahl": "2031",
+    "hinweis": "Letzte Parlamentswahl war im Mai 2026 (MaltaToday). Nächste Wahl spätestens 2031 (aus der fünfjährigen Legislaturperiode abgeleitet, Wikipedia). In einer MaltaToday-Umfrage vom November 2026 liegt Labour mit 50 % vor der PN mit 45,8 %."
+  },
+  "themen": [
+    {
+      "thema": "Wachstum und Arbeitsmarkt",
+      "einschaetzung": "Die Zentralbank erwartet 4,3 % Wachstum 2026 und 3,9 % 2027, vor allem durch privaten Konsum. Die Arbeitslosenquote soll bei 3,4 % (2026) liegen, die Inflation bei 2,3 % (2026) und 2,7 % (2027). Moody's bestätigte das Rating A2 mit stabilem Ausblick und nennt Tourismus, Finanzdienstleistungen, Glücksspiel und IT als Stärken.",
+      "wirkung": 1
+    },
+    {
+      "thema": "Staatsausgaben",
+      "einschaetzung": "Der Fiskalrat MFAC warnt, dass die Nettoausgaben 2026 um 10,4 % wachsen, erlaubt sind 5,8 %. Die Abweichung soll 2026/27 zusammen 3,5 % des BIP erreichen, fast das Sechsfache der EU-Toleranz (0,6 %). Das Defizit steigt laut Zentralbank auf 2,7 % (2026) und 2,8 % (2027), die Schuldenquote bleibt mit rund 46 % niedrig. Energiesubventionen kosten laut Moody's 2027 rund 400 Mio. Euro (etwa 1,4 % des BIP).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Rechtsstaat und Korruption",
+      "einschaetzung": "Am 02.09.2026 wurde der Geschäftsmann Yorgen Fenech vom Vorwurf freigesprochen, den Mord an der Journalistin Daphne Caruana Galizia 2017 in Auftrag gegeben zu haben; Tausende protestierten in Valletta, die Staatsanwaltschaft will voraussichtlich Berufung einlegen (OCCRP). Moody's verweist auf den Rechtsstaatsbericht der EU-Kommission, der in mehreren Bereichen (u. a. Unabhängigkeit der Justiz, Korruptionsverfahren) begrenzte oder keine Fortschritte sieht. Die Regierung will Anfang 2027 ein Gesetzespaket zu Pressefreiheit, Hinweisgebern und Transparenz der Abgeordneten beschließen; die Opposition wirft ihr vor, die Reformen zu überstürzen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Haushalt 2027",
+      "einschaetzung": "Das Parlament hat den Haushalt 2027 (rund 11 Mrd. Euro) am 14.12. beschlossen, die PN stimmte dagegen (Lovin Malta). Er enthält Steuersenkungen sowie höhere Touristenabgaben (Öko-Abgabe bis 8 Euro pro Nacht in Hotels), höhere Arbeitserlaubnis-Gebühren und höhere Gozo-Fährpreise für Nicht-Einwohner (Times of Malta). Gegen Maßnahmen, die Arbeitskräfte aus Nicht-EU-Ländern betreffen, protestierten im November Hunderte in Valletta.",
+      "wirkung": 0
+    },
+    {
+      "thema": "Immobilien und Mieten",
+      "einschaetzung": "Laut KPMG stieg der mittlere Angebotspreis für Wohnungen 2026 um 10 % auf 350.000 Euro, für Reihenhäuser um 16,8 %. 74 % der Mietangebote für Wohnungen lagen über 1.200 Euro im Monat.",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 4,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 1,
+    "begruendung": "Die Regierung wurde im Mai 2026 bestätigt und hat eine klare Mehrheit; die Wirtschaft wächst stark bei niedriger Arbeitslosigkeit. Dagegen stehen Ausgaben deutlich über dem EU-Ausgabenpfad, schnell steigende Wohnkosten und anhaltende Zweifel an Justiz und Korruptionsbekämpfung. Größere Streiks wurden nicht gefunden, Proteste (Caruana-Galizia-Urteil, Haushaltsmaßnahmen für Nicht-EU-Arbeitskräfte) gab es aber. Insgesamt leicht positiv.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 18.0,
+    "einkommensteuer_spitze_prozent": 35.0,
+    "koerperschaftsteuer_prozent": 35.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Mittlere Monatsmiete laut KPMG 2026 in der Region Northern Harbour 1.600 Euro (+14,3 %), im Süden 1.250 Euro; 74 % der Wohnungsangebote über 1.200 Euro.",
+      "quellen_idx": [
+        7
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Der Staat subventioniert Energie laut Moody's 2027 mit rund 400 Mio. Euro (etwa 1,4 % des BIP).",
+      "quellen_idx": [
+        5
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Eingetragen ist der normale Körperschaftsteuersatz von 35 %. Unternehmen können seit dem Veranlagungsjahr 2025 wahlweise einen Satz von 15 % nach den FITWI-Regeln wählen (dann als endgültige Steuer ohne Erstattung oder Anrechnung). Der Einkommensteuer-Spitzensatz von 35 % gilt ab 60.000 Euro Jahreseinkommen (PwC).",
+      "quellen_idx": [
+        1,
+        2
+      ]
+    }
+  ],
+  "risiken": [
+    "Staatsausgaben deutlich über dem EU-Ausgabenpfad",
+    "Schwächen bei Rechtsstaat und Korruptionsbekämpfung",
+    "Stark steigende Immobilienpreise und Mieten",
+    "Abhängigkeit von Tourismus, Glücksspiel und Finanzbranche"
+  ],
+  "chancen": [
+    "Hohes Wachstum von rund 4 % pro Jahr bis 2029 (Zentralbank)",
+    "Sehr niedrige Arbeitslosigkeit und moderate Inflation",
+    "Niedrige Staatsverschuldung (rund 46 % des BIP)"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (Malta)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-09-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates (Malta)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-09-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Malta – Taxes on corporate income (35 %, wahlweise 15 % FITWI)",
+      "url": "https://taxsummaries.pwc.com/malta/corporate/taxes-on-corporate-income",
+      "datum": "2026-09-30"
+    },
+    {
+      "titel": "MaltaToday: Survey – Budget bounce pushes Labour four points ahead",
+      "url": "https://www.maltatoday.com.mt/news/data_and_surveys/145869/maltatoday_survey__budget_bounce_pushes_labour_four_points_ahead",
+      "datum": "2026-11-22"
+    },
+    {
+      "titel": "BusinessNow: Malta's economic growth expected to remain steady through 2029 – Central Bank",
+      "url": "https://businessnow.mt/maltas-economic-growth-expected-to-remain-steady-through-2029-central-bank/",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "MaltaToday: Malta's strong economy held back by spending and rule-of-law shortcomings, credit agency says",
+      "url": "https://www.maltatoday.com.mt/news/national/145389/maltas_strong_economy_held_back_by_spending_and_ruleoflaw_shortcomings_credit_agency_says",
+      "datum": "2026-10-31"
+    },
+    {
+      "titel": "MaltaToday: Fiscal watchdog warns government over high expenditure forecasts",
+      "url": "https://www.maltatoday.com.mt/news/national/146351/fiscal_watchdog_warns_government_over_high_expenditure_forecasts",
+      "datum": "2026-12-15"
+    },
+    {
+      "titel": "MaltaToday: Smaller homes, higher prices – Malta's property market in 2026 (KPMG)",
+      "url": "https://www.maltatoday.com.mt/news/national/145535/smaller_homes_higher_prices_maltas_property_market_in_2026",
+      "datum": "2026-11-06"
+    },
+    {
+      "titel": "OCCRP: Thousands Protest in Malta After Businessman Acquitted in Journalist's Murder",
+      "url": "https://www.occrp.org/en/news/thousands-protest-in-malta-as-alleged-mastermind-walks-free",
+      "datum": "2026-09-16"
+    },
+    {
+      "titel": "MaltaToday: Abela expects rule-of-law bills to become law in early January",
+      "url": "https://www.maltatoday.com.mt/news/national/146212/abela_expects_ruleoflaw_bills_to_become_law_in_early_january",
+      "datum": "2026-12-06"
+    },
+    {
+      "titel": "MaltaToday: Budget 2027 salary calculator – how will tax cuts affect you?",
+      "url": "https://www.maltatoday.com.mt/news/budget-2027/145270/budget_2027__maltatoday_salary_calculator_how_will_tax_cuts_affect_you",
+      "datum": "2026-10-26"
+    },
+    {
+      "titel": "Times of Malta: Hundreds 'unite in Valletta against discrimination', protest TCN budget measures",
+      "url": "https://timesofmalta.com/article/hundreds-unite-valletta-discrimination-protest-tcn-budget-measures.1137477",
+      "datum": "2026-11-21"
+    },
+    {
+      "titel": "Lovin Malta: Labour and PN clash over Budget and justice reforms following parliamentary votes",
+      "url": "https://lovinmalta.com/news/local/labour-and-pn-clash-over-budget-and-justice-reforms-following-parliamentary-votes/",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Times of Malta: Tourists face eco-tax hike, Comino fee, higher ferry tariffs (Budget 2027)",
+      "url": "https://timesofmalta.com/article/tourists-hit-tax-hike-comino-fee-fast-ferry-price-rise.1136183",
+      "datum": "2026-10-26"
+    },
+    {
+      "titel": "House of Representatives of Malta / Parliament of Malta (Wikipedia EN): Legislaturperiode fünf Jahre",
+      "url": "https://en.wikipedia.org/wiki/Parliament_of_Malta",
+      "datum": "2026-12-22"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Abgerufen und bestätigt: MaltaToday-Umfrage (PL 50 %, PN 45,8 %, Wahl im Mai), Zentralbank via BusinessNow (BIP 4,3/3,9/3,9/4,0 %, Arbeitslosigkeit 3,4 %, Inflation 2,3/2,7 %, Defizit 2,7/2,8 %, Schulden ~46 %), Moody's via MaltaToday (A2 stabil, 400 Mio. Euro Energiesubventionen 2027 = 1,4 % BIP), MFAC (10,4 % vs. 5,8 %, 3,5 % BIP, fast sechsfach), KPMG (350.000 Euro, +10 %, Reihenhäuser +16,8 %, Miete Northern Harbour 1.600 Euro, 74 % über 1.200 Euro), OCCRP (Freispruch 02.09., Proteste), Times of Malta (TCN-Protest), PwC (18/35/35 %, 15-%-Option). Geändert: Independent-Artikel (Bot-Schutz) durch Lovin Malta ersetzt, beide TVM-Links (nicht abrufbar) entfernt bzw. durch Times of Malta ersetzt; Umfragedatum 21.11.→22.11.; Energiesubventionen 'pro Jahr' → '2027'; Moody's-Zitat 'wenig oder kein Fortschritt' korrekt dem EU-Rechtsstaatsbericht zugeordnet; 'eine der höchsten Wachstumsraten im Euroraum' nicht belegt → neutral formuliert; naechste_wahl 2031 mit Wikipedia (5-jährige Legislatur) als abgeleitet gekennzeichnet; Steuerhinweis zur 15-%-Option ergänzt. Sozialer Frieden: Kurzsuche fand nur Schülerstreik (Nov.) und Proteste, keine größeren Arbeitskämpfe – Wert 3 beibehalten. Unsicher: OCCRP-Artikel (16.09.) und KPMG-Bericht (06.11.) sind älter als 6 Wochen (Hintergrund)."
+}

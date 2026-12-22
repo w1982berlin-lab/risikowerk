@@ -1,0 +1,142 @@
+{
+  "iso2": "BE",
+  "land": "Belgien",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Belgiens Regierung ist am 12. Dezember gescheitert: Die fünf Koalitionsparteien unter Premier Bart De Wever konnten sich nicht auf ein Sparpaket von 10 Mrd. Euro einigen. König Philippe nahm den Rücktritt an, die Regierung führt nur noch die laufenden Geschäfte, und vorgezogene Wahlen werden wahrscheinlicher. Die Nationalbank erwartet 2027 nur 0,9 % Wachstum, rund 3,8 % Inflation und warnt vor einer nicht nachhaltigen Entwicklung der Staatsfinanzen. Im November legte ein landesweiter Streik gegen Sparpläne Flughäfen und Nahverkehr lahm.",
+  "regierung": {
+    "regierung": "Geschäftsführende Regierung (laufende Geschäfte) aus N-VA, MR, Les Engagés, Vooruit und CD&V unter Premier Bart De Wever (N-VA); Rücktritt am 12.12.2026 vom König angenommen",
+    "naechste_wahl": "offen",
+    "hinweis": "De Wever sagte am 17. Dezember im Parlament, ein Weg zu Neuwahlen dränge sich auf, wenn es keine tragfähige Mehrheit gibt (NRC). Möglich sind laut VRT eine neue Mehrheit (auch mit denselben Parteien) oder die Auflösung der Kammer und Neuwahlen. Stand 22.12.: Ein endgültiger Wahltermin steht nicht fest; De Wever wählt den Weg über eine Liste änderbarer Verfassungsartikel, MR-Chef Bouchez blockiert die Auflösung bisher (VRT)."
+  },
+  "themen": [
+    {
+      "thema": "Regierungskrise",
+      "einschaetzung": "Die Fünf-Parteien-Koalition stritt monatelang über ein Sparpaket von 10 Mrd. Euro; die sozialistische Partei Vooruit lehnte Kürzungen ab und wollte stattdessen Reiche stärker besteuern und weniger bei Renten und Gesundheit sparen. Nach dem Rücktritt arbeitet die Regierung mit vorläufigen Budgets (BBC). N-VA und MR zeigten sich offen für einen Neustart (NRC).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Staatsfinanzen",
+      "einschaetzung": "Die Nationalbank erwartet, dass das Defizit bis 2029 auf 6,4 % des BIP steigt und die Schuldenquote in weniger als drei Jahren 117 % erreicht. Mit dem geplanten Sparpaket hätte sich das Defizit laut Nationalbank bei etwa 5 % stabilisiert. Gouverneur Pierre Wunsch warnt, dass die Märkte bei einer langen Krise das Vertrauen verlieren könnten (RTBF).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Konjunktur und Kaufkraft",
+      "einschaetzung": "Die Nationalbank erwartet 2027 nur 0,9 % Wachstum und erst 2029 wieder 1,2 %. Die Inflation liegt 2026 bei über 3,7 % und 2027 bei über 3,8 %. Die Kaufkraft der Haushalte ist 2026 erstmals seit 2022 leicht gesunken, weil Lohnindexierung verspätet kommt und Kraftstoffe nicht im Gesundheitsindex enthalten sind (RTBF).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Streiks und Proteste",
+      "einschaetzung": "Bei einem landesweiten Streik gegen geplante Sparmaßnahmen am 23. November wurde der Flugverkehr in Brüssel-Zaventem und Charleroi eingestellt, Hunderte Flüge fielen aus, die Brüsseler U-Bahn stand still (BBC).",
+      "wirkung": -1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 2,
+    "wirtschaftsausblick": -1,
+    "sozialer_frieden": 2,
+    "ki_gesamt": -1,
+    "begruendung": "Die Regierung ist gescheitert, es gibt keinen beschlossenen Haushalt (die Regierung arbeitet mit vorläufigen Budgets), und vorgezogene Wahlen werden wahrscheinlicher. Die Nationalbank erwartet schwaches Wachstum, hohe Inflation und steigende Schulden und warnt vor einem Vertrauensverlust der Märkte bei einer langen Krise. Ein landesweiter Streik im November zeigt großen Widerstand gegen Sparpläne. Die Institutionen funktionieren aber weiter (geschäftsführende Regierung).",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 21.0,
+    "einkommensteuer_spitze_prozent": 50.0,
+    "koerperschaftsteuer_prozent": 25.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Energie",
+      "text": "Laut Verbraucherorganisation Testachats zahlt ein durchschnittlicher Haushalt für einen neuen Energievertrag über 1.000 Euro mehr als bei Abschluss im März 2026; Gas- und Strompreise erreichten seit dem Sommer Rekorde.",
+      "quellen_idx": [
+        6
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Laut Testachats (über 3.000 Supermarktprodukte) ist die Lebensmittelinflation seit Juni sogar negativ; die Nationalbank erwartet, dass höhere Kosten der Hersteller erst 2027 bei den Preisen ankommen.",
+      "quellen_idx": [
+        6
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Zur föderalen Einkommensteuer (25–50 %) kommen Gemeindezuschläge von 0 bis 9 % der Steuer (Durchschnitt 7 %). KMU zahlen 20 % Körperschaftsteuer auf die ersten 100.000 Euro Gewinn, sonst 25 %.",
+      "quellen_idx": [
+        0,
+        1
+      ]
+    }
+  ],
+  "risiken": [
+    "Regierung zurückgetreten, kein Haushalt, mögliche Neuwahlen",
+    "Defizit laut Nationalbank bis 6,4 % des BIP 2029, Schulden 117 % des BIP",
+    "Mögliche höhere Finanzierungskosten bei langer Krise",
+    "Hohe Inflation (rund 3,8 % 2027) und steigende Energiekosten",
+    "Weitere Streiks gegen Sparmaßnahmen möglich"
+  ],
+  "chancen": [
+    "Neue Mehrheit oder Neuwahl könnte Klarheit beim Haushalt bringen",
+    "Kaufkraft soll 2027 leicht und ab 2028 deutlicher steigen (Lohnindexierung)",
+    "Lebensmittelpreise laut Testachats seit Juni stabil bis leicht sinkend"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Belgium: Corporate – Taxes on corporate income",
+      "url": "https://taxsummaries.pwc.com/belgium/corporate/taxes-on-corporate-income",
+      "datum": "2026-09-10"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Belgium: Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/belgium/individual/taxes-on-personal-income",
+      "datum": "2026-09-10"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Belgium: Corporate – Other taxes (VAT)",
+      "url": "https://taxsummaries.pwc.com/belgium/corporate/other-taxes",
+      "datum": "2026-09-10"
+    },
+    {
+      "titel": "Belgium's prime minister resigns after failed budget negotiations (BBC)",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+      "datum": "2026-12-12"
+    },
+    {
+      "titel": "Flights cancelled in Belgium due to cost-of-living strike (BBC)",
+      "url": "https://www.bbc.com/news/articles/cwdr155e2d05o",
+      "datum": "2026-11-23"
+    },
+    {
+      "titel": "'Il n'y a plus d'argent' : la Banque nationale douche déjà les promesses électorales en cas de retour aux urnes (RTBF)",
+      "url": "https://www.rtbf.be/article/il-n-y-a-plus-d-argent-la-banque-nationale-douche-deja-les-promesses-electorales-en-cas-de-retour-aux-urnes-11832375",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Prévisions de la BNB : le pouvoir d'achat des Belges recule, du jamais vu depuis 2022 (RTBF)",
+      "url": "https://www.rtbf.be/article/previsions-de-la-bnb-le-pouvoir-d-achat-des-belges-recule-du-jamais-vu-depuis-2022-11832744",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "In België dringen nieuwe verkiezingen zich op, zegt premier De Wever voorzichtig na regeringsval (NRC)",
+      "url": "https://www.nrc.nl/nieuws/2026/12/17/in-belgie-dringen-nieuwe-verkiezingen-zich-op-zegt-premier-de-wever-voorzichtig-na-regeringsval-a4944056",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "Gaan we sowieso naar verkiezingen? Of zijn er nog alternatieven? Dit zijn de mogelijkheden (VRT NWS)",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/de-wever-koning/",
+      "datum": "2026-12-12"
+    },
+    {
+      "titel": "Waarom palavert de meerderheid over een staatshervorming? (VRT NWS)",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/waarom-palavert-meerderheid-over-staatshervorming-daarvoor-bes/",
+      "datum": "2026-12-22"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Alle Quellen abgerufen: BBC (Rücktritt 12.12., König nahm an, vorläufige Budgets, Vooruit-Position, 10 Mrd. Euro), BBC-Streikbericht 23.11. (Zaventem und Charleroi ohne Flüge), RTBF/BNB (Defizit 6,4 % 2029, Schulden 117 %, Wachstum 0,9 % 2027/1,2 % 2029, Inflation >3,7/>3,8 %, Kaufkraftrückgang, Wunsch-Warnung), Testachats (>1.000 Euro, über 3.000 Produkte, negativ seit Juni), NRC, VRT, PwC (21/50/25 %, Gemeindezuschlag 0–9 %, Ø 7 %; KMU 20 % bis 100.000 Euro) – bestätigt. Geändert: 'Landesweite Streiks' (Plural) auf den einen belegten Streik vom 23.11. korrigiert; neue VRT-Quelle vom 22.12. ergänzt (weiterhin kein Wahltermin, 'offen' damit bestätigt). Unsicher: Lage ändert sich täglich (Neuwahl oder Neustart der Koalition). Sozialer Frieden 2 wegen landesweitem Streik und Sparstreit – bei weiterer Eskalation ggf. anpassen."
+}

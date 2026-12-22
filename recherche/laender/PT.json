@@ -1,0 +1,188 @@
+{
+  "iso2": "PT",
+  "land": "Portugal",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Portugal wird von einer Mitte-rechts-Minderheitsregierung unter Luís Montenegro geführt, die für jedes Gesetz Stimmen der Opposition braucht. Der Haushalt 2027 wurde verabschiedet, aber Chega und Sozialisten setzten gemeinsam Änderungen gegen die Regierung durch; der Streit darüber hält an. Die Wirtschaft wächst ordentlich (Banco de Portugal: 2,4 % für 2026), die Schuldenquote sinkt. Die stark gestiegenen Mieten führen zu Protesten, zum Jahresende gibt es Streiks im Verkehr.",
+  "regierung": {
+    "regierung": "Minderheitsregierung der Mitte-rechts-Allianz AD (91 von 230 Sitzen) unter Ministerpräsident Luís Montenegro.",
+    "naechste_wahl": "2029-10",
+    "hinweis": "Die nächste Parlamentswahl ist regulär für Oktober 2029 vorgesehen. Wegen der Minderheitslage hält z. B. der frühere Parlamentspräsident Santos Silva eine frühere Wahl für möglich. Die Regierung überstand im September 2026 ein Misstrauensvotum von Chega, weil sich die Sozialisten enthielten."
+  },
+  "themen": [
+    {
+      "thema": "Haushalt 2027 und Regierungsstabilität",
+      "einschaetzung": "Der Haushalt kam durch, weil die Sozialisten sich enthielten. Chega und PS setzten aber Änderungen durch, die die Regierung ablehnt, z. B. eine befristete Abschaffung der Mehrwertsteuer auf Grundnahrungsmittel (Januar bis März). Finanzminister Miranda Sarmento warnt deshalb vor einem Defizit von 0,3 bis 0,7 % im Jahr 2027. Der Streit verzögerte die Weiterleitung des Haushalts an Präsident Seguro.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Wirtschaft und Staatsfinanzen",
+      "einschaetzung": "Die Banco de Portugal erwartet 2,4 % Wachstum 2026 und je 1,9 % 2027 und 2028. Für 2026 rechnet sie mit einem Überschuss von 0,1 % des BIP, für 2027 mit einem Defizit von 0,1 %. Die Schuldenquote soll von 83,8 % (2026) auf 79,8 % (2027) fallen; berücksichtigt man bestimmte Finanzoperationen, wären es laut ECO-Berechnung eher rund 84 % (Regierung: 84,5 %).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation und Arbeitsmarkt",
+      "einschaetzung": "Die Inflation sank im November laut Statistikamt auf 3,4 % (Oktober 3,8 %). Die Arbeitslosenquote lag im Oktober bei 5,7 % (INE).",
+      "wirkung": 0
+    },
+    {
+      "thema": "Wohnungskrise",
+      "einschaetzung": "Laut Statistikamt INE sind Mieten und Kaufpreise heute etwa dreimal so hoch wie vor zehn Jahren, die Reallöhne stiegen nur um rund 16 %. Im Oktober errichteten Demonstranten Zeltlager in Lissabon und Porto; die Polizei räumte ein Lager in Lissabon und nahm 25 Personen fest. Der Haushalt 2027 hebt den maximalen Mietabzug bei der Einkommensteuer von 900 auf 1.000 Euro an.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Streiks",
+      "einschaetzung": "Über Weihnachten und Neujahr sind Streiks bei der Bahn CP, der Metro Porto sowie bei Ryanair und easyJet angekündigt; Gefängniswärter streiken vom 17.11.2026 bis 03.01.2027.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Löhne und Sozialleistungen",
+      "einschaetzung": "Der Mindestlohn steigt 2027 von 920 auf 970 Euro im Monat, Renten sollen um rund 3 % steigen. Die Grenzen der Einkommensteuerstufen werden um 3,88 % angehoben.",
+      "wirkung": 1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 1,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Wirtschaft und Staatsfinanzen stehen im EU-Vergleich gut da: solides Wachstum, fast ausgeglichener Haushalt, sinkende Schulden. Die Minderheitsregierung ist aber auf wechselnde Mehrheiten angewiesen und eine frühere Wahl ist möglich. Die Wohnungskrise sorgt für Proteste und belastet das Leben vor allem in Lissabon und Porto. Insgesamt neutral mit leicht positiver Wirtschaftslage.",
+    "vertrauen": 3
+  },
+  "steuern": {
+    "mwst_standard_prozent": 23.0,
+    "einkommensteuer_spitze_prozent": 48.0,
+    "koerperschaftsteuer_prozent": 19.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Mieten und Kaufpreise sind laut INE heute etwa dreimal so hoch wie vor zehn Jahren, die Reallöhne stiegen nur um rund 16 %.",
+      "quellen_idx": [
+        7
+      ]
+    },
+    {
+      "thema": "Lebensmittel",
+      "text": "Das Parlament beschloss gegen die Regierung eine befristete Abschaffung der Mehrwertsteuer auf Grundnahrungsmittel (Januar bis März 2027); die Regierung lehnt die Umsetzung ab, der Ausgang ist offen.",
+      "quellen_idx": [
+        3,
+        4
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Zum Einkommensteuer-Spitzensatz von 48 % kommt ein Solidaritätszuschlag von 2,5 % (über 80.000 Euro) bzw. 5 % (über 250.000 Euro). Zur Körperschaftsteuer von 19 % (Festland) kommen eine Gemeindeabgabe bis 1,5 % und ein staatlicher Zuschlag von 3–9 % auf hohe Gewinne (ab 1,5 Mio. Euro). Eingetragen sind nur die Grundsätze (PwC).",
+      "quellen_idx": [
+        1,
+        2
+      ]
+    }
+  ],
+  "risiken": [
+    "Minderheitsregierung mit wechselnden Mehrheiten, vorgezogene Wahl möglich",
+    "Rückkehr zu einem Haushaltsdefizit 2027",
+    "Wohnungskrise mit stark gestiegenen Mieten und Protesten",
+    "Streiks im Verkehr zum Jahreswechsel"
+  ],
+  "chancen": [
+    "Wachstum laut Banco de Portugal 2026 bei 2,4 %",
+    "Schuldenquote auf dem Weg unter 80 % des BIP",
+    "Steuerentlastungen und höherer Mindestlohn ab 2027",
+    "Teilprivatisierung der Fluglinie TAP (Lufthansa ausgewählt für bis zu 49,9 %)"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries: Value-added tax (VAT) rates (Portugal)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates",
+      "datum": "2026-07-24"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates (Portugal: 48 % plus Solidaritätszuschlag 2,5 % / 5 %)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-07-24"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Portugal – Taxes on corporate income (19 % plus Gemeinde- bis 1,5 % und Staatszuschlag bis 9 %)",
+      "url": "https://taxsummaries.pwc.com/portugal/corporate/taxes-on-corporate-income",
+      "datum": "2026-07-24"
+    },
+    {
+      "titel": "Il Foglio: Return of the deficit and government at risk in Portugal",
+      "url": "https://www.ilfoglio.it/en/world/2026/11/24/news/return-of-the-deficit-and-government-at-risk-in-portugal--414525",
+      "datum": "2026-11-24"
+    },
+    {
+      "titel": "Portugal Resident: TAP sale and Budget row to dominate Portugal's final PMQs of 2026",
+      "url": "https://www.portugalresident.com/tap-sale-and-budget-row-to-dominate-portugals-final-pmqs-of-2026/",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "ECO: Banco de Portugal coloca rácio da dívida abaixo dos 80% do PIB já em 2027",
+      "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-coloca-racio-da-divida-abaixo-dos-80-do-pib-ja-em-2027/",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "RTTNews: Portugal Inflation Confirmed At 3.4%",
+      "url": "https://www.rttnews.com/3723051/portugal-inflation-confirmed-at-3-4.aspx",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Yahoo News: Portugal protesters pitch tents in Lisbon and Porto as rents triple, wages lag",
+      "url": "https://www.yahoo.com/news/world/articles/portugal-protesters-pitch-tents-lisbon-072100201.html",
+      "datum": "2026-10-22"
+    },
+    {
+      "titel": "Yahoo News: Portuguese police clear Lisbon housing protest camp, arresting 25",
+      "url": "https://www.yahoo.com/news/articles/portuguese-police-clear-lisbon-housing-033050657.html",
+      "datum": "2026-10-25"
+    },
+    {
+      "titel": "Euronews: Taxes, housing and tuition fees – 2027 budget measures impact family budgets in Portugal",
+      "url": "https://www.euronews.com/2026/10/14/taxes-housing-and-tuition-fees-2027-budget-measures-impact-family-budgets-in-portugal",
+      "datum": "2026-10-14"
+    },
+    {
+      "titel": "Notícias ao Minuto: Taxa de desemprego fixa-se em 5,7% em outubro, segundo o INE",
+      "url": "https://www.noticiasaominuto.com/economia/3092362/taxa-de-desemprego-fixa-se-em-5-7-em-outubro-segundo-o-ine",
+      "datum": "2026-11-30"
+    },
+    {
+      "titel": "Euronews PT: Greves ameaçam viagens de Natal e Ano Novo",
+      "url": "https://pt.euronews.com/2026/12/21/greves-ameacam-viagens-de-natal-e-ano-novo-saiba-com-o-que-pode-contar-em-portugal",
+      "datum": "2026-12-21"
+    },
+    {
+      "titel": "The Portugal News: Portugal enfrenta greves da Ryanair e da easyJet durante o Natal",
+      "url": "https://www.theportugalnews.com/pt/noticias/2026-12-14/portugal-enfrenta-greves-da-ryanair-e-da-easyjet-durante-o-natal/1130607",
+      "datum": "2026-12-14"
+    },
+    {
+      "titel": "Observador: Guardas prisionais anunciam greve geral entre 17 de novembro e 3 de janeiro",
+      "url": "https://observador.pt/2026/10/27/guardas-prisionais-anunciam-greve-geral-entre-17-de-novembro-e-3-de-janeiro-de-2027/",
+      "datum": "2026-10-27"
+    },
+    {
+      "titel": "NiT: Amnistia Internacional marca manifestação para 2029 (nächste Parlamentswahl für Oktober 2029 angesetzt)",
+      "url": "https://www.nit.pt/fora-de-casa/na-cidade/amnistia-internacional-marca-manifestacao-para-2029-contra-os-partidos-extremistas",
+      "datum": "2026-12-11"
+    },
+    {
+      "titel": "DN: Santos Silva – Legislativas podem ser antes de 2029 devido a desgaste do Governo",
+      "url": "https://www.dn.pt/pol%C3%ADtica/santos-silva-legislativas-podem-ser-antes-de-2029-devido-a-desgaste-do-governo",
+      "datum": "2026-11-14"
+    },
+    {
+      "titel": "AOL (Reuters): Portugal lawmakers reject no-confidence motion over embattled minister",
+      "url": "https://www.aol.com/articles/portugal-lawmakers-set-reject-no-121654000.html",
+      "datum": "2026-09-08"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Abgerufen und bestätigt: Il Foglio (Chega+PS setzten Änderungen durch, Mehrwertsteuer-Aussetzung Jan.–März, Defizitwarnung 0,3–0,7 %, 91 von 230 Sitzen), Portugal Resident (Streit verzögert Weiterleitung an Präsident Seguro; Lufthansa für bis zu 49,9 % der TAP), ECO (BdP: 2,4/1,9/1,9 %, Überschuss 0,1 %, Defizit 0,1 %, Schulden 83,8→79,8 %, ~84 % mit Anpassungen), RTTNews (3,4 %/3,8 %), Notícias ao Minuto (5,7 %), Euronews (Mietabzug 900→1.000 Euro, Mindestlohn 920→970 Euro, Renten ~3 %, Stufen +3,88 %), Streikquellen (CP, Metro Porto, Ryanair/easyJet, Gefängniswärter 17.11.–03.01.), NiT (Wahl Oktober 2029), DN (Santos Silva), AOL/Reuters (Misstrauensvotum, PS enthielt sich), PwC. Geändert: 'Mieten und Kaufpreise um rund 300 % gestiegen' war falsch (Quelle: etwa dreimal so hoch = rund +200 %) → korrigiert; Aussage 'Arbeitslosenprognose angehoben' nur aus MSN-Schlagzeile (Lusa-Original nicht erreichbar) → gestrichen, MSN-Quelle entfernt; Steuerhinweis (Solidaritätszuschlag, Gemeinde- und Staatszuschlag) ergänzt; naechste_wahl auf 2029-10 präzisiert. Unsicher: Yahoo-Artikel zu den Protesten ist eine Zweitverwertung (ohne Agenturangabe), AOL ist Reuters-Kopie (Original nicht abrufbar); Proteste und Misstrauensvotum sind älter als 6 Wochen (Hintergrund)."
+}

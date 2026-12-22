@@ -1,0 +1,201 @@
+{
+  "iso2": "DE",
+  "land": "Deutschland",
+  "stand": "2026-12-22",
+  "lage_zusammenfassung": "Die Koalition aus CDU/CSU und SPD unter Kanzler Friedrich Merz regiert weiter, streitet aber viel: Die Rentenreform wurde ins Jahr 2027 verschoben, und beim Umgang mit der AfD gibt es Unfrieden. Die AfD liegt in Umfragen klar vor der Union und führt seit Kurzem in Sachsen-Anhalt eine Minderheitsregierung. Die Bundesbank erwartet 2027 etwas mehr Wachstum (1,1 %), aber auch höhere Inflation (3,2 %). Der Staat macht deutlich mehr Schulden, vor allem für Infrastruktur und Bundeswehr.",
+  "regierung": {
+    "regierung": "Koalition aus CDU/CSU und SPD, Bundeskanzler Friedrich Merz (CDU), Finanzminister Lars Klingbeil (SPD)",
+    "naechste_wahl": "2029",
+    "hinweis": "Reguläre Bundestagswahl 2029. Laut einer INSA-Umfrage (berichtet von WELT) wünscht sich eine Mehrheit Neuwahlen vor 2029. Manuela Schwesig ist als neue SPD-Vorsitzende designiert (ZDF)."
+  },
+  "themen": [
+    {
+      "thema": "Koalition und Reformen",
+      "einschaetzung": "Die Koalition hat den Kabinettsbeschluss zur Rentenreform gegen den Wunsch von Kanzler Merz ins Jahr 2027 verschoben; die Kapitalrente soll trotzdem am 1. Januar 2028 starten (tagesschau). Talkshows und Ökonomen sprechen von Stillstand (ZDF).",
+      "wirkung": -1
+    },
+    {
+      "thema": "AfD und politische Polarisierung",
+      "einschaetzung": "Im ZDF-Politbarometer (Dezember) liegt die AfD bei 28 %, die Union bei 20 %, die SPD bei 13 %. In Sachsen-Anhalt führt Ulrich Siegmund (AfD) nach 43,8 % bei der Landtagswahl eine Minderheitsregierung; 62 % der Bundesbürger finden das schlecht. Merz lehnt eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots ab, obwohl 12 von 16 Ländern im Bundesrat dafür waren (NZZ).",
+      "wirkung": -1
+    },
+    {
+      "thema": "Konjunktur",
+      "einschaetzung": "Die Bundesbank hat ihre Prognose angehoben: BIP 2026 +1,0 %, 2027 +1,1 %, 2028 +1,0 % (kalenderbereinigt). Treiber sind Staatsausgaben, Exporte und eine langsame Erholung der privaten Nachfrage. Das Potenzialwachstum bleibt mit 0,4 % pro Jahr schwach (Demografie, Bürokratie, Wettbewerb aus China).",
+      "wirkung": 1
+    },
+    {
+      "thema": "Inflation",
+      "einschaetzung": "Die Inflationsrate lag im November bei 2,6 % (Destatis). Die Bundesbank erwartet für 2027 aber 3,2 % (HVPI) und für 2028 2,6 %, vor allem wegen höherer Energiepreise.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Arbeitsmarkt",
+      "einschaetzung": "Im November waren 2,936 Mio. Menschen arbeitslos (Quote 6,2 %), 51.000 mehr als vor einem Jahr. Die Herbstbelebung blieb laut Bundesagentur für Arbeit gering, die Nachfrage nach Arbeitskräften schwach.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Staatsfinanzen",
+      "einschaetzung": "Der Bundeshaushalt 2027 sieht 555,9 Mrd. Euro Ausgaben vor; die Neuverschuldung inklusive Sondervermögen liegt bei über 210 Mrd. Euro. Für 2028 fehlen laut Finanzministerium rund 25 Mrd. Euro (SRF). Die Bundesbank erwartet ein Defizit von 4,1 % des BIP 2026, steigend auf 5,2 % 2029; die Schuldenquote soll 71,4 % erreichen.",
+      "wirkung": -1
+    },
+    {
+      "thema": "Energie",
+      "einschaetzung": "Ab 2027 sinkt die Stromsteuer für alle auf das EU-Mindestmaß (Haushalte 0,1 Cent/kWh statt 2,05 Cent); Versorger müssen die Senkung weitergeben (t-online).",
+      "wirkung": 1
+    }
+  ],
+  "bewertung": {
+    "politische_stabilitaet": 3,
+    "wirtschaftsausblick": 0,
+    "sozialer_frieden": 3,
+    "ki_gesamt": 0,
+    "begruendung": "Die Regierung hat eine Mehrheit und hat den Haushalt 2027 beschlossen, verschiebt aber große Reformen (Rente, Einkommensteuer), und die AfD liegt in Umfragen deutlich vorn. Die Wirtschaft erholt sich leicht, doch steigende Inflation, mehr Arbeitslose und hohe neue Schulden dämpfen das Bild. Im November gab es erstmals seit acht Jahren ganztägige Warnstreiks in der Metall- und Elektroindustrie, der Tarifkonflikt wurde aber Ende November beigelegt; Massenproteste wurden nicht gefunden, die politische Spaltung ist hoch. Insgesamt eine gemischte Lage ohne klare Richtung.",
+    "vertrauen": 4
+  },
+  "steuern": {
+    "mwst_standard_prozent": 19.0,
+    "einkommensteuer_spitze_prozent": 45.0,
+    "koerperschaftsteuer_prozent": 30.0,
+    "stand": "2026",
+    "quellen_idx": [
+      0,
+      1,
+      2,
+      14
+    ]
+  },
+  "kosten_hinweise": [
+    {
+      "thema": "Miete",
+      "text": "Das DIW erwartet bis Ende 2029 nur noch moderate Anstiege: Mieten und Preise für Einfamilienhäuser je knapp 7 % (etwas über 2 % pro Jahr). 2026 stiegen die Mieten um bis zu 3 %. Wohnraum bleibt knapp, steigende Bauzinsen verteuern den Kauf.",
+      "quellen_idx": [
+        10
+      ]
+    },
+    {
+      "thema": "Energie",
+      "text": "Die Stromsteuer für Privathaushalte sinkt 2027 von 2,05 auf 0,1 Cent pro kWh. Wie stark der Strompreis insgesamt sinkt, hängt vom Versorger und vom Verbrauch ab.",
+      "quellen_idx": [
+        11
+      ]
+    },
+    {
+      "thema": "Steuern",
+      "text": "Auf die Einkommensteuer (Spitzensatz 45 %) kommen ggf. 5,5 % Solidaritätszuschlag (nur bei hohen Einkommen) und 8–9 % Kirchensteuer. Eine Einkommensteuerreform für 2027 (laut PwC-Entwurf u. a. Spitzensatz 47 %) ist noch nicht beschlossen: Der Bundestag ging ohne Beschluss in die Weihnachtspause (Cash.). Unternehmen zahlen 15,825 % Körperschaftsteuer inkl. Soli plus Gewerbesteuer; die Gesamtlast liegt laut PwC bei etwa 30 % (Berlin) bis 33 % (München) – eingetragen ist der Berliner Wert. Die Körperschaftsteuer soll ab 2028 schrittweise bis 2032 auf 10 % sinken.",
+      "quellen_idx": [
+        0,
+        1,
+        14,
+        15
+      ]
+    }
+  ],
+  "risiken": [
+    "Koalitionsstreit (Rente, Einkommensteuer, AfD-Umgang) kann Reformen weiter verzögern; Neuwahl-Debatte",
+    "AfD in Umfragen stärkste Kraft, erste AfD-geführte Landesregierung",
+    "Inflation 2027 laut Bundesbank bei 3,2 %",
+    "Steigende Arbeitslosigkeit und schwache Arbeitskräftenachfrage",
+    "Hohe Neuverschuldung und Haushaltslücke 2028"
+  ],
+  "chancen": [
+    "Bundesbank erwartet Aufschwung bis 2029, getragen von Staatsinvestitionen und Exporten",
+    "Niedrigere Stromsteuer entlastet Haushalte und Firmen ab 2027",
+    "Körperschaftsteuer soll ab 2028 schrittweise sinken",
+    "Mietanstieg laut DIW künftig eher moderat"
+  ],
+  "quellen": [
+    {
+      "titel": "PwC Worldwide Tax Summaries – Germany: Corporate – Taxes on corporate income",
+      "url": "https://taxsummaries.pwc.com/germany/corporate/taxes-on-corporate-income",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Germany: Individual – Taxes on personal income",
+      "url": "https://taxsummaries.pwc.com/germany/individual/taxes-on-personal-income",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries – Germany: Corporate – Other taxes (VAT)",
+      "url": "https://taxsummaries.pwc.com/germany/corporate/other-taxes",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "Bundesbank hebt Wachstums- und Inflationsprognosen an (Dow Jones)",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70424085-bundesbank-hebt-wachstums-und-inflationsprognosen-an-015.htm",
+      "datum": "2026-12-18"
+    },
+    {
+      "titel": "Koalition verschiebt Rentenreform ins nächste Jahr (tagesschau)",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+      "datum": "2026-12-08"
+    },
+    {
+      "titel": "ZDF-Politbarometer Dezember 2026",
+      "url": "https://presseportal.zdf.de/pressemitteilung/zdf-politbarometer-dezember-2026",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "Die Frage des Umgangs mit der AfD wird zur Belastung für die Koalition von Friedrich Merz (NZZ)",
+      "url": "https://www.nzz.ch/deutschland/politik/die-frage-des-umgangs-mit-der-afd-wird-zur-belastung-fuer-die-koalition-von-friedrich-merz-ld.10099345",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Deutscher Bundestag beschliesst Haushalt für 2027 (SRF)",
+      "url": "https://www.srf.ch/news/international/budgetdebatte-in-deutschland-deutscher-bundestag-beschliesst-haushalt-fuer-2027",
+      "datum": "2026-11-27"
+    },
+    {
+      "titel": "Arbeitslosenzahl sinkt nur leicht – Der Arbeitsmarkt kommt nicht in Schwung (tagesschau)",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/arbeitslosenzahlen-november-108.html",
+      "datum": "2026-11-27"
+    },
+    {
+      "titel": "Inflationsrate im November 2026 bei +2,6 % (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+      "datum": "2026-12-10"
+    },
+    {
+      "titel": "Prognosen für den Immobilienmarkt: Worauf sich Mieter und Hauskäufer einstellen müssen (tagesschau)",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
+      "datum": "2026-12-22"
+    },
+    {
+      "titel": "Stromsteuer sinkt 2027: Das bedeutet die Entlastung für Ihren Haushalt (t-online)",
+      "url": "https://www.t-online.de/finanzen/energie/id_101551750/stromsteuer-sinkt-2027-das-bedeutet-die-entlastung-fuer-ihren-haushalt.html",
+      "datum": "2026-12-16"
+    },
+    {
+      "titel": "Umfragen: AfD hält 10-Punkte-Vorsprung bei YouGov-Befragung – Mehrheit der Deutschen will vorzeitige Neuwahlen (WELT)",
+      "url": "https://www.welt.de/politik/deutschland/article6afbedbbbfa018bfcc989aa8/umfragen-afd-haelt-10-punkte-vorsprung-bei-yougov-befragung-mehrheit-der-deutschen-will-vorzeitige-neuwahlen.html",
+      "datum": "2026-11-17"
+    },
+    {
+      "titel": "maybrit illner – Koalition im Stillstand – schafft die Regierung einen Neustart? (ZDF)",
+      "url": "https://www.zdf.de/video/talk/maybrit-illner-128/maybrit-illner-vom-17-dezember-2026-100",
+      "datum": "2026-12-17"
+    },
+    {
+      "titel": "PwC Worldwide Tax Summaries: Personal income tax (PIT) rates (Germany: 45 % plus Zuschläge; Entwurf: 47 % ab 2027)",
+      "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates",
+      "datum": "2026-06-30"
+    },
+    {
+      "titel": "Einkommensteuerreform 2027: Diese Änderungen plant die Bundesregierung (Cash.)",
+      "url": "https://www.cash-online.de/a/einkommensteuerreform-2027-diese-aenderungen-plant-die-bundesregierung-733955/",
+      "datum": "2026-12-19"
+    },
+    {
+      "titel": "Erstmals seit acht Jahren: IG Metall startet ganztägige Warnstreiks in Metall- und Elektroindustrie (n-tv)",
+      "url": "https://www.n-tv.de/ticker/IG-Metall-startet-ganztaegige-Warnstreiks-in-Metall-und-Elektroindustrie-id31557330.html",
+      "datum": "2026-11-20"
+    },
+    {
+      "titel": "Metall- und Elektroindustrie: IG Metall Küste übernimmt Tarifabschluss (NDR)",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/metall-und-elektroindustrie-ig-metall-kueste-uebernimmt-tarifabschluss,igmetall-170.html",
+      "datum": "2026-12-04"
+    }
+  ],
+  "geprueft_von_skeptiker": true,
+  "skeptiker_notizen": "Geprüft am 2026-12-22 (Länder-Skeptiker-1). Alle 11 Nachrichtenquellen und die PwC-Seiten abgerufen und Zahlen abgeglichen: Bundesbank-Prognose (BIP 1,0/1,1/1,0 %, HVPI 2027 3,2 %, Potenzial 0,4 %, Defizit 4,1→5,2 %, Schulden 71,4 %), Destatis 2,6 %, BA 2,936 Mio./6,2 %/+51.000, Politbarometer (AfD 28, Union 20, SPD 13; 62 % finden AfD-Regierung schlecht; 43,8 % in Sachsen-Anhalt), NZZ (12 von 16 Ländern), Haushalt 555,9 Mrd./über 210 Mrd./Lücke 25 Mrd., DIW knapp 7 % bis 2029, Stromsteuer 0,1 ct und Weitergabepflicht – alles bestätigt. Geändert: Datum Destatis-Quelle 09.12.→10.12.; Klingbeil nicht mehr als 'SPD-Chef' (Schwesig ist designierte Vorsitzende); unbelegte Aussage 'SPD-Führung will laut ZDF an der Koalition festhalten' gestrichen; Hinweis ergänzt, dass die Einkommensteuerreform (PwC-Entwurf: Spitzensatz 47 % ab 2027) noch nicht beschlossen ist; Körperschaftsteuer 30 % = PwC-Schätzung für Berlin (nicht bundesweit). Sozialer Frieden: Kurzsuche ergab IG-Metall-Warnstreiks im November (beigelegt) und VW-Warnstreikankündigung – Wert 3 beibehalten, Quellen ergänzt. Unsicher: Umfragewerte schwanken; Bundesbank-Werte nur über Dow-Jones-Meldung (finanznachrichten.de) geprüft, nicht im Original-Monatsbericht."
+}
