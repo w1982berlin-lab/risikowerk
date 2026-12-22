@@ -6,6 +6,7 @@ Andere Programmteile holen sich die Kurse über lade_kurse_eur() – dort werden
 US-Dollar-Kurse in Euro umgerechnet, damit alles vergleichbar ist.
 """
 
+import concurrent.futures as cf
 import csv
 import datetime as dt
 import io
@@ -48,6 +49,7 @@ HILFSREIHEN = {
 PAUSE_SEK = 1.0          # höfliche Pause zwischen zwei Abrufen
 VERSUCHE = 4             # so oft wird ein Abruf versucht
 ZEITLIMIT_SEK = 25
+PARALLEL = 4             # so viele Kurse werden gleichzeitig geladen (höflich bleiben)
 
 
 # ---------------------------------------------------------------- Hilfen
@@ -366,20 +368,27 @@ def main(erzwingen=False):
         print("   !   Kein Internet – Offline-Modus: es werden die zuletzt gespeicherten Kurse genutzt.")
     fehlgeschlagen, alt_genutzt, geladen = [], [], []
     liste = [(t, n) for t, n in HILFSREIHEN.items()] + [(a["ticker"], a["name"]) for a in uni["anlagen"]]
-    for t, name in liste:
-        try:
-            alt = lies_json(cache_pfad(t)) or {}
-            # Cache aus der Zeit vor der Langzeit-Abfrage (nur 10 Jahre) einmalig erneuern
-            neu_laden = erzwingen or bool(alt.get("daten") and alt.get("zeitraum") != ZEITRAUM)
-            e, info = lade_yahoo(t, neu_laden)
-            n = len(e["daten"])
-            print(f"   ok  {t:<9} {n:>5} Kurse ab {e['daten'][0][0]}  ({info})")
-            if info.startswith("alt-cache"):
-                alt_genutzt.append({"ticker": t, "stand": e.get("abgerufen")})
-            geladen.append(t)
-        except Exception as e:
-            print(f"   !!  {t:<9} übersprungen: {e}")
-            fehlgeschlagen.append({"ticker": t, "name": name, "grund": str(e)})
+
+    def hole(t):
+        alt = lies_json(cache_pfad(t)) or {}
+        # Cache aus der Zeit vor der Langzeit-Abfrage (nur 10 Jahre) einmalig erneuern
+        neu_laden = erzwingen or bool(alt.get("daten") and alt.get("zeitraum") != ZEITRAUM)
+        return lade_yahoo(t, neu_laden)
+
+    # gleichzeitig laden, Ausgabe aber in fester Reihenfolge (gleiches Ergebnis wie nacheinander)
+    with cf.ThreadPoolExecutor(max_workers=max(1, PARALLEL)) as pool:
+        auftraege = [(t, name, pool.submit(hole, t)) for t, name in liste]
+        for t, name, auftrag in auftraege:
+            try:
+                e, info = auftrag.result()
+                n = len(e["daten"])
+                print(f"   ok  {t:<9} {n:>5} Kurse ab {e['daten'][0][0]}  ({info})")
+                if info.startswith("alt-cache"):
+                    alt_genutzt.append({"ticker": t, "stand": e.get("abgerufen")})
+                geladen.append(t)
+            except Exception as e:
+                print(f"   !!  {t:<9} übersprungen: {e}")
+                fehlgeschlagen.append({"ticker": t, "name": name, "grund": str(e)})
     try:
         ez, info = lade_ezb_zins(erzwingen)
         print(f"   ok  Euro-Zins {len(ez['daten']):>5} Monate ab {ez['daten'][0][0][:7]}, zuletzt "
