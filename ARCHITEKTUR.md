@@ -18,8 +18,11 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
 5. bewertung.py  Score = Zahlen + Recherche, Profilfilter   -> ausgabe/bewertung.json
 6. backtest.py  Prüf-Abteilung (Zeitmaschine)              -> ausgabe/pruefung.json
 7. empfehlung.py 3 Empfehlungen + HTML-Dashboard            -> ausgabe/bericht.html
-   start.py      führt 1–7 nacheinander aus
+   start.py      führt 1–7 nacheinander aus (dazu die Lern-Abteilung vor Schritt 5, falls fällig,
+                 und am Ende das Länder-Radar -> ausgabe/laender.html)
 ```
+`start.py --schnell` = ohne Download (gespeicherte Kurse; Länder-Radar mit `--offline`). Freiwillige Schritte
+(Lern-Abteilung, Prüf-Abteilung, Länder-Radar): scheitern sie, läuft der Rest weiter.
 
 ## Datenquellen (ohne Key, getestet)
 - Yahoo: `https://query1.finance.yahoo.com/v8/finance/chart/{TICKER}?range=10y&interval=1d`
@@ -68,24 +71,46 @@ Regeln: nur Aussagen mit Quelle, keine erfundenen Zahlen, Datum jeder Quelle ang
 `stimmung` vorsichtig vergeben (0 wenn unklar).
 
 ## Bewertung (bewertung.py) für Profil "lang, mittel"
-Harte Filter (Ausschluss oder max. Gewicht):
+**Maßgeblich sind immer die Zahlen in `profil.json`** – die Lern-Abteilung darf Score-Gewichte, die beiden Abzüge
+und den Trend-Deckel dort ändern (siehe unten). Die Werte unten sind der Stand vom 22.12.2026.
+Harte Filter (Ausschluss oder max. Gewicht, `profil.json` → `filter`):
 - max. Drawdown schlechter als −60 % -> höchstens 10 % Anteil (betrifft Krypto)
 - Datenlänge < 3 Jahre -> ausgeschlossen
-Score (0–100) aus: Sharpe/Sortino (40 %), Drawdown & CVaR (25 %), Diversifikation = niedrige Korrelation
-zu den anderen gewählten (15 %), Trend/Momentum (10 %), Recherche-Stimmung (10 %).
-Gewichtung transparent in `profil.json`, damit sie änderbar ist.
+Score (0–100) = gewichtete Summe von 5 Teil-Noten (je 0..1, Rang unter allen geeigneten Anlagen, 1 = bester;
+`bewertung.rang`) minus Abzüge. Gewichte `profil.json` → `score_gewichte` (Stand: 40/25/15/10/10):
+- `rendite_pro_risiko` (40): Mittel aus Rang Sharpe und Rang Sortino, je 10 Jahre und letzte 5 Jahre gemischt.
+- `absicherung` (25): Mittel aus zwei Rängen (`bewertung.bewerte`, Teil-Noten):
+  (a) größter Verlust (max. Drawdown), 10 Jahre und letzte 5 Jahre gemischt (`rueckblick.anteil_letzte_5_jahre`);
+  (b) CVaR 95 % **über 1 Monat** (Ø Verlust der schlimmsten 5 % der Monats-Bewegungen) – nur über den ganzen
+  Rückblick (bis 10 Jahre), ohne 5-Jahres-Mischung (dafür gibt es keine eigene 5-Jahres-Zahl).
+  Weniger Verlust = besserer Rang. Der 1-Tages-CVaR und der VaR zählen nicht zum Score (nur Anzeige).
+- `diversifikation` (15): niedrige Korrelation zu den anderen gewählten (in der Rangliste: zu anderen Klassen).
+- `trend` (10): Mittel aus Rang 200-Tage-Linie und Rang Momentum 12 Monate, gedeckelt (`rueckblick.trend_deckel`, Stand 0,7).
+- `recherche` (10): Recherche-Stimmung (−2..2 -> 0..1); in der Zeitmaschine immer neutral.
 Zusätzlich (alles in `profil.json`):
-- `rueckblick`: Rendite/Risiko und Absicherung = Mischung aus 10 Jahren und letzten 5 Jahren; Trend-Teil gedeckelt.
+- `rueckblick`: Rendite/Risiko und größter Verlust = Mischung aus 10 Jahren und letzten 5 Jahren (Stand je 50 %); Trend-Teil gedeckelt.
   Bei Ertrag unter dem sicheren Zins zählt (Ertrag − Zins) × Schwankung (Israelsen), damit ruhige Anlagen nicht bestraft werden.
-- `waehrungsregel`: Anleihen in fremder Währung −10 Punkte (Euro-Anleger trägt sonst Wechselkurs-Risiko).
-- `konzentration`: Anlagen mit `"breite": "eng"` in `universum.json` (z. B. QQQ, DAX, Vonovia) −8 Punkte.
+- `waehrungsregel.abzug_punkte`: Anleihen in fremder Währung −Punkte (Stand 10; Euro-Anleger trägt sonst Wechselkurs-Risiko).
+- `konzentration.abzug_punkte_eng`: Anlagen mit `"breite": "eng"` in `universum.json` (z. B. QQQ, DAX, Vonovia) −Punkte (Stand 8).
 - `filter.unter_sicherem_zins_nur_wenn_keine_alternative`: Ertrag unter sicherem Zins nur, wenn die Klasse nichts Besseres hat (wird im Bericht genannt).
-- Höchstanteile „lang, mittel“: Aktien 60, Anleihen 40, Immobilien 25, Gold 20, Krypto 10 %. Die Auswahl nimmt nur Kombinationen, deren Höchstanteile zusammen 100 % erreichen können.
+- Höchstanteile `max_anteil_klasse` (Stand: Aktien 60, Anleihen 40, Immobilien 25, Gold 20, Krypto 10 %). Die Auswahl nimmt
+  bevorzugt nur Kombinationen, deren Höchstanteile zusammen 100 % erreichen können (`empfehlung.auswahl`, `machbar`).
+  **Notweg** (damit trotzdem 3 Empfehlungen herauskommen): (1) Erfüllt keine der „sauberen“ Kandidaten (ohne Zwilling über
+  der Korrelations-Grenze) diese Bedingung, wird aus allen sauberen gewählt (`... if machbar(...)] or sauber`); ebenso fällt
+  die Pflicht-Gruppen-Regel (Wachstum/Stabilität) auf den ganzen Pool zurück, wenn sie ihn leeren würde.
+  (2) Ergeben die Höchstanteile der 3 Gewählten zusammen unter 100 %, lockert `empfehlung.anteile` die „weichen“
+  Klassengrenzen auf 100 % – hart bleiben Krypto und jede Grenze, die schon durch den Drawdown-Filter gesenkt wurde.
+  Der Bericht nennt das („Klassengrenzen gelockert, damit die Summe 100 % erreicht“).
 
 ## Empfehlungen (empfehlung.py)
 Genau 3 Empfehlungen, aus **unterschiedlichen Klassen**, die zusammen ein ausgewogenes Paket bilden.
 Jede: Anlage, vorgeschlagener Anteil (%), Score, 3 Gründe dafür, 2 Gegenargumente, Kennzahlen,
 schlimmstes Szenario, Monte-Carlo-Spanne. Dazu: Risiko des Gesamtpakets (Vol, Drawdown, VaR).
+Robust bei fehlenden Zahlen: VaR/CVaR = None (unter 20 gemeinsamen Tagen) wird als „–“ gezeigt. Gedachte Krisen fürs Paket
+(`empfehlung.paket_hypothetisch`) = Anteil × Schätzung je Anlage; fehlt die Schätzung für eine Anlage, wird NICHT mit 0 %
+gerechnet, sondern das Szenario ist „unvollständig“ (Wert None, `hypothetisch_fehlt` nennt die Anlage, Anzeige „–“) und
+zählt nicht beim schlimmsten Szenario. Der Vorsichts-Satz zur 5-Jahres-Simulation wird aus den Daten abgeleitet
+(`empfehlung.simulation_vorsicht`: Ø Ertrag der Paket-Anlagen letzte 5 Jahre gegen ganzen Rückblick, Schwelle 1,5 %-Punkte).
 HTML-Dashboard (`ausgabe/bericht.html`): oben „Einfach erklärt“ (Torte, Tacho, Münzstapel, 3 Zukunfts-Balken, Spielregeln, „?“-Erklärungen), darunter „Profi-Details“; eine Datei, kein Internet nötig, inline SVG-Charts
 (Kursverlauf, Risiko-Rendite-Karte, Korrelations-Heatmap, Monte-Carlo-Fächer), Hinweis
 "Analyse, keine Anlageberatung, keine Garantie". Ältere Berichte in `ausgabe/archiv/` mit Datum.
@@ -127,6 +152,13 @@ Funktionen wie der normale Lauf. Kauf zum letzten Kurs am Stichtag, 12 Monate ha
 Vergleiche: IWDA.AS; Gleich-Mischung (jede Klasse gleich, darin gleich; nur am Stichtag wählbare Anlagen);
 60 % IWDA.AS / 40 % EUNH.DE. Ketten-Kurve = jeder 4. Stichtag (nicht überlappend). Zwischenspeicher:
 SHA-256 über Kurse, Zins, profil.json, universum.json und Rechen-Code. Tests: `tests/test_backtest.py`.
+**Gelernte Einstellungen (nur Anzeige):** `backtest.lern_herkunft(profil, historie)` prüft, ob die gültigen Stellschrauben
+aus einer Lern-Übernahme stammen (`wirksame_uebernahmen`: jede „uebernommen“ auf einen Stapel, jede „zurueckgenommen“ nimmt
+die genannte wieder herunter; zusätzlich muss profil.json noch genau deren `neu`-Werte haben). Dann zeigt die Prüf-Abteilung:
+„Diese Einstellungen wurden auf den Zeiträumen bis <letzter Bestätigungs-Stichtag> gelernt – dort sieht das Ergebnis besser
+aus, als es in Wirklichkeit wäre. Ehrlich ist nur der Teil danach.“ Training und Bestätigung (beide haben über die Übernahme
+entschieden) werden in Match-Streifen und Zeitstrahl schraffiert („gelernt“), der Sicherheitsabstand nicht. Die Rechnung
+bleibt unverändert. Steht die letzte Übernahme als zurückgenommen in der Historie (Stand 22.12.2026), gibt es keinen Hinweis.
 
 ### Empfehlungs-Tagebuch (lernen/tagebuch.jsonl)
 Jede echte Analyse speichert ihre 3 Empfehlungen mit Datum und Kursen. Spätere Läufe rechnen aus,
@@ -284,7 +316,8 @@ Python-Loader prüft defensiv (Bereiche, Typen, Datum, nur skeptiker-geprüft z�
 ### Umgesetzt (laender.py, 22.12.2026)
 `python laender.py` holt die Zahlen (Speicher `cache/laender/`, 7 Tage), schreibt `laender/statistik.json` und baut
 `ausgabe/laender.html` (eine Datei, offline). Schalter: `--neu` (Speicher ignorieren), `--offline`, `--karte` (Geometrie neu).
-Noch nicht in `start.py` eingehängt (wird später verdrahtet). Jede Zahl: `{wert, periode, quelle, art[, status, hinweis]}`,
+In `start.py` als letzter, freiwilliger Schritt „Länder-Radar“ eingehängt (scheitert er, läuft der Rest weiter);
+mit `start.py --schnell` läuft er offline (`laender.main(["--offline"])`, nur gespeicherte Zahlen). Jede Zahl: `{wert, periode, quelle, art[, status, hinweis]}`,
 fehlt sie: `{wert: null, grund}`. Vorrang je Kennzahl = Reihenfolge der Kandidaten; ist die Vorrang-Quelle ≥ 3 Jahre älter
 als eine andere, gewinnt die neuere (z. B. Eurostat-Lebenserwartung GB 2018 -> Weltbank 2024). Andere Quelle als
 Eurostat/UNDP wird in der Tabelle hochgestellt markiert (W = Weltbank, O = ONS, I = IMF).

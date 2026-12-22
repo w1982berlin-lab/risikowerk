@@ -52,6 +52,11 @@ def pct(x, d=1, plus=False):
     return s
 
 
+def minus(x):
+    """−x, aber None bleibt None (z. B. VaR bei unter 20 gemeinsamen Tagen) – pct(None) zeigt dann „–“."""
+    return None if x is None else -x
+
+
 def datum(s):
     """2021-12-27 -> 27.12.2021"""
     s = str(s or "")
@@ -231,6 +236,28 @@ def paket_waehlen(bw, kz, profil):
 
 # ================================================================ Gesamtpaket
 
+def paket_hypothetisch(gewaehlt, gew, sz):
+    """Gedachte Krisen fürs Paket = Anteil × geschätzte Wirkung je Anlage.
+    Fehlt die Schätzung für eine Anlage (None, z. B. zu wenig gemeinsame Kurse), wird NICHT mit 0 % gerechnet
+    (das würde den Verlust unterschätzen): das Szenario ist dann „unvollständig“ (Wert None) und
+    hypo_fehlt[name] nennt die Anlagen ohne Schätzung.
+    Rückgabe: (hypo {name: Wert oder None}, hypo_fehlt {name: [ticker]})."""
+    namen = []
+    for t in gewaehlt:                      # alle Szenarien, die bei irgendeiner der Anlagen vorkommen
+        for name in (sz["anlagen"].get(t) or {}).get("hypothetisch", {}):
+            if name not in namen:
+                namen.append(name)
+    hypo, fehlt = {}, {}
+    for name in namen:
+        werte = [((sz["anlagen"].get(t) or {}).get("hypothetisch") or {}).get(name) for t in gewaehlt]
+        ohne = [t for t, v in zip(gewaehlt, werte) if v is None]
+        if ohne:
+            hypo[name], fehlt[name] = None, ohne
+        else:
+            hypo[name] = float(sum(g * v for g, v in zip(gew, werte)))
+    return hypo, fehlt
+
+
 def paket_berechnen(gewaehlt, w, kurse, kz, sz, profil, markt):
     gew = np.array(w, dtype=float) / 100
     reihen = [(kurse[t]["tage"], kurse[t]["preise"]) for t in gewaehlt]
@@ -241,17 +268,14 @@ def paket_berechnen(gewaehlt, w, kurse, kz, sz, profil, markt):
     k = risiko.kennzahlen(tage, wert, markt)
     hist = {s["name"]: szenarien.historischer_test(tage, wert, s["von"], s["bis"])
             for s in profil["szenarien"]["historisch"]}
-    hypo = {}
-    for name in sz["anlagen"][gewaehlt[0]]["hypothetisch"]:
-        werte = [sz["anlagen"][t]["hypothetisch"].get(name) for t in gewaehlt]
-        hypo[name] = float(sum(g * (v or 0) for g, v in zip(gew, werte)))
+    hypo, hypo_fehlt = paket_hypothetisch(gewaehlt, gew, sz)
     mc = profil["monte_carlo"]
     basis = tage >= tage[-1] - np.timedelta64(int(365.25 * mc["jahre"]), "D")
     m = szenarien.monte_carlo(np.diff(np.log(wert[basis])), int(round(k["handelstage_pro_jahr"] * mc["jahre"])),
                               mc["pfade"], mc["blocklaenge_tage"], mc["zufallszahl_start"])
     if m:
         m["basis_von"] = str(tage[basis][0])
-    return {"kennzahlen": k, "historisch": hist, "hypothetisch": hypo,
+    return {"kennzahlen": k, "historisch": hist, "hypothetisch": hypo, "hypothetisch_fehlt": hypo_fehlt,
             "schlimmstes": szenarien.schlimmstes(hist, hypo), "monte_carlo": m,
             "tage": tage, "wert": wert}
 
@@ -832,6 +856,42 @@ def svg_zukunft(start, m):
     return "".join(o)
 
 
+SIM_SCHWELLE = 0.015     # ab 1,5 %-Punkten pro Jahr Unterschied gelten die letzten 5 Jahre als „besser“/„schwächer“
+
+
+def simulation_vorsicht(gewaehlt, w, kz):
+    """Satz zur 5-Jahres-Simulation – aus den Daten statt fest eingebaut: Die Simulation würfelt aus den Kurs-
+    bewegungen der letzten 5 Jahre. Verglichen wird der Ø Ertrag pro Jahr der Paket-Anlagen (gewichtet mit den
+    Anteilen) in den letzten 5 Jahren (rendite_5j) mit dem ganzen Rückblick (rendite_pa, bis 10 Jahre).
+    Fehlt eine Zahl, bleibt nur der allgemeine Satz."""
+    allgemein = "Die Simulation würfelt nur aus der Vergangenheit – keine Garantie."
+    zeilen = []
+    for t, anteil in zip(gewaehlt, w):
+        z = kz["anlagen"].get(t) or {}
+        r5, r10, j = z.get("rendite_5j"), z.get("rendite_pa"), z.get("datenjahre")
+        if r5 is None or r10 is None or j is None:
+            return allgemein
+        zeilen.append((t, anteil / 100, r5, r10, j))
+    if not zeilen or sum(x[1] for x in zeilen) <= 0:
+        return allgemein
+    r5 = sum(g * a for _, g, a, _, _ in zeilen)
+    r10 = sum(g * b for _, g, _, b, _ in zeilen)
+    kuerzeste = min(x[4] for x in zeilen)          # rendite_pa gilt je Anlage über ihre Datenjahre (höchstens 10)
+    lang = "10 Jahre" if kuerzeste >= 9.5 else f"{zahl(kuerzeste, 0)}–10 Jahre"
+    vergleich = f"Paket-Anlagen: letzte 5 Jahre Ø {pct(r5, 1)} pro Jahr, {lang} Ø {pct(r10, 1)}"
+    diff = r5 - r10
+    if diff > SIM_SCHWELLE:
+        treiber = max(zeilen, key=lambda x: x[1] * (x[2] - x[3]))
+        name = (kz["anlagen"].get(treiber[0]) or {}).get("name", treiber[0])
+        return (f"Achtung: Die letzten 5 Jahre waren besser als der lange Schnitt (v. a. {name}; {vergleich}) – "
+                f"die Simulation ist eher zu optimistisch. Keine Garantie.")
+    if diff < -SIM_SCHWELLE:
+        return (f"Die letzten 5 Jahre waren schwächer als der lange Schnitt ({vergleich}) – die Simulation ist "
+                f"eher vorsichtig. Keine Garantie.")
+    return (f"Die letzten 5 Jahre waren ähnlich wie der lange Schnitt ({vergleich}). Trotzdem: Die Simulation "
+            f"würfelt nur aus der Vergangenheit – keine Garantie.")
+
+
 def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
     start = profil["monte_carlo"]["startbetrag_eur"]
     k = paket["kennzahlen"]
@@ -874,8 +934,7 @@ def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
         bild3 = panel(f'<h3 class="titel">{euro(start)} in 5 Jahren? {hilfe("simulation")}</h3>{svg_zukunft(start, m)}'
                       f'<div class="t-legende"><svg viewBox="0 0 26 6" width="26" height="6" aria-hidden="true"><line x1="0" x2="26" y1="3" y2="3" stroke="#e8f1ff" stroke-width="1.5" stroke-dasharray="5 4"/></svg> gestrichelt = Einsatz {euro(start)}</div>'
                       f'<p>In <b>{zahl((1 - m["verlust_wahrscheinlichkeit"]) * 100, 0)} von 100</b> simulierten Zukünften war nach 5 Jahren '
-                      f'mehr Geld da als am Anfang. <span class="notiz">Achtung: Die letzten 5 Jahre waren besonders gut (v. a. Gold) – '
-                      f'die Simulation ist eher zu optimistisch. Keine Garantie.</span></p>', glow=False)
+                      f'mehr Geld da als am Anfang. <span class="notiz">{e(simulation_vorsicht(gewaehlt, w, kz))}</span></p>', glow=False)
     else:
         bild3 = panel('<h3 class="titel">In 5 Jahren?</h3><p class="leer">zu wenig Daten</p>', glow=False)
 
@@ -967,24 +1026,44 @@ def pruefung_urteil(pr):
     return gross, saetze
 
 
-def pruef_streifen(pr, vergleich):
-    """Match-Verlauf: ein Kästchen je Test-Zeitraum, grün = RisikoWerk besser, rot = schlechter."""
+LERN_ROLLE_TEXT = {
+    "training": "Gelernt (Training): Auf diesem Zeitraum wurden die heutigen Einstellungen ausgesucht – Ergebnis zu freundlich.",
+    "bestaetigung": "Gelernt (Bestätigung): Dieser Zeitraum hat über die Übernahme mitentschieden – Ergebnis zu freundlich.",
+    "abstand": "Sicherheitsabstand: zählte beim Lernen nicht.",
+}
+
+
+def lern_rolle(herkunft, stichtag):
+    """'training' / 'bestaetigung' / 'abstand' / None – siehe backtest.lern_rolle (hier ohne Import-Kreis)."""
+    if not herkunft:
+        return None
+    import backtest     # erst hier: backtest benutzt dieses Modul
+    return backtest.lern_rolle(herkunft, stichtag)
+
+
+def pruef_streifen(pr, vergleich, herkunft=None):
+    """Match-Verlauf: ein Kästchen je Test-Zeitraum, grün = RisikoWerk besser, rot = schlechter.
+    Schraffiert = Zeitraum, auf dem die heute gültigen Einstellungen gelernt wurden (herkunft)."""
     o = []
     for p in pr["perioden"]:
+        rolle = lern_rolle(herkunft, p["stichtag"])
+        gelernt = " gelernt" if rolle in ("training", "bestaetigung") else ""
+        zusatz = ("\n" + LERN_ROLLE_TEXT[rolle]) if rolle else ""
         if not p.get("gueltig"):
-            o.append('<i class="leer" data-tip="nicht gerechnet"></i>')
+            o.append(f'<i class="leer{gelernt}" data-tip="{e("nicht gerechnet" + zusatz)}"></i>')
             continue
         a, b = p["rendite"]["risikowerk"], p["rendite"][vergleich]
         sieg = a > b
         tip = (f"Start {datum(p['stichtag'])}, 12 Monate\nRisikoWerk: {pct(a, 1, True)}\n{PRUEF_KURZ[vergleich]}: {pct(b, 1, True)}\n"
-               + ("RisikoWerk besser" if sieg else "RisikoWerk schlechter"))
-        o.append(f'<i class="{"sieg" if sieg else "nieder"}" data-tip="{e(tip)}"></i>')
+               + ("RisikoWerk besser" if sieg else "RisikoWerk schlechter") + zusatz)
+        o.append(f'<i class="{"sieg" if sieg else "nieder"}{gelernt}" data-tip="{e(tip)}"></i>')
     return (f'<div class="streifen" style="--n:{max(1, len(o))}" role="img" aria-label="Verlauf der Test-Zeiträume: '
             f'{sum(1 for x in o if 'class="sieg"' in x)} von {len(o)} gewonnen">{"".join(o)}</div>')
 
 
-def pruef_zeitstrahl(pr):
-    """Je Jahr eine Zeile, je Quartal eine Karte mit den 3 Empfehlungen (Icons) und dem Ergebnis."""
+def pruef_zeitstrahl(pr, herkunft=None):
+    """Je Jahr eine Zeile, je Quartal eine Karte mit den 3 Empfehlungen (Icons) und dem Ergebnis.
+    Schraffiert + „gelernt“ = Zeitraum, auf dem die heute gültigen Einstellungen gelernt wurden."""
     jahre = {}
     for p in pr["perioden"]:
         jahre.setdefault(p["stichtag"][:4], []).append(p)
@@ -993,8 +1072,12 @@ def pruef_zeitstrahl(pr):
         karten = []
         for p in liste:
             q = QUARTAL.get(p["stichtag"][5:7], p["stichtag"][5:7])
+            rolle = lern_rolle(herkunft, p["stichtag"])
+            gl = rolle in ("training", "bestaetigung")
+            kl = "qkarte gelernt" if gl else "qkarte"
+            marke = (f'<span class="qlern" data-tip="{e(LERN_ROLLE_TEXT[rolle])}">gelernt</span>' if gl else "")
             if not p["picks"]:
-                karten.append(f'<div class="qkarte"><div class="qkopf"><span>{q}</span></div>'
+                karten.append(f'<div class="{kl}"><div class="qkopf"><span>{q}</span>{marke}</div>'
                               f'<div class="leer">keine Auswahl möglich</div></div>')
                 continue
             chips = "".join(
@@ -1012,7 +1095,7 @@ def pruef_zeitstrahl(pr):
                 erg = (f'<span class="qerg {"pos" if a >= 0 else "neg"}" data-tip="{e(tip)}">{pct(a, 0, True)}</span>'
                        f'<span class="qvs {"sieg" if a > b else "nieder"}" data-tip="{e(tip)}">'
                        f'{"▲" if a > b else "▼"} Welt {pct(b, 0, True)}</span>')
-            karten.append(f'<div class="qkarte"><div class="qkopf"><span>{q}</span>{erg}</div><div class="chips">{chips}</div></div>')
+            karten.append(f'<div class="{kl}"><div class="qkopf"><span>{q}</span>{marke}{erg}</div><div class="chips">{chips}</div></div>')
         zeilen.append(f'<div class="jahr"><div class="jz">{jahr}</div><div class="quartale">{"".join(karten)}</div></div>')
     return f'<div class="zeitstrahl">{"".join(zeilen)}</div>'
 
@@ -1022,7 +1105,35 @@ def klasse_legende_icons():
         f'<span style="--k:{i["farbe"]}">{icon(kl)}{e(i["name"])}</span>' for kl, i in KLASSEN_INFO.items()) + "</div>"
 
 
-def pruefung_html(pr, profil):
+def lern_hinweis_html(pr, herkunft):
+    """Kasten oben in der Prüf-Abteilung: die gültigen Einstellungen wurden auf diesen Zeiträumen gelernt."""
+    if not herkunft:
+        return ""
+    teile = []
+    for b in herkunft.get("bereiche", []):
+        name = "Training" if b["art"] == "training" else "Bestätigung"
+        teile.append(f"{name}: Start {datum(b['von'])} bis {datum(b['bis'])}")
+    n_ab = len(herkunft.get("sicherheitsabstand") or [])
+    wann = datum(herkunft.get("datum") or "") + (f", {herkunft['zeit']} Uhr" if herkunft.get("zeit") else "")
+    danach = [p for p in pr.get("perioden", []) if p["stichtag"][:10] > herkunft["gelernt_bis"] and p.get("gueltig")]
+    if danach:
+        sieg = sum(1 for p in danach if p["rendite"]["risikowerk"] > p["rendite"]["welt"])
+        ehrlich = (f"Der ehrliche Teil danach: {len(danach)} Test-{'Zeitraum' if len(danach) == 1 else 'Zeiträume'} "
+                   f"(ab Start {datum(danach[0]['stichtag'])}) – dort war RisikoWerk {sieg} von {len(danach)} Mal "
+                   f"besser als der Weltmarkt.")
+    else:
+        ehrlich = ("Einen ehrlichen Teil danach gibt es noch nicht: Alle Test-Zeiträume hier liegen in dieser Zeit. "
+                   "Ob die gelernten Einstellungen wirklich besser sind, zeigen erst die nächsten Quartale "
+                   "(und die Bilanz der echten Empfehlungen).")
+    return (f'<div class="lernwarn" role="note"><b>⚠ Achtung: selbst gelernt</b>{e(herkunft["satz"])}'
+            f'<small>Die Lern-Abteilung hat die heutigen Einstellungen am {e(wann)} übernommen. Sie hat dafür '
+            f'diese Zeiträume angeschaut – {e("; ".join(teile))} (unten <span class="schraffur"></span> schraffiert).'
+            + (f' Der Sicherheitsabstand dazwischen ({n_ab} Zeiträume) zählte nicht.' if n_ab else "")
+            + f' {e(ehrlich)}</small></div>')
+
+
+def pruefung_html(pr, profil, herkunft=None):
+    """herkunft: backtest.lern_herkunft(...) – nur Anzeige (Hinweis + Schraffur), die Rechnung bleibt gleich."""
     if not pr or not (pr.get("zusammenfassung") or {}).get("anzahl"):
         return panel('<h3 class="titel">Prüf-Abteilung</h3><p class="leer">Noch kein Prüf-Ergebnis – '
                      'bitte <b>python start.py</b> ausführen.</p>', "var(--amber)", glow=False)
@@ -1039,18 +1150,20 @@ def pruefung_html(pr, profil):
             f'wählt mit genau denselben Regeln wie heute seine 3 Empfehlungen – und dann schauen wir, was in den '
             f'<b>{ein["halte_monate"]} Monaten danach</b> wirklich passiert ist. Nachrichten gibt es in der Vergangenheit nicht: '
             f'die Recherche-Stimmung zählt dort als neutral.</p></div>')
-    urteil = (f'<div class="urteil">{e(gross)}</div>'
+    urteil = (f'{lern_hinweis_html(pr, herkunft)}<div class="urteil">{e(gross)}</div>'
               f'<ul class="liste punkte urteil-saetze">{"".join(f"<li>{e(x)}</li>" for x in saetze)}</ul>')
     duelle = "".join(
         f'<div class="duell" style="--k:{PRUEF_FARBEN[v]}"><div class="dkopf"><span>RisikoWerk gegen</span>'
         f'<b>{e(pr["strategien"][v])}</b></div>'
         f'<div class="dzahl"><b>{tq[v]["besser"]}</b><span>von {tq[v]["von"]} gewonnen</span></div>'
-        f'{pruef_streifen(pr, v)}<div class="notiz">{e(PRUEF_ERKL[v])}</div></div>'
+        f'{pruef_streifen(pr, v, herkunft)}<div class="notiz">{e(PRUEF_ERKL[v])}</div></div>'
         for v in pr["vergleiche"])
     teil1 = panel(f'<h3 class="titel">Urteil der Prüf-Abteilung</h3>{kopf}{urteil}<div class="duelle">{duelle}</div>'
                   '<p class="erkl">Jedes Kästchen = ein Test-Zeitraum von 12 Monaten, links der älteste. '
                   '<span class="pos">Grün</span> = RisikoWerk hatte mehr Gewinn, <span class="neg">Rot</span> = weniger. '
-                  'Maus auf ein Kästchen = genaue Zahlen.</p>', "var(--lime)")
+                  'Maus auf ein Kästchen = genaue Zahlen.'
+                  + (' <span class="schraffur"></span> Schraffiert = Zeitraum, auf dem die heutigen Einstellungen gelernt '
+                     'wurden (dort zu freundlich).' if herkunft else "") + '</p>', "var(--lime)")
 
     k = pr.get("kette")
     teil2 = ""
@@ -1078,12 +1191,18 @@ def pruefung_html(pr, profil):
             f'<div class="kacheln">{kacheln}</div>{legende}{svg_linien(serien, "Wert (Start = 100)")}'
             '<p class="erkl">Die Linien zeigen, wie sich 100 € entwickelt hätten, wenn man jedes Jahr am Stichtag die damaligen '
             'Empfehlungen gekauft und 12 Monate gehalten hätte. „Ertrag pro Risiko“ (Sharpe) rechnet den sicheren Euro-Zins heraus: '
-            'höher = mehr Gewinn für jedes bisschen Schwankung. Maus über das Diagramm = Werte am jeweiligen Tag.</p>')
+            'höher = mehr Gewinn für jedes bisschen Schwankung. Maus über das Diagramm = Werte am jeweiligen Tag.</p>'
+            + (f'<p class="warn">⚠ {sum(1 for s in k["stichtage"] if lern_rolle(herkunft, s) in ("training", "bestaetigung"))} '
+               f'von {len(k["stichtage"])} Jahren dieser Kurve liegen in den Zeiträumen, auf denen die heutigen Einstellungen '
+               f'gelernt wurden – die RisikoWerk-Linie sieht dort zu gut aus.</p>'
+               if herkunft and any(lern_rolle(herkunft, s) in ("training", "bestaetigung") for s in k["stichtage"]) else ""))
 
     teil3 = panel('<h3 class="titel">Zeitstrahl – was hätte RisikoWerk wann empfohlen?</h3>'
-                  f'{klasse_legende_icons()}{pruef_zeitstrahl(pr)}'
+                  f'{klasse_legende_icons()}{pruef_zeitstrahl(pr, herkunft)}'
                   '<p class="erkl">Je Karte: die 3 Empfehlungen am Stichtag (Symbol = Anlage-Klasse, Zahl = Anteil) und daneben, wie viel '
-                  'das Paket in den 12 Monaten danach gebracht hat – mit dem Weltmarkt zum Vergleich (▲ besser, ▼ schlechter).</p>',
+                  'das Paket in den 12 Monaten danach gebracht hat – mit dem Weltmarkt zum Vergleich (▲ besser, ▼ schlechter).'
+                  + (' Schraffierte Karten mit „gelernt“ = auf diesen Zeiträumen wurden die heutigen Einstellungen gelernt.'
+                     if herkunft else "") + '</p>',
                   glow=False)
     warn = "".join(f"<li>{e(h)}</li>" for h in pr.get("hinweise", []))
     teil4 = panel(f'<h3 class="titel">Ehrlich bleiben – was dieser Test NICHT kann</h3><ul class="liste ehrlich">{warn}</ul>'
@@ -1784,6 +1903,15 @@ background:rgba(163,230,53,.07);text-shadow:0 0 14px rgba(163,230,53,.45)}
 .streifen i.sieg{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,.6)}
 .streifen i.nieder{background:var(--red);opacity:.85}
 .streifen i:hover{outline:1px solid #fff}
+.streifen i.gelernt{background-image:repeating-linear-gradient(135deg,rgba(5,8,15,.62) 0 2px,transparent 2px 5px)}
+.qkarte.gelernt{background:repeating-linear-gradient(135deg,rgba(251,191,36,.09) 0 6px,rgba(255,255,255,.02) 6px 12px);border-color:rgba(251,191,36,.45)}
+.qlern{font:700 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px solid var(--amber);padding:0 4px;cursor:help}
+.schraffur{display:inline-block;width:22px;height:12px;vertical-align:-1px;border:1px solid var(--amber);
+background:repeating-linear-gradient(135deg,var(--amber) 0 2px,transparent 2px 5px)}
+.lernwarn{margin:14px 0 4px;padding:12px 16px;border:1px solid var(--amber);border-left:6px solid var(--amber);color:var(--text);
+font:600 16px/1.45 var(--sans);background:repeating-linear-gradient(135deg,rgba(251,191,36,.10) 0 12px,rgba(251,191,36,.03) 12px 24px)}
+.lernwarn b{display:block;color:var(--amber);font:800 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.lernwarn small{display:block;font:400 13.5px/1.5 var(--sans);color:var(--text2);margin-top:6px}
 .kacheln{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 12px}
 .kachel{background:rgba(255,255,255,.03);border-left:3px solid var(--k);padding:8px 12px}
 .kachel small{display:block;font:700 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k)}
@@ -2065,7 +2193,7 @@ def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
    <div>Schwankung pro Jahr{hilfe("schwankung")}<b>{pct(z['vola_pa'])}</b></div>
    <div>Größter Verlust bisher{hilfe("verlust")}<b class="neg">{pct(z['max_drawdown'])}</b></div>
    <div>Ertrag pro Risiko{hilfe("sharpe")}<b>{zahl(z['sharpe'], 2)} / {zahl(z['sortino'], 2)}</b></div>
-   <div>Schlechter Monat{hilfe("var")}<b>{pct(-var_m if var_m is not None else None)}</b></div>
+   <div>Schlechter Monat{hilfe("var")}<b>{pct(minus(var_m))}</b></div>
    <div>Läuft mit Weltmarkt{hilfe("beta")}<b>{zahl(z['beta'], 2)}</b></div>
   </div>
   {hp}{mc}
@@ -2086,8 +2214,12 @@ def paket_html(paket, gewaehlt, w, kz, profil):
                    f"{pct(v['veraenderung'], 1, True) if v else 'keine Daten'}</b>"
                    f"{(' · tiefster Punkt ' + pct(v['tiefpunkt'])) if v else ''}</li>"
                    for n, v in paket["historisch"].items())
-    hypo = "".join(f"<li>Gedacht: {e(n)} → <b class='{'neg' if v < 0 else 'pos'}'>{pct(v, 1, True)}</b></li>"
-                   for n, v in paket["hypothetisch"].items())
+    fehlt = paket.get("hypothetisch_fehlt") or {}
+    hypo = "".join(
+        f"<li>Gedacht: {e(n)} → <b class='{'neg' if v < 0 else 'pos'}'>{pct(v, 1, True)}</b></li>" if v is not None else
+        f"<li>Gedacht: {e(n)} → <b class='leer'>–</b> <span class='warn'>unvollständig: keine Schätzung für "
+        f"{e(', '.join(fehlt.get(n) or ['eine Anlage']))} – darum keine Paket-Zahl (0 % wäre zu freundlich)</span></li>"
+        for n, v in paket["hypothetisch"].items())
     kopf = "".join(f"<th>{e(t.replace('-USD', ''))}</th>" for t in gewaehlt)
     zeilen = ""
     for a in gewaehlt:
@@ -2104,12 +2236,12 @@ def paket_html(paket, gewaehlt, w, kz, profil):
      <div class="hp"><i style="width:{rest*100:.0f}%"></i></div></div>
    <div class="wert"><small>Ø Gewinn pro Jahr (Rückblick){hilfe("rendite")}</small><b class="{'pos' if k['rendite_pa'] >= 0 else 'neg'}">{pct(k['rendite_pa'])}</b></div>
    <div class="wert"><small>Ertrag pro Risiko{hilfe("sharpe")}</small><b>{zahl(k['sharpe'], 2)}</b></div>
-   <div class="wert"><small>Schlechter Tag{hilfe("var_tag")}</small><b>{pct(-k['var95_1t'], 2)}</b></div>
-   <div class="wert"><small>Schlechter Monat{hilfe("var")}</small><b>{pct(-k['var95_1m'])}</b></div>
-   <div class="wert"><small>Sehr schlechter Monat{hilfe("cvar")}</small><b>{pct(-k['cvar95_1m'])}</b></div>
+   <div class="wert"><small>Schlechter Tag{hilfe("var_tag")}</small><b>{pct(minus(k.get('var95_1t')), 2)}</b></div>
+   <div class="wert"><small>Schlechter Monat{hilfe("var")}</small><b>{pct(minus(k.get('var95_1m')))}</b></div>
+   <div class="wert"><small>Sehr schlechter Monat{hilfe("cvar")}</small><b>{pct(minus(k.get('cvar95_1m')))}</b></div>
    <div class="wert"><small>Verlust-Chance nach 5 Jahren{hilfe("verlustchance")}</small><b>{pct(m.get('verlust_wahrscheinlichkeit'), 0)}</b></div>
    <div class="wert"><small>{euro(start)} nach 5 Jahren (schlecht / Mitte / gut){hilfe("simulation")}</small><b style="font-size:15px">{mc_txt}</b></div>
-   <div class="wert"><small>Schlimmstes Szenario</small><b class="neg" style="font-size:16px">{e(sch['name']) if sch else '–'}: {pct(sch['wert']) if sch else ''}</b></div>
+   <div class="wert"><small>Schlimmstes Szenario</small><b class="neg" style="font-size:16px">{e(sch['name']) + ': ' + pct(sch['wert']) if sch else '–'}</b>{'<span class="notiz"> (ohne unvollständige gedachte Krisen)</span>' if fehlt else ''}</div>
   </div>
  </div>
  <div class="zwei" style="margin-top:14px">
@@ -2258,8 +2390,9 @@ def regel_saetze(profil):
                    f"{zahl(ko['abzug_punkte_eng'], 0)} Punkte Abzug, weil gute Vergangenheit allein kein Grund ist, sie einem breiten Welt-Index vorzuziehen.")
     rb = profil.get("rueckblick") or {}
     if rb:
-        out.append(f"Ertrag pro Risiko und Crash-Schutz mischen 10 Jahre und die letzten 5 Jahre "
-                   f"({zahl(rb.get('anteil_letzte_5_jahre', 0) * 100, 0)} % Gewicht), der Trend-Teil ist bei "
+        out.append(f"Ertrag pro Risiko und der größte Verlust (Teil des Crash-Schutzes) mischen 10 Jahre und die letzten "
+                   f"5 Jahre ({zahl(rb.get('anteil_letzte_5_jahre', 0) * 100, 0)} % Gewicht; der andere Teil, der Ø Verlust "
+                   f"in den schlimmsten Monaten, zählt über den ganzen Rückblick), der Trend-Teil ist bei "
                    f"{zahl(rb.get('trend_deckel', 1) * 100, 0)} von 100 gedeckelt; liegt der Ertrag unter dem sicheren Zins, "
                    f"wird ruhigere Schwankung nicht mehr bestraft (Sharpe nach Israelsen).")
     if profil["filter"].get("unter_sicherem_zins_nur_wenn_keine_alternative", True):
@@ -2285,6 +2418,12 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
     start = profil["monte_carlo"]["startbetrag_eur"]
     max_korr = profil["paket_regeln"].get("max_korrelation_zwischen_empfehlungen", 0.9)
 
+    herkunft = None
+    try:                                 # Stammen die Einstellungen aus einer Lern-Übernahme? (nur Anzeige)
+        import backtest                  # erst hier: backtest benutzt dieses Modul
+        herkunft = backtest.lern_herkunft(profil, historie or [])
+    except Exception as ex:              # noqa: BLE001 – ein Hinweis darf den Bericht nie verhindern
+        print(f"   ! Lern-Herkunft nicht prüfbar: {ex}")
     karten = "".join(karte_html(i + 1, t, w[i], kz, bw, sz, final, *texte_je[t], profil) for i, t in enumerate(gewaehlt))
     summe = " + ".join(f'{w[i]} % {e(t)}' for i, t in enumerate(gewaehlt))
 
@@ -2346,7 +2485,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
  {abteilungen_html(abteilungen, gewaehlt, w, final, bw, profil)}
 
  <h2 id="pruefung" class="pruef">🧪 Prüf-Abteilung <small>Zeitmaschine: hätten die Empfehlungen früher funktioniert?</small></h2>
- {pruefung_html(pruefung, profil)}
+ {pruefung_html(pruefung, profil, herkunft)}
 
  <h2 id="bilanz" class="bilanz">📓 Bilanz <small>was ist aus früheren Empfehlungen wirklich geworden?</small></h2>
  {bilanz_html(bilanz)}
@@ -2481,7 +2620,7 @@ def main(tagebuch_schreiben=False):
     print(f"   Summe: {sum(w)} %")
     k = paket["kennzahlen"]
     print(f"   Paket: Schwankung {pct(k['vola_pa'])}, größter Verlust {pct(k['max_drawdown'])}, "
-          f"VaR 95 % 1 Monat {pct(-k['var95_1m'])}, Rendite p. a. {pct(k['rendite_pa'])}")
+          f"VaR 95 % 1 Monat {pct(minus(k.get('var95_1m')))}, Rendite p. a. {pct(k['rendite_pa'])}")
 
     ohne_faecher = lambda m: {a: b for a, b in (m or {}).items() if a != "faecher"}
     out = {"stand": daten.heute(), "profil": profil["name"],
@@ -2498,7 +2637,8 @@ def main(tagebuch_schreiben=False):
            "summe_prozent": sum(w), "hinweise": hinweise, "auswahl_protokoll": protokoll,
            "doppelte_gefiltert": doppelt, "gleichstand_regel": gleichstand,
            "paket": {"kennzahlen": paket["kennzahlen"], "historisch": paket["historisch"],
-                     "hypothetisch": paket["hypothetisch"], "schlimmstes": paket["schlimmstes"],
+                     "hypothetisch": paket["hypothetisch"], "hypothetisch_fehlt": paket.get("hypothetisch_fehlt") or {},
+                     "schlimmstes": paket["schlimmstes"],
                      "monte_carlo": ohne_faecher(paket["monte_carlo"])}}
     daten.schreib_json(os.path.join(daten.AUSGABE, "empfehlung.json"), out)
 

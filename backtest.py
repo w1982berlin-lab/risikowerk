@@ -328,6 +328,71 @@ def rechnen(kurse, uni, profil, heute):
             "zusammenfassung": zus, "kette": kette_out, "perioden": perioden}
 
 
+# ---------------------------------------------------------------- Herkunft der Einstellungen (nur Anzeige)
+
+def wirksame_uebernahmen(historie):
+    """Lern-Übernahmen, die heute noch gelten: jede „uebernommen“ kommt auf einen Stapel, jede
+    „zurueckgenommen“ nimmt die genannte (sonst die letzte) wieder herunter."""
+    stapel = []
+    for h in historie or []:
+        ent = h.get("entscheidung")
+        if ent == "uebernommen":
+            stapel.append(h)
+        elif ent == "zurueckgenommen" and stapel:
+            z = h.get("zurueckgenommen") or {}
+            treffer = [i for i, u in enumerate(stapel) if z.get("datum") and u.get("datum") == z.get("datum")
+                       and (z.get("zeit") is None or u.get("zeit") == z.get("zeit"))]
+            stapel.pop(treffer[-1] if treffer else -1)
+    return stapel
+
+
+def lern_herkunft(profil, historie):
+    """Stammen die heute gültigen Stellschrauben aus einer Lern-Übernahme, die nicht zurückgenommen wurde?
+    Dann wurden sie auf (einem Teil) derselben Zeitmaschinen-Zeiträume ausgesucht – dort sieht das Ergebnis
+    zu gut aus. Rückgabe None (kein Hinweis) oder ein dict mit den Zeiträumen und dem Hinweis-Satz.
+    Ändert nichts an der Rechnung – nur für die Anzeige."""
+    import lernen          # erst hier: lernen benutzt dieses Modul
+    stapel = wirksame_uebernahmen(historie)
+    if not stapel:
+        return None
+    letzte = stapel[-1]
+    try:
+        jetzt = lernen.parameter_lesen(profil)
+    except (KeyError, TypeError):
+        return None
+    if letzte.get("neu") and jetzt != letzte["neu"]:
+        return None        # profil.json wurde danach von Hand geändert -> nicht mehr die gelernten Werte
+    teile = []
+    for u in stapel:
+        tr, be = u.get("training") or {}, u.get("bestaetigung") or {}
+        if tr.get("von") and tr.get("bis"):
+            teile.append(("training", tr["von"], tr["bis"]))
+        if be.get("von") and be.get("bis"):
+            teile.append(("bestaetigung", be["von"], be["bis"]))
+    if not teile:
+        return None
+    bis = max(t[2] for t in teile)
+    abstand = sorted({str(s) for u in stapel for s in (u.get("sicherheitsabstand") or [])})
+    tag = f"{bis[8:10]}.{bis[5:7]}.{bis[:4]}"
+    return {"datum": letzte.get("datum"), "zeit": letzte.get("zeit"), "gelernt_bis": bis,
+            "bereiche": [{"art": a, "von": v, "bis": b} for a, v, b in teile], "sicherheitsabstand": abstand,
+            "satz": (f"Diese Einstellungen wurden auf den Zeiträumen bis {tag} gelernt – dort sieht das Ergebnis "
+                     f"besser aus, als es in Wirklichkeit wäre. Ehrlich ist nur der Teil danach.")}
+
+
+def lern_rolle(herkunft, stichtag):
+    """Welche Rolle spielte dieser Stichtag beim Lernen? 'training', 'bestaetigung', 'abstand' oder None."""
+    if not herkunft:
+        return None
+    s = str(stichtag)[:10]
+    for art in ("training", "bestaetigung"):
+        if any(b["art"] == art and b["von"] <= s <= b["bis"] for b in herkunft.get("bereiche", [])):
+            return art
+    if s in herkunft.get("sicherheitsabstand", []):
+        return "abstand"
+    return None
+
+
 # ---------------------------------------------------------------- Zwischenspeicher
 
 def schluessel(kurse, uni, profil, zins, heute):
@@ -370,14 +435,29 @@ def main(erzwingen=False):
         if alt and alt.get("schluessel") == key and not erzwingen:
             print(f"   Kurse und Regeln unverändert – Ergebnis aus dem Speicher ({time.time() - t0:.1f} s)")
             zeige(alt)
+            herkunft_melden(profil)
             return alt
         erg = rechnen(kurse, uni, profil, heute)
     erg["schluessel"] = key
     erg["dauer_sek"] = round(time.time() - t0, 1)
     daten.schreib_json(DATEI, erg)
     zeige(erg)
+    herkunft_melden(profil)
     print(f"   -> ausgabe/pruefung.json (neu gerechnet in {erg['dauer_sek']:.1f} s)")
     return erg
+
+
+def herkunft_melden(profil):
+    """Warnung in der Konsole, wenn die gültigen Einstellungen auf diesen Zeiträumen gelernt wurden."""
+    try:
+        import lernen
+        h = lern_herkunft(profil, lernen.historie_lesen())
+    except Exception as ex:                          # noqa: BLE001 – nur ein Hinweis, darf nie aufhalten
+        print(f"   ! Lern-Herkunft nicht prüfbar: {ex}")
+        return None
+    if h:
+        print(f"   ! {h['satz']}")
+    return h
 
 
 def zeige(erg):
