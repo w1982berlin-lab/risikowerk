@@ -26,14 +26,14 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] `python start.py` bricht nie ab: Fehlerbilder abgefangen und im Bericht gezeigt
 
 ### Phase 3 – Prüf-Abteilung (Zeitmaschine)
-- [~] backtest.py: Stichtage quartalsweise ab 2018, nur Daten bis Stichtag, 12 Monate halten
-- [ ] Vergleich: MSCI World · gleichgewichtete Mischung · 60/40
-- [ ] Test "kein Blick in die Zukunft" (automatisch)
-- [ ] Dashboard-Bereich "Prüf-Abteilung" mit Grafik
+- [x] backtest.py: Stichtage quartalsweise ab 2018, nur Daten bis Stichtag, 12 Monate halten
+- [x] Vergleich: MSCI World · gleichgewichtete Mischung · 60/40
+- [x] Test "kein Blick in die Zukunft" (automatisch)
+- [x] Dashboard-Bereich "Prüf-Abteilung" mit Grafik
 
 ### Phase 4 – Tagebuch + Lern-Abteilung
-- [ ] lernen/tagebuch.jsonl: jede Analyse speichert ihre Empfehlungen · Bilanz früherer Empfehlungen
-- [ ] lernen.py: Gewichte testen (Training alt / Bestätigung neu), nur bei echter Verbesserung übernehmen
+- [~] lernen/tagebuch.jsonl: jede Analyse speichert ihre Empfehlungen · Bilanz früherer Empfehlungen
+- [~] lernen.py: Gewichte testen (Training alt / Bestätigung neu), nur bei echter Verbesserung übernehmen
 - [ ] Dashboard: "Bilanz" + "Was hat das System gelernt?"
 
 ### Phase 5 – Fach-Abteilungen + /analyse
@@ -43,9 +43,9 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
       4 Fach-Agenten parallel → Skeptiker → Rechnen → Prüfen → Lernen → Dashboard
 
 ### Phase 6 – Prozess verkürzen
-- [ ] `RisikoWerk.bat`: Doppelklick = Analyse rechnen + Dashboard + Agenten-Zentrale öffnen
-- [ ] Schneller: Downloads parallel, Cache klug, `start.py --schnell` (nur neu rechnen)
-- [ ] Agenten-Zentrale zeigt Fortschrittsbalken der Pipeline (Schritt x von 7)
+- [x] `RisikoWerk.bat`: Doppelklick = Analyse rechnen + Dashboard + Agenten-Zentrale öffnen
+- [~] Offline-Modus (ohne Internet sofort Cache statt 20 min Wiederholungen) · Schneller: Downloads parallel, Cache klug, `start.py --schnell` (nur neu rechnen)
+- [~] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige 24h-Plan fertig; Pipeline-Schritte folgen)
 
 ### Phase 7 – Erster kompletter /analyse-Lauf
 - [ ] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag
@@ -63,3 +63,8 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 22:15 Phase 2: 105 Tests von Test-Abteilung, 4 echte Fehler gefunden -> vom Chef behoben, 106 Tests grün, Push.
   Offen für Phase 8: Szenarien-Regressionstest ist nur ein Quelltext-Check -> echten Test mit Mock schreiben.
 - 22:15 Phase 3 gestartet (Prüf-Abteilung + Euro-Zins als sicherer Zins).
+- 23:25 Herzschlag: Prüf-Abteilung läuft noch (Zeitmaschine 32 Zeiträume fertig, baut Bericht). Chef: Missions-Anzeige in Zentrale + Überlauf-Fehler behoben (Screenshot geprüft).
+- 00:25 Prüf-Abteilung geprüft: 132 Tests grün, Screenshot ok. Ergebnis ehrlich: nur 12/32 besser als MSCI World (Ø +8,8 % vs +13,4 %),
+  dafür kleinerer Absturz (−24 % vs −34 %), Sharpe 0,71 vs 0,68. Euro-Zins (Euribor 3M) aktiv -> Empfehlung jetzt IWDA 41 / AGG 39 / Gold 20.
+- 00:25–13:40 Lücke: Internet weg (PC-Standby?). Lauf brauchte 1244 s wegen Download-Wiederholungen -> Offline-Modus nötig.
+- 13:45 Phase 4 (Tagebuch + Lern-Abteilung) gestartet; Chef baut Offline-Modus in daten.py.
