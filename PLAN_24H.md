@@ -47,7 +47,7 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - [x] Offline-Modus (ohne Internet 5,7 s statt 20 min, 5 Tests) 
 - [x] Downloads parallel (68 s -> 16,5 s beim ersten Lauf des Tages, gemessen)
 - [x] `start.py --schnell` (nur neu rechnen, kein Download) – nach Lern-Abteilung (start.py belegt)
-- [~] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige 24h-Plan fertig; Pipeline-Schritte folgen) – Fortschritt-Bauer läuft (18:19)
+- [x] Agenten-Zentrale zeigt Fortschrittsbalken (Missions-Anzeige + Panel PROGRAMMLAUF aus ausgabe/fortschritt.json, d87d516)
 
 ### Phase 7 – Erster kompletter /analyse-Lauf
 - [x] Frische Recherche durch 4 Fach-Agenten + Skeptiker, Ergebnis prüfen, Tagebuch-Eintrag (149 Quellen, 0 Warnungen)
@@ -140,3 +140,6 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 18:19 Recherche-Texte nannten veraltete Scores (z. B. BTC 35,8 statt 33,7; „alle drei ohne Abzüge“ falsch): Dashboard nennt jetzt das
   Text-Datum mit Hinweis, Anleihen/Immobilien-Zahlen entfernt, /analyse-Regel „keine Scores in Texten“. Test dazu, Screenshot ok, Push.
   Gestartet: Fortschritt-Bauer (Programmlauf-Balken in der Zentrale, letzter offener Plan-Punkt).
+- 18:32 Fortschritt-Panel geprüft: 340 Tests, normaler Lauf 22 s, fortschritt.json 9/9 fertig, Screenshot über live.py ok.
+  Logbuch: Design-Prüfer als abgebrochen vermerkt (stand fälschlich auf „aktiv“). Alle Plan-Punkte erledigt -> Phase 8 Runde 2:
+  zweite unabhängige Code-Prüfung nur der heute neuen Teile (laender.py, Lern-Regel/Rücknahme, devisen_abend, Fortschritt, live.py-Freigabe).
