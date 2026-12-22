@@ -73,7 +73,8 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
   - [x] Zeitmaschine: Hinweis „Gewichte auf diesen Zeiträumen gelernt“; Stresstest None ≠ 0 %; fester Satz „letzte 5 Jahre gut (Gold)“; ARCHITEKTUR-Abgleich
 - [x] Lern-Schwelle robust: Rausch-Schwelle (Block-Bootstrap, 2×) + Mehrheit der Jahrgänge → Übernahme 16:08 nicht gestützt → zurückgenommen 16:55 (ee7927b)
 - [~] Dashboard-Durchsicht (Desktop + Handy-Breite) → Darstellungsfehler beheben
-- [~] Rechen-Plausibilität gegen unabhängige Werte prüfen (Plausi-Prüfer läuft)
+- [x] Rechen-Plausibilität gegen unabhängige Werte prüfen (docs/plausibilitaet.md; Wechselkurs-Zeitpunkt behoben add829a)
+- [ ] README-Zahlen (Zeitmaschine Ø 8,2 %, Kette 18.920 €) + Dashboard-Bild nach Design-Check aktualisieren
 - [~] README mit Bildern für den Nutzer – fertig (3effdfa, 7 Bilder, 2 Mermaid), Dashboard-Bild nach Design-Check im Normal-Modus neu
 
 ## Protokoll (Chef trägt nach jedem Meilenstein ein)
@@ -130,3 +131,6 @@ saubere Arbeit ohne Fehler ("Millimeterarbeit").
 - 17:19 Restfunde behoben (cbaedfb): Lern-Hinweis in Zeitmaschine (nur wenn Übernahme wirksam), Stresstest None = unvollständig, Gold-Satz aus Daten, VaR None.
   328 Tests ok, Demo-Screenshots geprüft. Gestartet: Design-Prüfer (Desktop+Handy, 4 Seiten) + README-Bauer (Bilder in docs/bilder).
 - 17:27 Herzschlag: README geprüft (Bilder vorhanden, keine persönlichen Daten, Diagramme ok), gepusht. Design-Prüfer läuft; Plausi-Prüfer gestartet.
+- 17:56 Plausi-Prüfung: Renditen/Drawdown/Euribor passen zu justETF/EZB/SSGA/Bitstamp. Fehler bestätigt + selbst nachgerechnet:
+  Yahoo-EURUSD = 4-Uhr-Kurs -> Dollar-Anlagen mit 18 h altem Kurs umgerechnet (GLD€ Vola 18,3 % statt 15,6 %, Gleichlauf zu Xetra-Gold 0,66 -> 0,81).
+  Behoben mit daten.devisen_abend (Abendkurs = nächster Devisen-Tag früh). 329 Tests, Paket unverändert, Zeitmaschine Ø 8,2 %, Sharpe 0,67.
