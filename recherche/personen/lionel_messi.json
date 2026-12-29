@@ -1,0 +1,229 @@
+{
+ "id": "lionel_messi",
+ "name": "Lionel Messi",
+ "stand": "2026-12-29",
+ "rolle": "Fußballspieler bei Inter Miami (Vertrag bis 2028), Vereinsbesitzer und Investor; 2026 aus der Nationalmannschaft zurückgetreten",
+ "land": "AR",
+ "firma": "Play Time HoldCo / Edificio Rostower",
+ "investitionen": [
+  {
+   "name": "CD Eldense",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-10-02",
+   "aktion": "neu",
+   "text": "Messi hat im Herbst 2026 die Mehrheit am spanischen Zweitliga-Verein Eldense von Grupo TH gekauft. Die spanische Sportbehörde muss noch zustimmen.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/lionel-messi-becomes-majority-owner-140911764.html",
+    "titel": "Lionel Messi becomes majority owner of Spanish club Eldense",
+    "datum": "2026-10-02"
+   }
+  },
+  {
+   "name": "UE Cornellà",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 85.05,
+   "stichtag": "2026-09-16",
+   "aktion": "neu",
+   "text": "Messi hat im April 2026 den katalanischen Verein UE Cornellà gekauft. Die Sportzeitung Marca nennt 85,05 Prozent.",
+   "quelle": {
+    "url": "https://www.marca.com/en/football/2026/09/16/messi-vs-cristiano-how-the-two-businessmen-divide-up-their-clubs-and-businesses-in-football.html",
+    "titel": "Messi vs. Cristiano: how the two businessmen divide up their clubs",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Hotel de Tredós (Pyrenäen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "ES",
+   "art": "immobilie",
+   "ueber": "Edificio Rostower (Messis Immobilien-Gesellschaft)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-27",
+   "aktion": "neu",
+   "text": "Messis Immobilien-Firma hat ein Hotel mit 39 Zimmern vom Hotelkonzern Meliá gekauft. Der Preis ist nicht offiziell genannt. Laut Presse liegt er unter 10 Millionen Euro.",
+   "quelle": {
+    "url": "https://www.elconfidencial.com/inmobiliario/2026-11-27/messi-compra-hotel-tredos-1hms_4474484/",
+    "titel": "La socimi de Leo Messi compra a Melià un hotel en la Vall d'Aran",
+    "datum": "2026-11-27"
+   }
+  },
+  {
+   "name": "Hotel-Gruppe (acht Hotels)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "ES",
+   "art": "immobilie",
+   "ueber": "Edificio Rostower / MiM Hotels",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-27",
+   "aktion": "aufgestockt",
+   "text": "Mit dem neuen Kauf hat Messi acht Hotels. Die Hälfte davon liegt in Katalonien.",
+   "quelle": {
+    "url": "https://cronicaglobal.elespanol.com/business/20261127/leo-messi-refuerza-apuesta-cataluna-compra-vall/1003742815593_0.html",
+    "titel": "Leo Messi refuerza su apuesta por Cataluña con la compra de su tercer hotel en Vall d'Aran",
+    "datum": "2026-11-27"
+   }
+  },
+  {
+   "name": "Field AI",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Play Time HoldCo",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Messis Beteiligungsfirma hat einen Anteil an Field AI. Die Firma baut KI für Roboter.",
+   "quelle": {
+    "url": "https://www.playtime.vc/",
+    "titel": "Play Time HoldCo (eigene Internetseite, Liste der Beteiligungen)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "World Labs",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Play Time HoldCo",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-01",
+   "aktion": "unklar",
+   "text": "Messis Firma Play Time hatte laut Bericht vom September 2026 einen Anteil an der KI-Firma World Labs. Die Höhe ist nicht genannt.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/while-fans-mourn-messi-retirement-143000116.html",
+    "titel": "While Fans Mourn Messi's Retirement, He's Quietly Running a Venture Capital Fund",
+    "datum": "2026-09-01"
+   }
+  },
+  {
+   "name": "Weitere KI-Firmen (Fish Audio, Perceptron, Intangible, SuperAnnotate)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Play Time HoldCo",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Diese vier KI-Firmen stehen auch in der Liste von Messis Beteiligungsfirma.",
+   "quelle": {
+    "url": "https://www.playtime.vc/",
+    "titel": "Play Time HoldCo (eigene Internetseite, Liste der Beteiligungen)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Inter Miami CF",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Recht aus dem Spielervertrag",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-16",
+   "aktion": "unklar",
+   "text": "Messi hat im Vertrag das Recht auf einen Anteil an Inter Miami nach seiner Karriere. Er zählt heute nicht zu den Besitzern. Die Höhe ist nicht bestätigt.",
+   "quelle": {
+    "url": "https://www.marca.com/en/football/2026/09/16/messi-vs-cristiano-how-the-two-businessmen-divide-up-their-clubs-and-businesses-in-football.html",
+    "titel": "Messi vs. Cristiano: how the two businessmen divide up their clubs",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Deportivo LSM",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "UY",
+   "art": "firma",
+   "ueber": "mit Luis Suárez",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-10-05",
+   "aktion": "gehalten",
+   "text": "Messi und Luis Suárez haben 2025 in Uruguay einen eigenen Verein gestartet.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/lionel-messi-completes-second-spanish-203000945.html",
+    "titel": "Lionel Messi completes second Spanish club purchase in major career move",
+    "datum": "2026-10-05"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Er will einen eigenen Verein haben, unten anfangen und ihn groß machen. Trainer will er nicht werden.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.thedailystar.net/sports/football/news/i-dont-see-myself-coach-want-have-my-own-club-messi-4075856",
+    "titel": "'I don't see myself as a coach... want to have my own club': Messi",
+    "datum": "2026-01-08"
+   }
+  },
+  {
+   "was": "Er will Kindern die Chance geben, sich zu entwickeln und etwas Wichtiges zu erreichen.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.thedailystar.net/sports/football/news/i-dont-see-myself-coach-want-have-my-own-club-messi-4075856",
+    "titel": "'I don't see myself as a coach... want to have my own club': Messi",
+    "datum": "2026-01-08"
+   }
+  },
+  {
+   "was": "Eldense soll in der zweiten Liga bleiben, ein Trainingszentrum bauen und mehr junge Spieler ausbilden (laut Zeitungsbericht über den Plan).",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://en.as.com/soccer/what-exactly-are-messis-plans-for-eldense-f202612-n/",
+    "titel": "What exactly are Messi's plans for Spanish second tier side CD Eldense?",
+    "datum": "2026-12-25"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Messis Technik-Firma Play Time kauft Anteile an jungen Firmen, vor allem für KI. Er hat sie 2022 mit Razmig Hovaghimian gegründet.",
+  "quelle": {
+   "url": "https://sports.yahoo.com/articles/while-fans-mourn-messi-retirement-143000116.html",
+   "titel": "While Fans Mourn Messi's Retirement, He's Quietly Running a Venture Capital Fund",
+   "datum": "2026-09-01"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Korrigiert: Beim Kauf von Eldense fehlt noch die Zustimmung der spanischen Sportbehörde. Bei Cornellà nennt Marca 85,05 Prozent, eine andere Zeitung 100 Prozent. Der Kauf von World Labs durch AMD steht nicht in der verlinkten Quelle und wurde entfernt.",
+  "gestrichen": [
+   "World Labs: Kauf durch AMD (CNBC, 28.09.2026) – Quelle nicht verlinkt und nicht geöffnet"
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "roger_federer",
+ "name": "Roger Federer",
+ "stand": "2026-12-29",
+ "rolle": "früherer Tennisspieler (Rücktritt 2022), Mitunternehmer und Aktionär beim Schuhhersteller On, Gründer der Federer Foundation",
+ "land": "CH",
+ "firma": "On Holding (Beteiligung)",
+ "investitionen": [
+  {
+   "name": "On Holding",
+   "ticker": "ONON",
+   "bereich": "konsum",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "nicht genannt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 2.5,
+   "stichtag": "2026-08-11",
+   "aktion": "unklar",
+   "text": "Forbes schätzt: Federer hält rund 2,5 Prozent am Schuhhersteller On. Das ist nur eine Schätzung, keine Börsenmeldung. Am 11. August 2026 fiel die Aktie um etwa 19 Prozent.",
+   "quelle": {
+    "url": "https://www.ibtimes.co.uk/roger-federer-fortune-dips-below-billionaire-threshold-1813894",
+    "titel": "Why Roger Federer's Net Worth Dropped From $1.1B to $952M",
+    "datum": "2026-08-12"
+   }
+  },
+  {
+   "name": "NotCo",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "CL",
+   "art": "startup",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2021-07-26",
+   "aktion": "unklar",
+   "text": "Federer war 2021 einer der neuen Geldgeber beim Hersteller von pflanzlichem Essen NotCo. Die ganze Runde brachte 235 Millionen Dollar. Sein Teil ist nicht genannt. Ob er heute noch dabei ist, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2021/07/26/notco-gets-its-horn-following-235m-round-to-expand-plant-based-food-products/",
+    "titel": "NotCo gets its horn following $235M round to expand plant-based food products",
+    "datum": "2021-07-26"
+   }
+  },
+  {
+   "name": "Federer Foundation",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "CH",
+   "art": "spende",
+   "ueber": "eigene Stiftung",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-29",
+   "aktion": "gehalten",
+   "text": "Federer hat die Stiftung 2003 gegründet. Sie fördert das Lernen von kleinen Kindern. Das ist eine Spende, keine Geldanlage.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/roger-federer-laver-cup-legacy-185426188.html",
+    "titel": "Roger Federer's Laver Cup Legacy Extends Far Beyond Tennis",
+    "datum": "2026-09-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Seine Stiftung will, dass jedes Kind früh lernen, wachsen und sich gut entwickeln kann.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.rogerfedererfoundation.org/en/",
+    "titel": "Federer Foundation (eigene Internetseite)",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Mit dem Laver Cup will er die großen Tennisspieler aller Generationen ehren.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/roger-federer-laver-cup-legacy-185426188.html",
+    "titel": "Roger Federer's Laver Cup Legacy Extends Far Beyond Tennis",
+    "datum": "2026-09-29"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Bei On war Federer nicht nur Geldgeber. Laut Firma arbeitete er viele Tage selbst an seiner Schuhlinie mit (Stand 2021).",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1858985/000119312521270834/d175570df1a.htm",
+   "titel": "On Holding AG, Börsenprospekt F-1/A",
+   "datum": "2021-09-13"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Die 2,5 Prozent an On sind eine Schätzung von Forbes, keine Börsenmeldung. Die Aktienzahl im selben Artikel (637 Millionen) passt nicht dazu und wurde nicht übernommen. Das Zitat zur Mitarbeit stammt von 2021.",
+  "gestrichen": []
+ }
+}

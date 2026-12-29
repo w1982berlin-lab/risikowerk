@@ -2,7 +2,7 @@
  "id": "ray_dalio",
  "name": "Ray Dalio",
  "stand": "2026-12-29",
- "rolle": "Gründer des Hedgefonds Bridgewater. Er hat 2025 seinen letzten Anteil verkauft und den Verwaltungsrat verlassen (Bloomberg, 20.02.2026). Heute lenkt er die Anlagen seines Family Office. Käufe von Bridgewater sind darum nicht mehr seine.",
+ "rolle": "Gründer des Hedgefonds Bridgewater. Er hat 2025 seinen letzten Anteil verkauft und den Verwaltungsrat verlassen (CNBC, 01.08.2025). Heute lenkt er die Anlagen seines Family Office. Käufe von Bridgewater sind darum nicht mehr seine.",
  "land": "US",
  "firma": "Dalio Family Office",
  "investitionen": [
@@ -238,9 +238,9 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Marino Management gehört nach den Belegen zum Dalio Family Office: Die 13F-Meldung unterschreibt Alma DeMetropolis als Deputy CEO, und Bloomberg (04.09.2025) sowie das Liberty Science Center nennen sie Deputy CEO des Dalio Family Office; beide sitzen in Westport. Eine direkte Aussage der SEC zu dieser Verbindung gibt es nicht. 13F-Beträge und Richtung stimmen. Der Bloomberg-Artikel vom 20.02.2026 war gesperrt; der Bridgewater-Ausstieg ist bei CNBC belegt. Alle verlinkten Quellen geöffnet.",
   "gestrichen": []
  }
 }

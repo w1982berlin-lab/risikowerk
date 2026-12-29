@@ -1,0 +1,170 @@
+{
+ "id": "zhong_shanshan",
+ "name": "Zhong Shanshan",
+ "stand": "2026-12-29",
+ "rolle": "Gründer und Chairman des Getränkekonzerns Nongfu Spring (China); Alleineigentümer der Holding Yangshengtang",
+ "land": "CN",
+ "firma": "Nongfu Spring / Yangshengtang",
+ "investitionen": [
+  {
+   "name": "Nongfu Spring (Wasser und Tee)",
+   "ticker": "9633.HK",
+   "bereich": "konsum",
+   "land": "CN",
+   "art": "aktie",
+   "ueber": "Zhong persönlich und Yangshengtang",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 81.8369,
+   "stichtag": "2026-12-04",
+   "aktion": "reduziert",
+   "text": "Nach einer Aktien-Spende an eine Uni-Stiftung hält Zhong direkt und über seine Holding rund 81,84 % von Nongfu Spring. Vorher waren es rund 84,07 %.",
+   "quelle": {
+    "url": "https://finance.eastmoney.com/a/202612063948484811.html",
+    "titel": "钟睒睒捐赠市值100亿元农夫山泉股票 (Eastmoney)",
+    "datum": "2026-12-06"
+   }
+  },
+  {
+   "name": "Wantai Biological (Impfstoffe und Tests)",
+   "ticker": "603392.SS",
+   "bereich": "gesundheit",
+   "land": "CN",
+   "art": "aktie",
+   "ueber": "Zhong persönlich und Yangshengtang",
+   "betrag": null,
+   "waehrung": "CNY",
+   "anteil_prozent": 70.92,
+   "stichtag": "2026-08-25",
+   "aktion": "reduziert",
+   "text": "Zhong verschenkt 33 Millionen Aktien der Biotech-Firma Wantai an eine Forschungsstiftung. Danach hält er zusammen 70,92 %.",
+   "quelle": {
+    "url": "https://www.jiemian.com/article/14987568.html",
+    "titel": "万泰生物：实控人钟睒睒捐赠3300万股公司股份 (Jiemian)",
+    "datum": "2026-08-25"
+   }
+  },
+  {
+   "name": "Jinbo Bio (Kollagen)",
+   "ticker": "920982.BJ",
+   "bereich": "gesundheit",
+   "land": "CN",
+   "art": "aktie",
+   "ueber": "Yangshengtang und Hangzhou Jiushi",
+   "betrag": 2400000000,
+   "waehrung": "CNY",
+   "anteil_prozent": 7.8961,
+   "stichtag": "2026-11-04",
+   "aktion": "aufgestockt",
+   "text": "Zhongs Firmen steckten rund 2,4 Milliarden Yuan in den Kollagen-Hersteller Jinbo Bio und halten 7,8961 %.",
+   "quelle": {
+    "url": "https://news.qq.com/rain/a/20261122A0667700",
+    "titel": "养生堂定增从20亿变10亿，锦波生物走到必须转型的关口 (Tencent News)",
+    "datum": "2026-11-22"
+   }
+  },
+  {
+   "name": "DeepSeek (KI)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "CN",
+   "art": "startup",
+   "ueber": "Fonds Guanzi (von Zhong kontrolliert)",
+   "betrag": null,
+   "waehrung": "CNY",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-09",
+   "aktion": "neu",
+   "text": "Ein Fonds von Zhong ist über mehrere Zwischenfirmen beim KI-Startup DeepSeek beteiligt. Er hat einer dieser Zwischenfirmen rund 351 Millionen Yuan zugesagt.",
+   "quelle": {
+    "url": "https://news.qq.com/rain/a/20261209A09Q7X00",
+    "titel": "豪捐百亿股票后，揭秘钟睒睒4000亿元家族资本版图 (Tencent News)",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "name": "Getränkefabrik in Kalifornien",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Streamfill Packers (Nongfu Spring)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-24",
+   "aktion": "neu",
+   "text": "Eine Tochter von Nongfu Spring mietet eine Fabrik in Kalifornien und will dort mehr als 200 Millionen Dollar investieren.",
+   "quelle": {
+    "url": "https://www.just-drinks.com/news/nongfu-spring-plans-200m-investment-in-us/",
+    "titel": "Nongfu Spring strikes deal to lease former AB InBev plant",
+    "datum": "2026-11-24"
+   }
+  },
+  {
+   "name": "Universität Tsientang (Qiantang) in Hangzhou",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "CN",
+   "art": "spende",
+   "ueber": "Yangshengtang",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-04",
+   "aktion": "neu",
+   "text": "Zhongs Holding unterschrieb einen Vertrag: Sie schenkt rund 251 Millionen Nongfu-Aktien einer Stiftung für eine neue Universität. Der Wert war rund 11,685 Milliarden Hongkong-Dollar.",
+   "quelle": {
+    "url": "https://finance.eastmoney.com/a/202612063948484811.html",
+    "titel": "钟睒睒捐赠市值100亿元农夫山泉股票 (Eastmoney)",
+    "datum": "2026-12-06"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Zhong will über zehn Jahre 40 Milliarden Yuan für den Aufbau einer Forschungs-Universität spenden.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/billionaires/chinese-billionaire-zhong-shanshan-donates-1-5b-to-fund-hometown-university-5153386.html",
+    "titel": "Chinese billionaire Zhong Shanshan donates $1.5B to fund hometown university",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "was": "Der erste Bauabschnitt der Universität in Hangzhou soll bis 2028 fertig sein.",
+   "bereich": "bildung",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/billionaires/chinese-billionaire-zhong-shanshan-donates-1-5b-to-fund-hometown-university-5153386.html",
+    "titel": "Chinese billionaire Zhong Shanshan donates $1.5B to fund hometown university",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "was": "Die Universität soll Spitzenforscher und sehr gute Ingenieure für China ausbilden.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.sina.cn/2026-12-05/detail-inkcahsw4909273.d.html?vt=4",
+    "titel": "钟睒睒豪捐百亿！要办一所“中国没有的新型大学” (Sina)",
+    "datum": "2026-12-05"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Zhong behält die Mehrheit an seinen zwei Kernfirmen für Getränke und Impfstoffe. Mit eigenen Fonds kauft er dazu kleine Anteile an Medizin-, KI- und Material-Firmen.",
+  "quelle": {
+   "url": "https://news.qq.com/rain/a/20261209A09Q7X00",
+   "titel": "豪捐百亿股票后，揭秘钟睒睒4000亿元家族资本版图 (Tencent News)",
+   "datum": "2026-12-09"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet, Zahlen stimmen. Die Schenkungen sind unterschrieben; ob die Aktien schon übertragen sind, sagen die Quellen nicht. Die 351 Millionen Yuan sind eine Zusage an eine Zwischenfirma, nicht direkt an DeepSeek. Der Betrag bei Jinbo Bio stammt von seiner eigenen Holding Yangshengtang.",
+  "gestrichen": []
+ }
+}

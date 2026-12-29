@@ -132,7 +132,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "neu",
-   "text": "Neu in der Liste: Firma für Einkaufen im Fernsehen. Im Dezember 2026 hat Oaktree laut SEC wieder einige Aktien verkauft. Der Bericht nennt zwei Zeilen und keine Summe.",
+   "text": "Neu in der Liste: Firma für Einkaufen im Fernsehen. Der Bericht nennt zwei Zeilen und keine Summe.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
     "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
@@ -211,7 +211,7 @@
   }
  ],
  "strategie": {
-  "text": "Marks sagt: KI steckt heute in fast jedem Depot, darum können schlechte Nachrichten alles treffen. Ob sich die vielen Milliarden lohnen, ist für ihn im Moment vor allem Glaubenssache.",
+  "text": "Marks sagt: KI steckt heute in vielen Depots, darum können schlechte Nachrichten sehr viel treffen. Ob sich die Billionen Dollar für KI lohnen, ist für ihn im Moment vor allem Glaubenssache.",
   "quelle": {
    "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
    "titel": "Howard Marks: A Layman Thinks About AI (Memo)",
@@ -219,9 +219,11 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Die Oaktree-Zeilen sind im berichtigten 13F von Brookfield mit Manager Nr. 7 (Oaktree Capital Management) markiert. Vergleich mit Oaktrees eigener Meldung für Juni: Beträge und Richtung stimmen. Die erste Brookfield-Fassung vom 17.11. nannte bei TORM weniger Aktien; es gilt die berichtigte Fassung. Strategie berichtigt: Billionen statt Milliarden. AngloGold Ashanti (287,6 Millionen Dollar) fehlt in der Liste, obwohl es eine der größten Oaktree-Aktien ist. Alle Quellen geöffnet.",
+  "gestrichen": [
+   "QVC Group: Satz über Verkäufe im Dezember 2026 (stimmt laut SEC Form 4 vom 10. und 18.12.2026, steht aber nicht in der verlinkten Quelle)"
+  ]
  }
 }

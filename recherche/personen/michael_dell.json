@@ -1,0 +1,161 @@
+{
+ "id": "michael_dell",
+ "name": "Michael Dell",
+ "stand": "2026-12-29",
+ "rolle": "Gründer, Vorsitzender und Chef von Dell Technologies",
+ "land": "US",
+ "firma": "Dell Technologies",
+ "investitionen": [
+  {
+   "name": "Dell Technologies",
+   "ticker": "DELL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 40.9,
+   "stichtag": "2026-04-27",
+   "aktion": "unklar",
+   "text": "Dell besitzt 246.834.081 Aktien der Klasse A und 18.840.608 der Klasse C. Das sind zusammen 40,9 % der Firma.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm",
+    "titel": "Dell Technologies, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-05-15"
+   }
+  },
+  {
+   "name": "5C Lending Partners",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "MSD Portfolio / Noble Environmental Investments (Firmen von Dell)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-17",
+   "aktion": "aufgestockt",
+   "text": "Dells Firmen haben am 17.12.2026 weitere 973.960,89 Aktien für 24,56 Dollar pro Stück gekauft. 5C verleiht Geld an Firmen. Danach waren es 5.308.953,64 Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/908724/000119312526505333/xslF345X06/ownership.xml",
+    "titel": "5C Lending Partners, Form 4 von MSD Capital und Michael Dell",
+    "datum": "2026-12-21"
+   }
+  },
+  {
+   "name": "Las Vegas Raiders",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 5.3,
+   "stichtag": "2026-05-20",
+   "aktion": "neu",
+   "text": "Die NFL hat im Mai 2026 zugestimmt, dass Dell 5,3 % des Football-Vereins kauft. Der Kauf war beim Bericht noch nicht abgeschlossen. Der Preis wird auf 524 Millionen Dollar geschätzt; das ist keine offizielle Zahl.",
+   "quelle": {
+    "url": "https://www.chron.com/sports/article/michael-dell-raiders-ownership-22267298.php",
+    "titel": "Texas billionaire buys stake in Raiders",
+    "datum": "2026-05-20"
+   }
+  },
+  {
+   "name": "Diameter Dynamic Credit Fund",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Michael & Susan Dell Foundation (Stiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-24",
+   "aktion": "unklar",
+   "text": "Die Stiftung hält 27.648.236 Anteile an diesem Kredit-Fonds. Das Geld gehört der Stiftung, nicht Dell selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/908724/000119312526212505/xslF345X06/ownership.xml",
+    "titel": "Diameter Dynamic Credit Fund, Form 3 der Michael & Susan Dell Foundation",
+    "datum": "2026-05-07"
+   }
+  },
+  {
+   "name": "Trump Accounts für 25 Millionen Kinder",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Michael und Susan Dell",
+   "betrag": 6250000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "neu",
+   "text": "Das Ehepaar Dell gibt 6,25 Milliarden Dollar: 250 Dollar für das Sparkonto von je 25 Millionen Kindern. Das Geld ist laut Meldung schon eingezahlt.",
+   "quelle": {
+    "url": "https://www.onedell.com/25-million-children-trump-accounts-dell-contribution/",
+    "titel": "25 Million Children to Receive $250 in Trump Accounts",
+    "datum": "2026-10-07"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "25 Millionen Kinder in den USA sollen mit eigenem Spargeld besser ins Leben starten.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.onedell.com/25-million-children-trump-accounts-dell-contribution/",
+    "titel": "25 Million Children to Receive $250 in Trump Accounts",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "was": "Die Stiftung will jedes Jahr mehr als 7 Millionen Schülern guten Unterricht geben.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.dell.org/mission-approach/",
+    "titel": "Michael & Susan Dell Foundation: Mission & Approach",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung will jedes Jahr mehr als einer Million junger Menschen den Weg in eine Arbeit öffnen.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.dell.org/mission-approach/",
+    "titel": "Michael & Susan Dell Foundation: Mission & Approach",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung will jedes Jahr mehr als einer Million Familien bessere Medizin geben.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.dell.org/mission-approach/",
+    "titel": "Michael & Susan Dell Foundation: Mission & Approach",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Dells Stiftung sucht neue Lösungen, die in der Praxis wirken und vielen Menschen helfen. Zu seinen Geldanlagen wurde keine eigene Aussage gefunden.",
+  "quelle": {
+   "url": "https://www.dell.org/mission-approach/",
+   "titel": "Michael & Susan Dell Foundation: Mission & Approach",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Alle Aktienzahlen stimmen. Raiders: Laut Quelle war der Kauf im Mai 2026 genehmigt, aber noch nicht abgeschlossen; das steht jetzt im Text. Ob er inzwischen abgeschlossen ist, wurde nicht geklärt.",
+  "gestrichen": []
+ }
+}

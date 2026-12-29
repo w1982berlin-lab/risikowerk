@@ -32,12 +32,12 @@
    "land": "US",
    "art": "startup",
    "ueber": "SoftBank Group / Vision Fund 2",
-   "betrag": 64600000000,
+   "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": 13,
    "stichtag": "2026-10-01",
    "aktion": "aufgestockt",
-   "text": "SoftBank hat insgesamt 64,6 Milliarden Dollar in OpenAI (ChatGPT) investiert und hält rund 13 %. Die letzten 10 Milliarden zahlte die Firma im Oktober 2026.",
+   "text": "Die Firma SoftBank hat insgesamt 64,6 Milliarden Dollar in OpenAI (ChatGPT) investiert und hält rund 13 %. Das ist Geld der Firma, nicht von Son privat. Die letzten 10 Milliarden kamen im Oktober 2026.",
    "quelle": {
     "url": "https://observer.com/2026/11/masayoshi-son-softbank-openai-investment-financing/",
     "titel": "How SoftBank Group Chairman and CEO Masayoshi Son Paid for a $30 Billion OpenAI Deal",
@@ -70,12 +70,12 @@
    "land": "US",
    "art": "aktie",
    "ueber": "SoftBank Group",
-   "betrag": 10454782640,
+   "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "gehalten",
-   "text": "SoftBank meldete 86.956.522 Intel-Aktien, gleich viele wie im Quartal davor. Der Wert gilt für Ende September; laut Presse ist der Kurs danach stark gefallen.",
+   "text": "SoftBank meldete 86.956.522 Intel-Aktien, gleich viele wie im Quartal davor. Ende September 2026 waren sie rund 10,45 Milliarden Dollar wert.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326006050/xslForm13F_X02/form13fInfoTable.xml",
     "titel": "SEC Form 13F-HR, SoftBank Group Corp., Q3 2026",
@@ -89,12 +89,12 @@
    "land": "US",
    "art": "aktie",
    "ueber": "SoftBank Group",
-   "betrag": 1630800000,
+   "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "gehalten",
-   "text": "SoftBank meldete 10 Millionen Aktien von T-Mobile US, gleich viele wie im Quartal davor.",
+   "text": "SoftBank meldete 10 Millionen Aktien von T-Mobile US, gleich viele wie im Quartal davor. Ende September 2026 waren sie rund 1,63 Milliarden Dollar wert.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326006050/xslForm13F_X02/form13fInfoTable.xml",
     "titel": "SEC Form 13F-HR, SoftBank Group Corp., Q3 2026",
@@ -108,7 +108,7 @@
    "land": "US",
    "art": "firma",
    "ueber": "SoftBank Group",
-   "betrag": 3100000000,
+   "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": 100,
    "stichtag": "2026-09-30",
@@ -210,9 +210,11 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet. Sons eigener Anteil an SoftBank (32,67 %) steht auf der Firmenseite. Alle anderen Käufe macht SoftBank, deshalb stehen die Beträge nur im Text. „Gehalten“ bei Intel und T-Mobile US ist mit der 13F-Meldung zum 30.06.2026 verglichen. Die 64,6 Milliarden Dollar und 13 % bei OpenAI stammen aus der Presse.",
+  "gestrichen": [
+   "Intel: Satz zum Kurssturz nach September, stand nicht in der Quelle."
+  ]
  }
 }

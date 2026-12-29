@@ -16,13 +16,13 @@
    "betrag": null,
    "waehrung": "EUR",
    "anteil_prozent": 50.33,
-   "stichtag": "2026-11-20",
+   "stichtag": "2026-09-23",
    "aktion": "unklar",
    "text": "Die Familie Arnault hält zusammen 50,33 % der Aktien und 66,27 % der Stimmrechte von LVMH (Louis Vuitton, Dior, Tiffany).",
    "quelle": {
-    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-agache-crosses-5-prozent-after-holding-merger/70559015",
-    "titel": "LVMH stock: Agache crosses 5% after holding merger",
-    "datum": "2026-11-26"
+    "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001274260en-6J1AUB13R9D96C7INRUQI49P4J",
+    "titel": "Christian Dior: The Arnault family group pursues the simplification of its corporate structures",
+    "datum": "2026-09-23"
    }
   },
   {
@@ -37,7 +37,7 @@
    "anteil_prozent": 96.0,
    "stichtag": "2026-09-23",
    "aktion": "unklar",
-   "text": "Christian Dior SE ist die börsennotierte Holding über LVMH. Die Familien-Holding besaß im September 2026 davon 96,00 % der Aktien; für den Rest plant die Familie ein Barangebot von 426 Euro je Aktie.",
+   "text": "Christian Dior SE ist die börsennotierte Holding über LVMH. Die Familien-Holding besaß im September 2026 davon 96,00 % der Aktien.",
    "quelle": {
     "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001274260en-6J1AUB13R9D96C7INRUQI49P4J",
     "titel": "Christian Dior: The Arnault family group pursues the simplification of its corporate structures",
@@ -69,7 +69,7 @@
    "bereich": "medien",
    "land": "FR",
    "art": "firma",
-   "ueber": "LVMH / Familie Arnault (Quelle trennt das nicht)",
+   "ueber": "LVMH",
    "betrag": null,
    "waehrung": "EUR",
    "anteil_prozent": null,
@@ -85,23 +85,13 @@
  ],
  "ziele": [
   {
-   "was": "Die Familie will ihre Holdings vereinfachen: Agache geht in Christian Dior auf, und eine einzige börsennotierte Firma soll LVMH kontrollieren. Das Barangebot ist für Anfang 2027 geplant.",
+   "was": "Die Familie will ihre Holdings vereinfachen. Christian Dior soll eine neue Rechtsform bekommen; darüber stimmen die Aktionäre am 30. Dezember 2026 ab. Danach will die Familie für die restlichen Aktien 426 Euro je Stück bieten, geplant Anfang 2027.",
    "bereich": "finanzen",
    "jahr": 2027,
    "quelle": {
-    "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001274260en-6J1AUB13R9D96C7INRUQI49P4J",
-    "titel": "Christian Dior: The Arnault family group pursues the simplification of its corporate structures",
-    "datum": "2026-09-23"
-   }
-  },
-  {
-   "was": "Paris FC soll Schritt für Schritt wachsen und bis 2029 einen Platz im Europapokal erreichen.",
-   "bereich": "sport",
-   "jahr": 2029,
-   "quelle": {
-    "url": "https://www.lemonde.fr/en/sports/article/2026/12/12/how-arnault-owned-paris-fc-is-climbing-up-ligue-1-ranks-expectedly-fast_6801841_9.html",
-    "titel": "How Arnault-owned Paris FC is climbing up Ligue 1 ranks unexpectedly fast",
-    "datum": "2026-12-12"
+    "url": "https://fr.finance.yahoo.com/actualites/christian-dior-projet-d-offre-184000344.html",
+    "titel": "Christian Dior: Projet d'offre publique du groupe familial Arnault (Firmenmeldung)",
+    "datum": "2026-12-23"
    }
   },
   {
@@ -124,9 +114,11 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Quellen geöffnet. LVMH-Anteil jetzt mit der Firmenmeldung belegt. Die Fusion von Agache und Christian Dior ist noch nicht fertig: Die Abstimmung ist erst am 30.12.2026. Der Preis von 426 Euro stand nicht in der alten Quelle, sondern in der Firmenmeldung vom 23.12.2026.",
+  "gestrichen": [
+   "Ziel Paris FC bis 2029 im Europapokal: Die Seite von Le Monde war nicht lesbar, keine andere Quelle nennt 2029."
+  ]
  }
 }

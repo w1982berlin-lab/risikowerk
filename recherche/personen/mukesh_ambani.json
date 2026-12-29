@@ -36,8 +36,8 @@
    "waehrung": "INR",
    "anteil_prozent": 64.48,
    "stichtag": "2026-10-27",
-   "aktion": "reduziert",
-   "text": "Jio ging im Oktober 2026 an die Börse und nahm 301,88 Milliarden Rupien ein. Die Reliance-Gruppe behält 64,48 %.",
+   "aktion": "unklar",
+   "text": "Jio ging im Oktober 2026 an die Börse und nahm 301,88 Milliarden Rupien ein. Danach hält die Reliance-Gruppe 64,48 %.",
    "quelle": {
     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/jio-platforms-lists-after-16-52-times-subscription-what-it-means-for-reliance-industries-stock/70428571",
     "titel": "Jio Platforms lists after 16.52 times subscription",
@@ -51,12 +51,12 @@
    "land": "IN",
    "art": "firma",
    "ueber": "Reliance Industries und Jio",
-   "betrag": 109800000000,
+   "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": null,
    "stichtag": "2026-11-03",
-   "aktion": "neu",
-   "text": "Ambani kündigte im Februar 2026 an, dass Reliance und Jio über sieben Jahre rund 109,8 Milliarden Dollar in KI und Daten-Infrastruktur stecken. Das ist ein Plan, noch keine fertige Ausgabe.",
+   "aktion": "unklar",
+   "text": "Reliance und Jio kündigten an, in sieben Jahren rund 109,8 Milliarden Dollar in KI und Daten-Infrastruktur zu stecken. Das ist ein Plan der Firmen, noch keine fertige Ausgabe.",
    "quelle": {
     "url": "https://www.inventiva.co.in/trends/adani-is-seeking-1-5-billion-for-data-centres-reliances-110-billion-ai-push-and-indias-race-for-digital-infrastructure/",
     "titel": "Adani Is Seeking $1.5 Billion For Data Centres, Reliance's $110 Billion AI Push",
@@ -74,7 +74,7 @@
    "waehrung": "USD",
    "anteil_prozent": null,
    "stichtag": "2026-11-03",
-   "aktion": "neu",
+   "aktion": "unklar",
    "text": "Reliance baut in Jamnagar ein KI-Rechenzentrum. Meta (Facebook) will es mieten.",
    "quelle": {
     "url": "https://www.inventiva.co.in/trends/adani-is-seeking-1-5-billion-for-data-centres-reliances-110-billion-ai-push-and-indias-race-for-digital-infrastructure/",
@@ -111,13 +111,13 @@
    "betrag": null,
    "waehrung": "INR",
    "anteil_prozent": 50.94,
-   "stichtag": "2026-12-16",
+   "stichtag": "2026-12-23",
    "aktion": "gehalten",
-   "text": "Reliance will die 50,94 % am Medienhaus Network18 direkt übernehmen. Bisher lagen sie bei sechs eigenen Zwischenfirmen.",
+   "text": "Reliance übernahm am 23. Dezember 2026 die 50,94 % am Medienhaus Network18 direkt. Vorher lagen sie bei sechs Firmen der gleichen Gruppe.",
    "quelle": {
-    "url": "https://bestmediainfo.com/mediainfo/television/reliance-to-end-12-years-of-indirect-ownership-of-network18-12920490",
-    "titel": "Reliance to end 12 years of indirect ownership of Network18",
-    "datum": "2026-12-18"
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/reliance-industries-directlyacquires50-94-stake-in-network18-through-rs-1779-crore-block-deal/articleshow/136987832.cms",
+    "titel": "Promoter entities transfer 50.94% stake in Network18 to Reliance Industries",
+    "datum": "2026-12-23"
    }
   }
  ],
@@ -172,9 +172,9 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Quellen geöffnet. 50,44 % an Reliance ist richtig (Stand 30.09.2026), auch CNBC-TV18 nennt die Zahl; die Original-Liste der Firma ließ sich nicht lesen. Network18 war als Plan beschrieben, der Kauf ist seit 23.12.2026 fertig. Beim Börsengang von Jio wurden nur neue Aktien verkauft, deshalb nicht mehr „reduziert“. Die 109,8 Milliarden Dollar sind ein Plan der Firmen.",
   "gestrichen": []
  }
 }

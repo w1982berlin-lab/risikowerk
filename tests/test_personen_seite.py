@@ -32,6 +32,14 @@ class TestPersonen(unittest.TestCase):
         self.assertEqual((z["kauf"]["technik"], z["verkauf"]["technik"]), (1, 2))
         self.assertEqual(z["gemeinsam"], [("Apple", ["A", "B"])])
 
+    def test_wette_gegen_ist_keine_investition(self):
+        z = ps.zusammen([person("A", [inv(name="Wette gegen Palantir", ticker="PLTR", aktion="neu")]),
+                         person("B", [inv(name="Alphabet A", ticker="GOOGL"), inv(name="Verkaufs-Optionen auf Öl", ticker="XLE")]),
+                         person("C", [inv(name="Alphabet C", ticker="GOOG")])])
+        self.assertEqual(z["bereiche"], [("technik", ["B", "C"])])
+        self.assertEqual(sum(z["kauf"].values()), 0)
+        self.assertEqual([v for _, v in z["gemeinsam"]], [["B", "C"]])        # GOOG und GOOGL sind eine Firma
+
     def test_interessen_punkte(self):
         personen = [person(f"P{i}", [inv(aktion="neu" if i < 10 else "verkauft")]) for i in range(20)]
         r = ps.interessen(personen, [["KI-Chips"], ["Krebs-Medikamente"], ["KI-Cloud"], ["Impfstoffe"]])

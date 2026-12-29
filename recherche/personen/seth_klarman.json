@@ -187,13 +187,13 @@
    "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": null,
-   "stichtag": "2026-06-24",
+   "stichtag": "2026-06-23",
    "aktion": "unklar",
-   "text": "Klarman sagt, Baupost hat hier eine Anlage aufgebaut. Viele Häuser waren nach Corona leer und günstig. Einen Betrag nennt er nicht.",
+   "text": "Klarman sagt, Baupost baut hier Anlagen auf und kauft ab und zu dazu. Viele neue Häuser wurden nach Corona nicht voll und bekamen Geldprobleme. Einen Betrag nennt er nicht.",
    "quelle": {
-    "url": "https://www.morningstar.com/news/marketwatch/20260624108/the-buffett-of-boston-sees-investors-in-a-vulnerable-place-as-american-corporations-need-too-much-money",
-    "titel": "The 'Buffett of Boston' sees investors in a 'vulnerable place' (MarketWatch)",
-    "datum": "2026-06-24"
+    "url": "https://ritholtz.com/2026/06/transcript-seth-klarman/",
+    "titel": "Transcript: Seth Klarman, The Baupost Group (Interview mit Barry Ritholtz)",
+    "datum": "2026-06-23"
    }
   }
  ],
@@ -213,9 +213,9 @@
    "bereich": "ki",
    "jahr": null,
    "quelle": {
-    "url": "https://www.morningstar.com/news/marketwatch/20260624108/the-buffett-of-boston-sees-investors-in-a-vulnerable-place-as-american-corporations-need-too-much-money",
-    "titel": "The 'Buffett of Boston' sees investors in a 'vulnerable place' (MarketWatch)",
-    "datum": "2026-06-24"
+    "url": "https://ritholtz.com/2026/06/transcript-seth-klarman/",
+    "titel": "Transcript: Seth Klarman, The Baupost Group (Interview mit Barry Ritholtz)",
+    "datum": "2026-06-23"
    }
   },
   {
@@ -238,9 +238,9 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Tausender-Werte bestätigt: Amazon 932.781 geteilt durch 3.743.854 Aktien ergibt 0,2491, also 249,15 Dollar je Aktie in Tausend; derselbe Kurs steht in anderen 13F-Meldungen in ganzen Dollar. Alle Beträge und Richtungen stimmen. Der MarketWatch-Text bei Morningstar war gesperrt; Senioren-Wohnen und KI sind jetzt mit dem Wortlaut seines Interviews belegt. Alle verlinkten Quellen geöffnet.",
   "gestrichen": []
  }
 }

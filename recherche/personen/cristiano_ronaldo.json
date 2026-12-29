@@ -1,0 +1,229 @@
+{
+ "id": "cristiano_ronaldo",
+ "name": "Cristiano Ronaldo",
+ "stand": "2026-12-29",
+ "rolle": "Fußballspieler bei Al-Nassr und Unternehmer; 2026 aus der Nationalmannschaft zurückgetreten",
+ "land": "PT",
+ "firma": "CR7 S.A.",
+ "investitionen": [
+  {
+   "name": "UD Almería",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "CR7 Sports Investments (Tochter von CR7 S.A.)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 25,
+   "stichtag": "2026-02-26",
+   "aktion": "neu",
+   "text": "Ronaldos Firma hat 25 Prozent am spanischen Zweitliga-Verein UD Almería gekauft. Der Preis wurde nicht genannt.",
+   "quelle": {
+    "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/cristiano-ronaldo-becomes-shareholder-in-almer%C3%ADa-with-strategic-25-investment-2026-02-26",
+    "titel": "Cristiano Ronaldo Becomes Shareholder in Almería With Strategic 25% Investment",
+    "datum": "2026-02-26"
+   }
+  },
+  {
+   "name": "HBL Pro2col Software (Herbalife)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "firma",
+   "ueber": "eigene Beteiligungsfirma",
+   "betrag": 7500000,
+   "waehrung": "USD",
+   "anteil_prozent": 10,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Ronaldo hält 10 Prozent an der Gesundheits-Software Pro2col. 5 Prozent bekam er für Dienste und Werberechte, weitere 5 Prozent kaufte er für 7,5 Millionen Dollar. Er darf später bis zu 10 Prozent mehr kaufen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1180262/000119312526443675/hlf-20260930.htm",
+    "titel": "Herbalife Ltd., Quartalsbericht 10-Q zum 30.09.2026",
+    "datum": "2026-11-02"
+   }
+  },
+  {
+   "name": "LiveModeTV",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "BR",
+   "art": "firma",
+   "ueber": "direkt (genaue Firma nicht genannt)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-05-14",
+   "aktion": "neu",
+   "text": "Ronaldo ist Aktionär und Partner von LiveModeTV, dem internationalen Arm der Gruppe hinter dem Sportsender CazéTV. Wie groß sein Anteil ist, steht nicht im Bericht.",
+   "quelle": {
+    "url": "https://exame.com/casual/exclusivo-cristiano-ronaldo-vira-socio-da-livemode-dona-da-cazetv/",
+    "titel": "Exclusivo: Cristiano Ronaldo vira sócio da LiveModeTV, do grupo da CazéTV",
+    "datum": "2026-05-14"
+   }
+  },
+  {
+   "name": "Hotel Pestana CR7 Paris",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "FR",
+   "art": "immobilie",
+   "ueber": "Pestana CR7 (mit der Pestana-Hotelgruppe)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-08",
+   "aktion": "neu",
+   "text": "In Paris entsteht ein Hotel mit 210 Zimmern. Das Projekt kostet 60 Millionen Euro. Welchen Teil Ronaldo selbst zahlt, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.ojogo.pt/internacional/artigo/cristiano-ronaldo-investe-80-milhoes-de-euros-numa-fabrica-em-braganca-e-hotel-em-paris/18156729",
+    "titel": "Cristiano Ronaldo investe 80 milhões em Bragança e Paris",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "name": "Wasserfabrik in Bragança",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "PT",
+   "art": "firma",
+   "ueber": "Maravilha Decimal (Ronaldo hält 50 Prozent)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 50,
+   "stichtag": "2026-12-08",
+   "aktion": "neu",
+   "text": "Ronaldo ist an einer Wasserfabrik in Nordportugal beteiligt. Das Projekt kostet fast 20 Millionen Euro. Ihm gehören 50 Prozent der Projektfirma.",
+   "quelle": {
+    "url": "https://www.ojogo.pt/internacional/artigo/cristiano-ronaldo-investe-80-milhoes-de-euros-numa-fabrica-em-braganca-e-hotel-em-paris/18156729",
+    "titel": "Cristiano Ronaldo investe 80 milhões em Bragança e Paris",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "name": "UR•Marv Studios",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "direkt, mit Regisseur Matthew Vaughn",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-12",
+   "aktion": "gehalten",
+   "text": "Ronaldo hat im April 2025 mit Matthew Vaughn eine Filmfirma gegründet. Im November 2026 startete die Produktion der Serie „Day 1s“.",
+   "quelle": {
+    "url": "https://www.euronews.com/2026/11/12/cristiano-ronaldo-launches-production-of-first-tv-series-day-1s-with-director-matthew-vaug",
+    "titel": "Cristiano Ronaldo launches production of first TV series 'Day 1s'",
+    "datum": "2026-11-12"
+   }
+  },
+  {
+   "name": "Perplexity AI",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "nicht genannt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-10-27",
+   "aktion": "unklar",
+   "text": "Ronaldo hat im Dezember 2025 seine Beteiligung an der KI-Suchmaschine Perplexity bekannt gegeben. Die Summe ist im Bericht nicht genannt.",
+   "quelle": {
+    "url": "https://www.outlookindia.com/sports/football/cristiano-ronaldo-only-indian-instagram-follow-profile-explained",
+    "titel": "Who Is The Only Indian Followed By Cristiano Ronaldo On Instagram?",
+    "datum": "2026-10-27"
+   }
+  },
+  {
+   "name": "Bioniq",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "GB",
+   "art": "startup",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-03-26",
+   "aktion": "unklar",
+   "text": "Ronaldo stieg 2024 beim Anbieter persönlicher Nahrungsergänzung ein. Im März 2026 vereinbarte Herbalife den Kauf von Teilen von Bioniq für bis zu 150 Millionen Dollar. Was Ronaldo dabei bekommt, steht nicht im Bericht.",
+   "quelle": {
+    "url": "https://thenextweb.com/news/herbalife-acquires-bioniq-150m",
+    "titel": "Herbalife acquires Bioniq in a deal worth up to $150M",
+    "datum": "2026-03-26"
+   }
+  },
+  {
+   "name": "Insparya (Haarkliniken)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "PT",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 17,
+   "stichtag": "2022-03-29",
+   "aktion": "unklar",
+   "text": "Ronaldo hielt 2022 laut Zeitung 17 Prozent an der Holding der Haarklinik-Kette Insparya in Portugal. Ein neuerer Wert wurde nicht gefunden.",
+   "quelle": {
+    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ceo-da-insparya-vamos-investir-40-milhoes-na-europa-e-no-dubai",
+    "titel": "CEO e sócio de CR7 na Insparya: „Vamos investir 40 milhões na Europa e no Dubai“",
+    "datum": "2022-03-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Er will dem Fußball auch neben dem Platz etwas geben. Das nennt er einen langen Wunsch.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.aljazeera.com/sports/2026/2/26/cristiano-ronaldo-buys-25-percent-stake-in-spanish-second-tier-club-almeria",
+    "titel": "Cristiano Ronaldo buys 25 percent stake in Spanish second-tier club Almeria",
+    "datum": "2026-02-26"
+   }
+  },
+  {
+   "was": "Er will mit Pro2col eine Plattform aufbauen, die den Umgang der Menschen mit ihrer Gesundheit verändert.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/herbalife-announces-cristiano-ronaldo-invests-040000204.html",
+    "titel": "Herbalife Announces Cristiano Ronaldo Invests $7.5 Million in Pro2col Technology",
+    "datum": "2026-02-23"
+   }
+  },
+  {
+   "was": "Das neue Hotel in Paris soll 2027 öffnen.",
+   "bereich": "immobilien",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.ojogo.pt/internacional/artigo/cristiano-ronaldo-investe-80-milhoes-de-euros-numa-fabrica-em-braganca-e-hotel-em-paris/18156729",
+    "titel": "Cristiano Ronaldo investe 80 milhões em Bragança e Paris",
+    "datum": "2026-12-08"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Bei Herbalife kaufte er 2026 einen Anteil an einer Firma, für deren Konzern er schon seit 2013 wirbt. Er sagt, er will nicht nur werben, sondern mitgestalten.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/herbalife-announces-cristiano-ronaldo-invests-040000204.html",
+   "titel": "Herbalife Announces Cristiano Ronaldo Invests $7.5 Million in Pro2col Technology",
+   "datum": "2026-02-23"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Korrigiert: Bioniq (nur Teile der Firma gekauft), Insparya (nur nationale Holding) und Strategie. Der Vertrag bis 2027 stand in keiner Quelle und wurde entfernt.",
+  "gestrichen": [
+   "Vertrag bis 30. Juni 2027 (in keiner verlinkten Quelle)"
+  ]
+ }
+}

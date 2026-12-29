@@ -1,0 +1,115 @@
+{
+ "id": "sergey_brin",
+ "name": "Sergey Brin",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer von Google; heute Mitglied im Verwaltungsrat von Alphabet",
+ "land": "US",
+ "firma": "Alphabet",
+ "investitionen": [
+  {
+   "name": "Alphabet (Google)",
+   "ticker": "GOOGL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-30",
+   "aktion": "reduziert",
+   "text": "Brin hält direkt 357.863.158 Aktien der Klasse B und 359.101.692 der Klasse C. Am 30.11.2026 hat er je 58.220 Aktien der Klassen A und C verschenkt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1295032/000119312526485643/xslF345X06/ownership.xml",
+    "titel": "Alphabet, Form 4 von Sergey Brin",
+    "datum": "2026-12-02"
+   }
+  },
+  {
+   "name": "LTA Research",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "eigene Firma",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2021-02-25",
+   "aktion": "unklar",
+   "text": "LTA ist Brins Firma für große Luftschiffe (Bericht von 2021). Summen in LTA sind nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2021/02/25/sergey-brins-airship-will-use-worlds-biggest-mobile-hydrogen-fuel-cell/",
+    "titel": "Sergey Brin's airship aims to use world's biggest mobile hydrogen fuel cell",
+    "datum": "2021-02-25"
+   }
+  },
+  {
+   "name": "CNS Quest (Forschung zu Gehirn-Krankheiten)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Sergey Brin Family Foundation und Catalyst4",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Brins Familienstiftung und die Organisation Catalyst4 geben Geld für CNS Quest. Das Programm bezahlt Forschung und investiert in Firmen, die Krankheiten des Gehirns behandeln wollen. Eine Summe ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.aligningscience.com/cns-quest/",
+    "titel": "Coalition for Aligning Science: CNS Quest",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Neue Behandlungen für Parkinson, Autismus und bipolare Störung sollen schneller bei den Menschen ankommen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://parkinsonsroadmap.org/who-we-are/",
+    "titel": "Aligning Science Across Parkinson's: The Initiative",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Google soll das Rennen um eine KI gewinnen, die so klug ist wie ein Mensch.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2025/02/28/sergey-brin-says-rto-is-key-to-google-winning-the-agi-race/",
+    "titel": "Sergey Brin says RTO is key to Google winning the AGI race",
+    "datum": "2025-02-28"
+   }
+  },
+  {
+   "was": "Die Luftschiffe von LTA sollen bei Katastrophen Hilfe in abgelegene Gebiete bringen.",
+   "bereich": "verkehr",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2021/02/25/sergey-brins-airship-will-use-worlds-biggest-mobile-hydrogen-fuel-cell/",
+    "titel": "Sergey Brin's airship aims to use world's biggest mobile hydrogen fuel cell",
+    "datum": "2021-02-25"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Das Programm CNS Quest von Brins Stiftung und Catalyst4 will Forschung schneller machen, damit Ergebnisse vom Labor früher zu den Kranken kommen.",
+  "quelle": {
+   "url": "https://parkinsonsroadmap.org/who-we-are/",
+   "titel": "Aligning Science Across Parkinson's: The Initiative",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Belegt ist nur: Brins Familienstiftung und Catalyst4 bezahlen gemeinsam CNS Quest. Dass Catalyst4 oder MapLight Brin gehört, war in den SEC-Meldungen (13D, 13D/A, S-1/A) nicht zu finden. LTA beruht auf einem Bericht von 2021.",
+  "gestrichen": [
+   "MapLight Therapeutics (Catalyst4, 49,9 %): Die Meldung nennt Catalyst4 mit eigenen Direktoren, aber nicht Brin. Eine Beteiligung von Brin ist nicht belegt."
+  ]
+ }
+}

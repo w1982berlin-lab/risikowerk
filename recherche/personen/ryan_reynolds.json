@@ -1,0 +1,210 @@
+{
+ "id": "ryan_reynolds",
+ "name": "Ryan Reynolds",
+ "stand": "2026-12-29",
+ "rolle": "Schauspieler, Filmproduzent und Unternehmer; Mitbesitzer und Co-Vorsitzender des Vereins Wrexham AFC",
+ "land": "CA",
+ "firma": "Maximum Effort",
+ "investitionen": [
+  {
+   "name": "Wrexham AFC",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "mit Rob Mac",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-04-24",
+   "aktion": "reduziert",
+   "text": "Reynolds und Rob Mac kauften den walisischen Verein 2021. Zuletzt verkauften sie einen Teil der Anteile. Der ganze Verein wurde dabei mit 475 Millionen Dollar bewertet. Wie viel Reynolds genau hält, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.foxsports.com.au/en-AU/news/football/660m-truth-behind-unthinkable-rise-and-how-pl-dream-turns-hollywood-reality/6dkuox6lpiclmshzb40zb0mmp",
+    "titel": "$660m truth behind unthinkable rise... and how PL dream turns Hollywood reality",
+    "datum": "2026-04-24"
+   }
+  },
+  {
+   "name": "Bonds Flying Roos (SailGP)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "AU",
+   "art": "firma",
+   "ueber": "mit Hugh Jackman",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-05-29",
+   "aktion": "gehalten",
+   "text": "Reynolds und Hugh Jackman sind zusammen Mitbesitzer des australischen Segelteams in der Liga SailGP.",
+   "quelle": {
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/ryan-reynolds-hugh-jackman-australian-sailing-team-disney-series-1236608592/",
+    "titel": "Ryan Reynolds and Hugh Jackman Land 'Welcome to Wrexham'-Like Disney+ Series for Their Sailing Team",
+    "datum": "2026-05-29"
+   }
+  },
+  {
+   "name": "Alpine Formel-1-Team",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Maximum Effort Investments (Gruppe um Otro Capital und RedBird)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2023-06-26",
+   "aktion": "unklar",
+   "text": "Reynolds gehörte 2023 zu einer Gruppe, die 24 Prozent für 200 Millionen Euro kaufen wollte; der Vertrag war vereinbart. Sein eigener Teil ist nicht genannt. Ob er heute noch dabei ist, sagt diese Quelle nicht.",
+   "quelle": {
+    "url": "https://variety.com/2023/sports/news/ryan-reynolds-alpine-formula-1-racing-1235654280/",
+    "titel": "Ryan Reynolds and Partners Buying Quarter of Alpine Formula 1 Race Team",
+    "datum": "2023-06-26"
+   }
+  },
+  {
+   "name": "Club Necaxa",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "mit Rob Mac",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-01-16",
+   "aktion": "unklar",
+   "text": "Reynolds und Rob Mac kauften 2024 einen kleinen Anteil am mexikanischen Fußballverein Necaxa.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/ryan-reynolds-rob-mcelhenney-group-212949580.html",
+    "titel": "Ryan Reynolds and Rob McElhenney in group that buys Colombian soccer club La Equidad (AP)",
+    "datum": "2025-01-16"
+   }
+  },
+  {
+   "name": "La Equidad",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "CO",
+   "art": "firma",
+   "ueber": "Investorengruppe",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-01-16",
+   "aktion": "unklar",
+   "text": "Reynolds gehört zu einer Gruppe, die im Januar 2025 den kolumbianischen Verein La Equidad kaufte.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/ryan-reynolds-rob-mcelhenney-group-212949580.html",
+    "titel": "Ryan Reynolds and Rob McElhenney in group that buys Colombian soccer club La Equidad (AP)",
+    "datum": "2025-01-16"
+   }
+  },
+  {
+   "name": "Mint Mobile",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2023-04-17",
+   "aktion": "verkauft",
+   "text": "Reynolds stieg 2019 beim Handy-Anbieter ein und hielt laut Bericht 25 Prozent. 2023 wurde der Verkauf an T-Mobile für 1,35 Milliarden Dollar vereinbart. Das ist der Preis für die ganze Firma.",
+   "quelle": {
+    "url": "https://fortune.com/2023/04/17/ryan-reynolds-fintech-nuvei-investment-binance-draftkings/",
+    "titel": "Ryan Reynolds invests in Canadian fintech company Nuvei",
+    "datum": "2023-04-17"
+   }
+  },
+  {
+   "name": "Nuvei",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2023-04-17",
+   "aktion": "unklar",
+   "text": "Reynolds kaufte 2023 Anteile am kanadischen Bezahldienst Nuvei. Die Summe ist nicht genannt. Ein neuerer Stand fehlt hier.",
+   "quelle": {
+    "url": "https://fortune.com/2023/04/17/ryan-reynolds-fintech-nuvei-investment-binance-draftkings/",
+    "titel": "Ryan Reynolds invests in Canadian fintech company Nuvei",
+    "datum": "2023-04-17"
+   }
+  },
+  {
+   "name": "Wealthsimple",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "CA",
+   "art": "startup",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2021-05-03",
+   "aktion": "unklar",
+   "text": "Reynolds machte 2021 bei der Finanzrunde von Wealthsimple mit. Alle Geldgeber zusammen gaben 750 Millionen kanadische Dollar. Sein Teil ist nicht genannt, ein neuerer Stand fehlt.",
+   "quelle": {
+    "url": "https://www.theglobeandmail.com/business/article-wealthsimple-announces-landmark-750-million-financing-from-investor/",
+    "titel": "Wealthsimple announces landmark $750-million financing from investor group including Drake, Ryan Reynolds",
+    "datum": "2021-05-03"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Er will mit Wrexham in die Premier League, die höchste englische Liga.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.foxsports.com.au/en-AU/news/football/660m-truth-behind-unthinkable-rise-and-how-pl-dream-turns-hollywood-reality/6dkuox6lpiclmshzb40zb0mmp",
+    "titel": "$660m truth behind unthinkable rise... and how PL dream turns Hollywood reality",
+    "datum": "2026-04-24"
+   }
+  },
+  {
+   "was": "Die neue Tribüne in Wrexham soll Anfang 2027 fertig sein.",
+   "bereich": "sport",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.thescore.com/epl/news/3535228/wrexhams-epl-push-is-on-hold-but-its-global-fanbase-can-keep-dreaming",
+    "titel": "Wrexham's EPL push is on hold but its global fanbase can keep dreaming",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "was": "Er sucht Firmen mit wenig glanzvollen, aber wichtigen Produkten (gesagt 2023).",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://fortune.com/2023/04/17/ryan-reynolds-fintech-nuvei-investment-binance-draftkings/",
+    "titel": "Ryan Reynolds invests in Canadian fintech company Nuvei",
+    "datum": "2023-04-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Reynolds sucht einfache Produkte, die viele Menschen brauchen. Er macht dann selbst mit witzigen Videos Werbung für seine Firmen.",
+  "quelle": {
+   "url": "https://fortune.com/2023/04/17/ryan-reynolds-fintech-nuvei-investment-binance-draftkings/",
+   "titel": "Ryan Reynolds invests in Canadian fintech company Nuvei",
+   "datum": "2023-04-17"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Bestätigt: Verkauf von Wrexham-Anteilen bei einem Wert des ganzen Vereins von 475 Millionen Dollar. Der geplante Rückkauf des Alpine-Anteils durch Renault stand nicht in der verlinkten Quelle, konnte nicht geprüft werden und wurde entfernt.",
+  "gestrichen": [
+   "Alpine: „Renault will den Anteil jetzt zurückkaufen“ (The Race, 17.12.2026) – Quelle nicht verlinkt und nicht geöffnet"
+  ]
+ }
+}

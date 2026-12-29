@@ -32,12 +32,12 @@
    "land": "IN",
    "art": "aktie",
    "ueber": "Adani Infra (India), Firma der Promoter-Gruppe",
-   "betrag": 23800000000,
+   "betrag": null,
    "waehrung": "INR",
    "anteil_prozent": 1.03,
    "stichtag": "2026-08-03",
    "aktion": "aufgestockt",
-   "text": "Adani Infra kaufte im August 2026 weitere 1,03 % von Adani Green für 23,8 Milliarden Rupien. Verkäufer war eine andere Firma der gleichen Gruppe, der Gesamtanteil änderte sich also nicht.",
+   "text": "Adani Infra kaufte im August 2026 weitere 1,03 % von Adani Green für 23,8 Milliarden Rupien und hält jetzt 2,34 %. Verkäufer war eine andere Firma der gleichen Gruppe, der Gesamtanteil blieb gleich.",
    "quelle": {
     "url": "https://www.thehindubusinessline.com/companies/promoter-entity-adani-infra-buys-103-stake-in-adani-green-energy-for-2380-cr/article71304074.ece",
     "titel": "Promoter entity Adani Infra buys 1.03% stake in Adani Green Energy for ₹2,380 cr",
@@ -53,14 +53,14 @@
    "ueber": "Adani Enterprises",
    "betrag": null,
    "waehrung": "INR",
-   "anteil_prozent": 5.54,
-   "stichtag": "2026-10-07",
-   "aktion": "reduziert",
-   "text": "Adani Enterprises verkauft 5,54 % seiner Flughafen-Tochter an Investoren. Die Prozentzahl ist der verkaufte Anteil.",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-09",
+   "aktion": "unklar",
+   "text": "Neue Investoren geben der Flughafen-Firma rund 1 Milliarde Dollar und bekommen dafür zusammen etwa 5,54 %. Das Geld kommt in drei Teilen, der letzte wird bis Juli 2027 erwartet.",
    "quelle": {
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-gets-rating-upgrade-from-care-ratings-to-aa-stable-shares-up-21-in-2026/articleshow/134768104.cms",
-    "titel": "Adani Enterprises gets rating upgrade from CARE Ratings to AA; Stable",
-    "datum": "2026-10-07"
+    "url": "https://www.forbesindia.com/article/news/adani-airports-raises-1-billion-valuing-airport-business-at-18-billion/2998011/1",
+    "titel": "Adani Airports raises $1 billion, valuing airport business at $18 billion",
+    "datum": "2026-09-09"
    }
   },
   {
@@ -70,15 +70,15 @@
    "land": "IN",
    "art": "firma",
    "ueber": "Adani-Gruppe",
-   "betrag": 1000000000000,
+   "betrag": null,
    "waehrung": "INR",
    "anteil_prozent": null,
    "stichtag": "2026-12-07",
-   "aktion": "neu",
+   "aktion": "unklar",
    "text": "Die Adani-Gruppe plant in Telangana rund 1 Billion Rupien für Rechenzentren in fünf Jahren. Das ist ein Plan, noch keine fertige Ausgabe.",
    "quelle": {
-    "url": "https://www.moneycontrol.com/news/business/companies/adani-group-plans-rs-1-lakh-crore-investment-in-telangana-data-centre-business-over-five-years-jeet-adani-14097839.html",
-    "titel": "Adani Group plans Rs 1 lakh crore investment in Telangana data centre business over five years",
+    "url": "https://www.fortuneindia.com/business-news/adani-group-plans-1-lakh-crore-investment-in-telangana-data-centres-targets-15-gw-capacity/174309",
+    "titel": "Adani Group plans ₹1 lakh crore investment in Telangana data centres",
     "datum": "2026-12-07"
    }
   },
@@ -108,15 +108,15 @@
    "land": "IN",
    "art": "firma",
    "ueber": "Adani-Gruppe",
-   "betrag": 2500000000000,
+   "betrag": null,
    "waehrung": "INR",
    "anteil_prozent": null,
    "stichtag": "2026-11-30",
-   "aktion": "neu",
-   "text": "Gautam Adani nannte Pläne für mehr als 2,5 Billionen Rupien in Kernenergie. Das ist ein Plan, noch keine fertige Ausgabe.",
+   "aktion": "unklar",
+   "text": "Die Gruppe prüft fünf bis sechs Kernkraft-Projekte für zusammen mehr als 2,5 Billionen Rupien. Das ist ein Plan, noch keine fertige Ausgabe.",
    "quelle": {
-    "url": "https://www.moneycontrol.com/news/business/markets/adani-enterprises-adani-total-gas-gain-up-to-3-as-gautam-adani-outlines-plans-for-major-nuclear-investment-aircraft-ventures-14091995.html",
-    "titel": "Adani Enterprises, Adani Total Gas gain up to 3% as Gautam Adani outlines plans for major nuclear investment, aircraft ventures",
+    "url": "https://www.thehindubusinessline.com/companies/adani-plans-25-lakh-cr-nuclear-investment-across-four-states/article71751814.ece",
+    "titel": "Adani plans ₹2.5 lakh cr nuclear investment across four States",
     "datum": "2026-11-30"
    }
   },
@@ -127,12 +127,12 @@
    "land": "IN",
    "art": "firma",
    "ueber": "Ambuja Cements (Adani-Gruppe)",
-   "betrag": 145000000000,
+   "betrag": null,
    "waehrung": "INR",
    "anteil_prozent": null,
    "stichtag": "2026-11-02",
-   "aktion": "aufgestockt",
-   "text": "Die Zementfirma Ambuja will rund 145 Milliarden Rupien in neue Werke stecken.",
+   "aktion": "unklar",
+   "text": "Die Zementfirma Ambuja will rund 145 Milliarden Rupien in neue Werke stecken. Das ist ein Plan.",
    "quelle": {
     "url": "https://www.thehindubusinessline.com/companies/ambuja-cements-plans-30-mtpa-expansion-targets-155-mtpa-capacity-by-fy30/article71655800.ece",
     "titel": "Ambuja Cements plans 30-MTPA expansion, targets 155-MTPA capacity by FY30",
@@ -146,7 +146,7 @@
    "land": "IN",
    "art": "firma",
    "ueber": "Adani Ports",
-   "betrag": 6820000000,
+   "betrag": null,
    "waehrung": "INR",
    "anteil_prozent": null,
    "stichtag": "2026-12-06",
@@ -161,7 +161,7 @@
  ],
  "ziele": [
   {
-   "was": "Die Gruppe will in den nächsten fünf bis sechs Jahren über 120 Milliarden Dollar in Infrastruktur, Energie und Rechenzentren stecken.",
+   "was": "Die Gruppe will laut einem Bericht der Bank Jefferies in fünf bis sechs Jahren über 120 Milliarden Dollar in Infrastruktur, Energie und Rechenzentren stecken.",
    "bereich": "industrie",
    "jahr": null,
    "quelle": {
@@ -201,13 +201,13 @@
    }
   },
   {
-   "was": "Adani will zusammen mit Embraer in Dholera Passagierflugzeuge mit 140 Sitzen bauen.",
+   "was": "Adani will zusammen mit Embraer in Dholera Passagierflugzeuge mit 140 Sitzen bauen. Der Vertrag ist noch nicht unterschrieben.",
    "bereich": "verkehr",
    "jahr": null,
    "quelle": {
-    "url": "https://www.moneycontrol.com/news/business/markets/adani-enterprises-adani-total-gas-gain-up-to-3-as-gautam-adani-outlines-plans-for-major-nuclear-investment-aircraft-ventures-14091995.html",
-    "titel": "Adani Enterprises, Adani Total Gas gain up to 3% as Gautam Adani outlines plans",
-    "datum": "2026-11-30"
+    "url": "https://www.dailypioneer.com/business/adani-group-plans-140-seater-aircraft-manufacturing-unit-in-gujarat-with-embraer",
+    "titel": "Adani Group plans 140-seater aircraft manufacturing unit in Gujarat with Embraer",
+    "datum": "2026-12-01"
    }
   }
  ],
@@ -220,9 +220,11 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Quellen geöffnet, zwei gesperrte Seiten von Moneycontrol durch lesbare ersetzt. Fertig gekauft sind nur Karanja und der Anteil an Adani Green. Telangana, Kernkraft, Ambuja-Ausbau und Flugzeuge sind Ankündigungen. Alle Beträge sind Geld der Firmen und stehen nur im Text.",
+  "gestrichen": [
+   "Adani Airports: 5,54 % als Anteil, das ist der Anteil der neuen Investoren und stand nicht in der alten Quelle."
+  ]
  }
 }

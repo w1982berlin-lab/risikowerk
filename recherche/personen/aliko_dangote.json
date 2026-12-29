@@ -1,0 +1,199 @@
+{
+ "id": "aliko_dangote",
+ "name": "Aliko Dangote",
+ "stand": "2026-12-29",
+ "rolle": "Gründer und Chef (President/CEO) von Dangote Industries (Nigeria)",
+ "land": "NG",
+ "firma": "Dangote Industries",
+ "investitionen": [
+  {
+   "name": "Dangote-Raffinerie (Lagos)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "NG",
+   "art": "aktie",
+   "ueber": "Dangote und seine Firmen",
+   "betrag": null,
+   "waehrung": "NGN",
+   "anteil_prozent": 83.55,
+   "stichtag": "2026-12-18",
+   "aktion": "unklar",
+   "text": "Die Öl-Raffinerie ist seit 1. Dezember 2026 an der Börse in Lagos. Dangote und seine Firmen halten danach nach einer Schätzung der Presse rund 83,55 %.",
+   "quelle": {
+    "url": "https://nairametrics.com/2026/12/19/rabiu-dangote-lead-ngx-billionaire-gains-as-as-aig-imoukhuede-slides-n5-7-billion/",
+    "titel": "Rabiu, Dangote lead NGX billionaire gains",
+    "datum": "2026-12-19"
+   }
+  },
+  {
+   "name": "Ausbau der Raffinerie",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "NG",
+   "art": "firma",
+   "ueber": "Dangote Petroleum Refinery",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-28",
+   "aktion": "unklar",
+   "text": "Die Raffinerie soll für rund 14,3 Milliarden Dollar auf etwa 1,4 Millionen Fass Öl pro Tag verdoppelt werden. Das ist ein Plan der Firma; ein Teil des Geldes kommt aus dem Börsengang.",
+   "quelle": {
+    "url": "https://www.vanguardngr.com/2026/11/dangote-refinery-set-to-list-on-ngx-december-1/",
+    "titel": "Dangote Refinery set to list on NGX December 1",
+    "datum": "2026-11-28"
+   }
+  },
+  {
+   "name": "Dangote Cement",
+   "ticker": "DANGCEM.LG",
+   "bereich": "industrie",
+   "land": "NG",
+   "art": "aktie",
+   "ueber": "Dangote Industries",
+   "betrag": null,
+   "waehrung": "NGN",
+   "anteil_prozent": 86.65,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Dangote Industries hielt laut Jahresabschluss 2025 86,65 % von Dangote Cement, dem größten Zementhersteller südlich der Sahara. Dangote selbst hielt weitere 0,17 %.",
+   "quelle": {
+    "url": "https://www.billionaires.africa/2026/09/09/africas-richest-man-aliko-dangote-is-worth-54-billion-after-refinery-filing-reveals-87-stake/",
+    "titel": "Africa's richest man Aliko Dangote is worth $54 billion after refinery filing reveals 87% stake",
+    "datum": "2026-09-09"
+   }
+  },
+  {
+   "name": "Dangote Sugar Refinery",
+   "ticker": "DANGSUGAR.LG",
+   "bereich": "konsum",
+   "land": "NG",
+   "art": "aktie",
+   "ueber": "Dangote Industries",
+   "betrag": null,
+   "waehrung": "NGN",
+   "anteil_prozent": 71.07,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Dangote Industries erhöhte seinen Anteil an der Zuckerfirma von 66,87 % auf 71,07 %.",
+   "quelle": {
+    "url": "https://nairametrics.com/2026/12/26/otedola-dangote-elumelu-lead-wave-of-insider-share-buys-in-2026/",
+    "titel": "Otedola, Dangote, Elumelu lead wave of insider share buys in 2026",
+    "datum": "2026-12-26"
+   }
+  },
+  {
+   "name": "NASCON (Salz und Gewürze)",
+   "ticker": "NASCON.LG",
+   "bereich": "konsum",
+   "land": "NG",
+   "art": "aktie",
+   "ueber": "Dangote Industries",
+   "betrag": null,
+   "waehrung": "NGN",
+   "anteil_prozent": 62.19,
+   "stichtag": "2026-09-09",
+   "aktion": "unklar",
+   "text": "Dangote Industries hält 62,19 % der Salz-Firma NASCON.",
+   "quelle": {
+    "url": "https://www.billionaires.africa/2026/09/09/africas-richest-man-aliko-dangote-is-worth-54-billion-after-refinery-filing-reveals-87-stake/",
+    "titel": "Africa's richest man Aliko Dangote is worth $54 billion after refinery filing reveals 87% stake",
+    "datum": "2026-09-09"
+   }
+  },
+  {
+   "name": "Düngerfabrik in Äthiopien",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "ET",
+   "art": "firma",
+   "ueber": "Dangote Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 60,
+   "stichtag": "2026-10-29",
+   "aktion": "unklar",
+   "text": "Die Dangote Group baut in Äthiopien eine Düngerfabrik und hält 60 % daran. Das ganze Projekt kostet inzwischen mehr als 4 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://allafrica.com/stories/202610290549.html",
+    "titel": "Ethiopia: Dangote Hires Spanish Firm for Ethiopia's $4 Billion Fertiliser Project",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "name": "Universität in Wudil (Kano)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "NG",
+   "art": "spende",
+   "ueber": "Aliko Dangote",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Dangote spendete oder versprach im ersten Halbjahr 2026 unter anderem 10 Millionen Dollar für eine Universität im Bundesstaat Kano. Ob schon bezahlt wurde, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.billionaires.africa/2026/12/27/the-biggest-charitable-gifts-by-african-billionaires-in-2026/",
+    "titel": "The biggest charitable gifts by African billionaires in 2026",
+    "datum": "2026-12-27"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Dangote-Gruppe will bis 2030 einen Umsatz von 150 Milliarden Dollar erreichen. Früher waren 100 Milliarden geplant.",
+   "bereich": "industrie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.channelstv.com/2026/12/08/dangote-group-launches-vision-2030-version-2-0-targets-150bn-revenue/",
+    "titel": "Dangote Group Launches Vision 2030 Version 2.0, Targets $150bn Revenue",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "was": "Neue Raffinerien in Kenia und Ägypten sollen dazukommen; zusammen wären es rund 2,8 Millionen Fass Öl pro Tag.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://blueprint.ng/dangote-lifts-vision-2030-revenue-target-to-150-billion-on-planned-70-billion-africa-spend/",
+    "titel": "Dangote lifts Vision 2030 revenue target to $150 billion",
+    "datum": "2026-12-21"
+   }
+  },
+  {
+   "was": "Dangote will in etwa zwei Jahren die größte Raffinerie der Welt haben.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.vanguardngr.com/2026/12/dangote-eyes-worlds-biggest-refinery-after-historic-ipo/",
+    "titel": "Dangote eyes world's biggest refinery after historic IPO",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "was": "Auch die Dünger-Firma soll an die Börse, geplant ist Anfang 2027.",
+   "bereich": "finanzen",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.billionaires.africa/2026/12/03/nigerian-billionaire-aliko-dangote-plans-2027-stock-listing-for-his-fertilizer-business/",
+    "titel": "Nigerian billionaire Aliko Dangote plans 2027 stock listing for his fertilizer business",
+    "datum": "2026-12-03"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Dangote baut große Fabriken in Afrika, damit weniger eingeführt werden muss. Über Börsengänge sollen auch viele Kleinanleger mitbesitzen; er nannte es „IPO for the People“.",
+  "quelle": {
+   "url": "https://www.channelstv.com/2026/12/08/dangote-group-launches-vision-2030-version-2-0-targets-150bn-revenue/",
+   "titel": "Dangote Group Launches Vision 2030 Version 2.0, Targets $150bn Revenue",
+   "datum": "2026-12-08"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet, aber keine Original-Dokumente: Börsenprospekt und Jahresabschlüsse wurden nur über die Presse geprüft. 83,55 % ist eine Schätzung von Nairametrics; vor dem Börsengang waren es laut Prospekt 87,27 %. Verkauft wurden neue Aktien, deshalb nicht mehr „reduziert“. 86,65 % an Dangote Cement nennt auch Nairametrics (18.12.2026).",
+  "gestrichen": []
+ }
+}

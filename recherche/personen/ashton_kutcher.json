@@ -1,0 +1,163 @@
+{
+ "id": "ashton_kutcher",
+ "name": "Ashton Kutcher",
+ "stand": "2026-12-29",
+ "rolle": "Schauspieler und Investor; 2026 als Partner bei Sound Ventures ausgestiegen (noch Berater), Mitgründer von Decimal Capital",
+ "land": "US",
+ "firma": "Decimal Capital",
+ "investitionen": [
+  {
+   "name": "Decimal Capital",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Decimal Capital (mit Morgan Beller)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-20",
+   "aktion": "neu",
+   "text": "Kutcher hat 2026 eine neue Investmentfirma gegründet. Sie will in Technik für KI, in Energie und in schwierige neue Technik investieren. Laut Presse will sie 500 Millionen Dollar einsammeln. Das ist ein Ziel, nicht Kutchers eigenes Geld.",
+   "quelle": {
+    "url": "https://www.thewrap.com/industry-news/business/ashton-kutcher-venture-capital-investments/",
+    "titel": "How Tech Investing, Not Acting, May Land Ashton Kutcher in the Billionaire's Club",
+    "datum": "2026-11-20"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "ticker": "ANT",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Sound Ventures (Geld vieler Anleger)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-22",
+   "aktion": "unklar",
+   "text": "Die Fonds von Sound Ventures steckten rund 435 Millionen Dollar in die KI-Firma und halten etwa 0,5 Prozent. Zum Ausgabepreis beim Börsengang war das rund 7 Milliarden Dollar wert. Das gehört den Fonds und ihren Anlegern. Kutchers Teil ist nicht bekannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ashton-kutchers-sound-ventures-turned-000000234.html",
+    "titel": "Ashton Kutcher's Sound Ventures Turned $435M Into About $7B of Anthropic. Who Gets Paid?",
+    "datum": "2026-11-22"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Sound Ventures (Geld vieler Anleger)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-17",
+   "aktion": "unklar",
+   "text": "Sound Ventures hält laut Bericht 0,15 Prozent an OpenAI und hat über 400 Millionen Dollar investiert. Es ist Geld der Fonds und ihrer Anleger. Kutchers Teil ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.newsweek.com/ashton-kutchers-anthropic-investment-pushes-him-toward-billionaire-status-12730209",
+    "titel": "Ashton Kutcher's Anthropic Investment Pushes Him Toward Billionaire Status",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "World Labs",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Sound Ventures",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-17",
+   "aktion": "unklar",
+   "text": "Sound Ventures gab Geld an die KI-Firma World Labs. Laut Bericht hat der Chip-Hersteller AMD sie für 8,2 Milliarden Dollar gekauft. Das ist der Preis für die ganze Firma. Was Kutcher bekommt, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.newsweek.com/ashton-kutchers-anthropic-investment-pushes-him-toward-billionaire-status-12730209",
+    "titel": "Ashton Kutcher's Anthropic Investment Pushes Him Toward Billionaire Status",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "Brex und Gusto",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Sound Ventures",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-07-01",
+   "aktion": "unklar",
+   "text": "Sound Ventures gab auch Geld an die Firmen Brex und Gusto.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/",
+    "titel": "Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller",
+    "datum": "2026-07-01"
+   }
+  },
+  {
+   "name": "Uber, Airbnb und Spotify",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "startup",
+   "ueber": "A-Grade Investments",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Kutchers erster Fonds A-Grade von 2010 hatte Anteile an Uber, Airbnb und Spotify. Aus 30 Millionen Dollar wurden laut Bericht rund 250 Millionen. Das ist Geld des Fonds. Ob noch Anteile da sind, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.newsweek.com/ashton-kutchers-anthropic-investment-pushes-him-toward-billionaire-status-12730209",
+    "titel": "Ashton Kutcher's Anthropic Investment Pushes Him Toward Billionaire Status",
+    "datum": "2026-11-17"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Mit der neuen Firma will er früh in Technik für KI, Energie und schwierige neue Technik investieren.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/",
+    "titel": "Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller",
+    "datum": "2026-07-01"
+   }
+  },
+  {
+   "was": "Er will kluge Menschen fördern, die schwere Probleme lösen (gesagt 2018).",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.thewrap.com/industry-news/business/ashton-kutcher-venture-capital-investments/",
+    "titel": "How Tech Investing, Not Acting, May Land Ashton Kutcher in the Billionaire's Club",
+    "datum": "2026-11-20"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Kutcher sagte früher in Interviews: Er sucht Gründer, die etwas besonders gut verstehen, bei Problemen durchhalten und ein größeres Ziel haben. Er schaut auch, was die Firma für die Gesellschaft bringt.",
+  "quelle": {
+   "url": "https://www.thewrap.com/industry-news/business/ashton-kutcher-venture-capital-investments/",
+   "titel": "How Tech Investing, Not Acting, May Land Ashton Kutcher in the Billionaire's Club",
+   "datum": "2026-11-20"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Der Ausstieg bei Sound Ventures im Juli 2026 ist belegt (TechCrunch, TheWrap, Newsweek); er bleibt Berater. Beträge und Anteile an Anthropic und OpenAI gehören den Fonds und stehen nur noch im Text. Neu: World Labs wurde an AMD verkauft, Decimal sucht 500 Millionen Dollar.",
+  "gestrichen": [
+   "Anthropic: 435 Mio. USD und 0,5 Prozent als Werte von Kutcher (gehören den Fonds)",
+   "OpenAI: 0,15 Prozent als Wert von Kutcher (gehört den Fonds)"
+  ]
+ }
+}

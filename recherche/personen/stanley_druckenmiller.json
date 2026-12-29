@@ -37,7 +37,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "aufgestockt",
-   "text": "Seagate baut Festplatten, auch für KI-Daten. Er hat die Zahl der Aktien stark erhöht. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "text": "Seagate baut Festplatten, auch für KI-Daten. Er hat die Zahl der Aktien stark erhöht. Dazu hält er neu Kauf-Optionen (Calls). (Die SEC-Tabelle zählt in Tausend Dollar.)",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
     "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
@@ -151,7 +151,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "reduziert",
-   "text": "Bei der Medizin-Firma hat er einen Teil der Aktien verkauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "text": "Bei der Medizin-Firma hat er einen Teil der Aktien verkauft. Dazu hält er Kauf-Optionen (Calls). (Die SEC-Tabelle zählt in Tausend Dollar.)",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
     "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
@@ -220,7 +220,7 @@
   }
  ],
  "strategie": {
-  "text": "Er schaut auf die Wirtschaft und die Zinsen und ändert seine Meinung schnell. Die zweite Hälfte 2027 könnte nach seiner Sicht wirtschaftlich enttäuschen.",
+  "text": "Er schaut auf die Wirtschaft und die Zinsen und wechselt zwischen Aktien, Anleihen und Währungen. Die zweite Hälfte 2027 könnte nach seiner Sicht wirtschaftlich enttäuschen.",
   "quelle": {
    "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-dumps-google-stock-121500032.html",
    "titel": "Stanley Druckenmiller dumps Google stock in a bid to 'not lose money' (Moneywise)",
@@ -228,9 +228,9 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Tausender-Werte bestätigt: Amazon 192.493 geteilt durch 772.600 Aktien ergibt 0,2491, also 249,15 Dollar je Aktie in Tausend; derselbe Kurs steht in anderen 13F-Meldungen in ganzen Dollar. Alle Beträge und Richtungen mit der Meldung für Juni verglichen. Kupfer-Wette und Ziele stammen aus einem Bericht von Moneywise über sein Interview vom 17.11.2026; das Interview selbst wurde nicht geprüft. Alle verlinkten Quellen geöffnet.",
   "gestrichen": []
  }
 }

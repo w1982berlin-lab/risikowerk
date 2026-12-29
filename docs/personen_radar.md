@@ -29,6 +29,7 @@ Feste Werte
    Keine automatischen Texte (MarketBeat, TipRanks, TIKR, Simply Wall St …), keine Klatsch- oder „Net worth“-Seiten.
 3. Immer `ueber` angeben: Ein Fonds oder eine Firma kauft, nicht unbedingt die Person selbst. Ein 13F zeigt nur US-Aktien,
    ist bis zu 45 Tage alt und zeigt keine Leerverkäufe. Optionen (Put/Call) im Text klar nennen.
+   Wetten auf fallende Kurse heißen im `name` „Wette gegen …“ oder „Verkaufs-Optionen auf …“; sie zählen nicht als Investition.
 4. 5–10 wichtigste Investitionen, 2–5 Ziele. Lieber weniger, aber belegt; leer lassen ist erlaubt.
 5. Ziele = was die Person selbst (oder ihre Firma/Stiftung) öffentlich gesagt hat. `jahr` nur, wenn genannt.
 6. Nur öffentliche Investitionen und Ziele. KEIN Privatleben: keine Wohnadressen, Aufenthaltsorte, Reisen, Gesundheit, Familie.

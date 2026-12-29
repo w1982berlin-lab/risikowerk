@@ -1,0 +1,173 @@
+{
+ "id": "oprah_winfrey",
+ "name": "Oprah Winfrey",
+ "stand": "2026-12-29",
+ "rolle": "Moderatorin und Medien-Unternehmerin; Besitzerin von Harpo. Ihr Magazin Oprah Daily schließt Ende 2026",
+ "land": "US",
+ "firma": "Harpo",
+ "investitionen": [
+  {
+   "name": "True Food Kitchen",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-10-05",
+   "aktion": "gehalten",
+   "text": "Winfrey stieg 2018 bei der Restaurant-Kette ein und ist noch kleine Aktionärin. Im Oktober 2026 meldete die Kette Insolvenz an. Im Vorstandsgremium sitzt sie nicht mehr.",
+   "quelle": {
+    "url": "https://www.businessinsider.com/true-food-kitchen-files-chapter-11-bankruptcy-closes-12-locations-2026-10",
+    "titel": "Oprah-backed True Food Kitchen files for bankruptcy",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "name": "OWN (Oprah Winfrey Network)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Harpo",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 5,
+   "stichtag": "2020-12-22",
+   "aktion": "reduziert",
+   "text": "Harpo behielt 2020 noch 5 Prozent am Fernsehsender OWN. 95 Prozent gingen an Discovery. Ein neuerer Stand wurde nicht gefunden.",
+   "quelle": {
+    "url": "https://deadline.com/2020/12/discovery-boosts-stake-own-and-oprah-winfrey-takes-equity-stake-in-longtime-partner-1234660727/",
+    "titel": "Discovery Boosts Stake In OWN And Oprah Winfrey Takes Equity Stake In Longtime Partner",
+    "datum": "2020-12-22"
+   }
+  },
+  {
+   "name": "Discovery (heute Warner Bros. Discovery)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Harpo",
+   "betrag": 35000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2020-12-22",
+   "aktion": "unklar",
+   "text": "Für den Anteil an OWN bekam Harpo 2020 Discovery-Aktien für 35 Millionen Dollar. Die Hälfte davon wurde zum Verkauf angemeldet. Was heute noch da ist, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://deadline.com/2020/12/discovery-boosts-stake-own-and-oprah-winfrey-takes-equity-stake-in-longtime-partner-1234660727/",
+    "titel": "Discovery Boosts Stake In OWN And Oprah Winfrey Takes Equity Stake In Longtime Partner",
+    "datum": "2020-12-22"
+   }
+  },
+  {
+   "name": "WeightWatchers (WW International)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2024-02-29",
+   "aktion": "reduziert",
+   "text": "Winfrey kaufte 2015 10 Prozent für 43,2 Millionen Dollar. Im Februar 2024 hielt sie noch rund 1,43 Prozent. Sie kündigte an, den Aufsichtsrat zu verlassen und alle Aktien an ein Museum zu spenden.",
+   "quelle": {
+    "url": "https://variety.com/2024/biz/news/oprah-winfrey-leaves-weightwatchers-board-weight-loss-drug-1235926484/",
+    "titel": "Oprah Winfrey to Exit WeightWatchers Board",
+    "datum": "2024-02-29"
+   }
+  },
+  {
+   "name": "Oatly (Hafermilch)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "SE",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2021-05-11",
+   "aktion": "unklar",
+   "text": "Winfrey gehörte vor dem Börsengang 2021 zu den Geldgebern von Oatly. Ihre Summe steht nicht im Bericht. Ob sie heute noch Anteile hat, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/oprah-backed-oatly-seeks-10-111912416.html",
+    "titel": "Oprah-backed Oatly seeks $10 billion valuation in U.S. IPO (Reuters)",
+    "datum": "2021-05-11"
+   }
+  },
+  {
+   "name": "Mädchenschule und Stipendien in Südafrika",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "ZA",
+   "art": "spende",
+   "ueber": "Oprah Winfrey Charitable Foundation",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-07-31",
+   "aktion": "unklar",
+   "text": "Ihre Stiftung bezahlt seit 2007 eine Schule für Mädchen aus armen Familien. Die Schule schließt Ende 2027. Danach soll es mehr Stipendien geben. Das ist eine Spende.",
+   "quelle": {
+    "url": "https://www.nbcsandiego.com/news/national-international/oprah-winfrey-closing-girls-school-south-africa/4055621/",
+    "titel": "Oprah Winfrey says she will close her school for girls in South Africa next year",
+    "datum": "2026-07-31"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Sie will begabte Mädchen in Südafrika weiter fördern, künftig mit Stipendien im ganzen Land.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.nbcsandiego.com/news/national-international/oprah-winfrey-closing-girls-school-south-africa/4055621/",
+    "titel": "Oprah Winfrey says she will close her school for girls in South Africa next year",
+    "datum": "2026-07-31"
+   }
+  },
+  {
+   "was": "Im April 2027 will sie die Show „AHA“ in der Sphere in Las Vegas zeigen.",
+   "bereich": "medien",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://finance.yahoo.com/media-advertising/articles/oprah-winfrey-next-ventures-common-145246859.html",
+    "titel": "What Oprah Winfrey's Next Ventures Have In Common With Digital Creators",
+    "datum": "2026-11-25"
+   }
+  },
+  {
+   "was": "Sie will offen über starkes Übergewicht als Krankheit sprechen, damit sich niemand schämen muss (gesagt 2024).",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://variety.com/2024/biz/news/oprah-winfrey-leaves-weightwatchers-board-weight-loss-drug-1235926484/",
+    "titel": "Oprah Winfrey to Exit WeightWatchers Board",
+    "datum": "2024-02-29"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Beim Restaurant True Food Kitchen sagte Winfrey 2018: Das gesunde und leckere Essen hat sie so überzeugt, dass sie dabei sein wollte.",
+  "quelle": {
+   "url": "https://www.nrn.com/emerging-chains/oprah-winfrey-invests-in-true-food-kitchen",
+   "titel": "Oprah Winfrey invests in True Food Kitchen",
+   "datum": "2018-07-11"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Bestätigt: True Food Kitchen hat Anfang Oktober 2026 Insolvenz angemeldet; Winfrey ist noch kleine Aktionärin. Korrigiert: Die 43,2 Millionen Dollar bei WeightWatchers sind der Kaufpreis von 2015; 2024 waren es noch rund 1,43 Prozent.",
+  "gestrichen": [
+   "WeightWatchers: 43,2 Mio. USD als Betrag zum Stichtag 2024 (Kaufpreis von 2015)",
+   "Strategie: „steigt oft bei Marken ein, die sie selbst gut findet“ (nicht belegt)"
+  ]
+ }
+}

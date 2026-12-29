@@ -75,7 +75,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "aufgestockt",
-   "text": "Raketen, Satelliten und KI. Der Fonds hat im dritten Quartal 2026 sehr viele Aktien dazu gekauft.",
+   "text": "Raketen, Satelliten und KI. Der Fonds hat im dritten Quartal 2026 sehr viele Aktien dazu gekauft. Der Betrag ist der Wert, den Appaloosa selbst gemeldet hat.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/Form13FInfoTable.xml",
     "titel": "Appaloosa LP: Form 13F für 30.09.2026 (SEC)",
@@ -209,7 +209,7 @@
    }
   },
   {
-   "was": "Neben dem Stadion soll ein Viertel mit Musik, Bars und Restaurants entstehen.",
+   "was": "Neben dem Stadion hofft Tepper auf ein Viertel mit Musik, Bars und Restaurants.",
    "bereich": "immobilien",
    "jahr": null,
    "quelle": {
@@ -238,9 +238,9 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "SpaceX: Betrag und 3.883.329 Aktien stehen so im 13F. Das sind 143,32 Dollar je Aktie; ARK, Citadel und Brookfield melden zum selben Tag 150,86 Dollar. Der Grund steht nicht im Bericht, darum bleibt der gemeldete Wert. Die übrigen Beträge und Richtungen stimmen. Die Aussagen zu 1929 kommen aus einem Motley-Fool-Text, der das Charlotte Business Journal zitiert; das Original wurde nicht geprüft. Meta und Alphabet sind größer als Vistra und Oracle, stehen aber nicht in der Liste. Alle verlinkten Quellen geöffnet.",
   "gestrichen": []
  }
 }

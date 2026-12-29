@@ -37,7 +37,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-12-07",
    "aktion": "neu",
-   "text": "Pontegadea kaufte 2026 einen großen Bürokomplex in Paris im Wert von 850 Millionen Euro. Das war der größte Immobilienkauf des Jahres.",
+   "text": "Pontegadea kaufte 2026 einen Bürokomplex in Paris, bewertet mit 850 Millionen Euro. Laut Presse war es der größte Kauf eines einzelnen Bürohauses in Kontinentaleuropa seit 2022.",
    "quelle": {
     "url": "https://www.europapress.es/economia/noticia-mapa-propiedades-amancio-ortega-2026-torres-chicago-complejo-londres-zara-lisboa-oficinas-paris-20261207092954.html",
     "titel": "Mapa: Propiedades de Amancio Ortega 2026",
@@ -70,16 +70,16 @@
    "land": "AU",
    "art": "firma",
    "ueber": "Pontegadea",
-   "betrag": 700000000,
+   "betrag": null,
    "waehrung": "EUR",
    "anteil_prozent": 15,
-   "stichtag": "2026-11-30",
+   "stichtag": "2026-09-05",
    "aktion": "neu",
-   "text": "Pontegadea übernahm im August 2026 rund 15 % der australischen Logistikfirma Qube. Das Geschäft war etwa 1.070 Millionen Euro groß, davon rund 700 Millionen eigenes Geld.",
+   "text": "Pontegadea übernahm 2026 rund 15 % der australischen Hafen- und Logistikfirma Qube. Laut Presse war das Geschäft knapp 1 Milliarde Euro wert.",
    "quelle": {
-    "url": "https://www.laopinioncoruna.es/economia/2026/11/30/amancio-amancio-ortega-compras-pontegadea-inditex-inversiones-dividendos-2026-137012894.html",
-    "titel": "En qué se gasta Amancio Ortega los megadividendos que cobra de Inditex",
-    "datum": "2026-11-30"
+    "url": "https://www.infobae.com/espana/2026/09/05/amancio-ortega-bate-record-de-beneficios-con-pontegadea-y-multiplica-sus-apuestas-en-ladrillo-puertos-y-logistica/",
+    "titel": "Amancio Ortega bate récord de beneficios con Pontegadea",
+    "datum": "2026-09-05"
    }
   },
   {
@@ -168,13 +168,13 @@
    "betrag": null,
    "waehrung": "EUR",
    "anteil_prozent": 13.7,
-   "stichtag": "2026-10-11",
+   "stichtag": "2026-09-08",
    "aktion": "verkauft",
-   "text": "Pontegadea verkaufte 2026 ihre 13,7 % am portugiesischen Netzbetreiber REN an die staatliche Parpública. Die Prozentzahl ist der verkaufte Anteil.",
+   "text": "Pontegadea verkaufte 2026 ihre 13,7 % am portugiesischen Netzbetreiber REN an den Staat Portugal und hält jetzt nichts mehr. Die Prozentzahl ist der verkaufte Anteil.",
    "quelle": {
-    "url": "https://www.eleconomista.es/energia/noticias/14020253/10/26/portugal-compra-un-53-mas-de-la-energetica-ren-tras-la-adquisicion-el-137-de-pontegadea.html",
-    "titel": "Portugal compra un 5,3% más de la energética REN",
-    "datum": "2026-10-11"
+    "url": "https://www.elconfidencial.com/empresas/2026-09-08/amancio-ortega-pontegadea-venta-portugal-redes-energeticas_4419586/",
+    "titel": "Amancio Ortega vende a Portugal el 13,7% de Redes Energéticas Nacionais",
+    "datum": "2026-09-08"
    }
   },
   {
@@ -187,13 +187,13 @@
    "betrag": null,
    "waehrung": "EUR",
    "anteil_prozent": 30,
-   "stichtag": "2026-07-16",
-   "aktion": "verkauft",
-   "text": "Telefónica und Pontegadea vereinbarten im Juli 2026 den Verkauf von Telxius für rund 1.200 Millionen Euro. Pontegadea besaß davon 30 %; ob der Verkauf schon abgeschlossen ist, sagt die Quelle nicht.",
+   "stichtag": "2026-07-31",
+   "aktion": "unklar",
+   "text": "Pontegadea besitzt 30 % der Seekabel-Firma Telxius. Laut Presse wurde im Juli 2026 ein Verkauf für rund 1.200 Millionen Euro vereinbart. Dass er abgeschlossen ist, ist nicht belegt.",
    "quelle": {
-    "url": "https://www.europapress.es/economia/noticia-telefonica-pontegadea-acuerdan-vender-firma-cable-submarino-telxius-1200-millones-euros-20260716111614.html",
-    "titel": "Telefónica y Pontegadea acuerdan vender Telxius por 1.200 millones de euros",
-    "datum": "2026-07-16"
+    "url": "https://www.europapress.es/economia/noticia-firma-cable-submarino-telefonica-amancio-ortega-telxius-gano-275-millones-2025-56-menos-20260731142725.html",
+    "titel": "La firma de cable submarino de Telefónica y Amancio Ortega (Telxius) ganó 27,5 millones en 2025",
+    "datum": "2026-07-31"
    }
   }
  ],
@@ -238,9 +238,11 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Quellen geöffnet, zwei gesperrte Seiten (Qube, REN) durch lesbare ersetzt. Telxius: Die Presse widerspricht sich (Verkauf vereinbart oder nur Käufersuche), ein Abschluss wurde nicht gefunden; deshalb nicht mehr „verkauft“. Beträge für Paris und Chicago sind Bewertungen aus der Presse; Käufer ist seine Holding Pontegadea.",
+  "gestrichen": [
+   "Qube: 1.070 Millionen Euro und 700 Millionen eigenes Geld, nur auf einer gesperrten Seite."
+  ]
  }
 }

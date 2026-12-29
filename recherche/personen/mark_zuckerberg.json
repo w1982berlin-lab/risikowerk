@@ -1,0 +1,123 @@
+{
+ "id": "mark_zuckerberg",
+ "name": "Mark Zuckerberg",
+ "stand": "2026-12-29",
+ "rolle": "Gründer, Vorsitzender und Chef von Meta (Facebook, Instagram, WhatsApp); Mitgründer von Biohub und der Chan Zuckerberg Initiative",
+ "land": "US",
+ "firma": "Meta Platforms",
+ "investitionen": [
+  {
+   "name": "Meta Platforms",
+   "ticker": "META",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "eigene Treuhand und Firmen (u. a. CZI Holdings, Chan Zuckerberg Holdings)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-01",
+   "aktion": "unklar",
+   "text": "Zuckerberg hält 341.823.978 Aktien der Klasse B. Insgesamt hat er 60,8 % aller Stimmen und kontrolliert Meta.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+    "titel": "Meta Platforms, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-04-16"
+   }
+  },
+  {
+   "name": "Biohub",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Chan Zuckerberg Biohub",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-04",
+   "aktion": "unklar",
+   "text": "Die Organisation Chan Zuckerberg Biohub hält 1.220.703 Meta-Aktien. Zuckerberg entscheidet über diese Aktien, hat davon aber keinen eigenen Gewinn.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1548760/000095010326017123/xslF345X06/ownership.xml",
+    "titel": "Meta Platforms, Form 4 von Mark Zuckerberg",
+    "datum": "2026-11-06"
+   }
+  },
+  {
+   "name": "Chan Zuckerberg Initiative (Stiftungsgeld)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Chan Zuckerberg Initiative",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Initiative legt ihr Geld bei vielen fremden Fondsfirmen in der ganzen Welt an. Summen und Namen der Fonds sind nicht genannt.",
+   "quelle": {
+    "url": "https://chanzuckerberg.com/about/",
+    "titel": "Chan Zuckerberg Initiative: How CZI Invests Its Endowment",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Biohub will alle Krankheiten heilen oder verhindern, mit KI und Biologie.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://biohub.org/",
+    "titel": "Biohub: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Jeder Mensch soll eine eigene „persönliche Superintelligenz“ bekommen, die im Alltag hilft.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.meta.com/superintelligence/",
+    "titel": "Meta: Personal Superintelligence (Text von Mark Zuckerberg)",
+    "datum": "2025-07-30"
+   }
+  },
+  {
+   "was": "Meta will in diesem Jahrzehnt Rechenzentren mit vielen zehn Gigawatt Leistung bauen. Das ist ein Plan der Firma, nicht Zuckerbergs eigenes Geld.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2026/01/12/mark-zuckerberg-says-meta-is-launching-its-own-ai-infrastructure-initiative/",
+    "titel": "Mark Zuckerberg says Meta is launching its own AI infrastructure initiative",
+    "datum": "2026-01-12"
+   }
+  },
+  {
+   "was": "Biohub-Mitgründerin Priscilla Chan hält gute Computer-Modelle einer Zelle in fünf Jahren für möglich.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://biohub.org/blog/priscilla-chan-2026q4-biohub-update/",
+    "titel": "Rare Disease, AI-Ready Data and Virtual Cells",
+    "datum": "2026-12-10"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Zuckerberg hält Meta-Aktien mit zehnfachem Stimmrecht und behält so die Kontrolle über Meta. Zu seinen privaten Geldanlagen wurde keine eigene Aussage gefunden.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+   "titel": "Meta Platforms, Proxy Statement 2026 (DEF 14A)",
+   "datum": "2026-04-16"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Aktienzahlen und Stimmrecht stimmen. Zwei Sätze der Strategie (Vermögen vor allem in Meta, langfristig auf KI) standen nicht in der Quelle und wurden ersetzt. Das Ziel zu Zell-Modellen ist eine Aussage von Priscilla Chan, das steht im Text.",
+  "gestrichen": []
+ }
+}

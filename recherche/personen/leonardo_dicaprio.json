@@ -1,0 +1,191 @@
+{
+ "id": "leonardo_dicaprio",
+ "name": "Leonardo DiCaprio",
+ "stand": "2026-12-29",
+ "rolle": "Schauspieler und Umweltschützer; Mitgründer der Naturschutz-Organisation Re:wild",
+ "land": "US",
+ "firma": "Re:wild",
+ "investitionen": [
+  {
+   "name": "Phoenix Species Project",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Re:wild (mit Bezos Earth Fund)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-08-04",
+   "aktion": "neu",
+   "text": "Das Projekt startet mit 200 Millionen Dollar für bedrohte Tierarten. 100 Millionen kommen vom Bezos Earth Fund, Re:wild gibt gleich viel. Dieses Geld kommt von DiCaprio und zwei weiteren Spendern. Sein eigener Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://variety.com/2026/film/news/leonardo-dicaprio-jeff-bezos-project-endangered-species-1236827629/",
+    "titel": "Leonardo DiCaprio, Jeff Bezos and Lauren Sánchez Bezos Set $200 Million Fund to Recover Endangered Species",
+    "datum": "2026-08-04"
+   }
+  },
+  {
+   "name": "Champagne Telmont",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-01",
+   "aktion": "gehalten",
+   "text": "DiCaprio ist Aktionär beim Champagner-Haus Telmont. Die Mehrheit gehört dem Konzern Rémy Cointreau. Telmont stellt auf naturnahen Anbau um.",
+   "quelle": {
+    "url": "https://www.yahoo.com/lifestyle/food-drink/articles/leonardo-dicaprio-backed-maison-telmont-150210262.html",
+    "titel": "Leonardo DiCaprio-Backed Maison Telmont Completes Champagne's First Regenerative Organic Certified Harvest",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "name": "Mosa Meat",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "NL",
+   "art": "startup",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2021-09-22",
+   "aktion": "unklar",
+   "text": "DiCaprio wurde 2021 Investor und Berater. Mosa Meat züchtet Rindfleisch aus Zellen. Ob er heute noch dabei ist, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://mosameat.com/blog/leonardo-dicaprio-invests-in-mosa-meat",
+    "titel": "Leonardo DiCaprio Invests in Mosa Meat",
+    "datum": "2021-09-22"
+   }
+  },
+  {
+   "name": "Aleph Farms",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "IL",
+   "art": "startup",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2021-09-24",
+   "aktion": "unklar",
+   "text": "DiCaprio wurde 2021 auch hier Investor und Berater. Aleph Farms züchtet Fleisch aus Zellen. Die Summe ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.foodnavigator.com/Article/2021/09/24/Leonardo-DiCaprio-invests-in-cultivated-meat-firms-Mosa-Meat-and-Aleph-Farms",
+    "titel": "Leonardo DiCaprio invests in cultivated meat firms Mosa Meat and Aleph Farms",
+    "datum": "2021-09-24"
+   }
+  },
+  {
+   "name": "Regeneration.VC",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2022-04-04",
+   "aktion": "unklar",
+   "text": "DiCaprio gab 2022 Geld in den ersten Fonds und wurde Berater. Der ganze Fonds hatte 45 Millionen Dollar. Er kauft Anteile an umweltfreundlichen Firmen.",
+   "quelle": {
+    "url": "https://biofuelsdigest.com/dicaprio-invests-in-climate-focused-vc-fund/",
+    "titel": "DiCaprio invests in climate-focused VC fund",
+    "datum": "2022-04-04"
+   }
+  },
+  {
+   "name": "Qloo",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2024-07-02",
+   "aktion": "unklar",
+   "text": "DiCaprio gehörte 2024 zu den Geldgebern der KI-Firma Qloo. Sie sagt voraus, was Menschen gefällt. Ein neuerer Stand wurde nicht gefunden.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/exclusive-leonardo-dicaprio-backed-ai-110000079.html",
+    "titel": "Leonardo DiCaprio-backed AI startup Qloo clinches $20 million investment",
+    "datum": "2024-07-02"
+   }
+  },
+  {
+   "name": "Nuview",
+   "ticker": null,
+   "bereich": "raumfahrt",
+   "land": "US",
+   "art": "startup",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2023-06-09",
+   "aktion": "unklar",
+   "text": "DiCaprio investierte 2023 in Nuview. Die Firma will mit Satelliten die ganze Erde in 3D vermessen.",
+   "quelle": {
+    "url": "https://stpetecatalyst.com/leonardo-dicaprio-florida-funders-invest-in-space-startup/",
+    "titel": "Leonardo DiCaprio, Florida Funders invest in space startup",
+    "datum": "2023-06-09"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Mit seiner Organisation Re:wild will er 100 der am stärksten bedrohten Tierarten retten.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.nbcchicago.com/news/national-international/leonardo-dicaprio-jeff-bezos-project-save-endangered-species/3970266/",
+    "titel": "Leonardo DiCaprio and Jeff Bezos lead $200M project to save 100 threatened species",
+    "datum": "2026-08-04"
+   }
+  },
+  {
+   "was": "Er will die Herstellung von Essen ändern, weil das dem Klima stark hilft (gesagt 2021).",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://mosameat.com/blog/leonardo-dicaprio-invests-in-mosa-meat",
+    "titel": "Leonardo DiCaprio Invests in Mosa Meat",
+    "datum": "2021-09-22"
+   }
+  },
+  {
+   "was": "Firmen sollen Produkte machen, die messbar besser für die Erde sind (gesagt 2022).",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://biofuelsdigest.com/dicaprio-invests-in-climate-focused-vc-fund/",
+    "titel": "DiCaprio invests in climate-focused VC fund",
+    "datum": "2022-04-04"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "DiCaprio sucht Ansätze, die messbar besser für die Erde sind. Beim Fonds Regeneration.VC wurde er 2022 Geldgeber und Berater.",
+  "quelle": {
+   "url": "https://biofuelsdigest.com/dicaprio-invests-in-climate-focused-vc-fund/",
+   "titel": "DiCaprio invests in climate-focused VC fund",
+   "datum": "2022-04-04"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Korrigiert: Beim Phoenix-Projekt kommt das Geld von Re:wild auch von zwei weiteren Spendern. Mosa Meat, Aleph Farms und Regeneration.VC sind Stände von 2021 und 2022. Das Amt bei der UN stand in keiner Quelle.",
+  "gestrichen": [
+   "UN-Friedensbotschafter (in keiner verlinkten Quelle)"
+  ]
+ }
+}

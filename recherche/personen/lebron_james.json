@@ -1,0 +1,182 @@
+{
+ "id": "lebron_james",
+ "name": "LeBron James",
+ "stand": "2026-12-29",
+ "rolle": "Basketballspieler bei den Philadelphia 76ers (seit 2026) und Unternehmer",
+ "land": "US",
+ "firma": "Fulwell Entertainment / SpringHill",
+ "investitionen": [
+  {
+   "name": "Fenway Sports Group",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 1,
+   "stichtag": "2026-03-19",
+   "aktion": "gehalten",
+   "text": "James ist Mitbesitzer der Sportgruppe Fenway. Zu ihr gehören die Boston Red Sox und der FC Liverpool. Sein Anteil ist laut Bericht 1 Prozent.",
+   "quelle": {
+    "url": "https://www.thescore.com/nba/news/3503085/le-bron-not-part-of-group-bidding-for-las-vegas-expansion-franchise",
+    "titel": "LeBron not part of group bidding for Las Vegas expansion franchise",
+    "datum": "2026-03-19"
+   }
+  },
+  {
+   "name": "Fulwell Entertainment (mit SpringHill)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "SpringHill (mit Maverick Carter)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-02-01",
+   "aktion": "unklar",
+   "text": "James' Medienfirma SpringHill hat sich Anfang 2025 mit Fulwell 73 zusammengeschlossen. Dabei floss kein Geld zwischen den beiden Firmen.",
+   "quelle": {
+    "url": "https://variety.com/2025/biz/news/fulwell-entertainment-springhill-co-deal-closing-1236293519/",
+    "titel": "Fulwell 73 and SpringHill Co. Close Deal, Unite Under Fulwell Entertainment Umbrella",
+    "datum": "2025-02-01"
+   }
+  },
+  {
+   "name": "Mike's Red Tacos",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-15",
+   "aktion": "neu",
+   "text": "James hat eigenes Geld in die Taco-Kette gesteckt. Die Firma sagt: Er ist Investor, nicht nur Werbegesicht. Summe und Anteil sind nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/lebron-james-commits-capital-provides-134600293.html",
+    "titel": "LeBron James Commits Capital, Provides 'Signal' to Mike's Red Tacos",
+    "datum": "2026-09-15"
+   }
+  },
+  {
+   "name": "Futures Basketball League",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "mit Partnern (Maverick Carter bleibt dabei)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-24",
+   "aktion": "verkauft",
+   "text": "James war Investor bei der neuen Jugendliga. Im Dezember 2026 hat er seinen Anteil abgegeben, weil sein Partner Nike Bedenken hatte.",
+   "quelle": {
+    "url": "https://uk.sports.yahoo.com/news/lebron-james-divests-futures-league-031136402.html",
+    "titel": "LeBron James Divests From Futures League, Remains Committed To Nike",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "name": "Blaze Pizza",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "mit Maverick Carter und Paul Wachter",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die drei Partner zahlten 2012 zusammen weniger als 1 Million Dollar. 2017 hielt James rund 10 Prozent, damals 25 Millionen Dollar wert. Wie groß sein Anteil heute ist, steht nicht im Bericht.",
+   "quelle": {
+    "url": "https://bleacherreport.com/articles/25507820-lebron-james-wildest-endorsement-deals-and-investments",
+    "titel": "LeBron James' Wildest Endorsement Deals and Investments",
+    "datum": "2026-10-09"
+   }
+  },
+  {
+   "name": "Lobos 1707 Tequila",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Investorengruppe von Main Street Advisors",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2020-11-19",
+   "aktion": "unklar",
+   "text": "James und Maverick Carter haben 2020 in die Tequila-Marke investiert. Ein neuerer Stand wurde nicht gefunden.",
+   "quelle": {
+    "url": "https://www.thespiritsbusiness.com/2020/11/lebron-james-backs-lobos-1707-tequila/",
+    "titel": "LeBron James backs Lobos 1707 Tequila",
+    "datum": "2020-11-19"
+   }
+  },
+  {
+   "name": "Ladder (Sportnahrung)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Openfit",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2020-12-02",
+   "aktion": "unklar",
+   "text": "James gründete Ladder 2018 mit Arnold Schwarzenegger. 2020 kaufte Openfit die Mehrheit. Beide sollten kleine Aktionäre bleiben. Ein neuerer Stand wurde nicht gefunden.",
+   "quelle": {
+    "url": "https://www.nbclosangeles.com/news/business/money-report/lebron-james-arnold-schwarzeneggers-sports-nutrition-company-sells-to-fitness-platform-openfit/2475117/",
+    "titel": "LeBron James, Arnold Schwarzenegger's Sports Nutrition Company Sells to Fitness Platform Openfit",
+    "datum": "2020-12-02"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Seine Stiftung will Kindern in Akron helfen, in der Schule und danach Erfolg zu haben. Sie betreut über 1.400 Schüler.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.lebronjamesfamilyfoundation.org/",
+    "titel": "LeBron James Family Foundation (eigene Internetseite)",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Er hat 2022 gesagt, dass er ein NBA-Team in Las Vegas besitzen will. Im März 2026 sagte er aber: An der Gruppe, die jetzt bietet, ist er nicht beteiligt.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.thescore.com/nba/news/3503085/le-bron-not-part-of-group-bidding-for-las-vegas-expansion-franchise",
+    "titel": "LeBron not part of group bidding for Las Vegas expansion franchise",
+    "datum": "2026-03-19"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "James verzichtete laut Bericht auf 15 Millionen Dollar von McDonald’s, um in Blaze Pizza zu investieren. An Mike’s Red Tacos gefällt ihm, dass die Marke Menschen am Tisch zusammenbringt.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/lebron-james-commits-capital-provides-134600293.html",
+   "titel": "LeBron James Commits Capital, Provides 'Signal' to Mike's Red Tacos",
+   "datum": "2026-09-15"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Bestätigt: James hat seinen Anteil an der Futures League abgegeben (24.12.2026). Korrigiert: Openfit kaufte nur die Mehrheit an Ladder; die 10 Prozent an Blaze Pizza gelten für 2017 und stehen nur noch im Text. LRMR Ventures und der Wechselmonat Juli standen in keiner Quelle.",
+  "gestrichen": [
+   "LRMR Ventures als Käufer (in keiner Quelle)",
+   "Wechsel „seit Juli 2026“ (Monat in keiner Quelle)"
+  ]
+ }
+}

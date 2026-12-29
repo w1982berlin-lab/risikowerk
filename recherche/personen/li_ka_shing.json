@@ -1,0 +1,198 @@
+{
+ "id": "li_ka_shing",
+ "name": "Li Ka-shing",
+ "stand": "2026-12-29",
+ "rolle": "Gründer der CK-Gruppe (Hongkong); heute nur noch Senior Advisor, Chairman ist sein Sohn Victor Li",
+ "land": "HK",
+ "firma": "CK Hutchison / CK Asset",
+ "investitionen": [
+  {
+   "name": "CK Hutchison Holdings",
+   "ticker": "0001.HK",
+   "bereich": "industrie",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Li Ka-shing über Familien-Trusts und Stiftung",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 30.36,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Li Ka-shing werden 30,36 % von CK Hutchison zugerechnet. Die Firma besitzt Häfen, Läden, Netze und Telekom.",
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/ckh/interim/2026/intrep.pdf",
+    "titel": "CK Hutchison Holdings: 2026 Interim Report",
+    "datum": "2026-08-13"
+   }
+  },
+  {
+   "name": "CK Asset Holdings (Immobilien)",
+   "ticker": "1113.HK",
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Li Ka-shing über Familien-Trusts und Stiftung",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 48.78,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Li Ka-shing werden 48,78 % der Immobilienfirma CK Asset zugerechnet. Seine Stiftung allein hält 10,82 %.",
+   "quelle": {
+    "url": "https://www.ckah.com/sites/default/files/2026-08/E_interim-report_0.pdf",
+    "titel": "CK Asset Holdings: Interim Report 2026",
+    "datum": "2026-08-13"
+   }
+  },
+  {
+   "name": "Cenovus Energy (Öl und Gas)",
+   "ticker": "CVE",
+   "bereich": "energie",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "CK Hutchison und ein Familien-Trust",
+   "betrag": null,
+   "waehrung": "CAD",
+   "anteil_prozent": 29,
+   "stichtag": "2026-10-05",
+   "aktion": "unklar",
+   "text": "CK Hutchison und ein von Li gegründeter Trust halten zusammen rund 29 % des kanadischen Ölkonzerns Cenovus.",
+   "quelle": {
+    "url": "https://www.scmp.com/business/money/wealth/article/3370567/li-ka-shing-empire-expands-oil-interests-turning-heads-market",
+    "titel": "Li Ka-shing empire expands oil interests, turning heads in market",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "name": "Hutchison Ports (Häfen)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "HK",
+   "art": "firma",
+   "ueber": "CK Hutchison",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-27",
+   "aktion": "unklar",
+   "text": "CK Hutchison will seine Häfen in aller Welt verkaufen und verlangt dafür laut Presse 22,8 Milliarden Dollar. Die Gespräche liefen im August 2026 noch, verkauft ist nichts.",
+   "quelle": {
+    "url": "https://www.straitstimes.com/business/li-ka-shing-keeps-28-9b-ask-for-ports-despite-panama-loss",
+    "titel": "Li Ka-shing keeps $28.9b ask for ports despite Panama loss",
+    "datum": "2026-08-27"
+   }
+  },
+  {
+   "name": "AS Watson (Drogerien Watsons, Superdrug)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "HK",
+   "art": "firma",
+   "ueber": "CK Hutchison",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-17",
+   "aktion": "unklar",
+   "text": "Die Drogerie-Kette AS Watson soll in Hongkong und London an die Börse gehen. Laut Bloomberg wollte sie den Antrag bis Ende 2026 stellen.",
+   "quelle": {
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/17/as-watson-said-to-be-planning-ipo-filings-by-year-end",
+    "titel": "AS Watson said to be planning IPO filings by year-end",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "VodafoneThree (Mobilfunk)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "CK Hutchison",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": 49,
+   "stichtag": "2026-07-30",
+   "aktion": "verkauft",
+   "text": "CK Hutchison verkaufte seine restlichen 49 % am britischen Mobilfunker VodafoneThree für rund 4,3 Milliarden Pfund. Abgeschlossen wurde das am 30. Juli 2026.",
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/ckh/interim/2026/intrep.pdf",
+    "titel": "CK Hutchison Holdings: 2026 Interim Report",
+    "datum": "2026-08-13"
+   }
+  },
+  {
+   "name": "UK Power Networks (Stromnetz)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "CK Asset",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": 20,
+   "stichtag": null,
+   "aktion": "verkauft",
+   "text": "CK Asset verkaufte seine 20 % am britischen Stromnetz für 2,1 Milliarden Pfund. Auch die Schwesterfirmen verkauften ihre Anteile. Der Verkauf war im Mai 2026 fertig.",
+   "quelle": {
+    "url": "https://www.ckah.com/sites/default/files/2026-08/E_interim-report_0.pdf",
+    "titel": "CK Asset Holdings: Interim Report 2026",
+    "datum": "2026-08-13"
+   }
+  },
+  {
+   "name": "Universität Shantou",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "CN",
+   "art": "spende",
+   "ueber": "Li Ka Shing Foundation",
+   "betrag": 12000000000,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung hat bisher 12 Milliarden Hongkong-Dollar für die Universität Shantou gegeben.",
+   "quelle": {
+    "url": "https://www.lksf.org/",
+    "titel": "Li Ka Shing Foundation – Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will vor allem Projekte für Gesundheit und Bildung fördern.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.lksf.org/",
+    "titel": "Li Ka Shing Foundation – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "AS Watson soll in Hongkong und London an die Börse gehen; ein fester Termin ist nicht bestätigt.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/17/as-watson-said-to-be-planning-ipo-filings-by-year-end",
+    "titel": "AS Watson said to be planning IPO filings by year-end",
+    "datum": "2026-12-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Gruppe verkauft große Beteiligungen und sammelt viel Bargeld. Victor Li sagt dazu „Cash is king“; neue Käufe sollen Qualität, Stabilität und Ertrag bringen.",
+  "quelle": {
+   "url": "https://e.vnexpress.net/news/business/companies/hong-kong-s-richest-man-bets-on-oil-despite-global-shift-toward-clean-energy-5132592.html",
+   "titel": "Hong Kong’s richest man bets on oil despite global shift toward clean energy",
+   "datum": "2026-10-15"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet. Die Anteile an CK Hutchison und CK Asset stehen in den Halbjahresberichten. UK Power Networks: Verkauf im Mai 2026 abgeschlossen, jetzt mit dem Bericht von CK Asset belegt. Häfen: nicht verkauft, ein neuerer Stand als August 2026 wurde nicht gefunden. Beträge der Firmen stehen nur im Text; die Prozentzahl bei Verkäufen ist der verkaufte Anteil.",
+  "gestrichen": []
+ }
+}

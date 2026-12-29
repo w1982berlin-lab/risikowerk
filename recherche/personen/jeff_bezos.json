@@ -1,0 +1,218 @@
+{
+ "id": "jeff_bezos",
+ "name": "Jeff Bezos",
+ "stand": "2026-12-29",
+ "rolle": "Gründer von Amazon und Vorsitzender des Verwaltungsrats (Executive Chair); Gründer von Blue Origin; Mitgründer der KI-Firma Prometheus",
+ "land": "US",
+ "firma": "Amazon, Blue Origin",
+ "investitionen": [
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-13",
+   "aktion": "reduziert",
+   "text": "Bezos hielt nach der Meldung direkt 878.551.932 Amazon-Aktien. An gemeinnützige Organisationen hat er am 12.11.2026 674.088 und am 13.11.2026 97.404 Aktien gespendet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1043298/000101872426000044/xslF345X06/wk-form4_1794864240.xml",
+    "titel": "Amazon, Form 4 von Jeff Bezos",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Blue Origin",
+   "ticker": null,
+   "bereich": "raumfahrt",
+   "land": "US",
+   "art": "firma",
+   "ueber": "selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "aufgestockt",
+   "text": "Blue Origin hat mehr als 10 Milliarden Dollar bekommen, zum ersten Mal auch von fremden Investoren. Coatue und Bezos führten die Runde an. Wie viel Bezos selbst gezahlt hat, steht dort nicht.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "titel": "Bezos' Blue Origin raises $10B from a who's who of Silicon Valley and Wall Street",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "Prometheus",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "selbst, als Mitgründer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-11",
+   "aktion": "unklar",
+   "text": "Prometheus baut KI für Technik und Fabriken und hat 12 Milliarden Dollar bekommen, auch von Bezos. Sein eigener Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/",
+    "titel": "Jeff Bezos's Prometheus raises $12B to build an 'artificial general engineer'",
+    "datum": "2026-06-11"
+   }
+  },
+  {
+   "name": "AMI Labs",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "FR",
+   "art": "startup",
+   "ueber": "Bezos Expeditions",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-09",
+   "aktion": "neu",
+   "text": "Bezos Expeditions hat die Runde für die KI-Firma von Yann LeCun mit angeführt. Zusammen gaben alle Investoren 1,03 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/",
+    "titel": "Yann LeCun's AMI Labs raises $1.03B to build world models",
+    "datum": "2026-03-09"
+   }
+  },
+  {
+   "name": "Slate Auto",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Family Office von Bezos",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-13",
+   "aktion": "unklar",
+   "text": "Das Family Office von Bezos hat früher in Slate Auto investiert, eine Firma für günstige Elektro-Pickups. Ob es bei der neuen Runde über 650 Millionen Dollar dabei war, ist nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/04/13/slate-auto-raises-650m-to-fund-its-affordable-ev-truck-plans/",
+    "titel": "Slate Auto raises $650M to fund its affordable EV truck plans",
+    "datum": "2026-04-13"
+   }
+  },
+  {
+   "name": "The Washington Post",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-09",
+   "aktion": "gehalten",
+   "text": "Bezos besitzt die Firmen, die die Zeitung The Washington Post herausgeben.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+    "titel": "Amazon, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-04-09"
+   }
+  },
+  {
+   "name": "Bezos Earth Fund",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Bezos Earth Fund",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Bezos hat am Anfang 10 Milliarden Dollar für den Schutz der Natur zugesagt. Das ist eine Zusage für Spenden, keine Geldanlage. Wie viel schon ausgezahlt ist, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.bezosearthfund.org/who-we-are",
+    "titel": "Bezos Earth Fund: Who We Are",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Bezos Day One Fund",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Bezos Day One Fund",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Der Fonds hat 2 Milliarden Dollar zugesagt: für Familien ohne Wohnung und für kostenlose Vorschulen. Das ist eine Zusage für Spenden, keine Geldanlage.",
+   "quelle": {
+    "url": "https://www.bezosdayonefund.org/",
+    "titel": "Bezos Day One Fund: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Mit Blue Origin will Bezos erreichen, dass Millionen Menschen im Weltraum leben und arbeiten, zum Nutzen der Erde.",
+   "bereich": "raumfahrt",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+    "titel": "Amazon, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-04-09"
+   }
+  },
+  {
+   "was": "Prometheus will einen „künstlichen Ingenieur“ bauen, der Maschinen entwirft und ihre Herstellung automatisiert.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/",
+    "titel": "Jeff Bezos's Prometheus raises $12B to build an 'artificial general engineer'",
+    "datum": "2026-06-11"
+   }
+  },
+  {
+   "was": "Der Earth Fund will bis 2030 eine Milliarde Dollar für bessere und klimafeste Ernährung einsetzen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.bezosearthfund.org/",
+    "titel": "Bezos Earth Fund: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Kein Kind soll draußen schlafen müssen: Hilfe für Familien ohne Wohnung.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.bezosdayonefund.org/",
+    "titel": "Bezos Day One Fund: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Bezos gab selbst Geld für die KI-Firma Prometheus. Er erwartet, dass KI die Arbeit viel produktiver macht und Arbeitskräfte dann knapp werden.",
+  "quelle": {
+   "url": "https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/",
+   "titel": "Jeff Bezos's Prometheus raises $12B to build an 'artificial general engineer'",
+   "datum": "2026-06-11"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Die 8,8 % (Februar 2026) stehen im Amazon-Proxy und nicht im Form 4; sie wurden entfernt. Zusagen des Earth Fund und des Day One Fund stehen nur noch im Text. Blue Origin hat seit Dezember 2026 auch fremde Investoren, deshalb heißt es „Gründer“ statt „Eigentümer“.",
+  "gestrichen": []
+ }
+}

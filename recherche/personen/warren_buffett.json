@@ -12,17 +12,17 @@
    "bereich": "finanzen",
    "land": "US",
    "art": "aktie",
-   "ueber": "Warren Buffett selbst (heute sein Nachlass)",
+   "ueber": "Nachlass von Warren Buffett",
    "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": 12.9,
-   "stichtag": "2026-11-16",
-   "aktion": "reduziert",
-   "text": "Nach der Spende im November 2026 blieben Buffett 182.140 A-Aktien. Das sind 12,9 % vom wirtschaftlichen Anteil an Berkshire. Seit seinem Tod verwaltet der Nachlass diese Aktien.",
+   "stichtag": "2026-12-14",
+   "aktion": "gehalten",
+   "text": "Buffett starb am 1. Dezember 2026. Seine 182.140 A-Aktien verwaltet jetzt der Nachlass. Das sind 12,9 % vom wirtschaftlichen Anteil an Berkshire.",
    "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526465884/primary_doc.xml",
-    "titel": "Berkshire Hathaway: Schedule 13D/A von Warren Buffett (SEC)",
-    "datum": "2026-11-17"
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/primary_doc.xml",
+    "titel": "Berkshire Hathaway: Schedule 13D/A des Nachlasses von Warren Buffett (SEC)",
+    "datum": "2026-12-21"
    }
   },
   {
@@ -170,7 +170,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "aufgestockt",
-   "text": "Berkshire hat bei der Fluglinie im dritten Quartal 2026 nachgekauft. Laut einer SEC-Meldung vom 18.12.2026 kamen im Dezember weitere Käufe dazu.",
+   "text": "Berkshire hat bei der Fluglinie im dritten Quartal 2026 nachgekauft und hält 64,45 Millionen Aktien.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
     "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
@@ -230,7 +230,7 @@
   }
  ],
  "strategie": {
-  "text": "Buffett prüfte zuerst die Risiken einer Firma, erzählt sein Nachfolger Greg Abel: Man soll ein Geschäft führen und keine Wetten machen. Er suchte Aktionäre, die in Jahrzehnten denken.",
+  "text": "Buffett fragte bei einer Firma genau nach den Risiken, erzählt sein Nachfolger Greg Abel. Für ihn hieß Investieren, ein Geschäft zu führen, und nicht, Wetten zu machen.",
   "quelle": {
    "url": "https://www.berkshirehathaway.com/dec0126.pdf",
    "titel": "Berkshire Hathaway Announces the Passing of Warren E. Buffett (mit Nachruf von Greg Abel)",
@@ -238,9 +238,12 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Tod am 1. Dezember 2026 bestätigt: Mitteilung von Berkshire vom 01.12.2026 und SEC-Meldung 13D/A des Nachlasses vom 21.12.2026. CEO-Wechsel zum 01.01.2026 (SEC 8-K/A) und Rückzug als Chairman am 18.09.2026 bestätigt. 13F mit der Meldung für Juni verglichen: Stückzahlen und Beträge stimmen. Alle Quellen geöffnet.",
+  "gestrichen": [
+   "Delta Air Lines: Satz über weitere Käufe im Dezember 2026 (stand nicht in der verlinkten 13F-Meldung)",
+   "Strategie: Satz über Aktionäre, die in Jahrzehnten denken (steht in einer anderen Quelle, Brief vom 18.09.2026)"
+  ]
  }
 }

@@ -1,0 +1,226 @@
+{
+ "id": "peter_thiel",
+ "name": "Peter Thiel",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer von PayPal und Palantir; Mitglied im Verwaltungsrat von Palantir und Partner bei Founders Fund",
+ "land": "US",
+ "firma": "Founders Fund, Thiel Macro",
+ "investitionen": [
+  {
+   "name": "Palantir",
+   "ticker": "PLTR",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "PLTR Holdings II LLC und weitere eigene Firmen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-20",
+   "aktion": "aufgestockt",
+   "text": "Am 20.11.2026 hat eine Firma von Thiel an einem Tag 850.100 Palantir-Aktien gekauft, nach einem festen Plan vom August 2026.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1211060/000121106026000012/xslF345X06/form4-11252026_011156.xml",
+    "titel": "Palantir, Form 4 von Peter Thiel",
+    "datum": "2026-11-24"
+   }
+  },
+  {
+   "name": "Founders Fund Growth IV",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Founders Fund",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-20",
+   "aktion": "neu",
+   "text": "Der neue Fonds hat 6.024.585.000 Dollar gesammelt. Das ist Geld von vielen Anlegern; Thiels eigener Teil ist nicht genannt. Thiel gehört zur Leitung der Firma hinter dem Fonds.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2112131/000123191926000265/xslFormDX01/primary_doc.xml",
+    "titel": "Founders Fund Growth IV, Form D",
+    "datum": "2026-03-23"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Founders Fund",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-09",
+   "aktion": "neu",
+   "text": "Founders Fund hat im Februar 2026 zum ersten Mal direkt in die KI-Firma investiert. Alle Investoren zusammen gaben 30 Milliarden Dollar; der Teil von Founders Fund ist nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/03/09/founders-fund-nears-6-billion-close-for-latest-growth-fund-sources-say/",
+    "titel": "Founders Fund nears $6B close for latest growth fund, sources say",
+    "datum": "2026-03-09"
+   }
+  },
+  {
+   "name": "SpaceX, Anduril, Stripe und andere",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Founders Fund",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Founders Fund zeigt auf seiner Seite viele Beteiligungen, zum Beispiel SpaceX, Anduril, Stripe und OpenAI. Beträge stehen dort nicht.",
+   "quelle": {
+    "url": "https://foundersfund.com/portfolio/",
+    "titel": "Founders Fund: Portfolio",
+    "datum": ""
+   }
+  },
+  {
+   "name": "iShares Semiconductor ETF",
+   "ticker": "SOXX",
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Thiel Macro LLC (Fonds)",
+   "betrag": 160963788,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Der Fonds hielt 283.068 Anteile an einem Chip-ETF.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1562087/000131586326000787/thiel3q2026.inftbl.xml",
+    "titel": "Thiel Macro LLC, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Thiel Macro LLC (Fonds)",
+   "betrag": 123329250,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Der Fonds hielt 495.000 Amazon-Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1562087/000131586326000787/thiel3q2026.inftbl.xml",
+    "titel": "Thiel Macro LLC, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Vista Energy",
+   "ticker": "VIST",
+   "bereich": "energie",
+   "land": "MX",
+   "art": "aktie",
+   "ueber": "Thiel Macro LLC (Fonds)",
+   "betrag": 123304667,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Der Fonds hielt 1.886.835 Aktien der Öl-Firma.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1562087/000131586326000787/thiel3q2026.inftbl.xml",
+    "titel": "Thiel Macro LLC, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Vistra",
+   "ticker": "VST",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Thiel Macro LLC (Fonds)",
+   "betrag": 51570654,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Der Fonds hielt 372.755 Aktien des Strom-Anbieters.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1562087/000131586326000787/thiel3q2026.inftbl.xml",
+    "titel": "Thiel Macro LLC, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Chemomab Therapeutics",
+   "ticker": "CMMB",
+   "bereich": "gesundheit",
+   "land": "IL",
+   "art": "aktie",
+   "ueber": "Rivendell Investments 2017-9 LLC",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 4.6,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Ende 2025 hielt Thiel 22.631.200 Aktien der Medikamenten-Firma, das waren 4,6 %. Ein kleiner Teil davon sind Kaufrechte.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1211060/000121106026000005/xslSCHEDULE_13G_X01/primary_doc.xml",
+    "titel": "Chemomab Therapeutics, Schedule 13G/A von Peter Thiel",
+    "datum": "2026-02-17"
+   }
+  },
+  {
+   "name": "Thiel Fellowship",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Thiel Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Junge Menschen bekommen 250.000 Dollar, wenn sie statt eines Studiums eine eigene Idee aufbauen. Der Betrag gilt pro Person.",
+   "quelle": {
+    "url": "https://thielfellowship.org/",
+    "titel": "Thiel Fellowship: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Junge Menschen sollen neue Dinge bauen, statt nur im Hörsaal zu sitzen.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://thielfellowship.org/",
+    "titel": "Thiel Fellowship: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Thiels Firma Founders Fund steckt viel Geld in junge Technik-Firmen, zum Beispiel für KI und Verteidigung.",
+  "quelle": {
+   "url": "https://techcrunch.com/2026/03/09/founders-fund-nears-6-billion-close-for-latest-growth-fund-sources-say/",
+   "titel": "Founders Fund nears $6B close for latest growth fund, sources say",
+   "datum": "2026-03-09"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Alle Zahlen stimmen. „Neu“, „gehalten“ und „aufgestockt“ bei Thiel Macro sind mit der vorigen 13F-Meldung (30.06.2026) verglichen und stimmen. Fakten aus anderen Meldungen (Palantir-Verkauf im März, alte 13F-Zahlen) wurden entfernt. Die 6,02 Milliarden Dollar sind Geld vieler Anleger und stehen nur im Text.",
+  "gestrichen": []
+ }
+}

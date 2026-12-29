@@ -94,7 +94,7 @@
    "anteil_prozent": 15.1,
    "stichtag": "2026-09-30",
    "aktion": "gehalten",
-   "text": "Der Betrag gilt für die 9 Millionen Aktien von Pershing Square Inc. (15,1 %). Die Fonds halten weitere 31,0 %. Ackman baut die Immobilien-Firma zu einer Versicherungs-Holding um.",
+   "text": "Der Betrag gilt für die 9 Millionen Aktien von Pershing Square Inc. (15,1 %). Die Fonds halten weitere 31,0 %. Howard Hughes soll weniger Immobilien und mehr Versicherung machen.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526450239/ps-20260930.htm",
     "titel": "Pershing Square Inc.: Form 10-Q für Q3 2026 (SEC)",
@@ -199,13 +199,13 @@
  ],
  "ziele": [
   {
-   "was": "Howard Hughes soll eine Holding nach dem Vorbild von Berkshire werden. Bis 2030 sollen 2,5 bis 3 Milliarden Dollar in die Versicherung Vantage fließen.",
+   "was": "Howard Hughes soll von einer Immobilien-Firma zu einer Holding mit mehreren Geschäften werden. Die Versicherung Vantage soll dabei der wichtigste Baustein sein.",
    "bereich": "finanzen",
-   "jahr": 2030,
+   "jahr": null,
    "quelle": {
-    "url": "https://www.fool.com/investing/2026/10/07/bill-ackman-called-howard-hughes-holdings-a-compou/",
-    "titel": "Bill Ackman Called Howard Hughes Holdings a \"Compounding Machine\" (Motley Fool)",
-    "datum": "2026-10-07"
+    "url": "https://www.sec.gov/Archives/edgar/data/1981792/000110465926071029/tm2616794d1_ex99-1.htm",
+    "titel": "Howard Hughes Holdings Announces Closing of Vantage Group Holdings Acquisition (SEC)",
+    "datum": "2026-06-04"
    }
   },
   {
@@ -219,28 +219,31 @@
    }
   },
   {
-   "was": "Ackman plant einen neuen Fonds mit dem Namen Pershing Square Ventures.",
+   "was": "Ackman plant einen neuen Fonds: Pershing Square Ventures. Die Firma hat ihm schon etwa 80 Millionen Dollar Startgeld für junge Firmen gegeben.",
    "bereich": "finanzen",
    "jahr": null,
    "quelle": {
-    "url": "https://www.fool.com/investing/2026/09/04/bill-ackman-says-pershing-square-has-achieved-a-20/",
-    "titel": "Bill Ackman Says Pershing Square Has Achieved a 20% Gross Annual Return (Motley Fool)",
-    "datum": "2026-09-04"
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526450239/ps-20260930.htm",
+    "titel": "Pershing Square Inc.: Form 10-Q für Q3 2026 (SEC)",
+    "datum": "2026-11-06"
    }
   }
  ],
  "strategie": {
-  "text": "Ackman kauft wenige, aber große Positionen. Er sucht Firmen, deren Gewinn lange stark wachsen kann und deren Preis noch gut ist. Oft hält er sie viele Jahre.",
+  "text": "Ackman kauft Firmen, deren Gewinn lange stark wachsen kann und deren Preis noch gut ist. Oft hält er sie viele Jahre.",
   "quelle": {
-   "url": "https://www.fool.com/investing/2026/09/04/bill-ackman-says-pershing-square-has-achieved-a-20/",
-   "titel": "Bill Ackman Says Pershing Square Has Achieved a 20% Gross Annual Return (Motley Fool)",
-   "datum": "2026-09-04"
+   "url": "https://www.sec.gov/Archives/edgar/data/2002660/000119312526360100/d87027dncsrs.htm",
+   "titel": "Pershing Square USA: Halbjahresbericht N-CSRS (SEC)",
+   "datum": "2026-08-21"
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet. 13F mit der Meldung für Juni verglichen: Beträge und Richtung stimmen; der Howard-Hughes-Betrag steht im 10-Q. Beide Motley-Fool-Quellen durch SEC-Meldungen ersetzt.",
+  "gestrichen": [
+   "Ziel Howard Hughes: „Vorbild Berkshire“ (steht nicht in der Quelle)",
+   "Ziel Howard Hughes: 2,5 bis 3 Milliarden Dollar bis 2030 (nur bei Motley Fool, in den geprüften Firmenmeldungen nicht gefunden)"
+  ]
  }
 }

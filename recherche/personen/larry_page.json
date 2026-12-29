@@ -1,0 +1,141 @@
+{
+ "id": "larry_page",
+ "name": "Larry Page",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer von Google; heute Mitglied im Verwaltungsrat von Alphabet, nicht mehr Chef",
+ "land": "US",
+ "firma": "Alphabet",
+ "investitionen": [
+  {
+   "name": "Alphabet (Google)",
+   "ticker": "GOOGL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-06",
+   "aktion": "unklar",
+   "text": "Page hält 389.051.160 Aktien der Klasse B. Damit hat er 27,4 % aller Stimmen bei Alphabet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm",
+    "titel": "Alphabet, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-04-24"
+   }
+  },
+  {
+   "name": "Dynatomics",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "selbst (Presse-Bericht)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-03-06",
+   "aktion": "unklar",
+   "text": "Laut Presse (März 2025) baut Page diese Firma auf. Sie nutzt KI, um Produkte zu entwerfen und dann in einer Fabrik zu bauen. Summen sind nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2025/03/06/google-co-founder-larry-page-reportedly-has-a-new-ai-startup/",
+    "titel": "Google co-founder Larry Page reportedly has a new AI startup",
+    "datum": "2025-03-06"
+   }
+  },
+  {
+   "name": "Flu Lab",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Firma von Page",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-07",
+   "aktion": "unklar",
+   "text": "Flu Lab ist laut Presse (Januar 2026) eine von Pages Firmen und forscht zu Grippe. Summen sind nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/01/07/larry-page-loosens-business-ties-to-ca-amid-states-proposed-wealth-tax-report/",
+    "titel": "Larry Page loosens business ties to CA, report",
+    "datum": "2026-01-07"
+   }
+  },
+  {
+   "name": "One Aero",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Firma von Page",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-07",
+   "aktion": "unklar",
+   "text": "One Aero ist laut Presse (Januar 2026) eine Firma von Page für fliegende Autos. Summen sind nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/01/07/larry-page-loosens-business-ties-to-ca-amid-states-proposed-wealth-tax-report/",
+    "titel": "Larry Page loosens business ties to CA, report",
+    "datum": "2026-01-07"
+   }
+  },
+  {
+   "name": "Kittyhawk",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Geldgeber",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-09-21",
+   "aktion": "unklar",
+   "text": "Page hatte Geld in elektrische Flugzeuge von Kittyhawk gesteckt. Die Firma hat 2022 ihr Ende gemeldet.",
+   "quelle": {
+    "url": "https://techcrunch.com/2022/09/21/kitty-hawk-the-electric-aircraft-moonshot-backed-by-larry-page-is-shutting-down/",
+    "titel": "Kittyhawk, the electric aircraft moonshot backed by Larry Page, is shutting down",
+    "datum": "2022-09-21"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Pages Firma Flu Lab unterstützt die Suche nach einem Impfstoff gegen alle Arten von Grippe (Bericht von 2019).",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2019/12/11/larry-pages-secret-war-on-the-flu/",
+    "titel": "Larry Page's secret war on the flu",
+    "datum": "2019-12-11"
+   }
+  },
+  {
+   "was": "Pages Stiftung wollte möglichst viele Kinder bei San Francisco kostenlos gegen Grippe impfen (Aussage von 2012).",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2019/12/11/larry-pages-secret-war-on-the-flu/",
+    "titel": "Larry Page's secret war on the flu",
+    "datum": "2019-12-11"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Page spricht seit Jahren kaum öffentlich. Eine eigene Aussage, wie er investiert, wurde nicht gefunden.",
+  "quelle": {
+   "url": "https://techcrunch.com/2025/01/09/y-combinator-scored-a-surprise-win-when-larry-page-came-to-speak/",
+   "titel": "Y Combinator scored a surprise win when Larry Page came to speak",
+   "datum": "2025-01-09"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Dynatomics, Flu Lab und One Aero beruhen nur auf Presse-Berichten, die andere Medien zitieren; eine Firmenmeldung dazu wurde nicht gefunden. Die Ziele sind alt (2012 und 2019), das steht im Text. Kittyhawk hat 2022 sein Ende gemeldet.",
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "sam_altman",
+ "name": "Sam Altman",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer und Chef von OpenAI (ChatGPT)",
+ "land": "US",
+ "firma": "OpenAI",
+ "investitionen": [
+  {
+   "name": "Helion Energy",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "startup",
+   "ueber": "selbst",
+   "betrag": 375000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Altman sagte 2021, er habe mehr als 375 Millionen Dollar in die Fusions-Firma gesteckt. Die Zahl ist alt; der heutige Stand ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.technologyreview.com/2023/03/08/1069523/sam-altman-investment-180-million-retro-biosciences-longevity-death/",
+    "titel": "Sam Altman invested $180 million into a company trying to delay death",
+    "datum": "2023-03-08"
+   }
+  },
+  {
+   "name": "Retro Biosciences",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "selbst",
+   "betrag": 180000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Altman gab der Firma 2021 insgesamt 180 Millionen Dollar (Artikel von 2023). Sie will das Leben um zehn Jahre verlängern. Der heutige Stand ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.technologyreview.com/2023/03/08/1069523/sam-altman-investment-180-million-retro-biosciences-longevity-death/",
+    "titel": "Sam Altman invested $180 million into a company trying to delay death",
+    "datum": "2023-03-08"
+   }
+  },
+  {
+   "name": "Oklo",
+   "ticker": "OKLO",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Samuel H. Altman Revocable Trust, Altman Holdco, Apollo Projects",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 4.8,
+   "stichtag": "2025-04-04",
+   "aktion": "unklar",
+   "text": "Stand April 2025: Altman hielt 6.650.402 Aktien der Atomkraft-Firma, das waren 4,8 %. Seit dem 6. März 2025 liegt er unter 5 %. Der heutige Stand ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1571705/000121390025029060/xslSCHEDULE_13D_X01/primary_doc.xml",
+    "titel": "Oklo, Schedule 13D/A von Samuel H. Altman",
+    "datum": "2025-04-04"
+   }
+  },
+  {
+   "name": "Merge Labs",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "als Mitgründer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-15",
+   "aktion": "neu",
+   "text": "Altman hat Merge Labs mitgegründet. Die Firma will Gehirn und Computer ohne Operation verbinden. Auch OpenAI gab Geld; Altmans eigener Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/01/15/openai-invests-in-sam-altmans-brain-computer-interface-startup-merge-labs/",
+    "titel": "OpenAI invests in Sam Altman's brain computer interface startup Merge Labs",
+    "datum": "2026-01-15"
+   }
+  },
+  {
+   "name": "World / Tools for Humanity",
+   "ticker": "WLD",
+   "bereich": "krypto",
+   "land": "US",
+   "art": "startup",
+   "ueber": "als Mitgründer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-24",
+   "aktion": "unklar",
+   "text": "Das Projekt prüft mit einem Augen-Scan, ob jemand ein echter Mensch ist. Im Juli 2026 kamen 52,5 Millionen Dollar aus dem Verkauf von Krypto-Münzen; das Geld kam von anderen Investoren.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/07/24/sam-altmans-biometric-startup-world-raises-52-5-million-via-crypto-sale/",
+    "titel": "Sam Altman's biometric startup World raises $52.5M via crypto sale",
+    "datum": "2026-07-24"
+   }
+  },
+  {
+   "name": "Exowatt",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "startup",
+   "ueber": "selbst (Presse-Bericht)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-11-13",
+   "aktion": "unklar",
+   "text": "Altman gehört zu den früheren Geldgebern der Firma (Bericht vom November 2025). Sie will Rechenzentren mit Strom aus gespeicherter Hitze versorgen. Eine Summe von Altman ist nicht genannt.",
+   "quelle": {
+    "url": "https://techcrunch.com/2025/11/13/sam-atlman-backed-exowatt-wants-to-power-ai-data-centers-with-billions-of-hot-rocks/",
+    "titel": "Sam Altman-backed Exowatt wants to power AI data centers with billions of hot rocks",
+    "datum": "2025-11-13"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "OpenAI will eine Fabrik schaffen, die jede Woche ein Gigawatt neue KI-Technik baut. Das zahlt die Firma, nicht Altman privat.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://blog.samaltman.com/abundant-intelligence",
+    "titel": "Sam Altman: Abundant Intelligence",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Entwicklung der KI soll vielleicht langsamer gehen, damit die Welt sich vorbereiten kann.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2026/07/28/sam-altman-is-ready-to-decelerate/",
+    "titel": "Sam Altman is ready to decelerate",
+    "datum": "2026-07-28"
+   }
+  },
+  {
+   "was": "Die USA sollen eine neue Behörde für sehr starke KI gründen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "titel": "Sam Altman proposes a new federal agency",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "was": "Altman sagte (Artikel von 2023), er wolle mit seinem Geld zwei große Ziele fördern: Energie ohne Grenzen und ein längeres Leben.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.technologyreview.com/2023/03/08/1069523/sam-altman-investment-180-million-retro-biosciences-longevity-death/",
+    "titel": "Sam Altman invested $180 million into a company trying to delay death",
+    "datum": "2023-03-08"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Altman setzte viel Geld auf wenige, sehr große Ideen. Er sagte (Artikel von 2023), er habe fast sein ganzes frei verfügbares Geld in Helion und Retro gesteckt.",
+  "quelle": {
+   "url": "https://www.technologyreview.com/2023/03/08/1069523/sam-altman-investment-180-million-retro-biosciences-longevity-death/",
+   "titel": "Sam Altman invested $180 million into a company trying to delay death",
+   "datum": "2023-03-08"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Helion (2021), Retro (2021, Artikel von 2023) und Oklo (April 2025) sind alte Zahlen; das Datum steht jetzt im Text und „aktion“ ist „unklar“. Der Satz zur Helion-Runde 2025 stand in einer anderen Quelle und wurde entfernt.",
+  "gestrichen": []
+ }
+}

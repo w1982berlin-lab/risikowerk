@@ -18,10 +18,10 @@
    "anteil_prozent": null,
    "stichtag": "2026-12-23",
    "aktion": "neu",
-   "text": "Burry hat Aktien und lang laufende Kauf-Optionen (Calls) des Chip-Herstellers gekauft. Wie viel Geld es ist, sagt er nicht.",
+   "text": "Burry hat Aktien des Chip-Herstellers gekauft. Er glaubt, dass Broadcom gewinnt, wenn Nvidia schwächer wird. Wie viel Geld es ist, steht nicht im Bericht.",
    "quelle": {
-    "url": "https://247wallst.com/investing/2026/12/24/michael-burry-ditched-his-nvidia-calls-and-bought-broadcom/",
-    "titel": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom (24/7 Wall St.)",
+    "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
+    "titel": "Michael Burry buys Broadcom (CNBC)",
     "datum": "2026-12-24"
    }
   },
@@ -74,7 +74,7 @@
    "waehrung": "USD",
    "anteil_prozent": null,
    "stichtag": "2026-12-14",
-   "aktion": "neu",
+   "aktion": "unklar",
    "text": "Burry hat die Logistik-Tochter von JD.com gekauft. Wie viel Geld es ist, sagt er nicht.",
    "quelle": {
     "url": "https://www.dimsumdaily.hk/michael-burry-doubles-down-on-hk-listed-chinese-tech-stocks-calling-valuations-lower-than-great-depression-era/",
@@ -93,7 +93,7 @@
    "waehrung": "USD",
    "anteil_prozent": null,
    "stichtag": "2026-12-14",
-   "aktion": "neu",
+   "aktion": "unklar",
    "text": "Burry hat Aktien des Koffer-Herstellers gekauft. Wie viel Geld es ist, sagt er nicht.",
    "quelle": {
     "url": "https://www.dimsumdaily.hk/michael-burry-doubles-down-on-hk-listed-chinese-tech-stocks-calling-valuations-lower-than-great-depression-era/",
@@ -151,7 +151,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-12-21",
    "aktion": "neu",
-   "text": "Das ist kein Kauf: Burry verdient, wenn die Aktie fällt (Leerverkauf). Er findet den Preis viel zu hoch. Wie viel Geld es ist, sagt er nicht.",
+   "text": "Das ist kein Kauf: Burry verdient, wenn die Aktie fällt (Leerverkauf). Er hat diese Wette wieder neu gestartet und findet den Preis viel zu hoch. Wie viel Geld es ist, sagt er nicht.",
    "quelle": {
     "url": "https://247wallst.com/investing/2026/12/22/michael-burry-dumped-his-nvidia-calls-in-under-a-week-and-is-shorting-palantir-again/",
     "titel": "Michael Burry Dumped His Nvidia Calls and Is Shorting Palantir Again (24/7 Wall St.)",
@@ -171,7 +171,7 @@
    }
   },
   {
-   "was": "Er schreibt jetzt für Leser statt Geld von Kunden zu verwalten. In seinem Newsletter zeigt er seine Käufe und seine Zweifel an KI-Firmen.",
+   "was": "Er schreibt jetzt für Leser, statt Geld von Kunden zu verwalten. In seinem Newsletter beschreibt er seine Käufe und Verkäufe und seine Zweifel am KI-Boom.",
    "bereich": "medien",
    "jahr": null,
    "quelle": {
@@ -182,7 +182,7 @@
   }
  ],
  "strategie": {
-  "text": "Burry sucht billige Aktien, die andere nicht mögen, und liest dafür sehr genau Firmenberichte. Gegen Aktien, die er für viel zu teuer hält, wettet er.",
+  "text": "Burry sucht Aktien, die im Vergleich zum Gewinn billig sind, und liest dafür sehr genau Firmenberichte. Bekannt ist er für Wetten auf fallende Kurse.",
   "quelle": {
    "url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
    "titel": "Is Michael Burry Right About the A.I. Boom? (The New Yorker)",
@@ -190,9 +190,11 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Schwache Beleglage: Seit dem 13F vom 03.11.2025 gibt es keinen neuen Bericht von Scion bei der SEC. Alle Angaben sind Presseberichte über seinen bezahlten Newsletter; das Original war nicht einsehbar, Größen nennt er nicht. Broadcom jetzt mit CNBC belegt. Die fünf Hongkong-Werte stehen nur bei Dimsum Daily (24/7 Wall St. nennt JD.com auch als großen Wert); bei JD Logistics und Samsonite ist nicht belegt, ob sie neu sind. Alle verlinkten Quellen geöffnet.",
+  "gestrichen": [
+   "Broadcom: Kauf-Optionen (Calls) – nur bei 24/7 Wall St. gefunden, nicht bei CNBC"
+  ]
  }
 }

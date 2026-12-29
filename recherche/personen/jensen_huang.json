@@ -1,0 +1,103 @@
+{
+ "id": "jensen_huang",
+ "name": "Jensen Huang",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer und heutiger Chef (President und CEO) von NVIDIA",
+ "land": "US",
+ "firma": "NVIDIA",
+ "investitionen": [
+  {
+   "name": "NVIDIA",
+   "ticker": "NVDA",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "selbst, Familien-Treuhand und Firmen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 3.58,
+   "stichtag": "2026-03-23",
+   "aktion": "unklar",
+   "text": "Im März 2026 hielt Huang 870.604.104 NVIDIA-Aktien, das waren 3,58 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm",
+    "titel": "NVIDIA, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-05-12"
+   }
+  },
+  {
+   "name": "Jen-Hsun & Lori Huang Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Jen-Hsun & Lori Huang Living Trust (Treuhand)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "neu",
+   "text": "Die Treuhand hat 622.000 NVIDIA-Aktien an die eigene Stiftung gegeben. Weitere 311.000 Aktien gingen an einen Spenden-Fonds. Ein Dollar-Wert steht nicht in der Meldung.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1197649/000119764926000017/xslF345X06/wk-form4_1798494380.xml",
+    "titel": "NVIDIA, Form 4 von Jen-Hsun Huang",
+    "datum": "2026-12-28"
+   }
+  },
+  {
+   "name": "Forschungszentrum der Oregon State University",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Jensen und Lori Huang",
+   "betrag": 50000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-10-14",
+   "aktion": "unklar",
+   "text": "Das Ehepaar Huang gab 50 Millionen Dollar für ein Zentrum mit Supercomputer für KI und Roboter.",
+   "quelle": {
+    "url": "https://news.oregonstate.edu/news/50-million-gift-nvidia-founder-and-spouse-helps-launch-oregon-state-university-research-center",
+    "titel": "$50 Million Gift by NVIDIA Founder and Spouse Helps Launch Oregon State University Research Center",
+    "datum": "2022-10-14"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "NVIDIA plant (Stand April 2025), in vier Jahren mit Partnern KI-Technik für bis zu eine halbe Billion Dollar in den USA herzustellen. Das ist ein Plan der Firma, nicht Huangs eigenes Geld.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://blogs.nvidia.com/blog/nvidia-manufacture-american-made-ai-supercomputers-us/",
+    "titel": "NVIDIA to Manufacture American-Made AI Supercomputers in US for First Time",
+    "datum": "2025-04-14"
+   }
+  },
+  {
+   "was": "NVIDIA soll KI-Systeme bei Cloud-Firmen selbst behalten und prüfen, wer sie nutzt, damit Chips nicht in falsche Hände kommen.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "titel": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
+    "datum": "2026-12-10"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Als Chef will Huang mehr in den USA bauen lassen, damit die Lieferung von KI-Chips sicherer wird. Zu seinen privaten Geldanlagen wurde keine eigene Aussage gefunden.",
+  "quelle": {
+   "url": "https://blogs.nvidia.com/blog/nvidia-manufacture-american-made-ai-supercomputers-us/",
+   "titel": "NVIDIA to Manufacture American-Made AI Supercomputers in US for First Time",
+   "datum": "2025-04-14"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Die Funktion als Chef ist mit den 8-K-Meldungen von NVIDIA (12.11., 23.11. und 9.12.2026) und dem Form 4 vom 28.12.2026 geprüft; die Rolle nennt nur noch die heutige Funktion. Der Satz zum Dezember stand nicht im Proxy und wurde dort entfernt; die Schenkung steht in der Stiftungs-Zeile.",
+  "gestrichen": []
+ }
+}

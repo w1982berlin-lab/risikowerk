@@ -1,0 +1,170 @@
+{
+ "id": "mackenzie_scott",
+ "name": "MacKenzie Scott",
+ "stand": "2026-12-29",
+ "rolle": "Schriftstellerin und Spenderin; Gründerin von Yield Giving",
+ "land": "US",
+ "firma": "Yield Giving",
+ "investitionen": [
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "direkt (Jeff Bezos hat das Stimmrecht)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-09-30",
+   "aktion": "reduziert",
+   "text": "Scott besaß am 30. September 2025 noch 81,1 Millionen Amazon-Aktien. Ein Jahr davor waren es rund 139 Millionen. Ob sie Aktien verkauft oder gespendet hat, zeigt die Meldung nicht.",
+   "quelle": {
+    "url": "https://www.businessinsider.com/mackenzie-scott-cuts-amazon-stake-nearly-13-billion-filing-shows-2025-10",
+    "titel": "MacKenzie Scott trimmed her Amazon stake by almost $13 billion",
+    "datum": "2025-10-15"
+   }
+  },
+  {
+   "name": "Firmen und Fonds mit sozialem Nutzen",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "eigenes Investment-Team",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2024-12-18",
+   "aktion": "unklar",
+   "text": "Scott lässt ihr Team Firmen und Fonds suchen, die sozialen Nutzen bringen (Stand Ende 2024). Beispiele sind bezahlbare Wohnungen, Online-Medizin für Frauen und Therapie per Video. Namen und Summen nennt sie nicht.",
+   "quelle": {
+    "url": "https://yieldgiving.com/essays/investing",
+    "titel": "Investing (Essay von MacKenzie Scott, Yield Giving)",
+    "datum": "2024-12-18"
+   }
+  },
+  {
+   "name": "Spenden über Yield Giving (gesamt)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Yield Giving",
+   "betrag": 26000000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Yield Giving hat über 26 Milliarden Dollar in mehr als 2.700 Spenden gegeben. Die Empfänger entscheiden selbst, was sie mit dem Geld machen.",
+   "quelle": {
+    "url": "https://yieldgiving.com/",
+    "titel": "Yield Giving (eigene Internetseite)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Feeding America",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Yield Giving",
+   "betrag": 1075000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-15",
+   "aktion": "neu",
+   "text": "Scott gab 1 Milliarde Dollar für die Tafeln im größten Hilfsnetz gegen Hunger in den USA. Dazu kamen 75 Millionen für die Zentrale. Zusammen sind es 1,075 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://americanbazaaronline.com/2026/12/16/jeff-bezos-ex-wife-mackenzie-scotts-philanthropy-spree-continues-494665/",
+    "titel": "MacKenzie Scott's philanthropy spree continues with record $1 billion donation",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "College Possible",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Yield Giving",
+   "betrag": 50000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-03",
+   "aktion": "neu",
+   "text": "Scott gab im Dezember 2026 50 Millionen Dollar an College Possible. Die Organisation hilft Schülern mit wenig Geld beim Studium.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html",
+    "titel": "MacKenzie Scott Vowed to Give 'Until the Safe Is Empty'",
+    "datum": "2026-12-12"
+   }
+  },
+  {
+   "name": "Partnership With Native Americans",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Yield Giving",
+   "betrag": 39000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-08",
+   "aktion": "neu",
+   "text": "Scott gab im Dezember 2026 39 Millionen Dollar an diese Hilfsorganisation, für Stipendien. Es ist die größte Spende, die sie je bekam.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html",
+    "titel": "MacKenzie Scott Vowed to Give 'Until the Safe Is Empty'",
+    "datum": "2026-12-12"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Sie will den größten Teil ihres Vermögens zurückgeben und weitermachen, „bis der Safe leer ist“.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://yieldgiving.com/essays/",
+    "titel": "Essays (Yield Giving, Übersicht)",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Ihr Geld soll bis zur Spende in Firmen arbeiten, die soziale Probleme lösen, und nicht reiche Leute noch reicher machen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://yieldgiving.com/essays/investing",
+    "titel": "Investing (Essay von MacKenzie Scott, Yield Giving)",
+    "datum": "2024-12-18"
+   }
+  },
+  {
+   "was": "Sie will Menschen mit wenig Geld helfen: mit bezahlbaren Wohnungen, guten Jobs, Bildung und Medizin.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://yieldgiving.com/essays/investing",
+    "titel": "Investing (Essay von MacKenzie Scott, Yield Giving)",
+    "datum": "2024-12-18"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Scott spendet große Summen ohne Vorgaben. Die Organisationen dürfen selbst entscheiden, wie sie das Geld nutzen.",
+  "quelle": {
+   "url": "https://americanbazaaronline.com/2026/12/16/jeff-bezos-ex-wife-mackenzie-scotts-philanthropy-spree-continues-494665/",
+   "titel": "MacKenzie Scott's philanthropy spree continues with record $1 billion donation",
+   "datum": "2026-12-16"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Bestätigt: 81,1 Millionen Amazon-Aktien am 30.09.2025; das war laut Artikel vom Dezember 2026 noch die neueste Meldung. Korrigiert: Die Spende an Feeding America beträgt zusammen 1,075 Milliarden Dollar; Spenden-Daten an die Quelle angepasst.",
+  "gestrichen": []
+ }
+}

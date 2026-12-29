@@ -1,0 +1,190 @@
+{
+ "id": "elon_musk",
+ "name": "Elon Musk",
+ "stand": "2026-12-29",
+ "rolle": "Chef von Tesla und von SpaceX (seit Juni 2026 an der Börse), Gründer von Neuralink und The Boring Company",
+ "land": "US",
+ "firma": "Tesla, SpaceX",
+ "investitionen": [
+  {
+   "name": "SpaceX",
+   "ticker": "SPCX",
+   "bereich": "raumfahrt",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Elon Musk Revocable Trust (Treuhand)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-18",
+   "aktion": "reduziert",
+   "text": "Am 18.12.2026 hat Musk 10 Millionen Aktien verschenkt. Danach hielt seine Treuhand noch 832.091.670 Aktien der Klasse A.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
+    "titel": "SpaceX, Form 4 von Elon Musk",
+    "datum": "2026-12-21"
+   }
+  },
+  {
+   "name": "Tesla",
+   "ticker": "TSLA",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "selbst und Elon Musk Revocable Trust",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 19.8,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Musk besitzt 699.580.882 Tesla-Aktien, das sind 19,8 %. Weitere 423.743.904 Aktien zählen nicht mit, weil er sie sich erst verdienen muss. 207.498.721 Aktien sind als Sicherheit für private Kredite verpfändet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+    "titel": "Tesla, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-10-19"
+   }
+  },
+  {
+   "name": "xAI und X (Teil von SpaceX)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "firma",
+   "ueber": "SpaceX",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-12",
+   "aktion": "unklar",
+   "text": "Die KI-Firma xAI (mit dem Netzwerk X) gehört seit Februar 2026 zu SpaceX. Musk hält sie also jetzt über seine SpaceX-Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "SpaceX, Börsenprospekt (424B4)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "name": "The Boring Company",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "als Gründer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-09",
+   "aktion": "unklar",
+   "text": "Musks Tunnel-Firma hat 3 Milliarden Dollar von Investoren bekommen, geführt von den Emiraten. Die Firma wurde dabei mit 23 Milliarden Dollar bewertet. Ob Musk selbst Geld gab und wie groß sein Anteil ist, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.boringcompany.com/series-d",
+    "titel": "The Boring Company: Series D Funding Round Announcement",
+    "datum": "2026-09-09"
+   }
+  },
+  {
+   "name": "Neuralink",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "als Gründer und Chef",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-06-02",
+   "aktion": "unklar",
+   "text": "Neuralink verbindet Gehirn und Computer und hat im Juni 2025 650 Millionen Dollar von Investoren bekommen. Ob Musk selbst Geld gab und wie groß sein Anteil ist, steht dort nicht.",
+   "quelle": {
+    "url": "https://neuralink.com/updates/neuralink-raises-650m-series-e/",
+    "titel": "Neuralink raises $650 million Series E",
+    "datum": "2025-06-02"
+   }
+  },
+  {
+   "name": "Aktien-Geschenk für Trump Accounts (Invest America)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Elon Musk Revocable Trust",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-18",
+   "aktion": "neu",
+   "text": "Musk hat 10 Millionen SpaceX-Aktien für die „Trump Accounts“ gespendet, im Programm Invest America. Ein Dollar-Wert steht nicht in der Meldung.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
+    "titel": "SpaceX, Form 4 von Elon Musk",
+    "datum": "2026-12-21"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "SpaceX will Technik bauen, damit Menschen auf mehreren Planeten leben können.",
+   "bereich": "raumfahrt",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "SpaceX, Börsenprospekt (424B4)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "was": "Eine dauerhafte Stadt auf dem Mars mit mindestens einer Million Menschen: Davon hängt ein großer Teil von Musks SpaceX-Aktien ab.",
+   "bereich": "raumfahrt",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "SpaceX, Börsenprospekt (424B4)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "was": "Tesla will eine Welt mit „erstaunlichem Überfluss“ bauen, mit Robotaxis, Robotern und KI.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+    "titel": "Tesla, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-10-19"
+   }
+  },
+  {
+   "was": "The Boring Company will den Stau in Städten mit Tunneln lösen.",
+   "bereich": "verkehr",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.boringcompany.com/series-d",
+    "titel": "The Boring Company: Series D Funding Round Announcement",
+    "datum": "2026-09-09"
+   }
+  },
+  {
+   "was": "Neuralink will Menschen mit schweren Krankheiten wieder selbstständiger machen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://neuralink.com/updates/neuralink-raises-650m-series-e/",
+    "titel": "Neuralink raises $650 million Series E",
+    "datum": "2025-06-02"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Musk behält die Kontrolle: Nach dem Börsengang von SpaceX sollte er etwa 82,4 % der Stimmen haben. SpaceX baut möglichst viel selbst, von der Rakete bis zur KI.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "titel": "SpaceX, Börsenprospekt (424B4)",
+   "datum": "2026-06-12"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Die 82,4 % der Stimmen stehen im Börsenprospekt und nicht im Form 4; sie stehen jetzt bei der Strategie mit dem Prospekt als Quelle. „Gehalten“ bei Tesla war nicht belegt. Dass Musk bei Boring Company und Neuralink kein Geld gab, war nicht belegt und wurde geändert. Seine Rolle bei Neuralink steht im SpaceX-Prospekt.",
+  "gestrichen": []
+ }
+}

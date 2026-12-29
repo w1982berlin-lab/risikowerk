@@ -1,0 +1,256 @@
+{
+ "id": "bill_gates",
+ "name": "Bill Gates",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer von Microsoft; heute Vorsitzender der Gates-Stiftung, Gründer von Breakthrough Energy und Vorsitzender von TerraPower",
+ "land": "US",
+ "firma": "Gates Foundation, Cascade Investment",
+ "investitionen": [
+  {
+   "name": "Republic Services",
+   "ticker": "RSG",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Cascade Investment (Privatfirma von Gates)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 37.9,
+   "stichtag": "2026-09-04",
+   "aktion": "aufgestockt",
+   "text": "Gates hält über Cascade 116.166.330 Aktien der Müll-Firma, das sind 37,9 %. Vom 20.8. bis 8.9.2026 hat Cascade 3.762.705 Aktien dazugekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926106327/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "titel": "Republic Services, Schedule 13D/A von Cascade Investment und Bill Gates",
+    "datum": "2026-09-09"
+   }
+  },
+  {
+   "name": "Berkshire Hathaway B",
+   "ticker": "BRK.B",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Gates Foundation Trust (Stiftung)",
+   "betrag": 6199132421,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Die Stiftung hielt 12.449.307 Aktien. Das Geld gehört der Stiftung, nicht Gates selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/infotable.xml",
+    "titel": "Gates Foundation Trust, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Canadian National Railway",
+   "ticker": "CNI",
+   "bereich": "verkehr",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Gates Foundation Trust (Stiftung)",
+   "betrag": 6162204855,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Stiftung hielt 51.826.786 Aktien der Eisenbahn. Das Geld gehört der Stiftung, nicht Gates selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/infotable.xml",
+    "titel": "Gates Foundation Trust, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Caterpillar",
+   "ticker": "CAT",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Gates Foundation Trust (Stiftung)",
+   "betrag": 5151446695,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Stiftung hielt 6.353.614 Aktien des Baumaschinen-Herstellers. Das Geld gehört der Stiftung, nicht Gates selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/infotable.xml",
+    "titel": "Gates Foundation Trust, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Waste Management",
+   "ticker": "WM",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Gates Foundation Trust (Stiftung)",
+   "betrag": 4183024419,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Die Stiftung hielt 20.513.066 Aktien der Müll-Firma. Das Geld gehört der Stiftung, nicht Gates selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/infotable.xml",
+    "titel": "Gates Foundation Trust, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Deere",
+   "ticker": "DE",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Gates Foundation Trust (Stiftung)",
+   "betrag": 2388957196,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Stiftung hielt 3.557.378 Aktien des Traktoren-Herstellers. Das Geld gehört der Stiftung, nicht Gates selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1166559/000110465926128337/infotable.xml",
+    "titel": "Gates Foundation Trust, 13F zum 30.09.2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "TerraPower",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "als Gründer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-06-18",
+   "aktion": "aufgestockt",
+   "text": "Gates hat TerraPower gegründet und war 2025 wieder als Geldgeber dabei. Alle Investoren zusammen gaben 650 Millionen Dollar; Gates' Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+    "titel": "TerraPower Announces $650 Million Fundraise",
+    "datum": "2025-06-18"
+   }
+  },
+  {
+   "name": "Breakthrough Energy",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Breakthrough Energy",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Gates hat Breakthrough Energy gegründet. Es fördert viele junge Firmen für saubere Energie, zum Beispiel in Industrie, Strom und Landwirtschaft.",
+   "quelle": {
+    "url": "https://www.breakthroughenergy.org/",
+    "titel": "Breakthrough Energy: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Ginkgo Bioworks",
+   "ticker": "DNA",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Cascade Investment (Privatfirma von Gates)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 6.2,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Gates hält über Cascade 3.322.584 Aktien der Biotech-Firma, das sind 6,2 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1052192/000110465926128348/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "titel": "Ginkgo Bioworks, Schedule 13G/A von Cascade Investment",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Gates-Stiftung",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Gates Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-05-08",
+   "aktion": "unklar",
+   "text": "Die Stiftung will von 2025 bis 2045 mehr als 200 Milliarden Dollar ausgeben. Das ist ein Plan und keine Geldanlage. Darin stecken das Geld der Stiftung und künftige Spenden von Gates.",
+   "quelle": {
+    "url": "https://www.gatesfoundation.org/ideas/media-center/press-releases/2025/05/25th-anniversary-announcement",
+    "titel": "Gates Foundation Will Double Spending Over Next 20 Years",
+    "datum": "2025-05-08"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Gates will den größten Teil seines Vermögens spenden. Die Stiftung soll 2045 schließen.",
+   "bereich": "gesundheit",
+   "jahr": 2045,
+   "quelle": {
+    "url": "https://www.gatesfoundation.org/ideas/media-center/press-releases/2025/05/25th-anniversary-announcement",
+    "titel": "Gates Foundation Will Double Spending Over Next 20 Years",
+    "datum": "2025-05-08"
+   }
+  },
+  {
+   "was": "Die nächste Generation soll ohne tödliche Infektionskrankheiten aufwachsen, und Millionen Menschen sollen aus der Armut kommen.",
+   "bereich": "gesundheit",
+   "jahr": 2045,
+   "quelle": {
+    "url": "https://www.gatesfoundation.org/ideas/media-center/press-releases/2025/05/25th-anniversary-announcement",
+    "titel": "Gates Foundation Will Double Spending Over Next 20 Years",
+    "datum": "2025-05-08"
+   }
+  },
+  {
+   "was": "Neue Technik soll den Klimawandel lösen und saubere Energie bezahlbar machen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.breakthroughenergy.org/",
+    "titel": "Breakthrough Energy: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "TerraPower will moderne Atomkraftwerke bauen, für mehr Strom und weniger Klimaschäden.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.terrapower.com/about/",
+    "titel": "About TerraPower",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Bei Klima und Energie fragt Gates zuerst, wie eine neue Erfindung das Problem lösen kann.",
+  "quelle": {
+   "url": "https://www.breakthroughenergy.org/",
+   "titel": "Breakthrough Energy: Startseite",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Alle 13F-Zahlen stimmen. „Reduziert“ und „gehalten“ sind mit der vorigen 13F-Meldung (30.06.2026) verglichen und stimmen; die alten Zahlen wurden aus dem Text entfernt, weil sie in einer anderen Quelle stehen. Die 200 Milliarden Dollar sind ein Ausgaben-Plan und stehen nur im Text.",
+  "gestrichen": []
+ }
+}

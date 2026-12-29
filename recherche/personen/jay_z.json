@@ -1,0 +1,202 @@
+{
+ "id": "jay_z",
+ "name": "Jay-Z (Shawn Carter)",
+ "stand": "2026-12-29",
+ "rolle": "Musiker und Unternehmer; Mitgründer der Investmentfirma MarcyPen Capital Partners und Gründer von Roc Nation",
+ "land": "US",
+ "firma": "MarcyPen Capital Partners / Roc Nation",
+ "investitionen": [
+  {
+   "name": "MarcyPen Opportunities Fund III",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "MarcyPen Capital Partners",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-08-18",
+   "aktion": "neu",
+   "text": "MarcyPen hat einen neuen Fonds bei der US-Börsenaufsicht gemeldet. 1 Milliarde Dollar ist nur das Ziel, bei der Meldung war noch nichts verkauft. Es ist nicht Jay-Zs eigenes Geld. Er steht nicht als Person in der Meldung.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2117797/000090514826003800/primary_doc.xml",
+    "titel": "MarcyPen Opportunities Fund III LP, SEC-Meldung Form D",
+    "datum": "2026-08-18"
+   }
+  },
+  {
+   "name": "Hone Health",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "MarcyPen Capital Partners",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-18",
+   "aktion": "aufgestockt",
+   "text": "MarcyPen führte die Finanzierung der Gesundheitsfirma an. Zusammen sind es 228 Millionen Dollar von mehreren Geldgebern; 200 Millionen davon kommen von General Catalyst. MarcyPen ist schon über zwei Jahre dabei.",
+   "quelle": {
+    "url": "https://www.morningstar.com/news/pr-newswire/20261118ny99162/hone-health-raises-228m-to-expand-physician-led-longevity-care-for-men-and-women",
+    "titel": "Hone Health Raises $228M to Expand Physician-Led Longevity Care",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "The GLD Shop (Schmuck)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "US",
+   "art": "firma",
+   "ueber": "MarcyPen Capital Partners",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-07-07",
+   "aktion": "unklar",
+   "text": "MarcyPen führte 2025 eine Investition in die Schmuckmarke GLD an. Die Summe ist nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/gld-announces-strategic-growth-investment-130000312.html",
+    "titel": "GLD Announces Strategic Growth Investment Led by MarcyPen Capital Partners",
+    "datum": "2025-07-07"
+   }
+  },
+  {
+   "name": "Uncle Nearest (Whiskey)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "MarcyPen Capital Partners",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-12",
+   "aktion": "unklar",
+   "text": "MarcyPen kaufte im Februar 2025 Wandelanleihen für 20 Millionen Dollar. Das ist ein Kredit, der zu Aktien werden kann. Es ist Geld der Firma, nicht von Jay-Z selbst. Seit August 2025 steht der Whiskey-Hersteller unter Zwangsverwaltung.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/uncle-nearest-founders-charged-federal-180230423.html",
+    "titel": "Uncle Nearest Founders Charged In Federal $250M Fraud Case",
+    "datum": "2026-12-12"
+   }
+  },
+  {
+   "name": "Armand de Brignac (Champagner)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-21",
+   "aktion": "unklar",
+   "text": "Jay-Z kaufte die Marke 2014 ganz. 2021 verkaufte er 50 Prozent an LVMH. Wie viel er heute hält, steht nicht im Bericht.",
+   "quelle": {
+    "url": "https://robbreport.com/food-drink/wine/jay-z-armand-de-brignac-new-assemblage-1238644385/",
+    "titel": "Why Jay-Z's Champagne Continues to Delight Collectors",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "D'Ussé (Cognac)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2023-02-07",
+   "aktion": "reduziert",
+   "text": "Bacardi übernahm 2023 mehr als drei Viertel der Marke. Der Verkauf soll rund 750 Millionen Dollar wert sein. Jay-Z behielt laut Firma einen wichtigen Anteil.",
+   "quelle": {
+    "url": "https://www.yahoo.com/lifestyle/jay-z-sells-controlling-stake-013000429.html",
+    "titel": "Jay-Z Sells His Controlling Stake in D'usse Cognac, Ending His Legal Dispute With Bacardi",
+    "datum": "2023-02-07"
+   }
+  },
+  {
+   "name": "Tidal",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "NO",
+   "art": "firma",
+   "ueber": "Künstlergruppe um Jay-Z",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2021-03-04",
+   "aktion": "reduziert",
+   "text": "Jay-Z und andere Künstler kauften den Musikdienst 2015 für 56 Millionen Dollar. 2021 zahlte die Firma Square 297 Millionen Dollar für die Mehrheit.",
+   "quelle": {
+    "url": "https://www.theverge.com/2021/3/4/22313108/square-inc-tidal-majority-stake-jack-dorsey-jay-z",
+    "titel": "Jack Dorsey's Square, Inc. is buying a majority stake in Jay-Z's streaming service Tidal",
+    "datum": "2021-03-04"
+   }
+  },
+  {
+   "name": "Savage X Fenty",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Marcy Venture Partners (heute MarcyPen)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2022-01-27",
+   "aktion": "unklar",
+   "text": "Die Firma von Jay-Z gab schon früh Geld für Rihannas Wäsche-Marke und machte 2022 wieder mit.",
+   "quelle": {
+    "url": "https://www.thenationalnews.com/business/money/2022/01/27/abu-dhabis-multiply-group-invests-25m-in-rihannas-fashion-brand/",
+    "titel": "Abu Dhabi's Multiply Group invests $25m in Rihanna's fashion brand",
+    "datum": "2022-01-27"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "MarcyPen will für den dritten Fonds bis zu 1 Milliarde Dollar einsammeln.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2117797/000090514826003800/primary_doc.xml",
+    "titel": "MarcyPen Opportunities Fund III LP, SEC-Meldung Form D",
+    "datum": "2026-08-18"
+   }
+  },
+  {
+   "was": "Er will, dass Künstler bessere Werkzeuge für ihre Arbeit bekommen (gesagt beim Tidal-Verkauf 2021).",
+   "bereich": "medien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.theverge.com/2021/3/4/22313108/square-inc-tidal-majority-stake-jack-dorsey-jay-z",
+    "titel": "Jack Dorsey's Square, Inc. is buying a majority stake in Jay-Z's streaming service Tidal",
+    "datum": "2021-03-04"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Seine Firma MarcyPen gibt Geld an wachsende Konsum-Marken, die Kultur prägen und anführen.",
+  "quelle": {
+   "url": "https://www.marcypen.com/",
+   "titel": "MarcyPen Capital Partners (eigene Internetseite)",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Uncle Nearest: Der Vorwurf gegen die Gründer ist für die Geldanlage nicht nötig und wurde entfernt. Die 20 Millionen Dollar kamen von MarcyPen, nicht von Jay-Z selbst. Die 1 Milliarde Dollar beim Fonds III ist ein Ziel; verkauft waren 0 Dollar.",
+  "gestrichen": [
+   "Uncle Nearest: Strafvorwürfe gegen die Gründer und „mögliches Opfer“ (für die Geldanlage nicht nötig)",
+   "Uncle Nearest: 20 Mio. USD als Betrag (Geld von MarcyPen)",
+   "Armand de Brignac: Anteil heute 50 Prozent (nur errechnet)"
+  ]
+ }
+}

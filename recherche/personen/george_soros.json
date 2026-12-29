@@ -151,7 +151,7 @@
    "anteil_prozent": null,
    "stichtag": "2026-09-30",
    "aktion": "aufgestockt",
-   "text": "Das sind Put-Optionen: Sie gewinnen, wenn Energie-Aktien fallen. Sie können auch nur Schutz sein. Bei Optionen steht hier kein Betrag, denn die SEC-Zahl zeigt nur den Wert der Aktien dahinter.",
+   "text": "Das sind Put-Optionen auf den Energie-Fonds XLE: Sie gewinnen, wenn Energie-Aktien fallen. Sie können auch nur Schutz sein. Bei Optionen steht hier kein Betrag, denn die SEC-Zahl zeigt nur den Wert der Fonds-Anteile dahinter.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
     "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
@@ -170,7 +170,7 @@
    "anteil_prozent": 5.8,
    "stichtag": "2026-12-15",
    "aktion": "aufgestockt",
-   "text": "EVgo betreibt Ladesäulen für E-Autos. Der Fonds hat dafür etwa 19 Millionen Dollar bezahlt und hält 5,8 % dieser Aktienklasse.",
+   "text": "EVgo betreibt Ladesäulen für E-Autos. Der Fonds hat etwa 19 Millionen Dollar bezahlt und hält 5,8 % dieser Aktienklasse. Dazu kommen Tauschgeschäfte (Swaps) auf 9,2 Millionen weitere Aktien, ohne Stimmrecht.",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004953/primary_doc.xml",
     "titel": "EVgo: Schedule 13D von Soros Fund Management (SEC)",
@@ -228,9 +228,9 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet. 13F mit der Meldung für Juni verglichen: Beträge und Richtung stimmen, Optionen sind klar benannt. EVgo um die Swaps aus derselben SEC-Meldung ergänzt. Der Text zur Strategie ist von 2014.",
   "gestrichen": []
  }
 }

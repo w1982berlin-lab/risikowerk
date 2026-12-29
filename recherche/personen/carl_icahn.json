@@ -2,7 +2,7 @@
  "id": "carl_icahn",
  "name": "Carl Icahn",
  "stand": "2026-12-29",
- "rolle": "Investor, 90 Jahre alt, Chairman von Icahn Enterprises. Laut Presse steht er unter Druck: Im Mai 2027 muss die Firma 1,4 Milliarden Dollar Schulden zurückzahlen.",
+ "rolle": "Investor und Chairman von Icahn Enterprises. Laut Quartalsbericht muss die Firma im Mai 2027 Anleihen für etwa 1,4 Milliarden Dollar zurückzahlen.",
  "land": "US",
  "firma": "Icahn Enterprises",
  "investitionen": [
@@ -75,7 +75,7 @@
    "anteil_prozent": 4.53,
    "stichtag": "2026-12-15",
    "aktion": "reduziert",
-   "text": "Centuri baut Leitungen für Gas und Strom. Icahn hat im Herbst 2026 viel verkauft und hält noch 4,53 %.",
+   "text": "Centuri baut Leitungen für Gas und Strom. Icahn ist im Dezember 2026 unter 5 % gefallen und hält noch 4,53 % (4,57 Millionen Aktien).",
    "quelle": {
     "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003365/primary_doc.xml",
     "titel": "Centuri Holdings: Schedule 13D/A von Carl Icahn (SEC)",
@@ -238,9 +238,11 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet. 13F mit der Meldung für Juni verglichen: Beträge und Richtung stimmen. CVR Energy (58,0 %), Centuri (4,53 %) und Monro (0 Aktien) in den SEC-Meldungen vom Dezember bestätigt. Centuri: Ende September waren es laut 13F noch 14,3 Millionen Aktien.",
+  "gestrichen": [
+   "Rolle: „Laut Presse steht er unter Druck“ und Alter (ohne Quelle)"
+  ]
  }
 }

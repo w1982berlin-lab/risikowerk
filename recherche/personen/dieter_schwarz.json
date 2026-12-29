@@ -1,0 +1,199 @@
+{
+ "id": "dieter_schwarz",
+ "name": "Dieter Schwarz",
+ "stand": "2026-12-29",
+ "rolle": "Deutscher Unternehmer, Gründer von Lidl; die Schwarz Gruppe wird von Gerd Chrzanowski geführt",
+ "land": "DE",
+ "firma": "Schwarz Gruppe (Lidl, Kaufland)",
+ "investitionen": [
+  {
+   "name": "Schwarz Gruppe (Lidl, Kaufland, PreZero)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Stiftungen, vor allem Dieter Schwarz Stiftung",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "unklar",
+   "text": "Lidl und Kaufland gehören Dieter Schwarz laut Presse nicht direkt, sondern über ein Netz aus Stiftungen. Die genaue Aufteilung ist von außen schwer zu sehen.",
+   "quelle": {
+    "url": "https://www.derwesten.de/verbraucher/lidl/lidl-kaufland-schwarz-gruppe-fakten-id302159848.html",
+    "titel": "Lidl & Kaufland: Wer steckt wirklich hinter der geheimnisvollen Schwarz-Gruppe?",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Ausbau aller Sparten im Geschäftsjahr 2025",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "sonstiges",
+   "ueber": "Schwarz Gruppe",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "neu",
+   "text": "Die Schwarz Gruppe investierte im Geschäftsjahr 2025 rund 9 Milliarden Euro, davon 3,7 Milliarden in Deutschland. Im Jahr danach sollen es mehr als 10 Milliarden sein.",
+   "quelle": {
+    "url": "https://gruppe.schwarz/wer-wir-sind/geschaeftsjahr-2025",
+    "titel": "Schwarz Gruppe: Geschäftsjahr 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Rechenzentrum Lübbenau (Brandenburg)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "immobilie",
+   "ueber": "Schwarz Gruppe",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-21",
+   "aktion": "unklar",
+   "text": "Die Schwarz Gruppe baut in Lübbenau ein großes Rechenzentrum. Am Ende soll es 11 Milliarden Euro kosten.",
+   "quelle": {
+    "url": "https://www.heise.de/news/Schwarz-Digits-eroeffnet-seinen-3500-Mitarbeiter-Campus-im-Sueden-Deutschlands-11372342.html",
+    "titel": "Schwarz Digits eröffnet seinen 3500-Mitarbeiter-Campus im Süden Deutschlands",
+    "datum": "2026-07-21"
+   }
+  },
+  {
+   "name": "Rechenzentrum Dummerstorf bei Rostock",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "immobilie",
+   "ueber": "Schwarz Gruppe",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-27",
+   "aktion": "unklar",
+   "text": "Die Schwarz Gruppe will 5,6 Milliarden Euro in ein Rechenzentrum bei Rostock stecken. Es soll bis 2033 eine Leistung von 240 Megawatt haben.",
+   "quelle": {
+    "url": "https://www.br.de/nachrichten/deutschland-welt/mutterkonzern-von-lidl-baut-riesiges-rechenzentrum-bei-rostock,VTUVmzO",
+    "titel": "Mutterkonzern von Lidl baut riesiges Rechenzentrum bei Rostock",
+    "datum": "2026-08-27"
+   }
+  },
+  {
+   "name": "Cohere (KI-Firma, mit Aleph Alpha)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "CA",
+   "art": "startup",
+   "ueber": "Schwarz Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-29",
+   "aktion": "aufgestockt",
+   "text": "Die Schwarz Gruppe führt die neue Geldrunde der KI-Firma Cohere an. Wie viel sie selbst gibt, ist nicht bekannt. Früher im Jahr hatte sie rund 600 Millionen Dollar zugesagt.",
+   "quelle": {
+    "url": "https://www.trendingtopics.eu/cohere-series-e-schwarz-group-aleph-alpha/",
+    "titel": "Lidl Owner Leads Record Round for Cohere at a €23 Billion Valuation",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "name": "ETH Zürich, Campus Heilbronn",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "DE",
+   "art": "spende",
+   "ueber": "Dieter Schwarz Stiftung",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-02",
+   "aktion": "neu",
+   "text": "Die Stiftung bezahlt 20 Professuren der ETH Zürich für 30 Jahre, davon 15 in Heilbronn. Den Betrag nennt sie nicht.",
+   "quelle": {
+    "url": "https://www.srf.ch/news/wirtschaft/aussenstelle-in-heilbronn-eth-campus-in-deutschland-eroeffnet-mit-geld-des-lidl-gruenders",
+    "titel": "Lidl-Gründer finanziert ersten ETH-Campus in Heilbronn, Deutschland",
+    "datum": "2026-07-02"
+   }
+  },
+  {
+   "name": "KI-Labor für Lebensmittel (NexBite)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "DE",
+   "art": "spende",
+   "ueber": "Dieter Schwarz Stiftung",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-01",
+   "aktion": "neu",
+   "text": "Die Stiftung fördert ein KI-Labor des Forschungszentrums DFKI in Heilbronn. Es geht um Lebensmittel.",
+   "quelle": {
+    "url": "https://idw-online.de/de/news881831",
+    "titel": "DFKI und Dieter Schwarz Stiftung bringen KI-Spitzenforschung für die Lebensmittelwirtschaft nach Heilbronn",
+    "datum": "2026-12-01"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Schwarz Gruppe will bis 2050 in der ganzen Lieferkette auf Netto-Null bei Treibhausgasen kommen.",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://gruppe.schwarz/esg/klimaschutz",
+    "titel": "Schwarz Gruppe: Klimaschutz",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bis 2030 soll der eigene Betrieb 48 % weniger Treibhausgase ausstoßen als 2019.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://gruppe.schwarz/esg/klimaschutz",
+    "titel": "Schwarz Gruppe: Klimaschutz",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Schwarz Gruppe will Deutschland mit eigenen Rechenzentren unabhängiger machen.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70125895-schwarz-gruppe-baut-rechenzentren-in-deutschland-aus-003.htm",
+    "titel": "Schwarz-Gruppe baut Rechenzentren in Deutschland aus",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "was": "Seine Stiftung will Bildung, Forschung und Unternehmertum fördern.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.dieter-schwarz-stiftung.de/stiftung.html",
+    "titel": "Dieter Schwarz Stiftung: Profil",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Firma von Dieter Schwarz geht über den Handel hinaus und baut IT, Cloud und KI auf. In Heilbronn entsteht dafür der KI-Campus IPAI.",
+  "quelle": {
+   "url": "https://www.irishtimes.com/business/2026/11/23/if-jensen-huang-is-ais-horny-hare-dieter-schwarz-is-its-trundling-tortoise/",
+   "titel": "Lidl founder Dieter Schwarz backs 'human-based AI' campus to support SMEs",
+   "datum": "2026-11-23"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet. Eigentum: nur Presse, ein Original-Dokument zur Aufteilung der Anteile und Stimmen wurde nicht gefunden. Eine formelle Funktion von Dieter Schwarz heute ist nicht belegt; Chef ist Gerd Chrzanowski. Cohere: Die Firma nennt Schwarz als Haupt-Investor, aber keinen Einzelbetrag. Beträge der Gruppe stehen nur im Text.",
+  "gestrichen": []
+ }
+}

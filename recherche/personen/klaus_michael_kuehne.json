@@ -1,0 +1,211 @@
+{
+ "id": "klaus_michael_kuehne",
+ "name": "Klaus-Michael Kühne",
+ "stand": "2026-12-29",
+ "rolle": "Deutscher Logistik-Unternehmer, im August 2026 gestorben; sein Vermögen geht an die Kühne-Stiftung",
+ "land": "DE",
+ "firma": "Kühne Holding / Kühne-Stiftung",
+ "investitionen": [
+  {
+   "name": "Kühne+Nagel",
+   "ticker": "KNIN.SW",
+   "bereich": "verkehr",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "Kühne Holding",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": 55.4,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Kühne Holding hatte Ende 2025 55,4 % der Stimmrechte am Logistik-Konzern Kühne+Nagel. Weitere 4,7 % lagen bei der Kühne-Stiftung.",
+   "quelle": {
+    "url": "https://2025-annual-report.kuehne-nagel.com/annual-report/corporate-governance/group-structure-and-shareholders",
+    "titel": "Kühne+Nagel Geschäftsbericht 2025: Group structure and shareholders",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Hapag-Lloyd",
+   "ticker": "HLAG.DE",
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Kühne Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 30,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Kühne Holding hält laut ihrer Webseite 30 % der Container-Reederei Hapag-Lloyd.",
+   "quelle": {
+    "url": "https://www.kuehne-holding.com/portfolio/beteiligungen",
+    "titel": "Kühne Holding AG: Beteiligungen",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Lufthansa",
+   "ticker": "LHA.DE",
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Kühne Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 20,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Kühne Holding hält laut ihrer Webseite 20 % der Lufthansa.",
+   "quelle": {
+    "url": "https://www.kuehne-holding.com/portfolio/beteiligungen",
+    "titel": "Kühne Holding AG: Beteiligungen",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Brenntag",
+   "ticker": "BNR.DE",
+   "bereich": "industrie",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Kühne Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Kühne Holding hält laut ihrer Webseite mehr als 20 % am Chemie-Händler Brenntag und ist dort der größte Aktionär.",
+   "quelle": {
+    "url": "https://www.kuehne-holding.com/portfolio/beteiligungen",
+    "titel": "Kühne Holding AG: Beteiligungen",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Flix (Flixbus, Flixtrain)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Kühne Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Kühne Holding hat seit 2024 einen wesentlichen Anteil an der Reise-Firma Flix, aber keine Mehrheit.",
+   "quelle": {
+    "url": "https://www.kuehne-holding.com/portfolio/beteiligungen",
+    "titel": "Kühne Holding AG: Beteiligungen",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Aenova",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Kühne Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Kühne Holding hat seit 2024 die Mehrheit am Arznei-Hersteller Aenova.",
+   "quelle": {
+    "url": "https://www.kuehne-holding.com/portfolio/beteiligungen",
+    "titel": "Kühne Holding AG: Beteiligungen",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Ottobock",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Kühne Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Kühne Holding hält seit dem Börsengang 2025 mehr als 3 % am Prothesen-Hersteller Ottobock.",
+   "quelle": {
+    "url": "https://www.kuehne-holding.com/portfolio/beteiligungen",
+    "titel": "Kühne Holding AG: Beteiligungen",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Neue Oper in Hamburg (geplant)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "DE",
+   "art": "spende",
+   "ueber": "Kühne-Stiftung",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-05",
+   "aktion": "unklar",
+   "text": "Kühne hatte bis zu 340 Millionen Euro für eine neue Oper in Hamburg angekündigt. Der Plan läuft nach seinem Tod weiter; die Entscheidung soll im September 2027 fallen.",
+   "quelle": {
+    "url": "https://www.ndr.de/kultur/gesellschaft/keine-aenderungen-nach-kuehne-tod-eroeffnung-hafencity-oper-weiter-in-planung,kuehne-138.html",
+    "titel": "Keine Änderungen nach Kühne-Tod: Eröffnung Hafencity-Oper weiter in Planung",
+    "datum": "2026-09-05"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Kühne-Stiftung plant in der Hamburger HafenCity eine neue Oper. Im September 2027 wollen Stiftung, Oper und Stadt entscheiden, wie es weitergeht. Als möglicher Start gilt April 2035.",
+   "bereich": "sonstiges",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://www.ndr.de/kultur/gesellschaft/keine-aenderungen-nach-kuehne-tod-eroeffnung-hafencity-oper-weiter-in-planung,kuehne-138.html",
+    "titel": "Keine Änderungen nach Kühne-Tod: Eröffnung Hafencity-Oper weiter in Planung",
+    "datum": "2026-09-05"
+   }
+  },
+  {
+   "was": "Die Kühne-Stiftung will, dass die Wirtschaft wächst, ohne dass mehr Treibhausgase entstehen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kuehne-stiftung.org/schwerpunkte/klima",
+    "titel": "Kühne-Stiftung: Klima",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Kühne-Stiftung will das Leben von Menschen mit Allergien und Herzkrankheiten verbessern.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kuehne-stiftung.org/schwerpunkte/medizin",
+    "titel": "Kühne-Stiftung: Medizin",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Kühne Holding führt nach Kühnes Tod seine Linie weiter: langfristige Beteiligungen, vor allem in Logistik, Transport und Medizin.",
+  "quelle": {
+   "url": "https://www.kuehne-holding.com/ueber-uns",
+   "titel": "Kühne Holding AG: Über uns",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Der Tod ist mit Meldungen von Kühne+Nagel, Kühne Holding und Kühne-Stiftung bestätigt. Die Anteile hält weiter die Kühne Holding. Laut Presse ist die Holding der Stiftung vermacht; im November 2026 wurde der Nachlass noch bearbeitet, ein Original-Dokument zum Übergang wurde nicht gefunden. Alle Ziele sind Ziele der Stiftung. Oper: „bis zu“ 340 Millionen Euro, die Stiftung hat den Bau noch nicht endgültig beschlossen.",
+  "gestrichen": [
+   "Oper: Baubeginn 2030 und Fertigstellung 2034, nur aus einem KI-Artikel von Börse Express.",
+   "Strategie: „Seine Stiftung besitzt jetzt die Anteile“, der Übergang ist nicht mit einem Original belegt."
+  ]
+ }
+}

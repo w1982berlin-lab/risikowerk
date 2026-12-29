@@ -1,0 +1,208 @@
+{
+ "id": "serena_williams",
+ "name": "Serena Williams",
+ "stand": "2026-12-29",
+ "rolle": "Tennisspielerin (2026 zurück auf dem Platz) und Investorin; Managing Partner von Starfire Ventures",
+ "land": "US",
+ "firma": "Starfire Ventures / Serena Ventures",
+ "investitionen": [
+  {
+   "name": "Starfire Ventures",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Starfire Ventures (mit Beth Ferreira)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-16",
+   "aktion": "neu",
+   "text": "Williams hat im November 2026 eine neue Investmentfirma gestartet. Sie will 200 Millionen Dollar einsammeln. Wie viel schon zugesagt ist, sagt sie nicht.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/11/16/serena-williams-winds-down-her-vc-firm-launches-new-fund-targets-200m/",
+    "titel": "Serena Williams winds down her VC firm, launches new fund, seeks $200M",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Serena Ventures (erster Fonds)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Serena Ventures",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-16",
+   "aktion": "gehalten",
+   "text": "Der erste Fonds sammelte über 100 Millionen Dollar ein. Er hat vor Kurzem zum letzten Mal in eine neue Firma investiert, betreut aber die alten Firmen weiter.",
+   "quelle": {
+    "url": "https://techcrunch.com/2026/11/16/serena-williams-winds-down-her-vc-firm-launches-new-fund-targets-200m/",
+    "titel": "Serena Williams winds down her VC firm, launches new fund, seeks $200M",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Trace",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Serena Ventures",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-10-19",
+   "aktion": "neu",
+   "text": "Serena Ventures führte die erste Runde beim Mode-Marktplatz Trace an. Alle Geldgeber zusammen gaben 3 Millionen Dollar.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/serena-williams-starfire-ventures-leads-182104717.html",
+    "titel": "Serena Ventures Leads $3M Seed Round For Presale Marketplace",
+    "datum": "2026-10-19"
+   }
+  },
+  {
+   "name": "Esusu",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Serena Ventures",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-16",
+   "aktion": "unklar",
+   "text": "Williams hat die Finanzfirma Esusu unterstützt. Sie gehört zu 13 ihrer Firmen, die einen Wert von 1 Milliarde Dollar erreicht haben.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/serena-williams-targets-200-million-113000949.html",
+    "titel": "Serena Williams Launches Second VC Firm, With Plans To Attract $200 Million (Forbes)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Midi Health",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Serena Ventures",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Midi Health ist eine Online-Klinik für Frauen in den Wechseljahren.",
+   "quelle": {
+    "url": "https://starfireventures.com/portfolio",
+    "titel": "Portfolio Serena Ventures / Starfire Ventures (eigene Internetseite)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Toronto Tempo",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "CA",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-03-03",
+   "aktion": "unklar",
+   "text": "Williams ist seit März 2025 Mitbesitzerin des Frauen-Basketballteams Toronto Tempo. Die Höhe des Anteils ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.nbcphiladelphia.com/news/sports/serena-williams-joins-wnba-ownership-group/4123469/",
+    "titel": "Serena Williams joins WNBA ownership group in Toronto",
+    "datum": "2025-03-03"
+   }
+  },
+  {
+   "name": "Los Angeles Golf Club",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "mit Alexis Ohanian und Venus Williams",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-29",
+   "aktion": "gehalten",
+   "text": "Williams ist Mitbesitzerin des Teams Los Angeles Golf Club in der Golf-Liga TGL.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/golf/articles/tennis-legend-serena-williams-reveals-163626528.html",
+    "titel": "Tennis Legend Serena Williams Reveals Unexpected Personal Impact Of Inaugural WTGL Season",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "name": "Miami Dolphins",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-03-03",
+   "aktion": "unklar",
+   "text": "Williams war laut Bericht im März 2025 kleine Mitbesitzerin des Football-Teams Miami Dolphins. Die Höhe des Anteils ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.nbcphiladelphia.com/news/sports/serena-williams-joins-wnba-ownership-group/4123469/",
+    "titel": "Serena Williams joins WNBA ownership group in Toronto",
+    "datum": "2025-03-03"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Sie will 200 Millionen Dollar für den neuen Fonds sammeln und damit 20 bis 25 junge Firmen unterstützen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/serena-williams-targets-200-million-113000949.html",
+    "titel": "Serena Williams Launches Second VC Firm, With Plans To Attract $200 Million (Forbes)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "was": "Mehr Frauen sollen über Investitionen entscheiden: „Frauen müssen Schecks für Frauen schreiben.“",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/serena-williams-targets-200-million-113000949.html",
+    "titel": "Serena Williams Launches Second VC Firm, With Plans To Attract $200 Million (Forbes)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "was": "Die Firma soll auch ohne ihren Namen lange weiterleben.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/serena-williams-targets-200-million-113000949.html",
+    "titel": "Serena Williams Launches Second VC Firm, With Plans To Attract $200 Million (Forbes)",
+    "datum": "2026-11-16"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Sie sucht junge Firmen, die das tägliche Leben der Menschen verändern, vor allem in Gesundheit, Finanzen und KI. Im neuen Fonds sind 1 bis 10 Millionen Dollar je Firma geplant.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/small-business/articles/serena-williams-targets-200-million-113000949.html",
+   "titel": "Serena Williams Launches Second VC Firm, With Plans To Attract $200 Million (Forbes)",
+   "datum": "2026-11-16"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Korrigiert: Miami Dolphins jetzt mit neuerem Stand (März 2025). Beim ersten Fonds steht jetzt die Zahl aus der verlinkten Quelle (über 100 Millionen; Forbes nennt 111 Millionen). Esusu und ein Ziel richtig verlinkt.",
+  "gestrichen": []
+ }
+}

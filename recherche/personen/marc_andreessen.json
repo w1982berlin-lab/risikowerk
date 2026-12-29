@@ -1,0 +1,161 @@
+{
+ "id": "marc_andreessen",
+ "name": "Marc Andreessen",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer und Partner der Wagniskapital-Firma Andreessen Horowitz (a16z); im Verwaltungsrat von Meta, Coinbase und Samsara",
+ "land": "US",
+ "firma": "Andreessen Horowitz (a16z)",
+ "investitionen": [
+  {
+   "name": "Neue a16z-Fonds",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Andreessen Horowitz",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-09",
+   "aktion": "neu",
+   "text": "a16z hat mehr als 15 Milliarden Dollar für neue Fonds gesammelt. Das ist Geld von Anlegern, nicht Andreessens eigene Geldanlage; sein Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://a16z.com/why-did-we-raise-15b/",
+    "titel": "a16z: Why Did We Raise $15B? (Ben Horowitz)",
+    "datum": "2026-01-09"
+   }
+  },
+  {
+   "name": "a16z American Dynamism",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Andreessen Horowitz",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-09",
+   "aktion": "neu",
+   "text": "Von den neuen Fonds sind 1,176 Milliarden Dollar für den Bereich „American Dynamism“ da. Der Betrag ist ein Teil der 15 Milliarden.",
+   "quelle": {
+    "url": "https://a16z.com/why-did-we-raise-15b/",
+    "titel": "a16z: Why Did We Raise $15B? (Ben Horowitz)",
+    "datum": "2026-01-09"
+   }
+  },
+  {
+   "name": "Coinbase",
+   "ticker": "COIN",
+   "bereich": "krypto",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "LAMA Community Trust (Treuhand)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-21",
+   "aktion": "reduziert",
+   "text": "Andreessen verkaufte im September 2026 nach einem festen Plan 6.838 Aktien. Danach hielt die Treuhand noch 1.129.486 Coinbase-Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1160077/000167978826000108/xslF345X06/wk-form4_1790194716.xml",
+    "titel": "Coinbase, Form 4 von Marc Andreessen",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "name": "Samsara",
+   "ticker": "IOT",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "LAMA Community Trust (Treuhand)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "reduziert",
+   "text": "Die Treuhand hat am 18., 21. und 22.12.2026 Aktien verkauft. Danach hielt sie noch 756.487 Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1160077/000116007726000016/xslF345X06/form4-12222026_111239.xml",
+    "titel": "Samsara, Form 4 von Marc Andreessen",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "name": "Meta Platforms",
+   "ticker": "META",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Andreessen Horowitz Fund VIII und LAMA Community Trust",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-02",
+   "aktion": "reduziert",
+   "text": "Der Fonds VIII von a16z hat am 2.11.2026 seine letzten gemeldeten Meta-Aktien verkauft. Die Treuhand von Andreessen hielt noch 49.448 Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1160077/000116007726000013/xslF345X06/form4-11042026_091132.xml",
+    "titel": "Meta Platforms, Form 4 von Marc Andreessen",
+    "datum": "2026-11-04"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Technik soll das Wachstum treiben und das Leben aller Menschen verbessern.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://a16z.com/the-techno-optimist-manifesto/",
+    "titel": "Marc Andreessen: The Techno-Optimist Manifesto",
+    "datum": "2023-10-16"
+   }
+  },
+  {
+   "was": "Die Menschen sollen viel mehr Energie haben, am Ende tausendmal so viel wie heute.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://a16z.com/the-techno-optimist-manifesto/",
+    "titel": "Marc Andreessen: The Techno-Optimist Manifesto",
+    "datum": "2023-10-16"
+   }
+  },
+  {
+   "was": "KI soll als Werkzeug helfen, fast alle Probleme zu lösen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://a16z.com/the-techno-optimist-manifesto/",
+    "titel": "Marc Andreessen: The Techno-Optimist Manifesto",
+    "datum": "2023-10-16"
+   }
+  },
+  {
+   "was": "a16z soll eine dauerhafte Firma werden, die auch ohne ihre Gründer weiterlebt.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2025/02/15/marc-andreessen-dreams-of-making-a16z-a-lasting-company-beyond-partnerships/",
+    "titel": "Marc Andreessen dreams of making a16z a lasting company",
+    "datum": "2025-02-15"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Andreessen glaubt fest an den Fortschritt durch Technik. a16z sammelt sehr große Fonds, damit es auch große Firmen lange begleiten kann.",
+  "quelle": {
+   "url": "https://techcrunch.com/2025/02/15/marc-andreessen-dreams-of-making-a16z-a-lasting-company-beyond-partnerships/",
+   "titel": "Marc Andreessen dreams of making a16z a lasting company",
+   "datum": "2025-02-15"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Quellen wurden geöffnet. Alle Aktienzahlen in den Form-4-Meldungen stimmen. Die 15 Milliarden Dollar sind Geld von Anlegern und stehen nur noch im Text. Die Ziele zu Technik, Energie und KI sind von 2023.",
+  "gestrichen": []
+ }
+}

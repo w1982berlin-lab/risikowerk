@@ -1,0 +1,132 @@
+{
+ "id": "rihanna",
+ "name": "Rihanna",
+ "stand": "2026-12-29",
+ "rolle": "Sängerin und Unternehmerin; Mitbesitzerin von Fenty Beauty, Gründerin von Savage X Fenty (seit 2023 nicht mehr Chefin)",
+ "land": "BB",
+ "firma": "Fenty Beauty / Savage X Fenty",
+ "investitionen": [
+  {
+   "name": "Fenty Beauty",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "US",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 50,
+   "stichtag": "2026-10-06",
+   "aktion": "gehalten",
+   "text": "Rihanna gehört die Hälfte der Kosmetik-Marke, die andere Hälfte dem Luxuskonzern LVMH. Laut Presse war im Oktober 2026 die Firma MarcyPen, die Jay-Z mitgegründet hat, nahe am Kauf des LVMH-Anteils. Ein Abschluss ist nicht belegt.",
+   "quelle": {
+    "url": "https://hypebeast.com/2026/10/jay-z-marcypen-capital-partners-close-acquire-50-percent-stake-rihanna-fenty-beauty-reports-rumors",
+    "titel": "JAY-Z's MarcyPen Reportedly Closes In on LVMH's 50% Stake in Rihanna's Fenty Beauty",
+    "datum": "2026-10-06"
+   }
+  },
+  {
+   "name": "Savage X Fenty",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "direkt",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-11-17",
+   "aktion": "unklar",
+   "text": "Rihanna startete die Wäsche-Marke 2018. 2021 war sie über 1 Milliarde Dollar wert. Vor der Finanzrunde 2021 wurde Rihannas Anteil auf 85 Millionen Dollar geschätzt. Ein neuer Stand fehlt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/rihanna-becomes-first-black-woman-155103285.html",
+    "titel": "Rihanna Becomes The First Black Woman With 2 Billion-Dollar Companies Under Her Belt",
+    "datum": "2025-11-17"
+   }
+  },
+  {
+   "name": "Tidal",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "NO",
+   "art": "firma",
+   "ueber": "Künstlergruppe um Jay-Z",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2021-03-04",
+   "aktion": "unklar",
+   "text": "Rihanna war mit anderen Künstlern Mitbesitzerin des Musikdienstes Tidal. 2021 kaufte die Firma Square die Mehrheit. Ob sie noch Anteile hat, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.theverge.com/2021/3/4/22313108/square-inc-tidal-majority-stake-jack-dorsey-jay-z",
+    "titel": "Jack Dorsey's Square, Inc. is buying a majority stake in Jay-Z's streaming service Tidal",
+    "datum": "2021-03-04"
+   }
+  },
+  {
+   "name": "Clara Lionel Foundation",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "spende",
+   "ueber": "eigene Stiftung",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung hilft in der Karibik, in Ostafrika und im Süden der USA. Das ist eine Spende, keine Geldanlage.",
+   "quelle": {
+    "url": "https://claralionelfoundation.org/about/",
+    "titel": "Clara Lionel Foundation: About (eigene Internetseite)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will Orte in der Karibik und im Süden der USA besser gegen Klimagefahren schützen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://claralionelfoundation.org/about/",
+    "titel": "Clara Lionel Foundation: About (eigene Internetseite)",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung will Firmen fördern, die von Frauen geführt werden.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://claralionelfoundation.org/about/",
+    "titel": "Clara Lionel Foundation: About (eigene Internetseite)",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bei ihrer Kosmetik war ihr wichtig, dass sich jede Frau angesprochen fühlt (gesagt 2017).",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/rihanna-becomes-first-black-woman-155103285.html",
+    "titel": "Rihanna Becomes The First Black Woman With 2 Billion-Dollar Companies Under Her Belt",
+    "datum": "2025-11-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Rihanna baut eigene Marken auf und hält Anteile daran. Fenty Beauty setzt auf viele Hauttöne, Savage X Fenty auf viele Größen.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/rihanna-becomes-first-black-woman-155103285.html",
+   "titel": "Rihanna Becomes The First Black Woman With 2 Billion-Dollar Companies Under Her Belt",
+   "datum": "2025-11-17"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle verlinkten Seiten wurden geöffnet. Bestätigt: Rihanna und LVMH halten je die Hälfte von Fenty Beauty (Stand Oktober 2026). Ein Abschluss des Verkaufs ist nicht belegt; neuere Meldungen konnten nicht gesucht werden. Strategie an die Quelle angepasst.",
+  "gestrichen": []
+ }
+}

@@ -187,13 +187,13 @@
    "betrag": null,
    "waehrung": "USD",
    "anteil_prozent": null,
-   "stichtag": "2026-05-31",
+   "stichtag": "2026-07-31",
    "aktion": "unklar",
-   "text": "Firma hinter ChatGPT, nicht an der Börse. Ende Mai 2026 waren es 8,48 % vom ARK Venture Fund.",
+   "text": "Firma hinter ChatGPT, nicht an der Börse. OpenAI gehört zu den größten Werten im ARK Venture Fund. Der Bericht nennt drei Zeilen und keine Summe, darum steht hier kein Betrag.",
    "quelle": {
-    "url": "https://www.fool.com/investing/2026/06/29/cathie-woods-ark-venture-fund-is-sitting-on-spacex/",
-    "titel": "Cathie Wood's Ark Venture Fund Is Sitting on SpaceX, OpenAI, and Anthropic (Motley Fool)",
-    "datum": "2026-06-29"
+    "url": "https://www.sec.gov/Archives/edgar/data/1905088/000121390026107607/ea0304362-01_ncsr.htm",
+    "titel": "ARK Venture Fund: Jahresbericht N-CSR zum 31.07.2026 (SEC)",
+    "datum": "2026-10-07"
    }
   }
  ],
@@ -209,13 +209,13 @@
    }
   },
   {
-   "was": "Wood will Anlagen auf die Blockchain bringen. Der ARK Venture Fund wird auf Ethereum als digitaler Anteil angeboten.",
+   "was": "ARK will Anlagen auch auf der Blockchain anbieten: Der ARK Venture Fund ist dort jetzt über die Firma Securitize als digitaler Anteil verfügbar.",
    "bereich": "krypto",
    "jahr": null,
    "quelle": {
-    "url": "https://news.bitcoin.com/blockchain/cathie-wood-takes-ark-invests-1-3b-venture-fund-onchain/",
-    "titel": "Cathie Wood Takes Ark Invest's $1.3B Venture Fund Onchain (Bitcoin.com News)",
-    "datum": "2026-09-24"
+    "url": "https://www.sec.gov/Archives/edgar/data/2094496/000162828026072463/exhibit991-secz3q26earning.htm",
+    "titel": "Securitize Corp.: Ergebnisse für Q3 2026 (SEC)",
+    "datum": "2026-11-10"
    }
   },
   {
@@ -238,9 +238,12 @@
   }
  },
  "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
+  "geprueft": true,
+  "datum": "2026-12-29",
+  "befund": "Alle Quellen geöffnet. 13F mit der Meldung für Juni verglichen: Beträge und Richtung stimmen. Anthropic-Kauf für 90,8 Millionen Dollar bei CNBC bestätigt. Motley Fool und Bitcoin.com durch SEC-Meldungen ersetzt. Das Tesla-Kursziel ist von 2024.",
+  "gestrichen": [
+   "OpenAI: 8,48 % vom ARK Venture Fund Ende Mai 2026 (nur bei Motley Fool; ersetzt durch den Jahresbericht)",
+   "Ziel Blockchain: Hinweis auf Ethereum (steht nur bei Bitcoin.com)"
+  ]
  }
 }

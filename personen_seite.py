@@ -7,6 +7,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import time
 
 import daten
@@ -41,6 +42,13 @@ GEMEINSAM = (
     ("Medien + Sport", {"Spiele + Unterhaltung"}, {"medien", "sport"}),
 )
 MIN_PERSONEN = 20
+GEGEN = re.compile(r"wette gegen|verkaufs-?option|\bputs?\b|leerverkauf", re.IGNORECASE)   # im NAMEN der Zeile
+GLEICH = {"GOOGL": "GOOG", "BRK.A": "BRK.B", "BRK-A": "BRK.B", "BRK-B": "BRK.B"}         # zwei Aktien-Arten, eine Firma
+
+
+def dafuer(z):
+    """True = heute wirklich investiert: nicht verkauft und keine Wette auf fallende Kurse."""
+    return z["aktion"] != "verkauft" and not z["gegen"]
 
 
 def e(x):
@@ -70,7 +78,7 @@ def pruefe(roh):
             "land": fp._txt(z.get("land"), 2).upper(), "ueber": fp._txt(z.get("ueber"), 90),
             "betrag": betrag if waehrung else None, "waehrung": waehrung if betrag else None, "anteil": ant,
             "stichtag": fp._iso(z.get("stichtag")), "aktion": z.get("aktion") if z.get("aktion") in AKTION else "unklar",
-            "text": fp._txt(z.get("text"), 320), "quelle": q})
+            "gegen": bool(GEGEN.search(z["name"])), "text": fp._txt(z.get("text"), 320), "quelle": q})
     for z in zeilen("ziele"):
         q = fp._quelle(z.get("quelle")) if isinstance(z, dict) else None
         if not q or not fp._txt(z.get("was")) or z.get("bereich") not in BEREICH:
@@ -111,17 +119,18 @@ def zusammen(personen):
         if not r:
             continue
         for z in r["investitionen"]:
-            weg = z["aktion"] == "verkauft"
+            if z["gegen"]:
+                continue
             if z["aktion"] in KAUF:
                 kauf[z["bereich"]] += 1
             elif z["aktion"] in VERKAUF:
                 verkauf[z["bereich"]] += 1
-            if weg:
+            if not dafuer(z):
                 continue
             ber[z["bereich"]].add(p["name"])
             if z["land"]:
                 land[z["land"]].add(p["name"])
-            k = z["ticker"].upper() or z["name"].lower()
+            k = GLEICH.get(z["ticker"].upper(), z["ticker"].upper()) or z["name"].lower()
             wer[k].add(p["name"])
             namen.setdefault(k, z["name"])
         for z in r["ziele"]:
@@ -141,7 +150,7 @@ def interessen(personen, firmen):
     themen = [set(fs.themen_von(i)) for i in firmen if i]
     if len(da) < MIN_PERSONEN or not themen:
         return []
-    je_person = [{z["bereich"] for z in r["investitionen"] if z["aktion"] != "verkauft"} | {z["bereich"] for z in r["ziele"]} for r in da]
+    je_person = [{z["bereich"] for z in r["investitionen"] if dafuer(z)} | {z["bereich"] for z in r["ziele"]} for r in da]
     aus = []
     for name, f_themen, p_bereiche in GEMEINSAM:
         p = 100 * sum(bool(b & p_bereiche) for b in je_person) / len(da)
@@ -190,7 +199,7 @@ def datum(s):
 
 
 def quelle(q):
-    return (f'<a class="q" href="{e(q["url"])}" target="_blank" rel="noopener" title="{e(q["titel"])}">Quelle</a>'
+    return (f'<a class="pq" href="{e(q["url"])}" target="_blank" rel="noopener" title="{e(q["titel"])}">Quelle</a>'
             + (f' <span class="klein">{e(datum(q["datum"]))}</span>' if q["datum"] else ""))
 
 
@@ -209,7 +218,7 @@ def uebersicht(gruppen, personen):
             if not r:
                 zeilen.append(f'<tr><th>{e(p["name"])}</th><td colspan="4" class="leer">Recherche läuft</td></tr>')
                 continue
-            aktiv = [z for z in r["investitionen"] if z["aktion"] != "verkauft"]
+            aktiv = [z for z in r["investitionen"] if dafuer(z)]
             bereiche = collections.Counter(z["bereich"] for z in aktiv).most_common(3)
             zeilen.append(
                 f'<tr><th><a href="#{e(p["id"])}">{e(p["name"])}</a></th><td>{e(r["rolle"])}</td>'
@@ -227,7 +236,7 @@ def person_html(p):
     inv = "".join(
         f'<tr><th>{e(z["name"])}</th><td>{e(BEREICH[z["bereich"]])}</td><td>{e(ART[z["art"]])}</td><td>{e(z["ueber"]) or "–"}</td>'
         f'<td class="num">{e(betrag_text(z)) or "–"}{("<br>" + e(f"{z["anteil"]:g} %".replace(".", ","))) if z["anteil"] else ""}</td>'
-        f'<td>{e(datum(z["stichtag"])) or "–"}</td><td>{aktion(z["aktion"])}</td><td>{e(z["text"])} {quelle(z["quelle"])}</td></tr>'
+        f'<td>{e(datum(z["stichtag"])) or "–"}</td><td>{aktion(z["aktion"]) if not z["gegen"] else "Wette auf fallende Kurse"}</td><td>{e(z["text"])} {quelle(z["quelle"])}</td></tr>'
         for z in r["investitionen"])
     ziele = "".join(f'<tr><th>{z["jahr"] or "ohne Jahr"}</th><td>{e(BEREICH[z["bereich"]])}</td><td>{e(z["was"])} {quelle(z["quelle"])}</td></tr>'
                     for z in sorted(r["ziele"], key=lambda z: z["jahr"] or 9999))
@@ -277,7 +286,7 @@ CSS = """
 .ptab{width:100%;border-collapse:collapse;font-size:14px}.ptab th,.ptab td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--linie)}
 .ptab thead th{color:var(--text2);font-weight:600;white-space:nowrap}.ptab tbody th{font-weight:600;min-width:110px}.ptab .num{white-space:nowrap}
 .tabelle-box{overflow-x:auto}.pers{padding:18px 22px;margin:12px 0;text-align:left}.pers summary{cursor:pointer;font-size:18px}
-.pers .q,.ptab .q{color:var(--blau)}.pa{white-space:nowrap}.pa.gut{color:var(--gruen)}.pa.schlecht{color:var(--rot)}.pa.neutral{color:var(--text2)}
+.pq{color:var(--blau);white-space:nowrap}#personen h4{margin:18px 0 6px}#uebersicht h3{margin:28px 0 8px}#grafiken h2{margin-bottom:24px}.pa{white-space:nowrap}.pa.gut{color:var(--gruen)}.pa.schlecht{color:var(--rot)}.pa.neutral{color:var(--text2)}
 .p-gitter{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}.p-gitter .card{padding:24px 26px;text-align:left}
 .kv{display:grid;grid-template-columns:1fr 150px 1fr;align-items:center;gap:8px;font-size:13px;margin:7px 0}.kv-n{text-align:center}
 .kv span{min-width:0}.kv-l,.kv-r{display:flex;align-items:center;gap:6px}.kv-l{justify-content:flex-end}.kv i{height:10px;border-radius:4px;display:block}
