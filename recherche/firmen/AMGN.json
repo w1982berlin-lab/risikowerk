@@ -1,0 +1,248 @@
+{
+  "ticker": "AMGN",
+  "name": "Amgen",
+  "stand": "2026-12-28",
+  "kurzprofil": "Amgen ist ein US-Biotech-Konzern mit Medikamenten gegen Herz-Kreislauf-Erkrankungen (Repatha), Osteoporose (Evenity, Prolia), Entzündungen, seltene Krankheiten und Krebs. Geld verdient Amgen mit dem weltweiten Verkauf dieser Biotech-Medikamente und von Biosimilars.",
+  "interessen": [
+    "Abnehmmittel MariTide (Phase III)",
+    "Krebsmittel Imdelltra",
+    "RNA-Medikamente (Soufflé-Partnerschaft)",
+    "Biosimilars (z. B. Opdivo-Kopie)",
+    "Wachstumsmittel Repatha, Uplizna, Tezspire"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Amgen 38,9 bis 39,7 Mrd. Dollar Umsatz und einen bereinigten Gewinn je Aktie von 22,90 bis 23,70 Dollar. Das frühere Ziel von über 30 Dollar Gewinn je Aktie bis 2030 nennt der Finanzchef inzwischen „veraltet“; neue Mittelfrist-Ziele will Amgen nicht ausgeben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/amgen-calls-2030-eps-target-141237476.html",
+          "titel": "Amgen Calls 2030 EPS Target Stale, Sees Growth in MariTide and Cancer Pipeline (MarketBeat via Yahoo Finance)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 8 % auf 10,4 Mrd. Dollar, der bereinigte Gewinn je Aktie um 14 % auf 6,45 Dollar. 17 Produkte wuchsen zweistellig, z. B. Repatha (+37 %) und Evenity (+39 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen im 3. Quartal um 11 %; für 2026 plant Amgen rund 2,6 Mrd. Dollar Sachinvestitionen. Mit Soufflé Therapeutics vereinbarte Amgen eine RNA-Forschungspartnerschaft: 500 Mio. Dollar sofort, mindestens 150 Mio. Dollar Beteiligung, insgesamt bis zu 7,1 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
+          "titel": "Amgen and Soufflé Therapeutics Announce Broad Strategic Collaboration to Advance siRNA Medicines (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm",
+          "titel": "Amgen Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Robert Bradway bleibt Chef und Aufsichtsratsvorsitzender. Neu im Board ist seit 26. Oktober der frühere Yum!-Brands-Chef David Gibbs; das Gremium hat nun 13 Mitglieder.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000144/amgn-ex99_1.htm",
+          "titel": "Amgen Appoints David W. Gibbs to Board of Directors (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Statt großer Übernahmen setzt Amgen auf Partnerschaften: Die Soufflé-Vereinbarung (bis zu 7,1 Mrd. Dollar inkl. Meilensteinzahlungen) soll RNA-Medikamente für Ziele außerhalb der Leber liefern.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
+          "titel": "Amgen and Soufflé Therapeutics Announce Broad Strategic Collaboration to Advance siRNA Medicines (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Das Krebsmittel Imdelltra wuchs im 3. Quartal um 128 % und zeigte positive Phase-III-Daten für die Erstlinien-Erhaltungstherapie bei kleinzelligem Lungenkrebs. Das Abnehmmittel MariTide steckt in Phase III; ein Starttermin ist noch nicht genannt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/amgen-calls-2030-eps-target-141237476.html",
+          "titel": "Amgen Calls 2030 EPS Target Stale, Sees Growth in MariTide and Cancer Pipeline (MarketBeat via Yahoo Finance)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Im Dezember kamen die Soufflé-Partnerschaft und eine Dividendenerhöhung um rund 5 % auf 2,64 Dollar je Quartal. Im Patentstreit mit Bristol Myers einigte sich Amgen: Die Opdivo-Kopie ABP 206 darf ab 1. Oktober 2028 in den USA starten (vorbehaltlich Zulassung).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
+          "titel": "Amgen and Soufflé Therapeutics Announce Broad Strategic Collaboration to Advance siRNA Medicines (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amgen-nearly-50-just-raised-230741864.html",
+          "titel": "Amgen Is Up Nearly 50% This Year and Just Raised Its Dividend Another 4.8% (24/7 Wall St. via Yahoo Finance)",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-ex99_1.htm",
+          "titel": "Amgen Secures Pathway for U.S. Launch of Biosimilar to Opdivo Following Settlement Agreement (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Amgen streitet vor dem US-Steuergericht mit der Steuerbehörde IRS: Für 2010–2012 fordert die IRS rund 3,6 Mrd. Dollar Steuern, für 2013–2015 rund 5,1 Mrd. Dollar (jeweils plus Zinsen) und etwa 2 Mrd. Dollar Strafen; bereits gezahlte Steuer von bis zu 3,1 Mrd. Dollar würde angerechnet. Ein Urteil wird frühestens Ende 2026/Anfang 2027 erwartet; Amgen hält die Forderung für unbegründet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm",
+          "titel": "Amgen Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/amgen-calls-2030-eps-target-141237476.html",
+          "titel": "Amgen Calls 2030 EPS Target Stale, Sees Growth in MariTide and Cancer Pipeline (MarketBeat via Yahoo Finance)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Etwa drei Viertel des Produktumsatzes kommen aus den USA (7,26 von 9,88 Mrd. Dollar im 3. Quartal). Prolia und Xgeva verlieren durch Nachahmer-Präparate stark (−45 % bzw. −47 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "US-Preisregeln drücken: Für Enbrel gelten seit 2026 von Medicare festgelegte Preise, Otezla folgt 2027. Dazu kommen die Meistbegünstigungs-Preisforderungen der Regierung und seit April 2026 Section-232-Zölle auf bestimmte patentgeschützte Arzneien.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm",
+          "titel": "Amgen Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Bei Knochenmitteln (Prolia/Xgeva) und Otezla nimmt der Wettbewerb durch Nachahmer und Konkurrenten Umsatz weg. Im Abnehm-Markt muss MariTide erst noch gegen etablierte Anbieter bestehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html",
+          "titel": "This biotech stock has rallied in 2026. Wells Fargo says it has more room to run (CNBC)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Die Prognose 2026 liegt bei 38,9–39,7 Mrd. Dollar Umsatz und 22,90–23,70 Dollar bereinigtem Gewinn je Aktie; Aktienrückkäufe höchstens 3 Mrd. Dollar. Für 2027 will Amgen die operative Marge halten, trotz höherer Ausgaben für Studien und den möglichen MariTide-Start.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/amgen-calls-2030-eps-target-141237476.html",
+          "titel": "Amgen Calls 2030 EPS Target Stale, Sees Growth in MariTide and Cancer Pipeline (MarketBeat via Yahoo Finance)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Wells Fargo stufte Amgen auf Übergewichten hoch und hob das Kursziel von 460 auf 550 Dollar; die Bank erwartet etwa 7 % jährliches Umsatzwachstum (ohne Abnehmmittel) bis 2031. Laut LSEG raten aber nur 13 von 37 Analysten zum Kauf.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/amgen-wells-fargo-upgrade-price-target.html",
+          "titel": "This biotech stock has rallied in 2026. Wells Fargo says it has more room to run (CNBC)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Starkes Wachstum neuer Medikamente, eine solide Prognose und gezielte Forschungspartnerschaften sprechen für Amgen. Dagegen stehen der bald erwartete Urteilsspruch im Milliarden-Steuerstreit mit der IRS, der starke Nachahmer-Druck bei Prolia/Xgeva und US-Preisregeln samt Zöllen – Stärken und Risiken halten sich etwa die Waage, daher neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+          "titel": "Amgen Reports Third Quarter 2026 Financial Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm",
+          "titel": "Amgen Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
+          "titel": "Amgen and Soufflé Therapeutics Announce Broad Strategic Collaboration to Advance siRNA Medicines (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; fast alle Zahlen stehen wörtlich in Amgens Mitteilungen, dem 10-Q und den Artikeln. Die IRS-Forderung von 8,7 Mrd. Dollar war selbst zusammengerechnet und wurde durch die Einzelbeträge aus dem 10-Q ersetzt. Das Gesamturteil wurde auf neutral gesenkt, weil der offene Steuerstreit und der Preis- und Nachahmer-Druck die Stärken aufwiegen.",
+    "gestrichen": [
+      {
+        "aussage": "IRS fordert für 2010–2015 rund 8,7 Mrd. Dollar",
+        "grund": "Summe nicht in der Quelle; 10-Q nennt 3,6 Mrd. (2010–2012) und 5,1 Mrd. (2013–2015) – umgeschrieben"
+      },
+      {
+        "aussage": "Forschungsausgaben +11 % nur mit Quartalsmitteilung belegt",
+        "grund": "Prozentzahl steht im 10-Q – Quelle ergänzt"
+      },
+      {
+        "aussage": "Gesamturteil +1",
+        "grund": "Mittel der geprüften Bereiche unter 0,5 und schwerer offener Steuerstreit – auf 0 gesetzt"
+      }
+    ]
+  }
+}

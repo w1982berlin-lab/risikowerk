@@ -1,0 +1,267 @@
+{
+  "ticker": "VIC.VN",
+  "name": "Vingroup",
+  "stand": "2026-12-28",
+  "kurzprofil": "Vingroup ist Vietnams größter privater Mischkonzern (Immobilien über Vinhomes, Elektroautos über VinFast, Hotels, Kliniken, Schulen, Infrastruktur). Geld verdient der Konzern vor allem mit dem Verkauf von Wohnungen und Stadtvierteln.",
+  "interessen": [
+    "Großprojekte für Städte und Infrastruktur (U-Bahn Hanoi)",
+    "Elektroautos und E-Roller (VinFast, Green SM)",
+    "Expansion nach Indien, Philippinen und Mexiko",
+    "Robotik (VinMotion)",
+    "Neue Finanzierung über Anleihen und Kredite"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Vingroup baut neben Immobilien und Elektroautos Industrie und Infrastruktur auf: Mit Alstom sollen U-Bahn-Züge per Technologie-Lizenz künftig auch in Vietnam montiert werden. VinFast will in Nahost, Nordamerika, Lateinamerika und Europa wachsen; Vinhomes prüft Stadtviertel-Projekte in Indien.",
+      "quellen": [
+        {
+          "url": "https://www.manilatimes.net/2026/10/06/tmt-newswire/pr-newswire/alstom-and-vingroup-join-forces-to-advance-vietnams-urban-rail-ambitions/2439848",
+          "titel": "Alstom and Vingroup join forces to advance Vietnam's urban rail ambitions - Pressemitteilung Alstom/Vingroup (PR Newswire via The Manila Times)",
+          "datum": "2026-10-06"
+        },
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.msn.com/en-in/news/other/vietnams-vinhomes-explores-india-entry-with-integrated-township-projects-eyes-delhi-ncr-mumbai-chennai-and-hyderabad/ar-AA2jzUcc",
+          "titel": "Vietnam's Vinhomes explores India entry with integrated township projects - Hindustan Times (via MSN)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "VinFast lieferte im 3. Quartal 82.580 Elektroautos aus, 116,2 % mehr als ein Jahr zuvor; der Quartalsumsatz lag bei 32.103,1 Mrd. Dong. Für die Konzernzahlen wurde keine lesbare Firmenquelle gefunden (Abschluss nur als gescannte PDF).",
+      "quellen": [
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Vingroup vereinbarte über Vinhomes mit Alstom bis zu 83 U-Bahn-Züge für Hanoi und eine Technologie-Lizenz, um 117 weitere Züge selbst in Vietnam zu montieren. VinFast kauft für rund 370 Mio. US-Dollar ein Autowerk in Mexiko und plant ein Montagewerk auf den Philippinen.",
+      "quellen": [
+        {
+          "url": "https://www.manilatimes.net/2026/10/06/tmt-newswire/pr-newswire/alstom-and-vingroup-join-forces-to-advance-vietnams-urban-rail-ambitions/2439848",
+          "titel": "Alstom and Vingroup join forces to advance Vietnam's urban rail ambitions - Pressemitteilung Alstom/Vingroup (PR Newswire via The Manila Times)",
+          "datum": "2026-10-06"
+        },
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Gründer Pham Nhat Vuong bleibt Vorsitzender von Vingroup. VinFast wird von Pham Nhat Quan Anh als Vorsitzender und Chef geführt; neue Wechsel an der Konzernspitze wurden nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html",
+          "titel": "Vietnamese billionaires grow $12.6B richer in 2026 - VnExpress International",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "VinFast kauft das stillgelegte COMPAS-Werk von Nissan und Mercedes-Benz in Aguascalientes (Mexiko) für 370 Mio. US-Dollar; der Abschluss ist für das 1. Quartal 2027 geplant. Das bringt Wachstum, kostet aber viel Geld.",
+      "quellen": [
+        {
+          "url": "https://mexiconewsdaily.com/news/vietnamese-ev-maker-vinfast-purchases-former-mercedes-nissan-plant-promising-1000-jobs/",
+          "titel": "Vietnamese EV maker VinFast’s purchase of Aguascalientes plant promises 1,000 jobs in 2027 - Mexico News Daily",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Im neuen Werk in Mexiko sollen ab Ende 2027 etwa 1.000 Menschen direkt arbeiten, laut Landesregierung dazu 3.000 bis 5.000 indirekt.",
+      "quellen": [
+        {
+          "url": "https://mexiconewsdaily.com/news/vietnamese-ev-maker-vinfast-purchases-former-mercedes-nissan-plant-promising-1000-jobs/",
+          "titel": "Vietnamese EV maker VinFast’s purchase of Aguascalientes plant promises 1,000 jobs in 2027 - Mexico News Daily",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "VinFast lieferte im 3. Quartal 82.580 Autos und 284.831 E-Roller und E-Bikes aus und betreibt 531 Showrooms weltweit. Die Robotik-Tochter VinMotion gewann auf der Konferenz Humanoids 2026 einen Preis für die Fernsteuerung eines Roboters zwischen Vietnam und den USA.",
+      "quellen": [
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/vinmotion-wins-award-ieee-ras-162700244.html",
+          "titel": "VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World's First Intercontinental Humanoid Robot Teleoperation Demonstration - VinMotion-Pressemitteilung (ACCESS Newswire via Yahoo Finance)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "In den ersten 9 Monaten stieg der Konzernumsatz laut Presse um 122 % auf 372,5 Billionen Dong, der Gewinn nach Steuern um 477 % auf 43,7 Billionen Dong. Dazu kamen der Auftrag für 200 U-Bahn-Züge bei Alstom, die Erhöhung der Investitionssumme für Hạ Long Xanh auf 528.480 Mrd. Dong und der Werkskauf in Mexiko. Die Aktie stieg 2026 bereinigt um über 39,6 % und lieferte am 1. Dezember fast 48 % des Anstiegs des VN-Index.",
+      "quellen": [
+        {
+          "url": "https://vir.com.vn/vingroup-hosts-financial-institutions-for-three-day-lenders-tour-in-asia-167317.html",
+          "titel": "Vingroup hosts financial institutions for three-day lenders tour in Asia - Vietnam Investment Review",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html",
+          "titel": "Vietnamese billionaires grow $12.6B richer in 2026 - VnExpress International",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.msn.com/en-xl/money/other/vingroup-controlled-by-southeast-asia-s-richest-billionaire-orders-200-driverless-metro-trains-from-alstom-for-hanoi/ar-AA2dOynT",
+          "titel": "Vingroup, controlled by Southeast Asia’s richest billionaire, orders 200 driverless metro trains from Alstom for Hanoi - VnExpress International (via MSN)",
+          "datum": "2026-10-08"
+        },
+        {
+          "url": "https://vnexpress.net/vingroup-tang-von-du-an-ha-long-xanh-len-hon-nua-trieu-ty-dong-5155293.html",
+          "titel": "Vingroup tăng vốn dự án Hạ Long Xanh lên hơn nửa triệu tỷ đồng - VnExpress",
+          "datum": "2026-12-12"
+        },
+        {
+          "url": "https://mexiconewsdaily.com/news/vietnamese-ev-maker-vinfast-purchases-former-mercedes-nissan-plant-promising-1000-jobs/",
+          "titel": "Vietnamese EV maker VinFast’s purchase of Aguascalientes plant promises 1,000 jobs in 2027 - Mexico News Daily",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://vietnamnet.vn/en/vingroup-drives-nearly-half-of-vn-index-gains-as-liquidity-remains-weak-2581000.html",
+          "titel": "Vingroup drives nearly half of VN-Index gains as liquidity remains weak - VietNamNet",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Klagen, Strafen oder Skandalen aus seriösen Quellen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Gewinn kommt laut Techcom Securities vor allem aus dem Immobilienverkauf in Vietnam, der die Verluste von VinFast ausgleicht. In Indien stammten 46 % der VinFast-Zulassungen von der verbundenen Taxi-Firma Green SM. Zudem hat der Konzern in 12 Monaten über 2,3 Mrd. US-Dollar über internationale Anleihen, Vorzugsaktien und Kredite aufgenommen.",
+      "quellen": [
+        {
+          "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html",
+          "titel": "Vietnamese billionaires grow $12.6B richer in 2026 - VnExpress International",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.msn.com/en-in/autos/general/vingroup-s-green-sm-drives-46-of-vinfast-s-ev-sales-in-india/ar-AA2kjqb8",
+          "titel": "Vingroup's Green SM drives 46% of VinFast's EV sales in India - Business Today (via MSN)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://vir.com.vn/vingroup-hosts-financial-institutions-for-three-day-lenders-tour-in-asia-167317.html",
+          "titel": "Vingroup hosts financial institutions for three-day lenders tour in Asia - Vietnam Investment Review",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Vingroup profitiert stark von Staatsprojekten: Hanoi will Anleihen über bis zu 121.667,3 Mrd. Dong ausgeben, um fünf U-Bahn-Linien zu bezahlen, die eine Vingroup-Firmengruppe ohne Ausschreibung baut. Das zeigt enge Nähe zur Politik und damit auch ein Risiko; Vietnam lockert zugleich geplante Benzin-Verbote.",
+      "quellen": [
+        {
+          "url": "https://www.rfa.org/vietnamese/trong-nuoc/2026/12/06/vingroup-du-an-vay-no-nguon-von/",
+          "titel": "Hà Nội đi vay nợ cho Vingroup làm đường sắt - RFA Tiếng Việt",
+          "datum": "2026-12-06"
+        },
+        {
+          "url": "https://www.eco-business.com/news/falling-ev-prices-in-vietnam-prompt-government-to-back-off-petrol-ban/",
+          "titel": "Falling EV prices in Vietnam prompt government to back off petrol ban - Eco-Business (Dialogue Earth)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "VinFast ist Marktführer bei Elektroautos auf den Philippinen und liegt in Indien auf Platz 4 und in Indonesien auf Platz 5. Mit VinMotion investiert der Konzern in Roboter; ob das Geld bringt, ist offen.",
+      "quellen": [
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/vinmotion-wins-award-ieee-ras-162700244.html",
+          "titel": "VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World's First Intercontinental Humanoid Robot Teleoperation Demonstration - VinMotion-Pressemitteilung (ACCESS Newswire via Yahoo Finance)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Eine neue Gesamtprognose von Vingroup wurde nicht gefunden. VinFast nennt für das 4. Quartal als wichtigste Aufgabe, wichtige Bauteile zu sichern und Produktionsausfälle zu vermeiden.",
+      "quellen": [
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+          "titel": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026 - VinFast-Pressemitteilung (PR Newswire, Company Announcement auf FT.com)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine öffentlich zitierbare Analysten-Einstufung mit Quelle gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Sehr starke Zahlen 2026 und viele neue Großprojekte im In- und Ausland. Dem stehen hohe Investitionen, anhaltende VinFast-Verluste, die Abhängigkeit vom vietnamesischen Immobilienmarkt und die enge Verbindung zu Staatsaufträgen gegenüber.",
+      "quellen": [
+        {
+          "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html",
+          "titel": "Vietnamese billionaires grow $12.6B richer in 2026 - VnExpress International",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://vir.com.vn/vingroup-hosts-financial-institutions-for-three-day-lenders-tour-in-asia-167317.html",
+          "titel": "Vingroup hosts financial institutions for three-day lenders tour in Asia - Vietnam Investment Review",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.rfa.org/vietnamese/trong-nuoc/2026/12/06/vingroup-du-an-vay-no-nguon-von/",
+          "titel": "Hà Nội đi vay nợ cho Vingroup làm đường sắt - RFA Tiếng Việt",
+          "datum": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (MSN-Nachdrucke über den MSN-Artikeltext lesbar); eine lesbare Konzern-Primärquelle fehlt (Quartalsabschluss gescannt, vingroup.net blockiert, Firmenpräsentation 12/2026 nur als Bild). Ziele, Ziele erreicht, Investitionen und Ausblick stützen sich daher nur noch auf die Alstom/Vingroup- und die VinFast-Pressemitteilung; Konzernzahlen und weitere Projekte stehen jetzt als Pressemeldung unter Nachrichten.",
+    "gestrichen": [
+      "Ziele erreicht: 'Konzernumsatz +122 % auf 372,5 Billionen Dong, Gewinn +477 % auf 43,7 Billionen Dong' – keine lesbare Firmenquelle (nur gescannte PDF), nur Presse; nach Nachrichten verschoben, Bewertung 2 -> 1",
+      "Ziele erreicht: Quelle 'Báo cáo tài chính hợp nhất Quý 3/2026 (vietstock PDF)' – gescannte PDF, Zahlen nicht lesbar",
+      "Investitionen: 'Investitionssumme Hạ Long Xanh 528.480 Mrd. Dong' – nur Presse, keine geöffnete Firmenquelle; nach Nachrichten verschoben",
+      "Investitionen: '200 fahrerlose U-Bahn-Züge' – Firmen-Pressemitteilung nennt bis zu 83 Züge plus Lizenz für 117 weitere; 200 nur in Presse (nach Nachrichten verschoben)",
+      "Investitionen: 'E-Auto-Werk auf den Philippinen (500 Mio. US-Dollar)' – Betrag nur in Presse (Philstar), VinFast-Mitteilung nennt keinen Betrag",
+      "Investitionen: 'Kultur- und Tourismusprojekt in Hanoi (über 18,12 Billionen Dong)' – nur Presse/Behördenangabe, keine Firmenquelle",
+      "Ausblick: 'über 2,3 Mrd. US-Dollar Finanzierung in 12 Monaten' – nur Presse (VIR); nach Abhängigkeit verschoben"
+    ]
+  }
+}

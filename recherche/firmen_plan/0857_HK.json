@@ -1,0 +1,204 @@
+{
+  "ticker": "0857.HK",
+  "name": "PetroChina",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Rohöl-Förderung 2026 von 941,3 Mio. Barrel",
+      "kategorie": "produktion",
+      "kennzahl": "Rohöl-Förderung 2026",
+      "zielwert": "941,3 Mio. Barrel",
+      "zahl": 941300000,
+      "einheit": "Barrel",
+      "zieljahr": 2026,
+      "ausgang": "Plan aus dem Jahresbericht 2025",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Bericht (28.10.2026) wurden in 9 Monaten 698,6 Mio. Barrel gefördert, rund drei Viertel des Jahresplans.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0329/2026032900005.pdf",
+        "titel": "PetroChina: Results Announcement for the Year Ended December 31, 2025 (HKEX-Mitteilung)",
+        "datum": "2026-03-29"
+      }
+    },
+    {
+      "was": "Erdgas-Förderung 2026 von 5.470,5 Mrd. Kubikfuß (verkaufsfähig)",
+      "kategorie": "produktion",
+      "kennzahl": "Erdgas-Förderung 2026",
+      "zielwert": "5.470,5 Mrd. Kubikfuß",
+      "zahl": 5470500000000,
+      "einheit": "Kubikfuß",
+      "zieljahr": 2026,
+      "ausgang": "Plan aus dem Jahresbericht 2025",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Bericht wurden in 9 Monaten 4.069,4 Mrd. Kubikfuß gefördert, rund drei Viertel des Jahresplans.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0329/2026032900005.pdf",
+        "titel": "PetroChina: Results Announcement for the Year Ended December 31, 2025 (HKEX-Mitteilung)",
+        "datum": "2026-03-29"
+      }
+    },
+    {
+      "was": "Öl und Gas zusammen 2026: 1.853,4 Mio. Barrel Öl-Äquivalent",
+      "kategorie": "produktion",
+      "kennzahl": "Öl- und Gas-Förderung 2026",
+      "zielwert": "1.853,4 Mio. boe",
+      "zahl": 1853400000,
+      "einheit": "Barrel Öl-Äquivalent",
+      "zieljahr": 2026,
+      "ausgang": "Plan aus dem Jahresbericht 2025",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Bericht kamen in 9 Monaten 1.376,8 Mio. Barrel Öl-Äquivalent zusammen; im 3. Quartal 1,3 % mehr als im 2. Quartal.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0329/2026032900005.pdf",
+        "titel": "PetroChina: Results Announcement for the Year Ended December 31, 2025 (HKEX-Mitteilung)",
+        "datum": "2026-03-29"
+      }
+    },
+    {
+      "was": "Rohöl-Verarbeitung in Raffinerien 2026 von 1.377,1 Mio. Barrel",
+      "kategorie": "produktion",
+      "kennzahl": "Rohöl-Verarbeitung 2026",
+      "zielwert": "1.377,1 Mio. Barrel",
+      "zahl": 1377100000,
+      "einheit": "Barrel",
+      "zieljahr": 2026,
+      "ausgang": "Plan aus dem Jahresbericht 2025",
+      "status": "hinten",
+      "status_grund": "Laut Q3-Bericht wurden in 9 Monaten 1.002,2 Mio. Barrel verarbeitet, etwas weniger als drei Viertel des Jahresplans.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0329/2026032900005.pdf",
+        "titel": "PetroChina: Results Announcement for the Year Ended December 31, 2025 (HKEX-Mitteilung)",
+        "datum": "2026-03-29"
+      }
+    },
+    {
+      "was": "Gewinn stabil steigern und Firmenwert stetig erhöhen (2026)",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn 2026",
+      "zielwert": "stabiles Wachstum",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "2025 als Basis",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Bericht stieg der Gewinn für die Aktionäre in 9 Monaten um 21,9 % auf 155.776 Mio. RMB.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+        "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+        "datum": "2026-08-30"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 279400000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (Schätzung)",
+      "text": "PetroChina plant 2026 Investitionen von 279.400 Mio. RMB, davon 220.800 Mio. RMB für Öl, Gas und neue Energie.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+        "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+        "datum": "2026-08-30"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": 47585000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Zwischendividende 2026 (0,26 RMB je Aktie)",
+      "text": "Die Zwischendividende 2026 von 0,26 RMB je Aktie kostet zusammen rund 47.585 Mio. RMB.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+        "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+        "datum": "2026-08-30"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "CN",
+      "ort": "Dushanzi, Tarim (Xinjiang)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Zweite Ethylen-Anlage mit 1,2 Mio. Tonnen pro Jahr samt grünem Demo-Projekt ist voll im kommerziellen Betrieb.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
+        "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Blue Ocean New Material (Polyolefin-Projekt)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Neues Werk für hochwertige Kunststoffe (Polyolefine): erste Teile wurden übergeben, die Inbetriebnahme läuft.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
+        "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Dalian, Insel Xizhong",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Neuer Raffinerie- und Chemie-Verbund von Dalian Petrochemical wird schrittweise vorangetrieben.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0329/2026032900005.pdf",
+        "titel": "PetroChina: Results Announcement for the Year Ended December 31, 2025 (HKEX-Mitteilung)",
+        "datum": "2026-03-29"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Fujian (LNG-Terminal)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Neues Flüssiggas-Terminal in Fujian mit Anschluss-Leitungen ist im Bau.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+        "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+        "datum": "2026-08-30"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Ordos (Innere Mongolei) und Nantong (Jiangsu)",
+      "art": "werk",
+      "betrag": 42000000000,
+      "waehrung": "CNY",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Laut Reuters zwei Ethylen-Anlagen mit je 1 Mio. Tonnen pro Jahr für zusammen 42 Mrd. Yuan, fertig bis 2030; noch nicht offiziell angekündigt.",
+      "quelle": {
+        "url": "https://www.manilatimes.net/2026/12/01/business/foreign-business/petrochina-building-two-ethylene-plants-for-63b/2480352",
+        "titel": "PetroChina building two ethylene plants for $6.3B (Reuters via The Manila Times)",
+        "datum": "2026-12-01"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

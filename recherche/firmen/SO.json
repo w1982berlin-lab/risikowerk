@@ -1,0 +1,268 @@
+{
+  "ticker": "SO",
+  "name": "Southern Company",
+  "stand": "2026-12-28",
+  "kurzprofil": "Southern Company ist einer der größten Strom- und Gasversorger der USA mit rund 9 Mio. Kunden im Südosten (u. a. Georgia Power, Alabama Power). Geld verdient die Firma vor allem mit staatlich regulierten Strom- und Gaspreisen.",
+  "interessen": [
+    "Strom für Rechenzentren",
+    "Gaskraftwerke und Kernkraft-Leistungssteigerung",
+    "Netzausbau",
+    "Großkunden-Verträge mit Mindestabnahme",
+    "Dividenden-Wachstum"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Southern Company peilt rund 8 % Gewinnwachstum je Aktie pro Jahr an, mit Luft nach oben. Der Fünf-Jahres-Investitionsplan von 81 Mrd. US-Dollar könnte auf bis zu 100 Mrd. steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000071/ex99-pressreleaseq32026.htm",
+          "titel": "Southern Company reports third-quarter 2026 earnings - Southern Company, SEC 8-K Exhibit 99 (Pressemitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/southern-companys-100-billion-spending-plan-puts-its-dividend-growth-to-the-test/",
+          "titel": "Southern Company's $100 Billion Spending Plan Puts Its Dividend Growth to the Test - 24/7 Wall St.",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-co-eyes-100b-spending-144520353.html",
+          "titel": "Southern Co. eyes $100B spending plan on natural gas, nuclear and other investments - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der bereinigte Gewinn je Aktie auf 1,94 US-Dollar nach 1,60 im Vorjahr und lag über der Erwartung von 1,71. Gründe waren warmes Wetter, mehr Kunden und mehr Verbrauch von Großkunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000071/ex99-pressreleaseq32026.htm",
+          "titel": "Southern Company reports third-quarter 2026 earnings - Southern Company, SEC 8-K Exhibit 99 (Pressemitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/southern-companys-100-billion-spending-plan-puts-its-dividend-growth-to-the-test/",
+          "titel": "Southern Company's $100 Billion Spending Plan Puts Its Dividend Growth to the Test - 24/7 Wall St.",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Zum Basisplan von 81 Mrd. US-Dollar kamen rund 4 Mrd. hinzu, u. a. für Gaskraftwerke und eine Gas-Pipeline; insgesamt könnten es fast 100 Mrd. werden. Zur Finanzierung gab die Firma im November Wandel-Einheiten über 1,75 Mrd. US-Dollar aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000071/ex99-pressreleaseq32026.htm",
+          "titel": "Southern Company reports third-quarter 2026 earnings - Southern Company, SEC 8-K Exhibit 99 (Pressemitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-co-eyes-100b-spending-144520353.html",
+          "titel": "Southern Co. eyes $100B spending plan on natural gas, nuclear and other investments - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/southern-wraps-1-75-billion-091154176.html",
+          "titel": "Southern (SO) Wraps Up $1.75 Billion Composite Units Offering With 35 Million Units - Yahoo Finance",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000082/0000092122-26-000082-index.htm",
+          "titel": "Southern Company Form 8-K (Equity Units) - SEC (Börsenmitteilung)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Chris Womack bleibt Chef. Zum 1. Januar 2027 wird Kim Greene Präsidentin für den Betrieb des ganzen Konzerns, Stan Connally übernimmt die Führung von Georgia Power – ein geordneter Umbau.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-company-aligns-leadership-operations-143000395.html",
+          "titel": "Southern Company aligns leadership, operations to serve growth, develop talent and prepare for the future - Southern Company via PR Newswire/Yahoo Finance (Pressemitteilung)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000071/ex99-pressreleaseq32026.htm",
+          "titel": "Southern Company reports third-quarter 2026 earnings - Southern Company, SEC 8-K Exhibit 99 (Pressemitteilung)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Georgia Power erhielt die Genehmigung für eine Vereinbarung mit Google, um Kernkraftwerke leistungsstärker zu machen. Außerdem baut die Firma Gaskraftwerke und das Gasnetz (Southeast Connector) aus.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-co-eyes-100b-spending-144520353.html",
+          "titel": "Southern Co. eyes $100B spending plan on natural gas, nuclear and other investments - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Starke Quartalszahlen und eine höhere Jahresprognose; die Aktie liegt 2026 über 15 % im Plus. Belastend: Demokraten gewannen die Mehrheit in Georgias Strom-Aufsicht, und eine Sammelklage nach einem Datenleck läuft.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/southern-companys-100-billion-spending-plan-puts-its-dividend-growth-to-the-test/",
+          "titel": "Southern Company's $100 Billion Spending Plan Puts Its Dividend Growth to the Test - 24/7 Wall St.",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/04/southern-company-is-up-more-than-15-this-year-but-1000-invested-a-decade-ago-is-worth-about-2000/",
+          "titel": "Southern Company Is Up More Than 15% This Year, but $1,000 Invested a Decade Ago Is Worth About $2,000 - 24/7 Wall St.",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-co-eyes-100b-spending-144520353.html",
+          "titel": "Southern Co. eyes $100B spending plan on natural gas, nuclear and other investments - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/lawsuit-accuses-southern-co-failing-161900407.html",
+          "titel": "Lawsuit accuses Southern Co. of failing to protect private data in 400,000-account breach - Yahoo News",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Eine Sammelklage wirft Southern Company vor, Kundendaten nicht geschützt zu haben; betroffen waren rund 400.000 Konten, davon 300.000 bei Georgia Power.",
+      "quellen": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/lawsuit-accuses-southern-co-failing-161900407.html",
+          "titel": "Lawsuit accuses Southern Co. of failing to protect private data in 400,000-account breach - Yahoo News",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Geschäft hängt stark vom Südosten der USA und vor allem von Georgia ab. Bei Rechenzentren sind 21 Gigawatt Verträge unterschrieben; Mindestrechnungen decken laut Firma mindestens 100 % der neuen Kosten, auch wenn der Verbrauch langsamer steigt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-co-eyes-100b-spending-144520353.html",
+          "titel": "Southern Co. eyes $100B spending plan on natural gas, nuclear and other investments - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/southern-companys-100-billion-spending-plan-puts-its-dividend-growth-to-the-test/",
+          "titel": "Southern Company's $100 Billion Spending Plan Puts Its Dividend Growth to the Test - 24/7 Wall St.",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Nach Ärger über hohe Strompreise gewannen Demokraten in Georgia das Gouverneursamt und die Mehrheit in der Strom-Aufsicht (PSC). Die Aufsicht beschloss zudem, dass Rechenzentren und Großkunden einen größeren Teil der Kosten tragen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-co-eyes-100b-spending-144520353.html",
+          "titel": "Southern Co. eyes $100B spending plan on natural gas, nuclear and other investments - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/georgia-power-deal-shifts-more-000643959.html",
+          "titel": "Georgia Power deal shifts more energy costs onto data centers - Georgia Recorder via Yahoo News",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://markets.businessinsider.com/news/stocks/southern-company-price-target-raised-to-98-from-93-at-truist-1036801223",
+          "titel": "Southern Company price target raised to $98 from $93 at Truist - Business Insider/TipRanks",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Als regionaler, regulierter Versorger hat Southern Company kaum direkte Konkurrenz. Der KI- und Rechenzentrums-Boom ist vor allem eine Chance: Der Stromverbrauch von Rechenzentren stieg um 59 %.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/southern-companys-100-billion-spending-plan-puts-its-dividend-growth-to-the-test/",
+          "titel": "Southern Company's $100 Billion Spending Plan Puts Its Dividend Growth to the Test - 24/7 Wall St.",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000071/ex99-pressreleaseq32026.htm",
+          "titel": "Southern Company reports third-quarter 2026 earnings - Southern Company, SEC 8-K Exhibit 99 (Pressemitteilung)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Der Finanzchef erwartet für 2026 einen bereinigten Gewinn von 4,70 US-Dollar je Aktie, 0,10 US-Dollar über dem oberen Ende der ursprünglichen Spanne. Auch für 2027 und 2028 sieht er Spielraum, das obere Ende der Prognose anzuheben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000071/ex99-pressreleaseq32026.htm",
+          "titel": "Southern Company reports third-quarter 2026 earnings - Southern Company, SEC 8-K Exhibit 99 (Pressemitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/southern-companys-100-billion-spending-plan-puts-its-dividend-growth-to-the-test/",
+          "titel": "Southern Company's $100 Billion Spending Plan Puts Its Dividend Growth to the Test - 24/7 Wall St.",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Truist hob das Kursziel auf 98 US-Dollar (vorher 93), bleibt aber bei 'Halten' und erwartet viel Aufmerksamkeit für die Politik in Georgia.",
+      "quellen": [
+        {
+          "url": "https://markets.businessinsider.com/news/stocks/southern-company-price-target-raised-to-98-from-93-at-truist-1036801223",
+          "titel": "Southern Company price target raised to $98 from $93 at Truist - Business Insider/TipRanks",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Southern Company wächst dank Rechenzentren kräftig, hat die Prognose angehoben und viele Verträge mit Mindestabnahme. Dem stehen gleich große Risiken gegenüber, daher neutral: Risiken sind die neue politische Mehrheit in Georgias Aufsicht, der riesige, teils über neue Aktien finanzierte Investitionsplan und eine Datenleck-Klage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000071/ex99-pressreleaseq32026.htm",
+          "titel": "Southern Company reports third-quarter 2026 earnings - Southern Company, SEC 8-K Exhibit 99 (Pressemitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/southern-co-eyes-100b-spending-144520353.html",
+          "titel": "Southern Co. eyes $100B spending plan on natural gas, nuclear and other investments - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/southern-companys-100-billion-spending-plan-puts-its-dividend-growth-to-the-test/",
+          "titel": "Southern Company's $100 Billion Spending Plan Puts Its Dividend Growth to the Test - 24/7 Wall St.",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://markets.businessinsider.com/news/stocks/southern-company-price-target-raised-to-98-from-93-at-truist-1036801223",
+          "titel": "Southern Company price target raised to $98 from $93 at Truist - Business Insider/TipRanks",
+          "datum": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Prognose-Zahlen (4,70 US-Dollar, 8 % Wachstum, 81/100 Mrd.) stehen wirklich im geöffneten 24/7-Wall-St.-Text bzw. in Utility Dive. Nicht öffenbare Quellen (Bizjournals, zwei MarketScreener-Meldungen) und die daran hängenden Aussagen wurden gestrichen. Das Mittel der Bereiche liegt nur bei gut +0,3, daher Gesamturteil von +1 auf 0 gesenkt.",
+    "gestrichen": [
+      "politik: 'die Aktie fiel danach' – nur in Bizjournals-Artikel, Seite gesperrt (403)",
+      "nachrichten_90t/politik: Quelle Bizjournals (403) entfernt, Wahlergebnis durch Utility-Dive-Artikel belegt",
+      "analysten: Morgan Stanley 'Untergewichten' und Mizuho-Kurszielsenkung – MarketScreener-Seiten nicht öffenbar (Bot-Sperre)"
+    ]
+  }
+}

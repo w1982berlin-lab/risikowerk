@@ -1,0 +1,290 @@
+{
+  "ticker": "DHR",
+  "name": "Danaher",
+  "stand": "2026-12-28",
+  "kurzprofil": "Danaher ist ein großer US-Konzern für Biotechnologie, Labortechnik und Diagnostik (z. B. Cytiva, Beckman Coulter, Leica Biosystems und inzwischen Masimo). Geld verdient die Firma vor allem mit Verbrauchsmaterial, Geräten und Tests für Pharmafirmen, Forschungslabore und Kliniken.",
+  "interessen": [
+    "Bioprocessing (Herstellung von Biotech-Medikamenten)",
+    "KI-gestützte Laborgeräte mit Microsoft und Nvidia",
+    "Diagnostik und Krebs-Pathologie",
+    "Zukäufe (Masimo, StatLab)",
+    "Effizienz durch das Danaher Business System"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Die neue CEO Julie Sawyer Montgomery will Danaher zum führenden Anbieter in Life Sciences und Diagnostik machen, der Marktanteile gewinnt und dauerhaft profitabel wächst. Dazu dient auch ein langfristiges Wachstumsprogramm mit besonderen Aktienprämien für das Management.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+          "titel": "Danaher Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312526330652/d161342d8k.htm",
+          "titel": "Danaher Form 8-K: Julie Sawyer Montgomery wird President und CEO - SEC",
+          "datum": "2026-08-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Das 3. Quartal lief besser als erwartet: Umsatz +8,5 % auf 6,6 Mrd. US-Dollar, bereinigter Gewinn je Aktie +11,5 % auf 2,11 US-Dollar und 1,6 Mrd. US-Dollar freier Cashflow. Ohne Atemwegstests wuchs der Kernumsatz um 5,5 %, insgesamt nur um 3,0 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+          "titel": "Danaher Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/stephen-mandels-lone-pine-opened-a-4-9-million-share-danaher-position-worth-about-1-1-billion/",
+          "titel": "Stephen Mandel's Lone Pine Opened a 4.9 Million Share Danaher Position Worth About $1.1 Billion - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Danaher gab im 3. Quartal 433 Mio. US-Dollar für Forschung und Entwicklung aus und kaufte StatLab für rund 1,4 Mrd. US-Dollar. Mit Microsoft und Nvidia entwickelt die Firma KI-gestützte Laborgeräte und plant ein erstes KI-gesteuertes autonomes Labor.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm",
+          "titel": "Danaher Form 10-Q für das 3. Quartal 2026 - SEC",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/danaher-collaborates-with-microsoft-to-make-scientific-instruments-agentically-connected-and-laboratories-more-intelligent-302946263.html",
+          "titel": "Danaher Collaborates with Microsoft to Make Scientific Instruments Agentically Connected and Laboratories More Intelligent - PR Newswire (Pressemitteilung)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.genengnews.com/topics/artificial-intelligence/danaher-nvidia-combine-lab-instrumentation-and-ai-to-advance-autonomous-science/",
+          "titel": "Danaher, Nvidia Combine Lab Instrumentation and AI to Advance Autonomous Science - GEN",
+          "datum": "2026-10-16"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Seit 1. Oktober 2026 ist Julie Sawyer Montgomery CEO, Vorgänger Rainer Blair blieb bis Jahresende Berater. Ab 1. Januar übernehmen Chris Riley die Diagnostik und Pierre-Alain Ruffieux die Biotechnologie mit Cytiva; außerdem kamen zwei neue Direktoren in den Verwaltungsrat.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312526330652/d161342d8k.htm",
+          "titel": "Danaher Form 8-K: Julie Sawyer Montgomery wird President und CEO - SEC",
+          "datum": "2026-08-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/danaher-announces-leadership-appointments-diagnostics-133000820.html",
+          "titel": "Danaher Announces Leadership Appointments for Diagnostics and Biotechnology Businesses - PR Newswire (via Yahoo Finance)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000193/dhr-20261009.htm",
+          "titel": "Danaher Form 8-K: neue Direktoren, Verzicht der Gründer auf Aktienzuteilung - SEC",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Am 28. September 2026 übernahm die Tochter Leica Biosystems den Pathologie-Zulieferer StatLab für rund 1,4 Mrd. US-Dollar. Zukäufe steigerten den Diagnostik-Umsatz im 3. Quartal deutlich (Sparte +17,0 %, davon 16,5 Punkte durch Zukäufe); dazu gehört der für rund 9,8 Mrd. US-Dollar gekaufte Medizintechnik-Hersteller Masimo.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm",
+          "titel": "Danaher Form 10-Q für das 3. Quartal 2026 - SEC",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.scientistlive.com/leica-biosystems-completes-acquisition-of-statlab-to-improve-precision-cancer-diagnoses/",
+          "titel": "Leica Biosystems has acquired StatLab to boost and personalise cancer treatments - Scientist Live",
+          "datum": "2026-10-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+          "titel": "Danaher Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://thenextweb.com/news/supreme-court-apple-watch-import-ban-masimo",
+          "titel": "US Supreme Court rejects Apple's appeal over Apple Watch import ban - The Next Web",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Die Tochter Cepheid streicht bis Jahresende in Kalifornien 67 Stellen, vor allem Wissenschaftler und Ingenieure. Laut Firma ist das normale Geschäftsplanung; frühere Abbaurunden hingen mit sinkenden Verkäufen von Atemwegstests zusammen.",
+      "quellen": [
+        {
+          "url": "https://www.medtechdive.com/news/danahers-cepheid-business-to-lay-off-67-people-in-california/874389/",
+          "titel": "Danaher's Cepheid business to lay off 67 people in California - MedTech Dive",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Mit Microsoft baut Danaher eine KI-Agenten-Plattform für Laborgeräte; erste Anwendung ist der MetaXpress Acquire AI Assistant, weitere KI-Geräte sind für 2027 geplant. Mit Nvidia arbeitet Danaher daran, KI direkt in Messgeräte einzubauen.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/danaher-collaborates-with-microsoft-to-make-scientific-instruments-agentically-connected-and-laboratories-more-intelligent-302946263.html",
+          "titel": "Danaher Collaborates with Microsoft to Make Scientific Instruments Agentically Connected and Laboratories More Intelligent - PR Newswire (Pressemitteilung)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.genengnews.com/topics/artificial-intelligence/danaher-nvidia-combine-lab-instrumentation-and-ai-to-advance-autonomous-science/",
+          "titel": "Danaher, Nvidia Combine Lab Instrumentation and AI to Advance Autonomous Science - GEN",
+          "datum": "2026-10-16"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Gute Quartalszahlen mit höherer Prognose, die Microsoft-Partnerschaft und neue Kaufempfehlungen prägten die letzten Monate. Der Investor Lone Pine kaufte Danaher-Aktien für rund 1,1 Mrd. US-Dollar; die Aktie stieg im letzten Monat um 4,63 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+          "titel": "Danaher Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/danaher-collaborates-with-microsoft-to-make-scientific-instruments-agentically-connected-and-laboratories-more-intelligent-302946263.html",
+          "titel": "Danaher Collaborates with Microsoft to Make Scientific Instruments Agentically Connected and Laboratories More Intelligent - PR Newswire (Pressemitteilung)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/stephen-mandels-lone-pine-opened-a-4-9-million-share-danaher-position-worth-about-1-1-billion/",
+          "titel": "Stephen Mandel's Lone Pine Opened a 4.9 Million Share Danaher Position Worth About $1.1 Billion - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/danaher-dhr-outlook-improved-bioprocessing-184955568.html",
+          "titel": "Danaher (DHR) Outlook Improved as Bioprocessing Orders and Core Businesses Rebound - Yahoo Finance",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine größeren neuen Klagen gegen Danaher gefunden. Im Patentstreit der Tochter Masimo mit Apple lehnte der Oberste US-Gerichtshof Apples Berufung ab; Schadenersatz-Verfahren laufen weiter.",
+      "quellen": [
+        {
+          "url": "https://thenextweb.com/news/supreme-court-apple-watch-import-ban-masimo",
+          "titel": "US Supreme Court rejects Apple's appeal over Apple Watch import ban - The Next Web",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Wachstumsmärkte machen rund 31 % des Umsatzes aus, China wuchs im 3. Quartal im hohen einstelligen Bereich. Der Rückgang bei Atemwegstests belastet weiter, im 4. Quartal kostet er etwa 150 Basispunkte Wachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm",
+          "titel": "Danaher Form 10-Q für das 3. Quartal 2026 - SEC",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+          "titel": "Danaher Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Danaher nennt Unsicherheit durch Zölle und Gesundheitspolitik als Risiko; Zoll-Rückerstattungen an Kunden senkten den Umsatz im 3. Quartal um 1,0 %. Die Nachfrage von Universitäten und Behörden besserte sich, blieb aber insgesamt schwach.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm",
+          "titel": "Danaher Form 10-Q für das 3. Quartal 2026 - SEC",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Hauptkonkurrent ist Thermo Fisher, der wie Eli Lilly mit Nvidia bei KI zusammenarbeitet. Danaher hält mit eigenen KI-Partnerschaften (Microsoft, Nvidia) dagegen; laut Wells Fargo wird Danaher mit 2 % Abschlag zu Thermo Fisher bewertet statt wie früher mit Aufschlag.",
+      "quellen": [
+        {
+          "url": "https://www.fiercebiotech.com/medtech/danaher-teams-microsoft-boost-experimental-execution",
+          "titel": "Danaher teams up with Microsoft to boost 'experimental execution' - Fierce Biotech",
+          "datum": "2026-11-22"
+        },
+        {
+          "url": "https://www.genengnews.com/topics/artificial-intelligence/danaher-nvidia-combine-lab-instrumentation-and-ai-to-advance-autonomous-science/",
+          "titel": "Danaher, Nvidia Combine Lab Instrumentation and AI to Advance Autonomous Science - GEN",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/danaher-stock-wells-fargo-starts-coverage-with-300-target/70662838",
+          "titel": "Danaher stock: Wells Fargo starts coverage with $300 target - AD HOC NEWS (nach Investing.com)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Danaher hob die Jahresprognose für den bereinigten Gewinn je Aktie auf 8,57–8,62 US-Dollar an (vorher 8,45–8,60). Im 4. Quartal soll der Kernumsatz ohne Atemwegstests um 4–5 % wachsen, insgesamt um etwa 3 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+          "titel": "Danaher Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Mehrere Kaufempfehlungen: Truist startete mit 'Kaufen' und 275 US-Dollar Kursziel, Wells Fargo mit 'Overweight' und 300 US-Dollar. HSBC (260) und BofA (270) bestätigten 'Kaufen'.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/21/monday-big-wall-street-calls-from-stocks-like-nvidia.html",
+          "titel": "Here are Monday's biggest analyst calls: ... - CNBC",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/danaher-stock-wells-fargo-starts-coverage-with-300-target/70662838",
+          "titel": "Danaher stock: Wells Fargo starts coverage with $300 target - AD HOC NEWS (nach Investing.com)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/DHR/pressreleases/9240930/hsbc-reaffirms-their-buy-rating-on-danaher-dhr/",
+          "titel": "HSBC Reaffirms Their Buy Rating on Danaher (DHR) - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Danaher erholt sich: Bioprocessing und Kerngeschäft wachsen wieder, die Prognose wurde erhöht und die neue Führung setzt auf KI und Zukäufe. Risiken sind schwache Atemwegstests, Zölle, Schulden aus dem Masimo-Kauf und starke Konkurrenz durch Thermo Fisher.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+          "titel": "Danaher Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/danaher-dhr-outlook-improved-bioprocessing-184955568.html",
+          "titel": "Danaher (DHR) Outlook Improved as Bioprocessing Orders and Core Businesses Rebound - Yahoo Finance",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm",
+          "titel": "Danaher Form 10-Q für das 3. Quartal 2026 - SEC",
+          "datum": "2026-10-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen selbst geöffnet (SEC 8-K/10-Q, Pressemitteilungen, MedTech Dive, CNBC, Analysten-Meldungen); Quartalszahlen, Prognose und alle Kursziele (Truist 275, Wells Fargo 300, HSBC 260, BofA 270) stehen im geöffneten Text. Eine selbst gerechnete Quote und zwei ungenaue Details wurden gestrichen bzw. korrigiert; das Gesamturteil bleibt leicht positiv.",
+    "gestrichen": [
+      "Investitionen: 'Forschung 6,6 % vom Umsatz' – Prozentzahl steht nicht im 10-Q, selbst gerechnet",
+      "Stellen: 'bis 28. Dezember 2026' – Quelle nennt nur 'bis Jahresende'; korrigiert",
+      "Produkte: 'ausgewählte Messgeräte' – Einschränkung steht nicht in der Quelle; umformuliert"
+    ]
+  }
+}

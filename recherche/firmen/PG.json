@@ -1,0 +1,378 @@
+{
+  "ticker": "PG",
+  "name": "Procter & Gamble",
+  "stand": "2026-12-28",
+  "kurzprofil": "Procter & Gamble ist der weltgrößte Hersteller von Haushalts- und Pflegeprodukten (z. B. Ariel, Pampers, Gillette, Oral-B). Geld verdient die Firma mit dem Verkauf dieser Marken in Supermärkten und online weltweit.",
+  "interessen": [
+    "Automatisierung der Fabriken",
+    "KI im Marketing und in der Lieferkette",
+    "Hautpflege/Dermokosmetik (Drmtlgy) und Nahrungsergänzung (Thorne)",
+    "Digitaler Handel",
+    "Kostenersparnis bis 10 Mrd. US-Dollar"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Am Investorentag nannte P&G Einsparungen von bis zu 10 Mrd. US-Dollar durch Produktivität und Automatisierung. Im Geschäftsjahr 2027 will die Firma über 10 Mrd. US-Dollar Dividende zahlen und für rund 5 Mrd. eigene Aktien zurückkaufen.",
+      "quellen": [
+        {
+          "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+          "titel": "P&G Announces Fiscal Year 2027 First Quarter Results - P&G Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/procter-gamble-targets-up-10-billion-productivity-savings-cfo-says-2026-11-19/",
+          "titel": "Procter & Gamble targets up to $10 billion in productivity savings as costs stack up - Reuters",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4970790-the-procter-and-gamble-company-pg-analyst-investor-day-slideshow",
+          "titel": "The Procter & Gamble Company (PG) Analyst/Investor Day - Slideshow (PG) 2026-11-21 - Seeking Alpha",
+          "datum": "2026-11-21"
+        },
+        {
+          "url": "https://pluang.com/en/news-feed/procter-gamble-rencanakan-kembalikan-15-miliar-pemegang-saham-fiskal-2027-2",
+          "titel": "Procter & Gamble plans $15B shareholder returns in 2027 amid modest earnings growth forecast. - Pluang",
+          "datum": "2026-11-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 1. Geschäftsquartal stieg der Umsatz um 4 % (auch organisch) auf 23,3 Mrd. US-Dollar und lag über den Erwartungen; der Kern-Gewinn je Aktie stieg nur um 1 %. Die Dividende wurde zum 70. Mal in Folge erhöht.",
+      "quellen": [
+        {
+          "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+          "titel": "P&G Announces Fiscal Year 2027 First Quarter Results - P&G Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://us.pg.com/blogs/pg-earnings-first-quarter-2027/",
+          "titel": "P&G Announces First Quarter Results for Fiscal Year 26/27 - Procter & Gamble",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/22/procter-gamble-pg-q1-2027-earnings.html",
+          "titel": "Procter & Gamble earnings beat as sales rise 4%, boosted by laundry and home products - CNBC",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://cosmeticsbusiness.com/procter-gamble-sales-top-23-bn-q1-2027",
+          "titel": "Procter & Gamble sales top $23.3 billion in strong Q1 2027 - Cosmetics Business",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-nearly-26-raised-124722671.html",
+          "titel": "Procter & Gamble Is Up Nearly 26% This Year and Has Raised Its Dividend for 70 Straight Years - Yahoo Finance",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "P&G investiert in 'Supply 3.0' (automatisierte Fabriken mit mehr Schichten ohne Menschen) und in KI für Marketing und Daten; die Sachinvestitionen sollen 4,5–5,5 % des Umsatzes betragen. Dafür wurden auch neue Anleihen über 4 Mrd. US-Dollar ausgegeben.",
+      "quellen": [
+        {
+          "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+          "titel": "P&G Announces Fiscal Year 2027 First Quarter Results - P&G Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://supplychaindigital.com/news/procter-gamble-to-scale-ai-and-supply-3-0-for-cpg-growth",
+          "titel": "Procter & Gamble To Scale AI And Supply 3.0 For CPG Growth - Supply Chain Digital",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.businesstimes.com.sg/companies-markets/consumer-healthcare/procter-gamble-increase-factory-shifts-without-humans-cut-costs",
+          "titel": "Procter & Gamble to increase factory shifts without humans to cut costs - The Business Times",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://consumergoods.com/procter-gamble-uses-unified-ai-activate-200-terabytes-daily-data-consumer-first-engine",
+          "titel": "Procter & Gamble Uses Unified AI to Activate 200 Terabytes of Daily Data in Consumer-First Engine - Consumer Goods Technology",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-procter-gamble-pg-mean-042457405.html",
+          "titel": "What Does Procter & Gamble (PG) Mean By Raising $4 Billion In Debt? - Yahoo Finance",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Shailesh Jejurikar ist CEO. CEO und Finanzchef Andre Schulten verkauften Aktien in Millionenhöhe, was bei Managern üblich ist.",
+      "quellen": [
+        {
+          "url": "https://uk.investing.com/news/stock-market-news/form-4-procter--gamble-shailesh-jejurikar-director-chairman-president-and-ceo-for-21-december-93CH-5047466",
+          "titel": "Form 4 Procter & Gamble: Shailesh Jejurikar (Director, Chairman, President and CEO) For: 21 December - Investing.com UK",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.investing.com/news/insider-trading-news/procter--gamble-ceo-sells-63m-in-stock-93CH-4995892",
+          "titel": "Procter & Gamble CEO sells $6.3M in stock - Investing.com",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.investing.com/news/insider-trading-news/procter--gamble-cfo-andre-schulten-sells-518m-in-stock-93CH-5012856",
+          "titel": "Procter & Gamble CFO Andre Schulten sells $5.18M in stock - Investing.com",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "P&G kauft die Hautpflegemarke Drmtlgy und baut die übernommene Firma Thorne (Nahrungsergänzung, ca. 3,8 Mrd. US-Dollar) aus. Fabrik-Anlagen in Pakistan gehen an Colgate-Palmolive.",
+      "quellen": [
+        {
+          "url": "https://cosmeticsbusiness.com/procter-gamble-to-acquire-drmtlgy-expanding-dermocosmetics",
+          "titel": "Procter & Gamble to acquire Drmtlgy expanding dermocosmetics presence - Cosmetics Business",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://insights.citeline.com/hbw-insight/beauty/business/earnings/pg-to-bolster-thornes-growth-without-taking-the-reins-cfo-L3OTQ3FMLVGR7NOMWVSAH4ZYWY/",
+          "titel": "P&G To Bolster Thorne’s Growth Without Taking Reins – CFO - HBW Insight",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/media-advertising/articles/thorne-brand-platform-led-3-170000673.html",
+          "titel": "How Thorne built a brand platform ahead of $3.8B P&G deal — and what’s next - Yahoo Finance",
+          "datum": "2026-09-29"
+        },
+        {
+          "url": "https://profit.pakistantoday.com.pk/2026/12/07/colgate-palmolive-secures-ccp-approval-to-acquire-pandgs-manufacturing-assets-in-pakistan",
+          "titel": "Colgate-Palmolive secures CCP approval to acquire P&G’s manufacturing assets in Pakistan - Profit by Pakistan Today",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Bis 2030 sollen 20–30 % der Stellen in Fabriken und Logistik wegfallen, weil mehr automatisiert wird. Für die Firma senkt das Kosten, für Beschäftigte ist es schlecht.",
+      "quellen": [
+        {
+          "url": "https://www.streetinsider.com/Corporate+News/Procter+%26+Gamble+to+cut+up+to+30%25+of+manufacturing+workforce+by+2030/27376663.html",
+          "titel": "Procter & Gamble to cut up to 30% of manufacturing workforce by 2030 - StreetInsider",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://qz.com/procter-gamble-supply-chain-jobs-cuts-automation-112026",
+          "titel": "Procter & Gamble is cutting up to 30% of its supply-chain jobs by 2030 - Quartz",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.wsws.org/en/articles/2026/12/08/ncpe-d08.html",
+          "titel": "Procter & Gamble to cut 20 to 30 percent of product supply workforce as it accelerates AI and automation - World Socialist Web Site",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "P&G meldet einen Durchbruch bei Zahnpasta (Schutz wie Zinnfluorid) und nutzt ein neues KI-gestütztes Marken-System. Beauty wuchs im Quartal um 6,4 %.",
+      "quellen": [
+        {
+          "url": "https://cen.acs.org/business/consumer-products/pg-claims-toothpaste-breakthrough-par/104/web/2026/11",
+          "titel": "P&G claims toothpaste breakthrough on par with stannous fluoride - Chemical & Engineering News",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/",
+          "titel": "How P&G’s new brand operating system scales marketing with agentic AI - Marketing Dive",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://ouispeakfashion.com/procter-gamble-q1-fy2027-beauty-sales/",
+          "titel": "P&G Beauty Sales Rise 6.4% as Volume and Premium Mix Drive Growth - Oui Speak Fashion",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Gute Zahlen, Investorentag mit Sparplänen und mehrere Hochstufungen; die Aktie stieg in drei Monaten um rund 20 % und erreichte ein 52-Wochen-Hoch.",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/zacks:3962c9f4d094b:0-procter-gamble-gains-20-in-3-months-is-it-still-worth-buying/",
+          "titel": "Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying? - TradingView",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-hits-52-week-122300621.html",
+          "titel": "Procter & Gamble Hits 52-Week High: Should You Buy Now or Wait? - Yahoo Finance",
+          "datum": "2026-11-26"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/procter--gamble-stock-rating-upgraded-by-td-cowen-on-turnaround-signs-93CH-5055056",
+          "titel": "Procter & Gamble stock rating upgraded by TD Cowen on turnaround signs - Investing.com",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Eine Sammelklage wirft P&G irreführende Werbung für Crest- und Oral-B-Zahnpasta vor. Die US-Werbeaufsicht NAD gab im Streit mit Dove (Unilever) dem Konkurrenten recht.",
+      "quellen": [
+        {
+          "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/procter-gamble-class-action-lawsuit-and-settlement-news/procter-gamble-falsely-advertises-crest-oral-b-toothpastes-as-curing-gum-damage-class-action-claims/",
+          "titel": "Procter & Gamble Falsely Advertises Crest, Oral-B Toothpastes As Curing Gum Damage, Class Action Claims - Top Class Actions",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://insights.citeline.com/hbw-insight/conferences/national-advertising-division/nad-backs-doves-24-hr-moisture-claims-rejects-pg-challenge-of-study-design-RW5AQM4HK5AQROC5PWA5XIUYQU/",
+          "titel": "NAD Backs Dove’s 24-Hour Moisture Claims, Rejects P&G Challenge Of Study Design - HBW Insight",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Wichtigster Markt sind die USA; der Finanzchef warnt, die guten US-Verkäufe nicht zu überbewerten. Große Händler sind wichtig, P&G baut die Zusammenarbeit mit ihnen aus.",
+      "quellen": [
+        {
+          "url": "https://www.nasdaq.com/articles/procter-gamble-sees-share-gains-cfo-warns-against-reading-too-much-us-sales",
+          "titel": "Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales - Nasdaq",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://us.pg.com/blogs/investor-day-building-stronger-holistic-retail-partnerships/",
+          "titel": "Growing Together: How P&G Is Building Stronger, Holistic Retail Partnerships - Procter & Gamble",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Höhere Rohstoff- und Energiekosten (rund 1,4 Mrd. US-Dollar Belastung) und Zölle verteuern die Herstellung; P&G hat die Kosten-Prognose angehoben.",
+      "quellen": [
+        {
+          "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+          "titel": "P&G Announces Fiscal Year 2027 First Quarter Results - P&G Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.biggo.com/news/US_PG_2026-10-22",
+          "titel": "[The Procter & Gamble Q1 2027 Earnings Call] P&G Posts 4% Organic Growth as Volume Surges 2.4%, but $1.4 Billion Commodity Headwind Clouds Full-Year Outlook - BigGo Finance",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://journalrecord.com/2026/10/22/procter-gamble-rising-costs-fiscal-2027-profit-outlook/",
+          "titel": "P&G raises cost outlook as quarterly sales beat estimates - The Journal Record",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://simplywall.st/stocks/us/food-beverage-tobacco/nasdaq-cpb/campbells/news/3-consumer-staples-stocks-with-pricing-power-as-tariffs-rais",
+          "titel": "3 Consumer Staples Stocks With Pricing Power as Tariffs Raise Costs - Simply Wall St",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Starke Konkurrenz durch Unilever (Dove) und Colgate. P&G gewinnt laut eigener Aussage Marktanteile und nutzt KI vor allem zur Kostensenkung und für Werbung.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/transcripts/procter--gamble-at-morgan-stanley-conference-share-gains-build-93CH-5061844",
+          "titel": "Procter & Gamble at Morgan Stanley conference: share gains build - Investing.com",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://insights.citeline.com/hbw-insight/conferences/national-advertising-division/nad-backs-doves-24-hr-moisture-claims-rejects-pg-challenge-of-study-design-RW5AQM4HK5AQROC5PWA5XIUYQU/",
+          "titel": "NAD Backs Dove’s 24-Hour Moisture Claims, Rejects P&G Challenge Of Study Design - HBW Insight",
+          "datum": "2026-11-09"
+        },
+        {
+          "url": "https://www.storyboard18.com/brand-marketing/pg-targets-1-billion-in-digital-commerce-sales-by-fy29-ws-l-115533.htm",
+          "titel": "P&G scales AI-led marketing and quick commerce, targets 30% digital sales growth through FY29 - Storyboard18",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "P&G hat die Umsatz-Prognose nur wegen des Thorne-Kaufs auf +2–4 % erhöht; organisch bleibt sie bei +1–3 %. Beim Kern-Gewinn je Aktie werden wegen höherer Kosten nur 0–3 % Plus erwartet.",
+      "quellen": [
+        {
+          "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+          "titel": "P&G Announces Fiscal Year 2027 First Quarter Results - P&G Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pg-raises-sales-outlook-thorne-153400819.html",
+          "titel": "PG Raises Sales Outlook as Thorne Acquisition Adds Growth Potential - Yahoo Finance",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://demokratis.co.id/en/procter-gamble-raises-sales-forecast",
+          "titel": "Procter and Gamble Raises Sales Forecast After Quarterly Revenue Beats Estimates - Demokratis.co.id",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://pluang.com/en/news-feed/procter-gamble-rencanakan-kembalikan-15-miliar-pemegang-saham-fiskal-2027-2",
+          "titel": "Procter & Gamble plans $15B shareholder returns in 2027 amid modest earnings growth forecast. - Pluang",
+          "datum": "2026-11-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Mehrere Hochstufungen und höhere Kursziele: TD Cowen auf 'Kaufen' (193 US-Dollar), Citigroup 205, Jefferies 196, RBC 195.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/procter--gamble-stock-rating-upgraded-by-td-cowen-on-turnaround-signs-93CH-5055056",
+          "titel": "Procter & Gamble stock rating upgraded by TD Cowen on turnaround signs - Investing.com",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:c686fe9998145:0-citigroup-maintains-procter-gamble-at-buy-raises-price-target-to-205-from-190/",
+          "titel": "Citigroup maintains Procter & Gamble at Buy, raises price target to $205 from $190 - TradingView",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1007917716/jefferies-maintains-procter-gamble-pgus-with-buy-rating-raises-target",
+          "titel": "Jefferies Maintains Procter & Gamble(PG.US) With Buy Rating, Raises Target Price to $196 - Moomoo",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.marketscreener.com/news/rbc-raises-price-target-on-procter-gamble-to-195-from-181-keeps-outperform-rating-ce7851d3db80fe23",
+          "titel": "RBC Raises Price Target on Procter & Gamble to $195 From $181, Keeps Outperform Rating - marketscreener.com",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Stabile Firma mit wieder besserem Wachstum, höherer Prognose und klaren Sparplänen durch Automatisierung. Risiken sind steigende Rohstoffkosten, Zölle und eine eher hohe Bewertung nach dem Kursanstieg.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/22/procter-gamble-pg-q1-2027-earnings.html",
+          "titel": "Procter & Gamble earnings beat as sales rise 4%, boosted by laundry and home products - CNBC",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/procter-gamble-targets-up-10-billion-productivity-savings-cfo-says-2026-11-19/",
+          "titel": "Procter & Gamble targets up to $10 billion in productivity savings as costs stack up - Reuters",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.biggo.com/news/US_PG_2026-10-22",
+          "titel": "[The Procter & Gamble Q1 2027 Earnings Call] P&G Posts 4% Organic Growth as Volume Surges 2.4%, but $1.4 Billion Commodity Headwind Clouds Full-Year Outlook - BigGo Finance",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/CL/pressreleases/8921775/is-pg-worth-buying-as-growth-improves-but-its-valuation-stays-rich/",
+          "titel": "Is PG Worth Buying as Growth Improves but Its Valuation Stays Rich? - The Globe and Mail",
+          "datum": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle 48 Google-News-Links durch Original-URLs ersetzt; Zahlen mit der Q1-Pressemitteilung von P&G (Primärquelle, ergänzt bei Zielen, Ergebnissen, Investitionen, Ausblick, Politik) und den Artikeln abgeglichen. Ausblick präzisiert (Erhöhung nur durch Thorne), Gewinnwachstum ergänzt; TD-Cowen-Ziel per Volltext bestätigt, Reuters nur per Überschrift.",
+    "gestrichen": [
+      "Ausblick: 'Umsatz-Prognose erhöht' ohne Einschränkung – laut Pressemitteilung nur Gesamtumsatz wegen Thorne, organische Prognose unverändert"
+    ]
+  }
+}

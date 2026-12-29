@@ -1,0 +1,354 @@
+{
+  "ticker": "GE",
+  "name": "General Electric",
+  "stand": "2026-12-28",
+  "kurzprofil": "GE Aerospace (früher General Electric) baut Flugzeug-Triebwerke für Passagier- und Militärflugzeuge, u. a. über das Gemeinschaftsunternehmen CFM mit Safran. Den Großteil des Gewinns bringen Wartung, Reparatur und Ersatzteile für die riesige Flotte im Einsatz.",
+  "interessen": [
+    "Wartungs- und Ersatzteilgeschäft",
+    "Militär-Triebwerke (neue Fabrik in Ohio)",
+    "Produktion hochfahren (GEnx, F110)",
+    "Indien und Asien",
+    "KI in Konstruktion und Wartung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "GE Aerospace hat die Prognose für 2026 durchgehend angehoben (bereinigter Gewinn je Aktie jetzt 8,00–8,10 US-Dollar) und erwartet 2027 ein Wachstum im Wartungsgeschäft im niedrigen zweistelligen Prozentbereich. Die Produktion von Triebwerken (GEnx für die Boeing 787, F110 um 50 %) soll steigen; in Indien will GE bis 2030 Zulieferungen für 400 Mio. US-Dollar einkaufen.",
+      "quellen": [
+        {
+          "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+          "titel": "GE Aerospace Announces Third Quarter 2026 Results - GE Aerospace",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/ge-aerospace-raises-2026-profit-forecast-services-strength-drives-growth-2026-10-20/",
+          "titel": "GE Aerospace raises profit outlook as engine repairs defy fuel shock, Boeing costs loom - Reuters",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.airdatanews.com/ge-aerospace-increases-g-enx-engine-production-to-support-boeing-787-ramp-up/",
+          "titel": "GE Aerospace increases GEnx engine production to support Boeing 787 ramp-up - Air Data News",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://defence-industry.eu/ge-aerospace-raises-f110-fighter-engine-output-50-through-manufacturing-investment-and-measures-to-ease-supply-bottlenecks/",
+          "titel": "GE Aerospace raises F110 fighter engine output 50% through manufacturing investment and measures to ease supply bottlenecks - Defence Industry Europe",
+          "datum": "2026-10-04"
+        },
+        {
+          "url": "https://m.economictimes.com/industry/transportation/airlines-/-aviation/ge-aerospace-to-boost-india-supply-chain-spending-to-400-million-by-2030-eyes-more-sourcing-of-components/articleshow/134889755.cms",
+          "titel": "GE Aerospace to boost India supply chain spending to $400 million by 2030; eyes more sourcing of component - The Economic Times",
+          "datum": "2026-10-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stiegen die Aufträge um 49 % auf 19,0 Mrd. US-Dollar, der bereinigte Umsatz um 18 % und der bereinigte Gewinn je Aktie um 36 %; beides lag über den Erwartungen und die Prognose wurde erhöht. Die Aktie fiel trotzdem um 4 %, weil die Kosten steigen.",
+      "quellen": [
+        {
+          "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+          "titel": "GE Aerospace Announces Third Quarter 2026 Results - GE Aerospace",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-ge-aerospace-beats-q3-2026-forecasts-raises-outlook-93CH-4960036",
+          "titel": "Earnings call transcript: GE Aerospace beats Q3 2026 forecasts, raises outlook - Investing.com",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.investing.com/news/earnings/ge-aerospace-earnings-beat-by-025-revenue-topped-estimates-4959493",
+          "titel": "GE Aerospace earnings beat by $0.25, revenue topped estimates - Investing.com",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-falls-4-despite-134228428.html",
+          "titel": "GE Aerospace Falls 4% Despite Earnings Beat and Raised Outlook as Costs Climb; RTX Edges Higher, Boeing Barely Moves - Yahoo Finance",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Rund 350 Mio. US-Dollar für eine neue Fabrik für Militär-Triebwerke in Ohio (Betrieb ab Anfang der 2030er Jahre) und 30 Mio. Pfund für den Wartungsstandort Prestwick in Schottland. Dazu gibt GE Aerospace fast 3 Mrd. US-Dollar pro Jahr für Forschung aus.",
+      "quellen": [
+        {
+          "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-350-million-new-southwest-ohio-facility",
+          "titel": "GE Aerospace to Invest $350 Million in New Southwest Ohio Facility - GE Aerospace",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/ge-aerospace-invest-nearly-350-million-boost-us-military-engine-production-2026-12-15/",
+          "titel": "GE Aerospace to invest nearly $350 million to boost US military engine production - Reuters",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.tctmagazine.com/new-350m-ge-aerospace-site-to-utilise-metal-3d-printing-in-support-of-advanced-engine-production/",
+          "titel": "New $350m GE Aerospace site to utilise metal 3D printing in support of advanced engine production - TCT Magazine",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.themanufacturer.com/articles/ge-aerospace-to-invest-30m-in-prestwick-expansion-creating-150-jobs/",
+          "titel": "GE Aerospace to invest £30m in Prestwick expansion, creating 150 jobs - The Manufacturer - The Manufacturer",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+          "titel": "GE Aerospace Announces Third Quarter 2026 Results - GE Aerospace",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "CEO Larry Culp bleibt. Die Chefin der Verteidigungssparte, Amy Gowder, geht Anfang 2027, ein Interims-Chef ist ernannt. Neu gibt es einen Chief AI Officer.",
+      "quellen": [
+        {
+          "url": "https://www.reuters.com/business/autos-transportation/ge-aerospace-defense-unit-chief-amy-gowder-step-down-2026-11-23/",
+          "titel": "GE Aerospace defense unit chief Amy Gowder to step down - Reuters",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.executivebiz.com/articles/ge-aerospace-darin-ditommaso-named-interim-ceo-defense-systems",
+          "titel": "Darin DiTommaso Named Interim CEO of GE Aerospace Defense & Systems - ExecutiveBiz",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://aimagazine.com/people-skills/articles/why-ge-aerospace-appointed-anton-groom-as-chief-ai-officer",
+          "titel": "Why GE Aerospace Appointed Anton Groom as Chief AI Officer - AI Magazine",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "GE Aerospace hat vereinbart, den Gussteile-Hersteller Consolidated Precision Products (CPP) zu kaufen, um Fertigungskapazität für Triebwerksteile auszubauen. Ein Kaufpreis wird in der Mitteilung nicht genannt.",
+      "quellen": [
+        {
+          "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+          "titel": "GE Aerospace Announces Third Quarter 2026 Results - GE Aerospace",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "GE Aerospace schafft neue Stellen: rund 250 in Ohio und 150 in Prestwick. Ein Ingenieur klagt, er sei nach Kritik an Einstellungspraktiken entlassen worden.",
+      "quellen": [
+        {
+          "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-350-million-new-southwest-ohio-facility",
+          "titel": "GE Aerospace to Invest $350 Million in New Southwest Ohio Facility - GE Aerospace",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.bizjournals.com/cincinnati/news/2026/12/15/ge-aerospace-new-facility-washington-court-house.html",
+          "titel": "GE Aerospace to invest $350M to build new manufacturing facility, add 250 jobs - Cincinnati Business Courier - The Business Journals",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.adsadvance.co.uk/ge-aerospace-create-150-jobs-30m-prestwick-expansion/",
+          "titel": "GE Aerospace to create 150 jobs with £30m Prestwick expansion - ADS Advance",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.hcamag.com/us/specialization/employment-law/engineer-claims-ge-aerospace-fired-him-for-flagging-hiring-bias/593170",
+          "titel": "Engineer claims GE Aerospace fired him for flagging hiring bias - Human Resources Director",
+          "datum": "2026-10-12"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Das Triebwerk T901 für US-Armee-Hubschrauber darf in die Flugtests. Ein Problem: Die Reparatur-Lösung für das GE9X-Triebwerk der Boeing 777X ist im Test gescheitert, GE muss nachbessern.",
+      "quellen": [
+        {
+          "url": "https://defence-industry.eu/ge-aerospaces-t901-engine-for-u-s-army-black-hawks-and-apaches-cleared-for-qualification-flights/",
+          "titel": "GE Aerospace’s T901 engine for U.S. Army Black Hawks and Apaches cleared for qualification flights - Defence Industry Europe",
+          "datum": "2026-11-08"
+        },
+        {
+          "url": "https://qz.com/ge-aerospace-boeing-777x-engine-seal-fix-fails-testing-121426",
+          "titel": "GE Aerospace's engine fix for Boeing 777X fails testing - Quartz",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/ge-aerospace-revise-engine-seal-design-boeing-777x-air-current-reports-2026-12-14/",
+          "titel": "GE Aerospace to revise approach to fix engine issue for Boeing 777X - Reuters",
+          "datum": "2026-12-13"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Rekord-Aufträge über 12,9 Mrd. US-Dollar auf einer China-Messe und ein 12-Mrd.-Deal mit Philippine Airlines zusammen mit Boeing. Negativ: der gescheiterte 777X-Triebwerkstest.",
+      "quellen": [
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/ge-aerospace-says-it-signs-record-129-billion-deals-china-expo-2026-11-06/",
+          "titel": "GE Aerospace says it signs record $12.9 billion deals at China expo - Reuters",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.pna.gov.ph/article/boeing-ge-aerospace-seal-12-billion-deal-for-pal-aircraft",
+          "titel": "Boeing, GE Aerospace seal $12-billion deal for PAL aircraft - Philippine News Agency",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4682109-boeing-ge-aerospace-shares-fall-after-777x-engine-fix-fails-testing",
+          "titel": "Boeing, GE Aerospace shares fall after 777X engine fix fails testing (GE) - Seeking Alpha",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Strafen gefunden. Ein Ingenieur klagt wegen Entlassung nach Hinweisen auf Diskriminierung bei Einstellungen.",
+      "quellen": [
+        {
+          "url": "https://www.hcamag.com/us/specialization/employment-law/engineer-claims-ge-aerospace-fired-him-for-flagging-hiring-bias/593170",
+          "titel": "Engineer claims GE Aerospace fired him for flagging hiring bias - Human Resources Director",
+          "datum": "2026-10-12"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Wichtige Kunden sind Boeing und Airbus; Probleme bei Boeing (777X) treffen GE direkt. China ist ein großer Auftraggeber, der Markt ist aber weltweit verteilt.",
+      "quellen": [
+        {
+          "url": "https://seekingalpha.com/news/4682109-boeing-ge-aerospace-shares-fall-after-777x-engine-fix-fails-testing",
+          "titel": "Boeing, GE Aerospace shares fall after 777X engine fix fails testing (GE) - Seeking Alpha",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/ge-aerospace-says-it-signs-record-129-billion-deals-china-expo-2026-11-06/",
+          "titel": "GE Aerospace says it signs record $12.9 billion deals at China expo - Reuters",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Höhere US-Militärausgaben helfen (Aufträge für Zerstörer-Triebwerke, Militärfabrik). Zoll-Risiken, etwa zu Brasilien-Jets, belasten. Culp sieht durch die US-Zwischenwahlen wenig Einfluss.",
+      "quellen": [
+        {
+          "url": "https://defence-industry.eu/ge-aerospace-receives-orders-for-eight-engines-for-flight-iii-arleigh-burke-class-destroyers/",
+          "titel": "GE Aerospace receives orders for eight engines for Flight III Arleigh Burke-class destroyers - Defence Industry Europe",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://simplywall.st/stocks/ca/capital-goods/tsx-bbd.b/bombardier-shares/news/boeing-stock-and-ge-aerospace-shares-in-focus-as-brazil-jet",
+          "titel": "Boeing Stock And GE Aerospace Shares In Focus As Brazil Jet Tariff Risk Grows - Simply Wall St",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/11/05/ge-aerospace-ceo-larry-culp-on-midterm-results-doesnt-have-a-lot-of-impact-on-our-business.html",
+          "titel": "GE Aerospace CEO Larry Culp on midterm results: Doesn't have a lot of impact on our business - CNBC",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Rivale RTX (Pratt & Whitney) wächst im Wartungsgeschäft stark, GE bleibt aber führend. KI nutzt GE für Konstruktion und Wartung, etwa in Bengaluru.",
+      "quellen": [
+        {
+          "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/10/62471009/rtx-engine-aftermarket-ge-aerospace",
+          "titel": "RTX’s Engine Aftermarket Surged 21%. GE Aerospace Is the Rival to Watch - Benzinga",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/ge-aerospace-uses-ai-for-engine-design-and-maintenance-at-bengaluru-centre/124206794",
+          "titel": "GE Aerospace uses AI for engine design and maintenance at Bengaluru centre - ET Enterprise AI",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.geaerospace.com/news/articles/fleet-support-using-ai-transform-engine-maintenance",
+          "titel": "Fleet Support Is Using AI to Transform Engine Maintenance - GE Aerospace",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "GE Aerospace hat die Prognose für 2026 erhöht: bereinigter Umsatz etwa +19–20 %, operativer Gewinn 10,9–11,0 Mrd. US-Dollar, freier Geldfluss 9,1–9,4 Mrd. US-Dollar; auch die Gewinnprognose für Passagier-Triebwerke stieg. Risiken sind Kosten bei Boeing und teurer Treibstoff.",
+      "quellen": [
+        {
+          "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+          "titel": "GE Aerospace Announces Third Quarter 2026 Results - GE Aerospace",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.flightglobal.com/engines/2026/10/ge-aerospace-lifts-commercial-engine-profit-outlook-on-strong-services-performance/",
+          "titel": "GE Aerospace lifts commercial engine profit outlook on strong services performance - FlightGlobal",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/ge-aerospace-raises-2026-profit-forecast-services-strength-drives-growth-2026-10-20/",
+          "titel": "GE Aerospace raises profit outlook as engine repairs defy fuel shock, Boeing costs loom - Reuters",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Mehrheitlich positiv: Evercore ISI startet mit 'Outperform' und Ziel 390 US-Dollar, Argus 'Kaufen' mit 395. Morgan Stanley senkte das Kursziel wegen der Bewertung.",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:421dbf6842bf8:0-evercore-isi-group-initiates-coverage-of-ge-aerospace-at-outperform-sets-price-target-at-390/",
+          "titel": "Evercore ISI Group initiates coverage of GE Aerospace at Outperform, sets price target at $390 - TradingView",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/argus-reiterates-buy-on-ge-aerospace-stock-keeps-395-target-93CH-4975462",
+          "titel": "Argus reiterates Buy on GE Aerospace stock, keeps $395 target - Investing.com",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-lowers-ge-aerospace-stock-price-target-on-valuation-93CH-4962505",
+          "titel": "Morgan Stanley lowers GE Aerospace stock price target on valuation - Investing.com",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starke Lage durch das Wartungsgeschäft, höhere Prognose, volle Auftragsbücher und Wachstum im Militär. Risiken sind die Probleme beim 777X-Triebwerk, Abhängigkeit von Boeing und eine hohe Bewertung.",
+      "quellen": [
+        {
+          "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+          "titel": "GE Aerospace Announces Third Quarter 2026 Results - GE Aerospace",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-ge-aerospace-beats-q3-2026-forecasts-raises-outlook-93CH-4960036",
+          "titel": "Earnings call transcript: GE Aerospace beats Q3 2026 forecasts, raises outlook - Investing.com",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/ge-aerospace-says-it-signs-record-129-billion-deals-china-expo-2026-11-06/",
+          "titel": "GE Aerospace says it signs record $12.9 billion deals at China expo - Reuters",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://qz.com/ge-aerospace-boeing-777x-engine-seal-fix-fails-testing-121426",
+          "titel": "GE Aerospace's engine fix for Boeing 777X fails testing - Quartz",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-lowers-ge-aerospace-stock-price-target-on-valuation-93CH-4962505",
+          "titel": "Morgan Stanley lowers GE Aerospace stock price target on valuation - Investing.com",
+          "datum": "2026-10-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Google-Links ersetzt, Quellen geprüft (GE Aerospace, keine Verwechslung mit GE Vernova/HealthCare). Q3-Mitteilung und Ohio-Mitteilung als Primärquellen ergänzt, Prognose-Zahlen eingetragen; Übernahme von CPP nachgetragen (vorher fälschlich 'keine Übernahmen').",
+    "gestrichen": [
+      "ziele_erreicht: 'Aktie fiel leicht' – laut Quelle fiel sie um 4 %",
+      "uebernahmen: 'Keine größeren Übernahmen gefunden' – falsch, Q3-Mitteilung nennt vereinbarten Kauf von CPP"
+    ]
+  }
+}

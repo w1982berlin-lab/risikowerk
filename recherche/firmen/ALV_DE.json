@@ -1,0 +1,233 @@
+{
+  "ticker": "ALV.DE",
+  "name": "Allianz SE",
+  "stand": "2026-12-28",
+  "kurzprofil": "Allianz ist einer der größten Versicherer der Welt (Schaden-, Lebens- und Krankenversicherung) und besitzt mit PIMCO und Allianz Global Investors große Fondshäuser. Geld kommt über Versicherungsprämien, Kapitalerträge und Verwaltungsgebühren.",
+  "interessen": [
+    "Vermögensverwaltung (PIMCO, AGI)",
+    "Produktivität / Kostenquote",
+    "Rückversicherung über Lloyd's",
+    "Aktienrückkäufe und Dividende",
+    "Solvency-II-Reform"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Allianz will die Ziele ihres Kapitalmarkttags erreichen, vor allem ein stetiges Wachstum des Kern-Gewinns je Aktie. Die Firma setzt dabei auf Produktivität und Wachstum in Vermögensverwaltung und Schaden-Versicherung.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+          "titel": "Earnings Release 3Q and 9M 2026: Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook (Allianz SE)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "In den ersten neun Monaten 2026 stieg der operative Gewinn um 7,8 % auf den Rekord von 14,1 Mrd. €. Der Kern-Gewinn je Aktie wuchs bereinigt um 8 %, alle Sparten liegen über ihrem anteiligen Jahresziel; die Solvenzquote lag bei 219 %.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+          "titel": "Earnings Release 3Q and 9M 2026: Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook (Allianz SE)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Allianz kaufte bis September 2026 eigene Aktien für bis zu 2,5 Mrd. € zurück. Neu gründet die Firma das Rückversicherungs-Syndikat 1891 bei Lloyd's, über das externe Investoren Kapital einbringen.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+          "titel": "Earnings Release 3Q and 9M 2026: Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook (Allianz SE)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.allianz.com/en/mediacenter/news/media-releases/261221-allianz-to-establish-syndicate-1891-at-lloyds.html",
+          "titel": "Allianz to establish Syndicate 1891 at Lloyd's (Allianz SE)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/21/896663.htm",
+          "titel": "Allianz to Launch Reinsurance Syndicate at Lloyd's - Insurance Journal",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Oliver Bäte bleibt Chef. Vorstand Christopher Townsend geht zum 1. Mai 2027; Finanzchefin Claire-Marie Coste-Lepoutre übernimmt sein Versicherungs-Ressort, Allianz-Re-Chef Holger Tewes-Kampelmann wird neuer Finanzchef – ein geordneter interner Wechsel.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/en/mediacenter/news/media-releases/announcements/261210-allianz-se-changes-board-of-management.html",
+          "titel": "Allianz SE announces changes to the Board of Management (Allianz SE)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://news.europawire.eu/allianz-plans-2027-board-transition-as-coste-lepoutre-moves-to-insurance-leadership-and-tewes-kampelmann-becomes-cfo/2026/12/12/19/31/06/194188/",
+          "titel": "Allianz plans 2027 board transition as Coste-Lepoutre moves to insurance leadership and Tewes-Kampelmann becomes CFO - EuropaWire",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Allianz verkaufte im 1. Quartal 2026 ihre Anteile an den indischen Gemeinschaftsfirmen. Früher im Jahr kaufte Allianz die Minderheitsanteile an PIMCO zurück, um stärker an deren Gewinnen teilzuhaben.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+          "titel": "Earnings Release 3Q and 9M 2026: Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook (Allianz SE)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/23/896798.htm",
+          "titel": "Allianz Dangles $800 Billion Prize to Reap PIMCO, AGI Rewards - Insurance Journal (Bloomberg)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu großem Stellenabbau oder Einstellungsplänen in den letzten drei Monaten gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Das neue Syndikat 1891 soll ab 1. Januar 2027 einen Anteil des Rückversicherungs-Geschäfts von Allianz Re zeichnen. Es ist nach Syndikat 1890 und 1893 das dritte Allianz-Syndikat bei Lloyd's.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/en/mediacenter/news/media-releases/261221-allianz-to-establish-syndicate-1891-at-lloyds.html",
+          "titel": "Allianz to establish Syndicate 1891 at Lloyd's (Allianz SE)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/21/896663.htm",
+          "titel": "Allianz to Launch Reinsurance Syndicate at Lloyd's - Insurance Journal",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Im Dezember kündigte Allianz das Lloyd's-Syndikat 1891 und einen Vorstandsumbau zum Mai 2027 an. Vermögensverwaltungs-Chef Andreas Wimmer übernimmt ab Januar zusätzlich die eigenen Kapitalanlagen und will PIMCO und AGI enger mit dem Lebensversicherungs-Geschäft verzahnen.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/en/mediacenter/news/media-releases/261221-allianz-to-establish-syndicate-1891-at-lloyds.html",
+          "titel": "Allianz to establish Syndicate 1891 at Lloyd's (Allianz SE)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/21/896663.htm",
+          "titel": "Allianz to Launch Reinsurance Syndicate at Lloyd's - Insurance Journal",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://news.europawire.eu/allianz-plans-2027-board-transition-as-coste-lepoutre-moves-to-insurance-leadership-and-tewes-kampelmann-becomes-cfo/2026/12/12/19/31/06/194188/",
+          "titel": "Allianz plans 2027 board transition as Coste-Lepoutre moves to insurance leadership and Tewes-Kampelmann becomes CFO - EuropaWire",
+          "datum": "2026-12-12"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/23/896798.htm",
+          "titel": "Allianz Dangles $800 Billion Prize to Reap PIMCO, AGI Rewards - Insurance Journal (Bloomberg)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Der US-Versicherer Erie verklagt eine Allianz-Tochter wegen verweigerter Deckung in einem Haftpflichtfall. Ein großer Skandal oder eine hohe Strafe wurde in den letzten drei Monaten nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/erie-sues-allianz-after-stolenidentity-policy-sparks-33m-death-verdict-600628.aspx",
+          "titel": "Erie sues Allianz after stolen-identity policy sparks $33M death verdict - Insurance Business",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Das Geschäft ist breit verteilt: alle Sparten (Schaden, Leben/Kranken, Vermögensverwaltung) lagen nach neun Monaten über ihrem anteiligen Jahresziel. Höhere Naturkatastrophen-Schäden belasteten aber das 3. Quartal.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+          "titel": "Earnings Release 3Q and 9M 2026: Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook (Allianz SE)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "Die Reform der EU-Eigenkapitalregeln (Solvency II) gilt ab 30. Januar 2027. RBC schätzt, dass sie die Solvenzquote der Allianz um rund 13 Prozentpunkte anhebt.",
+      "quellen": [
+        {
+          "url": "https://www.boerse-express.com/news/articles/allianz-aktie-rbc-traut-der-reform-mehr-zu-970397",
+          "titel": "Allianz Aktie: RBC traut der Reform mehr zu - Börse Express",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Günstige passive Indexfonds drücken die Gebühren aktiver Fondshäuser wie AGI; andere Versicherer haben ihre Fondstöchter deshalb verkauft. Allianz hält bewusst an PIMCO und AGI fest.",
+      "quellen": [
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/23/896798.htm",
+          "titel": "Allianz Dangles $800 Billion Prize to Reap PIMCO, AGI Rewards - Insurance Journal (Bloomberg)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Nach dem starken Lauf hob Allianz das obere Ende der Prognose für den operativen Gewinn 2026 auf rund 18,6 Mrd. € an.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+          "titel": "Earnings Release 3Q and 9M 2026: Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook (Allianz SE)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Goldman Sachs bestätigte 'Kaufen' und hob das Kursziel auf 503 €. Berenberg bleibt bei 'Kaufen' mit 684 €, RBC bei 'Sector Perform' mit 450 €.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/allianz-stock-goldman-sachs-raises-target-to-eur-503-keeps-buy/70649312",
+          "titel": "Allianz stock: Goldman Sachs raises target to EUR 503, keeps Buy - AD HOC NEWS",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://www.boerse-express.com/news/articles/allianz-aktie-rbc-traut-der-reform-mehr-zu-970397",
+          "titel": "Allianz Aktie: RBC traut der Reform mehr zu - Börse Express",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rekordgewinn, angehobene Prognose und Ziele im Plan (Bereiche 9, 10, 21); starke Kapitalbasis. Risiken: Naturkatastrophen und Gebührendruck in der Fondssparte (18, 20). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+          "titel": "Earnings Release 3Q and 9M 2026: Allianz delivers record nine-month result of 14.1 billion euros and raises 2026 outlook (Allianz SE)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/23/896798.htm",
+          "titel": "Allianz Dangles $800 Billion Prize to Reap PIMCO, AGI Rewards - Insurance Journal (Bloomberg)",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen in der Allianz-Ergebnismitteilung und den geöffneten Artikeln bestätigt; die zwei Allianz-Pressemitteilungen (Vorstand, Syndikat 1891) blocken einfache Abrufe, wurden aber per WebFetch geöffnet und bestätigen die Aussagen. Das Ziel '7–9 % Wachstum pro Jahr' und 'im Zielkorridor' stehen nicht in der geöffneten Quelle und wurden gestrichen.",
+    "gestrichen": [
+      "ziele: Kern-Gewinn je Aktie '+7–9 % pro Jahr' (Kapitalmarkttag) – Zahl steht nicht in der Ergebnismitteilung; ohne Zahl formuliert",
+      "ziele_erreicht: 'liegt damit im Zielkorridor' – nicht in der Quelle; ersetzt durch 'alle Sparten über anteiligem Jahresziel' (steht in der Quelle)"
+    ]
+  }
+}

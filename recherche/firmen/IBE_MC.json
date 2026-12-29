@@ -1,0 +1,237 @@
+{
+  "ticker": "IBE.MC",
+  "name": "Iberdrola",
+  "stand": "2026-12-28",
+  "kurzprofil": "Iberdrola ist ein spanischer Stromkonzern mit Stromnetzen und Ökostrom-Kraftwerken (Wind, Sonne, Wasser) in Spanien, Großbritannien, den USA und Brasilien. Geld verdient die Firma vor allem mit regulierten Netzentgelten und dem Verkauf von Strom.",
+  "interessen": [
+    "Ausbau der Stromnetze",
+    "Windkraft an Land und auf See",
+    "Elektrifizierung und Rechenzentren",
+    "Zukäufe in Europa (Finnland, Griechenland)",
+    "KI im Energiesektor"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Iberdrola will den bereinigten Nettogewinn in den nächsten 5 Jahren im Schnitt um 10 % pro Jahr steigern; Details folgen am Kapitalmarkttag im März 2027. Der Wert der regulierten Netze soll bis 2030 auf rund 90 Mrd. Euro wachsen.",
+      "quellen": [
+        {
+          "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf",
+          "titel": "Iberdrola Results Presentation 9M 2026 - Iberdrola (Ergebnispräsentation)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten 2026 stieg der Nettogewinn um 10 % auf 5.816 Mio. Euro, das bereinigte EBITDA um 7 % auf 11.891 Mio. Euro. Die Zwischendividende steigt um 8,7 % auf 0,275 Euro je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf",
+          "titel": "Iberdrola Results Presentation 9M 2026 - Iberdrola (Ergebnispräsentation)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "In neun Monaten investierte Iberdrola 10,1 Mrd. Euro (+13 %), fast drei Viertel davon in Großbritannien, den USA und Brasilien; in die Netze flossen 6.277 Mio. Euro (+28 %). Die Europäische Investitionsbank gibt zusätzlich bis zu 310 Mio. Euro grüne Finanzierung.",
+      "quellen": [
+        {
+          "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf",
+          "titel": "Iberdrola Results Presentation 9M 2026 - Iberdrola (Ergebnispräsentation)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.esgtoday.com/iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe/",
+          "titel": "Iberdrola Secures €310 Million Green Financing from EIB to Drive Electrification in Europe - ESG Today",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gemeldet: Präsident Ignacio Galán führt die Firma weiter und stellte im November die Strategie für Netze, Ökostrom und Speicher vor.",
+      "quellen": [
+        {
+          "url": "https://tradersunion.com/news/companies/show/4820608-iberdrola-stock-is-little-changed/",
+          "titel": "Iberdrola sets out strategy for future of electricity as stock holds steady - Traders Union",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Iberdrola hat die letzte Genehmigung für den Kauf von 80 % am finnischen Netzbetreiber Caruna für 5 Mrd. Euro; der Abschluss wird im Januar erwartet. Dazu kauft die Firma 403 MW Windparks in Griechenland und kommt dort auf 847 MW.",
+      "quellen": [
+        {
+          "url": "https://www.rigzone.com/news/iberdrola_gets_final_approval_for_caruna_acquisition-30-nov-2026-185195-article/",
+          "titel": "Iberdrola Gets Final Approval for Caruna Acquisition - Rigzone",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/",
+          "titel": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece - ESG Today",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Kein großer Stellenabbau gemeldet. Bei der brasilianischen Tochter Neoenergia Brasília endete ein Streik mit einer Lohnerhöhung von 4,49 %.",
+      "quellen": [
+        {
+          "url": "https://www.riotimesonline.com/brazil-neoenergia-brasilia-strike-suspended/",
+          "titel": "Brasília Power Workers Call Off Strike - The Rio Times",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Der Offshore-Windpark East Anglia THREE (1,4 GW) der Tochter ScottishPower liefert ersten Strom ins britische Netz. Mit BP startete eine grüne Wasserstoff-Anlage mit 25 MW in Spanien, außerdem eine KI-Handelsplattform für den Stromsektor.",
+      "quellen": [
+        {
+          "url": "https://energydigital.com/renewable-energy/articles/east-anglia-three-scottishpowers-14gw-wind-farm-goes-live",
+          "titel": "East Anglia THREE: ScottishPower's 1.4GW Wind Farm Goes Live - Energy Digital",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.rigzone.com/news/bp_iberdrola_fire_up_spains_biggest_green_hydrogen_plant-30-nov-2026-185201-article/",
+          "titel": "BP, Iberdrola Fire Up Spain's Biggest Green Hydrogen Plant - Rigzone",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/iberdrola-stock-launches-energy-ai-marketplace-for-power-sector/70666212",
+          "titel": "Iberdrola stock launches Energy AI Marketplace for power sector - AD HOC NEWS",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Wichtigste Meldungen: Freigabe für den Caruna-Kauf, Zukauf von Windparks in Griechenland, erster Strom aus East Anglia THREE und ein grüner Kredit der EIB. Die Aktie notierte Ende Dezember stabil bei rund 23,49 Euro.",
+      "quellen": [
+        {
+          "url": "https://www.rigzone.com/news/iberdrola_gets_final_approval_for_caruna_acquisition-30-nov-2026-185195-article/",
+          "titel": "Iberdrola Gets Final Approval for Caruna Acquisition - Rigzone",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/",
+          "titel": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece - ESG Today",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://energydigital.com/renewable-energy/articles/east-anglia-three-scottishpowers-14gw-wind-farm-goes-live",
+          "titel": "East Anglia THREE: ScottishPower's 1.4GW Wind Farm Goes Live - Energy Digital",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://tradersunion.com/news/companies/show/4820608-iberdrola-stock-is-little-changed/",
+          "titel": "Iberdrola sets out strategy for future of electricity as stock holds steady - Traders Union",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare neue Meldung zu Klagen oder Strafen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Iberdrola ist breit verteilt: Fast drei Viertel der Investitionen gehen nach Großbritannien, in die USA und nach Brasilien, rund 65 % des Netz-Werts für 2030 liegen in den USA und Großbritannien. Eine starke Abhängigkeit von einem einzelnen Land oder Kunden besteht nicht.",
+      "quellen": [
+        {
+          "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf",
+          "titel": "Iberdrola Results Presentation 9M 2026 - Iberdrola (Ergebnispräsentation)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Das Geschäft hängt stark von Netz-Regulierung ab, die laut Firma in den Hauptmärkten Investitionen stützt. In Spanien fordern Iberdrola und Endesa von der nächsten Regierung längere Laufzeiten für Atomkraftwerke, aber weniger Steuern.",
+      "quellen": [
+        {
+          "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf",
+          "titel": "Iberdrola Results Presentation 9M 2026 - Iberdrola (Ergebnispräsentation)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://en.ara.cat/economy/nuclear-power-plants-warn-the-next-government-longer-useful-life-but-fewer-taxes_1_5946058.html",
+          "titel": "Nuclear power plants warn the next government: longer service life, but lower taxes - Ara",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Mehr Strombedarf durch Elektrifizierung und Rechenzentren hilft Netzbetreibern wie Iberdrola. KI nutzt die Firma selbst, etwa mit einer neuen Plattform für KI-Anwendungen im Stromsektor.",
+      "quellen": [
+        {
+          "url": "https://www.rigzone.com/news/iberdrola_gets_final_approval_for_caruna_acquisition-30-nov-2026-185195-article/",
+          "titel": "Iberdrola Gets Final Approval for Caruna Acquisition - Rigzone",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/iberdrola-stock-launches-energy-ai-marketplace-for-power-sector/70666212",
+          "titel": "Iberdrola stock launches Energy AI Marketplace for power sector - AD HOC NEWS",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Iberdrola hat die Prognose 2026 angehoben: Der bereinigte Nettogewinn soll um mehr als 10 % wachsen. Bis Jahresende soll der Netz-Wert auf 58 Mrd. Euro (+15 %) steigen.",
+      "quellen": [
+        {
+          "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf",
+          "titel": "Iberdrola Results Presentation 9M 2026 - Iberdrola (Ergebnispräsentation)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Analysten sind eher neutral: JP Morgan bleibt bei 'Neutral' und hob das Kursziel von 18 auf 21 Euro, Jefferies bleibt bei 'Halten' mit 23,50 Euro. Beide Ziele liegen nahe oder unter dem Kurs.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/iberdrola-stock-jp-morgan-lifts-target-to-eur-21-keeps-neutral/70662751",
+          "titel": "Iberdrola stock: JP Morgan lifts target to EUR 21, keeps Neutral - AD HOC NEWS",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/IBDRY/pressreleases/9285088/jefferies-sticks-to-their-hold-rating-for-iberdrola-0hit/",
+          "titel": "Jefferies Sticks to Their Hold Rating for Iberdrola (0HIT) - TipRanks via The Globe and Mail",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Solides Wachstum durch Netz-Investitionen, angehobene Prognose und Zukäufe in Finnland und Griechenland. Risiken sind Regulierung, Politik in Spanien und eine Bewertung, die Analysten schon als ausgereizt sehen.",
+      "quellen": [
+        {
+          "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf",
+          "titel": "Iberdrola Results Presentation 9M 2026 - Iberdrola (Ergebnispräsentation)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/iberdrola-stock-jp-morgan-lifts-target-to-eur-21-keeps-neutral/70662751",
+          "titel": "Iberdrola stock: JP Morgan lifts target to EUR 21, keeps Neutral - AD HOC NEWS",
+          "datum": "2026-12-10"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen mit der Ergebnispräsentation zu 9 Monaten 2026 (Primärquelle) und den Artikeln abgeglichen; fast alles stimmt, auch die Analysten-Kursziele (JP Morgan 21 Euro, Jefferies 23,50 Euro über TipRanks). Korrigiert: Netz-Wert 2030 laut Firma rund 90 Mrd. Euro, nicht über 90 Mrd.; die KI-Plattform ist nur über ad-hoc-news belegt.",
+    "gestrichen": [
+      "Ziele: 'Netz-Wert bis 2030 auf über 90 Mrd. Euro' – Präsentation nennt 'Eur 90 Bn by 2030e'; auf 'rund 90 Mrd.' korrigiert"
+    ]
+  }
+}

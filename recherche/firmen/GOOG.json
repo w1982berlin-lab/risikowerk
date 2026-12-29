@@ -1,0 +1,322 @@
+{
+  "ticker": "GOOG",
+  "name": "Alphabet (Google)",
+  "stand": "2026-12-28",
+  "kurzprofil": "Alphabet ist die Mutter von Google und verdient das meiste Geld mit Werbung in der Google-Suche und auf YouTube. Stark wachsend ist Google Cloud, das Rechenleistung und eigene KI-Chips (TPU) vermietet und verkauft.",
+  "interessen": [
+    "Gemini KI-Modelle und Gemini-App",
+    "Google Cloud und eigene KI-Chips (TPU)",
+    "KI in der Suche (AI Mode)",
+    "Cybersicherheit (Wiz)",
+    "YouTube-Abos"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Alphabet nennt keine festen Mittelfristziele beim Umsatz. Erklärt ist: die Investitionen 2026 bleiben auf Plan, 2027 sollen sie deutlich steigen, um die Nachfrage nach KI-Rechenleistung zu bedienen.",
+      "quellen": [
+        {
+          "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+          "titel": "Alphabet 2026 Q3 Earnings Call (Alphabet Investor Relations)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html",
+          "titel": "Alphabet sinks 10% as it holds 2026 capex unchanged, expects significant increase in 2027 (CNBC)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Der Umsatz stieg im 3. Quartal um 25 % auf 127,6 Mrd. Dollar, Google Cloud wuchs um 103 %. Die Erwartungen der Analysten beim Such-Umsatz (erwartet +15 %, erreicht +12 %) wurden aber verfehlt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+          "titel": "Alphabet Announces Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://fortune.com/2026/10/28/alphabet-google-stock-drops-cloud-revenue-doubles-free-cash-flow-negative/",
+          "titel": "Alphabet’s Google Cloud revenue doubles to $31 billion as cash flow stays deep red (Fortune)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": -1,
+      "text": "Alphabet gab im 3. Quartal rund 51 Mrd. Dollar für Anlagen aus, vor allem Rechenzentren. Der freie Mittelzufluss war in zwei Quartalen in Folge negativ (zuletzt minus 9,1 Mrd. Dollar).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+          "titel": "Alphabet Announces Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://fortune.com/2026/10/28/alphabet-google-stock-drops-cloud-revenue-doubles-free-cash-flow-negative/",
+          "titel": "Alphabet’s Google Cloud revenue doubles to $31 billion as cash flow stays deep red (Fortune)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Sundar Pichai bleibt Chef von Google und Alphabet; kein Wechsel an der Spitze. Ein Aktionär verklagt Pichai und zwölf weitere Personen wegen KI-Training mit urheberrechtlich geschützten Werken.",
+      "quellen": [
+        {
+          "url": "https://www.businessinsider.com/sundar-pichai-explains-how-ai-agents-help-him-run-google-2026-10",
+          "titel": "Sundar Pichai explains how a team of AI agents helps him run the company (Business Insider)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.musicbusinessworldwide.com/alphabet-shareholder-sues-sundar-pichai-and-12-others-over-training-googles-ai-including-lyria-on-copyrighted-works/",
+          "titel": "Alphabet shareholder sues Sundar Pichai and 12 others over training Google’s AI, including Lyria, on copyrighted works (Music Business Worldwide)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Die Übernahme der Cybersicherheitsfirma Wiz hat Google laut eigener Mitteilung schon im März 2026 abgeschlossen. Eine neue große Übernahme wurde zuletzt nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.scoop.co.nz/stories/BU2603/S00191.htm",
+          "titel": "Google Completes Acquisition Of Wiz (Pressemitteilung Google, via Scoop)",
+          "datum": "2026-03-12"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/664y53o30",
+          "titel": "Google expands buyouts while Wiz acquisition helps lift headcount to record levels (CTech)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Google weitet freiwillige Abfindungsprogramme weltweit aus und baut in Teilen (z. B. Google Cloud) Stellen ab. Gleichzeitig wird für KI und Cloud eingestellt; mit Wiz erreicht die Mitarbeiterzahl einen Rekord.",
+      "quellen": [
+        {
+          "url": "https://hrexecutive.com/google-expands-global-employee-buyouts-while-hiring-for-ai-and-cloud/",
+          "titel": "Google expands global employee buyouts while hiring for AI and cloud (HR Executive)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/664y53o30",
+          "titel": "Google expands buyouts while Wiz acquisition helps lift headcount to record levels (CTech)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-responds-to-huge-layoffs-in-india-report-says-last-week-google-cloud-made-/articleshow/136119862.cms",
+          "titel": "Google responds to 'huge layoffs' in India report; says: Last week Google Cloud made … (The Times of India)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 2,
+      "text": "Google brachte die Modelle Gemini 4 Argon, Gemini 4 Hydrogen und Gemini Helium sowie einen Gemini-Agenten heraus. Die Gemini-App hat laut Firma eine Milliarde Nutzer.",
+      "quellen": [
+        {
+          "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+          "titel": "Alphabet 2026 Q3 Earnings Call (Alphabet Investor Relations)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://venturebeat.com/technology/google-launches-gemini-4-hydrogen-a-faster-smarter-pricier-flash-successor",
+          "titel": "Google launches Gemini 4 Hydrogen — a faster, smarter, pricier Flash successor (VentureBeat)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "titel": "Google launches Gemini Helium AI model that can cut coding costs (CNBC)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+          "titel": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI (Bloomberg.com)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Nach den Quartalszahlen fiel die Aktie um rund 10 %, weil Umsatz und Gewinn die Erwartungen verfehlten, die Suche langsamer wuchs und der freie Mittelzufluss negativ war. Positiv: Oracle bietet Googles TPU-Chips an, und Meta verhandelt laut Bericht über große TPU-Kapazitäten.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html",
+          "titel": "Alphabet sinks 10% as it holds 2026 capex unchanged, expects significant increase in 2027 (CNBC)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://fortune.com/2026/10/28/alphabet-google-stock-drops-cloud-revenue-doubles-free-cash-flow-negative/",
+          "titel": "Alphabet’s Google Cloud revenue doubles to $31 billion as cash flow stays deep red (Fortune)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
+          "titel": "Oracle Brings Google TPUs to Oracle Cloud Infrastructure (Oracle)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-eyes-massive-google-tpu-202612570.html",
+          "titel": "Meta Eyes Massive Google TPU Capacity Through Crux AI And Google Cloud: Report (Yahoo Finance)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Eine Gutachterin am obersten EU-Gericht hält die Aufhebung einer Kartellstrafe von 1,49 Mrd. Euro (1,7 Mrd. Dollar) gegen Google für falsch; das Urteil folgt später. Die US-Kartellverfahren zu Suche und Werbetechnik laufen weiter, Google geht in Berufung.",
+      "quellen": [
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/12/setback-for-google-as-eu-court-adviser-backs-17-billion-antitrust-fine",
+          "titel": "Setback for Google as EU Court adviser backs $1.7 billion antitrust fine (Reuters via The Star)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.heise.de/en/news/AdSense-multibillion-euro-fine-EU-advocate-general-seeks-to-overturn-ruling-11523528.html",
+          "titel": "AdSense multibillion-euro fine: EU advocate general seeks to overturn ruling (heise online)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://digiday.com/media-buying/ad-tech-briefing-googles-antitrust-troubles-arent-over/",
+          "titel": "Ad Tech Briefing: Google’s antitrust troubles aren’t over (Digiday)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.searchenginejournal.com/google-search-antitrust-ruling-silverarbitration-spa/591591/",
+          "titel": "Google’s Search Antitrust Ruling: What Advertisers Should Check Next (Search Engine Journal)",
+          "datum": "2026-10-07"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Großteil des Umsatzes kommt weiter aus Werbung (Google Services 96,3 Mrd. von 127,6 Mrd. Dollar im Quartal). KI-Suchanfragen bringen laut Google bisher weniger Werbegeld je Anfrage als die klassische Suche.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+          "titel": "Alphabet Announces Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+          "titel": "Google hasn’t figured out how to make AI pay like its search engine (The Verge)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Kartellauflagen in den USA und der EU bleiben ein Risiko. Die US-Regierung drängt die EU, ihre Regeln für große Tech-Firmen zu lockern.",
+      "quellen": [
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/12/setback-for-google-as-eu-court-adviser-backs-17-billion-antitrust-fine",
+          "titel": "Setback for Google as EU Court adviser backs $1.7 billion antitrust fine (Reuters via The Star)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.politico.eu/article/us-renews-push-for-eu-to-soften-big-tech-rules/",
+          "titel": "US renews push for EU to soften Big Tech rules (POLITICO.eu)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://digiday.com/media-buying/ad-tech-briefing-googles-antitrust-troubles-arent-over/",
+          "titel": "Ad Tech Briefing: Google’s antitrust troubles aren’t over (Digiday)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Google ist mit Gemini bei den führenden KI-Modellen dabei und verkauft eigene Chips. Gleichzeitig zeigt sich, dass KI-Suche weniger Werbegeld bringt als die klassische Suche.",
+      "quellen": [
+        {
+          "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+          "titel": "Alphabet 2026 Q3 Earnings Call (Alphabet Investor Relations)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+          "titel": "Google hasn’t figured out how to make AI pay like its search engine (The Verge)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.marketingdive.com/news/googles-ai-overhaul-of-search-hits-snags-as-ad-revenue-growth-cools/873150/",
+          "titel": "Google’s AI overhaul of search hits snags as ad revenue growth cools (Marketing Dive)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Alphabet bestätigt Investitionen von 195 bis 205 Mrd. Dollar für 2026 und erwartet für 2027 einen deutlichen Anstieg; Details sollen mit den Zahlen zum 4. Quartal folgen. Eine Umsatzprognose gibt die Firma nicht.",
+      "quellen": [
+        {
+          "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+          "titel": "Alphabet 2026 Q3 Earnings Call (Alphabet Investor Relations)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html",
+          "titel": "Alphabet sinks 10% as it holds 2026 capex unchanged, expects significant increase in 2027 (CNBC)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gemischt: Nach den Zahlen senkten mehrere Banken (z. B. DA Davidson, KeyBanc, Piper Sandler) ihre Kursziele wegen schwächerer Suche und hoher KI-Ausgaben. Andere wie JPMorgan, Barclays und Deutsche Bank sehen langfristig Chancen durch KI und Cloud.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-gets-fair-001209637.html",
+          "titel": "Alphabet (GOOGL) Stock Gets Fair Value Trim As Analysts Weigh AI Spending And Monetization (Yahoo Finance)",
+          "datum": "2026-11-22"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Starkes Wachstum bei Cloud, KI-Modellen und TPU-Chips steht gegen schwächere Suchwerbung, negativen freien Mittelzufluss, hohe Investitionen und Kartellrisiken. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+          "titel": "Alphabet Announces Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://fortune.com/2026/10/28/alphabet-google-stock-drops-cloud-revenue-doubles-free-cash-flow-negative/",
+          "titel": "Alphabet’s Google Cloud revenue doubles to $31 billion as cash flow stays deep red (Fortune)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1024862/google-search-ai-overviews-alphabet-earnings-q3",
+          "titel": "Google hasn’t figured out how to make AI pay like its search engine (The Verge)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/12/setback-for-google-as-eu-court-adviser-backs-17-billion-antitrust-fine",
+          "titel": "Setback for Google as EU Court adviser backs $1.7 billion antitrust fine (Reuters via The Star)",
+          "datum": "2026-11-12"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Nach Korrekturen stehen alle Zahlen im Text geöffneter Quellen; Pflichtbereiche stützen sich auf Alphabets Quartalsmitteilung und die Telefonkonferenz. Gesperrte Quellen (Reuters, WSJ, Seeking Alpha, Morningstar, Nasdaq) wurden ersetzt oder gestrichen, die Wiz-Übernahme wurde zeitlich richtig eingeordnet.",
+    "gestrichen": [
+      "'laut The Times gingen rund 500 Mrd. Dollar Börsenwert verloren' – Zahl nur in der Schlagzeile, Artikel hinter Bezahlschranke",
+      "Wiz-Abschluss als aktuelle Meldung (Datum 2026-11-03) – laut Google-Pressemitteilung schon am 12.03.2026 abgeschlossen; umformuliert, Bewertung 1 → 0",
+      "'Reuters spricht von wachsendem Geldverbrauch' – Reuters nicht öffenbar; durch Zahlen aus Fortune/8-K ersetzt",
+      "'KI-Antworten drücken laut WSJ auf das Werbegeschäft' – WSJ nicht öffenbar; ersetzt durch Aussage aus The Verge",
+      "'Gutachter unterstützt Kartellstrafe von 1,7 Mrd. Dollar' (Reuters gesperrt) – präzisiert mit Reuters-Text bei The Star und heise",
+      "'Google Cloud verdoppelte sich' – präzisiert auf +103 % laut Pressemitteilung",
+      "'Oracle und Meta wollen TPU-Chips nutzen' – Meta verhandelt laut Bericht nur; umformuliert",
+      "Morningstar- und Nasdaq-Analysteneinschätzungen – Quellen nicht öffenbar (403); ersetzt durch Yahoo-Finance-Übersicht",
+      "Seeking Alpha (konkurrenz_ki) und Reuters (produkte, politik, ziele_erreicht) – nicht öffenbar; durch Alphabet-Telefonkonferenz, Fortune bzw. The Star ersetzt",
+      "uebernahmen: Kaufpreis '32 Mrd. Dollar' und 'größter Zukauf der Firmengeschichte' – nur in einem Ynetnews-Artikel vom März 2026 (älter als 90 Tage); Quelle entfernt (Nachprüfung durch Haupt-Skeptiker)"
+    ]
+  }
+}

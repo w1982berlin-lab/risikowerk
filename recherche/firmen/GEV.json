@@ -1,0 +1,235 @@
+{
+  "ticker": "GEV",
+  "name": "GE Vernova",
+  "stand": "2026-12-28",
+  "kurzprofil": "GE Vernova baut Gasturbinen, Windräder, Atomreaktoren und Technik für Stromnetze. Geld verdient die Firma mit dem Verkauf dieser Anlagen und vor allem mit langfristigen Service-Verträgen.",
+  "interessen": [
+    "Gasturbinen für Rechenzentren",
+    "Stromnetz-Technik (Electrification)",
+    "Kleine Atomreaktoren (SMR)",
+    "Übernahme Trench Group",
+    "Aktienrückkäufe und Dividende"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "GE Vernova erwartet, dass der Auftragsbestand im 4. Quartal 2026 über 200 Mrd. $ steigt und bis Ende 2027 mindestens 250 Mrd. $ erreicht. Bis Ende 2026 sollen mindestens 130 GW Gasturbinen unter Vertrag sein.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "titel": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://ctol.digital/news/ge-vernova-250-billion-backlog-ai-power-infrastructure-financing/",
+          "titel": "GE Vernova Targets $250 Billion Backlog as Customer Down Payments Lift Cash Flow - CTOL Digital Solutions",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 stiegen die Aufträge organisch um 96 % auf 29,3 Mrd. $, der Umsatz wuchs um 27 % auf 12,6 Mrd. $. Der freie Cashflow lag bei 5,4 Mrd. $, die Jahresprognose wurde angehoben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "titel": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "GE Vernova will von 2025 bis 2028 rund 6 Mrd. $ in Fabriken und Anlagen sowie 5 Mrd. $ in Forschung investieren. Im 3. Quartal flossen 0,6 Mrd. $ in Investitionen und 0,4 Mrd. $ in Forschung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "titel": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Chef Scott Strazik wird ab 1. Januar 2027 zusätzlich Vorsitzender des Verwaltungsrats und folgt auf Steve Angel. Der Leiter der Offshore-Wind-Sparte hat die Firma verlassen.",
+      "quellen": [
+        {
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
+          "titel": "GE Vernova doubles dividend and appoints CEO Scott Strazik chair of the board (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/ge-vernova-gev-loses-offshore-161102999.html",
+          "titel": "GE Vernova (GEV) Loses Offshore Wind Chief - Simply Wall St (Yahoo Finance)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "GE Vernova will die Trench Group, einen Hersteller von Hochspannungs-Technik für Stromnetze, für 9,0 Mrd. $ kaufen. Der Abschluss wird Ende 2027 erwartet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "titel": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Bei kleinen Atomreaktoren (SMR) gibt sich GE Vernova 5 bis 10 Jahre Zeit, um die Kosten so weit zu senken, dass sie ohne Förderung gebaut werden können. Neue Offshore-Wind-Aufträge verfolgt die Firma weitgehend nicht mehr.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/ge-vernova-sees-5-10-152919293.html",
+          "titel": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO - Utility Dive (Yahoo Finance)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/ge-vernova-gev-loses-offshore-161102999.html",
+          "titel": "GE Vernova (GEV) Loses Offshore Wind Chief - Simply Wall St (Yahoo Finance)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "GE Vernova verdoppelt die Quartalsdividende auf 1,00 $. Zuvor fiel die Aktie nach Abstufungen durch Rothschild & Co Redburn und J.P. Morgan jeweils um fast 7 %.",
+      "quellen": [
+        {
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
+          "titel": "GE Vernova doubles dividend and appoints CEO Scott Strazik chair of the board (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-just-cut-125606613.html",
+          "titel": "Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590 - Yahoo Finance",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/",
+          "titel": "Why GE Vernova Stock Got Mashed on Monday - The Motley Fool",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Alle offenen Rechtsstreitigkeiten zum Offshore-Windprojekt Vineyard Wind wurden beigelegt. Laut Bericht nennt das Management frühere Verluste, Rotorblatt-Schäden und laufende Klagen als Grund für den Rückzug aus Offshore-Wind.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "titel": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/ge-vernova-gev-loses-offshore-161102999.html",
+          "titel": "GE Vernova (GEV) Loses Offshore Wind Chief - Simply Wall St (Yahoo Finance)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Das Geschäft hängt stark an der Nachfrage nach Gasturbinen von Versorgern und Rechenzentren; Reservierungen reichen bis 2032. Analysten warnen, dass die Aufträge ihren Höhepunkt erreichen könnten.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/27/ge-vernova-has-gas-turbine-reservations-through-2032-is-that-a-moat-or-a-risk-heading-into-2027/",
+          "titel": "GE Vernova Has Gas Turbine Reservations Through 2032. Is That a Moat or a Risk Heading Into 2027? - The Motley Fool",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-tumbled-since-june-130840189.html",
+          "titel": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside - Yahoo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "Ein neues US-Gesetz zur schnelleren Genehmigung von Energieprojekten könnte Aufträge für Turbinen und Netze beschleunigen; die Aktie stieg darauf um 6 %.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/ge-vernova-climbs-6-as-trump-moves-to-sign-energy-permitting-bill-vertiv-and-eaton-rise-3/",
+          "titel": "GE Vernova Climbs 6% as Trump Moves to Sign Energy Permitting Bill; Vertiv and Eaton Rise 3% - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Rothschild & Co Redburn erwartet bis in die 2030er Jahre ein Überangebot an Gasturbinen. J.P. Morgan sorgt sich, dass die Aufträge für Kraftwerkstechnik ihren Höhepunkt erreichen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-just-cut-125606613.html",
+          "titel": "Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590 - Yahoo Finance",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-tumbled-since-june-130840189.html",
+          "titel": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside - Yahoo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "GE Vernova hob die Prognose für 2026 an: Umsatz 46,5 bis 47,5 Mrd. $, bereinigte EBITDA-Marge 13,5 bis 14,5 % und freier Cashflow 16 bis 17 Mrd. $. Die Rückkauf-Ermächtigung wurde auf 20 Mrd. $ verdoppelt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "titel": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind geteilt: Bank of America bleibt bei 'Kaufen' mit Kursziel 1.310 $. Rothschild & Co Redburn stufte auf 'Neutral' ab und senkte das Ziel von 1.200 $ auf 590 $, J.P. Morgan senkte auf 950 $.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-tumbled-since-june-130840189.html",
+          "titel": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside - Yahoo Finance",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-just-cut-125606613.html",
+          "titel": "Rothschild & Co Redburn Just Cut Its GE Vernova Target From $1,200 to $590 - Yahoo Finance",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/",
+          "titel": "Why GE Vernova Stock Got Mashed on Monday - The Motley Fool",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starkes Wachstum, hoher Cashflow und angehobene Prognose (Bereiche 10, 21) plus große Übernahme im Netzgeschäft (13). Risiken: Sorge vor einem Höhepunkt der Turbinen-Nachfrage und geteilte Analystenmeinungen (18, 20, 22). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+          "titel": "GE Vernova reports strong third quarter 2026 financial performance, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-tumbled-since-june-130840189.html",
+          "titel": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside - Yahoo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in der SEC-Pressemitteilung, der Firmen-Pressemitteilung bzw. den geöffneten Artikeln; Daten und Quellen stimmen. Keine Änderungen nötig.",
+    "gestrichen": []
+  }
+}

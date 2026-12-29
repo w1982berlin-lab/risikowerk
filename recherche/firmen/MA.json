@@ -1,0 +1,219 @@
+{
+  "ticker": "MA",
+  "name": "Mastercard",
+  "stand": "2026-12-28",
+  "kurzprofil": "Mastercard betreibt ein weltweites Kartenzahlungs-Netz und verkauft Zusatzdienste wie Betrugsabwehr und Daten-Analysen. Geld kommt über Gebühren je Zahlung und Dienstleistungen.",
+  "interessen": [
+    "Zahlungen durch KI-Agenten (Agentic Commerce)",
+    "Stablecoins / Global Money Platform (BVNK)",
+    "Betrugsabwehr mit KI",
+    "Mehrwert-Dienste",
+    "Grenzüberschreitende Zahlungen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Mastercard will Zahlungen durch KI-Agenten voranbringen und mit BVNK eine 'Global Money Platform' für Zahlungen über Währungen hinweg aufbauen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm",
+          "titel": "Mastercard Incorporated Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 stieg der Umsatz um 14 % auf 9,8 Mrd. $, die operative Marge lag bei 59,8 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm",
+          "titel": "Mastercard Incorporated Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Mastercard investiert in KI-Betrugsabwehr und neue Bezahlwege. Gleichzeitig gibt die Firma viel Geld an Aktionäre zurück: neues Rückkaufprogramm über 16 Mrd. $.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-board-directors-announces-quarterly-214500483.html",
+          "titel": "Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program (Business Wire, Pressemitteilung von Mastercard)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has-started-a-fraud-arms-race/",
+          "titel": "Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms Race - The Motley Fool",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Michael Miebach bleibt Chef. Ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm",
+          "titel": "Mastercard Incorporated Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has-started-a-fraud-arms-race/",
+          "titel": "Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms Race - The Motley Fool",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Die Übernahme des Stablecoin-Zahlungsdienstes BVNK für 1,8 Mrd. $ wurde als größter Krypto-Deal des Jahres bezeichnet.",
+      "quellen": [
+        {
+          "url": "https://news.bitcoin.com/finance/deal-of-the-year-2026-mastercard-1-8b-bvnk-acquisition-takes-crown/",
+          "titel": "Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Bitcoin News",
+          "datum": "2026-12-27"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue Angebote wie schnellere Auszahlungen (Fast Funds, erster Partner in Asien: PhotonPay). Beim Einkaufen mit KI-Agenten soll man künftig auch direkt per Bankkonto zahlen können.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/currencies/articles/photonpay-introduce-seven-day-settlement-072400274.html",
+          "titel": "PhotonPay to Introduce Seven-Day Settlement Capability Through Mastercard Fast Funds - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.pymnts.com/partnerships/2026/mastercard-gives-bank-accounts-a-bigger-role-in-ai-shopping/",
+          "titel": "Mastercard Extends Its AI Commerce Push Beyond Cards - PYMNTS.com",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Die Aktie stieg seit Ende September um rund 24 % auf ein Rekordhoch, während der S&P 500 um 3 % fiel.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/visa-mastercard-stocks-just-hit-124753654.html",
+          "titel": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down - Yahoo Finance",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Viele Händler (978 in einem gemeinsamen Brief) wehren sich gegen einen großen Vergleich zu Kartengebühren mit Visa und Mastercard. Der Streit um die Gebühren geht weiter.",
+      "quellen": [
+        {
+          "url": "https://progressivegrocer.com:8443/trade-news-tuesday-common-cents-act-becomes-law-merchants-fight-visa-mastercard-swipe-fee",
+          "titel": "TRADE NEWS TUESDAY: Common Cents Act Becomes Law; Merchants Fight Visa, Mastercard Swipe Fee Settlement - Progressive Grocer",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Capital One hat nach dem Kauf von Discover seine Debitkarten schon ins eigene Netz verlagert und testet das auch bei Kreditkarten. Mastercard kämpft darum, diesen großen Partner zu halten.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html",
+          "titel": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner - Yahoo Finance",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
+          "titel": "Mastercard clutches Cap One cards - Payments Dive",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "Keine belastbare, frei prüfbare Meldung gefunden.",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Laut Chef hat KI ein 'Wettrüsten' beim Betrug ausgelöst. Mastercard setzt selbst stark auf KI-Einkäufe und neue Bezahlwege.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has-started-a-fraud-arms-race/",
+          "titel": "Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms Race - The Motley Fool",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.pymnts.com/partnerships/2026/mastercard-gives-bank-accounts-a-bigger-role-in-ai-shopping/",
+          "titel": "Mastercard Extends Its AI Commerce Push Beyond Cards - PYMNTS.com",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "In der Pressemitteilung nennt Mastercard keine Zahlen-Prognose. Der Vorstand erhöhte aber die Dividende um 15 % auf 1 $ je Quartal und beschloss Rückkäufe über 16 Mrd. $.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-board-directors-announces-quarterly-214500483.html",
+          "titel": "Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program (Business Wire, Pressemitteilung von Mastercard)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm",
+          "titel": "Mastercard Incorporated Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Guggenheim startete die Beobachtung mit 'Kaufen'.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-guggenheim-started-mastercard-ma-223731552.html",
+          "titel": "Why Guggenheim Started Mastercard (MA) at Buy - Yahoo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Hohes Wachstum, sehr hohe Marge und klare Strategie bei KI und Stablecoins (Bereiche 10, 13, 15). Risiken: Gebühren-Streit mit Händlern und der mögliche Verlust von Capital-One-Volumen (17, 18). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm",
+          "titel": "Mastercard Incorporated Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html",
+          "titel": "Mastercard (MA) Is Working To Keep A Major Credit Card Partner - Yahoo Finance",
+          "datum": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Quartalszahlen, Ziele, Rückkauf und Dividende sind mit Firmenquellen bestätigt. TIKR-, OneSafe- und gesperrte Quellen (Reuters, Top Class Actions, ICLG) wurden entfernt; Klagen umgeschrieben, Politik jetzt ohne Wertung.",
+    "gestrichen": [
+      "uebernahmen: bloomingbit-Quelle entfernt – Seite fast leer",
+      "produkte: Karten-Kontrollen mit Wio Bank ab 2027 – nur OneSafe-Blog (schwache Quelle)",
+      "nachrichten_90t: Mastercard sieht 'keine Risse' beim Konsum – nur TIKR",
+      "klagen: Vergleich genehmigt, Sammelklage gegen Visa/AmEx/Mastercard läuft weiter – Top-Class-Actions-Quellen nicht lesbar (403)",
+      "klagen: neue Sammelklage in Großbritannien (1,3 Mrd. £) – ICLG nicht lesbar (403)",
+      "politik: britische Aufsicht verlangt Finanzberichte – Reuters nicht lesbar (401)",
+      "politik: Streit über Gebühren- und Zinsgrenzen in den USA – steht nicht in der geöffneten Quelle",
+      "ausblick: keine Schwäche beim Konsum – nur TIKR",
+      "analysten: UBS-Kursziel 800 $ und TD Cowen beste Idee 2027 – nur TIKR"
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "ticker": "0700.HK",
+  "name": "Tencent",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Klimaneutral im eigenen Betrieb und in der Lieferkette bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Neutralität",
+      "zielwert": "klimaneutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2021",
+      "status": "auf_kurs",
+      "status_grund": "Laut Nachhaltigkeitsbericht 2025 liegt der Weg zur Klimaneutralität fest auf Kurs.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901285.pdf",
+        "titel": "Tencent Holdings - Environmental, Social and Governance Report 2025 (HKEX)",
+        "datum": "2026-04-09"
+      }
+    },
+    {
+      "was": "Eigene Emissionen (Scope 1 und 2) bis 2030 um 70 % senken (Basis 2021)",
+      "kategorie": "klima",
+      "kennzahl": "Absolute Emissionen Scope 1+2",
+      "zielwert": "-70 %",
+      "zahl": 70,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2021",
+      "status": "unklar",
+      "status_grund": "Der Bericht nennt für 2025 nur 24,4 % weniger Emissionen pro Umsatz, keinen Wert für die absolute Senkung.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901285.pdf",
+        "titel": "Tencent Holdings - Environmental, Social and Governance Report 2025 (HKEX)",
+        "datum": "2026-04-09"
+      }
+    },
+    {
+      "was": "Emissionen in der Lieferkette (Scope 3) bis 2030 um 30 % senken (Basis 2021)",
+      "kategorie": "klima",
+      "kennzahl": "Absolute Emissionen Scope 3",
+      "zielwert": "-30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2021",
+      "status": "unklar",
+      "status_grund": "Ein Zwischenstand für die Scope-3-Senkung ist nicht klar ausgewiesen.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901285.pdf",
+        "titel": "Tencent Holdings - Environmental, Social and Governance Report 2025 (HKEX)",
+        "datum": "2026-04-09"
+      }
+    },
+    {
+      "was": "100 % Ökostrom in eigenen Rechenzentren bis 2026",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Ökostrom eigene Rechenzentren",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ob das Ziel 2026 erreicht wurde, zeigt erst der nächste Nachhaltigkeitsbericht.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901285.pdf",
+        "titel": "Tencent Holdings - Environmental, Social and Governance Report 2025 (HKEX)",
+        "datum": "2026-04-09"
+      }
+    },
+    {
+      "was": "100 % Ökostrom im ganzen Konzern bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Ökostrom gesamt",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Tencent meldet einen schnelleren Umstieg auf Ökostrom, nennt aber keinen klaren Gesamtanteil.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901285.pdf",
+        "titel": "Tencent Holdings - Environmental, Social and Governance Report 2025 (HKEX)",
+        "datum": "2026-04-09"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Netto-Null",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Langfristziel, noch kein messbarer Zwischenstand.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901285.pdf",
+        "titel": "Tencent Holdings - Environmental, Social and Governance Report 2025 (HKEX)",
+        "datum": "2026-04-09"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-03-17",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Vorstandssitzung: Jahreszahlen 2026 und Entscheidung über die Schlussdividende",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801473.pdf",
+        "titel": "Tencent Holdings - Announcement - Board Meeting (HKEX)",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

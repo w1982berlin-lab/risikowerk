@@ -1,0 +1,183 @@
+{
+  "ticker": "PANW",
+  "name": "Palo Alto Networks",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "20 Mrd. US-Dollar Jahresumsatz-Rate (NGS ARR) im Geschäftsjahr 2030",
+      "kategorie": "wachstum",
+      "kennzahl": "Next-Generation Security ARR",
+      "zielwert": "20 Mrd. USD",
+      "zahl": 20000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "9,73 Mrd. USD Ende Oktober 2026",
+      "status": "auf_kurs",
+      "status_grund": "Die NGS ARR wuchs im 1. Quartal GJ2027 um 66 % auf 9,73 Mrd. US-Dollar, auch durch Zukäufe.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000019/ex991q426earningsrelease.htm",
+        "titel": "Palo Alto Networks Reports Fiscal Fourth Quarter and Fiscal Year 2026 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-09-01"
+      }
+    },
+    {
+      "was": "NGS ARR von 11,475 bis 11,525 Mrd. US-Dollar im Geschäftsjahr 2027 (bis Juli 2027)",
+      "kategorie": "wachstum",
+      "kennzahl": "Next-Generation Security ARR",
+      "zielwert": "11,475–11,525 Mrd. USD",
+      "zahl": 11525000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "9,73 Mrd. USD Ende Oktober 2026",
+      "status": "auf_kurs",
+      "status_grund": "Nach einem Rekord-1.-Quartal hob die Firma die Jahresprognose deutlich an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+        "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Umsatz von 14,52 bis 14,57 Mrd. US-Dollar im Geschäftsjahr 2027 (+26 bis 27 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Gesamtumsatz",
+      "zielwert": "14,52–14,57 Mrd. USD",
+      "zahl": 14570000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "3,44 Mrd. USD im 1. Quartal GJ2027",
+      "status": "auf_kurs",
+      "status_grund": "Der Umsatz stieg im 1. Quartal um 39 % auf 3,44 Mrd. US-Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+        "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Bereinigte operative Marge von 29,5 % im Geschäftsjahr 2027",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP operative Marge",
+      "zielwert": "29,5 %",
+      "zahl": 29.5,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal lag der bereinigte operative Gewinn bei 1,1 Mrd. US-Dollar bei 3,44 Mrd. Umsatz.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+        "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie von 4,26 bis 4,30 US-Dollar im Geschäftsjahr 2027",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP EPS (verwässert)",
+      "zielwert": "4,26–4,30 USD",
+      "zahl": 4.3,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "1,05 USD im 1. Quartal GJ2027",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal stieg der bereinigte Gewinn je Aktie auf 1,05 US-Dollar nach 0,93 im Vorjahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+        "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Bereinigte Free-Cashflow-Marge von 38,0 % im Geschäftsjahr 2027",
+      "kategorie": "marge",
+      "kennzahl": "Adjusted Free Cashflow Marge",
+      "zielwert": "38,0 %",
+      "zahl": 38.0,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "56,2 % im 1. Quartal GJ2027",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal lag die Marge bei 56,2 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+        "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Restliche Auftragsverpflichtungen (RPO) von 25,3 bis 25,5 Mrd. US-Dollar im Geschäftsjahr 2027",
+      "kategorie": "kunden",
+      "kennzahl": "Remaining Performance Obligations",
+      "zielwert": "25,3–25,5 Mrd. USD",
+      "zahl": 25500000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "21,0 Mrd. USD Ende Oktober 2026",
+      "status": "auf_kurs",
+      "status_grund": "Die RPO wuchsen im 1. Quartal um 35 % auf 21,0 Mrd. US-Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+        "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-11-18"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "bis 31. Dezember 2027",
+      "text": "Für Aktienrückkäufe sind noch 1,0 Mrd. US-Dollar frei; der Rahmen wurde bis Ende 2027 verlängert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm",
+        "titel": "Palo Alto Networks Form 10-Q for quarter ended October 31, 2026 (SEC)",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Geplanter Abschluss der Übernahme von Applied Compute (4,5 Mrd. US-Dollar in Aktien) im 3. Geschäftsquartal 2027 (Feb–Apr)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex992pressrelease_november.htm",
+        "titel": "Palo Alto Networks to Acquire Applied Compute (8-K Exhibit 99.2, SEC)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Geplanter Abschluss der Übernahme von Clutch Security im 3. Geschäftsquartal 2027 (Feb–Apr)",
+      "quelle": {
+        "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+        "titel": "Palo Alto Networks to Acquire Clutch Security (PR Newswire Pressemitteilung)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Geplanter Abschluss der Übernahme von Terra Security im 3. Geschäftsquartal 2027 (Feb–Apr)",
+      "quelle": {
+        "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+        "titel": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+        "datum": "2026-12-23"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

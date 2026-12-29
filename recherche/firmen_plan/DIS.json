@@ -1,0 +1,245 @@
+{
+  "ticker": "DIS",
+  "name": "Walt Disney",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigten Gewinn je Aktie im Geschäftsjahr 2027 zweistellig steigern (ohne Effekt der 53. Woche)",
+      "kategorie": "gewinn",
+      "kennzahl": "bereinigter Gewinn je Aktie (EPS)",
+      "zielwert": "zweistelliges Wachstum",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 7,02 USD (davon ca. 0,17 USD aus der 53. Woche)",
+      "status": "auf_kurs",
+      "status_grund": "Am 17.11.2026 bestätigte Disney, dass es weiter ein zweistelliges Wachstum beim bereinigten Gewinn je Aktie erwartet.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Betriebsgewinn aller Sparten im Geschäftsjahr 2027 um rund 8 % steigern (ohne 53. Woche)",
+      "kategorie": "gewinn",
+      "kennzahl": "Segment-Betriebsgewinn gesamt",
+      "zielwert": "ca. +8 %",
+      "zahl": 8,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 19,7 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Neue Prognose vom 17.11.2026; für das 1. Quartal erwartet Disney rund 5,4 Mrd. USD Segment-Betriebsgewinn.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Betriebsgewinn der Freizeitparks, Hotels und Kreuzfahrten (Experiences) im GJ 2027 im hohen einstelligen Prozentbereich steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Betriebsgewinn Experiences",
+      "zielwert": "hohes einstelliges Wachstum",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: Rekord, +12 % Betriebsgewinn",
+      "status": "auf_kurs",
+      "status_grund": "Disney erwartet für das 1. Quartal GJ 2027 weiter mehr Gäste, aber weniger Besucher in Hongkong und Shanghai.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Freien Cashflow im Geschäftsjahr 2027 von rund 11 Mrd. USD erzielen",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "ca. 11 Mrd. USD",
+      "zahl": 11000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Prognose vom 17.11.2026",
+      "status": "unklar",
+      "status_grund": "Die Prognose ist neu; Zahlen zum 1. Quartal GJ 2027 kommen erst im Februar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Sparprogramm: rund 3 Mrd. USD weniger Betriebskosten pro Jahr bis Geschäftsjahr 2029",
+      "kategorie": "marge",
+      "kennzahl": "jährliche Einsparung Betriebskosten (Run-Rate)",
+      "zielwert": "ca. 3 Mrd. USD pro Jahr",
+      "zahl": 3000000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "Programm läuft (Stand Nov. 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Am 17.11.2026 nannte Disney das Ziel von rund 3 Mrd. USD bis GJ 2029; das Geld soll vor allem in Wachstum fließen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Kreuzfahrt-Flotte wächst: 4 weitere Schiffe zwischen 2027 und 2030, zuerst die Disney Believe Ende 2027",
+      "kategorie": "produktion",
+      "kennzahl": "neue Kreuzfahrtschiffe",
+      "zielwert": "4 Schiffe",
+      "zahl": 4,
+      "einheit": "Schiffe",
+      "zieljahr": 2030,
+      "ausgang": "Flotte Stand Ende GJ 2026",
+      "status": "auf_kurs",
+      "status_grund": "Laut Jahresbericht 10-K sind alle vier Schiffe schon fest beim Bau bestellt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+        "titel": "The Walt Disney Company Form 10-K fiscal year 2026",
+        "datum": "2026-11-17"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 9000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Disney plant rund 9 Mrd. USD Investitionen, vor allem für Wachstum bei Parks, Hotels und Kreuzfahrten.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 9000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Disney will rund 9 Mrd. USD eigene Aktien zurückkaufen (wie im GJ 2026 mit 9,0 Mrd. USD).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal Geschäftsjahr 2027 (im Februar, genaues Datum noch offen)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "datum": "2027-05-19",
+      "genau": true,
+      "art": "kapitalmarkttag",
+      "was": "Investoren-Tag: Disney zeigt seine langfristige Strategie und Wachstumspläne",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-host-investor-112500909.html",
+        "titel": "The Walt Disney Company to Host an Investor Event on May 19, 2027 (Business Wire via Yahoo Finance)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Neues Kreuzfahrtschiff Disney Believe soll Ende 2027 die ersten Fahrten machen",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+        "titel": "The Walt Disney Company Form 10-K fiscal year 2026",
+        "datum": "2026-11-17"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "AE",
+      "ort": "Abu Dhabi",
+      "art": "sonstiges",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Neuer Disney-Freizeitpark mit Resort; Partner Miral baut und betreibt ihn, Disney gibt Lizenz und Know-how (vereinbart Mai 2025).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+        "titel": "The Walt Disney Company Form 10-K fiscal year 2026",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Walt Disney World, Florida (Animal Kingdom)",
+      "art": "sonstiges",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Neuer Themenbereich Tropical Americas ersetzt DinoLand USA und soll 2027 öffnen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+        "titel": "The Walt Disney Company Form 10-K fiscal year 2026",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Walt Disney World, Florida (Magic Kingdom)",
+      "art": "sonstiges",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Neuer Themenbereich Villains Land ist im Bau, ein Eröffnungsjahr nennt Disney im 10-K nicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+        "titel": "The Walt Disney Company Form 10-K fiscal year 2026",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Walt Disney World, Florida",
+      "art": "sonstiges",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Disney's Lakeshore Lodge mit rund 430 Ferienclub-Einheiten soll 2027 öffnen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+        "titel": "The Walt Disney Company Form 10-K fiscal year 2026",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Shanghai Disney Resort",
+      "art": "sonstiges",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Drittes Themenhotel mit rund 400 Zimmern sollte laut 10-K im Dezember 2026 öffnen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+        "titel": "The Walt Disney Company Form 10-K fiscal year 2026",
+        "datum": "2026-11-17"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

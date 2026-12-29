@@ -1,0 +1,346 @@
+{
+  "ticker": "HD",
+  "name": "Home Depot",
+  "stand": "2026-12-28",
+  "kurzprofil": "Home Depot ist die größte Baumarkt-Kette der Welt (USA, Kanada, Mexiko). Geld verdient die Firma mit dem Verkauf von Baumaterial, Werkzeug und Gartenbedarf an Heimwerker und zunehmend an Profi-Handwerker.",
+  "interessen": [
+    "Profi-Kunden (Pro-Markt, SRS/GMS-Zukäufe)",
+    "Onlinehandel",
+    "KI im Verkauf und Regeln für KI-Einkaufsagenten",
+    "Lieferketten und Logistik für Profis",
+    "Märkte gegen Lowe's verteidigen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Der neue CEO Richard McPhail setzt stark auf den rund 700 Mrd. US-Dollar großen Markt für Profi-Handwerker (u. a. 40–50 neue SRS-Filialen geplant) und will mehr in KI investieren.",
+      "quellen": [
+        {
+          "url": "https://corporate.homedepot.com/news/company/leadership",
+          "titel": "The Home Depot Names Richard McPhail as CEO, Effective November 23, 2026 - The Home Depot",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.modernretail.co/operations/home-depot/",
+          "titel": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market - Modern Retail",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://distributionstrategy.com/2026/11/home-depots-incoming-ceo-pledges-more-ai-investment-to-support-sales-and-productivity/",
+          "titel": "Home Depot’s Incoming CEO Pledges More AI Investment to Support Sales and Productivity - Distribution Strategy Group",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 4,9 % auf 43,4 Mrd. US-Dollar, vergleichbare Umsätze +2,2 %, online rund +13 %. Die Ergebnisse lagen über den Erwartungen, die Marge war aber dünner.",
+      "quellen": [
+        {
+          "url": "https://corporate.homedepot.com/news/earnings/home-depot-announces-third-quarter-2026-earnings",
+          "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance - The Home Depot",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-reports-4-9-133703498.html",
+          "titel": "Home Depot Reports 4.9% Third-Quarter Sales Growth to $43.4 Billion and Revises 2026 Earnings Outlook - Yahoo Finance",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://qz.com/home-depot-online-comparable-sales-earnings-111726",
+          "titel": "Home Depot Q3 earnings show online comparable sales grew about 13% - Quartz",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depots-best-comp-arrives-145500197.html",
+          "titel": "Home Depot's Best Comp of the Year Arrives With a Thinner Margin - Yahoo Finance",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Home Depot plant Investitionen von rund 2,5 % des Umsatzes und etwa 15 neue Märkte im Jahr 2026. Geld fließt in Lieferketten und Logistik für das Profi-Geschäft sowie in KI.",
+      "quellen": [
+        {
+          "url": "https://corporate.homedepot.com/news/earnings/home-depot-announces-third-quarter-2026-earnings",
+          "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance - The Home Depot",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.supplychaindive.com/news/how-home-depot-built-the-missing-logistics-piece-for-its-pro-business/874331/",
+          "titel": "How Home Depot built the missing logistics piece for its Pro business - Supply Chain Dive",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html",
+          "titel": "Can Home Depot's Supply-Chain Investments Improve Efficiency? - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://distributionstrategy.com/2026/11/home-depots-incoming-ceo-pledges-more-ai-investment-to-support-sales-and-productivity/",
+          "titel": "Home Depot’s Incoming CEO Pledges More AI Investment to Support Sales and Productivity - Distribution Strategy Group",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Finanzchef Richard McPhail ist seit 23. November 2026 CEO; Ted Decker tritt als CEO ab und bleibt Vorsitzender des Verwaltungsrats. Die Aktie gab nach der Nachricht leicht nach.",
+      "quellen": [
+        {
+          "url": "https://corporate.homedepot.com/news/company/leadership",
+          "titel": "The Home Depot Names Richard McPhail as CEO, Effective November 23, 2026 - The Home Depot",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.ttnews.com/articles/home-depot-mcphail-ceo",
+          "titel": "Home Depot names McPhail CEO as Decker returns as chairman - Transport Topics",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.thestreet.com/investing/home-depot-cfo-richard-mcphail-ceo-stock-dip",
+          "titel": "Home Depot hands the CEO job to its numbers man as shares dip - TheStreet",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Home Depot und Lowe's arbeiten an den Einsparungen aus ihren Zukäufen im Profi-Großhandel. Neue Übernahmen in den letzten 90 Tagen wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://seekingalpha.com/news/4677011-ma-lift-home-depot-and-lowes-are-hammering-out-post-deal-synergies",
+          "titel": "M&A lift: Home Depot and Lowe's are hammering out post-deal synergies (HD:NYSE) - Seeking Alpha",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Laut Berichten verlagern Home Depot und Lowe's Bürojobs nach Indien und streichen Stellen in der US-Zentrale.",
+      "quellen": [
+        {
+          "url": "https://www.thestreet.com/retail/home-depot-and-lowes-quietly-send-american-jobs-to-india",
+          "titel": "Home Depot and Lowe’s sent U.S. jobs to India before Kroger - TheStreet",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://diyatvusa.com/lowes-and-home-depot-expand-india-operations-as-they-cut-u-s-corporate-jobs/",
+          "titel": "Lowe’s and Home Depot expand India operations as they cut U.S. corporate jobs - Diya TV",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Home Depot will von KI-Einkaufsagenten eine Identitätsprüfung verlangen und spricht dazu mit Meta. Die Weihnachtsaktionen setzten auf Werkzeug-Rabatte.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/53950635-dcfa-4bb0-afc9-41219cacbfc6",
+          "titel": "Home Depot to Require \"ID Verification\" for AI Shopping Agents, in Talks with Meta on Authentication - BigGo Finance",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://hardwareretailing.com/home-depots-holiday-tool-sales-show-the-power-of-promotions/",
+          "titel": "Home Depot’s Holiday Tool Sales Show the Power of Promotions - Hardware Retailing",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Neuer CEO, bessere Umsätze, aber vorsichtige Gewinn-Prognose. Die Aktie liegt 2026 rund 5 % im Minus, weil die US-Notenbank die Zinsen wieder erhöht und der Wohnungsmarkt schwach ist.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/17/home-depot-hd-q3-earnings-2026.html",
+          "titel": "Home Depot names Richard McPhail as new CEO, beats earnings expectations - CNBC",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-down-5-2026-002825629.html",
+          "titel": "Home Depot Is Down 5% in 2026 as the Fed Hikes Again. Its Own Debt Bill Is Shrinking - Yahoo Finance",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4683882-home-depot-and-lowes-underperform-after-soft-housing-data",
+          "titel": "Home Depot and Lowe's underperform after soft housing data (HD) - Seeking Alpha",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Kunden klagen, nachdem Home Depot 730 Mio. US-Dollar an Zoll-Rückzahlungen erhielt. Lowe's verklagt Home Depot wegen eines Werbeslogans; dazu kleinere Vergleiche (z. B. 3 Mio. US-Dollar).",
+      "quellen": [
+        {
+          "url": "https://www.wsbtv.com/news/local/home-depot-accused-keeping-refund-money-meant-consumers/KBBFA7QYOJDXBDLOZFB4G4LCZM/",
+          "titel": "Home Depot customers sue after company receives $730M in tariff refunds - WSB-TV",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/ip-law/lowes-sues-home-depot-over-executives-repeat-use-of-new-slogan",
+          "titel": "Lowe’s Sues Home Depot Over Executives’ Use of New Slogan (1) - Bloomberg Law News",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/home-depot-to-pay-3m-in-fcra-class-action-lawsuit-settlement/",
+          "titel": "Home Depot to Pay $3M in FCRA Class Action Lawsuit Settlement - Top Class Actions",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Das Geschäft hängt stark vom US-Wohnungsmarkt und den Zinsen ab; der Wohnungsmarkt ist 'eingefroren', Hausbesitzer machen eher kleine Projekte.",
+      "quellen": [
+        {
+          "url": "https://www.retailbrew.com/stories/november-exec-moves-home-depot-sticks-with-company-veterans-to-lead-as-it-weathers-frozen-housing-market",
+          "titel": "November exec moves: Home Depot sticks with company veterans to lead as it weathers frozen housing market - Retail Brew",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://homepros.news/homeowners-stick-with-smaller-projects-as-home-depot-lowes-ride-higher-prices/",
+          "titel": "Homeowners stick with ‘smaller projects’ as Home Depot, Lowe’s ride higher prices - Homepros",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-down-5-2026-002825629.html",
+          "titel": "Home Depot Is Down 5% in 2026 as the Fed Hikes Again. Its Own Debt Bill Is Shrinking - Yahoo Finance",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Zölle setzen Händler unter Druck. Razzien der Einwanderungsbehörde ICE bei Tagelöhnern vor Filialen sorgen für Spannungen.",
+      "quellen": [
+        {
+          "url": "https://simplywall.st/stocks/fr/household/epa-itp/interparfums-shares/news/home-depot-stock-and-other-retail-names-facing-new-us-tariff",
+          "titel": "Home Depot Stock And Other Retail Names Facing New US Tariff Pressure - Simply Wall St",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://thelalocal.org/news/ice-raids-home-depot-cypress-park-labor-center/",
+          "titel": "ICE raids and tensions with Home Depot put Cypress Park labor center on edge - LA Local",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Lowe's ist der direkte Konkurrent und wirft Home Depot Markenverletzung vor. Laut TD Cowen gewinnt Home Depot Marktanteile; KI hat für den neuen CEO hohe Priorität.",
+      "quellen": [
+        {
+          "url": "https://www.qcnews.com/business/lowes-accuses-home-depot-of-trademark-infringement/",
+          "titel": "Lowe's accuses Home Depot of trademark infringement in battle of home improvement giants - Queen City News",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/home-depot-stock-price-target-raised-to-420-by-td-cowen-on-share-gains-93CH-5066704",
+          "titel": "Home Depot stock price target raised to $420 by TD Cowen on share gains - Investing.com",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.bizjournals.com/atlanta/news/2026/11/17/home-depot-q3-earnings-richard-mcphail.html",
+          "titel": "Home Depot has a new CEO. AI is one of his top priorities - Atlanta Business Chronicle - The Business Journals",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 erwartet Home Depot rund 4,5 % Umsatzwachstum und etwa 1,5 % mehr Gewinn je Aktie; die Erwartung für die Marge wurde leicht gesenkt.",
+      "quellen": [
+        {
+          "url": "https://corporate.homedepot.com/news/earnings/home-depot-announces-third-quarter-2026-earnings",
+          "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance - The Home Depot",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://richtv.io/news/home-depot-taps-mcphail-as-ceo-raises-full-year-sales-outlook-to-45",
+          "titel": "Home Depot taps McPhail as CEO, raises full-year sales outlook to 4.5% - Rich Picks Daily",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/video/shows/the-open/2026/11/17/home-depot-tops-earnings-expectations-trims-profit-outlook/",
+          "titel": "Home Depot tops earnings expectations, trims profit outlook - BNN Bloomberg",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://startupfortune.com/home-depot-meets-profit-forecast-trims-margin-outlook-and-slips/",
+          "titel": "Home Depot meets profit forecast, trims margin outlook and slips - Startup Fortune",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Mehrheitlich positiv: TD Cowen 'Kaufen' mit Ziel 420 US-Dollar, DA Davidson 390. Guggenheim senkte wegen Kostendruck auf 400, Barclays auf 412 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/home-depot-stock-price-target-raised-to-420-by-td-cowen-on-share-gains-93CH-5066704",
+          "titel": "Home Depot stock price target raised to $420 by TD Cowen on share gains - Investing.com",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:df8f50282ce98:0-da-davidson-maintains-home-depot-at-buy-raises-price-target-to-390-from-377/",
+          "titel": "DA Davidson maintains Home Depot at Buy, raises price target to $390 from $377 - TradingView",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/guggenheim-cuts-home-depot-stock-price-target-on-cost-pressures-93CH-5045261",
+          "titel": "Guggenheim cuts Home Depot stock price target on cost pressures - Investing.com",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1005169220/barclays-adjusts-price-target-on-home-depot-to-412-from",
+          "titel": "Barclays Adjusts Price Target on Home Depot to $412 From $420 - Moomoo",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Solide Umsätze, Marktanteilsgewinne und ein klarer Profi-Plan unter dem neuen CEO. Gegenwind kommt von höheren Zinsen, dem schwachen Wohnungsmarkt, Zöllen und Klagen. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://corporate.homedepot.com/news/earnings/home-depot-announces-third-quarter-2026-earnings",
+          "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance - The Home Depot",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-reports-4-9-133703498.html",
+          "titel": "Home Depot Reports 4.9% Third-Quarter Sales Growth to $43.4 Billion and Revises 2026 Earnings Outlook - Yahoo Finance",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-down-5-2026-002825629.html",
+          "titel": "Home Depot Is Down 5% in 2026 as the Fed Hikes Again. Its Own Debt Bill Is Shrinking - Yahoo Finance",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/home-depot-accused-keeping-refund-money-meant-consumers/KBBFA7QYOJDXBDLOZFB4G4LCZM/",
+          "titel": "Home Depot customers sue after company receives $730M in tariff refunds - WSB-TV",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/home-depot-stock-price-target-raised-to-420-by-td-cowen-on-share-gains-93CH-5066704",
+          "titel": "Home Depot stock price target raised to $420 by TD Cowen on share gains - Investing.com",
+          "datum": "2026-12-04"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "42 Google-Links durch Original-URLs ersetzt; Zahlen mit der Q3-Pressemitteilung und der CEO-Mitteilung von Home Depot abgeglichen, Primärquellen ergänzt. Übertreibungen bei Führung und Klagen korrigiert.",
+    "gestrichen": [
+      "fuehrung: 'Ted Decker wechselt in den Vorsitz' – laut Home Depot war er schon Vorsitzender und bleibt es",
+      "klagen: 'verklagen sich gegenseitig' – belegt ist nur die Klage von Lowe's gegen Home Depot",
+      "klagen: 'habe 730 Mio. US-Dollar behalten' – Quelle (Überschrift) sagt nur: Klage nach Erhalt von 730 Mio. Zoll-Rückzahlungen",
+      "analysten: 'Barclays senkte wegen Kostendruck' präzisiert – Kostendruck nur bei Guggenheim belegt"
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "ticker": "ISRG",
+  "name": "Intuitive Surgical",
+  "stand": "2026-12-28",
+  "kurzprofil": "Intuitive Surgical baut OP-Roboter (da Vinci für Operationen, Ion für Lungen-Biopsien) und ist Weltmarktführer in der roboterassistierten Chirurgie. Geld verdient die Firma mit dem Verkauf und Leasing der Roboter und vor allem laufend mit Instrumenten, Zubehör und Service für jede Operation.",
+  "interessen": [
+    "da Vinci 5",
+    "Ion-Lungenroboter",
+    "Mehr Eingriffe durch günstigere Instrumente",
+    "Fabrik in Indien",
+    "Direktvertrieb in Europa"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Intuitive will mehr Operationen mit Robotern ermöglichen: Ab dem ersten Halbjahr 2027 sollen bestimmte Instrumente öfter nutzbar sein und es gibt Mengenrabatte, damit eine Operation für Kliniken billiger wird. Die Firma setzt damit auf mehr Eingriffe statt auf höhere Preise.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intuitive-surgical-choosing-volume-181003684.html",
+          "titel": "Why Intuitive Surgical Is Choosing Volume Over Price - Yahoo Finance (Trefis)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz um 22 % auf 3,05 Mrd. US-Dollar, die Zahl der Eingriffe um rund 15 %; verkauft bzw. platziert wurden 546 da-Vinci-Systeme nach 427 im Vorjahr. Der bereinigte Gewinn je Aktie stieg auf 3,00 US-Dollar (Vorjahr 2,40); nach GAAP sank er wegen eines Kartell-Vergleichs auf 1,49 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/15/where-will-intuitive-surgical-be-in-10-years-hint-its-da-vinci-5-installed-base-just-topped-2000/",
+          "titel": "Where Will Intuitive Surgical Be in 10 Years? Hint: Its da Vinci 5 Installed Base Just Topped 2,000 - The Motley Fool",
+          "datum": "2026-11-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen im 3. Quartal um 24 % auf 408,3 Mio. US-Dollar und sollen weiter wachsen. In Chennai (Indien) will Intuitive über fünf Jahre mehr als 820 Crore Rupien in die erste Fabrik für OP-Systeme außerhalb der USA stecken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.financialexpress.com/business/healthcare-intuitive-surgical-to-invest-rs-820-crore-for-surgical-robotics-manufacturing-plant-in-chennai-4397429/",
+          "titel": "Intuitive Surgical to invest Rs 820 crore for surgical robotics manufacturing plant in Chennai - The Financial Express",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Dave Rosa bleibt CEO. Ab 1. Januar 2027 kommt Aaron Martin, Versicherungs-Chef bei Humana und früher bei Amazon, in den Verwaltungsrat.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000074/q426ex-991electionofdirect.htm",
+          "titel": "Intuitive appoints Aaron Martin to its board of directors (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine neue große Übernahme im Zeitraum. Im März 2026 übernahm Intuitive für rund 533,1 Mio. US-Dollar seine Vertriebspartner in Italien, Spanien und Portugal und verkauft dort nun direkt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Kein Stellenabbau gemeldet; laut Quartalsbericht steigen die Personalkosten, weil mehr Mitarbeiter eingestellt wurden. Die geplante Fabrik in Indien soll zusätzlich lokale Arbeitsplätze schaffen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.financialexpress.com/business/healthcare-intuitive-surgical-to-invest-rs-820-crore-for-surgical-robotics-manufacturing-plant-in-chennai-4397429/",
+          "titel": "Intuitive Surgical to invest Rs 820 crore for surgical robotics manufacturing plant in Chennai - The Financial Express",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Vom neuen da Vinci 5 sind schon mehr als 2.000 Systeme im Einsatz, im 3. Quartal kamen 315 dazu. Eingriffe mit dem Lungenroboter Ion wuchsen um rund 31 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/15/where-will-intuitive-surgical-be-in-10-years-hint-its-da-vinci-5-installed-base-just-topped-2000/",
+          "titel": "Where Will Intuitive Surgical Be in 10 Years? Hint: Its da Vinci 5 Installed Base Just Topped 2,000 - The Motley Fool",
+          "datum": "2026-11-15"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Gute Quartalszahlen, aber ein Kartell-Vergleich über 450 Mio. US-Dollar und angekündigte Preissenkungen bei Instrumenten. Die Aktie lag Mitte Dezember seit Jahresbeginn fast 28 % im Minus; dazu kam der Plan für eine Fabrik in Indien.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intuitive-surgical-choosing-volume-181003684.html",
+          "titel": "Why Intuitive Surgical Is Choosing Volume Over Price - Yahoo Finance (Trefis)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ISRG-Q/pressreleases/9317457/hims-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/",
+          "titel": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond - The Globe and Mail (Motley Fool)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.financialexpress.com/business/healthcare-intuitive-surgical-to-invest-rs-820-crore-for-surgical-robotics-manufacturing-plant-in-chennai-4397429/",
+          "titel": "Intuitive Surgical to invest Rs 820 crore for surgical robotics manufacturing plant in Chennai - The Financial Express",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Intuitive zahlt einmalig 450 Mio. US-Dollar, um eine Kartell-Sammelklage rund um den da-Vinci-Roboter beizulegen (ohne Schuldeingeständnis, Gericht muss noch zustimmen). Dazu laufen mehrere Produkthaftungsklagen von Patienten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ISRG-Q/pressreleases/9317457/hims-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/",
+          "titel": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond - The Globe and Mail (Motley Fool)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Großteil der Instrumente wird in Mexiko gefertigt, die meisten Endoskope in Deutschland, einige Materialien kommen aus China. In China senkt Intuitive ab dem 4. Quartal 2026 wegen staatlicher Preisvorgaben die Instrumentenpreise.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Zölle kosten 2026 laut Firma etwa 0,9 % des Umsatzes an Bruttomarge; aus Rückerstattungen der IEEPA-Zölle kamen im 3. Quartal 22 Mio. US-Dollar zurück. Dazu drücken staatliche Preisvorgaben in China und Erstattungsregeln in Japan.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Intuitive ist klarer Marktführer, aber Medtronic und Johnson & Johnson bauen eigene OP-Roboter, in China gibt es heimische Konkurrenten. Laut Motley Fool ist Intuitive beim Wandel zu Robotik und maschinellem Lernen gut aufgestellt; die meisten Roboter sind vernetzt und liefern Daten für Auswertungen.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ISRG-Q/pressreleases/9317457/hims-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/",
+          "titel": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond - The Globe and Mail (Motley Fool)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Intuitive rund 14 bis 15 % mehr da-Vinci-Eingriffe, eher in der Mitte der Spanne, und eine bereinigte Bruttomarge von 68,7 bis 69,3 %. Die Preissenkungen sollen den Instrumenten-Umsatz je Eingriff später um etwa 3 bis 5 % senken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die meisten Analysten sind positiv: Oppenheimer, Citigroup und Baird sehen ein Kursziel von 500 US-Dollar. Laut Motley Fool liegt das mittlere Kursziel von 36 Analysten bei 500 US-Dollar, rund 22 % über dem damaligen Kurs.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/10/19/3-wall-street-analysts-see-intuitive-surgical-500/",
+          "titel": "3 Wall Street Analysts See Intuitive Surgical Hitting $500. Here's the Bull Case. - The Motley Fool",
+          "datum": "2026-10-19"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ISRG-Q/pressreleases/9317457/hims-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/",
+          "titel": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond - The Globe and Mail (Motley Fool)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Starkes Wachstum bei Eingriffen, Robotern und Gewinn, dazu der Erfolg des da Vinci 5. Risiken sind der Kartell-Vergleich, Preissenkungen bei Instrumenten, Zölle und Fertigung in Mexiko, Preisdruck in China, wachsende Konkurrenz und der deutliche Kursrückgang 2026.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm",
+          "titel": "Intuitive Announces Third Quarter Earnings (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm",
+          "titel": "Intuitive Surgical, Inc. Form 10-Q für das Quartal bis 30.09.2026 (SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ISRG-Q/pressreleases/9317457/hims-hers-health-vs-intuitive-surgical-here-s-the-stock-i-d-favor-for-2027-and-beyond/",
+          "titel": "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond - The Globe and Mail (Motley Fool)",
+          "datum": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (SEC 8-K-Pressemitteilungen, 10-Q, Motley Fool, Globe and Mail, Yahoo/Trefis, Financial Express); alle Zahlen stehen im Seitentext, z. B. Forschung +24 % auf 408,3 Mio. US-Dollar, 2.023 da-Vinci-5-Systeme, Vergleich 450 Mio. US-Dollar ohne Schuldeingeständnis. Datumsangaben stimmen, keine Änderung nötig.",
+    "gestrichen": []
+  }
+}

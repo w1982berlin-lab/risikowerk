@@ -1,0 +1,261 @@
+{
+  "ticker": "INTC",
+  "name": "Intel",
+  "stand": "2026-12-28",
+  "kurzprofil": "Intel entwickelt und fertigt Prozessoren für PCs und Rechenzentren (Core, Xeon) und baut mit Intel Foundry eine Auftragsfertigung für andere Chipfirmen auf. Geld verdient Intel vor allem mit PC- und Server-Chips.",
+  "interessen": [
+    "Xeon-Server-Prozessoren für KI-Rechenzentren",
+    "Auftragsfertigung (Foundry) mit 18A/14A",
+    "Chip-Verpackung (EMIB) für Cloud-Kunden",
+    "KI-Grafikchips für Inferenz",
+    "Fertigung in den USA"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Intel will mehr Server-Chips liefern, um die sehr hohe Nachfrage nach Xeon zu bedienen, und die Kapazität für Granite-Rapids-Prozessoren mehr als verdoppeln. Die Auftragsfertigung soll mit den Verfahren 18A und 14A externe Kunden gewinnen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+          "titel": "Intel Reports Third-Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal stieg der Umsatz um 21 % auf 16,5 Mrd. Dollar, das Rechenzentrums-Geschäft wuchs um 78 %. Der erste externe Kunde für 18A wurde gewonnen (Name nicht genannt), aber das PC-Geschäft schrumpfte um 5 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+          "titel": "Intel Reports Third-Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/intel-secures-first-external-customer-123008308.html",
+          "titel": "Intel Secures First External Customer For Advanced 18A Chips (Yahoo Finance)",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "In den ersten neun Monaten 2026 gab Intel etwa 10,2 Mrd. Dollar für Anlagen aus; Forschung und Verwaltung kosteten 4,5 Mrd. Dollar im 3. Quartal. Intel warnt vor negativem freien Geldfluss in kommenden Quartalen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+          "titel": "Intel Reports Third-Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/21/after-plummeting-62-this-year-could-buying-intel-stock-today-set-you-up-for-life/",
+          "titel": "After Plummeting 62% This Year, Could Buying Intel Stock Today Set You Up for Life? (The Motley Fool)",
+          "datum": "2026-11-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Lip-Bu Tan (früher Chef von Cadence) führt Intel als Nachfolger von Pat Gelsinger. In den letzten 90 Tagen kein Wechsel an der Spitze gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/11/21/after-plummeting-62-this-year-could-buying-intel-stock-today-set-you-up-for-life/",
+          "titel": "After Plummeting 62% This Year, Could Buying Intel Stock Today Set You Up for Life? (The Motley Fool)",
+          "datum": "2026-11-21"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine großen Übernahmen. Der US-Staat hält seit 2025 9,9 % an Intel (8,9 Mrd. Dollar); Aktionäre werfen der Regierung nun vor, Intel dazu gedrängt zu haben.",
+      "quellen": [
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/trump-administration-pressured-intel-into-accepting-govt-stake-in-company-lawsuit-documents-allege/",
+          "titel": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege (Data Center Dynamics)",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Microsoft nutzt Intels moderne Verpackungs-Technik für Azure-Chips und hat einen mehrjährigen Xeon-Liefervertrag. Das Entwicklungs-Paket für das Verfahren 14A ist seit Oktober verfügbar.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+          "titel": "Intel Reports Third-Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Am 30. Oktober fiel die Aktie um etwa 28,6 %, weil der Ausblick schwach war; seit dem Hoch im Juni hat sie rund 62 % verloren. Ein Unfall im Werk in Israel kostet etwa 300 Mio. Dollar Umsatz im 4. Quartal.",
+      "quellen": [
+        {
+          "url": "https://natlawreview.com/press-releases/intel-corporation-intc-securities-fraud-class-action-lawsuit-filed-kessler",
+          "titel": "Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Filed (The National Law Review)",
+          "datum": "2026-12-12"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/21/after-plummeting-62-this-year-could-buying-intel-stock-today-set-you-up-for-life/",
+          "titel": "After Plummeting 62% This Year, Could Buying Intel Stock Today Set You Up for Life? (The Motley Fool)",
+          "datum": "2026-11-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Eine Sammelklage von Aktionären wirft Intel vor, die Folgen teurer Speicherchips auf das PC-Geschäft verschwiegen zu haben. Eine weitere Klage richtet sich gegen Vorstand und Handelsministerium wegen der Staatsbeteiligung.",
+      "quellen": [
+        {
+          "url": "https://natlawreview.com/press-releases/intel-corporation-intc-securities-fraud-class-action-lawsuit-filed-kessler",
+          "titel": "Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Filed (The National Law Review)",
+          "datum": "2026-12-12"
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/trump-administration-pressured-intel-into-accepting-govt-stake-in-company-lawsuit-documents-allege/",
+          "titel": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege (Data Center Dynamics)",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Etwa die Hälfte des Umsatzes kam bisher aus PC-Chips, und Intel erwartet für 2027 rund 10 % weniger verkaufte PCs am Markt. Der US-Staat ist mit 9,9 % Großaktionär.",
+      "quellen": [
+        {
+          "url": "https://natlawreview.com/press-releases/intel-corporation-intc-securities-fraud-class-action-lawsuit-filed-kessler",
+          "titel": "Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Filed (The National Law Review)",
+          "datum": "2026-12-12"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/trump-administration-pressured-intel-into-accepting-govt-stake-in-company-lawsuit-documents-allege/",
+          "titel": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege (Data Center Dynamics)",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Staatsbeteiligung bringt Rückenwind für die Fertigung in den USA, aber auch politischen Einfluss: Laut Klage-Unterlagen wurde Intel unter Druck gesetzt. Als Nicht-Taiwan-Fertiger profitiert Intel vom Wunsch nach sicheren Lieferketten.",
+      "quellen": [
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/trump-administration-pressured-intel-into-accepting-govt-stake-in-company-lawsuit-documents-allege/",
+          "titel": "Trump administration pressured Intel into accepting gov’t stake in company, lawsuit documents allege (Data Center Dynamics)",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Intel kämpft in der Fertigung gegen TSMC und wächst langsamer als der KI-Chipmarkt (Analysten erwarten 12 % Umsatzplus 2027, der KI-Chipmarkt soll laut einer Studie um rund 30 % pro Jahr wachsen). KI-Rechenzentren treiben aber die Nachfrage nach Xeon-Prozessoren so stark, dass Intel nicht liefern kann.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/intel-secures-first-external-customer-123008308.html",
+          "titel": "Intel Secures First External Customer For Advanced 18A Chips (Yahoo Finance)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/21/after-plummeting-62-this-year-could-buying-intel-stock-today-set-you-up-for-life/",
+          "titel": "After Plummeting 62% This Year, Could Buying Intel Stock Today Set You Up for Life? (The Motley Fool)",
+          "datum": "2026-11-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": -1,
+      "text": "Für das 4. Quartal erwartet Intel nur 15 bis 16 Mrd. Dollar Umsatz und eine bereinigte Bruttomarge von 38 %. Die Lieferengpässe bei Server-Chips sollen bis ins erste Halbjahr 2027 anhalten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+          "titel": "Intel Reports Third-Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Von 51 Analysten raten 17 zum Kaufen, 33 zum Halten, 1 zum Verkaufen. Das durchschnittliche Kursziel wurde auf 84,69 Dollar gesenkt (Spanne 50 bis 160 Dollar).",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:29737b5e2eef6:0-intel-corporation-stock-12-month-price-target-cut-to-84-69-implies-48-upside/",
+          "titel": "Intel Corporation Stock 12-Month Price Target Cut to $84.69, Implies 48% Upside (TradingView)",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Starke Nachfrage im Rechenzentrum und erste Foundry-Kunden stehen gegen ein schrumpfendes PC-Geschäft, schwachen Ausblick, Klagen und hohe Investitionen ohne freien Geldfluss. Insgesamt ein unsicherer Umbau – neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+          "titel": "Intel Reports Third-Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-intc-says-demand-141546041.html",
+          "titel": "Why Intel (INTC) Says Demand Is Outrunning Its Supply (Yahoo Finance)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://natlawreview.com/press-releases/intel-corporation-intc-securities-fraud-class-action-lawsuit-filed-kessler",
+          "titel": "Intel Corporation (INTC) Securities Fraud Class Action Lawsuit Filed (The National Law Review)",
+          "datum": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die meisten Zahlen stehen in der SEC-Meldung zum 3. Quartal und den geöffneten Artikeln. Drei Aussagen waren falsch oder unbelegt und wurden korrigiert bzw. gestrichen. Bewertungen bleiben, Gesamturteil neutral.",
+    "gestrichen": [
+      "investitionen: '10,2 Mrd. Dollar 2026' war falsch – die Zahl gilt für die ersten neun Monate; korrigiert",
+      "investitionen: '4,2 Mrd. im 3. Quartal' steht in keiner Quelle – gestrichen",
+      "investitionen: '23 Mrd. Dollar neue Aktien ausgegeben' steht in keiner Quelle – gestrichen",
+      "produkte: Name 'EMIB' steht nicht in der Quelle (nur 'advanced packaging') – umgeschrieben",
+      "konkurrenz_ki: '12 % Umsatzplus 2027' ist eine Analysten-Schätzung, nicht Intels Erwartung – korrigiert"
+    ]
+  }
+}

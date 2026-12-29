@@ -1,0 +1,271 @@
+{
+  "ticker": "GILD",
+  "name": "Gilead Sciences",
+  "stand": "2026-12-28",
+  "kurzprofil": "Gilead Sciences ist ein US-Biotech-Konzern, der vor allem HIV-Medikamente (z. B. Biktarvy, Descovy, Yeztugo) sowie Mittel gegen Leberkrankheiten und Krebs (Trodelvy, Zelltherapien von Kite) verkauft. Geld verdient die Firma mit dem Verkauf dieser rezeptpflichtigen Medikamente, zum größten Teil in den USA.",
+  "interessen": [
+    "HIV-Vorbeugung (Lenacapavir/Yeztugo)",
+    "Zelltherapien gegen Blutkrebs",
+    "Entzündungskrankheiten",
+    "Übernahmen von Biotech-Firmen",
+    "Investitionen in den USA"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Gilead will bis 2030 rund 32 Mrd. US-Dollar in Forschung, Entwicklung und Produktion in den USA investieren. Eine nur einmal im Jahr gespritzte HIV-Vorbeugung (Lenacapavir) wird gerade in einer großen Phase-3-Studie getestet; nach einer Zulassung soll sie über lizenzfreie Verträge auch in 120 Ländern mit vielen HIV-Fällen hergestellt werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 stieg der Produktumsatz um 13 % auf 8,3 Mrd. US-Dollar, das HIV-Geschäft wuchs um 18 %. Gilead hob die Jahresprognose erneut an – laut Firma das stärkste Wachstum des Kerngeschäfts seit über zehn Jahren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/gilead-stock-gilead-earnings-q3-2026/",
+          "titel": "How Gilead, Which Just Hit A Record, Notched Its Best Sales Growth In A Decade - Investor's Business Daily",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen im Quartal auf 1,6 Mrd. US-Dollar (Vorjahr 1,3 Mrd.). Ein neues Forschungszentrum ist das erste von drei Projekten des 32-Mrd.-Programms in den USA; für Übernahmen flossen 2026 bisher 11,3 Mrd. US-Dollar ab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden: Daniel O’Day ist weiter Chairman und CEO. Die Führung wirkt stabil.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Gilead kaufte 2026 Arcellx für 7,8 Mrd. US-Dollar und dazu Programme von Tubulis, Ouro Medicines und PepStar. Das brachte einmalige Forschungs-Abschreibungen von 12,4 Mrd. US-Dollar, aber mit Zenddmya schon ein zugelassenes Produkt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "titel": "Gilead’s multiple myeloma cell therapy approved by FDA - BioPharma Dive",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu Stellenabbau oder großen Einstellungen gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 2,
+      "text": "Die FDA ließ die Zelltherapie Zenddmya gegen Knochenmarkkrebs (multiples Myelom) und die HIV-Tablette Bixlenvo zu. Die HIV-Vorbeugungsspritze Yeztugo brachte im Quartal schon 305 Mio. US-Dollar Umsatz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "titel": "Gilead’s multiple myeloma cell therapy approved by FDA - BioPharma Dive",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti",
+          "titel": "Gilead’s myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend’s Carvykti - Fierce Pharma",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Starke Quartalszahlen brachten die Aktie auf ein Rekordhoch; im Dezember folgte die Zulassung von Zenddmya. Dagegen: Vergleich mit Texas über 45 Mio. US-Dollar, und Medicare legte für Biktarvy ab 2028 einen um 37 % niedrigeren Preis fest.",
+      "quellen": [
+        {
+          "url": "https://www.investors.com/news/technology/gilead-stock-gilead-earnings-q3-2026/",
+          "titel": "How Gilead, Which Just Hit A Record, Notched Its Best Sales Growth In A Decade - Investor's Business Daily",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "titel": "Gilead’s multiple myeloma cell therapy approved by FDA - BioPharma Dive",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/gilead-rounds-45m-settle-medicaid-kickback-allegations-texas-ag-paxton",
+          "titel": "Gilead to pay $45M as it settles Medicaid kickback allegations from Texas AG Paxton - Fierce Pharma",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf",
+          "titel": "Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2028 - CMS (Behörden-Faktenblatt)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Gilead zahlt 45 Mio. US-Dollar an Texas, um Vorwürfe unerlaubter Anreize bei Medicaid-Rezepten beizulegen. Gleichzeitig gewann Gilead über 69 Mio. US-Dollar Schadenersatz gegen einen Fälscherring für HIV-Medikamente.",
+      "quellen": [
+        {
+          "url": "https://www.fiercepharma.com/pharma/gilead-rounds-45m-settle-medicaid-kickback-allegations-texas-ag-paxton",
+          "titel": "Gilead to pay $45M as it settles Medicaid kickback allegations from Texas AG Paxton - Fierce Pharma",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://ipwatchdog.com/2026/11/17/gilead-wins-69-million-damages-permanent-injunction-against-defaulting-defendants-in-hiv-counterfeiting-ring/",
+          "titel": "Gilead Wins $69 Million Damages, Permanent Injunction Against Defaulting Defendants in HIV Counterfeiting Ring - IPWatchdog",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Gilead hängt stark an HIV: Von 8,3 Mrd. US-Dollar Produktumsatz im Quartal kamen 6,2 Mrd. aus HIV-Mitteln, allein Biktarvy brachte 4,1 Mrd. Rund 6,4 Mrd. des Produktumsatzes entstanden in den USA.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die US-Krankenversicherung Medicare zahlt ab 1. Januar 2028 für eine Monatspackung Biktarvy nur noch 2.600 statt 4.141 US-Dollar (−37 %). 2025 gab Medicare rund 4 Mrd. US-Dollar für Biktarvy aus; Gilead nennt die Preisfestsetzung selbst als Risiko für den Umsatz.",
+      "quellen": [
+        {
+          "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf",
+          "titel": "Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2028 - CMS (Behörden-Faktenblatt)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Die Zelltherapien verloren im Quartal 18 % Umsatz wegen starker Konkurrenz. Zenddmya muss sich nun gegen Carvykti von Johnson & Johnson und Legend durchsetzen, vor allem mit besserer Verträglichkeit.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti",
+          "titel": "Gilead’s myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend’s Carvykti - Fierce Pharma",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "titel": "Gilead’s multiple myeloma cell therapy approved by FDA - BioPharma Dive",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Gilead jetzt 31,0–31,3 Mrd. US-Dollar Produktumsatz (vorher 30,1–30,4 Mrd.). Wegen der Übernahme-Abschreibungen wird unterm Strich aber ein Verlust je Aktie erwartet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Analysten von Leerink Partners sehen im Beipackzettel von Zenddmya einen 'beunruhigenden' neuen Hinweis auf spät auftretende Hirnstörungen. Sie bezweifelten auch, dass die FDA die bessere Verträglichkeit als klaren Vorteil gegenüber bestehenden Therapien wertet.",
+      "quellen": [
+        {
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti",
+          "titel": "Gilead’s myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend’s Carvykti - Fierce Pharma",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Gilead wächst kräftig, vor allem mit HIV-Vorbeugung, hat die Prognose erhöht und neue Medikamente zugelassen bekommen. Risiken sind die starke Abhängigkeit von HIV, die Medicare-Preissenkung für Biktarvy ab 2028 und teure Übernahmen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+          "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results - Gilead Sciences (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2028.pdf",
+          "titel": "Medicare Drug Price Negotiation Program: Negotiated Prices for Initial Price Applicability Year 2028 - CMS (Behörden-Faktenblatt)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+          "titel": "Gilead’s multiple myeloma cell therapy approved by FDA - BioPharma Dive",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/gilead-stock-gilead-earnings-q3-2026/",
+          "titel": "How Gilead, Which Just Hit A Record, Notched Its Best Sales Growth In A Decade - Investor's Business Daily",
+          "datum": "2026-10-29"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Zahlen zu Umsatz, Prognose, Forschung, Übernahmen und dem 32-Mrd.-Programm stehen in Gileads Pressemitteilung zum 3. Quartal (SEC 8-K); die Medicare-Zahlen wurden durch das CMS-Faktenblatt ersetzt (−37 %, 2.600 statt 4.141 US-Dollar), weil 38 % und 1,5 Mrd. US-Dollar nur bei MarketBeat standen. Wells Fargo, Baird, die einjährige HIV-Spritze 2028 und die 20-%-Forschungsquote wurden gestrichen. Gesamturteil +1 bleibt (Mittel der Bereiche etwa 0,5).",
+    "gestrichen": [
+      {
+        "aussage": "Medicare-Preis für Biktarvy 38 % niedriger, Belastung rund 1,5 Mrd. US-Dollar (MarketBeat via Yahoo Finance)",
+        "grund": "Nur in einer MarketBeat-Zusammenfassung (schwache Quelle); weder in Gileads Pressemitteilung noch bei CMS. Ersetzt durch CMS-Faktenblatt: 2.600 statt 4.141 US-Dollar je Monatspackung, −37 %"
+      },
+      {
+        "aussage": "Einmal im Jahr gespritzte HIV-Vorbeugung soll 2028 auf den Markt kommen; rund 20 % des Umsatzes in die Forschung",
+        "grund": "Nur in der MarketBeat-Zusammenfassung; Gileads Pressemitteilung nennt nur die laufende Phase-3-Studie PURPOSE-365 ohne Jahr und keine Forschungsquote"
+      },
+      {
+        "aussage": "Wells Fargo stuft Gilead auf 'Equal Weight' ab, Kursziel 190 US-Dollar (ad-hoc-news)",
+        "grund": "Nur bei ad-hoc-news.de (automatische Zusammenfassung), keine bessere Quelle gefunden; auch aus nachrichten_90t gestrichen"
+      },
+      {
+        "aussage": "Baird kritisiert das Zenddmya-Label, Kursziel 145 US-Dollar (wallstreet-online)",
+        "grund": "Seite ist nur ein Anrisstext von aktien.live; Baird-Kritik und Kursziel stehen nur in der Schlagzeile, nicht im Text"
+      },
+      {
+        "aussage": "Quelle MarketBeat/Yahoo Finance in ziele, politik und gesamturteil",
+        "grund": "Schwache Quelle (MarketBeat-Nachdruck), durch Firmen- bzw. CMS-Quelle ersetzt"
+      }
+    ]
+  }
+}

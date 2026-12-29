@@ -1,0 +1,282 @@
+{
+  "ticker": "601318.SS",
+  "name": "Ping An Insurance",
+  "stand": "2026-12-28",
+  "kurzprofil": "Ping An ist einer der größten Versicherungs- und Finanzkonzerne Chinas mit Lebens- und Sachversicherung, Bank und Vermögensverwaltung. Geld verdient die Firma mit Versicherungsprämien, Kapitalanlagen und Bankgeschäft, ergänzt um Gesundheits- und Pflegedienste.",
+  "interessen": [
+    "Integrierte Finanzdienste",
+    "Gesundheit und Altenpflege",
+    "KI-Kundenservice ('AI in ALL')",
+    "KI-Arzt (AI Doctor)",
+    "Lebensversicherung mit Neugeschäftswert"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Ping An setzt im neuen Fünfjahresplan (2026–2030) auf die Doppel-Strategie 'integrierte Finanzen + Gesundheit und Altenpflege' und will KI in allen Bereichen nutzen ('AI in ALL'). Laut UBS strebt das Management mittel- bis langfristig zweistelliges Wachstum beim Neugeschäftswert an.",
+      "quellen": [
+        {
+          "url": "https://group.pingan.com/media/news/2026/pingan-1h-26-results.html",
+          "titel": "Ping An Reports 1H 2026 Results: Operating Profit Grows 8.3% YoY; Net Profit Surges 36.1% YoY; Interim Dividend Increases 3.2% YoY - Ping An Group (Pressemitteilung)",
+          "datum": "2026-08-20"
+        },
+        {
+          "url": "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+          "titel": "Ping An Reports Steady Growth in 9M 2026 Operating Profit Increases 8.3% YoY and Equity Rises 4.4% YTD - Ping An Group (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.aastocks.com/en/stocks/analysis/stock-aafn-con/02318/AAFN/NOW.1554027/hk-stock-news",
+          "titel": "UBS Expects PING AN (02318.HK) 4Q OPAT to Rise 22% YoY; Mgmt Targets Mid- to Long-term Double-digit VNB Growth - AASTOCKS",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "In den ersten neun Monaten 2026 stieg der operative Gewinn um 8,3 % auf 125,9 Mrd. Yuan. Der Nettogewinn fiel aber um 27,3 % und der Neugeschäftswert der Lebensversicherung um 13,3 %, weil die Kapitalerträge an der schwankenden Börse sanken.",
+      "quellen": [
+        {
+          "url": "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+          "titel": "Ping An Reports Steady Growth in 9M 2026 Operating Profit Increases 8.3% YoY and Equity Rises 4.4% YTD - Ping An Group (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.tradingview.com/news/eqs:8389c8bf8094b:0-unaudited-results-for-the-nine-months-ended-september-30-2026/",
+          "titel": "Unaudited Results for the Nine Months Ended September 30, 2026 - Ping An via EQS/TradingView (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://insuranceasia.com/insurance/news/ping-ans-net-profit-plunges-273-144b",
+          "titel": "Ping An's net profit plunges 27.3% to $14.4b - Insurance Asia",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Ping An investiert stark in KI: Der tägliche Token-Verbrauch lag im September 2026 bei über 330 Mrd., mehr als 10-mal so viel wie im Dezember 2025, die Kosten je Token sanken um 81 %. Dazu baut die Firma Gesundheits- und Seniorendienste aus (sechs Premium-Seniorenwohnanlagen in fünf Städten).",
+      "quellen": [
+        {
+          "url": "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+          "titel": "Ping An Reports Steady Growth in 9M 2026 Operating Profit Increases 8.3% YoY and Equity Rises 4.4% YTD - Ping An Group (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.tradingview.com/news/eqs:8389c8bf8094b:0-unaudited-results-for-the-nine-months-ended-september-30-2026/",
+          "titel": "Unaudited Results for the Nine Months Ended September 30, 2026 - Ping An via EQS/TradingView (Pressemitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Ping An verkauft seine Hälfte am Salesforce Tower in Sydney an OUE REIT (Wert 864 Mio. australische Dollar). In Shanghai bietet Ping An laut 36Kr für das Einkaufszentrum CP Jing'an und liegt vorn.",
+      "quellen": [
+        {
+          "url": "https://www.mingtiandi.com/real-estate/finance/oue-reit-buying-stake-in-salesforce-tower-sydney-from-ping-an/",
+          "titel": "OUE REIT Buying Half-Stake in Sydney's Salesforce Tower From Ping An for $605M - Mingtiandi",
+          "datum": "2026-10-25"
+        },
+        {
+          "url": "https://eu.36kr.com/en/p/4117180069775621",
+          "titel": "CP Jing'an Stake Competition Heats Up: 6 Powerful Bidders Compete for Equity, Ping An Takes Current Lead - 36Kr",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Laut UBS soll die Zahl der Versicherungsvertreter mit rund 300.000 etwa stabil bleiben, die Qualität soll steigen. Intern wird schon 80 % des Programmcodes mit KI erstellt, was langfristig Stellen sparen kann.",
+      "quellen": [
+        {
+          "url": "https://www.aastocks.com/en/stocks/analysis/stock-aafn-con/02318/AAFN/NOW.1554027/hk-stock-news",
+          "titel": "UBS Expects PING AN (02318.HK) 4Q OPAT to Rise 22% YoY; Mgmt Targets Mid- to Long-term Double-digit VNB Growth - AASTOCKS",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.tradingview.com/news/eqs:8389c8bf8094b:0-unaudited-results-for-the-nine-months-ended-september-30-2026/",
+          "titel": "Unaudited Results for the Nine Months Ended September 30, 2026 - Ping An via EQS/TradingView (Pressemitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Seit September 2026 bietet Ping An Dienste zur Gehirn-Gesundheit an (Früherkennung und Pflege bei Alzheimer); der KI-Arzt wurde von fast 13 Mio. Menschen genutzt. Im Dezember vereinbarte Ping An Health mit AXA eine Zusammenarbeit bei grenzüberschreitender Gesundheitsversorgung.",
+      "quellen": [
+        {
+          "url": "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+          "titel": "Ping An Reports Steady Growth in 9M 2026 Operating Profit Increases 8.3% YoY and Equity Rises 4.4% YTD - Ping An Group (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://macaubusiness.com/axa-pahi-and-oneconnect-forge-strategic-partnership-to-enhance-cross-boundary-healthcare-access/",
+          "titel": "AXA, PAHI and OneConnect Forge Strategic Partnership to Enhance Cross-boundary Healthcare Access - Macau Business (PR Newswire)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Ende Oktober meldete Ping An einen um 27,3 % niedrigeren Nettogewinn bei steigendem operativem Gewinn. Danach folgten der Verkauf des Anteils am Salesforce Tower, eine Kapitalspritze von 500 Mio. HK-Dollar für die Ping An Digital Bank und eine Partnerschaft mit AXA.",
+      "quellen": [
+        {
+          "url": "https://insuranceasia.com/insurance/news/ping-ans-net-profit-plunges-273-144b",
+          "titel": "Ping An's net profit plunges 27.3% to $14.4b - Insurance Asia",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.mingtiandi.com/real-estate/finance/oue-reit-buying-stake-in-salesforce-tower-sydney-from-ping-an/",
+          "titel": "OUE REIT Buying Half-Stake in Sydney's Salesforce Tower From Ping An for $605M - Mingtiandi",
+          "datum": "2026-10-25"
+        },
+        {
+          "url": "https://www.hubbis.com/news/ping-an-digital-bank-receives-hkd500-million-capital-injection-from-lufax",
+          "titel": "Ping An Digital Bank Receives HKD500 Million Capital Injection from Lufax - Hubbis",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://macaubusiness.com/axa-pahi-and-oneconnect-forge-strategic-partnership-to-enhance-cross-boundary-healthcare-access/",
+          "titel": "AXA, PAHI and OneConnect Forge Strategic Partnership to Enhance Cross-boundary Healthcare Access - Macau Business (PR Newswire)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Ping An ist ein chinesischer Konzern, dessen Nettogewinn stark von der Börse und den Zinsen abhängt. 2026 fiel der Gewinn, weil die Kapitalerträge bei schwankender Börse sanken.",
+      "quellen": [
+        {
+          "url": "https://insuranceasia.com/insurance/news/ping-ans-net-profit-plunges-273-144b",
+          "titel": "Ping An's net profit plunges 27.3% to $14.4b - Insurance Asia",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.asianinvestor.net/article/ping-an-turns-to-tactical-rebalancing-to-navigate-market-uncertainty/508762",
+          "titel": "Ping An turns to tactical rebalancing to navigate market uncertainty - AsianInvestor",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Finanzaufsicht NFRA verschärft die Regeln: Neue Vorgaben zum Abgleich von Anlagen und Verpflichtungen gelten ab 1. Januar 2027, strengere Beschwerde-Regeln ab April 2027. Laut UBS bremsen auch neue Vorgaben für den Bankvertrieb und niedrige Zinsen.",
+      "quellen": [
+        {
+          "url": "https://www.asiainsurancereview.com/News/View-NewsLetter-Article?id=98027&Type=eCin",
+          "titel": "New 2027 asset-liability rules steer Chinese insurers toward full-process risk coordination - Asia Insurance Review",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://reinasia.com/china-tightens-insurance-complaint-handling-rules-sets-deadlines-and-penalties/",
+          "titel": "China tightens insurance complaint handling rules, sets deadlines and penalties - (Re)in Asia",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.aastocks.com/en/stocks/analysis/stock-aafn-con/02318/AAFN/NOW.1554027/hk-stock-news",
+          "titel": "UBS Expects PING AN (02318.HK) 4Q OPAT to Rise 22% YoY; Mgmt Targets Mid- to Long-term Double-digit VNB Growth - AASTOCKS",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Ping An gilt als KI-Vorreiter unter den Versicherern: KI erledigt 82 % des Kundenservice, der digitale Assistent löst 91 % der Anfragen komplett. Im Bankvertrieb kommen bereits etwa 60 % des Neugeschäftswerts über fremde Banken.",
+      "quellen": [
+        {
+          "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/ping-ans-ai-now-handles-82-of-customer-service-as-insurer-posts-8-3-profit-rise-595370.aspx",
+          "titel": "Ping An's AI now handles 82% of customer service as insurer posts 8.3% profit rise - Insurance Business",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+          "titel": "Ping An Reports Steady Growth in 9M 2026 Operating Profit Increases 8.3% YoY and Equity Rises 4.4% YTD - Ping An Group (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.aastocks.com/en/stocks/analysis/stock-aafn-con/02318/AAFN/NOW.1554027/hk-stock-news",
+          "titel": "UBS Expects PING AN (02318.HK) 4Q OPAT to Rise 22% YoY; Mgmt Targets Mid- to Long-term Double-digit VNB Growth - AASTOCKS",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Eine feste Zahlen-Prognose nennt Ping An nicht. Die Firma betont stabile Dividenden (Zwischendividende +3,2 %); laut UBS plant das Management keine externe Kapitalbeschaffung und will die Dividende je Aktie langfristig mit dem operativen Gewinn wachsen lassen.",
+      "quellen": [
+        {
+          "url": "https://group.pingan.com/media/news/2026/pingan-1h-26-results.html",
+          "titel": "Ping An Reports 1H 2026 Results: Operating Profit Grows 8.3% YoY; Net Profit Surges 36.1% YoY; Interim Dividend Increases 3.2% YoY - Ping An Group (Pressemitteilung)",
+          "datum": "2026-08-20"
+        },
+        {
+          "url": "https://www.aastocks.com/en/stocks/analysis/stock-aafn-con/02318/AAFN/NOW.1554027/hk-stock-news",
+          "titel": "UBS Expects PING AN (02318.HK) 4Q OPAT to Rise 22% YoY; Mgmt Targets Mid- to Long-term Double-digit VNB Growth - AASTOCKS",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "UBS bestätigt 'Kaufen' mit Kursziel 82 HK-Dollar. Laut TipRanks bestätigten auch Bank of America (Kursziel 65 HK-Dollar) und DBS (80 HK-Dollar) ihre Kaufempfehlung.",
+      "quellen": [
+        {
+          "url": "https://www.aastocks.com/en/stocks/analysis/stock-aafn-con/02318/AAFN/NOW.1554027/hk-stock-news",
+          "titel": "UBS Expects PING AN (02318.HK) 4Q OPAT to Rise 22% YoY; Mgmt Targets Mid- to Long-term Double-digit VNB Growth - AASTOCKS",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/PIAIF/pressreleases/8565889/bank-of-america-securities-reaffirms-their-buy-rating-on-ping-an-insurance-company-of-china-piaif/",
+          "titel": "Bank of America Securities Reaffirms Their Buy Rating on Ping An Insurance Company of China (PIAIF) - The Globe and Mail (TipRanks)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Ping An wächst im Kerngeschäft (operativer Gewinn +8,3 %) und ist bei KI weit vorn, Analysten raten zum Kauf. Dagegen stehen ein Einbruch beim Nettogewinn und beim Neugeschäftswert, die starke Abhängigkeit von China, Börse und Zinsen sowie strengere Regeln.",
+      "quellen": [
+        {
+          "url": "https://group.pingan.com/media/news/2026/9m26-press-release.html",
+          "titel": "Ping An Reports Steady Growth in 9M 2026 Operating Profit Increases 8.3% YoY and Equity Rises 4.4% YTD - Ping An Group (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://insuranceasia.com/insurance/news/ping-ans-net-profit-plunges-273-144b",
+          "titel": "Ping An's net profit plunges 27.3% to $14.4b - Insurance Asia",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.aastocks.com/en/stocks/analysis/stock-aafn-con/02318/AAFN/NOW.1554027/hk-stock-news",
+          "titel": "UBS Expects PING AN (02318.HK) 4Q OPAT to Rise 22% YoY; Mgmt Targets Mid- to Long-term Double-digit VNB Growth - AASTOCKS",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/ping-ans-ai-now-handles-82-of-customer-service-as-insurer-posts-8-3-profit-rise-595370.aspx",
+          "titel": "Ping An's AI now handles 82% of customer service as insurer posts 8.3% profit rise - Insurance Business",
+          "datum": "2026-10-29"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen, die Kernzahlen in Ping-An-Mitteilungen. Das Datum des UBS-Berichts (AASTOCKS) wurde auf den 11.11.2026 korrigiert, und zwei Aussagen wurden enger an die Quellen angepasst.",
+    "gestrichen": [
+      "„Ping An verdient fast sein ganzes Geld in China“ – so steht es in keiner geöffneten Quelle; umformuliert zu „chinesischer Konzern“.",
+      "„keine Kapitalerhöhung“ – UBS sagt nur „keine externen Finanzierungspläne“; Text angepasst."
+    ]
+  }
+}

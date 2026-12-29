@@ -1,0 +1,200 @@
+{
+  "ticker": "JPM",
+  "name": "JPMorgan Chase",
+  "stand": "2026-12-28",
+  "kurzprofil": "JPMorgan Chase ist die größte Bank der USA. Sie verdient mit Krediten und Konten für Privatkunden, Investmentbanking, Handel und Vermögensverwaltung.",
+  "interessen": [
+    "Kreditkarten (Apple Card)",
+    "Kreditwachstum",
+    "Investmentbanking und Handel",
+    "Vermögensverwaltung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Für 2026 plant JPMorgan rund 106,2 Mrd. $ Zinsüberschuss bei rund 108,6 Mrd. $ bereinigten Kosten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm",
+          "titel": "JPMorgan Chase & Co. – Form 10-Q for the quarter ended September 30, 2026 (Outlook)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 verdiente die Bank 15,3 Mrd. $ bei 50,2 Mrd. $ Umsatz; die Eigenkapitalrendite (ROTCE) lag bei 20 %. Alle Sparten liefen laut Chef gut.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/a3q26erfexhibit991narrative.htm",
+          "titel": "JPMorganChase Reports Third-Quarter 2026 Net Income of $15.3 Billion (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Die durchschnittlichen Kredite stiegen im 3. Quartal um 10 % zum Vorjahr. Eine eigene Zahl zu Investitionen in neue Geschäfte nennt die Mitteilung nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/a3q26erfexhibit991narrative.htm",
+          "titel": "JPMorganChase Reports Third-Quarter 2026 Net Income of $15.3 Billion (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Bregje de Best folgt nach dem 1. Quartal 2027 auf Jeremy Barnum als Finanzchefin; Barnum wird stellvertretender Vorsitzender. Der frühere Parlamentspräsident Paul Ryan kam im Dezember in den Verwaltungsrat.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000407/jpm-20261117.htm",
+          "titel": "JPMorgan Chase 8-K: Bregje de Best folgt auf Jeremy Barnum als Finanzchefin",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm",
+          "titel": "JPMorgan Chase 8-K: Paul Ryan in den Verwaltungsrat gewählt",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "JPMorgan übernimmt das Apple-Card-Kreditkartenportfolio; der Abschluss ist etwa 24 Monate nach Vertrag (Dez. 2025) geplant.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/a3q26erfex992supplement.htm",
+          "titel": "JPMorgan Chase & Co. Earnings Release Financial Supplement – Third Quarter 2026 (8-K, Exhibit 99.2)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung gefunden (Quellen gesperrt oder nur Zusammenfassungen).",
+      "quellen": []
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Die US-Notenbank hob im Dezember die Zinsen um einen Viertel-Prozentpunkt (25 Basispunkte) an. Im November kündigte JPMorgan einen neuen Finanzchef an.",
+      "quellen": [
+        {
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+          "titel": "Fed raises rates 25 basis points at December meeting, projects two or more hikes in 2027. Warsh says ‘we’re on the right track’ - Chase Bank",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000407/jpm-20261117.htm",
+          "titel": "JPMorgan Chase 8-K: Bregje de Best folgt auf Jeremy Barnum als Finanzchefin",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Präsident Trump klagt wegen 'Debanking'; Dimon persönlich wurde aus der Klage genommen. Senats-Demokraten wollen laut Bericht die Epstein-Beziehung der Bank untersuchen.",
+      "quellen": [
+        {
+          "url": "https://thehill.com/business/6278687-trump-removes-dimon-jpmorgan-lawsuit/",
+          "titel": "Trump drops Dimon from debanking lawsuit - The Hill",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/13/jpmorgan-stock-slid-report-senate-democrats-investigation-jamie-dimon-jeffrey-epstein-relationship-why-political-risk-jpm-shares/",
+          "titel": "JPMorgan Stock Slid After Reports That Senate Democrats Plan a New Investigation Into Jamie Dimon's Bank Over Its Jeffrey Epstein Relationship. Here's Why That Political Risk Could Weigh on JPM Shares. - The Motley Fool",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Die Bank ist breit aufgestellt (Privatkunden, Investmentbank, Vermögensverwaltung), hängt aber stark an der US-Wirtschaft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/a3q26erfexhibit991narrative.htm",
+          "titel": "JPMorganChase Reports Third-Quarter 2026 Net Income of $15.3 Billion (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "In den USA wird eine Obergrenze von 10 % für Kreditkartenzinsen diskutiert; laut Visa-Chef würde das Kredite und Konsum bremsen. Die US-Notenbank hob im Dezember die Zinsen an und rechnet mit weiteren Schritten 2027.",
+      "quellen": [
+        {
+          "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
+          "titel": "Visa CEO rips card rate cap idea - Payments Dive",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+          "titel": "Fed raises rates 25 basis points at December meeting, projects two or more hikes in 2027. Warsh says ‘we’re on the right track’ - Chase Bank",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": null,
+      "text": "Keine belastbare Quelle gefunden (nur TIKR-Blogs).",
+      "quellen": []
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für das 4. Quartal 2026 erwartet JPMorgan rund 28 Mrd. $ Zinsüberschuss bei rund 27,5 Mrd. $ bereinigten Kosten. Für das ganze Jahr rechnet die Bank mit etwa 3,2 % Ausfallrate bei Kreditkarten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm",
+          "titel": "JPMorgan Chase & Co. – Form 10-Q for the quarter ended September 30, 2026 (Outlook)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine öffentlich zitierbare Analysten-Einschätzung mit Quelle aus den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr hohe Gewinne und Rendite (Bereich 10) und Wachstum bei Krediten (11). Dagegen stehen ein Wechsel beim Finanzchef, politischer Druck und Klagen (12, 17, 19). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/a3q26erfexhibit991narrative.htm",
+          "titel": "JPMorganChase Reports Third-Quarter 2026 Net Income of $15.3 Billion (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000407/jpm-20261117.htm",
+          "titel": "JPMorgan Chase 8-K: Bregje de Best folgt auf Jeremy Barnum als Finanzchefin",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://thehill.com/business/6278687-trump-removes-dimon-jpmorgan-lawsuit/",
+          "titel": "Trump drops Dimon from debanking lawsuit - The Hill",
+          "datum": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Quartalszahlen und Prognosen aus 8-K und 10-Q sind bestätigt; der Finanzchef-Wechsel ist jetzt mit dem 8-K belegt. Viele Aussagen beruhten nur auf gesperrten Reuters-Seiten, Simply-Wall-St-, TIKR- oder GuruFocus-Texten und wurden gestrichen.",
+    "gestrichen": [
+      "ziele/ausblick: Kosten 2027 rund 116–117 Mrd. $ und Quanten-Sicherheit bis Juli 2027 – nur MarketBeat/TradingView-GuruFocus",
+      "investitionen/produkte: Digitalbank Chase in Deutschland, Finanzierung von US-Chipfabriken – Reuters gesperrt",
+      "produkte: Kinexys für Banken in Japan, Kartenzahlungen für KI-Agenten – nur Simply-Wall-St-Texte, Bereich auf null",
+      "fuehrung: Daniel Pinto verlässt die Bank / Nachfolgesuche – nur Simply-Wall-St-Text",
+      "nachrichten_90t: Cyber-Vorfall – nur Simply-Wall-St-Text; Aktie 13 % unter Hoch – Nasdaq-Seite nicht erreichbar",
+      "klagen: Verleumdungsvorwurf in der Trump-Klage – nur simplywall.st",
+      "politik: Dimon-Zitat zur Zinsgrenze – nur limapagi.id; steigende Zinsen erhöhen Ausfälle – nicht in der Quelle",
+      "konkurrenz_ki: KI verstärkt Cyberangriffe, teure Quanten-Umrüstung – nur TIKR-Blogs, Bereich auf null"
+    ]
+  }
+}

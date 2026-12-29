@@ -1,0 +1,187 @@
+{
+  "ticker": "IBM",
+  "name": "IBM",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 soll währungsbereinigt um 4 bis 5 % wachsen",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum (konstante Währung)",
+      "zielwert": "4–5 %",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: Umsatz 17,1 Mrd. USD, +6 % währungsbereinigt",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal wuchs der Umsatz währungsbereinigt um 6 %; IBM bestätigt die Spanne von 4 bis 5 % für das Gesamtjahr.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm", "titel": "IBM Releases Third-Quarter Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Freier Geldfluss 2026 soll um mehr als 1 Mrd. USD steigen",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow – Zuwachs zum Vorjahr",
+      "zielwert": "mehr als +1 Mrd. USD",
+      "zahl": 1,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "9 Monate 2026: 7,8 Mrd. USD freier Geldfluss (+0,6 Mrd.)",
+      "status": "auf_kurs",
+      "status_grund": "IBM hat die Erwartung im Oktober angehoben: jetzt mehr als 1 Mrd. USD Zuwachs statt vorher etwa 1 Mrd.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm", "titel": "IBM Releases Third-Quarter Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Quantencomputer-Geschäft: fast 5 Mrd. USD jährlicher Auftragsbestand bis 2030",
+      "kategorie": "wachstum",
+      "kennzahl": "Quanten-Auftragsbestand pro Jahr (book of business)",
+      "zielwert": "fast 5 Mrd. USD",
+      "zahl": 5,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2030,
+      "ausgang": "rund 350 Organisationen nutzen IBM-Quantenrechner",
+      "status": "auf_kurs",
+      "status_grund": "IBM sagt, alle Meilensteine seiner Quanten-Roadmap bisher erreicht zu haben.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade", "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade", "datum": "2026-12-10"}
+    },
+    {
+      "was": "Quanten-Umsatzpotenzial von 30 Mrd. USD pro Jahr innerhalb von zehn Jahren (also etwa 2036)",
+      "kategorie": "umsatz",
+      "kennzahl": "jährliches Quanten-Umsatzpotenzial",
+      "zielwert": "30 Mrd. USD pro Jahr",
+      "zahl": 30,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2036,
+      "ausgang": "Quanten-Geschäft im Aufbau",
+      "status": "unklar",
+      "status_grund": "Sehr langfristiges Potenzial, beruht auf eigener Analyse und einem BCG-Bericht im IBM-Auftrag.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade", "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade", "datum": "2026-12-10"}
+    },
+    {
+      "was": "Erster großer fehlertoleranter Quantencomputer \"Starling\" bis 2029",
+      "kategorie": "produktion",
+      "kennzahl": "Auslieferung IBM Quantum Starling",
+      "zielwert": "fertig 2029 (20.000-mal mehr Operationen)",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2029,
+      "ausgang": "Roadmap mit Nighthawk-Prozessoren läuft",
+      "status": "auf_kurs",
+      "status_grund": "IBM meldet im Dezember 2026, jeden Meilenstein der Roadmap zur Fehlertoleranz erreicht zu haben.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-06-02-ibm-commits-more-than-10-billion-to-quantum-computing,-funding-its-roadmap-from-todays-leading-systems-to-the-worlds-first-fault-tolerant-quantum-computers", "titel": "IBM Commits More Than $10 Billion to Quantum Computing", "datum": "2026-06-02"}
+    },
+    {
+      "was": "Quanten-Vorteil (Quantenrechner schlägt klassische Rechner) im Jahr 2026 zeigen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Nachweis Quanten-Vorteil",
+      "zielwert": "Nachweis 2026",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "Experimente mit Cleveland Clinic und RIKEN",
+      "status": "erreicht",
+      "status_grund": "Laut IBM zeigten IBM und Partner im Juli 2026 Rechnungen jenseits der besten klassischen Verfahren.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-06-02-ibm-commits-more-than-10-billion-to-quantum-computing,-funding-its-roadmap-from-todays-leading-systems-to-the-worlds-first-fault-tolerant-quantum-computers", "titel": "IBM Commits More Than $10 Billion to Quantum Computing", "datum": "2026-06-02"}
+    },
+    {
+      "was": "Neuer Quantenchip Nighthawk r3 im Jahr 2027: 10.000 Operationen auf 520 Qubits",
+      "kategorie": "produktion",
+      "kennzahl": "Operationen pro Schaltkreis",
+      "zielwert": "10.000 Operationen auf 520 Qubits",
+      "zahl": 10000,
+      "einheit": "Operationen",
+      "zieljahr": 2027,
+      "ausgang": "2026: Nighthawk r2 mit bis zu 7.500 Operationen auf 120 Qubits",
+      "status": "auf_kurs",
+      "status_grund": "Der Vorgänger r2 wurde 2026 wie geplant geliefert.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade", "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade", "datum": "2026-12-10"}
+    },
+    {
+      "was": "Quartalsdividende von 1,69 USD je Aktie (seit 1916 jedes Jahr Dividende)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie und Quartal",
+      "zielwert": "1,69 USD",
+      "zahl": 1.69,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 1,6 Mrd. USD Dividende ausgezahlt",
+      "status": "auf_kurs",
+      "status_grund": "Der Verwaltungsrat hat die Dividende für Dezember 2026 beschlossen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm", "titel": "IBM Releases Third-Quarter Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-21"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 150000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "zeitraum": "5 Jahre ab April 2025",
+      "text": "IBM will in fünf Jahren 150 Mrd. USD in den USA investieren, davon über 30 Mrd. USD Forschung für Großrechner und Quantencomputer.",
+      "quelle": {"url": "https://newsroom.ibm.com/2025-04-28-ibm-unveils-150-billion-investment-in-america-to-accelerate-technology-opportunity", "titel": "IBM Unveils $150 Billion Investment in America to Accelerate Technology Opportunity", "datum": "2025-04-28"}
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "5 Jahre ab Juni 2026",
+      "text": "IBM will mehr als 10 Mrd. USD in Quantencomputer stecken: Forschung, Anlagen, Fertigung, Partner und Zukäufe.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-06-02-ibm-commits-more-than-10-billion-to-quantum-computing,-funding-its-roadmap-from-todays-leading-systems-to-the-worlds-first-fault-tolerant-quantum-computers", "titel": "IBM Commits More Than $10 Billion to Quantum Computing", "datum": "2026-06-02"}
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Quantenchip Nighthawk r3 (520 Qubits) soll 2027 kommen; danach Kopplung zweier Chips zu über 1.000 Qubits",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade", "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade", "datum": "2026-12-10"}
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Poughkeepsie, New York",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Neues IBM-Quanten-Rechenzentrum, in dem bis 2029 der fehlertolerante Quantenrechner Starling gebaut wird.",
+      "quelle": {"url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center", "titel": "IBM Sets the Course to Build World's First Large-Scale, Fault-Tolerant Quantum Computer at New IBM Quantum Data Center", "datum": "2025-06-10"}
+    },
+    {
+      "land": "US",
+      "ort": "Albany, New York",
+      "art": "werk",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Anderon, IBMs Quanten-Chipfabrik (300 mm), läuft mit ersten Wafern; IBM investiert 1 Mrd. USD, dazu 1 Mrd. USD Förderung vom US-Staat.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-09-16-anderon,-an-ibm-company,-finalizes-agreement-with-the-u-s-department-of-commerce-for-a-1-billion-chips-award-to-accelerate-r-d-for-u-s-based-pure-play-quantum-foundry", "titel": "Anderon, an IBM Company, Finalizes Agreement with the U.S. Department of Commerce for a $1 Billion CHIPS Award", "datum": "2026-09-16"}
+    },
+    {
+      "land": "US",
+      "ort": "Chicago, Illinois",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "IBM Quantum System Two läuft seit November 2026 in Hyde Park Labs; später Umzug in den neuen Quanten-Park IQMP, der noch gebaut wird.",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-11-06-ibm-unveils-its-most-advanced-quantum-computer-in-chicago,-marking-a-milestone-for-illinoiss-quantum-future", "titel": "IBM Unveils Its Most Advanced Quantum Computer in Chicago", "datum": "2026-11-06"}
+    },
+    {
+      "land": "IN",
+      "ort": "Amaravati Quantum Valley",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Weiteres IBM-Quantensystem in Indien angekündigt („coming soon“).",
+      "quelle": {"url": "https://newsroom.ibm.com/2026-06-02-ibm-commits-more-than-10-billion-to-quantum-computing,-funding-its-roadmap-from-todays-leading-systems-to-the-worlds-first-fault-tolerant-quantum-computers", "titel": "IBM Commits More Than $10 Billion to Quantum Computing", "datum": "2026-06-02"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

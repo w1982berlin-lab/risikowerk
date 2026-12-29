@@ -1,0 +1,309 @@
+{
+  "ticker": "ABBN.SW",
+  "name": "ABB",
+  "stand": "2026-12-28",
+  "kurzprofil": "ABB ist ein Schweizer Elektrotechnik- und Automatisierungskonzern. Er verdient Geld mit Schaltanlagen, Stromverteilung, Motoren, Antrieben und Prozessautomation, zunehmend für Rechenzentren und Stromnetze.",
+  "interessen": [
+    "Elektrifizierung und Stromnetze",
+    "Rechenzentren (Gleichstrom-Technik Infinitus)",
+    "Zukäufe (Rotork, Ziehl-Abegg, Mitsubishi-JV)",
+    "Verkauf der Robotik-Sparte",
+    "Lokale Produktion ('local for local')"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "ABB will mehr als 90 % Selbstversorgung in allen Schlüsselmärkten erreichen und Indien bis 2030 zum drittgrößten Markt machen. Das Gemeinschaftsunternehmen mit Mitsubishi Electric soll binnen 5 Jahren mindestens 20 % operative EBITA-Marge erreichen, Ziehl-Abegg binnen drei Jahren nach Abschluss das Margenniveau der Sparte Motion.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.abb.com/global/en/news/140614/abb-to-acquire-ziehl-abegg-expanding-offering-for-hvac-and-industrial-cooling-applications",
+          "titel": "ABB to acquire Ziehl-Abegg, expanding offering for HVAC and industrial cooling applications - ABB (Pressemitteilung)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://m.economictimes.com/industry/energy/power/abb-sees-india-becoming-its-third-largest-market-by-2030-steps-up-investments/articleshow/136293339.cms",
+          "titel": "ABB sees India becoming its third-largest market by 2030, steps up investments - The Economic Times",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 stiegen die Aufträge um 40 % auf den Rekord von 12.055 Mio. US-Dollar, der Umsatz um 14 % auf 9.701 Mio.; die operative EBITA-Marge stieg auf 20,8 %. Der Gewinn je Aktie sank aber leicht um 2 % auf 0,65 US-Dollar, die Aktie fiel am Tag zeitweise um bis zu 6,7 %.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.energyconnects.com/news/utilities/2026/october/abb-ceo-s-view-for-more-data-centers-fails-to-offset-ai-jitters/",
+          "titel": "ABB CEO's View for More Data Centers Fails to Offset AI Jitters - Energy Connects (Bloomberg)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "ABB investiert bereits rund 1 Mrd. US-Dollar pro Jahr (Capex) und erwartet mittelfristig keinen weiteren Anstieg. Im Dezember kündigte ABB rund 200 Mio. US-Dollar für mehr Fertigung in Europa an; in Indien baut ABB Kapazitäten aus (u. a. Vadodara, Nashik, Haridwar).",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://manufacturingdigital.com/global-factories/articles/abb-invests-us200m-in-european-production-for-data-centres",
+          "titel": "ABB Invests US$200m to Scale EU Electrical Manufacturing - Manufacturing Digital",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://m.economictimes.com/industry/energy/power/abb-sees-india-becoming-its-third-largest-market-by-2030-steps-up-investments/articleshow/136293339.cms",
+          "titel": "ABB sees India becoming its third-largest market by 2030, steps up investments - The Economic Times",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gemeldet; CEO Morten Wierod führt den Konzern weiter und treibt Zukäufe und Indien-Ausbau voran.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://m.economictimes.com/industry/energy/power/abb-sees-india-becoming-its-third-largest-market-by-2030-steps-up-investments/articleshow/136293339.cms",
+          "titel": "ABB sees India becoming its third-largest market by 2030, steps up investments - The Economic Times",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "ABB kauft Ziehl-Abegg (Unternehmenswert 2,65 Mrd. US-Dollar, Abschluss 2. Halbjahr 2027), übernimmt 51 % an einem Gemeinschaftsunternehmen mit Mitsubishi Electric und will Rotork kaufen; laut Citi über 8,5 Mrd. US-Dollar angekündigte Zukäufe 2026. Der Verkauf der Robotik-Sparte an SoftBank für 5,4 Mrd. US-Dollar wurde aber von China blockiert; ABB erwägt laut Reuters einen Börsengang der Sparte.",
+      "quellen": [
+        {
+          "url": "https://www.abb.com/global/en/news/140614/abb-to-acquire-ziehl-abegg-expanding-offering-for-hvac-and-industrial-cooling-applications",
+          "titel": "ABB to acquire Ziehl-Abegg, expanding offering for HVAC and industrial cooling applications - ABB (Pressemitteilung)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.investing.com/news/earnings/abb-shares-rise-2-as-citi-sees-datacentre-slowdown-fears-overdone-5060848",
+          "titel": "ABB shares rise 2% as Citi sees datacentre slowdown fears overdone - Investing.com",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://m.economictimes.com/news/international/business/china-blocks-softbanks-5-4-billion-takeover-of-abbs-robotics-division-report/articleshow/135557099.cms",
+          "titel": "China blocks SoftBank's $5.4 billion takeover of ABB's robotics division: Report - The Economic Times",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-abb-considers-robotics-listing-162853291.html",
+          "titel": "Exclusive-ABB considers robotics listing if sale to SoftBank fails, sources say - Yahoo Finance (Reuters)",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "ABB hat rund 110.000 Beschäftigte. Laut Gewerkschaft schließt ABB das Werk in Contagem (Brasilien), 300 Stellen sind gefährdet; bei kleinen Zukäufen wie Comaintel kommen Mitarbeiter hinzu.",
+      "quellen": [
+        {
+          "url": "https://www.abb.com/global/en/news/140614/abb-to-acquire-ziehl-abegg-expanding-offering-for-hvac-and-industrial-cooling-applications",
+          "titel": "ABB to acquire Ziehl-Abegg, expanding offering for HVAC and industrial cooling applications - ABB (Pressemitteilung)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://en.clickpetroleoegas.com.br/abb-to-close-contagem-plant-despite-meeting-targets-and-paying-full-profit-sharing-bonuses-union-says-putting-300-workers-jobs-at-risk-mhbb01/",
+          "titel": "ABB to close Contagem plant despite meeting targets and paying full profit-sharing bonuses, union says, putting 300 workers' jobs at risk - CPG Click Oil and Gas",
+          "datum": "2026-11-29"
+        },
+        {
+          "url": "https://www.steeltimesint.com/news/abb-to-acquire-comaintel",
+          "titel": "ABB to acquire Comaintel - Steel Times International",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "ABB brachte das Gleichstrom-Portfolio Infinitus für KI-Rechenzentren auf den Markt; ein Halbleiter-Transformator soll im 2. Halbjahr 2027 kommen.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Rekord-Aufträge im 3. Quartal und der Kauf von Ziehl-Abegg waren positiv. Belastend: China blockierte den Robotik-Verkauf an SoftBank, und Barclays stufte die Aktie auf Underweight ab, während Citi sie auf Kaufen hochstufte.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.abb.com/global/en/news/140614/abb-to-acquire-ziehl-abegg-expanding-offering-for-hvac-and-industrial-cooling-applications",
+          "titel": "ABB to acquire Ziehl-Abegg, expanding offering for HVAC and industrial cooling applications - ABB (Pressemitteilung)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://m.economictimes.com/news/international/business/china-blocks-softbanks-5-4-billion-takeover-of-abbs-robotics-division-report/articleshow/135557099.cms",
+          "titel": "China blocks SoftBank's $5.4 billion takeover of ABB's robotics division: Report - The Economic Times",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/abb-stock-barclays-cuts-rating-to-underweight/70675295",
+          "titel": "ABB stock: Barclays cuts rating to Underweight - AD HOC NEWS",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.investing.com/news/earnings/abb-shares-rise-2-as-citi-sees-datacentre-slowdown-fears-overdone-5060848",
+          "titel": "ABB shares rise 2% as Citi sees datacentre slowdown fears overdone - Investing.com",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "ABB hängt stark vom Boom bei Rechenzentren und Stromnetzen ab; laut Citi machen Rechenzentren direkt etwa 11-12 % des Geschäfts aus. ABB produziert nach dem Prinzip 'local for local', in Europa stammen rund 98 % der Verkäufe aus europäischer Produktion.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/earnings/abb-shares-rise-2-as-citi-sees-datacentre-slowdown-fears-overdone-5060848",
+          "titel": "ABB shares rise 2% as Citi sees datacentre slowdown fears overdone - Investing.com",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://m.economictimes.com/industry/energy/power/abb-sees-india-becoming-its-third-largest-market-by-2030-steps-up-investments/articleshow/136293339.cms",
+          "titel": "ABB sees India becoming its third-largest market by 2030, steps up investments - The Economic Times",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "China blockierte laut Berichten (Financial Times, Reuters) den Verkauf der Robotik-Sparte an SoftBank aus Sorge um Datenabfluss für KI-Training. Gegen Zölle und Handelskonflikte setzt ABB auf lokale Produktion in den großen Märkten.",
+      "quellen": [
+        {
+          "url": "https://m.economictimes.com/news/international/business/china-blocks-softbanks-5-4-billion-takeover-of-abbs-robotics-division-report/articleshow/135557099.cms",
+          "titel": "China blocks SoftBank's $5.4 billion takeover of ABB's robotics division: Report - The Economic Times",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-abb-considers-robotics-listing-162853291.html",
+          "titel": "Exclusive-ABB considers robotics listing if sale to SoftBank fails, sources say - Yahoo Finance (Reuters)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://m.economictimes.com/industry/energy/power/abb-sees-india-becoming-its-third-largest-market-by-2030-steps-up-investments/articleshow/136293339.cms",
+          "titel": "ABB sees India becoming its third-largest market by 2030, steps up investments - The Economic Times",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "ABB profitiert vom KI-Rechenzentrums-Boom (Aufträge im Rechenzentrumsbereich wuchsen dreistellig). Die Aktie reagiert aber empfindlich auf Sorgen um eine KI-Blase; Konkurrenten wie Siemens und Schneider Electric fielen am selben Tag ebenfalls.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.energyconnects.com/news/utilities/2026/october/abb-ceo-s-view-for-more-data-centers-fails-to-offset-ai-jitters/",
+          "titel": "ABB CEO's View for More Data Centers Fails to Offset AI Jitters - Energy Connects (Bloomberg)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet ABB ein vergleichbares Umsatzwachstum im niedrigen zweistelligen Bereich und eine um mindestens 270 Basispunkte höhere operative EBITA-Marge. Im 4. Quartal soll das Wachstum ähnlich wie im 3. Quartal sein.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Citi stufte ABB auf 'Buy' hoch, weil die Sorge vor einer Rechenzentrums-Flaute übertrieben sei. Barclays senkte dagegen auf 'Underweight' und das Kursziel von 78 auf 59 Franken.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/earnings/abb-shares-rise-2-as-citi-sees-datacentre-slowdown-fears-overdone-5060848",
+          "titel": "ABB shares rise 2% as Citi sees datacentre slowdown fears overdone - Investing.com",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/abb-stock-barclays-cuts-rating-to-underweight/70675295",
+          "titel": "ABB stock: Barclays cuts rating to Underweight - AD HOC NEWS",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Operativ stark: Rekord-Aufträge, höhere Marge und ein positiver Ausblick, getragen vom Strom- und Rechenzentrums-Boom. Risiken sind die Abhängigkeit vom Rechenzentrums-Zyklus, der von China blockierte Robotik-Verkauf und geteilte Analysten-Meinungen.",
+      "quellen": [
+        {
+          "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+          "titel": "Q3 2026 results: Vibrant market environment; strong operational performance - ABB (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://m.economictimes.com/news/international/business/china-blocks-softbanks-5-4-billion-takeover-of-abbs-robotics-division-report/articleshow/135557099.cms",
+          "titel": "China blocks SoftBank's $5.4 billion takeover of ABB's robotics division: Report - The Economic Times",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.investing.com/news/earnings/abb-shares-rise-2-as-citi-sees-datacentre-slowdown-fears-overdone-5060848",
+          "titel": "ABB shares rise 2% as Citi sees datacentre slowdown fears overdone - Investing.com",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/abb-stock-barclays-cuts-rating-to-underweight/70675295",
+          "titel": "ABB stock: Barclays cuts rating to Underweight - AD HOC NEWS",
+          "datum": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen in den geöffneten Quellen bestätigt (Q3-Bericht als direkte PDF-URL, Citi-Artikel per Abruf geprüft). Die China-Blockade des Robotik-Verkaufs ist durch zwei unabhängige Medien (Economic Times/FT, Reuters) belegt.",
+    "gestrichen": [
+      "Quelle IR-Seite 'Acquisitions and disposals' – ohne Datum; Inhalt (Rotork, Mitsubishi-JV) ist durch den Q3-Bericht belegt, Quelle entfernt",
+      "Quell-URL search.abb.com (nur Viewer) – durch direkte PDF-URL der Q3-Pressemitteilung ersetzt",
+      "'neue Werke in Indien' – laut Quelle Ausbau von Kapazitäten an mehreren Standorten, umformuliert"
+    ]
+  }
+}

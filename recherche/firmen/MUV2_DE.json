@@ -1,0 +1,278 @@
+{
+  "ticker": "MUV2.DE",
+  "name": "Munich RE (Münchener Rück)",
+  "stand": "2026-12-28",
+  "kurzprofil": "Munich Re (Münchener Rück) ist einer der größten Rückversicherer der Welt: Sie versichert andere Versicherer gegen große Schäden, z. B. durch Naturkatastrophen. Dazu gehören der Erstversicherer ERGO und der Vermögensverwalter MEAG.",
+  "interessen": [
+    "Lebens- und Krankenrückversicherung",
+    "Spezialversicherungen (Global Specialty Insurance)",
+    "Cyber-Versicherung (Kauf von At-Bay)",
+    "Preisdisziplin bei Erneuerungen",
+    "Aktienrückkäufe und Dividende"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Mit der Strategie 'Ambition 2030' will Munich Re bis Ende 2030 eine Eigenkapitalrendite über 18 % erreichen und den Gewinn je Aktie im Schnitt um mehr als 8 % pro Jahr steigern. Über 80 % des Gewinns sollen jährlich an die Aktionäre fließen (Dividende und Rückkäufe).",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-10.html",
+          "titel": "Munich Re announces new Ambition 2030 multi-year strategy and 2026 financial targets - Munich Re (Pressemitteilung)",
+          "datum": "2025-12-10"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Nach neun Monaten lag der Gewinn bei 5,7 Mrd. Euro, die Eigenkapitalrendite bei 21,9 %. Das Gewinnziel für 2026 wurde von 6,3 auf 6,6 Mrd. Euro angehoben, vor allem wegen geringer Großschäden.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+          "titel": "Quarterly statement: Munich Re expands its business and raises its profit target to €6.6bn - Munich Re (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/munich-re-lifts-2026-profit-target-to-6-6-billion-as-dz-bank-raises-price-target-to-640/70537819",
+          "titel": "Munich Re Lifts 2026 Profit Target to €6.6 Billion as DZ Bank Raises Price Target to €640 - ad-hoc-news (boerse-global.de)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Munich Re wächst durch Zukäufe: Die Cyber-Firma At-Bay wird für 575 Mio. US-Dollar gekauft, ERGO hat ADB Gjensidige und ERGO China Life neu im Konzern. Bei den Kapitalanlagen erwartet die Firma 2027 eine Rendite von über 3,5 %.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-08-19.html",
+          "titel": "Munich Re Group to Acquire Cyber Insurtech At-Bay - Munich Re (Pressemitteilung)",
+          "datum": "2026-08-19"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+          "titel": "Quarterly statement: Munich Re expands its business and raises its profit target to €6.6bn - Munich Re (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel. Vorstandsmitglied Clarisse Kopff verließ den Vorstand Ende Oktober; ihre Aufgaben übernahm Rückversicherungschef Thomas Blunck, ein Nachfolger wird nicht berufen.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-10-21.html",
+          "titel": "Change in Munich Re’s Board of Management - Munich Re (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Munich Re kauft den US-Cyberversicherer At-Bay (Unternehmenswert 575 Mio. US-Dollar); der Abschluss wird im 1. Quartal 2027 erwartet. Das stärkt das Spezialgeschäft mit Cyber-Versicherungen für kleine und mittlere Firmen.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-08-19.html",
+          "titel": "Munich Re Group to Acquire Cyber Insurtech At-Bay - Munich Re (Pressemitteilung)",
+          "datum": "2026-08-19"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu Stellenabbau oder großen Einstellungsprogrammen gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Wachstum kommt vor allem aus der Lebens- und Krankenrückversicherung und dem Spezialgeschäft. Bei Cyber-Rückversicherung will Munich Re verlustreiche Verträge zum Jahreswechsel aufgeben.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+          "titel": "Quarterly statement: Munich Re expands its business and raises its profit target to €6.6bn - Munich Re (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.boerse-express.com/news/articles/muenchener-rueck-aktie-unrentables-cybergeschaeft-soll-weg-974734",
+          "titel": "Münchener Rück Aktie: Unrentables Cybergeschäft soll weg - Börse Express",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Ein Cyberangriff zwang Munich Re Anfang Dezember, alle aus dem Internet erreichbaren Systeme (auch ERGO und MEAG) abzuschalten; inzwischen laufen die wichtigsten Systeme wieder. Zudem senkte Goldman Sachs die Aktie auf 'Verkaufen', weil die Preise in der Rückversicherung länger fallen könnten.",
+      "quellen": [
+        {
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+          "titel": "Erneut Hackerangriffe auf große Unternehmen - tagesschau.de",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70391772-muenchener-rueck-konzern-it-nach-cyberangriff-auf-dem-wege-der-besserung-118.htm",
+          "titel": "Münchener Rück: Konzern-IT nach Cyberangriff auf dem Wege der Besserung - FinanzNachrichten.de (Bernecker)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-cuts-munich-hannover-longer-100611015.html",
+          "titel": "Goldman cuts Munich Re, Hannover Re as longer soft cycle creates downside risk - Yahoo Finance (Investing.com)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu Klagen oder Strafen gefunden; mögliche rechtliche Folgen des Cyberangriffs sind noch offen",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Breit aufgestellt über Rückversicherung, Erstversicherung (ERGO) und viele Regionen. Das Ergebnis hängt aber stark davon ab, wie hoch die Großschäden durch Naturkatastrophen ausfallen.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+          "titel": "Quarterly statement: Munich Re expands its business and raises its profit target to €6.6bn - Munich Re (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu konkreten Zöllen oder neuen Regeln gefunden, die Munich Re spürbar treffen",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Der Wettbewerb in der Rückversicherung wird härter: Die Preise für Naturkatastrophen-Deckungen sind laut Moody's in 18 Monaten um über 20 % gefallen, weil es sehr viel Kapital am Markt gibt. Munich Re reagiert mit Preisdisziplin und weniger Geschäft in unattraktiven Sparten.",
+      "quellen": [
+        {
+          "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/munich-re-holds-pandc-profit-flat-as-landh-and-specialty-carry-2027-targets-600593.aspx",
+          "titel": "Munich Re holds P&C profit flat as L&H and specialty carry 2027 targets - Insurance Business",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-cuts-munich-hannover-longer-100611015.html",
+          "titel": "Goldman cuts Munich Re, Hannover Re as longer soft cycle creates downside risk - Yahoo Finance (Investing.com)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2027 erwartet Munich Re 6,4 Mrd. Euro Gewinn – mehr als das ursprüngliche Ziel für 2026, aber weniger als die angehobene Prognose von 6,6 Mrd. Euro. Der Versicherungsumsatz soll auf 65 Mrd. Euro steigen, das Sach-Rückversicherungsgeschäft wird schwächer.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/munich-re-holds-pandc-profit-flat-as-landh-and-specialty-carry-2027-targets-600593.aspx",
+          "titel": "Munich Re holds P&C profit flat as L&H and specialty carry 2027 targets - Insurance Business",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/munich-re-s-2027-profit-target-beats-forecasts-but-rbc-sees-little-room-left-to-run/70666019",
+          "titel": "Munich Re's 2027 Profit Target Beats Forecasts, but RBC Sees Little Room Left to Run - ad-hoc-news (boerse-global.de)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Gemischte Meinungen: DZ Bank 'Kaufen' mit Ziel 640 Euro, Barclays 'Overweight' (641 Euro); JPMorgan 'Neutral' (610 Euro), RBC 'Sector Perform' (570 Euro); Goldman Sachs stufte auf 'Verkaufen' (540 Euro) ab.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/munich-re-lifts-2026-profit-target-to-6-6-billion-as-dz-bank-raises-price-target-to-640/70537819",
+          "titel": "Munich Re Lifts 2026 Profit Target to €6.6 Billion as DZ Bank Raises Price Target to €640 - ad-hoc-news (boerse-global.de)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/munich-re-s-2027-profit-target-beats-forecasts-but-rbc-sees-little-room-left-to-run/70666019",
+          "titel": "Munich Re's 2027 Profit Target Beats Forecasts, but RBC Sees Little Room Left to Run - ad-hoc-news (boerse-global.de)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70272409-muenchener-rueck-aktie-610-euro-kursziel-trotzdem-nur-halten-486.htm",
+          "titel": "Münchener-Rück-Aktie: 610 € Kursziel - trotzdem nur Halten? - FinanzNachrichten.de (sharedeals.de)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.wallstreet-online.de/nachricht/21851838-muenchener-rueck-3-prozent-schwelle-geknackt-rbc-erhoeht-kursziel",
+          "titel": "Münchener Rück: 3-Prozent-Schwelle geknackt – RBC erhöht Kursziel - wallstreet-online",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-cuts-munich-hannover-longer-100611015.html",
+          "titel": "Goldman cuts Munich Re, Hannover Re as longer soft cycle creates downside risk - Yahoo Finance (Investing.com)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Sehr solides Jahr mit angehobenem Gewinnziel, hoher Kapitalstärke und guten Ausschüttungen. Dagegen stehen fallende Preise in der Rückversicherung, ein leicht sinkendes Gewinnziel für 2027 und der Cyberangriff im Dezember.",
+      "quellen": [
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+          "titel": "Quarterly statement: Munich Re expands its business and raises its profit target to €6.6bn - Munich Re (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+          "titel": "Munich Re sets elevated profit target of €6.4bn for 2027 - Munich Re (Pressemitteilung)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-cuts-munich-hannover-longer-100611015.html",
+          "titel": "Goldman cuts Munich Re, Hannover Re as longer soft cycle creates downside risk - Yahoo Finance (Investing.com)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+          "titel": "Erneut Hackerangriffe auf große Unternehmen - tagesschau.de",
+          "datum": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen: Firmenseiten von Munich Re für Ziele, Gewinnziel und At-Bay sowie benannte Banken mit Kursziel und Datum bei den Analysten. Nichts musste gestrichen werden, das neutrale Gesamturteil passt zu den Bereichsnoten.",
+    "gestrichen": []
+  }
+}

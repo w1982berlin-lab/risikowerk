@@ -1,0 +1,229 @@
+{
+  "ticker": "XOM",
+  "name": "Exxon Mobil",
+  "stand": "2026-12-28",
+  "kurzprofil": "ExxonMobil (USA) fördert Öl und Gas, betreibt Raffinerien und stellt Chemie-Produkte her. Der Gewinn hängt stark vom Öl- und Gaspreis ab.",
+  "interessen": [
+    "Ölförderung in Guyana und im Perm-Becken",
+    "Flüssiggas (LNG) – Papua-Neuguinea, Mosambik",
+    "Raffinerie-Modernisierung",
+    "Mögliche Rückkehr nach Venezuela",
+    "CO2-Abscheidung und Methan-Überwachung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "ExxonMobil bestätigte seine Pläne bis 2030: rund 25 Mrd. $ mehr Gewinn und 35 Mrd. $ mehr Cashflow als 2024 (bei gleichen Preisen). 2027 sollen rund 5 Mio. Barrel Öl-Äquivalent pro Tag gefördert werden.",
+      "quellen": [
+        {
+          "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+          "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 verdiente ExxonMobil 15,4 Mrd. $ und schüttete 9,4 Mrd. $ an Aktionäre aus. Raffinerien liefen auf Rekordniveau; in Guyana und Kearl wurde je 1 Mrd. Barrel Förderung erreicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26991.htm",
+          "titel": "ExxonMobil Announces Third-Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2027 plant ExxonMobil 28–30 Mrd. $ Investitionen. Für das Flüssiggas-Projekt Papua LNG fiel die endgültige Investitionsentscheidung; der Start ist für 2031 geplant.",
+      "quellen": [
+        {
+          "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+          "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1219/exxonmobil-reaches-final-investment-decision-on-papua-lng",
+          "titel": "ExxonMobil Reaches Final Investment Decision on Papua LNG - ExxonMobil",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/12/18/exxonmobil-says-first-lng-from-pnm-project-expected-by-2031.html",
+          "titel": "ExxonMobil says first LNG from Papua New Guinea project expected by 2031 - CNBC",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Darren Woods bleibt Vorsitzender und Chef. Ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26991.htm",
+          "titel": "ExxonMobil Announces Third-Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine große Übernahme. ExxonMobil steigt aus dem Cepu-Block in Indonesien aus und hat mit Venezuela eine unverbindliche Absichtserklärung für eine mögliche Rückkehr unterschrieben.",
+      "quellen": [
+        {
+          "url": "https://en.tempo.co/read/2125983/indonesia-says-it-respects-exxonmobils-decision-to-exit-cepu-block",
+          "titel": "Indonesia Says It Respects ExxonMobil's Decision to Exit Cepu Block - Tempo.co English",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://www.npr.org/2026/11/11/nx-s1-5979080/exxonmobil-oil-mou-venezuela",
+          "titel": "Oil giant ExxonMobil left Venezuela years ago. Now it's considering a return - NPR",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue Projekte: endgültige Entscheidung für Papua LNG (Start 2031 geplant) und eine neue Probebohrung im Stabroek-Block vor Guyana.",
+      "quellen": [
+        {
+          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1219/exxonmobil-reaches-final-investment-decision-on-papua-lng",
+          "titel": "ExxonMobil Reaches Final Investment Decision on Papua LNG - ExxonMobil",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.upstreamonline.com/exploration/exxonmobil-starts-new-wildcatting-campaign-offshore-guyana/2-1-2082345",
+          "titel": "ExxonMobil starts new wildcatting campaign offshore Guyana - Upstream Online",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Mit fallendem Ölpreis (Brent unter 85 $) verlor die Aktie Mitte Dezember rund 10 % in einer Woche.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-just-dropped-10-week-111837520.html",
+          "titel": "ExxonMobil Just Dropped 10% in a Week. Is It Time to Sell, or Load Up? - Yahoo Finance",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die Justizministerin von Michigan verklagt ExxonMobil, BP, Chevron, Shell und den Verband API nach Kartellrecht: Sie sollen erneuerbare Energien gebremst und Preise erhöht haben.",
+      "quellen": [
+        {
+          "url": "https://spectrumlocalnews.com/mi/michigan/news/2026/12/22/antitrust-lawsuit-big-oil-michigan",
+          "titel": "Michigan AG sues BP, Chevron, ExxonMobil, Shell and American Petroleum Institute - Spectrum News",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Gewinn hängt stark vom Öl- und Gaspreis ab. Ein großer Teil des Wachstums kommt aus Guyana.",
+      "quellen": [
+        {
+          "url": "https://www.trefis.com/stock/xom/articles/634557/is-exxonmobil-stock-s-dividend-safe-after-oil-s-drop/2026-12-14",
+          "titel": "Is ExxonMobil Stock’s Dividend Safe After Oil’s Drop? - Trefis",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://ocean-energyresources.com/2026/11/03/exxonmobil-sees-more-room-for-guyana-growth-beyond-2030/",
+          "titel": "ExxonMobil sees more room for Guyana growth beyond 2030 - Ocean Energy Resources",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Chancen und Risiken in Venezuela: Exxon prüft eine Rückkehr, stellt aber Bedingungen. In den USA unterstützt Exxon einen SEC-Vorstoß, Aktionärsanträge neu zu regeln.",
+      "quellen": [
+        {
+          "url": "https://www.npr.org/2026/11/11/nx-s1-5979080/exxonmobil-oil-mou-venezuela",
+          "titel": "Oil giant ExxonMobil left Venezuela years ago. Now it's considering a return - NPR",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.responsible-investor.com/exxonmobil-backs-sec-move-to-shift-shareholder-process-to-state-level/",
+          "titel": "ExxonMobil backs SEC move to shift shareholder process to state level - Responsible Investor",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Exxon setzt weiter auf Öl und Gas und baut z. B. CO2-Speicherung aus (Projekt Rose bei Beaumont). Die Energiewende bleibt ein langfristiges Risiko.",
+      "quellen": [
+        {
+          "url": "https://www.houstonchronicle.com/business/energy/article/chevron-fervo-slb-houston-energy-companies-22527259.php",
+          "titel": "From data centers to Venezuelan oil deals: 10 Houston energy companies that dominated 2026 - Houston Chronicle",
+          "datum": "2026-12-27"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 erwartet ExxonMobil mehr Förderung (rund 5 Mio. Barrel pro Tag) und plant 20 Mrd. $ Aktienrückkäufe; die Ziele für 2030 bleiben.",
+      "quellen": [
+        {
+          "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+          "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine frei lesbare, belastbare Analysten-Quelle gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Gute Umsetzung, steigende Förderung und hohe Ausschüttungen (Bereiche 10, 11, 21). Aber der fallende Ölpreis, eine Kartell-Klage und die starke Abhängigkeit vom Ölpreis bremsen (16–18). Darum 0.",
+      "quellen": [
+        {
+          "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+          "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26991.htm",
+          "titel": "ExxonMobil Announces Third-Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-just-dropped-10-week-111837520.html",
+          "titel": "ExxonMobil Just Dropped 10% in a Week. Is It Time to Sell, or Load Up? - Yahoo Finance",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://spectrumlocalnews.com/mi/michigan/news/2026/12/22/antitrust-lawsuit-big-oil-michigan",
+          "titel": "Michigan AG sues BP, Chevron, ExxonMobil, Shell and American Petroleum Institute - Spectrum News",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Kernzahlen (Quartal, Ziele 2030, Ausblick 2027, Papua LNG) sind in Firmenquellen bestätigt. Nicht lesbare oder schwache Quellen (Bloomberg, Reuters, NYT, Seeking Alpha, TIKR, BigGo) wurden entfernt und die Texte angepasst; Analysten jetzt ohne Wertung.",
+    "gestrichen": [
+      "fuehrung: Woods-Strategie laut Bloomberg durch hohe Gewinne bestätigt – Bloomberg nicht frei lesbar (403)",
+      "uebernahmen: Ausstieg aus Vietnam-Block – Reuters-Quelle nicht lesbar (401)",
+      "produkte: Erkundung vor Zypern – in keiner geöffneten Quelle",
+      "produkte: Genehmigung neuer Guyana-Block – nur Yahoo-Kurzbericht (schwache Quelle)",
+      "produkte: Verzögerung zweite Recycling-Anlage – Plastics News nicht lesbar (403/Timeout)",
+      "nachrichten_90t: 'Kriegsprämie' im Ölpreis schwindet – nur Seeking-Alpha-Schlagzeile (403) und TIKR",
+      "klagen: als 'Klima-Klage' bezeichnet – laut Quelle ist es eine Kartell-Klage (umformuliert)",
+      "konkurrenz_ki: Exxon will Energie für Rechenzentren liefern – steht nicht in der Quelle",
+      "analysten: Citi erwartet nachlassendes Wachstum (5,5 % pro Jahr) nach 2030 – TheStreet nicht lesbar (403), nur BigGo-Zusammenfassung"
+    ]
+  }
+}

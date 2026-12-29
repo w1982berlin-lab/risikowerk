@@ -1,0 +1,211 @@
+{
+  "ticker": "8306.T",
+  "name": "Mitsubishi UFJ Financial",
+  "stand": "2026-12-28",
+  "kurzprofil": "Mitsubishi UFJ Financial Group (MUFG) ist Japans größte Bankengruppe mit Privat- und Firmenkunden, Wertpapierhandel und Vermögensverwaltung in Japan, Amerika und Asien. Geld verdient sie vor allem mit Zinsen auf Kredite und mit Gebühren.",
+  "interessen": [
+    "Steigende Zinsen in Japan",
+    "Digitalbank 'Emut'",
+    "KI-native Bank (Partner OpenAI)",
+    "Wachstum in Indien und Asien",
+    "Stablecoins / Blockchain-Zahlungen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Im laufenden Mittelfristplan strebt MUFG bis März 2027 eine Eigenkapitalrendite (ROE) von 12 % an. Die Gruppe will ein 'KI-natives' Unternehmen werden und die Digitalbank 'Emut Bank' etwa im Januar bis März 2027 starten.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im ersten Halbjahr des Geschäftsjahres 2026 stieg der Nettogewinn um 26,1 % auf rund 1,6 Billionen Yen. Die Eigenkapitalrendite lag mit 14,5 % über dem Ziel von 12 %.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "MUFG investiert in KI und Digitalisierung, unter anderem mit Beteiligungen an 41 Firmen im KI-Bereich. In Indien schloss die MUFG Bank den Kauf von 20 % an Shriram Finance für rund 4,3 Mrd. $ ab.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "titel": "Japan's megabanks are betting billions on India's credit boom - CNBC",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Junichi Hanzawa führt die Gruppe als Präsident. Ein neuer Wechsel an der Spitze wurde in den letzten Monaten nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.zaikai.jp/articles/detail/6952",
+          "titel": "米大手、松尾研究所とも連携し、三菱UFJがAI活用を加速！ - 財界",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Die Beteiligung von 20 % am indischen Finanzierer Shriram Finance ist abgeschlossen und gilt als einer der größten Deals der Branche. Japans Großbanken bauen ihr Geschäft in Indien stark aus.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "titel": "Japan's megabanks are betting billions on India's credit boom - CNBC",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "MUFG eröffnete in Pune (Indien) neue Büros für zwei Tochterfirmen, um näher an Fachkräfte für Technik und Finanzdienste zu kommen. Zu Stellenabbau wurde nichts gemeldet.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/mufg-expands-presence-pune-office-032800127.html",
+          "titel": "MUFG expands its presence in Pune with new office in Wakad (PR Newswire, Pressemitteilung von MUFG)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "MUFG plant die Digitalbank 'Emut Bank' und einen KI-Assistenten in den Apps mit OpenAI. Zusammen mit Mizuho und SMBC steht MUFG laut Bericht kurz vor der Zulassung für den Handel mit Stablecoins.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://crypto.news/japan-three-major-banks-stablecoin-trading-approval/",
+          "titel": "Japan's three biggest banks near approval for stablecoin trading - crypto.news",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Japans Finanzaufsicht bereitet laut Bericht die Stablecoin-Zulassung für MUFG, Mizuho und SMBC vor; die Banken wollen bis März 2027 einen gemeinsamen Stablecoin nutzen. Die Bank of Japan testet Blockchain-Zahlungen mit MUFG und anderen Banken.",
+      "quellen": [
+        {
+          "url": "https://crypto.news/japan-three-major-banks-stablecoin-trading-approval/",
+          "titel": "Japan's three biggest banks near approval for stablecoin trading - crypto.news",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://crypto.news/bank-of-japan-blockchain-settlement-tokenized-central-bank-money/",
+          "titel": "Bank of Japan tests blockchain settlements with MUFG, Mizuho, SMBC, Nomura - crypto.news",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu größeren Klagen, Strafen oder Skandalen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Der Gewinn ist breit verteilt: rund 44 % aus Japan, 35 % aus Amerika und 16 % aus Asien. Ein wichtiger Partner ist die Beteiligung an Morgan Stanley.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "Steigende Leitzinsen der Bank of Japan helfen der Bank: Höhere Yen-Zinsen brachten im Halbjahr laut MUFG rund 140 Mrd. Yen zusätzlichen Betriebsgewinn. Neue Regeln für Stablecoins eröffnen zusätzliche Geschäfte.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://crypto.news/japan-three-major-banks-stablecoin-trading-approval/",
+          "titel": "Japan's three biggest banks near approval for stablecoin trading - crypto.news",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "MUFG arbeitet mit OpenAI, Google und Sakana AI zusammen, um KI in allen Bereichen zu nutzen. Konkurrent SMBC investiert ebenfalls stark in Indien.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.zaikai.jp/articles/detail/6952",
+          "titel": "米大手、松尾研究所とも連携し、三菱UFJがAI活用を加速！ - 財界",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "titel": "Japan's megabanks are betting billions on India's credit boom - CNBC",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "MUFG hob das Gewinnziel für das Geschäftsjahr 2026 um 100 Mrd. auf 2,8 Billionen Yen an. Für das ganze Jahr sind Aktienrückkäufe von 300 Mrd. Yen geplant.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine öffentlich zitierte Einschätzung einer Bank oder eines Analysten zu MUFG aus den letzten Wochen gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Starker Gewinnanstieg, ROE über dem Ziel und angehobene Jahresprognose (Bereiche 10, 21), dazu Rückenwind durch steigende Zinsen (19). Risiken: schwacher japanischer Aktienmarkt – die Aktie liegt mehr als 25 % unter dem Jahreshoch – und starke Konkurrenz in Asien (20). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+          "titel": "MUFG FY2026H1 IR Presentation (Investor Relations)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://mx.ibtimes.com/nikkei-stocks-watch-2027-7315",
+          "titel": "Nikkei 225 Stocks to Watch in 2027: SoftBank, Kioxia and MUFG Lead the List as Japan Faces a Bear Market - IBTimes",
+          "datum": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen in den MUFG-IR-Folien, bei CNBC, crypto.news und Zaikai bestätigt; das Zaikai-Datum 17.12.2026 steht so auf der Seite (das Bing-Datum war falsch). Der IBTimes-Artikel ist nur eine Beobachtungsliste eines Journalisten ohne zitierte Analysten-Meinung, daher wurde der Bereich Analysten auf null gesetzt.",
+    "gestrichen": [
+      "analysten: 'Strategen zählen MUFG zu den Aktien, die man 2027 beobachten sollte' – IBTimes nennt keine Bank oder keinen Analysten mit Meinung zu MUFG, nur eine Journalisten-Liste; Bereich auf null"
+    ]
+  }
+}

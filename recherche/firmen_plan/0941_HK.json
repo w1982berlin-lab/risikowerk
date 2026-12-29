@@ -1,0 +1,242 @@
+{
+  "ticker": "0941.HK",
+  "name": "China Mobile",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "10 Mio. neue Handy-Kunden im Jahr 2026",
+      "kategorie": "kunden",
+      "kennzahl": "Netto-Zuwachs Mobilfunk-Kunden 2026",
+      "zielwert": "+10 Mio.",
+      "zahl": 10000000,
+      "einheit": "Kunden",
+      "zieljahr": 2026,
+      "ausgang": "Ende 2025: 1.005 Mio. Mobilfunk-Kunden",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Mitteilung (20.10.2026) kamen in 9 Monaten 8,89 Mio. Kunden dazu, insgesamt 1.014 Mio.",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260813.pdf",
+        "titel": "China Mobile: 1H 2026 Results Presentation",
+        "datum": "2026-08-13"
+      }
+    },
+    {
+      "was": "18 Mio. neue Breitband-Kunden im Jahr 2026",
+      "kategorie": "kunden",
+      "kennzahl": "Netto-Zuwachs Breitband-Kunden 2026",
+      "zielwert": "+18 Mio.",
+      "zahl": 18000000,
+      "einheit": "Kunden",
+      "zieljahr": 2026,
+      "ausgang": "Ende 2025: 329 Mio. Breitband-Kunden",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Mitteilung kamen in 9 Monaten 13,05 Mio. Breitband-Kunden dazu (Vorjahr: 7,70 Mio.).",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260813.pdf",
+        "titel": "China Mobile: 1H 2026 Results Presentation",
+        "datum": "2026-08-13"
+      }
+    },
+    {
+      "was": "KI-Rechenleistung 2026 um mehr als 48.000 PFLOPS ausbauen",
+      "kategorie": "ki",
+      "kennzahl": "Zuwachs KI-Rechenleistung 2026",
+      "zielwert": "+48.000 PFLOPS",
+      "zahl": 48000,
+      "einheit": "PFLOPS (FP16)",
+      "zieljahr": 2026,
+      "ausgang": "Ende 2025: 92,5 EFLOPS",
+      "status": "unklar",
+      "status_grund": "Mitte 2026 lag die gesamte KI-Rechenleistung bei 112.700 PFLOPS; eine Zahl zum 3. Quartal gibt es nicht.",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260813.pdf",
+        "titel": "China Mobile: 1H 2026 Results Presentation",
+        "datum": "2026-08-13"
+      }
+    },
+    {
+      "was": "Stabiles, gesundes Umsatzwachstum 2026",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz 2026",
+      "zielwert": "Wachstum",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "2025: 1.050,2 Mrd. RMB",
+      "status": "hinten",
+      "status_grund": "Laut Q3-Mitteilung sank der Umsatz in 9 Monaten um 1,8 % auf 780,3 Mrd. RMB.",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260326.pdf",
+        "titel": "China Mobile: 2025 Annual Results Presentation",
+        "datum": "2026-03-26"
+      }
+    },
+    {
+      "was": "Gewinnwachstum 2026 auf vergleichbarer Basis (ohne Steuer-Änderung)",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn 2026, vergleichbare Basis",
+      "zielwert": "Wachstum",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "2025: 137,1 Mrd. RMB Gewinn",
+      "status": "unklar",
+      "status_grund": "Laut Q3-Mitteilung sank der Gewinn in 9 Monaten um 7,9 %; im Halbjahr gab es laut Firma auf vergleichbarer Basis noch Wachstum.",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260326.pdf",
+        "titel": "China Mobile: 2025 Annual Results Presentation",
+        "datum": "2026-03-26"
+      }
+    },
+    {
+      "was": "Ausschüttungsquote 2026 stabil bis steigend (2025: 75 %)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividenden-Ausschüttungsquote 2026",
+      "zielwert": "≥ 75 % (stabil bis steigend)",
+      "zahl": 75,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: 75 %",
+      "status": "auf_kurs",
+      "status_grund": "Die Zwischendividende 2026 stieg um 0,3 % auf 2,51 RMB je Aktie, obwohl der Halbjahres-Gewinn um 6,3 % sank.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+        "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+        "datum": "2026-08-13"
+      }
+    },
+    {
+      "was": "Freier Cashflow soll 2026 schnell wachsen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Freier Cashflow 2026",
+      "zielwert": "schnelles Wachstum",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "2025: 82,0 Mrd. RMB",
+      "status": "auf_kurs",
+      "status_grund": "Im ersten Halbjahr 2026 stieg der freie Cashflow um 111,6 % auf 53,9 Mrd. RMB.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+        "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+        "datum": "2026-08-13"
+      }
+    },
+    {
+      "was": "Bis 2030 in Grundzügen ein Weltklasse-Technikdienstleister sein",
+      "kategorie": "sonstiges",
+      "kennzahl": "Umbau zum Technikdienstleister",
+      "zielwert": "Weltklasse (Grundzüge)",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Start des 15. Fünfjahresplans 2026",
+      "status": "unklar",
+      "status_grund": "Langfristziel ohne messbare Zahl; Rechen- und KI-Geschäft wachsen, das klassische Telefongeschäft schrumpft.",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260326.pdf",
+        "titel": "China Mobile: 2025 Annual Results Presentation",
+        "datum": "2026-03-26"
+      }
+    },
+    {
+      "was": "Bis 2035 voll als weltweit führender Anbieter für Kommunikation, Rechenleistung und KI etabliert",
+      "kategorie": "sonstiges",
+      "kennzahl": "Umbau zum Technikdienstleister",
+      "zielwert": "Weltklasse (voll)",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2035,
+      "ausgang": "Start des 15. Fünfjahresplans 2026",
+      "status": "unklar",
+      "status_grund": "Langfristziel ohne messbare Zahl.",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260326.pdf",
+        "titel": "China Mobile: 2025 Annual Results Presentation",
+        "datum": "2026-03-26"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 136600000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (Plan)",
+      "text": "China Mobile plant 2026 Investitionen von 136,6 Mrd. RMB (minus 9,5 %), davon 37,8 Mrd. für Rechen-Netze und 8,9 Mrd. für KI-Netze.",
+      "quelle": {
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260326.pdf",
+        "titel": "China Mobile: 2025 Annual Results Presentation",
+        "datum": "2026-03-26"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 100000000000,
+      "waehrung": "CNY",
+      "jahr": 2027,
+      "zeitraum": "Jahr 2027 (nur Rechenleistung, mehr als)",
+      "text": "Laut Chef Chen Zhongyue will China Mobile 2027 mehr als 100 Mrd. Yuan in Rechenleistung investieren.",
+      "quelle": {
+        "url": "https://www.chinadaily.com.cn/a/202611/10/WS6af275a2e4b03ebf8519b75b.html",
+        "titel": "China Mobile to invest big in computing power (China Daily)",
+        "datum": "2026-11-10"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "CN",
+      "ort": "Beijing (Tausend-Karten-Rechenzentrum)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Erste Ausbaustufe mit 1.000 KI-Chips von Moore Threads ging im November 2026 in Betrieb und lief sofort unter Volllast.",
+      "quelle": {
+        "url": "https://pandaily.com/china-mobile-beijing-computing-center-moore-threads-mtt-s5000-first-month-full-load",
+        "titel": "China Mobile Beijing's Thousand-Card Computing Center Runs at Full Load in Its First Month (Pandaily)",
+        "datum": "2026-12-28"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "drei Gigawatt-Rechenzentrums-Parks (Orte nicht genannt)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "2026 begann der Bau von drei Rechenzentrums-Parks der Gigawatt-Klasse.",
+      "quelle": {
+        "url": "https://www.chinadaily.com.cn/a/202611/10/WS6af275a2e4b03ebf8519b75b.html",
+        "titel": "China Mobile to invest big in computing power (China Daily)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "zwei weitere Gigawatt-Rechenzentrums-Parks (Orte nicht genannt)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "2027 sollen zwei weitere Parks folgen, dann sind es insgesamt sieben.",
+      "quelle": {
+        "url": "https://www.chinadaily.com.cn/a/202611/10/WS6af275a2e4b03ebf8519b75b.html",
+        "titel": "China Mobile to invest big in computing power (China Daily)",
+        "datum": "2026-11-10"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

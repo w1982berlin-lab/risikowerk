@@ -1,0 +1,267 @@
+{
+  "ticker": "SAF.PA",
+  "name": "Safran",
+  "stand": "2026-12-28",
+  "kurzprofil": "Safran aus Frankreich baut Flugzeug- und Hubschraubertriebwerke (z. B. zusammen mit GE den LEAP-Motor für Airbus A320neo und Boeing 737 MAX), Fahrwerke, Kabinen-Ausstattung und Rüstungselektronik. Viel Geld verdient die Firma mit Ersatzteilen und Wartung für Triebwerke.",
+  "interessen": [
+    "Hochlauf der LEAP-Triebwerke",
+    "Ersatzteil- und Wartungsgeschäft",
+    "Rüstung und Nachtsicht-Optronik (Theon)",
+    "Triebwerk der nächsten Generation (RISE)",
+    "Aktienrückkäufe"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Im Februar 2026 hob Safran die Ziele für 2028 an: rund 10 % Umsatzwachstum pro Jahr (2024–2028), 7,0–7,5 Mrd. Euro operatives Ergebnis 2028 und rund 21 Mrd. Euro Free Cashflow in den Jahren 2024–2028. Dazu läuft ein Aktienrückkauf über 5 Mrd. Euro.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-excellent-financial-performance-2025-and-raises-its-2028-ambitions-2026-02-13",
+          "titel": "Safran reports excellent financial performance in 2025 and raises its 2028 ambitions - Safran (Pressemitteilung)",
+          "datum": "2026-02-13"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+          "titel": "Safran reports its third quarter 2026 revenue - Safran (Pressemitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der bereinigte Umsatz um 14,7 % auf 9.003 Mio. Euro, nach 9 Monaten um 17,5 % auf 26.574 Mio. Euro. Bis September wurden 1.565 LEAP-Triebwerke ausgeliefert (+26 %), die im Juli erhöhte Jahresprognose wurde bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+          "titel": "Safran reports its third quarter 2026 revenue - Safran (Pressemitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Safran gab 2025 insgesamt 2.080 Mio. Euro für Forschung und Entwicklung aus, unter anderem für das sparsame Triebwerk RISE. Dazu kamen hohe Investitionen, vor allem in mehr Produktionskapazität.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-excellent-financial-performance-2025-and-raises-its-2028-ambitions-2026-02-13",
+          "titel": "Safran reports excellent financial performance in 2025 and raises its 2028 ambitions - Safran (Pressemitteilung)",
+          "datum": "2026-02-13"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 1,
+      "text": "Stabile Führung: Olivier Andriès soll Chef bis zur Hauptversammlung 2030 bleiben, Ross McInnes Verwaltungsratschef bis 2028. Danach übernimmt Laurent Guillot (bisher Chef von Emeis) den Vorsitz – ein geordneter Wechsel.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-governance-board-directors-decisions-concerning-chairman-and-chief-executive-officer-2026-12-02",
+          "titel": "Safran governance – Board of Directors’ decisions concerning the Chairman and Chief Executive Officer - Safran (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Safran will 70,1 % am griechischen Nachtsicht-Spezialisten Theon kaufen (Wert rund 3,65 Mrd. Euro, 62 % Aufschlag) und später ganz übernehmen. Dazu kommt Triumph Geared Solutions aus den USA für 570 Mio. US-Dollar; laut Safran sollen beide Käufe schon im ersten Jahr den bereinigten Gewinn je Aktie steigern.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
+          "titel": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership - Safran (Pressemitteilung)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-acquire-triumph-geared-solutions-2026-12-22",
+          "titel": "Safran to acquire Triumph Geared Solutions - Safran (Pressemitteilung)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.briefs.co/news/safran-to-buy-70-1-of-theon-at-47-stocks-pop-as-3-7b-deal-un/",
+          "titel": "Safran to Buy Theon for €3.7B; Shares Rise - Briefs Finance",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu Stellenabbau oder großen Einstellungsprogrammen gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Viele neue LEAP-Aufträge: Turkish Airlines unterschrieb eine Absichtserklärung für über 600 LEAP-1B-Triebwerke, China Southern wählte LEAP-1A für 63 neue Airbus-Jets. Mit Theon gründet Safran ein Gemeinschaftsunternehmen für Kamera-Gimbals.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/turkish-airlines-and-cfm-sign-mou-more-600-leap-1b-engines-2026-10-15",
+          "titel": "Turkish Airlines and CFM sign MOU for more than 600 LEAP-1B engines - Safran (Pressemitteilung)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/china-southern-selects-cfm-leap-engines-power-more-60-airbus-aircraft-2026-12-07",
+          "titel": "China Southern selects CFM LEAP engines to power more than 60 Airbus aircraft - Safran (Pressemitteilung)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://aktiencheck.de/en/artikel/safran-aktie-joint-venture-theon-gimbals",
+          "titel": "Safran Stock: Aviation Momentum Lifts Price Above 320 Euros - AktienCheck.de",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Gutes Quartal, zwei Übernahmen (Theon, Triumph Geared Solutions) und geklärte Nachfolge an der Spitze. Die Aktie lag am 20. November 14,5 % unter dem Stand drei Monate zuvor, stieg im Dezember aber wieder über 320 Euro; ein Brand im Werk Molsheim verletzte laut Präfektur vier Personen leicht.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+          "titel": "Safran reports its third quarter 2026 revenue - Safran (Pressemitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
+          "titel": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership - Safran (Pressemitteilung)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-acquire-triumph-geared-solutions-2026-12-22",
+          "titel": "Safran to acquire Triumph Geared Solutions - Safran (Pressemitteilung)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-governance-board-directors-decisions-concerning-chairman-and-chief-executive-officer-2026-12-02",
+          "titel": "Safran governance – Board of Directors’ decisions concerning the Chairman and Chief Executive Officer - Safran (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/safran-shares-lose-14-5-over-the-quarter-and-remain-below-their-mm50/29855.html",
+          "titel": "Safran shares lose 14.5% over the quarter and remain below their MM50 - Idéal Investisseur",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://aktiencheck.de/en/artikel/safran-aktie-joint-venture-theon-gimbals",
+          "titel": "Safran Stock: Aviation Momentum Lifts Price Above 320 Euros - AktienCheck.de",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://militarnyi.com/en/news/safran-facility-in-france-which-produces-systems-for-military-aircraft-caught-fire/",
+          "titel": "Safran Facility in France, Which Produces Systems for Military Aircraft, Caught Fire - Militarnyi",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu großen Klagen oder Strafen gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Safran hängt stark an den Flugzeugen Airbus A320neo und Boeing 737 MAX (LEAP-Motor) und an den Lieferketten. Viele Umsätze sind in US-Dollar, die Firma sichert das aber mit Währungsgeschäften zum Kurs von 1,12 ab.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+          "titel": "Safran reports its third quarter 2026 revenue - Safran (Pressemitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.businesstraveller.com/insights/jet-engine-crisis-pratt-whitney-gtf-aircraft-groundings/",
+          "titel": "The $11 Billion Aviation Problem Hiding Beneath the Wings - Business Traveller",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die wachsende Nachfrage von Rüstungskunden hilft dem Verteidigungsgeschäft. Belastend sind eine französische Sondersteuer (rund 500 Mio. Euro weniger Free Cashflow) und mögliche Folgen des Nahost-Konflikts.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+          "titel": "Safran reports its third quarter 2026 revenue - Safran (Pressemitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Der LEAP-Motor hat nicht die schweren Probleme des Konkurrenz-Triebwerks GTF von Pratt & Whitney, hat aber auch Teile-Engpässe und viel Wartungsbedarf. Mit Theon will Safran ein europäischer Marktführer für KI-gestützte Rüstungs-Optronik werden.",
+      "quellen": [
+        {
+          "url": "https://www.businesstraveller.com/insights/jet-engine-crisis-pratt-whitney-gtf-aircraft-groundings/",
+          "titel": "The $11 Billion Aviation Problem Hiding Beneath the Wings - Business Traveller",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
+          "titel": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership - Safran (Pressemitteilung)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Safran ein Umsatzplus im mittleren Zehnerbereich, 6,4–6,5 Mrd. Euro operatives Ergebnis und 4,7–4,9 Mrd. Euro Free Cashflow. Unsicher sind laut Firma die Lieferketten und der Nahost-Konflikt.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+          "titel": "Safran reports its third quarter 2026 revenue - Safran (Pressemitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Mehrere Analysten erhöhten ihre Kursziele: BofA 'Kaufen' mit 417 Euro, Vertical Research Partners 'Kaufen' mit 370 Euro, Deutsche Bank 'Kaufen' mit 355 Euro und AlphaValue 'Accumulate' mit 372 Euro.",
+      "quellen": [
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/analyst-ratings-changes-for-sanofi-l-oreal-safran/30753.html",
+          "titel": "Analyst Ratings: Changes for Sanofi, L'Oréal, Safran... - Idéal Investisseur",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/analyst-opinions-changes-for-safran-airbus-kering/32288.html",
+          "titel": "Analyst opinions: changes for Safran, Airbus, Kering... - Idéal Investisseur",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://aktiencheck.de/en/artikel/safran-aktie-joint-venture-theon-gimbals",
+          "titel": "Safran Stock: Aviation Momentum Lifts Price Above 320 Euros - AktienCheck.de",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Starke Firma mit wachsendem Ersatzteilgeschäft, mehr LEAP-Auslieferungen, angehobenen Zielen bis 2028 und gezielten Rüstungs-Zukäufen. Risiken sind Lieferketten, die Abhängigkeit von Airbus/Boeing, der Nahost-Konflikt und die Integration von Theon.",
+      "quellen": [
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+          "titel": "Safran reports its third quarter 2026 revenue - Safran (Pressemitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-reports-excellent-financial-performance-2025-and-raises-its-2028-ambitions-2026-02-13",
+          "titel": "Safran reports excellent financial performance in 2025 and raises its 2028 ambitions - Safran (Pressemitteilung)",
+          "datum": "2026-02-13"
+        },
+        {
+          "url": "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
+          "titel": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership - Safran (Pressemitteilung)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/analyst-ratings-changes-for-sanofi-l-oreal-safran/30753.html",
+          "titel": "Analyst Ratings: Changes for Sanofi, L'Oréal, Safran... - Idéal Investisseur",
+          "datum": "2026-12-02"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen und Aussagen in den geöffneten Quellen gefunden, Daten stimmen mit den Veröffentlichungsdaten überein. Gerundete Umsatzwerte durch exakte Werte ersetzt und einige Formulierungen genauer an die Quellen angepasst.",
+    "gestrichen": [
+      "'Im Rüstungsbereich baut die Firma laut Chef Andriès die Produktion aus' – so nicht in der Quelle; ersetzt durch allgemeine Aussage zu Investitionen in Produktionskapazität",
+      "Q3-Pressemitteilung als Quelle für Investitionen – stützt die Aussage nicht, entfernt"
+    ]
+  }
+}

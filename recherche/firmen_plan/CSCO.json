@@ -1,0 +1,155 @@
+{
+  "ticker": "CSCO",
+  "name": "Cisco",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im Geschäftsjahr 2027 von 74,8 bis 75,8 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz GJ 2027",
+      "zielwert": "74,8-75,8 Mrd. USD",
+      "zahl": 74800000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q1 GJ2027: 18,5 Mrd. USD (+24 %)",
+      "status": "auf_kurs",
+      "status_grund": "Cisco hat die Prognose nach einem Rekord-Quartal im November 2026 angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+        "titel": "Cisco Reports First Quarter Earnings (8-K Exhibit 99.1, Q1 FY2027)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im Geschäftsjahr 2027 von 5,47 bis 5,53 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP EPS GJ 2027",
+      "zielwert": "5,47-5,53 USD",
+      "zahl": null,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "Q1 GJ2027: 1,40 USD (+40 %)",
+      "status": "auf_kurs",
+      "status_grund": "Die Gewinn-Prognose wurde im November 2026 angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+        "titel": "Cisco Reports First Quarter Earnings (8-K Exhibit 99.1, Q1 FY2027)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "KI-Infrastruktur-Umsatz mit großen Cloud-Firmen (Hyperscaler) im Geschäftsjahr 2027 von 9 Mrd. USD",
+      "kategorie": "ki",
+      "kennzahl": "KI-Umsatz mit Hyperscalern",
+      "zielwert": "9 Mrd. USD",
+      "zahl": 9000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "mehr als doppelt so viel wie im GJ 2026",
+      "status": "auf_kurs",
+      "status_grund": "Cisco hat diese Erwartung im November 2026 erhöht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+        "titel": "Cisco Reports First Quarter Earnings (8-K Exhibit 99.1, Q1 FY2027)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Umsatz im 2. Quartal des Geschäftsjahrs 2027 von 18,0 bis 18,2 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz Q2 GJ 2027",
+      "zielwert": "18,0-18,2 Mrd. USD",
+      "zahl": 18000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q1 GJ2027: 18,5 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Die Zahlen für das Quartal kommen erst im Februar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+        "titel": "Cisco Reports First Quarter Earnings (8-K Exhibit 99.1, Q1 FY2027)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Umbau-Plan (Kosten rund 1 Mrd. USD) bis Ende Geschäftsjahr 2027 weitgehend abschließen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Restrukturierungskosten",
+      "zielwert": "ca. 1 Mrd. USD",
+      "zahl": 1000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "bisher 538 Mio. USD Kosten angefallen",
+      "status": "auf_kurs",
+      "status_grund": "Bis zum 1. Quartal GJ2027 sind 538 Mio. USD der geplanten Kosten angefallen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+        "titel": "Cisco Form 10-Q, Q1 FY2027",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Netto-Null-Treibhausgase über alle Bereiche (Scope 1-3) bis 2040",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2040,
+      "ausgang": "Ziel seit September 2021",
+      "status": "unklar",
+      "status_grund": "Im Jahresbericht nennt Cisco keinen Zwischenstand, nur Risiken für das Ziel.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm",
+        "titel": "Cisco Form 10-K, Geschäftsjahr 2026",
+        "datum": "2026-09-02"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 6100000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibende Erlaubnis ohne Enddatum (Stand Ende Q1 GJ2027)",
+      "text": "Cisco darf noch eigene Aktien für 6,1 Mrd. USD zurückkaufen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+        "titel": "Cisco Reports First Quarter Earnings (8-K Exhibit 99.1, Q1 FY2027)",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-20",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,42 USD je Aktie (Stichtag 4.1.2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+        "titel": "Cisco Reports First Quarter Earnings (8-K Exhibit 99.1, Q1 FY2027)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Umbau-Plan (u. a. Abfindungen, rund 1 Mrd. USD Kosten) soll bis Ende Geschäftsjahr 2027 weitgehend abgeschlossen sein",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm",
+        "titel": "Cisco Form 10-Q, Q1 FY2027",
+        "datum": "2026-11-17"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

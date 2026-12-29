@@ -1,0 +1,289 @@
+{
+  "ticker": "MCD",
+  "name": "McDonald",
+  "stand": "2026-12-28",
+  "kurzprofil": "McDonald's ist die größte Fast-Food-Kette der Welt; die meisten Restaurants werden von selbstständigen Franchisenehmern betrieben. Geld verdient die Firma vor allem mit Mieten und Lizenzgebühren dieser Franchisenehmer sowie mit eigenen Restaurants.",
+  "interessen": [
+    "Strategie 'McDonald's > NEXT'",
+    "mehr Marktanteil bei Hähnchen und Getränken",
+    "Preis-Leistungs-Angebote (Value)",
+    "KI im Drive-in (Sprach-KI, ArchIQ)",
+    "Treueprogramm",
+    "neue Restaurants (Ziel 50.000)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Mit der Strategie 'McDonald's > NEXT' will die Firma bis 2030 je 1,5 Prozentpunkte Marktanteil bei Hähnchen und Getränken gewinnen und die operative Marge auf einen niedrigen bis mittleren 50-%-Bereich steigern. Bis Ende 2028 sollen es weltweit 50.000 Restaurants sein.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+          "titel": "McDonald's Advances NEXT Strategy to Become First Choice for More Customers, More Often - McDonald's (Pressemitteilung)",
+          "datum": "2026-09-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+          "titel": "McDonald's Third Quarter 2026 Supplemental Information (Exhibit 99.2) - McDonald's (Börsenmitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal 2026 stiegen die systemweiten Umsätze um 4 % auf über 38 Mrd. US-Dollar und der Gewinn je Aktie um 10 % auf 3,51 US-Dollar. Die vergleichbaren Umsätze wuchsen weltweit aber nur um 1,5 %, in den USA sanken sie leicht um 0,2 %, weil weniger Gäste kamen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit991-9302026.htm",
+          "titel": "McDonald's Reports Third Quarter 2026 Results - McDonald's (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+          "titel": "McDonald's Third Quarter 2026 Supplemental Information (Exhibit 99.2) - McDonald's (Börsenmitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2026 plant McDonald's rund 3,7 Mrd. US-Dollar Investitionen, vor allem für neue Restaurants; weltweit sollen etwa 2.500 Restaurants eröffnen. Zusätzlich will die Firma Franchisenehmer bis 2036 mit rund 8,5 Mrd. US-Dollar (Mietnachlässe und Kapital) bei der Modernisierung unterstützen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+          "titel": "McDonald's Third Quarter 2026 Supplemental Information (Exhibit 99.2) - McDonald's (Börsenmitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+          "titel": "McDonald's Advances NEXT Strategy to Become First Choice for More Customers, More Often - McDonald's (Pressemitteilung)",
+          "datum": "2026-09-23"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Chairman und CEO bleibt Chris Kempczinski. Im August übernahm Skye Anderson die Leitung von McDonald's USA, nachdem Joseph Erlinger ausschied.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000069/mcd-20260803.htm",
+          "titel": "Form 8-K: Joseph Erlinger leaves, Skye Anderson named President of McDonald's USA - McDonald's (Börsenmitteilung)",
+          "datum": "2026-08-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit991-9302026.htm",
+          "titel": "McDonald's Reports Third Quarter 2026 Results - McDonald's (Pressemitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu größeren Übernahmen oder Verkäufen gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Mit dem Programm 'Accelerating the Organization' modernisiert McDonald's seine Arbeitsweise; die Umbaukosten können auch Abfindungen umfassen und laufen bis 2027. Konkrete Abbauzahlen wurden nicht genannt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+          "titel": "McDonald's Third Quarter 2026 Supplemental Information (Exhibit 99.2) - McDonald's (Börsenmitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "McDonald's will Sprach-KI im Drive-in bis Ende 2027 in den meisten US-Restaurants einsetzen. Im 1. Quartal 2027 testet die Kette ein schlankes Spätabend-Menü und bietet Franchisenehmern Mietnachlässe für längere Öffnungszeiten.",
+      "quellen": [
+        {
+          "url": "https://restauranttechnologynews.com/2026/11/mcdonalds-targets-most-u-s-restaurants-for-drive-thru-voice-ai-by-the-end-of-2027/",
+          "titel": "McDonald’s Targets Most U.S. Restaurants for Drive-Thru Voice AI by the End of 2027 - Restaurant Technology News",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/mcdonald-targets-night-diners-strategy-183736835.html",
+          "titel": "McDonald’s targets late-night diners with new strategy to boost sluggish US sales - Yahoo News Canada (The Independent)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+          "titel": "McDonald's Advances NEXT Strategy to Become First Choice for More Customers, More Often - McDonald's (Pressemitteilung)",
+          "datum": "2026-09-23"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Das US-Geschäft bleibt schwach (vergleichbare Umsätze -0,2 % im 3. Quartal), Franchisenehmer wehren sich gegen teure Umbauten, und Kunden klagen wegen angeblicher Preisabsprachen. Die Aktie lag 2026 rund 6 % im Minus, während Starbucks um rund 27 % stieg.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit991-9302026.htm",
+          "titel": "McDonald's Reports Third Quarter 2026 Results - McDonald's (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://nypost.com/2026/12/15/business/mcdonalds-franchisees-say-corporate-enforcing-costly-restaurant-upgrades-report/",
+          "titel": "Food fight: McDonald’s franchisees object to expensive upgrades sought by corporate - New York Post",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.restaurantbusinessonline.com/financing/consumers-are-angry-over-fast-food-prices-now-lawyers-are-getting-involved",
+          "titel": "Consumers are angry over fast-food prices. Now the lawyers are getting involved - Restaurant Business",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/starbucks-is-about-to-beat-mcdonalds-stock-for-the-first-time-since-2020/",
+          "titel": "Starbucks Is About to Beat McDonald's Stock for the First Time Since 2020 - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Kunden verklagen McDonald's wegen eines KI-gestützten Werkzeugs, das Franchisenehmern Preise empfiehlt; die Kläger sehen darin verbotene Preisabsprachen. Ähnliche Klagen gibt es gegen Wendy's und Denny's.",
+      "quellen": [
+        {
+          "url": "https://www.restaurantbusinessonline.com/financing/consumers-are-angry-over-fast-food-prices-now-lawyers-are-getting-involved",
+          "titel": "Consumers are angry over fast-food prices. Now the lawyers are getting involved - Restaurant Business",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "McDonald's ist mit Restaurants in vielen Ländern breit aufgestellt; im 3. Quartal wuchsen die internationalen Lizenzmärkte um 4,2 %, die USA schrumpften leicht. Wichtig ist das Verhältnis zu den Franchisenehmern, die die meisten Restaurants betreiben und gerade Umbaukosten kritisieren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit991-9302026.htm",
+          "titel": "McDonald's Reports Third Quarter 2026 Results - McDonald's (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://nypost.com/2026/12/15/business/mcdonalds-franchisees-say-corporate-enforcing-costly-restaurant-upgrades-report/",
+          "titel": "Food fight: McDonald’s franchisees object to expensive upgrades sought by corporate - New York Post",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/mcdonald-targets-night-diners-strategy-183736835.html",
+          "titel": "McDonald’s targets late-night diners with new strategy to boost sluggish US sales - Yahoo News Canada (The Independent)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Firma nennt Zölle, Handelspolitik sowie steigende Rohstoff- und Lohnkosten als Risiken für Gewinn und Lieferketten. Eine akute neue Belastung durch Regulierung wurde zuletzt nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+          "titel": "McDonald's Third Quarter 2026 Supplemental Information (Exhibit 99.2) - McDonald's (Börsenmitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Der Wettbewerb ist hart: Mit neuen Hähnchen- und Getränke-Angeboten will McDonald's besser gegen Ketten wie Chick-fil-A antreten, und die Firma nennt Abnehmspritzen (GLP-1) als Risiko für das Essverhalten. Mit KI-Werkzeugen (ArchIQ, Sprach-KI) will die Firma effizienter werden.",
+      "quellen": [
+        {
+          "url": "https://nypost.com/2026/12/15/business/mcdonalds-franchisees-say-corporate-enforcing-costly-restaurant-upgrades-report/",
+          "titel": "Food fight: McDonald’s franchisees object to expensive upgrades sought by corporate - New York Post",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+          "titel": "McDonald's Third Quarter 2026 Supplemental Information (Exhibit 99.2) - McDonald's (Börsenmitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://restauranttechnologynews.com/2026/11/mcdonalds-targets-most-u-s-restaurants-for-drive-thru-voice-ai-by-the-end-of-2027/",
+          "titel": "McDonald’s Targets Most U.S. Restaurants for Drive-Thru Voice AI by the End of 2027 - Restaurant Technology News",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet McDonald's eine operative Marge im mittleren bis hohen 40-%-Bereich und rund 2.100 zusätzliche Restaurants netto. Bis 2030 soll die Marge auf einen niedrigen bis mittleren 50-%-Bereich steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+          "titel": "McDonald's Third Quarter 2026 Supplemental Information (Exhibit 99.2) - McDonald's (Börsenmitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+          "titel": "McDonald's Advances NEXT Strategy to Become First Choice for More Customers, More Often - McDonald's (Pressemitteilung)",
+          "datum": "2026-09-23"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "keine belastbare, in seriöser Presse zitierte Analysten-Meldung gefunden",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "McDonald's hat klare Ziele bis 2030, wächst international und steigert den Gewinn je Aktie. Dagegen stehen das schwache US-Geschäft, Streit mit Franchisenehmern über Umbaukosten, Klagen wegen Preisabsprachen und eine schwächere Aktie – Chancen und Risiken halten sich die Waage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit991-9302026.htm",
+          "titel": "McDonald's Reports Third Quarter 2026 Results - McDonald's (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+          "titel": "McDonald's Advances NEXT Strategy to Become First Choice for More Customers, More Often - McDonald's (Pressemitteilung)",
+          "datum": "2026-09-23"
+        },
+        {
+          "url": "https://nypost.com/2026/12/15/business/mcdonalds-franchisees-say-corporate-enforcing-costly-restaurant-upgrades-report/",
+          "titel": "Food fight: McDonald’s franchisees object to expensive upgrades sought by corporate - New York Post",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.restaurantbusinessonline.com/financing/consumers-are-angry-over-fast-food-prices-now-lawyers-are-getting-involved",
+          "titel": "Consumers are angry over fast-food prices. Now the lawyers are getting involved - Restaurant Business",
+          "datum": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Ziele, Zahlen und Prognose stehen in McDonald's eigenen SEC-Unterlagen (Investor-Day-Mitteilung, Q3-Mitteilung und Zusatzinformationen, 8-K); Presseaussagen wurden bei New York Post, Restaurant Business, The Independent, 24/7 Wall St. und Restaurant Technology News bestätigt. Die Analysten-Angaben (nur TIKR/TipRanks bzw. ohne Quelle) und die alte AASTOCKS-Meldung von 2022 wurden gestrichen. Gesamturteil 0 bleibt (Mittel der Bereiche etwa 0,2).",
+    "gestrichen": [
+      {
+        "aussage": "Citic Capital will Anteile an McDonald's China verkaufen, von chinesischen Medien dementiert (AASTOCKS, Datum 23.12.2026)",
+        "grund": "Meldung stammt laut Zeitstempel der Seite vom 23.06.2022, nicht aus 2026; veraltet. Bereich uebernahmen ohne belastbare Meldung auf null gesetzt"
+      },
+      {
+        "aussage": "Wells Fargo hebt Kursziel von 300 auf 320 US-Dollar, TD Cowen 'Halten' (Yahoo Finance/TIKR)",
+        "grund": "Nur in einem TIKR-Artikel (schwache Quelle), keine bessere Quelle gefunden"
+      },
+      {
+        "aussage": "UBS bestätigt 'Kaufen' mit Kursziel 320 US-Dollar (Globe and Mail/TipRanks)",
+        "grund": "Nur TipRanks-Nachdruck (schwache Quelle), Seite zudem nicht abrufbar"
+      },
+      {
+        "aussage": "Piper Sandler startet mit 'Neutral'",
+        "grund": "Keine Quelle angegeben und keine gefunden"
+      },
+      {
+        "aussage": "Starbucks gewinnt Kunden (konkurrenz_ki) sowie Quelle 24/7 Wall St. dort",
+        "grund": "24/7 Wall St. vergleicht nur die Aktienkurse, nicht Kundenzahlen; Satz auf Chick-fil-A (New York Post) umgeschrieben"
+      },
+      {
+        "aussage": "Quelle Simply Wall St via Yahoo Finance zu Franchisenehmer-Kritik (abhaengigkeit)",
+        "grund": "Schwache Quelle; ersetzt durch den Artikel der New York Post mit derselben Aussage"
+      },
+      {
+        "aussage": "'verlässliche Dividende' im Gesamturteil",
+        "grund": "In den angegebenen Quellen nicht geprüft belegt, gestrichen"
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "ticker": "INTC",
+  "name": "Intel",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 4. Quartal 2026 zwischen 15 und 16 Mrd. Dollar",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz",
+      "zielwert": "15,0–16,0 Mrd. USD",
+      "zahl": 15500000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 16,5 Mrd. USD (+21 %)",
+      "status": "unklar",
+      "status_grund": "Q3 übertraf die eigene Prognose, aber Intel erwartet schwächere PC-Nachfrage und Lieferengpässe bei Bauteilen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm", "titel": "Intel Reports Third-Quarter 2026 Financial Results", "datum": "2026-10-29"}
+    },
+    {
+      "was": "Bereinigte Bruttomarge im 4. Quartal 2026 rund 38 %",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge (non-GAAP)",
+      "zielwert": "38,0 %",
+      "zahl": 38.0,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 44,1 % (non-GAAP)",
+      "status": "unklar",
+      "status_grund": "Die Prognose liegt deutlich unter dem Wert von Q3 2026; die Zahlen für Q4 stehen noch aus.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm", "titel": "Intel Reports Third-Quarter 2026 Financial Results", "datum": "2026-10-29"}
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im 4. Quartal 2026 rund 0,25 Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "EPS (non-GAAP)",
+      "zielwert": "0,25 USD",
+      "zahl": 0.25,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 0,52 USD (non-GAAP)",
+      "status": "unklar",
+      "status_grund": "Prognose vom 29.10.2026, Ergebnis steht noch aus.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm", "titel": "Intel Reports Third-Quarter 2026 Financial Results", "datum": "2026-10-29"}
+    },
+    {
+      "was": "Neue Fertigungstechnik Intel 14A: Testproduktion 2027, Massenfertigung 2028",
+      "kategorie": "produktion",
+      "kennzahl": "14A Risk Production",
+      "zielwert": "Risk Production 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "14A-Designkit 0.9 im Oktober 2026 veröffentlicht",
+      "status": "auf_kurs",
+      "status_grund": "Laut Finanzchef sinkt die Fehlerdichte schnell; Kundenentscheidungen werden etwa Mitte 2027 erwartet.",
+      "quelle": {"url": "https://cryptobriefing.com/intel-14a-defect-density-dropping-fast/", "titel": "Intel CFO says 14A defect density is dropping fast, with customer decisions seen around mid-2027", "datum": "2026-12-10"}
+    },
+    {
+      "was": "Fehlerdichte bei 14A bis Anfang 2027 auf 0,1–0,2 senken",
+      "kategorie": "produktion",
+      "kennzahl": "Defect Density 14A",
+      "zielwert": "0,1–0,2",
+      "zahl": 0.15,
+      "einheit": "Fehlerdichte",
+      "zieljahr": 2027,
+      "ausgang": "0,5 Mitte 2026",
+      "status": "auf_kurs",
+      "status_grund": "Der Finanzchef sagte im Dezember 2026, die Zahl falle sehr schnell.",
+      "quelle": {"url": "https://cryptobriefing.com/intel-14a-defect-density-dropping-fast/", "titel": "Intel CFO says 14A defect density is dropping fast, with customer decisions seen around mid-2027", "datum": "2026-12-10"}
+    },
+    {
+      "was": "Neue Fabrik Fab 62 in Arizona soll bis Ende 2028 produzieren",
+      "kategorie": "produktion",
+      "kennzahl": "Betriebsstart Fab 62",
+      "zielwert": "bis Ende 2028",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Seit Oktober 2026 werden Produktionsmaschinen eingebaut",
+      "status": "auf_kurs",
+      "status_grund": "Intel meldete im Oktober 2026 den Beginn der Werkzeug-Installation.",
+      "quelle": {"url": "https://www.cnbc.com/2026/10/21/intel-hits-construction-milestone-at-delayed-ohio-chip-fab-.html", "titel": "Intel hits construction milestone at Ohio chip fab that's at least 5 years behind schedule (CNBC)", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Erste Chipfabrik in Ohio fertig bauen bis 2030 (zweite bis 2031)",
+      "kategorie": "produktion",
+      "kennzahl": "Fertigstellung Ohio One",
+      "zielwert": "Bau fertig 2030, Betrieb 2030/2031",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Ursprünglich war Produktionsstart 2025 geplant",
+      "status": "hinten",
+      "status_grund": "Das Projekt liegt mindestens 5 Jahre hinter dem ursprünglichen Plan; im Oktober 2026 wurde erst das erste große Stahl-Fachwerk montiert.",
+      "quelle": {"url": "https://www.cnbc.com/2026/10/21/intel-hits-construction-milestone-at-delayed-ohio-chip-fab-.html", "titel": "Intel hits construction milestone at Ohio chip fab that's at least 5 years behind schedule (CNBC)", "datum": "2026-10-21"}
+    },
+    {
+      "was": "High-NA-EUV-Belichtung für Massenfertigung ab 2028",
+      "kategorie": "produktion",
+      "kennzahl": "High-NA EUV in HVM",
+      "zielwert": "ab 2028",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Bisher Einsatz in Forschung, Zertifizierung und einzelnen Panther-Lake-Schichten",
+      "status": "unklar",
+      "status_grund": "Intel bestätigte das Ziel im Oktober 2026; Fortschritt hängt an Kundenaufträgen für 14A.",
+      "quelle": {"url": "https://www.techtimes.com/articles/329353/20261022/intel-begins-tool-move-fab-62-14a-customer-window-tax-credit-deadline-converge.htm", "titel": "Intel Begins Tool Move-In at Fab 62 as 14A Customer Window and Tax Credit Deadline Converge (Tech Times)", "datum": "2026-10-22"}
+    },
+    {
+      "was": "Testproduktion mit Intel 18A-P (für eigene Produkte und Foundry-Kunden)",
+      "kategorie": "produktion",
+      "kennzahl": "18A-P Risk Production",
+      "zielwert": "Start Risk Production",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "18A seit Anfang 2026 in Großserie für erste Produkte",
+      "status": "erreicht",
+      "status_grund": "Die Testproduktion auf 18A-P begann im Juni 2026.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm", "titel": "Intel 10-Q für Q3 2026", "datum": "2026-10-30"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 19600000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "fest bestellt (Stand 26.09.2026), großteils in den nächsten 12 Monaten fällig",
+      "text": "Intel hat Verpflichtungen für Investitionen in Anlagen über 19,6 Mrd. USD (Ende 2025: 12,8 Mrd. USD); der Großteil wird innerhalb von 12 Monaten fällig.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm", "titel": "Intel 10-Q für Q3 2026", "datum": "2026-10-30"}
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "New Albany, Ohio (Ohio One)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2030,
+      "status": "im_bau",
+      "text": "Chipfabrik im Bau, Fertigstellung 2030 geplant, zweite Fabrik am Standort bis 2031; mindestens 5 Jahre Verspätung.",
+      "quelle": {"url": "https://www.cnbc.com/2026/10/21/intel-hits-construction-milestone-at-delayed-ohio-chip-fab-.html", "titel": "Intel hits construction milestone at Ohio chip fab that's at least 5 years behind schedule (CNBC)", "datum": "2026-10-21"}
+    },
+    {
+      "land": "US",
+      "ort": "Chandler, Arizona (Fab 62, Ocotillo)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Sechste Großserien-Fabrik in Arizona; seit Oktober 2026 werden Produktionsmaschinen eingebaut, Betrieb bis Ende 2028 geplant.",
+      "quelle": {"url": "https://www.techtimes.com/articles/329353/20261022/intel-begins-tool-move-fab-62-14a-customer-window-tax-credit-deadline-converge.htm", "titel": "Intel Begins Tool Move-In at Fab 62 as 14A Customer Window and Tax Credit Deadline Converge (Tech Times)", "datum": "2026-10-22"}
+    },
+    {
+      "land": "US",
+      "ort": "Chandler, Arizona (Fab 52, Ocotillo)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2025,
+      "status": "eroeffnet",
+      "text": "Fab 52 fertigt seit Oktober 2025 Chips mit Intel 18A in Großserie.",
+      "quelle": {"url": "https://www.techtimes.com/articles/329353/20261022/intel-begins-tool-move-fab-62-14a-customer-window-tax-credit-deadline-converge.htm", "titel": "Intel Begins Tool Move-In at Fab 62 as 14A Customer Window and Tax Credit Deadline Converge (Tech Times)", "datum": "2026-10-22"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

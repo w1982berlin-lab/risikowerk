@@ -1,0 +1,346 @@
+{
+  "ticker": "PANW",
+  "name": "Palo Alto Networks",
+  "stand": "2026-12-28",
+  "kurzprofil": "Palo Alto Networks verkauft IT-Sicherheit für Firmen und Behörden: Firewalls, Cloud-Sicherheit, Sicherheits-Plattformen (Cortex, Prisma) und Identitätsschutz (CyberArk). Geld kommt zunehmend aus Abos und Plattform-Verträgen.",
+  "interessen": [
+    "Schutz von KI-Agenten und KI-Modellen",
+    "Plattform statt Einzelprodukte",
+    "Identitätsschutz (CyberArk, Clutch)",
+    "Post-Quanten-Verschlüsselung",
+    "Zukäufe in Israel"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 2,
+      "text": "Die Firma hat ihre Umsatz-Prognose für das Geschäftsjahr 2027 auf 14,52–14,57 Mrd. US-Dollar angehoben (+26–27 %). Chef Nikesh Arora will die Firma zur führenden Sicherheits-Plattform für KI machen, etwa mit dem Kauf von Applied Compute.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results-302944393.html",
+          "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results - PR Newswire (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/US_PANW_2026-11-18",
+          "titel": "[Palo Alto Networks Q1 2027 Earnings Call] Palo Alto Networks Raises FY2027 Revenue Guidance to $14.5B After 66% NGS ARR Surge to $9.73B, Unveils $4.5B Applied Compute Deal - BigGo Finance",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.reuters.com/technology/palo-alto-buy-ai-startup-applied-compute-45-billion-2026-11-18/",
+          "titel": "Palo Alto raises annual forecast, signs $4.5 billion deal for Applied Compute - Reuters",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/news/panw-stock-surges-8-overnight-062601463.html",
+          "titel": "PANW Stock Surges 8% Overnight: Palo Alto Networks CEO Sees ‘Hundreds Of Billions Of Dollars’ Opportunity In Open-Weight AI Models Security - Yahoo Finance",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 1. Geschäftsquartal 2027 stieg der Umsatz um 39 % auf 3,44 Mrd. US-Dollar und lag über den Erwartungen; die Prognose wurde erhöht. Der Betriebsgewinn nach US-Regeln fiel aber wegen Übernahme- und Aktienvergütungskosten von 309 auf 96 Mio. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results-302944393.html",
+          "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results - PR Newswire",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.nasdaq.com/articles/palo-alto-networks-q1-profit-rises-revenue-jumps-39-fy27-guidance-raised",
+          "titel": "Palo Alto Networks Q1 Profit Rises As Revenue Jumps 39%, FY27 Guidance Raised - Nasdaq",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.thelec.net/news/articleView.html?idxno=15815",
+          "titel": "Palo Alto Networks' Q1 FY2027 Revenue Rises 39%, Operating Profit Falls 69% - THE ELEC, Korea Electronics Industry Media",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Palo Alto investiert vor allem über Zukäufe in KI-Sicherheit; die Forschungsausgaben stiegen im Quartal auf 798 Mio. US-Dollar (Vorjahr 528 Mio.), die Forschung in Israel wird ausgebaut. Ein israelischer Forschungs-Steuerbonus von 71 Mio. US-Dollar hob den Quartalsgewinn.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results-302944393.html",
+          "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results - PR Newswire (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/ser8o2qgz",
+          "titel": "“I have cash. I have market cap”: How Nikesh Arora is turning Israel into Palo Alto's AI security engine - CTech",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/yjno46nn0",
+          "titel": "Palo Alto records $71 million Israeli R&D credit, lifting quarterly operating income - CTech",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 1,
+      "text": "Kein Chefwechsel. CEO Nikesh Arora bleibt und hat privat Aktien gekauft, die stark im Wert gestiegen sind.",
+      "quellen": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/m7yjb8rs4",
+          "titel": "Nikesh Arora bought the dip. Nine months later, his $10 million bet on Palo Alto is worth $34 million - CTech",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/k2h4z1f0v",
+          "titel": "Arora's $10 million bet on Palo Alto is now worth $32 million as cybersecurity stocks surge - CTech",
+          "datum": "2026-12-06"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Sehr viele Zukäufe: Applied Compute für 4,5 Mrd. US-Dollar (in Aktien), dazu laut Calcalist Clutch Security (ca. 500 Mio.) und Terra Security (ca. 550 Mio.); diese Käufe sind noch nicht abgeschlossen. Barron's warnt vor neuen Risiken durch die Kauf-Serie.",
+      "quellen": [
+        {
+          "url": "https://www.reuters.com/technology/palo-alto-buy-ai-startup-applied-compute-45-billion-2026-11-18/",
+          "titel": "Palo Alto raises annual forecast, signs $4.5 billion deal for Applied Compute - Reuters",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+          "titel": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise - PR Newswire",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+          "titel": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Palo Alto Networks",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.barrons.com/articles/palo-alto-networks-stock-cybersecurity-acquisitions-growth-fb1b6fc3",
+          "titel": "Palo Alto Networks Stock Faces New Risks After Cybersecurity Buying Spree - Barron's",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/ser8o2qgz",
+          "titel": "“I have cash. I have market cap”: How Nikesh Arora is turning Israel into Palo Alto's AI security engine - CTech",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Nach Stellenabbau bei der übernommenen CyberArk wächst die Belegschaft insgesamt weiter.",
+      "quellen": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/lc9eaekgi",
+          "titel": "Palo Alto's workforce keeps expanding after CyberArk layoffs - CTech",
+          "datum": "2026-11-22"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue Angebote zum Schutz von KI-Agenten und Identitäten (Prisma AIRS, Clutch-Technik); Cognizant baut Prisma AIRS in seine KI-Dienste ein. Arora treibt den Umstieg auf Post-Quanten-Verschlüsselung voran.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/47fa4f82-66d6-467b-bfcb-68b10496bf64",
+          "titel": "Cognizant Expands Partnership with Palo Alto Networks, Bringing Prisma AIRS into Its AI Security Services - BigGo Finance",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+          "titel": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise - PR Newswire",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+          "titel": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams - CNBC",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 2,
+      "text": "Starke Zahlen, höhere Prognose und Rekordhochs: Die Aktie stieg 2026 um rund 170 %. Viele Analysten erhöhten ihre Kursziele.",
+      "quellen": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/palo-altos-raised-sales-forecast-powers-cybersecurity-stock-rally-2026-11-19/",
+          "titel": "Palo Alto's raised sales forecast powers rally in cybersecurity stocks - Reuters",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/palo-alto-stock-closes-above-500-for-the-first-time-up-172-in-2026-buy-or-sell/",
+          "titel": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:2128324e50363:0-weekly-recap-palo-alto-networks-revenue-rises-39-and-analysts-raise-targets/",
+          "titel": "Weekly Recap: Palo Alto Networks revenue rises 39% and analysts raise targets - TradingView",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Ein früherer Regional-Vizepräsident hat vor einem Bundesgericht in New York geklagt und wirft der Firma vorzeitig gebuchte, also aufgeblähte Umsätze vor; Palo Alto nennt die Vorwürfe 'völlig haltlos'. Die Aktie erholte sich danach.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/696a0037-0f8e-472e-9f84-efcbd1411479",
+          "titel": "Palo Alto Networks Hit With Whistleblower Suit Alleging Revenue Inflation - BigGo Finance",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.thestreet.com/investing/palo-alto-networks-ex-vp-lawsuit-early-booked-deals-fraud-claims",
+          "titel": "Palo Alto Networks hit with fraud claims after blowout quarter - TheStreet",
+          "datum": "2026-11-27"
+        },
+        {
+          "url": "https://www.fxleaders.com/news/2026/11/30/palo-alto-networks-rebounds-above-400-as-investors-look-past-lawsuit-while-panw-stock-eyes-the-highs/",
+          "titel": "Palo Alto Networks Rebounds Above $400 as Investors Look Past Lawsuit while PANW Stock Eyes the Highs - FXLeaders",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Wichtige Kunden sind auch Behörden; höhere Ausgaben des US-Staats für Cybersicherheit könnten helfen. Eine große Abhängigkeit von einem einzelnen Kunden wurde nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://news.clearancejobs.com/2026/12/22/palo-alto-networks-has-an-ai-growth-story-federal-cyber-spending-could-be-the-next-catalyst/",
+          "titel": "Palo Alto Networks Has an AI Growth Story. Federal Cyber Spending Could Be the Next Catalyst. - Clearance Jobs",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.paloaltonetworks.com/blog/sase/accelerating-mission-readiness-under-nspm-19-with-prisma-access/",
+          "titel": "Accelerating Mission Readiness Under NSPM-19 with Prisma Access - Palo Alto Networks",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "Staatliche Warnungen (z. B. NSA zu Quanten-Risiken) und neue US-Vorgaben treiben die Nachfrage nach Sicherheit eher an.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-overvalued-171310423.html",
+          "titel": "Is Palo Alto Networks (PANW) Overvalued After The NSA Quantum Warning And Guidance Lift? - Yahoo Finance",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.nasdaq.com/articles/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-10",
+          "titel": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do - Nasdaq",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "CrowdStrike will Zscaler für 44 Mrd. US-Dollar kaufen und wird damit ein direkter Plattform-Rivale. KI-Angriffe erhöhen die Nachfrage; ein Fernsehkommentator warnt vor Preiskampf in der Branche.",
+      "quellen": [
+        {
+          "url": "https://www.sdxcentral.com/news/crowdstrike-to-acquire-zscaler-with-44b-bid-to-rival-palo-alto-networks/",
+          "titel": "CrowdStrike to acquire Zscaler with $44B bid to rival Palo Alto Networks - SDxCentral",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://siliconangle.com/2026/11/23/crowdstrikes-zscaler-deal-is-a-44b-vote-for-platformization-and-a-long-term-threat-to-palo-alto-networks/",
+          "titel": "CrowdStrike's Zscaler deal is a $44B vote for platformization and a long-term threat to Palo Alto Networks - SiliconANGLE",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/26/compete-each-other-into-the-stone-age-josh-browns-warning-for-cybersecurity-stocks/",
+          "titel": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - 24/7 Wall St.",
+          "datum": "2026-12-26"
+        },
+        {
+          "url": "https://fortune.com/2026/12/14/palo-alto-networks-ceo-nikesh-arora-ai-powered-cyberattacks-hackers-cybersecurity-incident-responders-80-hour-workweeks-genie-out-of-the-bottle/",
+          "titel": "Palo Alto Networks CEO says AI attacks have his 300-plus cyber incident team working 80-hour weeks - Fortune",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Die Prognose für das Geschäftsjahr 2027 wurde deutlich angehoben (Umsatz 14,52–14,57 Mrd. US-Dollar, bereinigter Gewinn je Aktie 4,26–4,30 US-Dollar), begründet mit der Bedrohungslage und hoher Nachfrage.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results-302944393.html",
+          "titel": "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results - PR Newswire (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46Z13U:0-palo-alto-networks-raises-fy2027-outlook-materially-citing-threat-environment-demand-shares-rise/",
+          "titel": "Palo Alto Networks raises FY2027 outlook materially, citing threat environment, demand; shares rise - TradingView",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/US_PANW_2026-11-18",
+          "titel": "[Palo Alto Networks Q1 2027 Earnings Call] Palo Alto Networks Raises FY2027 Revenue Guidance to $14.5B After 66% NGS ARR Surge to $9.73B, Unveils $4.5B Applied Compute Deal - BigGo Finance",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Viele Analysten erhöhten die Kursziele: Jefferies 550 US-Dollar, Wells Fargo 540, Citizens 525, Stifel 510. Einzelne warnen, der Kurs sei den Zahlen vorausgelaufen.",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:cdc2c42763edf:0-jefferies-maintains-palo-alto-networks-at-buy-raises-price-target-to-550-from-450/",
+          "titel": "Jefferies maintains Palo Alto Networks at Buy, raises price target to $550 from $450 - TradingView",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-palo-alto-networks-to-540-from-510-ce7850d2d889f125",
+          "titel": "Wells Fargo Adjusts Price Target on Palo Alto Networks to $540 From $510 - marketscreener.com",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:6a6df5c4bf248:0-citizens-maintains-palo-alto-networks-at-market-outperform-raises-price-target-to-525-from-415/",
+          "titel": "Citizens maintains Palo Alto Networks at Market Outperform, raises price target to $525 from $415 - TradingView",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:d85eee4c6f6d7:0-stifel-maintains-palo-alto-networks-at-buy-raises-price-target-to-510-from-415/",
+          "titel": "Stifel maintains Palo Alto Networks at Buy, raises price target to $510 from $415 - TradingView",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4974837-palo-alto-networks-this-rally-has-gone-ahead-of-the-fundamentals-downgrade",
+          "titel": "Palo Alto Networks: This Rally Has Gone Ahead Of The Fundamentals (Rating Downgrade) - Seeking Alpha",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starkes Wachstum, höhere Prognose und klarer KI-Rückenwind sprechen für die Firma. Risiken sind die vielen teuren Zukäufe, die Betrugsklage eines Ex-Managers und die hohe Bewertung nach dem Kursanstieg.",
+      "quellen": [
+        {
+          "url": "https://www.nasdaq.com/articles/palo-alto-networks-q1-profit-rises-revenue-jumps-39-fy27-guidance-raised",
+          "titel": "Palo Alto Networks Q1 Profit Rises As Revenue Jumps 39%, FY27 Guidance Raised - Nasdaq",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.barrons.com/articles/palo-alto-networks-stock-cybersecurity-acquisitions-growth-fb1b6fc3",
+          "titel": "Palo Alto Networks Stock Faces New Risks After Cybersecurity Buying Spree - Barron's",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.biggo.com/news/696a0037-0f8e-472e-9f84-efcbd1411479",
+          "titel": "Palo Alto Networks Hit With Whistleblower Suit Alleging Revenue Inflation - BigGo Finance",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/palo-alto-stock-closes-above-500-for-the-first-time-up-172-in-2026-buy-or-sell/",
+          "titel": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle 43 Google-News-Links durch Original-URLs ersetzt; Zahlen mit der Q1-Pressemitteilung (Primärquelle, jetzt bei Zielen, Ergebnissen, Investitionen, Ausblick) und den Artikeln abgeglichen, Prognose präzisiert. Kaufpreise für Clutch/Terra mit Calcalist-Quelle belegt, Klage per BigGo-Volltext geprüft; Reuters/Barron's nur per Überschrift prüfbar.",
+    "gestrichen": []
+  }
+}

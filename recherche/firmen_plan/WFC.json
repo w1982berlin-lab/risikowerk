@@ -1,0 +1,104 @@
+{
+  "ticker": "WFC",
+  "name": "Wells Fargo",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Rendite auf das materielle Eigenkapital (ROTCE) mittelfristig 17-18 % (kein Zieljahr genannt, Stand 2026)",
+      "kategorie": "rendite",
+      "kennzahl": "ROTCE",
+      "zielwert": "17-18 %",
+      "zahl": 17,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "altes Ziel 15 % erreicht (2025)",
+      "status": "auf_kurs",
+      "status_grund": "In den ersten 9 Monaten 2026 stieg die ROTCE auf 16,2 % (Vorjahr 14,7 %), im 3. Quartal lag sie bei 16,3 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000009/wfc4qer01-14x26ex991xrelea.htm",
+        "titel": "Wells Fargo Reports Fourth Quarter 2025 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-01-14"
+      }
+    },
+    {
+      "was": "Zinsergebnis (Net Interest Income) 2026 von etwa 50 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Zinsergebnis 2026",
+      "zielwert": "ca. 50 Mrd. USD",
+      "zahl": 50000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Prognose",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigte die Bank die Prognose unverändert, für das 4. Quartal erwartet sie etwa 13 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm",
+        "titel": "Wells Fargo 3Q26 Financial Results Presentation (8-K Exhibit 99.3)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "Zinsunabhängige Kosten 2026 von etwa 55,7 Mrd. USD",
+      "kategorie": "marge",
+      "kennzahl": "Noninterest Expense 2026",
+      "zielwert": "ca. 55,7 Mrd. USD",
+      "zahl": 55700000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Prognose vom Januar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigte die Bank die Kostenprognose unverändert, die Kosten-Ertrags-Quote sank im 3. Quartal auf 63 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm",
+        "titel": "Wells Fargo 3Q26 Financial Results Presentation (8-K Exhibit 99.3)",
+        "datum": "2026-10-13"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 20200000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Rest aus dem 40-Mrd.-USD-Programm vom April 2025 (Stand 30.09.2026), ohne Ablaufdatum",
+      "text": "Vom Rückkaufprogramm über 40 Mrd. USD waren Ende September 2026 noch etwa 20,2 Mrd. USD übrig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm",
+        "titel": "Wells Fargo & Company Form 10-Q for the quarter ended September 30, 2026",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-14",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026 (Telefonkonferenz 10 Uhr New Yorker Zeit)",
+      "quelle": {
+        "url": "https://www.wellsfargo.com/about/investor-relations/quarterly-earnings/",
+        "titel": "Wells Fargo Investor Relations – Quarterly Earnings",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-02-09",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auftritt von Kleber Santos (Chef Privatkunden) auf der UBS Financial Services Conference",
+      "quelle": {
+        "url": "https://www.wellsfargo.com/about/investor-relations/events/",
+        "titel": "Wells Fargo Investor Relations – Events & Presentations",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

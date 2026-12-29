@@ -1,0 +1,271 @@
+{
+  "ticker": "BMO.TO",
+  "name": "Bank of Montreal",
+  "stand": "2026-12-28",
+  "kurzprofil": "Die Bank of Montreal (BMO) ist eine der großen kanadischen Banken und hat mit BMO Bank N.A. ein großes Filialnetz im Mittleren Westen der USA. Sie verdient Geld mit Krediten und Konten für Privat- und Firmenkunden, Vermögensverwaltung, Versicherungen und Investmentbanking.",
+  "interessen": [
+    "höhere Eigenkapitalrendite (Ziel 15 %)",
+    "US-Geschäft profitabler machen",
+    "KI in Kundenservice und Abläufen",
+    "Verkauf schwacher Geschäftsteile",
+    "Aktienrückkäufe und Dividende"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "BMO will mittelfristig eine bereinigte Eigenkapitalrendite von 15 % oder mehr, 7–10 % Gewinnwachstum je Aktie pro Jahr und mindestens 2 % positive operative Hebelwirkung. Die 15 % Eigenkapitalrendite sollen bis Ende 2027 erreicht werden, die Kostenquote soll 2028 bei 54 % liegen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "2026 stieg der bereinigte Gewinn je Aktie um 22 % auf 14,85 CAD – deutlich über dem Ziel. Die bereinigte Eigenkapitalrendite verbesserte sich auf 13,3 % (Vorjahr 11,3 %), liegt aber noch unter den angestrebten 15 %; die operative Hebelwirkung blieb mit 1,5 % unter dem Ziel von 2 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "BMO investiert gezielt in Technik, Mitarbeiter und KI; aus KI-Anwendungen will die Bank wie am Investorentag angekündigt rund 1 Mrd. CAD Nutzen ziehen. Gleichzeitig gab BMO 2026 fast 10 Mrd. CAD über Dividenden und Aktienrückkäufe an die Aktionäre zurück.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Darryl White führt BMO weiter als CEO und sieht die Bank mit Schwung ins Jahr 2027 gehen. Eine wichtige Änderung im Vorstand wurde in den letzten Monaten nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "BMO räumt auf: 138 US-Filialen gingen an First Citizens, das Transport- und Leasingfinanzierungsgeschäft (Kreditbestand rund 14,5 Mrd. CAD) an Stonepeak; BMO behält 19,9 % daran. Die Verkäufe sollen die harte Kernkapitalquote um etwa 0,5 Prozentpunkte stärken.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://markets.ft.com/data/announce/full?dockey=600-202610291830CANADANWCANADAPR_C2055-1",
+          "titel": "BMO Closes Sale of Transportation and Vendor Finance Businesses - BMO Financial Group via FT.com (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "2026 kostete der Stellenabbau zur Effizienzsteigerung 202 Mio. CAD vor Steuern. Laut Bank ist der Umbau abgeschlossen und bringt jährlich 250 Mio. CAD Einsparungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "BMO setzt KI-Agenten im Kreditkarten-Service ein, die die durchschnittliche Gesprächszeit um 25 % senken; digitale Assistenten helfen Mitarbeitern in den Filialen. Die Bank gab außerdem neue Kapitalanleihen (AT1) aus, um das Kapital zu stärken.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Am 2. Dezember meldete BMO 10 % mehr Quartalsgewinn (2,52 Mrd. CAD) und erhöhte die Dividende auf 1,77 CAD je Quartal. Ende Oktober wurde der Verkauf der Transportfinanzierung an Stonepeak abgeschlossen; laut Bloomberg plant BMO zudem einen Risikotransfer für Kredite an kleine und mittlere Firmen.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://markets.ft.com/data/announce/full?dockey=600-202610291830CANADANWCANADAPR_C2055-1",
+          "titel": "BMO Closes Sale of Transportation and Vendor Finance Businesses - BMO Financial Group via FT.com (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/bmo-stock-bank-plans-risk-transfer-to-support-profitability/70694928",
+          "titel": "BMO stock: Bank plans risk transfer to support profitability - AD HOC NEWS (nach Bloomberg)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Strafen bekannt. Die Magnetawan First Nation hat ein Verfahren gegen BMO Trust begonnen, um ihren Anteil an der 10-Mrd.-CAD-Entschädigung aus dem Robinson-Huron-Vertrag zu bekommen.",
+      "quellen": [
+        {
+          "url": "https://www.ctvnews.ca/northern-ontario/article/magnetawan-first-nation-in-legal-battle-against-bmo-over-10b-settlement/",
+          "titel": "Magnetawan First Nation in legal battle against BMO over $10B settlement - CTV News",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Kanada bringt den größten Teil des Gewinns: Im vierten Quartal verdiente das kanadische Privat- und Firmenkundengeschäft 1.002 Mio. CAD, das US-Geschäft 901 Mio. CAD. Das starke US-Standbein macht BMO abhängiger von der US-Wirtschaft als viele kanadische Konkurrenten.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "BMO warnt, dass höhere US-Zölle oder ein Scheitern der Neuverhandlung des Handelsabkommens USMCA Kanada in eine Rezession treiben könnten. Dazu kommen steigende Zinsen der Bank of Canada und mehr überfällige Hypotheken in Regionen wie Toronto.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/bmo-scotiabank-eye-mortgage-pressure-174728652.html",
+          "titel": "BMO and Scotiabank eye mortgage ‘pressure,’ AI risks in earnings - Global News via Yahoo News Canada",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "BMO sieht sich bei KI gut aufgestellt und ist sehr zuversichtlich, das 1-Mrd.-CAD-Ziel für KI-Nutzen zu erreichen. Ein Risiko sieht die Bank darin, dass ein Einbruch der KI-Ausgaben die Wirtschaft bremsen könnte.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 erwartet BMO ein freundliches Marktumfeld, weiter wachsende Zinserträge, nur mittlere einstellige Kostensteigerungen und positive operative Hebelwirkung. Damit sieht sich die Bank auf Kurs, Ende 2027 die 15 % Eigenkapitalrendite zu erreichen; überfällige Kredite könnten aber noch länger erhöht bleiben.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/bmo-scotiabank-eye-mortgage-pressure-174728652.html",
+          "titel": "BMO and Scotiabank eye mortgage ‘pressure,’ AI risks in earnings - Global News via Yahoo News Canada",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die Mehrheit ist positiv: Raymond James (Outperform, Kursziel 261,50 CAD), TD Securities (Buy, 263 CAD) und Scotiabank (Sector Outperform, 272 CAD). RBC (Sector Perform, 254 CAD) und Desjardins (Hold, 252 CAD) sind neutral und senkten ihre Ziele leicht.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENB-T/pressreleases/9133875/canadian-analyst-ratings-updates-december-3rd-2026/",
+          "titel": "Canadian Analyst Ratings Updates: December 3rd, 2026 - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "BMO hat 2026 den Gewinn je Aktie stark gesteigert, schwache Geschäftsteile verkauft und Dividende sowie Rückkäufe erhöht; das 15-%-Renditeziel bis Ende 2027 scheint erreichbar. Risiken sind Zölle und Handelsstreit mit den USA, steigende Zinsen und mehr Probleme bei Hypotheken.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+          "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results - BMO Financial Group via PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+          "titel": "BMO Financial Group 209th Annual Report 2026 (Exhibit 99.2 zu Form 40-F, SEC) (Geschäftsbericht)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+          "titel": "Bank Montreal (BMO) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENB-T/pressreleases/9133875/canadian-analyst-ratings-updates-december-3rd-2026/",
+          "titel": "Canadian Analyst Ratings Updates: December 3rd, 2026 - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen im Geschäftsbericht bei der SEC, in der Quartalsmitteilung oder wörtlich im Abschrift-Text der Telefonkonferenz (54 % Kostenquote 2028, fast 10 Mrd. CAD Ausschüttung, 250 Mio. CAD Einsparungen, 1 Mrd. CAD KI-Nutzen). Die Analysten-Ziele und die Bloomberg-Meldung zum Risikotransfer sind mit Bank und Datum belegt. Das positive Gesamturteil passt zu den Bereichsnoten.",
+    "gestrichen": []
+  }
+}

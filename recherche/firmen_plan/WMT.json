@@ -1,0 +1,222 @@
+{
+ "ticker": "WMT",
+ "name": "Walmart",
+ "stand": "2026-12-29",
+ "ziele": [
+  {
+   "was": "Nettoumsatz im Geschäftsjahr 2027 (bis Ende Januar 2027) +4,9 % bis +5,2 %",
+   "kategorie": "wachstum",
+   "kennzahl": "Nettoumsatz-Wachstum (konstante Währung)",
+   "zielwert": "+4,9 % bis +5,2 %",
+   "zahl": 4.9,
+   "einheit": "%",
+   "zieljahr": 2027,
+   "ausgang": "GJ2026: 706,4 Mrd. USD Nettoumsatz",
+   "status": "auf_kurs",
+   "status_grund": "Walmart hat den Ausblick im November 2026 zum dritten Mal angehoben (ursprünglich +3,5 % bis +4,5 %).",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+    "titel": "Walmart – Ergebnis Q3 GJ2027 (Earnings Release, SEC 8-K Anlage 99)",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "was": "Bereinigtes operatives Ergebnis GJ2027 +8,0 % bis +8,6 %",
+   "kategorie": "gewinn",
+   "kennzahl": "Bereinigtes operatives Ergebnis (konstante Währung)",
+   "zielwert": "+8,0 % bis +8,6 %",
+   "zahl": 8.0,
+   "einheit": "%",
+   "zieljahr": 2027,
+   "ausgang": "GJ2026: 31,0 Mrd. USD",
+   "status": "auf_kurs",
+   "status_grund": "Spanne im November 2026 von +7,0 % bis +8,5 % auf +8,0 % bis +8,6 % angehoben.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+    "titel": "Walmart – Ergebnis Q3 GJ2027 (Earnings Release, SEC 8-K Anlage 99)",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "was": "Bereinigter Gewinn je Aktie GJ2027 2,84 bis 2,89 USD",
+   "kategorie": "gewinn",
+   "kennzahl": "Bereinigtes EPS",
+   "zielwert": "2,84–2,89 USD",
+   "zahl": 2.84,
+   "einheit": "USD",
+   "zieljahr": 2027,
+   "ausgang": "GJ2026: 2,64 USD",
+   "status": "auf_kurs",
+   "status_grund": "Ausblick im November 2026 von 2,80–2,87 USD auf 2,84–2,89 USD erhöht.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+    "titel": "Walmart – Ergebnis Q3 GJ2027 (Earnings Release, SEC 8-K Anlage 99)",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "was": "Investitionen GJ2027 rund 4,0 % vom Nettoumsatz",
+   "kategorie": "sonstiges",
+   "kennzahl": "Capex-Quote",
+   "zielwert": "ca. 4,0 % vom Umsatz",
+   "zahl": 4.0,
+   "einheit": "%",
+   "zieljahr": 2027,
+   "ausgang": "Ursprünglich ca. 3,5 % geplant",
+   "status": "auf_kurs",
+   "status_grund": "Im November 2026 unverändert bei rund 4,0 % bestätigt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+    "titel": "Walmart – Ergebnis Q3 GJ2027 (Earnings Release, SEC 8-K Anlage 99)",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "was": "Bis 2040 null Emissionen aus eigenem Betrieb (Scope 1 und 2)",
+   "kategorie": "klima",
+   "kennzahl": "CO2 Scope 1+2",
+   "zielwert": "null",
+   "zahl": 0,
+   "einheit": "t CO2e",
+   "zieljahr": 2040,
+   "ausgang": "GJ2026: -24,6 % gegenüber GJ2016",
+   "status": "unklar",
+   "status_grund": "Emissionen sanken im GJ2026 um 7,5 %, bis null ist der Weg noch weit.",
+   "quelle": {
+    "url": "https://corporate.walmart.com/purpose/esgreport/climate-resilience-energy-and-emissions",
+    "titel": "Walmart ESG – Climate Resilience, Energy and Emissions (FY2026)",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "was": "Scope-1+2-Emissionen bis GJ2031 um 28 % senken (Basis GJ2025)",
+   "kategorie": "klima",
+   "kennzahl": "CO2 Scope 1+2 absolut",
+   "zielwert": "-28 %",
+   "zahl": 28,
+   "einheit": "%",
+   "zieljahr": 2031,
+   "ausgang": "Basis GJ2025",
+   "status": "auf_kurs",
+   "status_grund": "Im GJ2026 gingen die absoluten Scope-1+2-Emissionen bereits um 7,5 % zurück.",
+   "quelle": {
+    "url": "https://corporate.walmart.com/purpose/esgreport/climate-resilience-energy-and-emissions",
+    "titel": "Walmart ESG – Climate Resilience, Energy and Emissions (FY2026)",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "was": "Ökostrom-Ziel für 2025",
+   "kategorie": "klima",
+   "kennzahl": "Anteil erneuerbarer Strom",
+   "zielwert": "Ziel 2025",
+   "zahl": null,
+   "einheit": "%",
+   "zieljahr": 2025,
+   "ausgang": "GJ2026: 53,3 % Ökostrom",
+   "status": "erreicht",
+   "status_grund": "Mit 53,3 % Ökostrom hat Walmart das Ziel für 2025 übertroffen.",
+   "quelle": {
+    "url": "https://corporate.walmart.com/purpose/esgreport/climate-resilience-energy-and-emissions",
+    "titel": "Walmart ESG – Climate Resilience, Energy and Emissions (FY2026)",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "was": "20 neue Filialen bis Anfang 2027 und 650 Umbauten",
+   "kategorie": "wachstum",
+   "kennzahl": "Neue Filialen",
+   "zielwert": "20 Filialen",
+   "zahl": 20,
+   "einheit": "Filialen",
+   "zieljahr": 2027,
+   "ausgang": "Plan vom April 2026",
+   "status": "auf_kurs",
+   "status_grund": "Mehrere neue Supercenter in Kalifornien und Florida sind bereits eröffnet.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/us/articles/walmart-opening-stores-2027-yes-165958494.html",
+    "titel": "Is Walmart opening stores in 2027? Yes, and here's where (NJ.com)",
+    "datum": "2026-12-12"
+   }
+  }
+ ],
+ "geld": [
+  {
+   "art": "rueckkauf",
+   "betrag": 30000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "zeitraum": "seit 23.02.2026, ohne Ablaufdatum",
+   "text": "Neues Rückkaufprogramm über 30 Mrd. USD; Ende Oktober 2026 waren noch 22,4 Mrd. USD offen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+    "titel": "Walmart – Form 10-Q Q3 GJ2027 (SEC)",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "art": "dividende",
+   "betrag": 7896000000,
+   "waehrung": "USD",
+   "jahr": 2027,
+   "zeitraum": "Geschäftsjahr 2027 (bis 31.01.2027)",
+   "text": "Für das Geschäftsjahr 2027 hat Walmart 0,99 USD je Aktie Dividende beschlossen, zusammen 7.896 Mio. USD.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+    "titel": "Walmart – Form 10-Q Q3 GJ2027 (SEC)",
+    "datum": "2026-11-30"
+   }
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-02-18",
+   "genau": true,
+   "art": "zahlen",
+   "was": "Zahlen 4. Quartal und Gesamtjahr GJ2027 (7:00 Uhr US-Zentralzeit)",
+   "quelle": {
+    "url": "https://corporate.walmart.com/news/events",
+    "titel": "Walmart – Events (Investor-Kalender)",
+    "datum": "2026-12-29"
+   }
+  }
+ ],
+ "standorte": [
+  {
+   "land": "US",
+   "ort": "Belvidere, Illinois",
+   "art": "sonstiges",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2027,
+   "status": "im_bau",
+   "text": "Neues Verteilzentrum für frische Lebensmittel mit 1,2 Mio. Quadratfuß; Betriebsstart 2027 geplant.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/articles/comed-boosts-power-belvidere-walmart-213957902.html",
+    "titel": "ComEd boosts power to Belvidere for Walmart distribution center",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Lebanon, Tennessee",
+   "art": "sonstiges",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2027,
+   "status": "geplant",
+   "text": "Neue Walmart-Filiale soll im ersten Halbjahr 2027 öffnen.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/us/articles/walmart-opening-stores-2027-yes-165958494.html",
+    "titel": "Is Walmart opening stores in 2027? Yes, and here's where (NJ.com)",
+    "datum": "2026-12-12"
+   }
+  }
+ ],
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,235 @@
+{
+  "ticker": "UNH",
+  "name": "UnitedHealth",
+  "stand": "2026-12-28",
+  "kurzprofil": "UnitedHealth ist der größte private Krankenversicherer der USA (UnitedHealthcare) und betreibt mit Optum Arztpraxen, Gesundheits-Daten und eine große Apotheken-Abrechnungsfirma (Optum Rx). Geld verdient sie vor allem mit Versicherungsbeiträgen, auch aus den staatlichen Programmen Medicare und Medicaid.",
+  "interessen": [
+    "Gewinn-Sanierung (Marge vor Wachstum)",
+    "KI in Verwaltung und Abrechnung",
+    "Umbau von Optum Rx zur eigenständigen Einheit",
+    "Medicare Advantage",
+    "Optum Health (eigene Arztpraxen)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für 2027 plant UnitedHealth mehr als 457 Mrd. Dollar Umsatz, mehr als 23,50 Dollar bereinigten Gewinn je Aktie und über 25 Mrd. Dollar operativen Geldzufluss. Die Verschuldung (Schulden zu Kapital) soll bis Jahresende auf etwa 40 % sinken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+          "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027 (SEC)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+          "titel": "UnitedHealth Group Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Die Prognose für 2026 wurde im Oktober auf mindestens 20,50 Dollar angehoben, nun erwartet die Firma etwa 20,75 Dollar bereinigten Gewinn je Aktie. Im 3. Quartal stieg der bereinigte Gewinn je Aktie auf 4,69 Dollar (Vorjahr 2,92).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+          "titel": "UnitedHealth Group Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+          "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027 (SEC)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "UnitedHealth gibt 2026 und 2027 zusammen 3,6 Mrd. Dollar für KI aus, etwa für Abrechnungs-Prüfung und Verwaltung, und erwartet ab 2028 einen Nutzen von 8 Mrd. Dollar. Zusätzlich wurde 1 Mrd. Dollar für die eigene Stiftung zugesagt.",
+      "quellen": [
+        {
+          "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
+          "titel": "UnitedHealth restructures pharmacy division amid scrutiny (Healthcare Dive)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+          "titel": "UnitedHealth Group Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Stephen Hemsley führt den Konzern als Chef durch die Sanierung und deutet weitere Umbauten an. Kein neuer Chefwechsel in den letzten 90 Tagen gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
+          "titel": "UnitedHealth restructures pharmacy division amid scrutiny (Healthcare Dive)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "UnitedHealth hat das Geschäft in Chile und Kolumbien für etwa 1 Mrd. Dollar an Patria Investments verkauft und sich damit aus Südamerika zurückgezogen. Optum Rx wird als eigenständige Einheit abgetrennt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-exits-south-031454372.html",
+          "titel": "UnitedHealth Group (UNH) Exits South America (Yahoo Finance)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "titel": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook (CNBC)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Die Spezial-Apotheke wandert in Optum Health, Optum Rx bleibt als eigenständige Apotheken-Abrechnung. Die Marge von Optum Health soll 2027 auf bis zu 4 % steigen, die von Optum Rx auf etwa 2 % fallen.",
+      "quellen": [
+        {
+          "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
+          "titel": "UnitedHealth restructures pharmacy division amid scrutiny (Healthcare Dive)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "titel": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook (CNBC)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Mitte Dezember: Ausblick 2027 knapp über den Gewinn-Erwartungen, aber Umsatz darunter, die Aktie fiel vorbörslich über 3 %. Im November fiel die Aktie vorbörslich um 6,5 %, als die Regierung strengere Medicare-Advantage-Bewertungen vorschlug.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "titel": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook (CNBC)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-humana-cvs-shares-fall-135537293.html",
+          "titel": "UnitedHealth, Humana and CVS Shares Fall as Medicare Advantage Rating Changes Threaten $107 Billion in Payments (Yahoo Finance)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 1,
+      "text": "Ein Richter hat die Klage des US-Justizministeriums wegen angeblich zu hoher Medicare-Advantage-Zahlungen abgewiesen; es gebe keine Beweise. Die Kritik an der Abrechnungspraxis bleibt aber ein Thema.",
+      "quellen": [
+        {
+          "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/",
+          "titel": "UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit (STAT)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Ein großer Teil des Geschäfts hängt an staatlichen US-Programmen wie Medicare Advantage. Die geplanten Änderungen der Sterne-Bewertung könnten die Zahlungen an alle Versicherer von 2028 bis 2037 um etwa 107 Mrd. Dollar senken.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-humana-cvs-shares-fall-135537293.html",
+          "titel": "UnitedHealth, Humana and CVS Shares Fall as Medicare Advantage Rating Changes Threaten $107 Billion in Payments (Yahoo Finance)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Regierung (CMS) will Medicare-Advantage-Pläne strenger bewerten, was Bonus-Zahlungen ab 2031 erschweren kann. Apotheken-Abrechner stehen zusätzlich unter Aufsicht, ein Grund für den Optum-Rx-Umbau.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-humana-cvs-shares-fall-135537293.html",
+          "titel": "UnitedHealth, Humana and CVS Shares Fall as Medicare Advantage Rating Changes Threaten $107 Billion in Payments (Yahoo Finance)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
+          "titel": "UnitedHealth restructures pharmacy division amid scrutiny (Healthcare Dive)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "UnitedHealth setzt stark auf KI, um Verwaltungskosten zu senken (3,6 Mrd. Dollar Einsatz, 8 Mrd. Dollar erwarteter Nutzen ab 2028). Das kann ein Vorteil gegenüber kleineren Versicherern sein.",
+      "quellen": [
+        {
+          "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
+          "titel": "UnitedHealth restructures pharmacy division amid scrutiny (Healthcare Dive)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Ausblick 2027: Umsatz über 457 Mrd. Dollar (nur etwa 1,7 % Wachstum), bereinigter Gewinn je Aktie über 23,50 Dollar. Die Firma rechnet 2027 mit bis zu 1,5 Mio. weniger Kunden in Firmen-Plänen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+          "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027 (SEC)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "titel": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook (CNBC)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
+          "titel": "UnitedHealth restructures pharmacy division amid scrutiny (Healthcare Dive)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Gemischt: TD Cowen und Raymond James stuften auf Kaufen hoch (Kursziele 455 bzw. 450 Dollar). Goldman Sachs nahm die Aktie von seiner Favoriten-Liste, Mizuho warnt vor der strengeren Medicare-Aufsicht.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-stock-gets-231626230.html",
+          "titel": "UnitedHealth Group (UNH) Stock Gets Fair Value Trim After Guidance And Medicare Update (Yahoo Finance)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Die Sanierung kommt voran: Gewinne steigen wieder, eine große Klage wurde abgewiesen. Dagegen stehen kaum Umsatzwachstum 2027 und politischer Druck auf Medicare Advantage – insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+          "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027 (SEC)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/",
+          "titel": "UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit (STAT)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-humana-cvs-shares-fall-135537293.html",
+          "titel": "UnitedHealth, Humana and CVS Shares Fall as Medicare Advantage Rating Changes Threaten $107 Billion in Payments (Yahoo Finance)",
+          "datum": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (SEC 8-K, Healthcare Dive, CNBC, STAT, Yahoo). Primärquellen für Ziele, erreichte Ziele und Ausblick sind die SEC-Meldungen vom 13.10. und 15.12.2026. Die Analysten-Aussagen stammen aus einer Zusammenfassung auf Yahoo (schwächere Quelle), stehen dort aber wörtlich so.",
+    "gestrichen": []
+  }
+}

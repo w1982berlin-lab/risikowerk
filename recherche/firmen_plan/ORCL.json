@@ -1,0 +1,359 @@
+{
+  "ticker": "ORCL",
+  "name": "Oracle",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im Geschäftsjahr 2027 über 90 Mrd. $",
+      "kategorie": "umsatz",
+      "kennzahl": "Gesamtumsatz",
+      "zielwert": "> 90 Mrd. USD",
+      "zahl": 90000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q2 GJ2027: Umsatz 22,1 Mrd. $ (+38 %)",
+      "status": "auf_kurs",
+      "status_grund": "Oracle hat das Ziel am 14.12.2026 nach einem starken zweiten Quartal bestätigt.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im Geschäftsjahr 2027 über 8,10 $",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP EPS",
+      "zielwert": "> 8,10 USD",
+      "zahl": 8.1,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "Q2 GJ2027: 2,04 $ je Aktie",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel wurde mit den Q2-Zahlen am 14.12.2026 bestätigt.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Umsatz im Geschäftsjahr 2030 mindestens 225 Mrd. $",
+      "kategorie": "umsatz",
+      "kennzahl": "Gesamtumsatz",
+      "zielwert": ">= 225 Mrd. USD (über 35 % Wachstum pro Jahr ab GJ2026)",
+      "zahl": 225000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "GJ2027-Ziel: über 90 Mrd. $",
+      "status": "auf_kurs",
+      "status_grund": "Oracle hat das Mittelfrist-Ziel am 14.12.2026 ausdrücklich bekräftigt; der Auftragsbestand liegt bei 638 Mrd. $.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Bereinigte operative Marge von mindestens 40 % im Geschäftsjahr 2030",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP operative Marge",
+      "zielwert": ">= 40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Das Ziel liegt weit in der Zukunft; die Q2-Zahlen geben noch keinen klaren Trend dafür.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm",
+        "titel": "Oracle Investor Day 2026: Accelerating Value Creation (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie von mindestens 21 $ im Geschäftsjahr 2030",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP EPS",
+      "zielwert": ">= 21 USD",
+      "zahl": 21,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2030,
+      "ausgang": "GJ2027-Ziel: über 8,10 $",
+      "status": "unklar",
+      "status_grund": "Ziel vom Investor Day; bis 2030 hängt viel vom KI-Cloud-Geschäft ab.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm",
+        "titel": "Oracle Investor Day 2026: Accelerating Value Creation (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Freier Cashflow wieder positiv in der zweiten Hälfte GJ2028 und über 30 Mrd. $ im GJ2029",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cashflow",
+      "zielwert": ">= 30 Mrd. USD im GJ2029",
+      "zahl": 30000000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "Q2 GJ2027: freier Cashflow minus 24,4 Mrd. $",
+      "status": "unklar",
+      "status_grund": "Oracle bestätigt das Ziel, aber der freie Cashflow ist wegen hoher Investitionen noch stark negativ.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Nettoschulden unter dem 3,5-Fachen des bereinigten EBITDA im GJ2029",
+      "kategorie": "schulden",
+      "kennzahl": "Nettoschulden / bereinigtes EBITDA",
+      "zielwert": "< 3,5",
+      "zahl": 3.5,
+      "einheit": "Faktor",
+      "zieljahr": 2029,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ab GJ2029 soll das Wachstum selbst finanziert sein; aktuell steigen Schulden und Leasingpflichten noch.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm",
+        "titel": "Oracle Investor Day 2026: Accelerating Value Creation (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Zusätzliche Kapitalaufnahme bis GJ2030 auf 20 Mrd. $ begrenzen (10 Mrd. Aktien, 10 Mrd. Anleihen)",
+      "kategorie": "schulden",
+      "kennzahl": "Neue Kapitalaufnahme",
+      "zielwert": "max. 20 Mrd. USD",
+      "zahl": 20000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "erreicht",
+      "status_grund": "Die 20 Mrd. $ wurden im zweiten Quartal aufgenommen; Oracle sieht sich bis GJ2030 als voll finanziert.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen in der gesamten Wertschöpfungskette bis 2050 und Halbierung der Emissionen bis 2030 (Basis 2020)",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": "Basisjahr 2020",
+      "status": "unklar",
+      "status_grund": "Oracle erwartet durch den KI-Ausbau kurzfristig steigende Energie und Emissionen.",
+      "quelle": {
+        "url": "https://www.oracle.com/corporate/citizenship/sustainability/",
+        "titel": "Oracle Sustainability",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Emissionen je Megawatt IT-Kapazität bis 2030 um 20 % senken (Basis 2020)",
+      "kategorie": "klima",
+      "kennzahl": "CO2 je MW IT-Kapazität",
+      "zielwert": "-20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2020",
+      "status": "unklar",
+      "status_grund": "Neues Zwischenziel; Fortschritt wird erst ab dem Bericht für GJ2027 gemeldet.",
+      "quelle": {
+        "url": "https://www.oracle.com/corporate/citizenship/sustainability/",
+        "titel": "Oracle Sustainability",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Wasserverbrauch in wasserarmen Regionen bis 2035 halbieren (Basis 2025)",
+      "kategorie": "klima",
+      "kennzahl": "Wasserverbrauch",
+      "zielwert": "-50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "Basisjahr 2025",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; noch keine Fortschrittszahlen veröffentlicht.",
+      "quelle": {
+        "url": "https://www.oracle.com/corporate/citizenship/sustainability/",
+        "titel": "Oracle Sustainability",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "100 % des Stromverbrauchs mit erneuerbarer Energie decken bis 2025",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbarer Strom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2025,
+      "ausgang": null,
+      "status": "erreicht",
+      "status_grund": "Oracle meldet, das Ziel 2025 erreicht zu haben.",
+      "quelle": {
+        "url": "https://www.oracle.com/corporate/citizenship/sustainability/",
+        "titel": "Oracle Sustainability",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Cloud-Umsatz im 3. Quartal GJ2027 um 77 bis 83 % steigern (konstante Währung)",
+      "kategorie": "wachstum",
+      "kennzahl": "Cloud-Umsatzwachstum Q3",
+      "zielwert": "+77 % bis +83 %",
+      "zahl": 77,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Q2 GJ2027: Cloud-Umsatz +80 % auf 14,3 Mrd. $",
+      "status": "auf_kurs",
+      "status_grund": "Im zweiten Quartal wuchs der Cloud-Umsatz bereits um 80 %.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 90000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (bis 31.05.2027)",
+      "text": "Oracle plant 90 bis 95 Mrd. $ Investitionen, vor allem in Rechenzentren (Untergrenze eingetragen).",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 70000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Nach Kundenvorauszahlungen und Lieferanten-Finanzierung sollen netto rund 70 Mrd. $ selbst bezahlt werden.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 6300000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "offen, ohne Ablaufdatum (Stand 30.11.2026)",
+      "text": "Für Aktienrückkäufe sind noch rund 6,3 Mrd. $ freigegeben, im Halbjahr wurde aber nichts zurückgekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "titel": "Oracle Form 10-Q for the quarter ended November 30, 2026",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Quartalsdividende, Zahlung 25.01.2027",
+      "text": "Oracle zahlt eine Quartalsdividende von 0,50 $ je Aktie.",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Stichtag für die Quartalsdividende von 0,50 $ je Aktie",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "datum": "2027-01-25",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,50 $ je Aktie",
+      "quelle": {
+        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+        "datum": "2026-12-14"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Doña Ana County, New Mexico (Project Jupiter)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Großes KI-Rechenzentrum im Bau mit fast 700 Arbeitern vor Ort und über 4,7 Mrd. $ erwarteter Wirkung für die Region.",
+      "quelle": {
+        "url": "https://www.oracle.com/news/announcement/project-jupiter-2026-07-28/",
+        "titel": "Project Jupiter Will Bring More Than $4.7 Billion to New Mexico and Hundreds of Jobs for State Residents",
+        "datum": "2026-07-28"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Saline Township, Michigan (Stargate-Campus The Barn)",
+      "art": "rechenzentrum",
+      "betrag": 5000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Stargate-Rechenzentrum für OpenAI im Bau; über 5 Mrd. $ fließen in den Bau, das erste von drei Gebäuden ist fast fertig.",
+      "quelle": {
+        "url": "https://www.oracle.com/news/announcement/related-digital-oracle-openai-walbridge-and-governor-whitmer-celebrate-construction-of-stargate-campus-in-saline-township-2026-06-01/",
+        "titel": "Oracle, Related Digital, Blackstone, OpenAI, Walbridge and Governor Whitmer Celebrate Construction of Stargate Campus in Saline Township",
+        "datum": "2026-06-01"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Port Washington, Wisconsin (Project Lighthouse)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Rechenzentrums-Campus mit Vantage, rund 2 Gigawatt neuer emissionsfreier Strom und über 4.000 Bau-Jobs geplant.",
+      "quelle": {
+        "url": "https://www.oracle.com/news/announcement/oracle-and-vantage-launch-campaign-highlighting-commitments-to-wisconsin-2026-09-17/",
+        "titel": "Oracle and Vantage launch campaign highlighting commitments to Wisconsin",
+        "datum": "2026-09-17"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

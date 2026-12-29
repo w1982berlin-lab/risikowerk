@@ -1,0 +1,278 @@
+{
+  "ticker": "DUK",
+  "name": "Duke Energy",
+  "stand": "2026-12-28",
+  "kurzprofil": "Duke Energy ist einer der größten US-Energieversorger mit rund 8,7 Millionen Stromkunden in sechs Bundesstaaten (u. a. North und South Carolina, Florida, Indiana) und 1,6 Millionen Gaskunden. Geld verdient die Firma mit staatlich regulierten Strom- und Gastarifen, deren Höhe Behörden genehmigen.",
+  "interessen": [
+    "Ausbau von Stromnetz und Kraftwerken",
+    "Rechenzentren als Großkunden",
+    "Kernkraft (Laufzeitverlängerung Brunswick)",
+    "Gas- und Solarkraftwerke",
+    "Zusammenlegung der Carolinas-Versorger"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Duke will bis 2031 16 Gigawatt neue Kraftwerksleistung bauen; dafür gibt es seit Februar 2026 einen Fünfjahres-Investitionsplan von 103 Mrd. US-Dollar. Der bereinigte Gewinn je Aktie soll bis 2030 jährlich um 5 bis 7 % steigen, ab 2028 in der oberen Hälfte dieser Spanne.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+          "titel": "Duke Energy reports third-quarter 2026 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000007/er-20251231xearningsreleas.htm",
+          "titel": "Duke Energy reports fourth-quarter and full-year 2025 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-02-10"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/duke-energy-duk-q3-2026-earnings-call-transcript/",
+          "titel": "Duke Energy (DUK) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der bereinigte Gewinn je Aktie auf 1,99 US-Dollar (Vorjahr 1,81). Der Stromabsatz wuchs witterungsbereinigt um 2,0 %, so stark wie seit 2022 nicht; für 2026 sieht sich Duke nahe am oberen Ende der Prognose.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+          "titel": "Duke Energy reports third-quarter 2026 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/duke-energy-duk-q3-2026-earnings-call-transcript/",
+          "titel": "Duke Energy (DUK) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Grundlage ist der Fünfjahres-Investitionsplan von 103 Mrd. US-Dollar. Laut Telefonkonferenz zu den Q3-Zahlen steckt Duke derzeit rund 1,5 Mrd. US-Dollar pro Monat in Netz und Kraftwerke, ab 2027 etwa 2 Mrd.; möglich sind weitere 5 bis 10 Mrd. US-Dollar für Großkunden wie Rechenzentren. Dafür braucht die Firma laut Management insgesamt 10 Mrd. US-Dollar neues Eigenkapital.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000007/er-20251231xearningsreleas.htm",
+          "titel": "Duke Energy reports fourth-quarter and full-year 2025 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-02-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+          "titel": "Duke Energy reports third-quarter 2026 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/duke-energy-duk-q3-2026-earnings-call-transcript/",
+          "titel": "Duke Energy (DUK) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Harry Sideris ist Chef, Brian Savoy Finanzchef.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+          "titel": "Duke Energy reports third-quarter 2026 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Duke holt sich Geld durch Teilverkäufe statt nur durch neue Aktien: Brookfield übernahm im März 9,19 % an der Florida-Holding für rund 2,8 Mrd. US-Dollar (bis zu 19,7 % vereinbart). Das Gasgeschäft in Tennessee wurde für rund 2,5 Mrd. US-Dollar an Spire verkauft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+          "titel": "Duke Energy Corp. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/duke-energy-duk-q3-2026-earnings-call-transcript/",
+          "titel": "Duke Energy (DUK) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Duke beantragt, das Kernkraftwerk Brunswick bis in die 2050er-Jahre zu betreiben und seine Leistung bis 2029 um 26 Megawatt zu erhöhen. In Florida plant Duke vier neue Solaranlagen.",
+      "quellen": [
+        {
+          "url": "https://www.usatoday.com/story/news/environment/2026/12/18/duke-energy-seeks-longer-life-for-brunswick-nuclear-plant/93145603007/",
+          "titel": "Duke Energy wants Brunswick Nuclear Plant to power into the 2050s - USA Today",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/duke-energy-duk-plans-four-210714622.html",
+          "titel": "Duke Energy (DUK) Plans Four New Florida Solar Sites - Yahoo Finance",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "North Carolina genehmigte Strompreiserhöhungen von 9,3 % bzw. 9,5 % über zwei Jahre und eine Eigenkapitalrendite von 9,8 % (weniger als beantragt). In Ohio senkte Duke nach Kritik von Kunden die gewünschte Erhöhung auf durchschnittlich 6,16 US-Dollar im Monat, in Florida lehnten die Regulierer Dukes Kostenplan für Rechenzentren ab.",
+      "quellen": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/nc-approves-duke-energy-9-010820959.html",
+          "titel": "NC approves Duke Energy's 9% rate increases, sets strong data center rules - Yahoo News",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.wcpo.com/news/state/state-ohio/duke-energy-scales-back-proposed-rate-hike-for-ohio-customers-heres-the-new-ask",
+          "titel": "Duke Energy scales back proposed rate hike for Ohio customers. Here's the new ask - WCPO 9 News",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://baynews9.com/fl/tampa/politics/2026/11/11/florida-public-service-commission-rejected-duke-energy-floridas-proposal-for-handling-cost-tied-to-data-centers",
+          "titel": "Florida regulators reject Duke Energy data center cost plan - Spectrum Bay News 9",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Umweltverbände haben bei der US-Energieaufsicht FERC Beschwerde eingereicht: Duke und andere Südost-Versorger würden die regionale Netzplanung zu ihren Gunsten steuern. Zudem ist Duke in einer Kartellklage gegen die US-Atombranche mitverklagt, die den Austausch von Gehaltsdaten zur Drückung der Löhne vorwirft.",
+      "quellen": [
+        {
+          "url": "https://cleanenergy.org/news/we-took-southeast-transmission-planning-to-ferc-heres-why/",
+          "titel": "We Took Southeast Transmission Planning to FERC. Here's Why. - Southern Alliance for Clean Energy",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/duke-energy-duk-being-accused-100820251.html",
+          "titel": "What Is Duke Energy (DUK) Being Accused Of In This FERC Complaint? - Yahoo Finance",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+          "titel": "Duke Energy Corp. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Duke ist fast nur in den USA tätig (sechs Bundesstaaten) und hängt stark von den Entscheidungen der Regulierungsbehörden ab. Rechenzentren sind ein wichtiger Treiber des erwarteten Wachstums – bleibt ihr Verbrauch unter Plan, wäre das ein Risiko.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+          "titel": "Duke Energy reports third-quarter 2026 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+          "titel": "Duke Energy Corp. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Strompreise sind ein Politikthema: Indianas Gouverneur kritisiert Dukes Antrag auf 431 Mio. US-Dollar mehr (für Haushalte etwa 13 % bis 2030) als überzogen. Positiv: North Carolina verpflichtet Rechenzentren über 50 Megawatt auf einen eigenen Tarif mit Vorauszahlungen, damit andere Kunden geschützt sind.",
+      "quellen": [
+        {
+          "url": "https://www.wfyi.org/statewide/2026-12-17/braun-criticizes-duke-energys-request-for-customer-rate-increase",
+          "titel": "Braun criticizes Duke Energy's request for customer rate increase - WFYI Public Media",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/north-carolina-utility-duke-energy-secures-regulatory-approval-for-new-data-center-rate-class/",
+          "titel": "North Carolina utility Duke Energy secures regulatory approval for new data center rate class - DCD",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/nc-approves-duke-energy-9-010820959.html",
+          "titel": "NC approves Duke Energy's 9% rate increases, sets strong data center rules - Yahoo News",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Als regulierter Versorger hat Duke in seinen Gebieten kaum direkte Konkurrenz. Der KI- und Rechenzentrumsboom erhöht die Stromnachfrage; über Sondertarife sollen die Großkunden ihre Kosten selbst tragen.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/duke-energy-duk-q3-2026-earnings-call-transcript/",
+          "titel": "Duke Energy (DUK) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+          "titel": "Duke Energy Corp. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/north-carolina-utility-duke-energy-secures-regulatory-approval-for-new-data-center-rate-class/",
+          "titel": "North Carolina utility Duke Energy secures regulatory approval for new data center rate class - DCD",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Duke einen bereinigten Gewinn je Aktie von 6,70 bis 6,80 US-Dollar, eher am oberen Ende. Bis 2030 sollen es jährlich 5–7 % mehr werden, ausgehend von 6,30 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+          "titel": "Duke Energy reports third-quarter 2026 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Gemischt: Barclays ('Kaufen', Kursziel 126 US-Dollar) und KeyBanc sind positiv. Scotiabank stufte am 16. Dezember auf 'Halten' ab, Morgan Stanley bleibt bei 'Halten' mit Kursziel 133 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/DUK-N/pressreleases/9408195/duke-energy-duk-receives-a-buy-from-barclays/",
+          "titel": "Duke Energy (DUK) Receives a Buy from Barclays - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/DUK/pressreleases/9309402/morgan-stanley-keeps-their-hold-rating-on-duke-energy-duk/",
+          "titel": "Morgan Stanley Keeps Their Hold Rating on Duke Energy (DUK) - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Duke wächst dank steigender Stromnachfrage, auch durch Rechenzentren, solide und liegt bei der Prognose eher oben. Risiken sind der politische Widerstand gegen höhere Strompreise, der hohe Kapitalbedarf (auch durch neue Aktien) und die Abhängigkeit von Behördenentscheidungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+          "titel": "Duke Energy reports third-quarter 2026 financial results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/duke-energy-duk-q3-2026-earnings-call-transcript/",
+          "titel": "Duke Energy (DUK) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.wfyi.org/statewide/2026-12-17/braun-criticizes-duke-energys-request-for-customer-rate-increase",
+          "titel": "Braun criticizes Duke Energy's request for customer rate increase - WFYI Public Media",
+          "datum": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen selbst geöffnet. Die 103 Mrd. US-Dollar stehen nicht im Q3-8-K, aber wörtlich in Dukes eigener Ergebnis-Mitteilung vom 10.02.2026 (8-K, Exhibit 99.1); diese Firmenquelle wurde bei Zielen und Investitionen ergänzt. Monats- und Eigenkapitalzahlen stammen nur aus dem Q3-Telefonkonferenz-Protokoll und sind jetzt als Management-Aussage gekennzeichnet; zwei Formulierungen wurden an die Quellen angepasst, alle Nachrichten liegen im 90-Tage-Fenster.",
+    "gestrichen": [
+      "Nachrichten 90 Tage: 'nach Protesten' – Quelle (WCPO) spricht nur von Kritik von Kunden, umformuliert",
+      "Klagen: 'abgesprochene Löhne' – laut 10-Q geht es um Austausch von Gehaltsdaten zur Drückung der Löhne, präzisiert"
+    ]
+  }
+}

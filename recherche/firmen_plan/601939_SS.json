@@ -1,0 +1,87 @@
+{
+  "ticker": "601939.SS",
+  "name": "China Construction Bank",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Ausschüttungsquote der Zwischendividende 2026 auf 31,0 % erhöhen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividenden-Ausschüttungsquote",
+      "zielwert": "31,0 %",
+      "zahl": 31.0,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: 30,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Der Vorstand schlug im August 2026 eine Zwischendividende von 2,010 Yuan je 10 Aktien vor, die Auszahlung läuft laut Bank planmäßig.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800783.pdf",
+        "titel": "China Construction Bank – Interim Results Announcement for the Six Months Ended 30 June 2026 (HKEXnews)",
+        "datum": "2026-08-28"
+      }
+    },
+    {
+      "was": "CO2-Neutralität als Pilot für 195 Bürogebäude (nach 75 Gebäuden im Jahr 2025)",
+      "kategorie": "klima",
+      "kennzahl": "CO2-neutrale Bürogebäude",
+      "zielwert": "195 Gebäude",
+      "zahl": 195,
+      "einheit": "Gebäude",
+      "zieljahr": 2026,
+      "ausgang": "2025: 75 Bürogebäude CO2-neutral",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Halbjahr 2026 kauften die Pilotgebäude wie geplant Ökostrom am Strommarkt.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800783.pdf",
+        "titel": "China Construction Bank – Interim Results Announcement for the Six Months Ended 30 June 2026 (HKEXnews)",
+        "datum": "2026-08-28"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "dividende",
+      "betrag": 52582000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Zwischendividende für das Geschäftsjahr 2026",
+      "text": "Die Bank plant eine Zwischendividende von 2,010 Yuan je 10 Aktien, zusammen 52.582 Mio. Yuan.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000754.pdf",
+        "titel": "China Construction Bank – Third Quarter Report of 2026 (HKEXnews)",
+        "datum": "2026-10-30"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-21",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Vorzeitige Rückzahlung einer Nachrang-Anleihe über 2 Mrd. US-Dollar (fällig eigentlich 2032)",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100911.pdf",
+        "titel": "China Construction Bank – US$2,000,000,000 Tier 2 Dated Capital Bonds due 2032 – Notice of Redemption (HKEXnews)",
+        "datum": "2026-12-11"
+      }
+    },
+    {
+      "datum": "2027-01-26",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Zwischendividende 2026 (2,01 Yuan je 10 Aktien)",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701675.pdf",
+        "titel": "China Construction Bank – Interim Dividend for the Six Months Ended 30 June 2026 (Updated) (HKEXnews)",
+        "datum": "2026-11-27"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

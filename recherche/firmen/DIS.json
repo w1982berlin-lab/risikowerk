@@ -1,0 +1,242 @@
+{
+  "ticker": "DIS",
+  "name": "Walt Disney",
+  "stand": "2026-12-28",
+  "kurzprofil": "Disney ist ein US-Unterhaltungskonzern mit Filmstudios (Disney, Pixar, Marvel, Star Wars), Streaming (Disney+, Hulu), dem Sportsender ESPN sowie Freizeitparks und Kreuzfahrtschiffen. Geld verdient Disney vor allem mit Parks und Kreuzfahrten (Experiences), Streaming-Abos, Fernsehwerbung und Kinofilmen.",
+  "interessen": [
+    "Ausbau von Parks und Kreuzfahrten (Experiences)",
+    "Streaming mit Gewinn (Disney+, Hulu)",
+    "ESPN und Sportrechte",
+    "Große Film-Marken (Marvel, Pixar, Star Wars)",
+    "Sparprogramm von 3 Mrd. Dollar bis 2029",
+    "Neue Technik im Geschichtenerzählen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für das Geschäftsjahr 2027 erwartet Disney ein zweistelliges Wachstum des bereinigten Gewinns je Aktie (ohne Sonderwoche) und rund 8 % mehr Segment-Betriebsgewinn. Ein Sparprogramm soll bis 2029 jährlich etwa 3 Mrd. Dollar Kosten sparen; geplant sind rund 9 Mrd. Dollar Aktienrückkäufe.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Disney hat die eigene Prognose für das 4. Quartal und den bereinigten Jahresgewinn übertroffen. Im Geschäftsjahr 2026 stieg der Umsatz um 8 % auf 102,3 Mrd. Dollar und der bereinigte Gewinn je Aktie um 18 % auf 7,02 Dollar; das Streaming erreichte eine Marge von 11,5 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2027 plant Disney Investitionen von rund 9 Mrd. Dollar, vor allem um das Park- und Kreuzfahrtgeschäft zu beschleunigen. Die Ausgaben für Inhalte sollen um etwa 9 % auf rund 26 Mrd. Dollar steigen, auch für Sportrechte und internationale Serien.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Josh D'Amaro ist seit März 2026 Chef und Nachfolger von Bob Iger. Der frühere Walmart-Chef Doug McMillon kommt am 2. Februar 2027 in den Verwaltungsrat, Maria Elena Lagomasino scheidet 2027 aus; zudem verlässt der oberste Bilanzverantwortliche Brent Woodford das Unternehmen.",
+      "quellen": [
+        {
+          "url": "https://www.businessinsider.com/disney-principles-company-culture-ceo-josh-damaro-town-hall-layoffs-2026-12",
+          "titel": "Disney CEO Josh D'Amaro introduced 5 new principles for company culture to staffers at a town hall (Business Insider)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/dis-20261203.htm",
+          "titel": "Disney Form 8-K: Wahl von Doug McMillon in den Verwaltungsrat (SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000069/dis-20261123.htm",
+          "titel": "Disney Form 8-K: Abgang des obersten Bilanzverantwortlichen (SEC)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Im 4. Quartal hat Disney seinen 50-%-Anteil an A+E Global Media an eine Hearst-Tochter verkauft; A+E hatte zuletzt rund 390 Mio. Dollar Beteiligungsertrag gebracht. Die Fubo- und NFL-Geschäfte trugen etwa 2 % zum Umsatzwachstum bei.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Seit D'Amaros Amtsantritt gab es laut Business Insider größere Entlassungsrunden im April, Juli und September 2026. Außerdem streicht Disney ab 2027 die Krankenversicherung für berufstätige Ehepartner der über 200.000 US-Beschäftigten, wenn diese eigene Versicherung über ihren Job bekommen können.",
+      "quellen": [
+        {
+          "url": "https://www.businessinsider.com/disney-principles-company-culture-ceo-josh-damaro-town-hall-layoffs-2026-12",
+          "titel": "Disney CEO Josh D'Amaro introduced 5 new principles for company culture to staffers at a town hall (Business Insider)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://nypost.com/2026/12/27/lifestyle/disney-cuts-health-insurance-for-working-spouses-of-us-employees/",
+          "titel": "Disney pulls the plug on spousal insurance for 200,000 employees (New York Post)",
+          "datum": "2026-12-27"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 2,
+      "text": "„Avengers: Doomsday“ startete mit 365,3 Mio. Dollar in den USA (Rekord) und 977,55 Mio. Dollar weltweit; Disney überschritt als erstes Studio 2026 die Marke von 6 Mrd. Dollar an den Kinokassen. Auch „Toy Story 5“ spielte über 1 Mrd. Dollar ein.",
+      "quellen": [
+        {
+          "url": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+          "titel": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office (Deadline)",
+          "datum": "2026-12-27"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Mitte November meldete Disney starke Jahreszahlen und eine Prognose für zweistelliges Gewinnwachstum. Im Dezember folgten Rekorde mit „Avengers: Doomsday“ und höhere Kursziele mehrerer Banken; Ende Dezember sorgte die Kürzung der Ehepartner-Versicherung für Kritik.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+          "titel": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office (Deadline)",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+          "titel": "Three analysts just raised their price targets on Disney heading into 2027. Here's why (CNBC)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://nypost.com/2026/12/27/lifestyle/disney-cuts-health-insurance-for-working-spouses-of-us-employees/",
+          "titel": "Disney pulls the plug on spousal insurance for 200,000 employees (New York Post)",
+          "datum": "2026-12-27"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Disney und ABC klagen gegen die US-Medienaufsicht FCC, die acht ABC-Sender vorzeitig überprüfen wollte. Eine Richterin stoppte das im November vorläufig als mögliche Vergeltung für Trump-kritische Sendungen; die FCC ist Ende Dezember in Berufung gegangen.",
+      "quellen": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/fcc-appeals-ruling-blocking-early-155701212.html",
+          "titel": "FCC Appeals Ruling Blocking Early Review of ABC's Broadcast Licenses (TheWrap via Yahoo News)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Parks und Kreuzfahrten bringen mit 11,2 Mrd. Dollar den größten Teil des Segment-Gewinns (19,7 Mrd.). In Hongkong und Shanghai sinken die Besucherzahlen, und Disney erwartet dort auch 2027 Druck; zudem fehlten internationale Besucher in den US-Parks.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Der Streit mit der FCC um die ABC-Senderlizenzen zeigt politischen Druck der US-Regierung; ABC sagt, der Verlust der Lizenzen würde „erhebliche Einnahmen“ kosten. Die Lizenzen laufen regulär frühestens im Oktober 2028 aus.",
+      "quellen": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/fcc-appeals-ruling-blocking-early-155701212.html",
+          "titel": "FCC Appeals Ruling Blocking Early Review of ABC's Broadcast Licenses (TheWrap via Yahoo News)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Goldman Sachs sieht Gegenwind durch weiter schrumpfendes klassisches Fernsehen, höhere Streaming-Ausgaben für Inhalte und schwächere Parks in Asien. Disney will laut eigener Strategie neue Technik nutzen, um Geschichten besser zu erzählen und mehr damit zu verdienen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+          "titel": "Three analysts just raised their price targets on Disney heading into 2027. Here's why (CNBC)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 erwartet Disney zweistelliges Wachstum beim bereinigten Gewinn je Aktie, rund 11 Mrd. Dollar freien Mittelzufluss und für das 1. Quartal etwa 5,4 Mrd. Dollar Segment-Betriebsgewinn. Die Prognose setzt voraus, dass sich die Weltwirtschaft nicht deutlich verschlechtert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 2,
+      "text": "Im Dezember erhöhten Goldman Sachs (auf 155 Dollar), Guggenheim (auf 145 Dollar) und Needham (auf 160 Dollar, Top-Wert für 2027) ihre Kursziele. Laut LSEG raten 30 Analysten zum Kauf, drei zum Halten und einer zum Verkauf.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+          "titel": "Three analysts just raised their price targets on Disney heading into 2027. Here's why (CNBC)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Prognose übertroffen, Kino-Rekorde, profitables Streaming und ein großes Sparprogramm sprechen für Disney. Dagegen stehen der politische Streit mit der FCC, schwache Parks in Asien und Unruhe unter Beschäftigten wegen Entlassungen – insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+          "titel": "Disney Q4 und Geschäftsjahr 2026 Ergebnis-Mitteilung (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
+          "titel": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office (Deadline)",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/fcc-appeals-ruling-blocking-early-155701212.html",
+          "titel": "FCC Appeals Ruling Blocking Early Review of ABC's Broadcast Licenses (TheWrap via Yahoo News)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/three-analysts-just-raised-their-price-targets-on-disney-heres-why.html",
+          "titel": "Three analysts just raised their price targets on Disney heading into 2027. Here's why (CNBC)",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; die Zahlen stehen in der Disney-Mitteilung (SEC 8-K), den 8-K-Meldungen zum Vorstand und den Presseartikeln, die Daten stimmen. Nur das genaue Datum der FCC-Berufung stand nicht im Text und wurde allgemeiner formuliert.",
+    "gestrichen": [
+      {
+        "aussage": "die FCC ist am 21. Dezember in Berufung gegangen",
+        "grund": "Datum 21. steht nicht im Artikel (nur 'Montag') – zu 'Ende Dezember' umformuliert"
+      }
+    ]
+  }
+}

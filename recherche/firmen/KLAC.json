@@ -1,0 +1,285 @@
+{
+  "ticker": "KLAC",
+  "name": "KLA",
+  "stand": "2026-12-28",
+  "kurzprofil": "KLA baut Mess- und Prüfmaschinen, die bei der Chip-Herstellung Fehler auf Wafern, Masken und Chip-Gehäusen finden. Geld verdient die Firma mit dem Verkauf dieser Anlagen an Chipfabriken wie TSMC und mit Wartung und Service.",
+  "interessen": [
+    "Prozesskontrolle für KI-Chips",
+    "Advanced Packaging",
+    "Service-Geschäft",
+    "Ausbau Singapur",
+    "Ziel-Modell 2030"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Am Investorentag im März 2026 nannte KLA das Ziel von rund 26 Mrd. US-Dollar Umsatz (plus/minus 2,5 Mrd.) im Jahr 2030. Starker freier Geldfluss soll weiter hohe Rückkäufe und Dividenden erlauben.",
+      "quellen": [
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+          "titel": "Path to 2030 Target Model (Investor Day 2026, Bren Higgins) - KLA Investor Relations (Präsentation)",
+          "datum": "2026-03-12"
+        },
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/24/kla-3-key-takeaways-for-long-term-investors/",
+          "titel": "KLA: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Das alte Ziel von rund 14 Mrd. US-Dollar Umsatz für 2026 wird laut KLA übertroffen. Im 1. Geschäftsquartal 2027 stieg der Umsatz von 3,21 auf 4,14 Mrd. US-Dollar und lag wie der Gewinn je Aktie über der Mitte der eigenen Prognose.",
+      "quellen": [
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+          "titel": "Path to 2030 Target Model (Investor Day 2026, Bren Higgins) - KLA Investor Relations (Präsentation)",
+          "datum": "2026-03-12"
+        },
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+          "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/10/29/why-kla-corporation-rallied-today/",
+          "titel": "Why KLA Corporation Rallied Today - The Motley Fool",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "KLA gab im Quartal rund 395 Mio. US-Dollar für Forschung aus und erhöhte die Sachinvestitionen auf rund 195 Mio. US-Dollar (Vorjahr rund 96 Mio.). In Singapur wurde das neue Fabrikgebäude 22B eröffnet, eine weitere Ausbau-Stufe ist geplant.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/exhibit991earningsrelease0.htm",
+          "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/526/kla-celebrates-building-22b-opening-in-singapore-and",
+          "titel": "KLA celebrates Building 22B opening in Singapore and outlines plans for further expansion - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Rick Wallace bleibt Chef. Neu im Verwaltungsrat ist die frühere Broadcom-Finanzchefin Kirsten Spears.",
+      "quellen": [
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+          "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm",
+          "titel": "KLA Form 8-K Item 5.02: Kirsten M. Spears appointed to the Board - KLA (Börsenmitteilung)",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu größeren Übernahmen oder Verkäufen gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Mit dem neuen Gebäude in Singapur und der geplanten nächsten Ausbau-Stufe sollen langfristig rund 1.000 neue Stellen entstehen (Forschung, Lieferkette, Fertigung).",
+      "quellen": [
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/526/kla-celebrates-building-22b-opening-in-singapore-and",
+          "titel": "KLA celebrates Building 22B opening in Singapore and outlines plans for further expansion - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "KLA profitiert von komplexeren KI-Chips und Speichern. Der Umsatz mit Prüfanlagen für Advanced Packaging ist auf Kurs für rund 1,1 Mrd. US-Dollar im Kalenderjahr 2026.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/24/kla-3-key-takeaways-for-long-term-investors/",
+          "titel": "KLA: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+          "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Ende Oktober stieg die Aktie nach starken Zahlen um 5,7 %. Im Dezember fiel sie, als der US-Kongress ein Gesetz gegen Chip-Exporte nach China beschloss, an einem Tag um 3,78 % und lag rund 51 % unter ihrem Rekord vom 30. Juni.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/10/29/why-kla-corporation-rallied-today/",
+          "titel": "Why KLA Corporation Rallied Today - The Motley Fool",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/kla-stock-is-51-below-its-june-30-close-time-to-buy-before-trump-decides-on-the-chip-bill/",
+          "titel": "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill? - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Klagen oder Strafen gefunden; im Quartalsbericht werden nur übliche Streitfälle (z. B. Patente, Arbeitsrecht) genannt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+          "titel": "KLA Corporation Form 10-Q for the quarter ended September 30, 2026 - KLA (Geschäftsbericht)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China brachte im letzten Quartal 34,5 % des Umsatzes (Vorjahr 39,5 %), Taiwan 24,7 %. TSMC ist ein Großkunde mit über 10 % des Umsatzes.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+          "titel": "KLA Corporation Form 10-Q for the quarter ended September 30, 2026 - KLA (Geschäftsbericht)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+          "titel": "KLA Corporation Form 10-K for the fiscal year ended June 30, 2026 - KLA (Geschäftsbericht)",
+          "datum": "2026-08-06"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Ein vom US-Kongress beschlossenes Gesetz verschärft ab 1. Januar die Regeln für den Export von Chip-Anlagen und Service nach China; auch die Wartung von Anlagen dort braucht dann Lizenzen. Wie stark KLAs Umsatz leidet, ist noch offen.",
+      "quellen": [
+        {
+          "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+          "titel": "How new US chip export controls would impact China and the world - AP News",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/kla-stock-is-51-below-its-june-30-close-time-to-buy-before-trump-decides-on-the-chip-bill/",
+          "titel": "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill? - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Der KI-Ausbau braucht neue Spitzen-Chipfabriken, in denen KLAs Prüftechnik sehr wichtig ist. Chinesische Gerätehersteller holen auf, bedrohen aber KLA weniger als Applied Materials oder Lam Research.",
+      "quellen": [
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+          "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/10/29/why-kla-corporation-rallied-today/",
+          "titel": "Why KLA Corporation Rallied Today - The Motley Fool",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/28/chinas-chip-equipment-boom-challenges-u-s-suppliers/",
+          "titel": "China's Chip Equipment Boom Challenges U.S. Suppliers - 24/7 Wall St.",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das Dezember-Quartal erwartet KLA 4,7 Mrd. US-Dollar Umsatz (plus/minus 0,2 Mrd.) und einen bereinigten Gewinn je Aktie von 1,44 US-Dollar (plus/minus 0,11). Das lag deutlich über den Erwartungen der Analysten.",
+      "quellen": [
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+          "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/10/29/why-kla-corporation-rallied-today/",
+          "titel": "Why KLA Corporation Rallied Today - The Motley Fool",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "New Street stufte KLA am 8. Dezember auf 'Kaufen' hoch, senkte das Kursziel aber leicht von 175 auf 171 US-Dollar. Das mittlere Kursziel von 27 Analysten liegt laut Zacks bei 207,44 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/08/new-streets-pierre-ferragu-upgraded-applied-materials-seeing-chip-equipment-spending-more-than-double-by-2029-can-the-stock-hit-td-cowens-500-target-by-then/",
+          "titel": "New Street's Pierre Ferragu Upgraded Applied Materials, Seeing Chip-Equipment Spending More Than Double by 2029 - 24/7 Wall St.",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-kla-klac-potential-rally-135502030.html",
+          "titel": "Does KLA (KLAC) Have the Potential to Rally 49.88% as Wall Street Analysts Expect? - Yahoo Finance (Zacks)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Das Geschäft läuft sehr stark mit Rekordzahlen, guter Prognose und klaren Zielen bis 2030. Große Risiken sind die hohe China-Abhängigkeit, die neuen US-Exportregeln und die stark schwankende Aktie.",
+      "quellen": [
+        {
+          "url": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+          "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results - KLA Investor Relations (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+          "titel": "KLA Corporation Form 10-Q for the quarter ended September 30, 2026 - KLA (Geschäftsbericht)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/kla-stock-is-51-below-its-june-30-close-time-to-buy-before-trump-decides-on-the-chip-bill/",
+          "titel": "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill? - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+          "titel": "How new US chip export controls would impact China and the world - AP News",
+          "datum": "2026-12-28"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle übrigen Zahlen stehen in den geöffneten Quellen (Investor-Day-Präsentation, Quartalsmitteilung, SEC 10-Q/10-K/8-K, Motley Fool, 24/7 Wall St., Zacks, AP). Gestrichen bzw. ersetzt wurden Aussagen, die nur auf AD HOC NEWS, Quiver Quant oder Simply Wall St ruhten: Wells-Fargo-Kursziel entfernt, New-Street-Hochstufung jetzt mit 24/7 Wall St. belegt, Tagesverlust auf die belegten 3,78 % korrigiert, Exportgesetz mit AP belegt. Gesamturteil +1 bleibt (Mittel der Bereiche etwa 0,5).",
+    "gestrichen": [
+      {
+        "aussage": "Wells Fargo bleibt bei 'Overweight', senkt Kursziel von 210 auf 180 US-Dollar",
+        "grund": "nur AD HOC NEWS; MarketScreener-Meldung nicht zu öffnen (leere Seite), keine seriöse Quelle gefunden"
+      },
+      {
+        "aussage": "Quellen AD HOC NEWS zu New Street (08.12.2026) und Wells Fargo (17.12.2026)",
+        "grund": "schwache Quelle; New-Street-Hochstufung (Ziel 171 statt 175 US-Dollar) durch 24/7 Wall St. vom 08.12.2026 belegt"
+      },
+      {
+        "aussage": "Aktie fiel an einem Tag um 6,3 % (Quiver Quant)",
+        "grund": "nur Quiver Quant (Tagesverlauf); 24/7 Wall St. nennt 3,78 % Schlussverlust – Zahl ersetzt, Quiver-Quelle entfernt"
+      },
+      {
+        "aussage": "Quiver-Quant-Quelle im Bereich Abhängigkeit",
+        "grund": "schwache Quelle, Zahlen stehen bereits im 10-Q"
+      },
+      {
+        "aussage": "Quellen AD HOC NEWS (26.12.2026), Simply Wall St via Yahoo (24.12.2026) und Quiver Quant zum Exportgesetz",
+        "grund": "schwache Quellen; ersetzt durch AP News (28.12.2026) und 24/7 Wall St. (22.12.2026); Text an AP angepasst (Gesetz gilt ab 1. Januar)"
+      },
+      {
+        "aussage": "AD-HOC-NEWS-Quelle im Gesamturteil",
+        "grund": "schwache Quelle, durch AP News ersetzt"
+      }
+    ]
+  }
+}

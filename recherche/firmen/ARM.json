@@ -1,0 +1,212 @@
+{
+  "ticker": "ARM",
+  "name": "Arm Holdings",
+  "stand": "2026-12-28",
+  "kurzprofil": "Arm entwirft Prozessor-Baupläne und verkauft Lizenzen dafür; Chip-Hersteller zahlen zusätzlich eine Gebühr je verkauftem Chip. Neu verkauft Arm auch eigene Server-Chips.",
+  "interessen": [
+    "KI-Rechenzentren",
+    "eigene Chips (Arm AGI CPU)",
+    "Lizenzgebühren je Chip (Royalties)",
+    "KI auf Handys und PCs",
+    "Autos und Roboter (Physical AI)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Arm will die Rechen-Plattform für KI in Rechenzentren, Handys, PCs und Autos sein. Mit dem eigenen Chip 'Arm AGI CPU' will Arm in den Geschäftsjahren 2027 und 2028 zusammen bis zu 2 Mrd. $ Umsatz machen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+          "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im Quartal bis September 2026 stieg der Umsatz um 27 % auf 1,44 Mrd. $ und lag über der eigenen Prognose. Die Lizenz-Einnahmen wuchsen um 50 %, die Lizenzgebühren je Chip (Royalties) aber nur um 8 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+          "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Arm steckt viel Geld in Forschung: die bereinigten Forschungskosten stiegen um 17 % auf 547 Mio. $, vor allem für mehr Ingenieure. Dazu baut Arm Liefer-Kapazität für den eigenen Chip aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+          "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 1,
+      "text": "Chef Rene Haas bleibt mit neuem Vertrag bis 2033 und wird zusätzlich Vize-Chef von SoftBank. Am 14. Januar 2027 stimmen die Aktionäre über ein Halte-Paket für ihn ab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/ex991pressrelease.htm",
+          "titel": "Arm CEO Rene Haas Affirms Long-Term Commitment to Lead Company’s Next Phase of Growth (6-K, Exhibit 99.1)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/a991armgm-noticetoshareh.htm",
+          "titel": "Arm Holdings plc: Notice of General Meeting, 14 January 2027 (6-K, Exhibit 99.1)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Übernahmen oder Verkäufen seit Ende September 2026 gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu sind die Server-Plattform Neoverse CSS N4 und der eigene Chip Arm AGI CPU, der ab dem 4. Quartal des Geschäftsjahrs 2027 ausgeliefert werden soll. Partner haben erstmals mehr als 10 Mrd. Arm-Chips in einem Quartal ausgeliefert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+          "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Der Leerverkäufer Hunterbrook wirft Arm vor, dass SoftBank den Umsatz stützt; die Aktie fiel daraufhin zeitweise um 9,1 %. Laut Bericht hat sich die Aktie in sechs Monaten mehr als halbiert.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/04/why-arm-holdings-stock-was-falling-today/",
+          "titel": "Why Arm Holdings Stock Was Falling Today - The Motley Fool",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/arm-holdings-has-more-than-halved-over-half-a-year-barclays-says-70-returns-within-reach/",
+          "titel": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Im Streit mit Qualcomm prüft ein US-Gericht, ob Qualcomm bestimmte Lizenzgebühren an Arm zurückhalten darf; ein Urteil steht noch aus. Im Oktober 2026 entschied eine Jury in vier Punkten für Arm und in zwei Punkten für Qualcomm, mit nur symbolischem Schadenersatz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm",
+          "titel": "Arm Holdings plc: Quartalsbericht zum 30.09.2026 (6-K)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "SoftBank hält 86,4 % an Arm und ist zugleich Kunde. Aus China kamen im Quartal 213 Mio. $ der 1.443 Mio. $ Umsatz, fast alles über Arm China.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-dropped-10-week-hunterbrook-105716009.html",
+          "titel": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is \"Propping Up\" Arm - Yahoo Finance (TIKR)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm",
+          "titel": "Arm Holdings plc: Quartalsbericht zum 30.09.2026 (6-K)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/arm-holdings-has-more-than-halved-over-half-a-year-barclays-says-70-returns-within-reach/",
+          "titel": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Exportregeln für KI-Chips nach China belasten die Chip-Aktien, auch Arm. China ist für Arm ein wichtiger Markt.",
+      "quellen": [
+        {
+          "url": "https://www.quiverquant.com/news/Arm+Holdings+Falls+as+New+U.S.+Chip+Export+Curbs+Pressure+AI+Semiconductor+Shares",
+          "titel": "Arm Holdings Falls as New U.S. Chip Export Curbs Pressure AI Semiconductor Shares - Quiver Quantitative",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm",
+          "titel": "Arm Holdings plc: Quartalsbericht zum 30.09.2026 (6-K)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI treibt die Nachfrage nach sparsamen Prozessoren: Arms Anteil bei Servern der großen Cloud-Firmen stieg laut Firma von 15 % auf über 50 %. Schwach ist das Handy-Geschäft, wo hohe Speicherpreise bremsen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+          "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 3. Quartal erwartet Arm 1,54 Mrd. $ Umsatz (plus/minus 50 Mio. $) und einen bereinigten Gewinn je Aktie von 0,56 $. Beim AGI-CPU-Ziel von bis zu 2 Mrd. $ ist die Firma zuversichtlicher geworden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+          "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen gehen auseinander: Barclays sieht ein Kursziel von 325 $, Bank of America senkte auf 175 $ mit 'Neutral'.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/arm-holdings-has-more-than-halved-over-half-a-year-barclays-says-70-returns-within-reach/",
+          "titel": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://blockchain.news/news/20261225-price-prediction-arm-analysts-still-see-upside-but-bank",
+          "titel": "Arm Holdings (ARM) Stock Price Prediction: Analysts still see upside, but Bank of America’s cut to $175 tests the tape - Blockchain.News",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Starkes Wachstum, neue eigene Chips und klare KI-Rolle (Bereiche 10, 15, 20). Dagegen stehen schwache Lizenzgebühren aus Handys, die enge Bindung an SoftBank, der Streit mit Qualcomm und ein Kurs, der sich halbiert hat (16–19). Darum 0.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+          "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-dropped-10-week-hunterbrook-105716009.html",
+          "titel": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is \"Propping Up\" Arm - Yahoo Finance (TIKR)",
+          "datum": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Quartalszahlen, die AGI-CPU-Ziele und der Chef-Vertrag stehen in den SEC-Unterlagen. Die Qualcomm-Aussage ('fünf Jahre keine Lizenzgebühren') stand nur in einem TIKR-Artikel und wurde durch den Stand laut Arm-Quartalsbericht (6-K) ersetzt; für 'fast alles über Arm China' wurde eine Quelle mit der Zahl (208,9 Mio. $) ergänzt.",
+    "gestrichen": [
+      "klagen: Qualcomm will 'fünf Jahre lang keine Lizenzgebühren' zahlen – nur in einem TIKR-Artikel (Yahoo); ersetzt durch den Prozess-Stand aus dem Arm-6-K",
+      "abhaengigkeit: 'fast alles über Arm China' ohne Zahl in den Quellen – Quelle 24/7 Wall St. (Arm China 208,9 Mio. $) ergänzt"
+    ]
+  }
+}

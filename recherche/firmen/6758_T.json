@@ -1,0 +1,225 @@
+{
+  "ticker": "6758.T",
+  "name": "Sony",
+  "stand": "2026-12-28",
+  "kurzprofil": "Sony Group ist ein japanischer Unterhaltungs- und Technik-Konzern mit PlayStation, Musik, Filmen sowie Bildsensoren und Elektronik. Den meisten Umsatz bringt das Spiele-Geschäft rund um die PlayStation.",
+  "interessen": [
+    "PlayStation und Netzwerk-Dienste",
+    "Musik und Filme/Anime",
+    "Bildsensoren",
+    "Kameras und Objektive",
+    "Aktienrückkauf"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Nach der Abspaltung der Finanzsparte konzentriert sich Sony auf Unterhaltung (Spiele, Musik, Filme) und Bildsensoren. Für das laufende Geschäftsjahr plant Sony eine Dividende von 35 Yen je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sony.pdf",
+          "titel": "Sony Group – Consolidated Financial Summary for the Second Quarter (Semi-annual) Ended September 30, 2026 (PDF)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/news/20261217/",
+          "titel": "CEO Hiroki Totoki on Sony Group's Growth: A Conversation with Yasuo Nakane of Mizuho Securities - Sony Group IR",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im ersten Halbjahr stieg der Umsatz um 9,4 % und der operative Gewinn um 42,9 %. Die Gewinnprognose wurde vor allem wegen Spielen und Filmen angehoben.",
+      "quellen": [
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sony.pdf",
+          "titel": "Sony Group – Consolidated Financial Summary for the Second Quarter (Semi-annual) Ended September 30, 2026 (PDF)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sonypre.pdf",
+          "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results, Präsentation (PDF)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": null,
+      "text": "Keine belastbare aktuelle Angabe zu Investitionen oder Forschungsausgaben in den geprüften Quellen gefunden.",
+      "quellen": []
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Hiroki Totoki ist Präsident und CEO. In einem im November aufgezeichneten Gespräch mit einem Mizuho-Analysten erklärte er die Wachstumspläne.",
+      "quellen": [
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/news/20261217/",
+          "titel": "CEO Hiroki Totoki on Sony Group's Growth: A Conversation with Yasuo Nakane of Mizuho Securities - Sony Group IR",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Sony hat sein Angebot zur Übernahme des Objektiv-Herstellers Tamron zurückgezogen, weil sich beide Seiten nicht einigen konnten.",
+      "quellen": [
+        {
+          "url": "https://petapixel.com/2026/12/21/sony-withdraws-proposal-to-acquire-tamron-report/",
+          "titel": "Sony Withdraws Proposal to Acquire Tamron (Updated) - PetaPixel",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Sony sieht keine Lieferengpässe bei Speicherchips für neue Produkte im nächsten Geschäftsjahr, aber steigende Kosten. Bei Bildsensoren für Handys gingen die Verkäufe im Quartal zurück.",
+      "quellen": [
+        {
+          "url": "https://twistedvoxel.com/sony-memory-costs-ps5-pricing/",
+          "titel": "Sony CEO Says Rising Memory Costs Are a Pricing Concern, but Supply Is Not an Issue - TwistedVoxel",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sonypre.pdf",
+          "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results, Präsentation (PDF)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Anfang November hob Sony die Gewinnprognose an. Im Dezember wies ein US-Richter eine Sammelklage um Zoll-Rückerstattungen ab, und Sony zog das Angebot für Tamron zurück.",
+      "quellen": [
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sonypre.pdf",
+          "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results, Präsentation (PDF)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253",
+          "titel": "Judge Lets Sony Off The Hook In $500 Million PS5 Tariff Refund Lawsuit - Kotaku",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://petapixel.com/2026/12/21/sony-withdraws-proposal-to-acquire-tamron-report/",
+          "titel": "Sony Withdraws Proposal to Acquire Tamron (Updated) - PetaPixel",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 1,
+      "text": "Ein US-Gericht wies die Sammelklage von PS5-Käufern ab, die einen Anteil an den Zoll-Rückerstattungen an Sony verlangten. Die Kläger haben 45 Tage Zeit, ihre Klage nachzubessern.",
+      "quellen": [
+        {
+          "url": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253",
+          "titel": "Judge Lets Sony Off The Hook In $500 Million PS5 Tariff Refund Lawsuit - Kotaku",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://cybernews.com/tech/sony-tariff-refund-lawsuit/",
+          "titel": "Sony gets a tariff refund, but what about PS5 buyers? - Cybernews",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Spiele-Geschäft soll 4.830 Mrd. Yen von rund 13.000 Mrd. Yen Konzernumsatz bringen und ist damit der wichtigste Bereich. Bildsensoren hängen stark an der Nachfrage der Handy-Hersteller.",
+      "quellen": [
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sonypre.pdf",
+          "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results, Präsentation (PDF)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sony.pdf",
+          "titel": "Sony Group – Consolidated Financial Summary for the Second Quarter (Semi-annual) Ended September 30, 2026 (PDF)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "US-Zölle hatten die PS5 verteuert; nachdem die Zölle als rechtswidrig galten, erhält Sony Rückerstattungen und muss diese laut Gericht nicht an Käufer weitergeben.",
+      "quellen": [
+        {
+          "url": "https://kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253",
+          "titel": "Judge Lets Sony Off The Hook In $500 Million PS5 Tariff Refund Lawsuit - Kotaku",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://cybernews.com/tech/sony-tariff-refund-lawsuit/",
+          "titel": "Sony gets a tariff refund, but what about PS5 buyers? - Cybernews",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Der KI-Boom treibt die Preise für Speicherchips; ein Analyst schätzt 50 bis 60 % höhere Kosten, und Sony erwartet Ähnliches. Das belastet PlayStation und Kameras.",
+      "quellen": [
+        {
+          "url": "https://twistedvoxel.com/sony-memory-costs-ps5-pricing/",
+          "titel": "Sony CEO Says Rising Memory Costs Are a Pricing Concern, but Supply Is Not an Issue - TwistedVoxel",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Sony erhöhte die Prognose für das Geschäftsjahr bis März 2027: operativer Gewinn 1.870 Mrd. Yen (plus 150 Mrd. gegenüber der vorigen Prognose, plus 29,2 % zum Vorjahr) bei 13.000 Mrd. Yen Umsatz.",
+      "quellen": [
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sony.pdf",
+          "titel": "Sony Group – Consolidated Financial Summary for the Second Quarter (Semi-annual) Ended September 30, 2026 (PDF)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sonypre.pdf",
+          "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results, Präsentation (PDF)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare, öffentlich zitierte Analysten-Empfehlung mit Quelle in den letzten Wochen gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sony verdient deutlich mehr, vor allem mit PlayStation und Filmen, und hat die Prognose erhöht. Risiken sind steigende Speicherchip-Kosten, schwächere Handy-Sensoren und die starke Abhängigkeit vom Spielegeschäft.",
+      "quellen": [
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sony.pdf",
+          "titel": "Sony Group – Consolidated Financial Summary for the Second Quarter (Semi-annual) Ended September 30, 2026 (PDF)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sony.com/en/SonyInfo/IR/library/presen/er/pdf/26q2_sonypre.pdf",
+          "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results, Präsentation (PDF)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://twistedvoxel.com/sony-memory-costs-ps5-pricing/",
+          "titel": "Sony CEO Says Rising Memory Costs Are a Pricing Concern, but Supply Is Not an Issue - TwistedVoxel",
+          "datum": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Ergebnis-, Prognose- und Dividendenzahlen stimmen mit den Sony-Unterlagen vom 05.11.2026 überein, Tamron-Rückzug, Zoll-Klage und Speicherchip-Kosten sind mit Datum im 90-Tage-Fenster belegt (Tamron von Sony gegenüber PetaPixel bestätigt). Nur die Führungs-Zeile wurde präzisiert (Analysten-Gespräch statt Investoren-Termin); das Gesamturteil +1 bleibt wegen starker Zahlen und angehobener Prognose bei mäßigen Risiken.",
+    "gestrichen": [
+      "Führung: 'erklärte im November Investoren die Wachstumspläne' – laut Sony-Seite ein aufgezeichnetes Gespräch mit einem Mizuho-Analysten; umformuliert"
+    ]
+  }
+}

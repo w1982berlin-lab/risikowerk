@@ -1,0 +1,254 @@
+{
+  "ticker": "PRX.AS",
+  "name": "Prosus",
+  "stand": "2026-12-28",
+  "kurzprofil": "Prosus ist eine niederländische Internet-Holding (Mehrheit bei Naspers), die Plattformen wie iFood, OLX, Just Eat Takeaway.com und eMAG betreibt. Ein großer Teil des Werts steckt in der Beteiligung am chinesischen Konzern Tencent.",
+  "interessen": [
+    "Essenslieferung (iFood, Just Eat Takeaway.com)",
+    "Online-Kleinanzeigen (OLX)",
+    "Eigene KI-Modelle (Large Commerce Model, Toqan)",
+    "Finanzdienste in Brasilien und Indien",
+    "Aktienrückkauf"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Prosus will in Lateinamerika, Europa und Indien große, KI-gestützte 'Lifestyle-Ökosysteme' aufbauen (Essen, Kleinanzeigen, Finanzen, Reisen). Im Geschäftsjahr 2027 sollen 5 Mrd. US-Dollar in Aktienrückkäufe fließen; das Programm liegt laut Firma im Plan.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/PROSF/pressreleases/9300977/prosus-earnings-call-highlights-growth-ai-and-buyback/",
+          "titel": "Prosus Earnings Call Highlights Growth, AI and Buyback - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im Halbjahr stieg der Umsatz durch Zukäufe um 59 % auf 5,7 Mrd. US-Dollar, ohne Zukäufe und Währungseffekte nur um 10 %. Das bereinigte Ergebnis je Aktie stieg um 12 %, das bereinigte EBITDA fiel aber auf 393 Mio. US-Dollar (Vorjahr 423 Mio.).",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.sharenet.co.za/sens/202611250006A",
+          "titel": "Prosus N.V (PRX): Interim results announcement for the six months ended 30 September 2026 – JSE SENS (Börsen-Mitteilung)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Prosus gibt viel Geld aus, um iFood in Brasilien zu verteidigen: allein 342 Mio. US-Dollar für Rabatte an Kunden und Restaurants im Halbjahr. Dazu kommen eigene KI-Modelle, die laut Firma bis zu 40-mal günstiger sind als gekaufte.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/PROSF/pressreleases/9300977/prosus-earnings-call-highlights-growth-ai-and-buyback/",
+          "titel": "Prosus Earnings Call Highlights Growth, AI and Buyback - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Fabricio Bloisi bleibt CEO, Koos Bekker Vorsitzender. Pedro Arnt (Chef von dLocal) soll in den Verwaltungsrat; Bekkers Familien-Stiftung verkaufte im Dezember Prosus- und Naspers-Aktien für 2,8 Mrd. Rand.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.citizen.co.za/business/bekkers-naspers-and-prosus-share-sales-top-r11bn-for-hospitality-buildout/",
+          "titel": "Bekker’s Naspers and Prosus share sales top R11bn for hospitality buildout - The Citizen (Moneyweb)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Prosus kauft in Brasilien den Benefits-Anbieter Caju für rund 220 Mio. US-Dollar (noch nicht genehmigt) und beteiligte sich am Versicherer Alan sowie an der indischen Navi. Die Restbeteiligung an Delivery Hero soll im Rahmen des Uber-Übernahmeangebots an Uber gehen.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Keine großen Abbau-Meldungen. Bei eMAG wurden Stellen durch KI-gestützte Produktivität reduziert; alle Mitarbeitenden arbeiten mit der eigenen KI-Plattform Toqan.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die KI-Plattform Toqan wurde für über 5 Millionen Partner im Ökosystem gestartet. Das günstige iFood-Angebot 'Hits' wuchs um 70 % und erreichte zuletzt eine positive Bruttomarge.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/PROSF/pressreleases/9300977/prosus-earnings-call-highlights-growth-ai-and-buyback/",
+          "titel": "Prosus Earnings Call Highlights Growth, AI and Buyback - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Halbjahreszahlen mit hohen Investitionen und sinkendem Betriebsgewinn; Aktionäre lagen seit Jahresbeginn 35,1 % im Minus. Chairman Bekker verkaufte im Dezember weitere Aktien.",
+      "quellen": [
+        {
+          "url": "https://www.sharenet.co.za/sens/202611250006A",
+          "titel": "Prosus N.V (PRX): Interim results announcement for the six months ended 30 September 2026 – JSE SENS (Börsen-Mitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caught-prosus-enxtam-prx-fall-100548740.html",
+          "titel": "Caught Out By Prosus (ENXTAM:PRX)'s Fall? What Bears Saw - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.citizen.co.za/business/bekkers-naspers-and-prosus-share-sales-top-r11bn-for-hospitality-buildout/",
+          "titel": "Bekker’s Naspers and Prosus share sales top R11bn for hospitality buildout - The Citizen (Moneyweb)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Strafen gefunden. Die brasilianische Wettbewerbsbehörde prüft den Caju-Kauf von iFood und befragt dazu Konkurrenten und Kunden.",
+      "quellen": [
+        {
+          "url": "https://www.mlex.com/mlex/articles/2570782/competitors-customers-queried-on-ifood-caju-brazilian-deal-review",
+          "titel": "Competitors, customers queried on iFood-Caju Brazilian deal review - MLex",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Prosus hängt stark an Tencent (Anteil 22,5 %), dessen steigende Gewinne das Ergebnis stark prägen und dessen Aktienverkäufe die Rückkäufe mitfinanzieren. Im operativen Geschäft ist iFood in Brasilien der wichtigste Wachstumstreiber.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/PROSF/pressreleases/9300977/prosus-earnings-call-highlights-growth-ai-and-buyback/",
+          "titel": "Prosus Earnings Call Highlights Growth, AI and Buyback - The Globe and Mail",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Wettbewerbsbehörden haben Einfluss: Die EU-Auflagen beim Kauf von Just Eat Takeaway.com zwangen Prosus, die Delivery-Hero-Beteiligung stark zu verkleinern, und Brasilien prüft den Caju-Kauf.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.mlex.com/mlex/articles/2570782/competitors-customers-queried-on-ifood-caju-brazilian-deal-review",
+          "titel": "Competitors, customers queried on iFood-Caju Brazilian deal review - MLex",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "In Brasilien greifen die Konkurrenten 99Food und Keeta iFood an, was teure Rabatte nötig macht. KI sieht Prosus als Chance und zugleich als großes Risiko, falls sie zu langsam umgesetzt wird.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für das Geschäftsjahr 2027 erwartet Prosus bei iFood mehr als 100 Mio. US-Dollar bereinigtes EBITDA und bei Just Eat Takeaway.com rund 100 Mio.; das zweite Halbjahr soll stärker werden. Das Geschäftsjahr 2028 soll laut Management deutlich besser werden.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/PROSF/pressreleases/9300977/prosus-earnings-call-highlights-growth-ai-and-buyback/",
+          "titel": "Prosus Earnings Call Highlights Growth, AI and Buyback - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Deutsche Bank bleibt bei 'Kaufen', senkte das Kursziel aber von 71 auf 58 Euro.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/prosus-stock-deutsche-bank-keeps-buy-rating-cuts-target-to-eur-58/70662699",
+          "titel": "Prosus stock: Deutsche Bank keeps Buy rating, cuts target to EUR 58 - ad-hoc-news.de",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Prosus wächst und baut iFood, OLX und KI aus, zahlt dafür aber mit sinkendem Betriebsgewinn; die Aktie fiel 2026 deutlich. Stütze sind die große Tencent-Beteiligung und hohe Aktienrückkäufe, Risiko ist der Preiskampf in Brasilien.",
+      "quellen": [
+        {
+          "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+          "titel": "Prosus – Condensed consolidated interim financial statements for the six months ended 30 September 2026 (Halbjahresbericht)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caught-prosus-enxtam-prx-fall-100548740.html",
+          "titel": "Caught Out By Prosus (ENXTAM:PRX)'s Fall? What Bears Saw - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/PROSF/pressreleases/9300977/prosus-earnings-call-highlights-growth-ai-and-buyback/",
+          "titel": "Prosus Earnings Call Highlights Growth, AI and Buyback - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Zahlen stimmen mit dem Halbjahresbericht (Primärquelle) und den Artikeln überein, Daten und 90-Tage-Fenster passen. Das Ziel 'Betriebssystem für lokale Geschäfte' stand so nicht in den Quellen und wurde durch die Firmenformulierung ersetzt; 'Brasilien wichtigster Markt' abgeschwächt. Die Analysten-Zeile stützt sich nur auf eine ad-hoc-news-Zusammenfassung (zitiert MarketScreener).",
+    "gestrichen": [
+      "Ziele: 'Betriebssystem für lokale Geschäfte' – Formulierung steht nicht in den Quellen; ersetzt durch 'KI-gestützte Lifestyle-Ökosysteme' laut Halbjahresbericht",
+      "Abhängigkeit: 'Brasilien ist der wichtigste Markt' – Umsatz nach Regionen belegt das nicht eindeutig; ersetzt durch 'iFood wichtigster Wachstumstreiber' (Globe and Mail)"
+    ]
+  }
+}

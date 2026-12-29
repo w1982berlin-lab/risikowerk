@@ -1,0 +1,251 @@
+{
+  "ticker": "WFC",
+  "name": "Wells Fargo",
+  "stand": "2026-12-28",
+  "kurzprofil": "Wells Fargo ist eine der größten US-Banken mit Filialgeschäft, Kreditkarten, Firmenkundenkrediten, Investmentbanking und Vermögensverwaltung. Geld verdient sie vor allem mit Zinsen aus Krediten sowie mit Gebühren.",
+  "interessen": [
+    "Kostensenkung und Effizienz",
+    "KI im Bankbetrieb",
+    "Investmentbanking und Handel",
+    "Kreditkarten und Autokredite",
+    "Vermögensverwaltung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Wells Fargo will Rendite und Effizienz weiter steigern: Für 2026 plant die Bank rund 50 Mrd. Dollar Zinsüberschuss bei etwa 55,7 Mrd. Dollar Kosten. Chef Charlie Scharf will mit KI und zusammengelegten Abläufen weiter sparen und das Geld in kundennahe Stellen stecken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm",
+          "titel": "Wells Fargo 3Q26 Financial Results – Präsentation mit Ausblick (SEC 8-K Exhibit 99.3)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/wells-fargo-stock-scharf-signals-further-job-cuts-for-2027/70671509",
+          "titel": "Wells Fargo stock: Scharf signals further job cuts for 2027 (ad-hoc-news)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Gewinn je Aktie um 13 % auf 1,87 Dollar, die Rendite auf das materielle Eigenkapital (ROTCE) auf 16,3 %. Kredite und Einlagen wuchsen um je 11 %; die Kosten sanken leicht um 1 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Die Ausgaben für Technik und Ausstattung stiegen; Sachkosten außerhalb des Personals lagen 4 % über dem Vorjahr. Laut Scharf flossen 7 bis 9 Mrd. Dollar Einsparungen in Banker, Filialen und KI-Werkzeuge.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm",
+          "titel": "Wells Fargo 3Q26 Financial Results – Präsentation mit Ausblick (SEC 8-K Exhibit 99.3)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/wells-fargo-stock-scharf-signals-further-job-cuts-for-2027/70671509",
+          "titel": "Wells Fargo stock: Scharf signals further job cuts for 2027 (ad-hoc-news)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Scott Powell wechselt am 15. Januar 2027 vom Posten des operativen Chefs (COO) zum Risikochef (CRO). Charlie Scharf bleibt Chef und Vorsitzender.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000308/wfc-20260923.htm",
+          "titel": "Wells Fargo 8-K: Scott E. Powell wird Chief Risk Officer (SEC 8-K)",
+          "datum": "2026-09-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Im 1. Quartal 2026 verkaufte Wells Fargo sein Güterwaggon-Leasing; das senkte die Leasing-Erträge. Größere Zukäufe wurden nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Die Belegschaft sank binnen eines Jahres um 8 % von 211.000 auf rund 194.000; seit Scharfs Amtsantritt waren es 275.000. Scharf kündigte im Dezember weitere Stellenstreichungen und höhere Abfindungen im 4. Quartal an, auch wegen KI.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm",
+          "titel": "Wells Fargo 3Q26 Financial Results – Präsentation mit Ausblick (SEC 8-K Exhibit 99.3)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/wells-fargo-stock-scharf-signals-further-job-cuts-for-2027/70671509",
+          "titel": "Wells Fargo stock: Scharf signals further job cuts for 2027 (ad-hoc-news)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Wells Fargo setzt KI beim Programmieren, im Callcenter, bei Kreditvorlagen und in der IT-Sicherheit ein. Im 3. Quartal eröffnete die Bank über 660.000 neue Kreditkartenkonten; Autokredite stiegen um 15 %.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/wells-fargo-stock-scharf-signals-further-job-cuts-for-2027/70671509",
+          "titel": "Wells Fargo stock: Scharf signals further job cuts for 2027 (ad-hoc-news)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "JPMorgan stufte Wells Fargo im Dezember auf Übergewichten hoch. Gleichzeitig nannte ein Bericht des US-Justizministeriums Wells Fargo unter fünf Banken, die Kunden aus politischen oder religiösen Gründen Konten verweigert haben sollen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+          "titel": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector (CNBC)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/doj-report-accuses-bank-of-america-wells-fargo-of-debanking-charlotte-area-customers/",
+          "titel": "DOJ Report Accuses Bank of America, Wells Fargo of Debanking Charlotte-Area Customers (Hoodline)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Ein Bericht des US-Justizministeriums wirft Wells Fargo und vier anderen Banken „Debanking“ aus politischen oder religiösen Gründen vor. Mögliche Verluste aus Rechtsstreitigkeiten über die Rückstellungen hinaus schätzt die Bank auf bis zu 1,5 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://hoodline.com/2026/12/doj-report-accuses-bank-of-america-wells-fargo-of-debanking-charlotte-area-customers/",
+          "titel": "DOJ Report Accuses Bank of America, Wells Fargo of Debanking Charlotte-Area Customers (Hoodline)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm",
+          "titel": "Wells Fargo Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Wells Fargo ist fast nur in den USA tätig: Von gut 1.000 Mrd. Dollar Krediten gehen rund 86 Mrd. Dollar an Firmenkunden im Ausland. Das Geschäft hängt damit stark an US-Verbrauchern, Zinsen und Konjunktur.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm",
+          "titel": "Wells Fargo Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Der Debanking-Vorwurf der US-Regierung setzt die Bank politisch unter Druck. Laut Scharf sind höhere Zinsen, Ölpreise und Inflation Risiken für die Wirtschaft.",
+      "quellen": [
+        {
+          "url": "https://hoodline.com/2026/12/doj-report-accuses-bank-of-america-wells-fargo-of-debanking-charlotte-area-customers/",
+          "titel": "DOJ Report Accuses Bank of America, Wells Fargo of Debanking Charlotte-Area Customers (Hoodline)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Wells Fargo hat laut JPMorgan die schwächste Kostenquote unter den verglichenen Großbanken (Effizienz-Kennzahl 63 % im 3. Quartal). KI soll diesen Rückstand verkleinern.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+          "titel": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector (CNBC)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 erwartet Wells Fargo unverändert rund 50 Mrd. Dollar Zinsüberschuss (4. Quartal ca. 13 Mrd.) und rund 55,7 Mrd. Dollar Kosten. Scharf sieht Kunden in guter Verfassung, warnt aber vor Zins- und Inflationsrisiken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm",
+          "titel": "Wells Fargo 3Q26 Financial Results – Präsentation mit Ausblick (SEC 8-K Exhibit 99.3)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "JPMorgan stufte Wells Fargo von Neutral auf Übergewichten hoch und beließ das Kursziel bei 92 Dollar; die Aktie sei nach dem Kursrutsch günstig und die Kostenquote habe Verbesserungspotenzial.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+          "titel": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector (CNBC)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Steigende Gewinne, höhere Rendite, konsequentes Sparen und eine Hochstufung durch JPMorgan sprechen für Wells Fargo. Dagegen stehen der Debanking-Vorwurf des US-Justizministeriums, die schwächste Kostenquote unter den großen Banken und die starke Abhängigkeit von der US-Konjunktur – Chancen und Risiken halten sich etwa die Waage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc3qer10-13x26ex991xrelea.htm",
+          "titel": "Wells Fargo Reports Third Quarter 2026 Net Income of $6.0 billion (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm",
+          "titel": "Wells Fargo 3Q26 Financial Results – Präsentation mit Ausblick (SEC 8-K Exhibit 99.3)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/doj-report-accuses-bank-of-america-wells-fargo-of-debanking-charlotte-area-customers/",
+          "titel": "DOJ Report Accuses Bank of America, Wells Fargo of Debanking Charlotte-Area Customers (Hoodline)",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen und Aussagen stehen in den geöffneten Quellen (SEC 8-K, 10-Q, CNBC, Hoodline, ad-hoc-news); Daten und 90-Tage-Regel stimmen. Die Bereichs-Punkte sind im Mittel nur knapp über null, daher wurde das Gesamturteil von +1 auf 0 gesenkt.",
+    "gestrichen": []
+  }
+}

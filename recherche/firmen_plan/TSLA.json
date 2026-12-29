@@ -1,0 +1,374 @@
+{
+ "ticker": "TSLA",
+ "name": "Tesla",
+ "stand": "2026-12-29",
+ "ziele": [
+  {
+   "was": "KI-Trainings-Rechenleistung bis Ende 2026 auf 400 Megawatt ausbauen",
+   "kategorie": "ki",
+   "kennzahl": "SI-Trainings-Rechenleistung",
+   "zielwert": "400 MW",
+   "zahl": 400,
+   "einheit": "MW",
+   "zieljahr": 2026,
+   "ausgang": "Ende Q3 2026: Cortex 1 über 105 MW, Cortex 2 über 120 MW",
+   "status": "unklar",
+   "status_grund": "Ende September liefen Cortex 1 (über 105 MW) und Cortex 2 (über 120 MW); Stand Jahresende noch nicht gemeldet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "was": "Optimus-Roboter in großer Stückzahl bauen (etwa ab dem 4. Quartal 2027)",
+   "kategorie": "produktion",
+   "kennzahl": "Serienfertigung Optimus",
+   "zielwert": "Q4 2027",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": "Fertigung in Fremont angelaufen",
+   "status": "unklar",
+   "status_grund": "Musk sagte auf der Hauptversammlung, das Hochfahren sei 'mindestens 10-mal schwerer' als die Entwicklung.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-scaling-optimus-least-165152043.html",
+    "titel": "Musk Says Scaling Optimus Is 'At Least 10 Times Harder' Than Designing It (Yahoo Finance)",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "was": "Eigener KI-Chip AI5 in Massenfertigung im 2. Quartal 2027",
+   "kategorie": "ki",
+   "kennzahl": "Start Massenfertigung AI5",
+   "zielwert": "Q2 2027",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Laut Musk nur 'wenn alles nach Plan läuft'.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-scaling-optimus-least-165152043.html",
+    "titel": "Musk Says Scaling Optimus Is 'At Least 10 Times Harder' Than Designing It (Yahoo Finance)",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "was": "Eigene Chipfabrik in Austin: Maschinen ab 2027 in Betrieb nehmen",
+   "kategorie": "produktion",
+   "kennzahl": "Inbetriebnahme Austin Fab",
+   "zielwert": "2027",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": "Bau läuft",
+   "status": "auf_kurs",
+   "status_grund": "Der Bau ging im 3. Quartal 2026 weiter.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "was": "20 Mio. ausgelieferte Tesla-Fahrzeuge (insgesamt)",
+   "kategorie": "kunden",
+   "kennzahl": "Fahrzeuge ausgeliefert, kumuliert",
+   "zielwert": "20 Mio.",
+   "zahl": 20000000,
+   "einheit": "Fahrzeuge",
+   "zieljahr": 2035,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Ziel aus dem Aktienpaket für Musk (2025): muss innerhalb von 10 Jahren ab 3.9.2025 erreicht werden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "titel": "Tesla Form 10-Q, Quartal bis 30.09.2026",
+    "datum": "2026-10-22"
+   }
+  },
+  {
+   "was": "10 Mio. aktive FSD-Abos",
+   "kategorie": "kunden",
+   "kennzahl": "Aktive FSD-Abos",
+   "zielwert": "10 Mio.",
+   "zahl": 10000000,
+   "einheit": "Abos",
+   "zieljahr": 2035,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Ziel aus dem Aktienpaket für Musk (2025): muss innerhalb von 10 Jahren ab 3.9.2025 erreicht werden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "titel": "Tesla Form 10-Q, Quartal bis 30.09.2026",
+    "datum": "2026-10-22"
+   }
+  },
+  {
+   "was": "1 Mio. ausgelieferte Optimus-Roboter",
+   "kategorie": "produktion",
+   "kennzahl": "Roboter ausgeliefert",
+   "zielwert": "1 Mio.",
+   "zahl": 1000000,
+   "einheit": "Roboter",
+   "zieljahr": 2035,
+   "ausgang": "Serienfertigung startet erst",
+   "status": "unklar",
+   "status_grund": "Ziel aus dem Aktienpaket für Musk (2025): muss innerhalb von 10 Jahren ab 3.9.2025 erreicht werden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "titel": "Tesla Form 10-Q, Quartal bis 30.09.2026",
+    "datum": "2026-10-22"
+   }
+  },
+  {
+   "was": "1 Mio. Robotaxis im kommerziellen Betrieb",
+   "kategorie": "produktion",
+   "kennzahl": "Robotaxis im Betrieb",
+   "zielwert": "1 Mio.",
+   "zahl": 1000000,
+   "einheit": "Fahrzeuge",
+   "zieljahr": 2035,
+   "ausgang": "Robotaxi-Dienst in Austin, Cybercab seit Sept. 2026",
+   "status": "unklar",
+   "status_grund": "Ziel aus dem Aktienpaket für Musk (2025): muss innerhalb von 10 Jahren ab 3.9.2025 erreicht werden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "titel": "Tesla Form 10-Q, Quartal bis 30.09.2026",
+    "datum": "2026-10-22"
+   }
+  },
+  {
+   "was": "Bereinigtes EBITDA von 400 Mrd. Dollar pro Jahr",
+   "kategorie": "gewinn",
+   "kennzahl": "Bereinigtes EBITDA (4 Quartale)",
+   "zielwert": "400 Mrd. USD",
+   "zahl": 400000000000,
+   "einheit": "USD",
+   "zieljahr": 2035,
+   "ausgang": null,
+   "status": "hinten",
+   "status_grund": "Tesla ist davon noch sehr weit entfernt. Ziel aus dem Aktienpaket für Musk (2025): muss innerhalb von 10 Jahren ab 3.9.2025 erreicht werden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "titel": "Tesla Form 10-Q, Quartal bis 30.09.2026",
+    "datum": "2026-10-22"
+   }
+  },
+  {
+   "was": "Börsenwert von 8,5 Billionen Dollar",
+   "kategorie": "sonstiges",
+   "kennzahl": "Börsenwert",
+   "zielwert": "8,5 Bio. USD",
+   "zahl": 8500000000000,
+   "einheit": "USD",
+   "zieljahr": 2035,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Höchste Stufe des Aktienpakets (erste Stufe: 2,0 Bio. Dollar). Ziel aus dem Aktienpaket für Musk (2025): muss innerhalb von 10 Jahren ab 3.9.2025 erreicht werden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "titel": "Tesla Form 10-Q, Quartal bis 30.09.2026",
+    "datum": "2026-10-22"
+   }
+  }
+ ],
+ "geld": [
+  {
+   "art": "investitionen",
+   "betrag": 20000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "zeitraum": "Geschäftsjahr 2026",
+   "text": "Tesla erwartet 2026 Investitionen von über 20 Mrd. Dollar, vor allem für KI-Rechenzentren, Fabriken und die eigene Robotaxi-Flotte.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "titel": "Tesla Form 10-Q, Quartal bis 30.09.2026",
+    "datum": "2026-10-22"
+   }
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-04-01",
+   "genau": false,
+   "art": "produkt",
+   "was": "KI-Chip AI5 soll in Massenfertigung gehen (2. Quartal 2027, laut Musk)",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-scaling-optimus-least-165152043.html",
+    "titel": "Musk Says Scaling Optimus Is 'At Least 10 Times Harder' Than Designing It (Yahoo Finance)",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "datum": "2027-10-01",
+   "genau": false,
+   "art": "produkt",
+   "was": "Optimus-Roboter sollen in großer Stückzahl gebaut werden (etwa 4. Quartal 2027, laut Musk)",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-scaling-optimus-least-165152043.html",
+    "titel": "Musk Says Scaling Optimus Is 'At Least 10 Times Harder' Than Designing It (Yahoo Finance)",
+    "datum": "2026-12-04"
+   }
+  }
+ ],
+ "standorte": [
+  {
+   "land": "US",
+   "ort": "Austin, Texas (Austin Fab)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2027,
+   "status": "im_bau",
+   "text": "Eigene Halbleiter-Fabrik im Bau; Inbetriebnahme der Maschinen ab 2027 geplant.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "bei Houston, Texas (Megafactory)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "eroeffnet",
+   "text": "Neue Batteriespeicher-Fabrik (Megapack), Produktion seit Q3 2026, geplante Kapazität 50 GWh.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Texas (Optimus-Fabrik)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "im_bau",
+   "text": "Fabrik für Optimus-Roboter in Texas im Bau.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "DE",
+   "ort": "Berlin (4680-Zellen)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "im_bau",
+   "text": "Fertigung für 4680-Batteriezellen in Berlin im Bau.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Texas (Lithium-Raffinerie)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "eroeffnet",
+   "text": "Lithium-Raffinerie für 30 GWh im frühen Hochlauf.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Texas (Kathoden-Fabrik)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "eroeffnet",
+   "text": "Kathoden-Material-Fabrik für 10 GWh im frühen Hochlauf.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Nevada (LFP-Zellen)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "eroeffnet",
+   "text": "LFP-Zellfabrik (7 GWh) im frühen Hochlauf; erste Megapacks mit eigenen LFP-Zellen ausgeliefert.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Nevada (Tesla Semi)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "eroeffnet",
+   "text": "Serienfertigung des Lkw Tesla Semi gestartet, Kapazität 25.000 pro Jahr.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Fremont, Kalifornien (Optimus-Linie)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "eroeffnet",
+   "text": "Optimus-Fertigung auf der Großserien-Linie in Fremont begonnen; soll später 1 Mio. Roboter pro Jahr schaffen.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-scaling-optimus-least-165152043.html",
+    "titel": "Musk Says Scaling Optimus Is 'At Least 10 Times Harder' Than Designing It (Yahoo Finance)",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Gigafactory Texas (Cortex 2)",
+   "art": "rechenzentrum",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "eroeffnet",
+   "text": "KI-Trainingscluster Cortex 2 mit über 120 MW in Betrieb.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+    "titel": "Tesla Q3 2026 Update (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-21"
+   }
+  }
+ ],
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,223 @@
+{
+  "ticker": "AMD",
+  "name": "AMD",
+  "stand": "2026-12-28",
+  "kurzprofil": "AMD (USA) entwickelt Prozessoren und KI-Beschleuniger für Rechenzentren, PCs, Spielkonsolen und Industrie. Gefertigt wird bei Auftragsfertigern wie TSMC; das meiste Wachstum kommt aus Rechenzentren.",
+  "interessen": [
+    "KI-Beschleuniger Instinct und Rack-Systeme 'Helios'",
+    "Server-Prozessoren EPYC ('Venice')",
+    "Physische KI / Robotik",
+    "Zukäufe für KI-Software (World Labs, Taalas)",
+    "Große KI-Kunden (OpenAI, Meta, Microsoft, Oracle, Anthropic)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "AMD will laut Chefin Lisa Su über Jahre sehr stark wachsen und profitabler werden. Für 2027 erwartet sie mehr als 80 % Umsatzwachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+          "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/24/bulls-expect-amd-revenues-to-grow-80-next-year-on-hyper-accelerated-data-center-growth-725-in-sight/",
+          "titel": "Bulls Expect AMD Revenues to Grow 80% Next Year on Hyper-Accelerated Data Center Growth, $725 in Sight - 24/7 Wall St.",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 lag der Umsatz mit 13,4 Mrd. $ (+45 %) über dem oberen Ende der eigenen Prognose; das Rechenzentrumsgeschäft hat sich fast verdoppelt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+          "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "AMD investiert in KI-Forschung und Zukäufe: Die Übernahme von World Labs ist abgeschlossen, KI-Pionierin Fei-Fei Li leitet nun die AMD-Forschung. Der Kauf von Taalas ist geplant.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/lisa-su-puts-godmother-of-ai-fei-fei-li-in-charge-of-amd-research-as-cathie-wood-adds-10-83-million-more-amd-stock/",
+          "titel": "Lisa Su Puts \"Godmother Of AI\" Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock - 24/7 Wall St.",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+          "titel": "AMD Financial Results Third Quarter 2026 – Präsentation (8-K, Exhibit 99.2)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Lisa Su bleibt Vorsitzende und Chefin. Mark Papermaster wurde im Dezember Präsident; Rechenzentrums-Chef Forrest Norrod geht im September 2027 in Ruhestand. Su verkaufte im Dezember 40.000 Aktien zu rund 411 $.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+          "titel": "AMD 8-K: Mark Papermaster wird Präsident, Forrest Norrod geht 2027 in Ruhestand",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-155104049.html",
+          "titel": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year - Yahoo Finance",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "World Labs ist seit November Teil von AMD; Taalas soll laut AMD bis Ende 2026 folgen (vorbehaltlich Genehmigungen).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+          "titel": "AMD Financial Results Third Quarter 2026 – Präsentation (8-K, Exhibit 99.2)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/lisa-su-puts-godmother-of-ai-fei-fei-li-in-charge-of-amd-research-as-cathie-wood-adds-10-83-million-more-amd-stock/",
+          "titel": "Lisa Su Puts \"Godmother Of AI\" Fei-Fei Li In Charge Of AMD Research, As Cathie Wood Adds $10.83 Million More AMD Stock - 24/7 Wall St.",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 2,
+      "text": "Anthropic, Meta, Microsoft, OpenAI und Oracle betreiben bereits KI-Modelle auf den ersten Helios-Racks von AMD.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+          "titel": "AMD Financial Results Third Quarter 2026 – Präsentation (8-K, Exhibit 99.2)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Die Aktie stieg 2026 um rund 129 %. Im Dezember fragten Anleger verstärkt nach dem China-Geschäft; AMD sagt, der Großteil davon falle nicht unter Exportregeln.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-155104049.html",
+          "titel": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year - Yahoo Finance",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+          "titel": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia - CNBC",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu großen Klagen, Strafen oder Skandalen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "AMD hat keine eigenen Fabriken und lässt die modernsten Chips bei TSMC fertigen. Ein großer Teil des Umsatzes kommt von wenigen Kunden, und das PC- und Spielegeschäft schrumpfte im 3. Quartal um 8 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+          "titel": "AMD Form 10-Q für das 3. Quartal 2026 (Risikofaktoren)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+          "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "AMD steht wegen China unter Beobachtung, Analysten sehen aber ein geringeres Risiko als bei Nvidia.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+          "titel": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia - CNBC",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI ist für AMD vor allem Chance. Hauptgegner bleibt Nvidia, das laut AMD seine Marktmacht und Software nutzt, um Kunden zu beeinflussen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+          "titel": "AMD Form 10-Q für das 3. Quartal 2026 (Risikofaktoren)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 4. Quartal 2026 erwartet AMD rund 17 Mrd. $ Umsatz (±3 %), etwa +66 % zum Vorjahr, bei rund 55 % Bruttomarge.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+          "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Laut 24/7 Wall St. lag das durchschnittliche Kursziel der Analysten im November bei 657,74 $, rund 45 % über dem damaligen Kurs.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/24/bulls-expect-amd-revenues-to-grow-80-next-year-on-hyper-accelerated-data-center-growth-725-in-sight/",
+          "titel": "Bulls Expect AMD Revenues to Grow 80% Next Year on Hyper-Accelerated Data Center Growth, $725 in Sight - 24/7 Wall St.",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starkes Wachstum, Prognose klar übertroffen und große KI-Kunden (Bereiche 10, 15, 21). Risiken: starke Konkurrenz durch Nvidia, Abhängigkeit von TSMC und wenigen Kunden, Fragen zum China-Geschäft (16, 18–20). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+          "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+          "titel": "AMD Financial Results Third Quarter 2026 – Präsentation (8-K, Exhibit 99.2)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+          "titel": "AMD Form 10-Q für das 3. Quartal 2026 (Risikofaktoren)",
+          "datum": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen aus 8-K und Folien (Umsatz, Prognose, Helios-Kunden) sind bestätigt; Führungswechsel und Risiken stammen jetzt aus 8-K und 10-Q. Insider-Monkey-, GuruFocus- und Simply-Wall-St-Texte sowie gesperrte Seiten wurden ersetzt oder gestrichen.",
+    "gestrichen": [
+      "ziele: Rechenzentren sollen 80 % des Umsatzes ausmachen – Zahl nur in der Digitimes-Überschrift",
+      "fuehrung: Aktienverkauf 'nach vorab festgelegtem Plan' – in keiner geöffneten Quelle; Investing.com gesperrt",
+      "uebernahmen: Kauf einer Robotik-Simulations-Firma – moomoo-Seite leer",
+      "produkte: Allianz für Firmen-KI und Hybrid-Cloud – nur Simply-Wall-St-Text",
+      "nachrichten_90t: große Tagesverluste im Dezember – Seeking Alpha gesperrt",
+      "politik: Lisa Su mit Präsident Trump beim TSMC-Spatenstich – Trump nicht in der Quelle genannt",
+      "analysten: BofA bleibt bei 'Kaufen' trotz gesenktem Kursziel – nur Insider-Monkey-Text",
+      "abhaengigkeit/konkurrenz_ki: Insider-Monkey-, GuruFocus- und Simply-Wall-St-Texte durch 10-Q ersetzt"
+    ]
+  }
+}

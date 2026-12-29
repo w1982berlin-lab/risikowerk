@@ -1,0 +1,353 @@
+{
+  "ticker": "688825.SS",
+  "name": "CXMT",
+  "stand": "2026-12-28",
+  "kurzprofil": "CXMT (ChangXin Memory Technologies) ist Chinas größter Hersteller von DRAM-Arbeitsspeicher-Chips. Geld verdient die Firma mit Speicherchips für Handys, PCs und KI-Server; 2026 ging sie in Shanghai an die Börse.",
+  "interessen": [
+    "KI-Speicher HBM3E",
+    "neue DRAM-Bauweise 4F²",
+    "DDR5 und LPDDR6",
+    "Beteiligungen in KI-Chips und Ausrüstung (ZTE, ASR)",
+    "Aktienrückkauf"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "CXMT will in höherwertige Speicher aufsteigen (Server-DRAM, LPDDR6, Auto-DRAM) und die neue 4F²-Bauweise der 6. Generation schrittweise in Serie bringen; laut Quartalsbericht sind die Muster validiert. Langfristige Lieferverträge mit großen Kunden sollen den Absatz sichern.",
+      "quellen": [
+        {
+          "url": "https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf",
+          "titel": "长鑫科技-2026年第三季度报告 (CXMT 2026 Third Quarter Report) - CXMT",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://www.digitimes.com/news/a20261113VL228/dram-cxmt-market-ai-server-automotive.html",
+          "titel": "CXMT targets higher-value DRAM market with AI server memory, LPDDR6 breakthroughs - digitimes",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008825046",
+          "titel": "China's CXMT Verifies Prototype for 4F²-Based 6th-Gen DRAM, Eyes Gradual Mass Production - news.sbs.co.kr",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.digitimes.com/news/a20261118PD226/cxmt-dram-production-demand-president.html",
+          "titel": "CXMT lines up long-term DRAM deals while 4F-squared production awaits customer validation - digitimes",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "In den ersten neun Monaten stieg der Umsatz um 739 % auf 269 Mrd. Yuan, der Nettogewinn lag bei 132 Mrd. Yuan nach einem Verlust im Vorjahr. Im 3. Quartal wuchs der Umsatz um 613 % auf 118,7 Mrd. Yuan, die Bruttomarge lag bei 89,5 %.",
+      "quellen": [
+        {
+          "url": "https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf",
+          "titel": "长鑫科技-2026年第三季度报告 (CXMT 2026 Third Quarter Report) - CXMT",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://finance.biggo.com/news/a7457797-dcc9-45d2-8cfd-7f43d869c728",
+          "titel": "China's CXMT swings to profit with 269 billion yuan in first-nine-month revenue, plans share buyback of up to 2 billion yuan - BigGo Finance",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4098749:0-cxmt-dram-led-q3-revenue-surged-613-yoy-as-gross-margin-reached-89-53/",
+          "titel": "CXMT: DRAM-led Q3 revenue surged 613% YoY as gross margin reached 89.53% - TradingView",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/cxmt-turns-third-quarter-net-profit-544-billion-yuan-2026-10-30/",
+          "titel": "China's CXMT reports quarterly profit after Asia's biggest IPO this year - Reuters",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "CXMT steigert die Forschungsausgaben stark (9 Monate 11,1 Mrd. Yuan, +73 %) und investiert in Zulieferer: 900 Mio. Yuan für 20 % an der Spezialchip-Einheit von ASR und eine Beteiligung an einem Testgeräte-Projekt in Wuhan.",
+      "quellen": [
+        {
+          "url": "https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf",
+          "titel": "长鑫科技-2026年第三季度报告 (CXMT 2026 Third Quarter Report) - CXMT",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://mlq.ai/news/chinas-cxmt-to-buy-20-of-a-custom-chip-designer-for-135-million/",
+          "titel": "China's CXMT to buy 20% of a custom chip designer for $135 million - MLQ.ai",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://pandaily.com/cxmt-backs-semight-wuhan-memory-test-equipment-project",
+          "titel": "CXMT Backs Semight's Wuhan Memory Test Equipment Project as Domestic DRAM Testing Push Grows - Pandaily",
+          "datum": "2026-12-20"
+        },
+        {
+          "url": "https://finance.biggo.com/news/eb4e8470-4e0d-4c1f-8ecb-739e01e5ce2d",
+          "titel": "China's CXMT closes three investments, accelerating push from memory into computing hardware and equipment - BigGo Finance",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden. Chairman Zhu Yiming soll sich zudem privat an DeepSeek beteiligt haben.",
+      "quellen": [
+        {
+          "url": "https://www.neoteo.com/en/cxmt-chairman-zhu-yiming-reportedly-took-part-in-deepseeks-second-round",
+          "titel": "CXMT chairman Zhu Yiming reportedly took part in DeepSeek’s second round - NeoTeo",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.digitimes.com/news/a20261110PD217/cxmt-deepseek-gigadevice-investment.html",
+          "titel": "CXMT chairman's reported DeepSeek investment spotlights China's semiconductor capital network - digitimes",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "CXMT kauft für rund 340 Mio. US-Dollar 3 % am Telekom-Ausrüster ZTE und wird drittgrößter Aktionär. Dazu kleinere Beteiligungen.",
+      "quellen": [
+        {
+          "url": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte",
+          "titel": "China's CXMT to buy 3% stake in telecom supplier ZTE - Nikkei Asia",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.digitimes.com/news/a20261217PD230/zte-cxmt-subsidiary-military.html",
+          "titel": "CXMT takes stake in ZTE, becomes third-largest shareholder - digitimes",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/9fb99aff-6b5f-4382-bc1a-cbcfeda40dfa",
+          "titel": "CXMT Takes 50 Million Yuan Stake in Wuhan Lianxun, Adding Another Link to Its Storage Supply Chain - BigGo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Stellenabbau oder Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Massenproduktion von 32-Gb-DDR5 hat begonnen; HBM3E läuft seit November mit rund 40 % Ausbeute. 4F²-DRAM-Muster wurden bestätigt, koreanische Fachleute zweifeln aber an der Reife.",
+      "quellen": [
+        {
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282760",
+          "titel": "CXMT Begins Mass Production of 32Gb DDR5 - Businesskorea",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.techpowerup.com/355556/cxmt-starts-hbm3e-mass-production-with-40-yields",
+          "titel": "CXMT Starts HBM3E Mass Production with 40% Yields - TechPowerUp",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.globaltimes.cn/page/202610/1373367.shtml",
+          "titel": "CXMT completes engineering sample validation for sixth-generation DRAM technology platform based on 4F² architecture - Global Times",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://finance.biggo.com/news/81eec8d9-f422-4ef6-830e-f2eb1e473045",
+          "titel": "South Korean experts pour cold water on CXMT's 4F² memory: density only matches Korean 6F², mass production still 18 months away - BigGo Finance",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Rekordgewinn durch knappe Speicherchips und Aufnahme in den STAR-50-Index. Nach einem Kursrückgang von rund 20 % erhöhte CXMT den Aktienrückkauf auf 2,5–5 Mrd. Yuan; China prüfte die Ausrüstungs-Vorräte nach neuen US-Exportregeln.",
+      "quellen": [
+        {
+          "url": "https://www.cxmt.com/uploadfile/2026/1201/2026-11-20-%E9%95%BF%E9%91%AB%E7%A7%91%E6%8A%80-%E5%85%B3%E4%BA%8E%E8%B0%83%E6%95%B4%E4%BB%A5%E9%9B%86%E4%B8%AD%E7%AB%9E%E4%BB%B7%E4%BA%A4%E6%98%93%E6%96%B9%E5%BC%8F%E5%9B%9E%E8%B4%AD%E5%85%AC%E5%8F%B8%E8%82%A1%E4%BB%BD%E6%96%B9%E6%A1%88%E7%9A%84%E5%85%AC%E5%91%8A.pdf",
+          "titel": "长鑫科技-关于调整以集中竞价交易方式回购公司股份方案的公告 (Anpassung des Aktienrückkaufplans) - CXMT",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://cryptobriefing.com/cxmt-record-profit-china-memory-boom/",
+          "titel": "CXMT posts record profit as China’s memory chip industry surges - Crypto Briefing",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/cxmt-stock-enters-star-50-index-as-ai-expansion-broadens/70664155",
+          "titel": "CXMT stock enters STAR 50 index as AI expansion broadens - AD HOC NEWS",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://finance.biggo.com/news/22c65941-51c9-4d8c-91ce-faabae944b63",
+          "titel": "China's CXMT launches first share buyback, spending CNY 500 million to acquire 13.52 million shares - BigGo Finance",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://en.sedaily.com/economy/2026/12/23/china-summons-cxmt-ymtc-to-check-equipment-stockpiles",
+          "titel": "China Summons CXMT, YMTC to Check Equipment Stockpiles - Seoul Economic Daily",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "In Korea gab es einen Prozess um gestohlene Samsung-DRAM-Technik, die zu CXMT gelangt sein soll; ein Ex-Forscher wurde verurteilt. CXMT selbst wurde nicht bestraft.",
+      "quellen": [
+        {
+          "url": "https://wccftech.com/ex-samsung-researchers-7-year-prison-sentence-in-18nm-dram-theft-case-cut-to-5-years-after-he-testified-against-former-cxmt-colleagues/",
+          "titel": "Ex-Samsung Researcher’s 7-Year Prison Sentence In 18nm DRAM Theft Case Cut To 5 Years After He Testified Against Former CXMT Colleagues - Wccftech",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.neoteo.com/en/prosecutors-seek-prison-terms-in-samsung-cxmt-dram-case",
+          "titel": "Prosecutors seek prison terms in Samsung-CXMT DRAM case - NeoTeo",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "CXMT braucht ausländische Ausrüstung (z. B. ASML-DUV-Maschinen) und hängt stark vom chinesischen Markt ab. Der Gewinn hängt am sehr hohen Speicherpreis.",
+      "quellen": [
+        {
+          "url": "https://www.tokenpost.com/news/regulation/62935",
+          "titel": "CXMT May Still Seek Some ASML DUV Equipment Despite Defense Listing - TOKENPOST",
+          "datum": "2026-11-26"
+        },
+        {
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt",
+          "titel": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT - Nikkei Asia",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://en.sedaily.com/economy/2026/12/23/china-summons-cxmt-ymtc-to-check-equipment-stockpiles",
+          "titel": "China Summons CXMT, YMTC to Check Equipment Stockpiles - Seoul Economic Daily",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "US-Senator Cotton fordert, CXMT auf die schwarze Liste des Handelsministeriums zu setzen; laut Minister Lutnick wurde das vorerst verhindert. Neue US-Exportregeln (MATCH Act) könnten sogar die Wartung von ASML-Maschinen erschweren.",
+      "quellen": [
+        {
+          "url": "https://qz.com/cotton-urges-commerce-cxmt-entity-list-memory-chips-111226",
+          "titel": "Sen. Tom Cotton urges Commerce to add CXMT to Entity List - Quartz",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://m.economictimes.com/news/international/world-news/trump-trade-team-blocked-plans-to-blacklist-chinas-deepseek-and-cxmt-lutnick-tells-senators/articleshow/136828448.cms",
+          "titel": "Trump trade team blocked plans to blacklist China's DeepSeek and CXMT, Lutnick tells senators - The Economic Times",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://clashreport.com/world/articles/china-summons-cxmt-and-ymtc-to-assess-impact-of-new-u-s-chip-export-controls-u1sogf3fr1e",
+          "titel": "China Summons CXMT and YMTC to Assess Impact of New U.S. Chip Export Controls - ClashReport",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://en.sedaily.com/economy/2026/12/23/china-summons-cxmt-ymtc-to-check-equipment-stockpiles",
+          "titel": "China Summons CXMT, YMTC to Check Equipment Stockpiles - Seoul Economic Daily",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI treibt die Nachfrage nach Speicher stark an. CXMT holt gegenüber Samsung, SK Hynix und Micron auf, liegt technisch aber noch zurück; der Marktanteil fiel im 3. Quartal laut einem Bericht auf 9 %.",
+      "quellen": [
+        {
+          "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287738.html",
+          "titel": "Only 10 years in, China’s chip duo CXMT and YMTC close in on Korea’s Samsung and SK Hynix - Hankyoreh : English Edition",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://wccftech.com/chinese-memory-chip-manufacturer-cxmt-struggles-in-q3-as-share-drops-to-9-amidst-aggressive-ramp-from-samsung-says-research/",
+          "titel": "Chinese Memory Chip Manufacturer CXMT Struggles In Q3 As Share Drops To 9% Amidst Aggressive Ramp From Samsung, Says Research - Wccftech",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt",
+          "titel": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT - Nikkei Asia",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Eine offizielle Zahlen-Prognose gibt CXMT nicht (auch nicht im Quartalsbericht). Laut Bericht soll die DRAM-Knappheit mindestens bis zum 4. Quartal anhalten; langfristige Lieferverträge sind in Arbeit.",
+      "quellen": [
+        {
+          "url": "https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf",
+          "titel": "长鑫科技-2026年第三季度报告 (CXMT 2026 Third Quarter Report) - CXMT",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=281677",
+          "titel": "CXMT Revenue Jumps 613% YoY as DRAM Shortage Set to Persist Through Q4 - Businesskorea",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.digitimes.com/news/a20261118PD226/cxmt-dram-production-demand-president.html",
+          "titel": "CXMT lines up long-term DRAM deals while 4F-squared production awaits customer validation - digitimes",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "BNP Paribas setzt das Kursziel auf 35 Yuan, Bernstein senkt die Kursziele für CXMT, Samsung und SK Hynix wegen möglichem Höhepunkt der Speicherpreise.",
+      "quellen": [
+        {
+          "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-cxmt-s-price-target-to-35-yuan-ce7851dbdf8ef026",
+          "titel": "BNP Paribas Adjusts CXMT's Price Target to 35 Yuan - marketscreener.com",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/bernstein-cuts-price-targets-on-samsung-sk-hynix-and-cxmt-shares-93CH-5070303",
+          "titel": "Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares - Investing.com",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Riesiges Wachstum, sehr hohe Margen und technischer Aufstieg in KI-Speicher. Große Risiken sind US-Sanktionen, Abhängigkeit von Ausrüstung aus dem Ausland und ein möglicher Höhepunkt der Speicherpreise.",
+      "quellen": [
+        {
+          "url": "https://www.cxmt.com/uploadfile/2026/1130/20261130055323658.pdf",
+          "titel": "长鑫科技-2026年第三季度报告 (CXMT 2026 Third Quarter Report) - CXMT",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4098749:0-cxmt-dram-led-q3-revenue-surged-613-yoy-as-gross-margin-reached-89-53/",
+          "titel": "CXMT: DRAM-led Q3 revenue surged 613% YoY as gross margin reached 89.53% - TradingView",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://qz.com/cotton-urges-commerce-cxmt-entity-list-memory-chips-111226",
+          "titel": "Sen. Tom Cotton urges Commerce to add CXMT to Entity List - Quartz",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/bernstein-cuts-price-targets-on-samsung-sk-hynix-and-cxmt-shares-93CH-5070303",
+          "titel": "Bernstein cuts price targets on Samsung, SK hynix, and CXMT shares - Investing.com",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.techpowerup.com/355556/cxmt-starts-hbm3e-mass-production-with-40-yields",
+          "titel": "CXMT Starts HBM3E Mass Production with 40% Yields - TechPowerUp",
+          "datum": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Google-Links ersetzt, Quellen geöffnet (BigGo per Abruf), Q3-Bericht und Rückkauf-Mitteilung von CXMT als Primärquellen ergänzt; Zahlen (269 Mrd. Umsatz, 613 %, 89,5 %, 132 Mrd. Gewinn) stimmen mit dem Bericht überein. Ausblick auf 0 gesetzt, da keine offizielle Prognose.",
+    "gestrichen": [
+      "ziele: 'HBM3E' als Ziel aus der Digitimes-Quelle nicht belegt (HBM3E bleibt unter produkte mit TechPowerUp-Quelle)",
+      "ausblick: Bewertung von +1 auf 0 – keine Firmenprognose, nur Marktbericht"
+    ]
+  }
+}

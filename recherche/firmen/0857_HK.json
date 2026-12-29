@@ -1,0 +1,199 @@
+{
+  "ticker": "0857.HK",
+  "name": "PetroChina",
+  "stand": "2026-12-28",
+  "kurzprofil": "PetroChina ist Chinas größter Öl- und Gaskonzern und gehört mehrheitlich dem Staatskonzern CNPC. Geld verdient die Firma mit Förderung, Raffinerien, Chemie, Tankstellen und Erdgas-Verkauf.",
+  "interessen": [
+    "Erdgas und Flüssiggas (LNG)",
+    "Wind- und Solarstrom",
+    "Chemie und neue Materialien (Ethylen)",
+    "Kohlendioxid-Abscheidung (CCUS)",
+    "Laden und LNG-Tanken"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "PetroChina will die Gewinne stabil steigern, die Öl- und Gasförderung in China ausbauen und neue Energien, neue Materialien sowie den grünen Umbau der ganzen Kette beschleunigen.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+          "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+          "datum": "2026-08-30"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten drei Quartalen 2026 stieg der Umsatz um 7,0 % auf 2.321.064 Mio. RMB und der Gewinn für die Aktionäre um 21,9 % auf 155.776 Mio. RMB, vor allem dank höherer Ölpreise. Strom aus Wind und Sonne wuchs um 35,5 % auf 7,84 Mrd. kWh.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
+          "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2026 plant PetroChina Investitionen von 279.400 Mio. RMB, davon 220.800 Mio. RMB für Öl, Gas und neue Energie. Laut Reuters plant die Firma bis 2030 zwei Ethylen-Anlagen für zusammen 6,3 Mrd. $; offiziell angekündigt hat PetroChina das noch nicht.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+          "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+          "datum": "2026-08-30"
+        },
+        {
+          "url": "https://www.manilatimes.net/2026/12/01/business/foreign-business/petrochina-building-two-ethylene-plants-for-63b/2480352",
+          "titel": "PetroChina building two ethylene plants for $6.3B (Reuters via The Manila Times)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": -1,
+      "text": "Der nicht-geschäftsführende Direktor Xie Jun trat im November 2026 zurück, weil die zentrale Disziplinarkommission gegen ihn ermittelt.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301340.pdf",
+          "titel": "PetroChina: Resignation of Non-Executive Director (HKEX-Mitteilung)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "PetroChina verkauft ihren 50-%-Anteil an der Grand-Rapids-Pipeline in Kanada für 920 Mio. kanadische Dollar an South Bow; der Abschluss wird im ersten Quartal 2027 erwartet.",
+      "quellen": [
+        {
+          "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/south-bow-to-acquire-50-interest-in-alberta-pipeline-from-petrochina/",
+          "titel": "South Bow to acquire 50% interest in Alberta pipeline from PetroChina (The Canadian Press) - BNN Bloomberg",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Ein großes Projekt aus Solarstrom, Kohlekraft und Kohlendioxid-Abscheidung in Xinjiang ging in die Testphase; es soll 1 Mio. Tonnen Kohlendioxid im Jahr abscheiden. Im Irak baut PetroChina die Gasaufbereitung an den Feldern Halfaya und Atwi aus.",
+      "quellen": [
+        {
+          "url": "https://www.globaltimes.cn/page/202612/1376761.shtml",
+          "titel": "PetroChina's largest integrated renewable energy, coal power and CCUS project enters commissioning phase - Global Times",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/petrochina-accelerates-green-oilfield-projects-in-iraq-46126",
+          "titel": "PetroChina Accelerates Green Oilfield Projects in Iraq, Targets Gas Flaring Cuts - ChemAnalyst",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "PetroChina kauft ab 2030 für 20 Jahre jährlich 1 Mio. Tonnen US-Flüssiggas von Venture Global. Außerdem wurden Pläne für zwei neue Ethylen-Anlagen bekannt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/chinas-petrochina-locks-20-years-045126411.html",
+          "titel": "China's PetroChina locks in 20 years of US LNG as Trump pitches crude sales to Beijing - Yahoo Finance",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.manilatimes.net/2026/12/01/business/foreign-business/petrochina-building-two-ethylene-plants-for-63b/2480352",
+          "titel": "PetroChina building two ethylene plants for $6.3B (Reuters via The Manila Times)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Gegen einen Direktor ermittelt die Partei-Disziplinaraufsicht; er ist zurückgetreten. Größere Klagen oder Strafen gegen die Firma selbst wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301340.pdf",
+          "titel": "PetroChina: Resignation of Non-Executive Director (HKEX-Mitteilung)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "PetroChina verdient fast alles in China. Dort sinkt die Nachfrage nach Benzin und Diesel, weil neue Energien sie schneller ersetzen; der Gewinn hängt zudem stark vom Ölpreis ab.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
+          "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Konflikte im Nahen Osten ließen den Ölpreis stark schwanken; Brent lag im Schnitt bei 88,86 $ je Barrel, 27,1 % höher als im Vorjahr. China erstattet bis 2030 einen Teil der Einfuhr-Mehrwertsteuer auf Erdgas, was PetroChina hilft.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
+          "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+          "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+          "datum": "2026-08-30"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Elektroautos und neue Energien verdrängen in China Benzin und Diesel. PetroChina setzt dagegen auf LNG-Tankstellen, Laden und Batterietausch sowie Geschäfte außerhalb von Kraftstoff.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
+          "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für das zweite Halbjahr 2026 erwartet PetroChina nur langsames Weltwachstum und einen unsicheren Ölmarkt, strebt aber stabil wachsende Gewinne an. Die Zwischendividende beträgt 0,26 RMB je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+          "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+          "datum": "2026-08-30"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine öffentlich zitierbare Analysten-Meinung aus den letzten Wochen gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Kräftiger Gewinnanstieg, wenig Schulden (Verschuldungsgrad 11,2 %) und Ausbau von Gas und neuen Energien sprechen für die Firma. Risiken sind die sinkende Kraftstoff-Nachfrage in China, die Abhängigkeit vom Ölpreis und Ermittlungen gegen einen Direktor. Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
+          "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
+          "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
+          "datum": "2026-08-30"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den HKEX-Berichten bzw. in den geöffneten Artikeln. Die 6,3 Mrd. $ für die Ethylen-Anlagen stammen aus einem Reuters-Text (Abdruck bei The Manila Times, Grundlage Umweltgutachten); der Hinweis, dass die Firma das noch nicht offiziell angekündigt hat, wurde ergänzt.",
+    "gestrichen": []
+  }
+}

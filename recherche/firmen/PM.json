@@ -1,0 +1,228 @@
+{
+  "ticker": "PM",
+  "name": "Philip Morris International",
+  "stand": "2026-12-28",
+  "kurzprofil": "Philip Morris International verkauft Zigaretten (z. B. Marlboro außerhalb der USA) und zunehmend rauchfreie Produkte wie den Tabakerhitzer IQOS und die Nikotinbeutel ZYN. Rauchfreie Produkte bringen schon über 40 % des Umsatzes.",
+  "interessen": [
+    "Rauchfreie Produkte (IQOS, ZYN, VEEV)",
+    "ZYN-Nikotinbeutel in den USA",
+    "FDA-Zulassungen",
+    "Neue Packungsgrößen bei ZYN",
+    "Produktion für ZYN"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet PMI einen bereinigten Gewinn je Aktie von 8,29 bis 8,44 Dollar (plus 9,9 bis 11,9 %) und ein organisches Plus beim Betriebsgewinn von 7 bis 9 %. Bei rauchfreien Produkten plant die Firma für 2026 ein hohes einstelliges Mengenwachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memo-philip-morriss-smoke-free-151210714.html",
+          "titel": "A Memo To Philip Morris's Smoke-Free Team About Its Goal (Yahoo Finance)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal stieg der Umsatz organisch um 7,1 % auf 11,4 Mrd. Dollar, der bereinigte Gewinn je Aktie um 5,4 % auf 2,36 Dollar. Das Wachstum rauchfreier Produkte bremste aber auf unter 3 % im Quartal.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memo-philip-morriss-smoke-free-151210714.html",
+          "titel": "A Memo To Philip Morris's Smoke-Free Team About Its Goal (Yahoo Finance)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "PMI plant 2026 Investitionen von 1,4 bis 1,6 Mrd. Dollar und erwartet rund 13,5 Mrd. Dollar operativen Geldzufluss.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kasper Rorsted kommt ab 1. Januar 2027 als unabhängiges Mitglied in das Aufsichtsgremium (Board of Directors). An der Spitze gab es keinen Wechsel.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm",
+          "titel": "Philip Morris International 8-K: Election of Kasper Rorsted to the Board (SEC)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "PMI selbst hat keine Übernahme angekündigt. Die Konkurrenten Altria und Japan Tobacco wollen gemeinsam Imperial Brands kaufen; ein erstes Angebot lehnte Imperial als zu niedrig ab.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-rejects-takeover-bid-194820688.html",
+          "titel": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco (Yahoo Finance)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die FDA hat 11 weitere ZYN-ULTRA-Sorten zugelassen; ZYN hat damit 31 zugelassene Varianten, mehr als jede andere Nikotinmarke. Neu packt PMI 20 statt 15 Beutel in eine Dose zum gleichen Preis.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/philip-morris-pm-zyn-growing-020632747.html",
+          "titel": "Philip Morris (PM): Can ZYN’s Growing Market Share Offset the Decline in Cigarette Sales? (Yahoo Finance)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Die Aktie fiel im Monat bis Mitte Dezember um etwa 9 % (der S&P 500 um etwa 7 %); das rauchfreie Geschäft wuchs zuletzt langsamer. Das US-Geschäft soll wegen der neuen ZYN-Packung im 4. Quartal etwa null oder leicht negativ verdienen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memo-philip-morriss-smoke-free-151210714.html",
+          "titel": "A Memo To Philip Morris's Smoke-Free Team About Its Goal (Yahoo Finance)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "PMI ist in vielen Ländern tätig (rauchfreie Produkte in 110 Märkten), hängt aber stark an Zigaretten, deren Mengen dauerhaft sinken. Das Wachstum hängt an IQOS und ZYN.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/philip-morris-pm-zyn-growing-020632747.html",
+          "titel": "Philip Morris (PM): Can ZYN’s Growing Market Share Offset the Decline in Cigarette Sales? (Yahoo Finance)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Tabak bleibt stark reguliert und besteuert; PMI nennt Regulierung, Steuern und Klagen als Risiken beim Umstieg. Positiv sind die neuen FDA-Zulassungen für ZYN.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/philip-morris-pm-zyn-growing-020632747.html",
+          "titel": "Philip Morris (PM): Can ZYN’s Growing Market Share Offset the Decline in Cigarette Sales? (Yahoo Finance)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Bei Nikotinbeuteln kommen mehr Konkurrenten auf den Markt. Altria und Japan Tobacco wollen mit dem Kauf von Imperial Brands größer werden, was den Wettbewerb international verschärfen kann.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/philip-morris-pm-zyn-growing-020632747.html",
+          "titel": "Philip Morris (PM): Can ZYN’s Growing Market Share Offset the Decline in Cigarette Sales? (Yahoo Finance)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-rejects-takeover-bid-194820688.html",
+          "titel": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco (Yahoo Finance)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "PMI bestätigt einen bereinigten Gewinn je Aktie von 8,29 bis 8,44 Dollar für 2026. Kurzfristig drückt die neue ZYN-Packung den US-Gewinn im 4. Quartal.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memo-philip-morriss-smoke-free-151210714.html",
+          "titel": "A Memo To Philip Morris's Smoke-Free Team About Its Goal (Yahoo Finance)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "BofA hob das Kursziel von 211 auf 218 Dollar und bleibt bei Kaufen. Citigroup senkte das Kursziel von 225 auf 215 Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/philip-morris-stock-bofa-raises-target-keeps-buy-rating/70686769",
+          "titel": "Philip Morris stock: BofA raises target, keeps Buy rating (ad-hoc-news)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/philip-morris-stock-citigroup-cuts-target-to-215-from-225/70638994",
+          "titel": "Philip Morris stock: Citigroup cuts target to $215 from $225 (ad-hoc-news)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Stabiles, wachsendes Gewinngeschäft, aber das rauchfreie Wachstum hat sich verlangsamt und die Konkurrenz rüstet auf. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+          "titel": "Philip Morris International Reports 2026 Third-Quarter Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memo-philip-morriss-smoke-free-151210714.html",
+          "titel": "A Memo To Philip Morris's Smoke-Free Team About Its Goal (Yahoo Finance)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-rejects-takeover-bid-194820688.html",
+          "titel": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco (Yahoo Finance)",
+          "datum": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Geschäftszahlen und Ausblick stehen in der SEC-Pressemitteilung zum 3. Quartal, Analysten-Kursziele bei ad-hoc-news. Der Kaufpreis für Imperial Brands stand nur in einer Schlagzeilen-Liste, nicht im Artikel, und wurde gestrichen; der Link zur Rorsted-Meldung war nicht abrufbar und wurde durch die SEC-8-K ersetzt.",
+    "gestrichen": [
+      "uebernahmen: 'rund 38 Mrd. Dollar' für Imperial Brands – Zahl nur in Schlagzeilen-Liste der Seite, nicht im Artikeltext; gestrichen",
+      "nachrichten_90t: Begründung 'weil das rauchfreie Geschäft langsamer wächst' für den Kursrückgang steht so nicht in der Quelle; umgeschrieben",
+      "fuehrung: Link theglobeandmail.com nicht abrufbar – durch SEC 8-K vom 14.12.2026 ersetzt"
+    ]
+  }
+}

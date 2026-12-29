@@ -1,0 +1,219 @@
+{
+  "ticker": "2454.TW",
+  "name": "MediaTek",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "KI-Beschleuniger (Rechenzentrums-Chips) bringen 2027 rund 16 Mrd. Dollar Umsatz – oberes Ende des Zielbands",
+      "kategorie": "ki",
+      "kennzahl": "Umsatz KI-Beschleuniger (ASIC) 2027",
+      "zielwert": "ca. 16 Mrd. USD (oberes Ende)",
+      "zahl": 16000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Start der Auslieferung im September 2026",
+      "status": "auf_kurs",
+      "status_grund": "Der Chef nennt die Lieferkette solide und will damit rund 20 % des Marktes für KI-ASICs erreichen.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Rund 20 % Anteil am Markt für KI-Beschleuniger-Chips (ASIC) im Jahr 2027",
+      "kategorie": "ki",
+      "kennzahl": "Marktanteil KI-ASIC 2027",
+      "zielwert": "ca. 20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Erstes Projekt läuft seit September 2026 hoch, die Nachfrage ist laut MediaTek sehr stark.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "KI-Beschleuniger bringen im 4. Quartal 2026 rund 2,5 Mrd. Dollar Umsatz",
+      "kategorie": "ki",
+      "kennzahl": "Umsatz KI-ASIC Q4 2026",
+      "zielwert": "2,5 Mrd. USD",
+      "zahl": 2500000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "vorher: etwas über 2 Mrd. USD erwartet",
+      "status": "unklar",
+      "status_grund": "Die Zahlen für das 4. Quartal stehen noch aus; MediaTek hat die Erwartung im Oktober angehoben.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Umsatz im 4. Quartal 2026 von 210,1 bis 221,8 Mrd. Taiwan-Dollar",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q4 2026",
+      "zielwert": "210,1–221,8 Mrd. TWD",
+      "zahl": 210100000000,
+      "einheit": "TWD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 168,1 Mrd. TWD",
+      "status": "unklar",
+      "status_grund": "Das Ergebnis für das 4. Quartal wird Anfang 2027 veröffentlicht.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Bruttomarge im 4. Quartal 2026 von 45 % (plus/minus 1,5 Punkte)",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge Q4 2026",
+      "zielwert": "45 % ± 1,5",
+      "zahl": 45,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 46,3 %",
+      "status": "unklar",
+      "status_grund": "Die KI-Chips haben eine etwas niedrigere Marge, das Ergebnis steht noch aus.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Umsatzwachstum 2026 in Dollar höher als das alte Ziel (hoher einstelliger Prozentbereich)",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum 2026 (USD)",
+      "zielwert": "über hohem einstelligen %-Bereich",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Umsatz 2025",
+      "status": "auf_kurs",
+      "status_grund": "Mit der Prognose für das 4. Quartal erwartet MediaTek, das alte Ziel zu übertreffen.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Betriebsmarge 2027 über 20 %",
+      "kategorie": "marge",
+      "kennzahl": "Betriebsmarge 2027",
+      "zielwert": "über 20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: 16,1 %",
+      "status": "unklar",
+      "status_grund": "Die Marge steigt, im 3. Quartal lag sie aber erst bei 16,1 %.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Zweiter KI-Beschleuniger geht im 1. Quartal 2028 in Massenfertigung",
+      "kategorie": "produktion",
+      "kennzahl": "Start Massenfertigung 2. KI-Chip",
+      "zielwert": "Q1 2028",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Laut Chef läuft die Entwicklung gut und liegt im Plan.",
+      "quelle": {
+        "url": "https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf",
+        "titel": "MediaTek 3Q26 Earnings Call Transcript",
+        "datum": "2026-10-30"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Ex-Dividenden-Tag",
+      "quelle": {
+        "url": "https://www.mediatek.com/investor-relations",
+        "titel": "MediaTek Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-01-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Monatsumsatz Dezember 2026 (damit steht der Jahresumsatz 2026 fest)",
+      "quelle": {
+        "url": "https://www.mediatek.com/investor-relations",
+        "titel": "MediaTek Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-01-29",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Bar-Dividende",
+      "quelle": {
+        "url": "https://www.mediatek.com/investor-relations",
+        "titel": "MediaTek Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-09",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Monatsumsatz März 2027 (Umsatz 1. Quartal steht fest)",
+      "quelle": {
+        "url": "https://www.mediatek.com/investor-relations",
+        "titel": "MediaTek Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-07-09",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Monatsumsatz Juni 2027 (Umsatz 2. Quartal steht fest)",
+      "quelle": {
+        "url": "https://www.mediatek.com/investor-relations",
+        "titel": "MediaTek Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-10-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Monatsumsatz September 2027 (Umsatz 3. Quartal steht fest)",
+      "quelle": {
+        "url": "https://www.mediatek.com/investor-relations",
+        "titel": "MediaTek Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

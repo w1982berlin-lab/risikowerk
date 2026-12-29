@@ -1,0 +1,186 @@
+{
+  "ticker": "AMGN",
+  "name": "Amgen",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 von 38,9 bis 39,7 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Gesamtumsatz",
+      "zielwert": "38,9–39,7 Mrd. USD",
+      "zahl": null,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Prognose vom 03.11.2026",
+      "status": "auf_kurs",
+      "status_grund": "Amgen nannte diese Spanne am 3.11.2026 zusammen mit den Zahlen zum 3. Quartal.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+        "titel": "Amgen Reports Third Quarter 2026 Financial Results (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 22,90 bis 23,70 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn je Aktie (non-GAAP)",
+      "zielwert": "22,90–23,70 USD",
+      "zahl": null,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Prognose vom 03.11.2026",
+      "status": "auf_kurs",
+      "status_grund": "Amgen nannte diese Spanne am 3.11.2026 zusammen mit den Zahlen zum 3. Quartal.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+        "titel": "Amgen Reports Third Quarter 2026 Financial Results (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Eigene Werke und Büros klimaneutral (Scope 1 und 2)",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Ausstoß Scope 1+2",
+      "zielwert": "klimaneutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Ziel von SBTi 2022 bestätigt",
+      "status": "unklar",
+      "status_grund": "Die Amgen-Seite nennt das Ziel, aber keinen aktuellen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.amgen.com/responsibility/healthy-planet",
+        "titel": "Healthy Planet | Amgen",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Wasserverbrauch um 40 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Wasserverbrauch vs. 2019",
+      "zielwert": "-40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Basis 2019",
+      "status": "unklar",
+      "status_grund": "Die Amgen-Seite nennt das Ziel, aber keinen aktuellen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.amgen.com/responsibility/healthy-planet",
+        "titel": "Healthy Planet | Amgen",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Entsorgten Abfall um 75 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "entsorgter Abfall vs. 2019",
+      "zielwert": "-75 %",
+      "zahl": 75,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Basis 2019",
+      "status": "unklar",
+      "status_grund": "Die Amgen-Seite nennt das Ziel, aber keinen aktuellen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.amgen.com/responsibility/healthy-planet",
+        "titel": "Healthy Planet | Amgen",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Nachahmer-Medikament ABP 206 (zu Opdivo) am 1. Oktober 2028 in den USA starten",
+      "kategorie": "sonstiges",
+      "kennzahl": "US-Marktstart Biosimilar ABP 206",
+      "zielwert": "Start 01.10.2028",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Vergleich mit Bristol-Myers Squibb vom 24.11.2026",
+      "status": "unklar",
+      "status_grund": "Der Start braucht noch die Zulassung; die US-Behörde FDA sollte bis Ende 2026 über den Antrag entscheiden.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-ex99_1.htm",
+        "titel": "Amgen Secures Pathway for U.S. Launch of Biosimilar to Opdivo (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-24"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 2600000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Amgen plant für 2026 rund 2,6 Mrd. USD Investitionen (Capex).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+        "titel": "Amgen Reports Third Quarter 2026 Financial Results (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 3000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (Obergrenze)",
+      "text": "Aktienrückkäufe 2026 höchstens 3 Mrd. USD; bis Ende September 2026 kaufte Amgen keine Aktien zurück.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+        "titel": "Amgen Reports Third Quarter 2026 Financial Results (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 500000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "einmalig nach Abschluss des Vertrags",
+      "text": "Für die Forschungs-Zusammenarbeit bei siRNA-Medikamenten zahlt Amgen Soufflé Therapeutics 500 Mio. USD vorab (dazu Beteiligung von mind. 150 Mio. USD).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
+        "titel": "Amgen and Soufflé Therapeutics Announce Broad Strategic Collaboration to Advance siRNA Medicines (Form 8-K Exhibit 99.1)",
+        "datum": "2026-12-21"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-05-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Erweiterung des Werks in New Albany (Ohio) soll im Mai 2027 fertig sein",
+      "quelle": {
+        "url": "https://www.aol.com/articles/albany-earns-reputation-premier-life-204857000.html",
+        "titel": "New Albany Earns a Reputation as a Premier Life Sciences Hub (Columbus CEO via AOL)",
+        "datum": "2026-10-23"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "New Albany, Ohio",
+      "art": "werk",
+      "betrag": 900000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Erweiterung um 900 Mio. USD (angekündigt 2025): 3 neue Produktionslinien, größeres automatisches Lager, 350 neue Jobs (dann 750).",
+      "quelle": {
+        "url": "https://www.aol.com/articles/albany-earns-reputation-premier-life-204857000.html",
+        "titel": "New Albany Earns a Reputation as a Premier Life Sciences Hub (Columbus CEO via AOL)",
+        "datum": "2026-10-23"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

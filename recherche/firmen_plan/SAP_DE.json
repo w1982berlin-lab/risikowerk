@@ -1,0 +1,307 @@
+{
+  "ticker": "SAP.DE",
+  "name": "SAP",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Cloud-Umsatz 2026 von 25,8 bis 26,2 Mrd. Euro (währungsbereinigt, +23 bis 25 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Cloud-Umsatz",
+      "zielwert": "25,8-26,2 Mrd. EUR",
+      "zahl": 25800000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2025: 21,02 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Nach dem 3. Quartal erwartet SAP das obere Ende der Spanne, der Cloud-Umsatz wuchs um 26 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Umsatz mit Cloud und Software 2026 von 36,3 bis 36,8 Mrd. Euro (+12 bis 13 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Cloud- und Softwareumsatz",
+      "zielwert": "36,3-36,8 Mrd. EUR",
+      "zahl": 36300000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2025: 32,54 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 erwartet SAP auch hier das obere Ende der Spanne.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Operativer Gewinn (non-IFRS) 2026 von 11,8 bis 12,2 Mrd. Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "Betriebsergebnis non-IFRS",
+      "zielwert": "11,8-12,2 Mrd. EUR",
+      "zahl": 11800000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2025: 10,42 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Im Januar lag die Spanne noch bei 11,9-12,3 Mrd. Euro; die neue Spanne wurde im Oktober bestätigt, im 3. Quartal stieg der Gewinn um 18 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Freier Geldfluss 2026 von rund 10 Mrd. Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "ca. 10 Mrd. EUR",
+      "zahl": 10000000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2025: 8,24 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "SAP bestätigte im Oktober 2026 die Erwartung von etwa 10 Mrd. Euro.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Gesamtumsatz soll 2027 schneller wachsen als 2026 (währungsbereinigt)",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Gesamtumsatz",
+      "zielwert": "schneller als 2026",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "2025: +10,6 % (währungsbereinigt)",
+      "status": "unklar",
+      "status_grund": "Das Ziel gilt für 2027; im 3. Quartal 2026 wuchs der Gesamtumsatz um 12 % (währungsbereinigt).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Kosten (non-IFRS) sollen 2027 nur mit 80 bis 90 % des Umsatzwachstums steigen",
+      "kategorie": "marge",
+      "kennzahl": "Kostenwachstum im Verhältnis zum Umsatzwachstum",
+      "zielwert": "80-90 %",
+      "zahl": 80,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Das Ziel gilt erst für 2027 und wurde im Oktober 2026 wiederholt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Aktienrückkauf von bis zu 10 Mrd. Euro bis Ende 2027",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Rückkaufvolumen",
+      "zielwert": "bis zu 10 Mrd. EUR",
+      "zahl": 10000000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Start Februar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Bis zum 30.9.2026 hat SAP schon rund 4,2 Mrd. Euro eigene Aktien zurückgekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Zufriedenheit der Cloud-Kunden (Cloud CSAT) 2026 bei 75 bis 76 %",
+      "kategorie": "kunden",
+      "kennzahl": "Cloud CSAT",
+      "zielwert": "75-76 %",
+      "zahl": 75,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "2025: 75 %",
+      "status": "auf_kurs",
+      "status_grund": "SAP hat das Ziel im Quartalsbericht Q3 2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Mitarbeiter-Engagement-Index 2026 bei 74 bis 78 %",
+      "kategorie": "sonstiges",
+      "kennzahl": "Employee Engagement Index",
+      "zielwert": "74-78 %",
+      "zahl": 74,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "2025: 76 %",
+      "status": "auf_kurs",
+      "status_grund": "SAP hat das Ziel im Quartalsbericht Q3 2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Netto-Null-Treibhausgase bis 2030: Brutto-Emissionen in der Wertschöpfungskette um 90 % senken, Rest durch CO2-Entnahme ausgleichen",
+      "kategorie": "klima",
+      "kennzahl": "Brutto-Treibhausgase",
+      "zielwert": "-90 %, netto null",
+      "zahl": 90,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "SAP nennt für 2026 nur das Ziel, die Emissionen stetig zu senken, ohne Zwischenzahl zum 90-%-Ziel.",
+      "quelle": {
+        "url": "https://news.sap.com/2025/07/sap-climeworks-net-zero-partnership-long-term-business-resilience/",
+        "titel": "SAP Gears Up for Long-Term Business Resilience with New Net-Zero Partnership",
+        "datum": "2025-07-24"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 10000000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Februar 2026 bis Ende 2027",
+      "text": "Neues Rückkaufprogramm für eigene Aktien von bis zu 10 Mrd. Euro, Abschluss bis Ende 2027 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926009465/tm264433d1_ex99-1.htm",
+        "titel": "SAP Quarterly Statement Q4 2025 (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-01-29"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 20000000000,
+      "waehrung": "EUR",
+      "jahr": null,
+      "zeitraum": "langfristig (angekündigt Sept. 2025)",
+      "text": "SAP plant langfristig mehr als 20 Mrd. Euro für digitale Souveränität (souveräne Cloud in Europa).",
+      "quelle": {
+        "url": "https://news.sap.com/2025/09/sap-deepens-european-cloud-sovereignty-offering-unlock-regional-ai-innovation/",
+        "titel": "SAP Deepens European Cloud Sovereignty Offering to Unlock Regional AI Innovation",
+        "datum": "2025-09-02"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-28",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2026",
+      "quelle": {
+        "url": "https://www.sap.com/investors/en/financial-documents-and-events/events.html",
+        "titel": "SAP Investor Relations - Events (Finanzkalender)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-03-04",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Veröffentlichung Integrierter Bericht 2026",
+      "quelle": {
+        "url": "https://www.sap.com/investors/en/financial-documents-and-events/events.html",
+        "titel": "SAP Investor Relations - Events (Finanzkalender)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-22",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.sap.com/investors/en/financial-documents-and-events/events.html",
+        "titel": "SAP Investor Relations - Events (Finanzkalender)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-05-05",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung (vor Ort, SAP Arena Mannheim)",
+      "quelle": {
+        "url": "https://www.sap.com/investors/en/financial-documents-and-events/events.html",
+        "titel": "SAP Investor Relations - Events (Finanzkalender)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-07-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal und Halbjahr 2027",
+      "quelle": {
+        "url": "https://www.sap.com/investors/en/financial-documents-and-events/events.html",
+        "titel": "SAP Investor Relations - Events (Finanzkalender)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-10-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal 2027",
+      "quelle": {
+        "url": "https://www.sap.com/investors/en/financial-documents-and-events/events.html",
+        "titel": "SAP Investor Relations - Events (Finanzkalender)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der Übernahme von Pigment (KI-Planungssoftware) im 1. Halbjahr 2027 erwartet",
+      "quelle": {
+        "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+        "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment",
+        "datum": "2026-12-22"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IN",
+      "ort": "Mumbai",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neues Rechenzentrum für SAP Business Network in Mumbai eröffnet (auf Hyperscaler-Infrastruktur, von SAP betrieben).",
+      "quelle": {
+        "url": "https://news.sap.com/2026/06/sap-opens-data-center-india-expertise-in-data-federation-commitment-region/",
+        "titel": "SAP Opens Data Center in India, Underscoring Expertise in Data Federation and Deepening Commitment to the Region",
+        "datum": "2026-06-12"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

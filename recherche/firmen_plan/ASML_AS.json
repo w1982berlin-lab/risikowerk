@@ -1,0 +1,241 @@
+{
+  "ticker": "ASML.AS",
+  "name": "ASML",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2030 zwischen 44 und 60 Mrd. Euro",
+      "kategorie": "umsatz",
+      "kennzahl": "Jahresumsatz",
+      "zielwert": "44–60 Mrd. EUR",
+      "zahl": 60000000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "2025: 32,7 Mrd. EUR Umsatz",
+      "status": "auf_kurs",
+      "status_grund": "Die Umsatzprognose für das laufende Jahr wurde im Lauf des Jahres mehrfach angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+        "titel": "ASML Annual Report 2025 (Form 20-F)",
+        "datum": "2026-02-25"
+      }
+    },
+    {
+      "was": "Bruttomarge 2030 zwischen 56 % und 60 %",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge",
+      "zielwert": "56–60 %",
+      "zahl": 60,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: 52,8 % Bruttomarge",
+      "status": "auf_kurs",
+      "status_grund": "Laut den Quartalszahlen ist die Bruttomarge im Jahresverlauf deutlich gestiegen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+        "titel": "ASML Annual Report 2025 (Form 20-F)",
+        "datum": "2026-02-25"
+      }
+    },
+    {
+      "was": "Umsatz 2026 zwischen 44 und 45 Mrd. Euro",
+      "kategorie": "umsatz",
+      "kennzahl": "Jahresumsatz 2026",
+      "zielwert": "44–45 Mrd. EUR",
+      "zahl": 45000000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "Q2 2026: 9,3 Mrd. EUR Quartalsumsatz",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal erzielte ASML einen Rekordumsatz von 11,7 Mrd. Euro, am oberen Ende der eigenen Prognose.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+        "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
+        "datum": "2026-10-14"
+      }
+    },
+    {
+      "was": "Bruttomarge 2026 um 56 %",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge 2026",
+      "zielwert": "rund 56 %",
+      "zahl": 56,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q2 2026: 54,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 lag die Bruttomarge mit 57,5 % über der Prognose.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+        "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
+        "datum": "2026-10-14"
+      }
+    },
+    {
+      "was": "Kapazität für Low-NA-EUV-Anlagen 2027 um 30 % gegenüber 2026 erhöhen",
+      "kategorie": "produktion",
+      "kennzahl": "EUV-Kapazität (Anlagen pro Jahr)",
+      "zielwert": "+30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Kapazität 2026 (Basis)",
+      "status": "auf_kurs",
+      "status_grund": "ASML sagt, die Nachfrage für 2027 und 2028 sei sogar höher als die geplante Kapazität, und prüft weitere Erhöhungen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+        "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
+        "datum": "2026-10-14"
+      }
+    },
+    {
+      "was": "Kapazität für DUV-Immersionsanlagen 2027 um 30 % gegenüber 2026 erhöhen",
+      "kategorie": "produktion",
+      "kennzahl": "DUV-Immersions-Kapazität (Anlagen pro Jahr)",
+      "zielwert": "+30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Kapazität 2026 (Basis)",
+      "status": "auf_kurs",
+      "status_grund": "ASML bestätigte den Ausbau und prüft für 2028 noch mehr als weitere 30 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+        "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
+        "datum": "2026-10-14"
+      }
+    },
+    {
+      "was": "Aktienrückkauf von bis zu 12 Mrd. Euro bis Ende 2028",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Rückkaufvolumen",
+      "zielwert": "bis 12 Mrd. EUR",
+      "zahl": 12000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "Programm gestartet am 28.01.2026",
+      "status": "auf_kurs",
+      "status_grund": "Allein im 3. Quartal 2026 kaufte ASML eigene Aktien für rund 4,1 Mrd. Euro zurück.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+        "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
+        "datum": "2026-10-14"
+      }
+    },
+    {
+      "was": "Treibhausgas-neutral für Scope 1 und 2 bis 2025",
+      "kategorie": "klima",
+      "kennzahl": "Netto-CO2e Scope 1 und 2",
+      "zielwert": "neutral (0 kt)",
+      "zahl": 0,
+      "einheit": "kt CO2e",
+      "zieljahr": 2025,
+      "ausgang": "2024: 33 kt netto",
+      "status": "erreicht",
+      "status_grund": "Im Jahresbericht 2025 meldet ASML 0 kt Netto-Emissionen für Scope 1 und 2.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+        "titel": "ASML Annual Report 2025 (Form 20-F)",
+        "datum": "2026-02-25"
+      }
+    },
+    {
+      "was": "Brutto-Emissionen Scope 1 und 2 bis 2030 um 75 % senken (SBTi-Ziel, Basis 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Brutto-CO2e Scope 1 und 2",
+      "zielwert": "-75 %",
+      "zahl": 75,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2019: 60 kt",
+      "status": "auf_kurs",
+      "status_grund": "Bis 2025 sanken die Brutto-Emissionen schon um 56 % auf 26 kt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+        "titel": "ASML Annual Report 2025 (Form 20-F)",
+        "datum": "2026-02-25"
+      }
+    },
+    {
+      "was": "Treibhausgas-neutral über die ganze Wertschöpfungskette bis 2040",
+      "kategorie": "klima",
+      "kennzahl": "Netto-CO2e Scope 3",
+      "zielwert": "neutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2040,
+      "ausgang": "2025: 11,5 Mt netto Scope 3",
+      "status": "unklar",
+      "status_grund": "Scope 3 sank nur leicht von 12,0 Mt (2024) auf 11,5 Mt (2025), das Ziel ist noch weit.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+        "titel": "ASML Annual Report 2025 (Form 20-F)",
+        "datum": "2026-02-25"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 12000000000,
+      "waehrung": "EUR",
+      "jahr": 2028,
+      "zeitraum": "28.01.2026 bis 31.12.2028",
+      "text": "ASML will bis Ende 2028 eigene Aktien für bis zu 12 Mrd. Euro zurückkaufen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/pressreleasefinancialresul.htm",
+        "titel": "ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025",
+        "datum": "2026-01-28"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 1200000000,
+      "waehrung": "EUR",
+      "jahr": 2026,
+      "zeitraum": "4. Quartal 2026",
+      "text": "Für das 4. Quartal 2026 plant ASML Forschungskosten von rund 1,2 Mrd. Euro.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+        "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
+        "datum": "2026-10-14"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-06-10",
+      "genau": true,
+      "art": "kapitalmarkttag",
+      "was": "Kapitalmarkttag: ASML aktualisiert seine langfristigen Ziele (bisher Ziele für 2030)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/presentationinvestorrela.htm",
+        "titel": "ASML 2026 second-quarter results – Investor presentation",
+        "datum": "2026-07-15"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "NL",
+      "ort": "Eindhoven (Brainport Industries Campus Nord)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Seit September 2026 baut ASML einen zweiten Industrie-Campus mit Platz für bis zu 20.000 Arbeitsplätze, die ersten Gebäude sollen 2029 öffnen.",
+      "quelle": {
+        "url": "https://www.dutchnews.nl/2026/09/asml-begins-building-new-20000-workplace-eindhoven-campus/",
+        "titel": "ASML begins building new 20,000-workplace Eindhoven campus",
+        "datum": "2026-09-08"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

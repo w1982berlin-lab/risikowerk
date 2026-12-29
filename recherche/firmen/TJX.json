@@ -1,0 +1,286 @@
+{
+  "ticker": "TJX",
+  "name": "TJX Companies",
+  "stand": "2026-12-28",
+  "kurzprofil": "TJX ist der größte Off-Price-Händler der Welt (T.J. Maxx, Marshalls, HomeGoods, Winners, TK Maxx) und verkauft Markenkleidung und Wohnartikel deutlich unter dem normalen Ladenpreis. Geld verdient TJX mit über 5.300 Läden in den USA, Kanada, Europa und Australien sowie etwas Online-Handel.",
+  "interessen": [
+    "Neue Läden (Ziel 7.500)",
+    "Off-Price-Einkauf von Markenware",
+    "Marmaxx-Erholung",
+    "Auslandsgeschäft Kanada/Europa/Australien",
+    "Aktienrückkäufe und Dividende"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "TJX hat das langfristige Ziel auf 7.500 Läden weltweit erhöht (bisher 5.349 Läden). Die Firma will weiter Marktanteile gewinnen und ab dem nächsten Geschäftsjahr jährlich rund 4 % mehr Läden eröffnen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+          "titel": "The TJX Companies, Inc. Form 10-Q für das Quartal bis 31.10.2026 (SEC)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/a-decade-ago-1000-in-tjx-companies-would-have-become-more-than-4000-even-with-shares-down-more-than-7-this-year/",
+          "titel": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz um 6 % auf 16,0 Mrd. US-Dollar, die vergleichbaren Umsätze um 4 %; Umsatz, Marge und Gewinn je Aktie (1,39 US-Dollar, +9 %) lagen über dem eigenen Plan. Ohne Zoll-Rückerstattungen stieg der Gewinn je Aktie um 5 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/18/why-tjx-companies-stock-jumped-10-today/",
+          "titel": "Why TJX Companies Stock Jumped 10% Today - The Motley Fool",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/11/18/off-price-retailer-tjx-keeps-its-promise-and-the-stock-soars-were-satisfied-for-now.html",
+          "titel": "Off-price retailer TJX keeps its promise and the stock soars. We're satisfied, for now - CNBC",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für das Geschäftsjahr 2027 plant TJX Investitionen von rund 2,2 bis 2,3 Mrd. US-Dollar, vor allem für Umbau und Renovierung von Läden, neue Läden, Verteilzentren, Büros und IT. Bezahlt wird aus eigenem Geld.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+          "titel": "The TJX Companies, Inc. Form 10-Q für das Quartal bis 31.10.2026 (SEC)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Ernie Herrman bleibt CEO. Gruppen-Präsident Kenneth Canestrari ist ab 31. Januar 2027 keine Führungskraft (Executive Officer) mehr und geht am 30. April 2027 in Ruhestand – ein geplanter Übergang.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000054/tjx-20261015.htm",
+          "titel": "The TJX Companies, Inc. Form 8-K Item 5.02 (Kenneth Canestrari, Ruhestand) (SEC)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine neuen großen Übernahmen. TJX hält weiter 49 % am mexikanischen Off-Price-Händler MOS (über 200 Läden) und 35 % an Brands for Less (über 100 Läden, vor allem VAE und Saudi-Arabien).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+          "titel": "The TJX Companies, Inc. Form 10-Q für das Quartal bis 31.10.2026 (SEC)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Kein Stellenabbau gemeldet. Einen Teil der Zoll-Rückerstattungen gibt TJX als Prämien an Mitarbeiter weiter (167 Mio. US-Dollar in den ersten neun Monaten).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+          "titel": "The TJX Companies, Inc. Form 10-Q für das Quartal bis 31.10.2026 (SEC)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal kamen 64 Läden dazu, insgesamt sind es 5.349. Für das Weihnachtsgeschäft setzt TJX auf Geschenkartikel und mehrmals pro Woche frische Ware in Läden und online.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/11/18/off-price-retailer-tjx-keeps-its-promise-and-the-stock-soars-were-satisfied-for-now.html",
+          "titel": "Off-price retailer TJX keeps its promise and the stock soars. We're satisfied, for now - CNBC",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Nach den guten Quartalszahlen am 18. November stieg die Aktie um fast 11 %. Trotzdem lag sie am 21. Dezember auf Ein-Jahres-Sicht 8,97 % im Minus, belastet von schwächeren Marmaxx-Umsätzen und höheren Frachtkosten.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/11/18/off-price-retailer-tjx-keeps-its-promise-and-the-stock-soars-were-satisfied-for-now.html",
+          "titel": "Off-price retailer TJX keeps its promise and the stock soars. We're satisfied, for now - CNBC",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/18/why-tjx-companies-stock-jumped-10-today/",
+          "titel": "Why TJX Companies Stock Jumped 10% Today - The Motley Fool",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/a-decade-ago-1000-in-tjx-companies-would-have-become-more-than-4000-even-with-shares-down-more-than-7-this-year/",
+          "titel": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Laut Quartalsbericht gibt es nur die üblichen Rechtsstreitigkeiten aus dem normalen Geschäft. Größere Klagen oder Strafen wurden nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+          "titel": "The TJX Companies, Inc. Form 10-Q für das Quartal bis 31.10.2026 (SEC)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Der größte Teil der Läden liegt in den USA (T.J. Maxx, Marshalls, HomeGoods); TJX Canada und TJX International liefen zuletzt stark. TJX kauft bei mehr als 21.000 Lieferanten in über 100 Ländern ein, hängt also nicht an einzelnen Lieferanten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/a-decade-ago-1000-in-tjx-companies-would-have-become-more-than-4000-even-with-shares-down-more-than-7-this-year/",
+          "titel": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Nach dem Urteil des Obersten US-Gerichts gegen die IEEPA-Zölle bekam TJX in neun Monaten 463 Mio. US-Dollar Zoll-Rückerstattung (bezahlt hatte die Firma rund 490 Mio.). Weitere Zölle, z. B. auf Waren aus China, und steigende Fracht- und Treibstoffkosten bleiben ein Risiko.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+          "titel": "The TJX Companies, Inc. Form 10-Q für das Quartal bis 31.10.2026 (SEC)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://wwd.com/sourcing-journal/industry-news/freight-costs-force-analysts-to-cut-targets-on-off-price-1239391663/",
+          "titel": "Freight Costs Force Bank of America to Cut Target Price on Off-Price - Sourcing Journal (WWD)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Wichtigste Konkurrenten sind die Off-Price-Händler Ross Stores und Burlington, die ebenfalls wachsen. TJX setzt auf das Einkaufserlebnis im Laden ('Schatzsuche'); zu KI wurde keine wichtige Meldung gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/11/18/off-price-retailer-tjx-keeps-its-promise-and-the-stock-soars-were-satisfied-for-now.html",
+          "titel": "Off-price retailer TJX keeps its promise and the stock soars. We're satisfied, for now - CNBC",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ross-stores-rost-stock-170122810.html",
+          "titel": "Why Is Ross Stores (ROST) Stock Up Today? Burlington Earnings Lift Off-Price Rivals - Yahoo Finance (GuruFocus)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das ganze Geschäftsjahr 2027 erwartet TJX nun 4 % mehr vergleichbaren Umsatz und einen Gewinn je Aktie von 5,33 bis 5,36 US-Dollar (bereinigt 5,17 bis 5,20). Im 4. Quartal sollen die vergleichbaren Umsätze um 2 bis 3 % steigen; höhere Treibstoffkosten sind eingerechnet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/11/18/off-price-retailer-tjx-keeps-its-promise-and-the-stock-soars-were-satisfied-for-now.html",
+          "titel": "Off-price retailer TJX keeps its promise and the stock soars. We're satisfied, for now - CNBC",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Bank of America bleibt bei 'Kaufen' (Kursziel 170 US-Dollar), senkte wegen höherer Frachtkosten aber das Kursziel leicht; Bernstein rät ebenfalls zum Kauf, Wells Fargo zum Halten. Der CNBC Investing Club behält 'Halten' mit Kursziel 180 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/TJX-N/pressreleases/9325176/bank-of-america-securities-remains-a-buy-on-tjx-companies-tjx/",
+          "titel": "Bank of America Securities Remains a Buy on TJX Companies (TJX) - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://wwd.com/sourcing-journal/industry-news/freight-costs-force-analysts-to-cut-targets-on-off-price-1239391663/",
+          "titel": "Freight Costs Force Bank of America to Cut Target Price on Off-Price - Sourcing Journal (WWD)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/11/18/off-price-retailer-tjx-keeps-its-promise-and-the-stock-soars-were-satisfied-for-now.html",
+          "titel": "Off-price retailer TJX keeps its promise and the stock soars. We're satisfied, for now - CNBC",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Solide, wachsende Firma: Quartal über Plan, mehr Läden geplant und viel Geld für Aktionäre. Risiken sind höhere Fracht- und Treibstoffkosten, Zölle, die schwächere Marmaxx-Sparte und eine eher hohe Bewertung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+          "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+          "titel": "The TJX Companies, Inc. Form 10-Q für das Quartal bis 31.10.2026 (SEC)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/11/18/off-price-retailer-tjx-keeps-its-promise-and-the-stock-soars-were-satisfied-for-now.html",
+          "titel": "Off-price retailer TJX keeps its promise and the stock soars. We're satisfied, for now - CNBC",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/a-decade-ago-1000-in-tjx-companies-would-have-become-more-than-4000-even-with-shares-down-more-than-7-this-year/",
+          "titel": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (SEC 8-K/10-Q, Pressemitteilung, CNBC, 24/7 Wall St., WWD, Globe and Mail/TipRanks); fast alle Zahlen stehen im Seitentext. Die Analysten-Zahlen (Kursziel 170 US-Dollar, Bernstein, Wells Fargo) stehen im TipRanks-Nachdruck selbst. Korrigiert wurden die Kursangabe seit Jahresbeginn und zwei ungenaue Formulierungen.",
+    "gestrichen": [
+      "Nachrichten: 'seit Jahresbeginn rund 8 % im Minus' – im Text steht nur Ein-Jahres-Rendite −8,97 %, ersetzt",
+      "Stellen: 'mit neuen Läden entstehen zusätzliche Stellen' – eigene Schlussfolgerung, in keiner Quelle",
+      "Führung: 'kein Vorstandsmitglied mehr' – Quelle sagt 'executive officer', umformuliert",
+      "Ziele: CNBC-Quelle entfernt – enthält keine der Ziel-Aussagen"
+    ]
+  }
+}

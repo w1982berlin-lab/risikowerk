@@ -1,0 +1,218 @@
+{
+  "ticker": "RR.L",
+  "name": "Rolls-Royce Holdings",
+  "stand": "2026-12-28",
+  "kurzprofil": "Rolls-Royce Holdings ist ein britischer Hersteller von Flugzeugtriebwerken (vor allem für Großraumjets), Militärantrieben und mtu-Motoren für Stromerzeugung. Geld verdient die Firma besonders mit Wartungsverträgen, die pro Flugstunde bezahlt werden.",
+  "interessen": [
+    "Triebwerke für Großraumflugzeuge",
+    "Wartung pro Flugstunde",
+    "Notstrom- und Gasmotoren für Rechenzentren",
+    "Kleine Atomreaktoren (SMR)",
+    "U-Boot-Reaktoren (AUKUS)",
+    "Aktienrückkauf"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Rolls-Royce will zwischen 2026 und 2028 eigene Aktien für 7–9 Mrd. Pfund zurückkaufen und die Mittelfrist-Ziele im Februar 2027 neu festlegen. Mit einem Triebwerks-Demonstrator will die Firma wieder ins Geschäft mit Mittelstreckenjets einsteigen.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im ersten Halbjahr stieg der bereinigte operative Gewinn um 46 % auf 2,5 Mrd. Pfund, die Marge lag bei 22,5 %. Die Jahresprognose wurde angehoben und im November bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/30-07-2026-rr-holdings-plc-2026-half-year-results.aspx",
+          "titel": "Rolls-Royce Holdings Plc 2026 Half Year Results - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-07-30"
+        },
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Mit der britischen Regierung ist ein 10-jähriges Forschungsprogramm über 2,5 Mrd. Pfund für neue Gasturbinen geplant. Außerdem arbeitet Rolls-Royce mit Partnern an einem Triebwerks-Demonstrator, der bald am Boden getestet werden soll.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Tufan Erginbilgic führt Rolls-Royce weiter und treibt den Umbau voran.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine großen Zukäufe oder Verkäufe gemeldet. Rolls-Royce plant eine Partnerschaft mit Reliance Industries für ein Kampfjet-Triebwerk in Indien.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Der Ausbau des U-Boot-Reaktor-Standorts Raynesway in Derby soll 1.170 Fachkräfte-Stellen schaffen.",
+      "quellen": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crd618ldw781o",
+          "titel": "Rolls-Royce signs £600m submarine site expansion deal - BBC News",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Das Frachtflugzeug Airbus A350F, das nur mit dem Trent XWB-97 fliegt, hatte im September seinen Erstflug; über 100 Maschinen sind bestellt. Bei mtu-Gasmotoren haben sich die Aufträge durch Rechenzentren fast verdreifacht.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Im November kündigte Rolls-Royce einen schnelleren Aktienrückkauf von 1,5 Mrd. Pfund an. Im Dezember folgte ein Auftrag des Verteidigungsministeriums über 600 Mio. Pfund für den Ausbau des U-Boot-Reaktor-Werks.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crd618ldw781o",
+          "titel": "Rolls-Royce signs £600m submarine site expansion deal - BBC News",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu wichtigen Klagen oder Strafen gegen die Firma gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Der größte Teil des Gewinns hängt an Großraumjets und deren Flugstunden. Hohe Treibstoffpreise haben die Flugstunden in einigen Regionen vorübergehend gedämpft.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Rolls-Royce profitiert von Staatsaufträgen (U-Boote, kleine Atomreaktoren in Wylfa mit 2,5 Mrd. Pfund Staatsgeld). Der Nahost-Konflikt und hohe Treibstoffpreise sind ein Risiko für die Luftfahrt.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+          "titel": "Small modular nuclear reactors and who pays - CNBC",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crd618ldw781o",
+          "titel": "Rolls-Royce signs £600m submarine site expansion deal - BBC News",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Bei Großraumjets wächst der Anteil von Rolls-Royce an der Flotte. Der KI-Boom hilft über Notstrom- und Gasmotoren für Rechenzentren; ein großer Vertrag mit einem Hyperscaler steht kurz vor dem Abschluss.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Rolls-Royce 4,7–4,9 Mrd. Pfund bereinigten operativen Gewinn und 3,8–4,0 Mrd. Pfund freien Cashflow. Neue Mittelfrist-Ziele sollen im Februar 2027 kommen.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/30-07-2026-rr-holdings-plc-2026-half-year-results.aspx",
+          "titel": "Rolls-Royce Holdings Plc 2026 Half Year Results - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-07-30"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Laut einem Bericht vom 1. Dezember empfehlen 17 von 20 Analysten die Aktie zum Kauf, drei sagen 'Halten'; das mittlere Kursziel liegt bei 17,24 Pfund.",
+      "quellen": [
+        {
+          "url": "https://uk.finance.yahoo.com/news/huge-deals-play-where-analysts-091200378.html",
+          "titel": "With huge new deals in play, here’s where analysts think Rolls-Royce’s share price will be by December 2027 - Yahoo Finance UK (The Motley Fool)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rolls-Royce liefert stark steigende Gewinne, hohe Rückkäufe und volle Auftragsbücher in Luftfahrt, Verteidigung und Stromerzeugung. Risiken sind die Abhängigkeit von Flugstunden, Treibstoffpreise und die bereits hohe Bewertung.",
+      "quellen": [
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+          "titel": "Rolls-Royce Holdings Plc Trading Update: Strong Progress; Buyback Phasing Accelerated - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.rolls-royce.com/media/press-releases/2026/30-07-2026-rr-holdings-plc-2026-half-year-results.aspx",
+          "titel": "Rolls-Royce Holdings Plc 2026 Half Year Results - Rolls-Royce (Pressemitteilung)",
+          "datum": "2026-07-30"
+        },
+        {
+          "url": "https://uk.finance.yahoo.com/news/huge-deals-play-where-analysts-091200378.html",
+          "titel": "With huge new deals in play, here’s where analysts think Rolls-Royce’s share price will be by December 2027 - Yahoo Finance UK (The Motley Fool)",
+          "datum": "2026-12-01"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Ziele, Ergebnisse, Investitionen und Ausblick sind durch Rolls-Royce-Pressemitteilungen (30.07. und 12.11.2026) belegt, BBC, CNBC und Yahoo bestätigen die übrigen Zahlen mit richtigem Datum. Gestrichen wurde nur die Indiana-Investition, die in keiner Quelle steht.",
+    "gestrichen": [
+      "Investitionen: 'In Indiana (USA) wurde eine Investition von 1 Mrd. US-Dollar mit neuen Prüfständen abgeschlossen' – steht in keiner der angegebenen Quellen; ersetzt durch Demonstrator-Angabe aus der Pressemitteilung"
+    ]
+  }
+}

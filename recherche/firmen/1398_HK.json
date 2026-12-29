@@ -1,0 +1,274 @@
+{
+  "ticker": "1398.HK",
+  "name": "ICBC",
+  "stand": "2026-12-28",
+  "kurzprofil": "Die Industrial and Commercial Bank of China (ICBC) ist nach Bilanzsumme die größte Bank der Welt und gehört mehrheitlich dem chinesischen Staat. Geld verdient sie vor allem mit Zinsen aus Krediten an Firmen und Privatkunden in China.",
+  "interessen": [
+    "Kapitalstärkung durch den Staat",
+    "Digitalwirtschaft (staatlicher Internet-Investmentfonds)",
+    "Digitaler Yuan und KI im Bankbetrieb",
+    "Auslandsgeschäft (Afrika, Asien, Europa)",
+    "Kredite für Aktienrückkäufe von Firmen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Keine festen Zahlenziele gefunden. ICBC folgt staatlichen Vorgaben: Kernkapital stärken (100 Mrd. Yuan neue Aktien), die Digitalwirtschaft fördern und den Yuan im Handel, z. B. mit Afrika, stärker nutzen.",
+      "quellen": [
+        {
+          "url": "https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/Announce20261224_2.pdf",
+          "titel": "中国工商银行 向特定对象发行A股股票发行情况报告书 (ICBC: Bericht zur Privatplatzierung)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/121803.pdf",
+          "titel": "中国工商银行 关于对外投资的公告 (ICBC: Investition in China Internet Investment Fund)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/29db482a-d87d-4d79-b422-252cfc0ee53c",
+          "titel": "ICBC completes 100 billion yuan private placement: China's Ministry of Finance subscribes 70 billion yuan to replenish core tier-one capital - BigGo Finance",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.biggo.com/news/3a1d61ce-a60d-45f8-b8d9-52d35d54782c",
+          "titel": "ICBC Plans 10 Billion Yuan Investment from Own Funds to Step Up Push into Internet and Digital Economy - BigGo Finance",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.chinadaily.com.cn/a/202610/27/WS6ae032e9e4b06d4aa0564fca.html",
+          "titel": "ICBC, Standard Bank unveil measures to boost RMB use in China-Africa trade - China Daily",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Gewinn für die Aktionäre um rund 10 % auf 112,0 Mrd. Yuan, in neun Monaten um 5,8 %. Die Zinsmarge lag stabil bei 1,29 %, die Quote fauler Kredite sank leicht auf 1,29 %.",
+      "quellen": [
+        {
+          "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/601398_20261031_57MR.pdf",
+          "titel": "工商银行 2026年第三季度报告 (ICBC Q3-Bericht 2026, SSE)",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46G0BT:0-china-s-icbc-the-world-s-biggest-bank-posts-10-q3-profit-rise/",
+          "titel": "China's ICBC, the world's biggest bank, posts 10% Q3 profit rise - TradingView",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/icbc-sehk-1398-q3-results-001829580.html",
+          "titel": "ICBC (SEHK:1398) Q3 Results Highlight Steady Growth And Lingering NIM Pressure - Yahoo Finance",
+          "datum": "2026-11-01"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "ICBC steckt 10 Mrd. Yuan aus eigenen Mitteln in den staatlichen China Internet Investment Fund (Digitalwirtschaft, KI, Cloud). Weitere große Investitionsprogramme wurden nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/121803.pdf",
+          "titel": "中国工商银行 关于对外投资的公告 (ICBC: Investition in China Internet Investment Fund)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/3a1d61ce-a60d-45f8-b8d9-52d35d54782c",
+          "titel": "ICBC Plans 10 Billion Yuan Investment from Own Funds to Step Up Push into Internet and Digital Economy - BigGo Finance",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1008042756/selected-a-share-announcements-totaling-cny-15-billion-icbc-and",
+          "titel": "Selected A-Share Announcements | Totaling CNY 15 Billion! ICBC and ABC Join Forces to Invest in China Internet Investment Fund - Moomoo",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Wechsel an der Spitze gefunden. Der leitende Vizepräsident Zhang Weiwu wechselt laut Caixin zur China Exim Bank.",
+      "quellen": [
+        {
+          "url": "https://www.caixinglobal.com/2026-12-24/icbc-senior-executive-vice-president-set-to-join-china-exim-bank-102518635.html",
+          "titel": "ICBC Senior Executive Vice President Set to Join China Exim Bank - Caixin Global",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine Übernahmen oder Verkäufe gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Stellenabbau oder Einstellungen bei der chinesischen ICBC gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "ICBC gibt Kredite für Aktienrückkäufe (z. B. an MetaX) und baut Auslands-Kooperationen aus, etwa mit der Metrobank auf den Philippinen.",
+      "quellen": [
+        {
+          "url": "https://www.moomoo.com/news/post/1007311269/metax-plans-up-to-200-million-yuan-share-buyback-with",
+          "titel": "MetaX Plans Up to 200 Million Yuan Share Buyback With ICBC Loan Support - Moomoo",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.gmanetwork.com/news/money/companies/1012803/metrobank-icbc-manila-ink-pact-on-cross-border-banking-for-ph-china-clients/story/",
+          "titel": "Metrobank, ICBC-Manila ink pact on cross-border banking for PH, China clients - GMA Network",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "ICBC hat 100 Mrd. Yuan über neue Aktien eingesammelt, davon 70 Mrd. vom Finanzministerium. Die Bank bleibt in Gruppe 3 der global systemrelevanten Banken.",
+      "quellen": [
+        {
+          "url": "https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/Announce20261224_2.pdf",
+          "titel": "中国工商银行 向特定对象发行A股股票发行情况报告书 (ICBC: Bericht zur Privatplatzierung)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.biggo.com/news/29db482a-d87d-4d79-b422-252cfc0ee53c",
+          "titel": "ICBC completes 100 billion yuan private placement: China's Ministry of Finance subscribes 70 billion yuan to replenish core tier-one capital - BigGo Finance",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.biggo.com/news/65df1bf9-89a6-4c51-a3e7-a20883c5362d",
+          "titel": "Global Systemically Important Bank List Released: ICBC Holds Firm in Group 3, Bank of Communications Still Needs to Close TLAC Gap by 2027 - BigGo Finance",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine Strafen gefunden. Ein britisches Gericht gab der Tochter ICBC Leasing im Streit um Mieten mit SpiceJet recht; Journalisten (ICIJ) berichten kritisch über ICBC-Kredite für chinesische Windkraft-Firmen in Europa.",
+      "quellen": [
+        {
+          "url": "https://www.flightglobal.com/airlines/2026/12/uk-court-rules-in-favour-of-icbc-leasing-over-unpaid-rents-on-seven-spicejet-737s/",
+          "titel": "UK court rules in favour of ICBC Leasing over unpaid rents on seven SpiceJet 737s - FlightGlobal",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.icij.org/investigations/china-capital/how-banking-giant-icbc-helped-chinese-firms-gain-a-foothold-in-europes-wind-market/",
+          "titel": "How banking giant ICBC helped Chinese firms gain a foothold in Europe’s wind market - International Consortium of Investigative Journalists - ICIJ",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "ICBC hängt stark von der Wirtschaft Chinas und vom Staat als Haupteigentümer ab. Analysten sehen weiter Druck auf die Zinsmarge.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/29db482a-d87d-4d79-b422-252cfc0ee53c",
+          "titel": "ICBC completes 100 billion yuan private placement: China's Ministry of Finance subscribes 70 billion yuan to replenish core tier-one capital - BigGo Finance",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/icbc-sehk-1398-q3-results-001829580.html",
+          "titel": "ICBC (SEHK:1398) Q3 Results Highlight Steady Growth And Lingering NIM Pressure - Yahoo Finance",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2026/Announce20261224_2.pdf",
+          "titel": "中国工商银行 向特定对象发行A股股票发行情况报告书 (ICBC: Bericht zur Privatplatzierung)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Der Staat stärkt die Bank mit Kapital: Das Finanzministerium zeichnet 70 Mrd. Yuan neue Aktien. Die Zentralbank unterstützt neue Kreditformen, die an Tageszinsen gekoppelt sind.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/743c3b43-d4a3-418d-8ac2-291a7c48faa8",
+          "titel": "China's Second Round of Major State Bank Capital Raises Clears Key Hurdle: ICBC, Agricultural Bank CNY 260 Billion Private Placements Approved by Shanghai Stock Exchange - BigGo Finance",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.theasianbanker.com/updates-and-articles/pboc-backs-loans-tied-to-overnight-market-rates-icbc-abc-and-picc-advance-capital-raising",
+          "titel": "PBOC backs loans tied to overnight market rates; ICBC, ABC and PICC advance capital raising - The Asian Banker",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Laut ICBC-Präsident tragen Geschäftsbanken eine größere KI-Last als Zentralbanken. Bei Gewicht im Index wurde ICBC von CXMT überholt.",
+      "quellen": [
+        {
+          "url": "https://www.scmp.com/business/banking-finance/article/3371521/commercial-lenders-shouldering-heavier-ai-burden-central-banks-icbc-president",
+          "titel": "Commercial lenders facing heavier AI burden than central banks: ICBC president - South China Morning Post",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.globaltimes.cn/page/202610/1373147.shtml",
+          "titel": "CXMT overtakes ICBC to become top weight in Shanghai Composite Index - Global Times",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": null,
+      "text": "ICBC veröffentlicht keine Prognose; nichts Belastbares gefunden.",
+      "quellen": []
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Goldman Sachs stufte ICBC auf 'Kaufen' hoch (stärkeres Kapital, mehr Dividende). JPMorgan bleibt bei 'Overweight' und hob das Kursziel auf 9,2 HKD.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/d4521735-1dd3-4897-b1c3-71416c16b9c7",
+          "titel": "Goldman Sachs Turns Bullish on Chinese Bank Stocks: Sees ~8% Total Return in 2027, Upgrades ICBC to Buy - BigGo Finance",
+          "datum": "2026-12-13"
+        },
+        {
+          "url": "https://finance.biggo.com/news/04390d19-f920-4e46-8ba2-b96a05225381",
+          "titel": "JPMorgan Raises ICBC Price Target to HK$9.2, Bullish on Credit Cost Improvement Lifting Three-Year Earnings - BigGo Finance",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Sehr große, stabile Staatsbank mit steigendem Gewinn, stabiler Zinsmarge, frischem Kapital und besseren Analysten-Urteilen. Dagegen stehen die Abhängigkeit von Chinas Wirtschaft und vom Staat sowie keine eigene Prognose.",
+      "quellen": [
+        {
+          "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/601398_20261031_57MR.pdf",
+          "titel": "工商银行 2026年第三季度报告 (ICBC Q3-Bericht 2026, SSE)",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N46G0BT:0-china-s-icbc-the-world-s-biggest-bank-posts-10-q3-profit-rise/",
+          "titel": "China's ICBC, the world's biggest bank, posts 10% Q3 profit rise - TradingView",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://finance.biggo.com/news/29db482a-d87d-4d79-b422-252cfc0ee53c",
+          "titel": "ICBC completes 100 billion yuan private placement: China's Ministry of Finance subscribes 70 billion yuan to replenish core tier-one capital - BigGo Finance",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/icbc-sehk-1398-q3-results-001829580.html",
+          "titel": "ICBC (SEHK:1398) Q3 Results Highlight Steady Growth And Lingering NIM Pressure - Yahoo Finance",
+          "datum": "2026-11-01"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "29 Google-Links durch Original-URLs ersetzt; Zahlen mit dem Q3-Bericht 2026 (SSE) und ICBC-Pflichtmitteilungen (Fonds-Investition, Privatplatzierung) abgeglichen und Primärquellen ergänzt. 'Zinsmarge unter Druck' korrigiert (Marge laut Q3-Bericht stabil, +1 Basispunkt).",
+    "gestrichen": [
+      "ziele_erreicht: 'Zinsmarge steht weiter unter Druck' – laut Q3-Bericht Zinsmarge 1,29 %, +1 Basispunkt (stabil)",
+      "ziele_erreicht: Investing.com-Transkript entfernt – nicht abrufbar, durch Q3-Bericht ersetzt",
+      "fuehrung: Aussage von Liao Lin zum digitalen Yuan – stammt vom Juni 2026 (älter als 90 Tage), Quelle nennt ihn 'President' statt Chairman",
+      "nachrichten_90t: 50 Mrd. Yuan Ergänzungskapital-Anleihen – Quelle (MarketScreener) nicht abrufbar",
+      "politik: 'nutzt sie für politische Ziele, etwa Kredite für Aktienrückkäufe' – in den Quellen nicht belegt"
+    ]
+  }
+}

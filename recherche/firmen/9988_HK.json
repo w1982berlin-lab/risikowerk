@@ -1,0 +1,249 @@
+{
+  "ticker": "9988.HK",
+  "name": "Alibaba",
+  "stand": "2026-12-28",
+  "kurzprofil": "Alibaba betreibt Chinas größte Online-Marktplätze (Taobao, Tmall), Schnell-Lieferdienste und die führende chinesische Cloud. Geld kommt aus Händler-Gebühren und Werbung, Cloud- und KI-Diensten.",
+  "interessen": [
+    "KI-Cloud",
+    "Qwen-KI-Modelle",
+    "eigene KI-Chips (T-Head)",
+    "Schnell-Lieferung (Quick Commerce)",
+    "KI-Agenten"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Alibaba setzt auf 'KI + Cloud' und will die Gewinne im Online-Handel stabil halten. Die Investitionen in KI sollen diszipliniert bleiben, Ziel ist wieder ein positiver freier Geldfluss.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im Quartal bis September 2026 stieg der Umsatz um 10 % auf 271,5 Mrd. Yuan, die Cloud-Sparte wuchs um 53 %. Der Umsatz mit Händler-Werbung (Kundenmanagement) fiel aber um 5 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-44-wu-now-134745205.html",
+          "titel": "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \"the Second Half of 2028\" - Yahoo Finance (TIKR)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Die Investitionen stiegen um 60 % auf 50,5 Mrd. Yuan, vor allem für KI-Rechenzentren. Dadurch floss im Quartal freier Geldfluss von minus 34,5 Mrd. Yuan ab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-44-wu-now-134745205.html",
+          "titel": "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \"the Second Half of 2028\" - Yahoo Finance (TIKR)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/03/why-is-alibaba-stock-falling-despite-its-booming-ai-business/",
+          "titel": "Why Is Alibaba Stock Falling Despite Its Booming AI Business? - The Motley Fool",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Eddie Wu bleibt Chef, Toby Xu Finanzchef. Ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Alibaba hat bei der Hongkonger Börse die Abspaltung und eigene Börsennotierung der Chip-Tochter T-Head beantragt; T-Head soll Tochter bleiben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926124859/tm2629456d1_ex99-1.htm",
+          "titel": "Alibaba Group: Proposed Spin-off and Separate Listing of T-Head on the Main Board of the Stock Exchange of Hong Kong (6-K, Exhibit 99.1)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungsplänen seit Ende September 2026 gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu sind das KI-Modell Qwen4-Max, die Agenten-Plattform QwenWork und der persönliche Agent Qwen Go!. Die Chip-Tochter T-Head zeigte den KI-Chip Zhenwu V900.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-44-wu-now-134745205.html",
+          "titel": "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \"the Second Half of 2028\" - Yahoo Finance (TIKR)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Die Aktie fiel 2026 laut Bericht um 44 %, weil die hohen KI-Ausgaben den Geldfluss belasten. Positiv: Apple will seine KI-Funktionen in China laut Bericht im Dezember mit Alibabas Qwen-Modell starten.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-44-wu-now-134745205.html",
+          "titel": "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \"the Second Half of 2028\" - Yahoo Finance (TIKR)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/03/why-is-alibaba-stock-falling-despite-its-booming-ai-business/",
+          "titel": "Why Is Alibaba Stock Falling Despite Its Booming AI Business? - The Motley Fool",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Laut Wall-Street-Journal-Bericht deuten öffentliche Code-Dateien von Alibaba auf in China verbotene Nvidia-Chips hin. Eine Strafe ist bisher nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj",
+          "titel": "AI agent spots banned Nvidia chips in Alibaba’s code, researcher says - The Next Web",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Alibaba verdient sein Geld fast nur in China; der Handel in China ist noch der größte Teil des Umsatzes und schwächelt. Für KI fehlt der Zugang zu den besten US-Chips.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-44-wu-now-134745205.html",
+          "titel": "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \"the Second Half of 2028\" - Yahoo Finance (TIKR)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/03/why-is-alibaba-stock-falling-despite-its-booming-ai-business/",
+          "titel": "Why Is Alibaba Stock Falling Despite Its Booming AI Business? - The Motley Fool",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -2,
+      "text": "Neue US-Regeln sperren das Mieten von Spitzen-Chips im Ausland; laut Chef treffen sie die Produkte im nächsten Jahr. Alibaba verlagert darum Teile seines Nvidia-Budgets auf chinesische Chips.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-44-wu-now-134745205.html",
+          "titel": "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \"the Second Half of 2028\" - Yahoo Finance (TIKR)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+          "titel": "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters via Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Alibaba gehört mit Qwen und eigener Cloud zu Chinas KI-Führern, die Cloud-Umsätze mit KI wachsen dreistellig. Im Handel ist die Konkurrenz hart, und die Chip-Versorgung bremst.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/03/why-is-alibaba-stock-falling-despite-its-booming-ai-business/",
+          "titel": "Why Is Alibaba Stock Falling Despite Its Booming AI Business? - The Motley Fool",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-group-holding-baba-commits-130930541.html",
+          "titel": "Alibaba Group Holding (BABA) Commits To More Than 2 Million AI Chips - Yahoo Finance",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Alibaba nennt keine genaue Umsatz-Prognose, will aber wieder positiven freien Geldfluss erreichen. Laut Reuters nannte Chef Wu für das nächste Jahr 30 % bis 45 % Cloud-Wachstum als mögliches Ziel und für 2028 wieder 50 % oder mehr.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.rte.ie/news/business/2026/1119/1599869-alibaba-quarterly-results/",
+          "titel": "Alibaba tops revenue estimates on AI cloud growth; profit up on investment gains (Reuters) - RTÉ",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gemischt: Goldman Sachs führt die Aktie mit 'Kaufen' und Kursziel 160 $, Arete stufte auf 'Neutral' mit Kursziel 96 $ ab.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/alibaba-stock-goldman-lists-buy-rating-usd-160-target/70657166",
+          "titel": "Alibaba stock: Goldman lists Buy rating, USD 160 target - AD HOC NEWS",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/alibaba-stock-arete-cuts-rating-to-neutral-sets-96-target/70678164",
+          "titel": "Alibaba stock: Arete cuts rating to Neutral, sets $96 target - AD HOC NEWS",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Starke KI-Cloud und neue Produkte (Bereiche 10, 15), aber sehr hohe Ausgaben mit negativem Geldfluss, schwacher China-Handel und harte US-Chip-Regeln (11, 18, 19). Darum 0.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "titel": "Alibaba Group: Announcement of the September Quarter 2026 Results and Interim Results (6-K, Exhibit 99.1, HKEX-Mitteilung)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-44-wu-now-134745205.html",
+          "titel": "Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in \"the Second Half of 2028\" - Yahoo Finance (TIKR)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+          "titel": "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters via Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Quartalszahlen stehen im 6-K; das Cloud-Ziel von 30–45 % ist jetzt mit einem Reuters-Text (RTÉ) belegt. Das Datum 'positiver Geldfluss im 2. Halbjahr 2028' stand nur in einem TIKR-Artikel und wurde gestrichen; die Apple-Aussage wurde vorsichtiger formuliert.",
+    "gestrichen": [
+      "ausblick: positiver freier Geldfluss 'im zweiten Halbjahr 2028' – nur in einem TIKR-Artikel (Yahoo), keine Firmenquelle oder zweite Quelle; gestrichen",
+      "ausblick: Quelle TIKR/Yahoo für 30–45 % Cloud-Wachstum – ersetzt durch Reuters (RTÉ)",
+      "nachrichten_90t: 'Apples KI-Funktionen in China laufen mit Qwen' – Quelle spricht nur vom geplanten Start im Dezember; umformuliert"
+    ]
+  }
+}

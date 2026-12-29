@@ -1,0 +1,118 @@
+{
+  "ticker": "PLTR",
+  "name": "Palantir",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 zwischen 8,530 und 8,534 Mrd. US-Dollar",
+      "kategorie": "umsatz",
+      "kennzahl": "Jahresumsatz 2026",
+      "zielwert": "8,530–8,534 Mrd. USD",
+      "zahl": 8534000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: Umsatz 2,313 Mrd. USD (+96 % zum Vorjahr)",
+      "status": "auf_kurs",
+      "status_grund": "Palantir hob die Jahresprognose im November 2026 an, erstmals lag ein Quartalsumsatz über 2 Mrd. US-Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+        "titel": "Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises FY 2026 Revenue Guidance",
+        "datum": "2026-11-02"
+      }
+    },
+    {
+      "was": "Umsatz im 4. Quartal 2026 zwischen 2,649 und 2,653 Mrd. US-Dollar",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q4 2026",
+      "zielwert": "2,649–2,653 Mrd. USD",
+      "zahl": 2653000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 2,313 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Das Wachstum lag im 3. Quartal bei 20 % zum Vorquartal, die Zahlen für Q4 kommen Anfang 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+        "titel": "Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises FY 2026 Revenue Guidance",
+        "datum": "2026-11-02"
+      }
+    },
+    {
+      "was": "US-Firmenkunden-Umsatz 2026 über 3,559 Mrd. US-Dollar (mindestens +143 %)",
+      "kategorie": "kunden",
+      "kennzahl": "Umsatz mit US-Firmenkunden",
+      "zielwert": "> 3,559 Mrd. USD",
+      "zahl": 3559000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: US-Firmenkunden-Umsatz +148 % zum Vorjahr",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 wuchs das Geschäft mit US-Firmen um 148 % und die Prognose wurde angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+        "titel": "Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises FY 2026 Revenue Guidance",
+        "datum": "2026-11-02"
+      }
+    },
+    {
+      "was": "Bereinigter operativer Gewinn 2026 zwischen 5,245 und 5,249 Mrd. US-Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes operatives Ergebnis",
+      "zielwert": "5,245–5,249 Mrd. USD",
+      "zahl": 5249000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 1,427 Mrd. USD (62 % Marge)",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal lag die bereinigte operative Marge bei 62 %, die Prognose wurde erhöht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+        "titel": "Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises FY 2026 Revenue Guidance",
+        "datum": "2026-11-02"
+      }
+    },
+    {
+      "was": "Bereinigter freier Cashflow 2026 zwischen 4,8 und 5,0 Mrd. US-Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigter freier Cashflow",
+      "zielwert": "4,8–5,0 Mrd. USD",
+      "zahl": 5000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 1,216 Mrd. USD (53 % Marge)",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal flossen 1,216 Mrd. US-Dollar freier Cashflow, die Prognose wurde angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+        "titel": "Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises FY 2026 Revenue Guidance",
+        "datum": "2026-11-02"
+      }
+    },
+    {
+      "was": "In jedem Quartal 2026 nach US-Rechnungslegung (GAAP) Gewinn machen",
+      "kategorie": "gewinn",
+      "kennzahl": "GAAP-Betriebsergebnis und Nettogewinn je Quartal",
+      "zielwert": "positiv in jedem Quartal",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: GAAP-Nettogewinn 1,128 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Auch im 3. Quartal 2026 gab es einen GAAP-Gewinn von 1,128 Mrd. US-Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+        "titel": "Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y and Revenue Growth of 96% Y/Y; Raises FY 2026 Revenue Guidance",
+        "datum": "2026-11-02"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

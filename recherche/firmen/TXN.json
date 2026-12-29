@@ -1,0 +1,206 @@
+{
+  "ticker": "TXN",
+  "name": "Texas Instruments",
+  "stand": "2026-12-28",
+  "kurzprofil": "Texas Instruments stellt analoge Chips (z. B. für Stromversorgung) und eingebettete Prozessoren her, die in Industrieanlagen, Autos, Rechenzentren und vielen Geräten stecken. Die Firma fertigt größtenteils in eigenen Werken in den USA.",
+  "interessen": [
+    "Eigene Chipfabriken in den USA",
+    "Industrie- und Autochips",
+    "Rechenzentren (Stromversorgung)",
+    "Drahtlose Verbindung/IoT (Übernahme von Silicon Labs)",
+    "Analog-Chips (größter Umsatzteil)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "TI will die eigene Fertigung in den USA weiter ausbauen; der Plan umfasst über 60 Mrd. Dollar Investitionen in mehreren Bundesstaaten. Für das 4. Quartal peilt TI 5,80 bis 6,30 Mrd. Dollar Umsatz an.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+          "titel": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal (Yahoo Finance)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz um 28 % auf 6,06 Mrd. Dollar, der Gewinn je Aktie lag bei 2,62 Dollar. Das Analog-Geschäft wuchs um 32 %, sein Betriebsgewinn um 69 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "In den letzten zwölf Monaten investierte TI etwa 2,6 Mrd. Dollar in Anlagen und erzielte 8,42 Mrd. Dollar freien Geldfluss. Langfristig gehört TI zu einem US-Ausbauplan von über 60 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+          "titel": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal (Yahoo Finance)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Haviv Ilan ist Vorsitzender und Chef; kein Wechsel an der Spitze in den letzten 90 Tagen gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "TI hat im Februar 2026 vereinbart, Silicon Labs für 7,5 Mrd. Dollar zu übernehmen, um bei drahtloser Verbindung und IoT stärker zu werden; der Abschluss steht noch aus.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+          "titel": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal (Yahoo Finance)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Wachstum kam breit aus Industrie, Auto und Rechenzentren. Mit Silicon Labs kommen Funkchips für das Internet der Dinge dazu.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+          "titel": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal (Yahoo Finance)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Am 23. November stieg die Aktie um 9,8 %, nachdem Cantor Fitzgerald sie hochgestuft hatte. Anfang Dezember rückten der US-Investitionsplan und die Silicon-Labs-Übernahme in den Fokus.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-stock-jumps-9-170233124.html",
+          "titel": "Texas Instruments Stock Jumps 9.8% on Cantor Fitzgerald Upgrade on Nov. 23 (Yahoo Finance)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+          "titel": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal (Yahoo Finance)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "TI ist über viele Kunden und Branchen verteilt; das Geschäft hängt aber am Zyklus von Industrie und Autoindustrie.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Rechenzentren für KI gehören zu den Wachstumsfeldern von TI.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+          "titel": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal (Yahoo Finance)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 4. Quartal erwartet TI 5,80 bis 6,30 Mrd. Dollar Umsatz und 2,45 bis 2,79 Dollar Gewinn je Aktie – etwa auf Höhe des starken 3. Quartals.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Cantor Fitzgerald stufte TI hoch und hob das Kursziel auf 385 Dollar; die Aktie stieg am selben Tag um 9,8 % auf 289,55 Dollar.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-stock-jumps-9-170233124.html",
+          "titel": "Texas Instruments Stock Jumps 9.8% on Cantor Fitzgerald Upgrade on Nov. 23 (Yahoo Finance)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Kräftige Erholung mit 28 % Umsatzplus, hohem Geldfluss und einer Übernahme für mehr Wachstum. Risiko bleibt der Chipzyklus nach der starken Erholung – insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm",
+          "titel": "TI reports Q3 2026 financial results and shareholder returns (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/texas-instruments-txn-commits-60-141224751.html",
+          "titel": "Texas Instruments (TXN) Commits $60 Billion To US Chips And A $7.5 Billion Deal (Yahoo Finance)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-stock-jumps-9-170233124.html",
+          "titel": "Texas Instruments Stock Jumps 9.8% on Cantor Fitzgerald Upgrade on Nov. 23 (Yahoo Finance)",
+          "datum": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen in der SEC-Mitteilung zum 3. Quartal und bei Yahoo bestätigt. Die Investitionssumme '2,58 Mrd.' stand so nicht in der Quelle (dort 2,6 Mrd.) und wurde korrigiert. Die Silicon-Labs-Übernahme stammt aus einer schwachen Zusammenfassung; die SEC-Unterlagen bestätigen aber einen Übernahmevertrag vom Februar 2026.",
+    "gestrichen": [
+      "investitionen: '2,58 Mrd. Dollar' – Quelle nennt 2,6 Mrd.; korrigiert",
+      "uebernahmen: Zeitpunkt ergänzt (Vertrag Februar 2026 laut SEC-Formular 425/8-K, noch nicht abgeschlossen)"
+    ]
+  }
+}

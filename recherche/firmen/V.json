@@ -1,0 +1,205 @@
+{
+  "ticker": "V",
+  "name": "Visa",
+  "stand": "2026-12-28",
+  "kurzprofil": "Visa betreibt das weltweit größte Kartenzahlungs-Netz. Die Firma verdient Gebühren an jeder Zahlung, besonders an Zahlungen über Landesgrenzen.",
+  "interessen": [
+    "Zahlungen durch KI-Agenten (Agentic Commerce)",
+    "Betrugsabwehr / Sicherheit",
+    "Stablecoin-Abwicklung",
+    "Mehrwert-Dienste für Banken und Händler",
+    "Grenzüberschreitende Zahlungen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Visa sieht sich als 'Hyperscaler der Zahlungen' und nennt Vertrauen (Sicherheit) als nächsten Wachstumstreiber ab 2027.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+          "titel": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im Geschäftsjahr 2026 stieg der Umsatz um 15 % auf 45,9 Mrd. $ – laut Firma das stärkste Wachstum seit über 15 Jahren (ohne Sondereffekte). Die Dividende wurde um 16 % erhöht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+          "titel": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Visa kauft den Betrugsabwehr-Spezialisten BioCatch für 2,4 Mrd. $ in bar. Die Betriebskosten stiegen um 11 %, vor allem für Personal und Marketing.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+          "titel": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Ryan McInerney bleibt Chef. Er wurde zusätzlich zum Vorsitzenden des US-Wirtschaftsverbands Business Roundtable gewählt.",
+      "quellen": [
+        {
+          "url": "https://www.axios.com/2026/12/13/visa-ceo-ryan-mcinerney-business-roundtable-chair",
+          "titel": "Exclusive: Visa CEO Ryan McInerney elected Business Roundtable chair - Axios",
+          "datum": "2026-12-13"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Visa hat die Übernahme von BioCatch (2,4 Mrd. $) am 1. Dezember abgeschlossen. Sie stärkt die Betrugsabwehr.",
+      "quellen": [
+        {
+          "url": "https://www.biocatch.com/press-release/visa-completes-acquisition-of-biocatch",
+          "titel": "Visa completes acquisition of BioCatch - BioCatch",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+          "titel": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Visa baut KI- und Firmenkunden-Partnerschaften aus. Partner wie MoonPay bringen Visa-Karten heraus, die mit Stablecoins bezahlt werden.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/visa-expands-payment-reach-ai-125000338.html",
+          "titel": "Visa Expands Payment Reach With AI and Commercial Partnerships - Yahoo Finance",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/moonpay-launches-stablecoin-visa-card-094012906.html",
+          "titel": "MoonPay launches stablecoin Visa card programmes for businesses - Yahoo Finance",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Die Aktie erreichte im Dezember ein Rekordhoch, obwohl der breite Markt im Quartal fiel.",
+      "quellen": [
+        {
+          "url": "https://in.investing.com/news/stock-market-news/visa-stock-hits-alltime-high-at-44253-usd-93CH-5773030",
+          "titel": "Visa stock hits all-time high at 442.53 USD By Investing.com - Investing.com India",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/visa-mastercard-stocks-just-hit-124753654.html",
+          "titel": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down - Yahoo Finance",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "In den USA wartet ein Vergleich mit Händlern zu Kartengebühren noch auf die endgültige Genehmigung. In Großbritannien und anderen Ländern laufen weitere Klagen wegen Gebühren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+          "titel": "Visa Inc. Form 10-K für das Geschäftsjahr 2026 (Rechtsstreitigkeiten, Regulierung)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Visa ist weltweit breit aufgestellt. Das Geschäft hängt aber am Konsum und an Reisen: Grenzüberschreitende Zahlungen wuchsen im 4. Quartal um 14 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+          "titel": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "In den USA wird eine Obergrenze von 10 % für Kreditkartenzinsen diskutiert; Visa-Chef McInerney nennt das 'schrecklich'. In Großbritannien hat die Aufsicht PSR weitreichende Befugnisse über Visas Regeln und Gebühren.",
+      "quellen": [
+        {
+          "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
+          "titel": "Visa CEO rips card rate cap idea - Payments Dive",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+          "titel": "Visa Inc. Form 10-K für das Geschäftsjahr 2026 (Rechtsstreitigkeiten, Regulierung)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI-Agenten und Stablecoins verändern das Bezahlen. Visa holt Stablecoins ins eigene Netz, z. B. mit einem Abwicklungsnetz, dem sich auch Monad angeschlossen hat.",
+      "quellen": [
+        {
+          "url": "https://grafa.com/en/news/crypto/monad-joins-visa-s-stablecoin-settlement-network",
+          "titel": "Monad joins Visa’s stablecoin settlement network - grafa.com",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "In der Pressemitteilung nennt Visa keine Zahlen-Prognose; der Chef blickt zuversichtlich auf 2027. Die starke Dividendenerhöhung zeigt Vertrauen ins Geschäft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+          "titel": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare, frei lesbare Analysten-Meldung gefunden (nur TIKR-Blogs).",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starkes Wachstum, hohe Gewinne und Rekordkurs (Bereiche 10, 16). Dauerhafte Risiken sind Klagen und Regulierung der Gebühren (17, 19) sowie neue Bezahlwege (20). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+          "titel": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+          "titel": "Visa Inc. Form 10-K für das Geschäftsjahr 2026 (Rechtsstreitigkeiten, Regulierung)",
+          "datum": "2026-11-05"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen aus dem 8-K (Umsatz, Dividende, BioCatch) und das Rekordhoch der Aktie sind bestätigt. Klagen und Regulierung beruhen jetzt auf dem 10-K statt auf gesperrten Seiten; TIKR-Blogs wurden gestrichen.",
+    "gestrichen": [
+      "ziele: Finanzchef sieht Vertrauen als Schlüssel für KI-Agenten-Zahlungen – nur TIKR-Blog",
+      "klagen: Vergleich zu Kartengebühren 'genehmigt' – Top Class Actions gesperrt; laut 10-K steht die endgültige Genehmigung aus",
+      "klagen: neue britische Sammelklage und Finanzbericht-Pflicht – ICLG und Reuters gesperrt",
+      "analysten: BofA-Kursziel 500 $ und Wells Fargo +16 % – nur TIKR-Blogs, Bereich auf null",
+      "uebernahmen: Insider-Monkey-Text entfernt (Primärquelle reicht)"
+    ]
+  }
+}

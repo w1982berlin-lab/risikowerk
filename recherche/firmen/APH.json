@@ -1,0 +1,254 @@
+{
+  "ticker": "APH",
+  "name": "Amphenol",
+  "stand": "2026-12-28",
+  "kurzprofil": "Amphenol stellt Steckverbinder, Kabel, Glasfaser-Verbindungen und Sensoren her. Geld verdient die Firma vor allem mit Verbindungstechnik für KI-Rechenzentren, Industrie, Autos, Rüstung und Luftfahrt.",
+  "interessen": [
+    "KI-Rechenzentren (IT datacom)",
+    "Glasfaser-Verbindungen (CommScope-Kauf)",
+    "Zukäufe",
+    "Schnelle Kupfer- und Glasfaser-Stecker (448G)",
+    "Rüstung und Luftfahrt"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Amphenol setzt auf neue Verbindungstechnik, Verteilung auf viele Märkte und Länder sowie laufende Zukäufe. Ab 2027 gilt ein neues Aktienrückkaufprogramm über 4 Mrd. US-Dollar für drei Jahre, die Quartalsdividende steigt um 20 % auf 0,15 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 lagen Umsatz und bereinigter Gewinn je Aktie über der oberen Grenze der eigenen Prognose. Der Umsatz stieg um 65 % auf 10,2 Mrd. US-Dollar (organisch +37 %), die Aufträge erreichten den Rekord von 12,2 Mrd. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/",
+          "titel": "Why Amphenol Stock Tripped on Tuesday - The Motley Fool",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten 2026 investierte Amphenol rund 1,1 Mrd. US-Dollar in Anlagen, nach 0,74 Mrd. im Vorjahr. Dazu kommen Zukäufe von zusammen rund 1,6 Mrd. US-Dollar, bezahlt aus Kasse und Schulden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/aph-20260930x10q.htm",
+          "titel": "Amphenol Corporation Form 10-Q for the quarter ended September 30, 2026 - Amphenol (Geschäftsbericht)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: R. Adam Norwitt bleibt Chef. Spartenchef Luc Walter wechselt 2027 in eine neue Rolle, Ryan Fisher übernimmt; Walter und zwei weitere Manager verkauften Aktien für zusammen rund 84 Mio. US-Dollar, was eher als Routine gilt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926114035/tm2627036d1_8k.htm",
+          "titel": "Amphenol Form 8-K Item 5.02: Luc Walter transitions, Ryan Fisher to lead Harsh Environment Solutions - Amphenol (Börsenmitteilung)",
+          "datum": "2026-10-06"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/three-amphenol-executives-are-cashing-out-should-investors-worry/",
+          "titel": "Three Amphenol Executives Are Cashing Out. Should Investors Worry? - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Der große Kauf des CommScope-Geschäfts (Glasfaser) läuft besser als erwartet und soll 2026 rund 5,1 Mrd. US-Dollar Umsatz bringen. Dazu kamen Empire Electronics und Verträge für AdvancedPCB, Dexgreen und Humanetics Sensors (zusammen rund 1,6 Mrd. US-Dollar).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/aph-20260930x10q.htm",
+          "titel": "Amphenol Corporation Form 10-Q for the quarter ended September 30, 2026 - Amphenol (Geschäftsbericht)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu Stellenabbau oder großen Einstellungen gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Auf dem OCP-Gipfel 2026 zeigte Amphenol neue schnelle Kupfer- und Glasfaser-Verbindungen für KI-Rechenzentren (448 Gb/s), dazu Teile für Flüssigkühlung.",
+      "quellen": [
+        {
+          "url": "https://www.eenewseurope.com/en/amphenol-showcases-448g-connectivity-for-ai-data-centers/",
+          "titel": "Amphenol showcases 448G connectivity for AI data centers - eeNews Europe",
+          "datum": "2026-10-18"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Rekord-Quartal, Dividende plus 20 % und neues Rückkaufprogramm Ende Oktober. Im Dezember fiel die Aktie an einem Tag um mehr als 3 %, nachdem Goldman Sachs das Kursziel senkte; seit Jahresbeginn lag sie Anfang Dezember rund 22 % im Plus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/",
+          "titel": "Why Amphenol Stock Tripped on Tuesday - The Motley Fool",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/three-amphenol-executives-are-cashing-out-should-investors-worry/",
+          "titel": "Three Amphenol Executives Are Cashing Out. Should Investors Worry? - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Klagen oder Strafen gefunden. In China verlor Amphenol einen Steuerstreit und zahlte 230 Mio. US-Dollar; zusätzlich wurden 160 Mio. US-Dollar Steuern für frühere Jahre verbucht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/aph-20260930x10q.htm",
+          "titel": "Amphenol Corporation Form 10-Q for the quarter ended September 30, 2026 - Amphenol (Geschäftsbericht)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Bereich Kommunikation macht rund 64 % des Umsatzes aus, das Wachstum kommt vor allem von KI-Rechenzentren. Wenn Anleger an der Dauer des KI-Booms zweifeln, schwankt die Aktie stark.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/aph-20260930x10q.htm",
+          "titel": "Amphenol Corporation Form 10-Q for the quarter ended September 30, 2026 - Amphenol (Geschäftsbericht)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/",
+          "titel": "Why Amphenol Stock Tripped on Tuesday - The Motley Fool",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Zölle und Exportregeln sind ein Risiko, doch 2026 bekam Amphenol zu viel gezahlte Zölle zurück (netto 95 Mio. US-Dollar Entlastung in neun Monaten). Der Steuerstreit in China zeigt das Risiko im Ausland.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/aph-20260930x10q.htm",
+          "titel": "Amphenol Corporation Form 10-Q for the quarter ended September 30, 2026 - Amphenol (Geschäftsbericht)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI ist für Amphenol vor allem ein Wachstumstreiber, weil Rechenzentren viele schnelle Verbindungen brauchen. Es gibt starke Konkurrenten wie Molex; Amphenol liefert aber z. B. Kabel für neue Kupfer-Kabel von Marvell.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://electronics360.globalspec.com/article/25285/marvell-s-new-data-center-cables-extend-copper-interconnect-lengths",
+          "titel": "Marvell's new data center cables extend copper interconnect lengths - Electronics360",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.eenewseurope.com/en/amphenol-showcases-448g-connectivity-for-ai-data-centers/",
+          "titel": "Amphenol showcases 448G connectivity for AI data centers - eeNews Europe",
+          "datum": "2026-10-18"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 4. Quartal erwartet Amphenol 10,3–10,5 Mrd. US-Dollar Umsatz (rund +60 %). Für ganz 2026 sollen es 36,9–37,1 Mrd. US-Dollar Umsatz und ein bereinigter Gewinn je Aktie von 2,82–2,84 US-Dollar sein (rund +70 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Goldman Sachs bleibt bei 'Kaufen', senkte das Kursziel aber von 122 auf 109 US-Dollar. Das mittlere Kursziel von 18 Analysten lag laut Zacks bei 106,22 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/",
+          "titel": "Why Amphenol Stock Tripped on Tuesday - The Motley Fool",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-amphenol-aph-135503645.html",
+          "titel": "How Much Upside is Left in Amphenol (APH)? Wall Street Analysts Think 37.06% - Yahoo Finance (Zacks)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starkes Wachstum mit Rekord-Aufträgen, hoher Prognose und mehr Geld für Aktionäre. Risiken sind die große Abhängigkeit vom KI-Rechenzentrums-Boom, Schulden aus den Zukäufen und starke Kursschwankungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+          "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program - Amphenol (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/aph-20260930x10q.htm",
+          "titel": "Amphenol Corporation Form 10-Q for the quarter ended September 30, 2026 - Amphenol (Geschäftsbericht)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/15/why-amphenol-stock-tripped-on-tuesday/",
+          "titel": "Why Amphenol Stock Tripped on Tuesday - The Motley Fool",
+          "datum": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen: Amphenols Pressemitteilung zum 3. Quartal und 10-Q (SEC), das 8-K zum Führungswechsel sowie Motley Fool, 24/7 Wall St., eeNews Europe und Electronics360. Gestrichen wurde nur das Citi-Kursziel (nur TipRanks) und die überflüssige ad-hoc-news-Quelle. Gesamturteil +1 bleibt (Mittel der Bereiche etwa 0,8).",
+    "gestrichen": [
+      {
+        "aussage": "Citi bestätigt 'Kaufen' mit Kursziel 115 US-Dollar (Business Insider/TipRanks)",
+        "grund": "Nur in einer automatischen TipRanks-Meldung, keine bessere Quelle gefunden"
+      },
+      {
+        "aussage": "Quelle ad-hoc-news.de zur Goldman-Kurszielsenkung",
+        "grund": "Schwache Quelle (automatische Zusammenfassung); dieselbe Aussage steht bereits bei The Motley Fool"
+      }
+    ]
+  }
+}

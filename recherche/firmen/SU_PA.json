@@ -1,0 +1,272 @@
+{
+  "ticker": "SU.PA",
+  "name": "Schneider Electric",
+  "stand": "2026-12-28",
+  "kurzprofil": "Schneider Electric aus Frankreich stellt Technik für Stromverteilung, Energiemanagement und Industrie-Automatisierung her, etwa Schaltanlagen, Notstrom (USV) und Kühlung für Rechenzentren. Dazu verkauft die Firma Industrie-Software (AVEVA) und Dienstleistungen.",
+  "interessen": [
+    "KI-Rechenzentren (Strom und Kühlung)",
+    "Industrie-Software und KI (PTC, AVEVA, Cognite)",
+    "Stromnetze",
+    "Energiemanagement in Gebäuden",
+    "Nachhaltigkeit"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Schneider bestätigte die Zusagen vom Kapitalmarkttag 2025: steigende Dividende, Verkauf von Geschäften mit 1,0–1,5 Mrd. Euro Umsatz und Aktienrückkäufe von 2,5–3,5 Mrd. Euro bis 2030 (Pause 2027 und 2028). Mit PTC sollen 250 Mio. Euro Kosten-Synergien bis zum 3. Jahr und rund 800 Mio. Euro Umsatz-Synergien kommen.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC",
+          "titel": "Schneider Electric to acquire PTC, creating the next level of Energy and Industrial Intelligence - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-05"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz organisch um 17 % auf den Rekord von 11,5 Mrd. Euro, Rechenzentren wuchsen dreistellig. Die Jahresprognose wurde wie schon im Sommer erneut angehoben.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026",
+          "titel": "Half Year 2026 Results: Record H1 driven by strong execution and broad-based demand - Schneider Electric (Halbjahresbericht)",
+          "datum": "2026-07-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Schneider steckt sehr viel Geld in Software und KI: PTC kostet rund 22,6 Mrd. US-Dollar (etwa 20,1 Mrd. Euro), finanziert mit einer Kapitalerhöhung über 6,0 Mrd. Euro und neuen Schulden von etwa 16–17 Mrd. Euro. Das stärkt das Software-Geschäft, erhöht aber die Schulden deutlich.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC",
+          "titel": "Schneider Electric to acquire PTC, creating the next level of Energy and Industrial Intelligence - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-05"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/2026-Base-Prospectus-second-Prospectus-Supplement",
+          "titel": "Second Prospectus Supplement dated 21 October 2026 to the Base Prospectus (u. a. Erfolg der Kapitalerhöhung über 6,0 Mrd. Euro) - Schneider Electric (Börsenprospekt-Nachtrag)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Olivier Blum ist Vorstandschef. Die frühere Microsoft-Managerin Julia Liuson wurde als Beobachterin in den Verwaltungsrat geholt und soll 2027 Mitglied werden.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026",
+          "titel": "Half Year 2026 Results: Record H1 driven by strong execution and broad-based demand - Schneider Electric (Halbjahresbericht)",
+          "datum": "2026-07-30"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Größter Kauf der Firmengeschichte: PTC für rund 22,6 Mrd. US-Dollar (205 US-Dollar je Aktie, 42,3 % Aufschlag); die US-Kartellfrist endete vorzeitig. Dazu kommen das Angebot für Shelly (70 Euro je Aktie, über 1,28 Mrd. Euro) und der im Juni vereinbarte Cognite-Kauf (3,1 Mrd. US-Dollar); Anleger sind wegen des hohen PTC-Preises skeptisch.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC",
+          "titel": "Schneider Electric to acquire PTC, creating the next level of Energy and Industrial Intelligence - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-05"
+        },
+        {
+          "url": "https://www.mlex.com/mlex/articles/2559938/schneider-electric-ptc-receive-early-termination-of-us-merger-waiting-period",
+          "titel": "Schneider Electric, PTC receive early termination of US merger waiting period - MLex",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.capital.bg/en/business/2026/12/08/4989588_schneider_electric_offers_70_euro_per_share_for_shelly/",
+          "titel": "Schneider Electric offers 70 euro per share for Shelly - Kapital",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.thebanker.com/content/5ec150aa-e06a-46fb-954b-45d34d4f22ba",
+          "titel": "Schneider’s $23.6bn bid for PTC faces investor scepticism - The Banker",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026",
+          "titel": "Half Year 2026 Results: Record H1 driven by strong execution and broad-based demand - Schneider Electric (Halbjahresbericht)",
+          "datum": "2026-07-30"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu Stellenabbau oder großen Einstellungen gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Schneider zeigte einen fertig geplanten Modul-Bauplan für KI-Rechenzentren mit NVIDIA Vera Rubin, der die Montage vor Ort um 80 % verkürzen soll. In Indien baut die Firma mit GScale Stromtechnik für KI-Rechenzentren.",
+      "quellen": [
+        {
+          "url": "https://www.controlglobal.com/industry-news/news/55416241/schneider-electric-schneider-electric-rapidscale-modular-data-center-reference-design-pairs-with-nvidia-vera-rubin-platform",
+          "titel": "Schneider Electric RapidScale Modular Data Center Reference Design pairs with NVIDIA Vera Rubin platform - Control Global",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.business-standard.com/companies/news/gscale-energy-schneider-electric-tie-up-for-ai-data-centre-power-systems-126120300905_1.html",
+          "titel": "GScale Energy, Schneider Electric tie up for AI data centre power systems - Business Standard",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Rekord-Quartal und höhere Prognose, aber der teure PTC-Kauf mit Kapitalerhöhung drückte den Kurs. Die Aktie fiel in drei Monaten um 18,7 %, Barclays stufte im Dezember ab.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/2026-Base-Prospectus-second-Prospectus-Supplement",
+          "titel": "Second Prospectus Supplement dated 21 October 2026 to the Base Prospectus (u. a. Erfolg der Kapitalerhöhung über 6,0 Mrd. Euro) - Schneider Electric (Börsenprospekt-Nachtrag)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-shares-down-18-7-over-three-months-legrand-also-lower/31697.html",
+          "titel": "Schneider Electric shares down 18.7% over three months, Legrand also lower - Idéal Investisseur",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://admiralmarkets.com/education/articles/shares/schneider-electric-stock",
+          "titel": "Schneider Electric Stock (SU): Is PTC Worth $22.6 Billion? - Admirals",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu großen Klagen oder Strafen gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Alle Regionen wachsen, vorne China/Ostasien (+26 %) und Nordamerika (+20 %). Ein großer Teil des Wachstums hängt am Boom der Rechenzentren; kühlt der ab, würde das Schneider treffen.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Zölle und teurere Rohstoffe belasten, sollen 2026 aber durch Preiserhöhungen ausgeglichen werden. Störungen im Nahen Osten könnten laut Firma das 4. Quartal und die Lieferketten belasten.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026",
+          "titel": "Half Year 2026 Results: Record H1 driven by strong execution and broad-based demand - Schneider Electric (Halbjahresbericht)",
+          "datum": "2026-07-30"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI ist für Schneider vor allem ein Geschäftstreiber: Rechenzentren für KI brauchen viel Strom- und Kühltechnik. Mit PTC will die Firma auch bei Industrie-Software und KI weiter vorne mitspielen; Jefferies sieht Industrie-Software als strategisch wichtig für Hardware-Hersteller.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC",
+          "titel": "Schneider Electric to acquire PTC, creating the next level of Energy and Industrial Intelligence - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-05"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/schneider-electric-stock-jefferies-maintains-buy-rating/70699772",
+          "titel": "Schneider Electric stock: Jefferies maintains Buy rating - AD HOC NEWS",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Schneider jetzt 18–21 % organisches Wachstum beim bereinigten EBITA, 12–14 % Umsatzwachstum und eine Marge von etwa 19,7–19,9 %. Die Nachfrage aus Rechenzentren gibt laut Firma Sicht bis 2027 und 2028.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Gemischt: Jefferies bleibt bei 'Kaufen' mit Kursziel 329 Euro. Barclays stufte dagegen von 'Overweight' auf 'Equal weight' ab und senkte das Ziel von 326 auf 256 Euro.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/schneider-electric-stock-jefferies-maintains-buy-rating/70699772",
+          "titel": "Schneider Electric stock: Jefferies maintains Buy rating - AD HOC NEWS",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-shares-down-18-7-over-three-months-legrand-also-lower/31697.html",
+          "titel": "Schneider Electric shares down 18.7% over three months, Legrand also lower - Idéal Investisseur",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Operativ sehr stark mit Rekord-Umsätzen und erhöhter Prognose dank KI-Rechenzentren. Risiken sind der teure, schuldenfinanzierte PTC-Kauf, die Abhängigkeit vom Rechenzentrums-Boom und der deutliche Kursrückgang.",
+      "quellen": [
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+          "titel": "Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC",
+          "titel": "Schneider Electric to acquire PTC, creating the next level of Energy and Industrial Intelligence - Schneider Electric (Pressemitteilung)",
+          "datum": "2026-10-05"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-shares-down-18-7-over-three-months-legrand-also-lower/31697.html",
+          "titel": "Schneider Electric shares down 18.7% over three months, Legrand also lower - Idéal Investisseur",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.thebanker.com/content/5ec150aa-e06a-46fb-954b-45d34d4f22ba",
+          "titel": "Schneider’s $23.6bn bid for PTC faces investor scepticism - The Banker",
+          "datum": "2026-10-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Schneider-Mitteilungen bzw. Artikeln, die Daten stimmen. Korrigiert wurde der PTC-Preis in Euro (laut Firma etwa 20,1 Mrd. Euro, nicht 22 Mrd. Euro); der Cognite-Kauf ist jetzt mit der Halbjahres-Mitteilung belegt.",
+    "gestrichen": [
+      "„PTC kostet rund 22 Mrd. Euro“ – falsch umgerechnet; Schneider nennt 22,6 Mrd. US-Dollar bzw. etwa 20,1 Mrd. Euro (Unternehmenswert 21,1 Mrd. Euro).",
+      "„Shelly rund 1,28 Mrd. Euro“ – Quelle sagt „mehr als 1,28 Mrd. Euro“; angepasst."
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "ticker": "APP",
+  "name": "AppLovin",
+  "stand": "2026-12-28",
+  "kurzprofil": "AppLovin betreibt eine KI-gestützte Werbeplattform (Modell 'Axon'), über die vor allem Handyspiele-Firmen und zunehmend Online-Shops Werbung schalten. Geld verdient die Firma mit einem Anteil an den Werbeausgaben, die über ihre Plattform laufen.",
+  "interessen": [
+    "KI-Werbemodell Axon",
+    "Werbung für Online-Shops (Consumer-Werbung)",
+    "Übernahme von Criteo",
+    "Aktienrückkäufe",
+    "Wachstum in Europa"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "AppLovin will neben Spiele-Werbung vor allem das Werbegeschäft für Konsumenten und Online-Shops schnell ausbauen; dafür soll der Kauf von Criteo das Wachstum beschleunigen. Zusätzlich setzt die Firma auf Aktienrückkäufe, die Ermächtigung liegt bei 3,6 Mrd. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm",
+          "titel": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+          "titel": "AppLovin Announces Third Quarter 2026 Financial Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 55 % auf 2,18 Mrd. US-Dollar und der Gewinn um 72 % auf 1,44 Mrd. US-Dollar; der Umsatz lag rund 100 Mio. US-Dollar über der eigenen Prognose. Das 2. Quartal war dagegen schwach, weil sich das KI-Modell langsamer als üblich verbesserte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+          "titel": "AppLovin Announces Third Quarter 2026 Financial Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.ainvest.com/news/applovins-ai-ad-engine-gets-smarter-in-steps-not-on-a-schedule-2612/",
+          "titel": "AppLovin's AI Ad Engine Gets Smarter in Steps, Not on a Schedule - AInvest",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-stung-shareholders-why-evercore-071509988.html",
+          "titel": "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside - Yahoo Finance",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal kaufte AppLovin für 1,4 Mrd. US-Dollar eigene Aktien zurück und erhöhte die Rückkauf-Ermächtigung um 3,2 Mrd. US-Dollar. Der Criteo-Kauf (netto rund 1,2 Mrd. US-Dollar) soll aus vorhandenem Geld bezahlt werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+          "titel": "AppLovin Announces Third Quarter 2026 Financial Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm",
+          "titel": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Wechsel an der Spitze: Adam Foroughi bleibt CEO. Am 18. Dezember 2026 wurde der rechtliche Firmensitz von Delaware nach Nevada verlegt, wodurch sich einige Aktionärsrechte geändert haben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm",
+          "titel": "AppLovin Form 8-K: Reincorporation von Delaware nach Nevada - SEC",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.adexchanger.com/commerce/applovin-to-acquire-criteo-for-1-5-billion/",
+          "titel": "AppLovin To Acquire Criteo For $1.5 Billion - AdExchanger",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "AppLovin hat ein verbindliches Angebot für den französischen Werbetechnik-Anbieter Criteo abgegeben: 27,50 US-Dollar je Aktie in bar, rund 1,5 Mrd. US-Dollar, etwa 55 % Aufschlag. Bei einer Einigung wird der Abschluss Mitte 2027 erwartet; wird der Kauf behördlich verboten, muss AppLovin 90 Mio. US-Dollar an Criteo zahlen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm",
+          "titel": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm",
+          "titel": "AppLovin Form 8-K: Put Option Agreement mit Criteo - SEC",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/",
+          "titel": "In AppLovin's $1.5B Criteo Bid, Adtech's Clearance Sale Continues - ADWEEK",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "AppLovin hat sehr wenige Mitarbeiter (knapp 900 Ende 2025) bei über 8 Mio. US-Dollar Umsatz je Mitarbeiter. Criteo-Mitarbeiter fürchten laut AdExchanger Entlassungen nach einer Übernahme; offizielle Pläne gibt es nicht.",
+      "quellen": [
+        {
+          "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
+          "titel": "AppLovin And Criteo Have A Deal, But Can They Make It Happen? - AdExchanger",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Laut CEO wächst das Werbegeschäft für Konsumenten und Online-Shops dreistellig; das KI-Modell Axon wird in Stufen verbessert. Mit Criteo würde sich die Zahl der Werbekunden aus dem Konsumbereich verzehnfachen, dazu käme eines der größten Käufer-Datennetze außerhalb der großen Plattformen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-stung-shareholders-why-evercore-071509988.html",
+          "titel": "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside - Yahoo Finance",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://www.ainvest.com/news/applovins-ai-ad-engine-gets-smarter-in-steps-not-on-a-schedule-2612/",
+          "titel": "AppLovin's AI Ad Engine Gets Smarter in Steps, Not on a Schedule - AInvest",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
+          "titel": "AppLovin And Criteo Have A Deal, But Can They Make It Happen? - AdExchanger",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Nach einem Tief Ende Oktober erholte sich die Aktie mit starken Quartalszahlen, Hochstufungen und dem Criteo-Angebot, liegt 2026 aber noch rund 29 % im Minus. Ein Leerverkäufer-Bericht von Culper am 8. Dezember schadete dem Kurs nicht, die Aktie stieg an dem Tag um 11,4 %.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/09/wall-street-shrugs-off-short-seller-report-on-applovin-as-stock-surges-11/",
+          "titel": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11% - 24/7 Wall St.",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/applovin-suffered-a-29-downturn-in-2026-two-wall-street-analysts-predict-22-returns-for-investors-who-buy-in-today/",
+          "titel": "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-stung-shareholders-why-evercore-071509988.html",
+          "titel": "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside - Yahoo Finance",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Ein Gericht wies am 11. Dezember eine Anleger-Sammelklage wegen der KI-Werbung ab, die Kläger dürfen sie aber nachbessern. Leerverkäufer Culper behauptet, etwa 65 % der geprüften Shop-Seiten mit AppLovin-Pixel seien Schein- oder Betrugsseiten; das ist von keiner Behörde geprüft. AppLovin klagt zudem gegen Konkurrent Unity wegen Datensammlung.",
+      "quellen": [
+        {
+          "url": "https://news.bloomberglaw.com/securities-law/applovin-wins-dismissal-of-investor-lawsuit-over-ai-advertising",
+          "titel": "AppLovin Wins Dismissal of Investor Lawsuit Over AI Advertising - Bloomberg Law",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.vcpost.com/articles/131285/20261214/short-seller-culper-research-targets-applovin-alleging-shell-scam-storefronts-are-driving-its.htm",
+          "titel": "Short Seller Culper Research Targets AppLovin, Alleging Shell and Scam Storefronts Are Driving Its E-Commerce Growth Surge - VCPost",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.pocketgamer.biz/applovin-takes-legal-action-against-unity-over-ad-quality-sdk/",
+          "titel": "AppLovin takes legal action against Unity over Ad Quality SDK - PocketGamer.biz",
+          "datum": "2026-10-01"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Den größten Teil des Umsatzes bringen Handyspiele-Firmen; Schwächen bei Spielen (z. B. weniger Roblox-Nutzer) treffen AppLovin direkt. Das Shop-Geschäft wächst stark, AppLovin nennt aber nicht, wie viele Marken dort werben.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-stung-shareholders-why-evercore-071509988.html",
+          "titel": "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside - Yahoo Finance",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://www.ainvest.com/news/applovins-ai-ad-engine-gets-smarter-in-steps-not-on-a-schedule-2612/",
+          "titel": "AppLovin's AI Ad Engine Gets Smarter in Steps, Not on a Schedule - AInvest",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.adexchanger.com/commerce/applovin-to-acquire-criteo-for-1-5-billion/",
+          "titel": "AppLovin To Acquire Criteo For $1.5 Billion - AdExchanger",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Der Criteo-Kauf muss von den strengen EU-Wettbewerbshütern geprüft werden, was als größte Hürde gilt. Durch die Verlegung nach Nevada gilt für die Aktionärsrechte nun das Recht dieses Bundesstaats.",
+      "quellen": [
+        {
+          "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
+          "titel": "AppLovin And Criteo Have A Deal, But Can They Make It Happen? - AdExchanger",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.adexchanger.com/commerce/applovin-to-acquire-criteo-for-1-5-billion/",
+          "titel": "AppLovin To Acquire Criteo For $1.5 Billion - AdExchanger",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm",
+          "titel": "AppLovin Form 8-K: Reincorporation von Delaware nach Nevada - SEC",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "AppLovins Vorsprung beruht auf seinem KI-Modell; Konkurrent Unity wächst mit seiner Werbeplattform Vector stark (+126 % im 3. Quartal). Gegenüber Google, Meta und Amazon bleibt AppLovin ein kleinerer Herausforderer.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-stung-shareholders-why-evercore-071509988.html",
+          "titel": "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside - Yahoo Finance",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
+          "titel": "AppLovin And Criteo Have A Deal, But Can They Make It Happen? - AdExchanger",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 4. Quartal erwartet AppLovin 2,365–2,395 Mrd. US-Dollar Umsatz und 1,995–2,025 Mrd. US-Dollar bereinigtes EBITDA bei 84–85 % Marge. Die Firma verspricht aber keinen festen Takt für weitere Modell-Verbesserungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+          "titel": "AppLovin Announces Third Quarter 2026 Financial Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.ainvest.com/news/applovins-ai-ad-engine-gets-smarter-in-steps-not-on-a-schedule-2612/",
+          "titel": "AppLovin's AI Ad Engine Gets Smarter in Steps, Not on a Schedule - AInvest",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die meisten Analysten sind positiv (von 33 Analysten: 6 'Strong Buy', 21 'Buy', 6 'Hold', 0 'Sell'). JPMorgan stufte auf 'Overweight' hoch (Kursziel 525 US-Dollar), Evercore ISI hob auf 600 und Mizuho startete mit 'Outperform' und 550 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/applovin-suffered-a-29-downturn-in-2026-two-wall-street-analysts-predict-22-returns-for-investors-who-buy-in-today/",
+          "titel": "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://blockonomi.com/applovin-app-stock-is-down-35-this-year-why-is-jpmorgan-upgrading-it-now/",
+          "titel": "AppLovin (APP) Stock Is Down 35% This Year. Why Is JPMorgan Upgrading It Now? - Blockonomi",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-stung-shareholders-why-evercore-071509988.html",
+          "titel": "AppLovin Has Stung Shareholders for a Year: Why Evercore ISI Sees 22% Upside - Yahoo Finance",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-applovin-stock-climbing-today-111916064.html",
+          "titel": "Why Is AppLovin Stock Climbing Today? - Yahoo Finance",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Extrem profitables, schnell wachsendes Geschäft mit starker Prognose, Rückkäufen und einem günstigen Zukauf für das Shop-Geschäft. Hohe Risiken bleiben: starke Kursschwankungen, Abhängigkeit von Spiele-Werbung, Leerverkäufer-Vorwürfe und EU-Prüfung des Criteo-Kaufs.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+          "titel": "AppLovin Announces Third Quarter 2026 Financial Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm",
+          "titel": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/applovin-suffered-a-29-downturn-in-2026-two-wall-street-analysts-predict-22-returns-for-investors-who-buy-in-today/",
+          "titel": "AppLovin Suffered a 29% Downturn in 2026: Two Wall Street Analysts Predict 22% Returns - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.vcpost.com/articles/131285/20261214/short-seller-culper-research-targets-applovin-alleging-shell-scam-storefronts-are-driving-its.htm",
+          "titel": "Short Seller Culper Research Targets AppLovin, Alleging Shell and Scam Storefronts Are Driving Its E-Commerce Growth Surge - VCPost",
+          "datum": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen selbst geöffnet (SEC 8-K mit Quartalszahlen, Criteo-Angebot und Nevada-Umzug sowie Fachpresse und Analysten-Meldungen); Zahlen, Kursziele und Daten stimmen. Gestrichen wurde nur eine Zahl aus einer Bezahlschranken-Quelle, eine Aussage wurde genauer gefasst; das Gesamturteil bleibt leicht positiv.",
+    "gestrichen": [
+      "Produkte: 'Einkaufs-Datennetz mit 2 Milliarden IDs' – Zahl nur in Bezahlschranken-Quelle (ADWEEK), keine zweite geöffnete Quelle",
+      "Abhängigkeit: 'Shop-Umsatz wird nicht getrennt veröffentlicht' – Quelle nennt nur fehlende Angaben zur Zahl der Shop-Werbekunden; umformuliert"
+    ]
+  }
+}

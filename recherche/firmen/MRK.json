@@ -1,0 +1,329 @@
+{
+  "ticker": "MRK",
+  "name": "Merck",
+  "stand": "2026-12-28",
+  "kurzprofil": "Merck & Co. (außerhalb der USA MSD) ist ein großer US-Pharmakonzern. Den meisten Umsatz bringt das Krebsmittel Keytruda, dazu Impfstoffe (Gardasil) und neue Mittel wie Winrevair gegen Lungenhochdruck.",
+  "interessen": [
+    "Keytruda-Nachfolge (Keytruda Qlex zum Spritzen)",
+    "Krebs-Impfstoff mit Moderna",
+    "Antikörper-Wirkstoff-Konjugate (ADC) aus China",
+    "Cholesterin-Pille Lipfendra (Enlicitide)",
+    "KI in der Wirkstoffsuche (Isomorphic Labs)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Merck bereitet sich auf das Patent-Ende von Keytruda vor und nennt 2027 'ein weiteres Jahr der Investition'. Neue Medikamente und die Spritzen-Form Keytruda Qlex sollen die Lücke füllen.",
+      "quellen": [
+        {
+          "url": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/",
+          "titel": "Merck & Co., Inc. Announces Third-Quarter 2026 Financial Results - Merck (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/merck-outlines-2027-another-year-investment-despite-recent-clinical-wins",
+          "titel": "Merck outlines 2027 as ‘another year of investment’ despite recent clinical wins - Fierce Pharma",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.biospace.com/business/merck-looks-ahead-to-another-year-of-investment-as-keytruda-cliff-looms",
+          "titel": "Merck looks ahead to ‘another year of investment’ as Keytruda cliff looms - BioSpace",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/merck-mrk-earnings-q3-2026.html",
+          "titel": "Merck tops quarterly estimates, hikes profit outlook as new Keytruda form shows strength - CNBC",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 5 % auf 18,1 Mrd. US-Dollar; Merck übertraf die Erwartungen und hob die Mitte der Prognose an. Winrevair wuchs um 93 % auf 694 Mio. US-Dollar. Der Gewinn je Aktie (2,04 US-Dollar) war aber niedriger als im Vorjahr.",
+      "quellen": [
+        {
+          "url": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/",
+          "titel": "Merck & Co., Inc. Announces Third-Quarter 2026 Financial Results - Merck (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/merck-mrk-earnings-q3-2026.html",
+          "titel": "Merck tops quarterly estimates, hikes profit outlook as new Keytruda form shows strength - CNBC",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.thepharmaletter.com/pharma-news/merck-lifts-outlook-as-sales-grow-and-earnings-fall",
+          "titel": "Merck lifts outlook as sales grow and earnings fall - The Pharma Letter",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Merck investiert viel in Forschung und Lizenzen, etwa ein Deal über mehr als 2 Mrd. US-Dollar mit SciBrunch aus China (einmalige Belastung 400 Mio. US-Dollar). Ein Programm aus der 2,7-Mrd.-Übernahme ArQule (BTK-Hemmer) wurde gestoppt, weil die Risiken den Nutzen überwiegen könnten.",
+      "quellen": [
+        {
+          "url": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/",
+          "titel": "Merck & Co., Inc. Announces Third-Quarter 2026 Financial Results - Merck (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.bioworld.com/articles/734404-merck-licenses-spr-2015-from-chinas-scibrunch-in-2b-deal",
+          "titel": "Merck licenses SPR-2015 from China’s Scibrunch in $2B+ deal - BioWorld News",
+          "datum": "2026-09-29"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/biotech/merck-axes-27b-btk-inhibitor-program-after-seeing-phase-3-data",
+          "titel": "Merck axes $2.7B BTK inhibitor program after seeing phase 3 data - Fierce Biotech",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/merck-stops-trials-blood-cancer-drug-after-risk-assessment-2026-11-17/",
+          "titel": "Merck stops trials of blood cancer drug after review of risks - Reuters",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden; CEO Robert Davis äußert sich weiter öffentlich zu Studienergebnissen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/video/2026/10/23/merck-ceo-on-melanoma-vaccine-results-the-prescribing-community-will-find-results-quite-meaningful.html",
+          "titel": "Merck CEO on melanoma vaccine results: The prescribing community will find results quite meaningful - CNBC",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine neue große Übernahme in den letzten 90 Tagen gefunden (Meldungen zu 'Silence Therapeutics' betreffen die deutsche Merck KGaA).",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Merck hat eine weitere Runde Stellenabbau in New Jersey angekündigt.",
+      "quellen": [
+        {
+          "url": "https://www.wfmz.com/news/area/newjersey/merck-announces-another-round-of-layoffs-in-new-jersey/article_a3e20749-f04d-4483-9931-db4062e713f7.html",
+          "titel": "Merck announces another round of layoffs in New Jersey - WFMZ.com",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Viele Studienerfolge: Cholesterin-Pille Lipfendra in Kombination, ADC Sac-TMT bei Gebärmutterkrebs, Colitis-Mittel Tulisokibart aus der Prometheus-Übernahme. Der Krebs-Impfstoff mit Moderna senkte das Melanom-Risiko um 42 %, Analysten hatten mehr erwartet.",
+      "quellen": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/mercks-combination-cholesterol-treatment-succeeds-late-stage-trial-2026-12-16/",
+          "titel": "Merck's combination cholesterol treatment succeeds in late-stage trial - Reuters",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/mercks-drug-prolongs-survival-advanced-stomach-esophageal-cancers-trial-2026-11-20/",
+          "titel": "Merck's drug prolongs survival in advanced stomach, esophageal cancers in trial - Reuters",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.statnews.com/2026/10/26/merck-kelun-sac-tmt-endometrial-cancer-study-esmo-2026/",
+          "titel": "Merck ADC drug cut risk of death by one-third in advanced endometrial cancer - STAT",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/biotech/mercks-11b-prometheus-bet-sparks-phase-3-ulcerative-colitis-win",
+          "titel": "Merck’s $11B Prometheus bet sparks phase 3 ulcerative colitis win - Fierce Biotech",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.healthcare-brew.com/stories/moderna-merck-melanoma-vaccine-phase-3-results",
+          "titel": "Moderna and Merck’s melanoma vaccine Phase 3 results not as strong as expected, analysts say - Healthcare Brew",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/",
+          "titel": "Merck's LIPFENDRA (enlicitide) Coadministered with Rosuvastatin Met All Primary and Key Secondary Endpoints in Phase 3 CORALreef Combination Study - Merck",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/",
+          "titel": "Merck's Tulisokibart Met Primary and Ranked Secondary Endpoints in Phase 3 ATLAS-UC Study - Merck",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Gute Q3-Zahlen, höhere Prognose und mehrere erfolgreiche Studien; Merck gewann alle 14 US-Patentprüfungen gegen Halozyme. Rückschläge: gestoppte BTK-Studie und gemischte Daten bei Darm- und Gelenkerkrankungen.",
+      "quellen": [
+        {
+          "url": "https://seekingalpha.com/news/4659901-merck-stock-rises-as-q3-earnings-beat-estimates-2026-outlook-raised",
+          "titel": "Merck stock rises as Q3 earnings beat estimates, 2026 outlook raised (MRK:NYSE) - Seeking Alpha",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://biz.chosun.com/en/en-science/2026/11/19/DG5TAXSENJF7BIGXXFYNLECI2Q/",
+          "titel": "Merck wins all 14 U.S. patent reviews against Halozyme - Chosunbiz",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/merck-stops-trials-blood-cancer-drug-after-risk-assessment-2026-11-17/",
+          "titel": "Merck stops trials of blood cancer drug after review of risks - Reuters",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/mercks-bowel-disease-drug-helps-more-patients-achieve-remission-late-stage-trial-2026-12-15/",
+          "titel": "Merck's experimental drug shows mixed results in bowel disease, arthritis trials - Reuters",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Merck hat eine Aktionärsklage wegen der Gardasil-Nachfrage in China abgewehrt, sie kann aber neu eingereicht werden. In acht europäischen Ländern darf Merck Keytruda zum Spritzen wegen eines Patentstreits vorerst nicht herstellen.",
+      "quellen": [
+        {
+          "url": "https://news.bloomberglaw.com/securities-law/merck-sheds-investor-lawsuit-over-hpv-vaccine-demand-in-china",
+          "titel": "Merck Sheds Investor Lawsuit Over HPV Vaccine Demand in China - Bloomberg Law News",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://kalkinemedia.com/us/stocks/bluechip/merck-nysemrk-shakes-off-a-big-class-action-lawsuit-but-the-door-stays-open",
+          "titel": "Merck (NYSE:MRK) Shakes Off A Big Class Action Lawsuit But The Door Stays Open - Kalkine Media",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.biospace.com/drug-delivery/merck-barred-from-making-subcutaneous-keytruda-in-8-european-countries",
+          "titel": "Merck barred from making subcutaneous Keytruda in 8 European countries - BioSpace",
+          "datum": "2026-10-08"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -2,
+      "text": "Merck hängt sehr stark an Keytruda (im 3. Quartal 8,6 von 18,1 Mrd. US-Dollar Umsatz), dessen Patentschutz bald ausläuft ('Keytruda-Klippe'). Journalisten untersuchen weltweit Preise und Zugang zu dem Mittel.",
+      "quellen": [
+        {
+          "url": "https://www.biospace.com/business/merck-looks-ahead-to-another-year-of-investment-as-keytruda-cliff-looms",
+          "titel": "Merck looks ahead to ‘another year of investment’ as Keytruda cliff looms - BioSpace",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://businessjournalism.org/2026/11/cancer-calculus/",
+          "titel": "“Who lives and who dies”: Inside the global investigation into Merck’s $163 billion cancer drug - The Reynolds Center for Business Journalism",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/",
+          "titel": "Merck & Co., Inc. Announces Third-Quarter 2026 Financial Results - Merck (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "Zu neuen Zöllen oder Preisregeln speziell für Merck in den letzten 90 Tagen nichts Belastbares gefunden.",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Summit Therapeutics meldete, dass sein Lungenkrebs-Mittel besser abschneidet als Keytruda. Merck nutzt KI über einen Forschungsdeal mit Isomorphic Labs (Google DeepMind).",
+      "quellen": [
+        {
+          "url": "https://en.oninvest.com/article/summit-therapeutics-almost-doubles-after-its-lung-cancer-drug-outperforms-merck-s",
+          "titel": "Summit Therapeutics almost doubles after its lung cancer drug outperforms Merck's - Oninvest",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.thepharmaletter.com/pharma-news/merck-co-signs-ai-drug-design-deal-with-isomorphic-labs-days-after-its-5-billion-raise",
+          "titel": "Merck & Co signs AI drug design deal with Isomorphic Labs days after its $5 billion raise - The Pharma Letter",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Merck hat die Prognose für 2026 eingeengt und die Mitte angehoben: Umsatz 66,8 bis 67,3 Mrd. US-Dollar. Für 2027 kündigt die Firma weiter hohe Investitionen an.",
+      "quellen": [
+        {
+          "url": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/",
+          "titel": "Merck & Co., Inc. Announces Third-Quarter 2026 Financial Results - Merck (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/merck-outlines-2027-another-year-investment-despite-recent-clinical-wins",
+          "titel": "Merck outlines 2027 as ‘another year of investment’ despite recent clinical wins - Fierce Pharma",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Mehrere höhere Kursziele: Wells Fargo 175 US-Dollar, JP Morgan 175, BofA 165. Citi bleibt 'Neutral'.",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:0efaaad09dd13:0-wells-fargo-maintains-merck-co-at-overweight-raises-price-target-to-175-from-165/",
+          "titel": "Wells Fargo maintains Merck & Co at Overweight, raises price target to $175 from $165 - TradingView",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:2c0712029c71c:0-jp-morgan-maintains-merck-co-at-overweight-raises-price-target-to-175-from-165/",
+          "titel": "JP Morgan maintains Merck & Co at Overweight, raises price target to $175 from $165 - TradingView",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/bofa-raises-merck-stock-price-target-to-165-on-pipeline-strength-93CH-4986574",
+          "titel": "BofA raises Merck stock price target to $165 on pipeline strength - Investing.com",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:429e4adea3f88:0-key-facts-merck-s-trial-meets-interim-threshold-melanoma-risk-cut-42-citi-stays-neutral/",
+          "titel": "Key facts: Merck's trial meets interim threshold; melanoma risk cut 42%; Citi stays Neutral - TradingView",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Aktuell gute Zahlen, viele Studienerfolge und höhere Prognose. Das große Risiko bleibt die Abhängigkeit von Keytruda vor dem Patent-Ende, dazu einzelne Rückschläge in der Forschung und Stellenabbau.",
+      "quellen": [
+        {
+          "url": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/",
+          "titel": "Merck & Co., Inc. Announces Third-Quarter 2026 Financial Results - Merck (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/merck-mrk-earnings-q3-2026.html",
+          "titel": "Merck tops quarterly estimates, hikes profit outlook as new Keytruda form shows strength - CNBC",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.biospace.com/business/merck-looks-ahead-to-another-year-of-investment-as-keytruda-cliff-looms",
+          "titel": "Merck looks ahead to ‘another year of investment’ as Keytruda cliff looms - BioSpace",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/merck-stops-trials-blood-cancer-drug-after-risk-assessment-2026-11-17/",
+          "titel": "Merck stops trials of blood cancer drug after review of risks - Reuters",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/mercks-combination-cholesterol-treatment-succeeds-late-stage-trial-2026-12-16/",
+          "titel": "Merck's combination cholesterol treatment succeeds in late-stage trial - Reuters",
+          "datum": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "37 Google-Links durch Original-URLs ersetzt; Zahlen mit der Q3-Pressemitteilung von Merck & Co. (USA, nicht Merck KGaA) abgeglichen und als Primärquelle ergänzt; Studien-Meldungen mit Merck-Pressemitteilungen belegt. Winrevair-Wachstum korrigiert, nicht belegte Magenkrebs-Aussage gestrichen.",
+    "gestrichen": [
+      "ziele_erreicht: 'Winrevair +94 %' – laut Pressemitteilung +93 % (94 % nur ohne Währungseffekte)",
+      "produkte: 'Sac-TMT bei Magenkrebs' – Reuters-Quelle nicht abrufbar, welches Mittel gemeint ist, nicht prüfbar",
+      "investitionen: 'wegen Sicherheitsbedenken' präzisiert – Quelle: Risiken könnten den Nutzen überwiegen",
+      "ziele_erreicht/ausblick: BigGo-Quelle entfernt (nicht abrufbar), durch Merck-Pressemitteilung ersetzt"
+    ]
+  }
+}

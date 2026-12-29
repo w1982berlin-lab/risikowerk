@@ -1,0 +1,434 @@
+{
+  "ticker": "RR.L",
+  "name": "Rolls-Royce Holdings",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigten Betriebsgewinn bis 2028 auf 4,9 bis 5,2 Mrd. GBP steigern (Mittelfrist-Ziel)",
+      "kategorie": "gewinn",
+      "kennzahl": "bereinigter Betriebsgewinn",
+      "zielwert": "4,9–5,2 Mrd. GBP",
+      "zahl": 4900000000,
+      "einheit": "GBP",
+      "zieljahr": 2028,
+      "ausgang": "2025: 3,5 Mrd. GBP",
+      "status": "auf_kurs",
+      "status_grund": "Im Juli 2026 hob Rolls-Royce die Prognose für 2026 auf 4,7 bis 4,9 Mrd. GBP an und bestätigte sie am 12.11.2026.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/26-02-2026-rr-holdings-plc-2025-full-year-results.aspx",
+        "titel": "Rolls-Royce Holdings plc 2025 Full Year Results",
+        "datum": "2026-02-26"
+      }
+    },
+    {
+      "was": "Bereinigte Betriebsmarge bis 2028 von 18 bis 20 %",
+      "kategorie": "marge",
+      "kennzahl": "bereinigte Betriebsmarge",
+      "zielwert": "18–20 %",
+      "zahl": 18,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2025: 17,3 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Halbjahr 2026 lag die Marge schon bei 22,5 %.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/26-02-2026-rr-holdings-plc-2025-full-year-results.aspx",
+        "titel": "Rolls-Royce Holdings plc 2025 Full Year Results",
+        "datum": "2026-02-26"
+      }
+    },
+    {
+      "was": "Freien Cashflow bis 2028 auf 5,0 bis 5,3 Mrd. GBP steigern",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "5,0–5,3 Mrd. GBP",
+      "zahl": 5000000000,
+      "einheit": "GBP",
+      "zieljahr": 2028,
+      "ausgang": "2025: 3,3 Mrd. GBP",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 erwartet Rolls-Royce 3,8 bis 4,0 Mrd. GBP Free Cashflow (angehoben im Juli, bestätigt im November 2026).",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/26-02-2026-rr-holdings-plc-2025-full-year-results.aspx",
+        "titel": "Rolls-Royce Holdings plc 2025 Full Year Results",
+        "datum": "2026-02-26"
+      }
+    },
+    {
+      "was": "Kapitalrendite (Return on Capital) bis 2028 von 23 bis 26 %",
+      "kategorie": "rendite",
+      "kennzahl": "Return on Capital",
+      "zielwert": "23–26 %",
+      "zahl": 23,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "1. Halbjahr 2026: 22,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Die Rendite stieg im 1. Halbjahr 2026 von 16,9 % auf 22,0 % und liegt knapp unter dem Zielband.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/26-02-2026-rr-holdings-plc-2025-full-year-results.aspx",
+        "titel": "Rolls-Royce Holdings plc 2025 Full Year Results",
+        "datum": "2026-02-26"
+      }
+    },
+    {
+      "was": "Aktienrückkauf von 7 bis 9 Mrd. GBP in den Jahren 2026 bis 2028",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf gesamt",
+      "zielwert": "7–9 Mrd. GBP",
+      "zahl": 7000000000,
+      "einheit": "GBP",
+      "zieljahr": 2028,
+      "ausgang": "2026: Tranche von 2,5 Mrd. GBP fast fertig",
+      "status": "auf_kurs",
+      "status_grund": "Am 12.11.2026 meldete Rolls-Royce die 2,5 Mrd. GBP für 2026 als weitgehend erledigt und startete eine weitere Tranche von 1,5 Mrd. GBP.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+        "titel": "Rolls-Royce Holdings plc Trading Update",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Umsatz mit neuen Motoren für Stromerzeugung (Power Systems) bis 2030 jedes Jahr um 25 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "jährliches Wachstum OE-Umsatz Stromerzeugung",
+      "zielwert": "25 % pro Jahr",
+      "zahl": 25,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Ziel im Juli 2026 von 20 % auf 25 % angehoben",
+      "status": "auf_kurs",
+      "status_grund": "Auftragseingang in Power Systems in den ersten 9 Monaten 2026 plus 62 %, Rekord-Auftragsbestand von 8,6 Mrd. GBP.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+        "titel": "Rolls-Royce Holdings plc Trading Update",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Umsatz mit neuen Motoren für Staaten und Militär (Power Systems Governmental) bis 2030 jedes Jahr um 20 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "jährliches Wachstum OE-Umsatz Governmental",
+      "zielwert": "20 % pro Jahr",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Ziel im Juli 2026 bis 2030 verlängert",
+      "status": "auf_kurs",
+      "status_grund": "Laut Trading Update vom 12.11.2026 stützen Auftragsbestand und Projekt-Pipeline dieses Ziel; Aufträge auch aus Polen.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+        "titel": "Rolls-Royce Holdings plc Trading Update",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Neuer Motor der nächsten Generation (Nachfolger Series 4000, 20 % mehr Leistungsdichte) kommt 2028 auf den Markt",
+      "kategorie": "produktion",
+      "kennzahl": "Marktstart neuer Motor",
+      "zielwert": "Start 2028",
+      "zahl": 20,
+      "einheit": "% mehr Leistungsdichte",
+      "zieljahr": 2028,
+      "ausgang": "Tests laufen (Stand November 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Am 12.11.2026 meldete Rolls-Royce, der Start 2028 sei weiter im Plan und Tests liefen nach Plan.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+        "titel": "Rolls-Royce Holdings plc Trading Update",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Laufzeit der Triebwerke bis zur Wartung (Time on Wing) bei laufenden Modellen bis Ende 2027 mehr als verdoppeln",
+      "kategorie": "produktion",
+      "kennzahl": "Time on Wing",
+      "zielwert": "mehr als +100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Großteil der Verbesserung schon umgesetzt (Juli 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Laut Halbjahresbericht 2026 ist das Programm im Plan; rund 60 % der Trent-1000-Flotte sind laut November-Update umgerüstet.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/30-07-2026-rr-holdings-plc-2026-half-year-results.aspx",
+        "titel": "Rolls-Royce Holdings Plc 2026 Half Year Results",
+        "datum": "2026-07-30"
+      }
+    },
+    {
+      "was": "Wartungs-Kapazität (MRO) im Netz bis zur Mittelfrist (2028) um weitere 20 % erhöhen",
+      "kategorie": "produktion",
+      "kennzahl": "MRO-Kapazität",
+      "zielwert": "+20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2025: neue Kapazität in Derby, Dahlewitz und Singapur",
+      "status": "unklar",
+      "status_grund": "Neue Zentren sind im Bau (z. B. Istanbul bis Ende 2027), eine Zwischen-Zahl wurde nicht genannt.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/26-02-2026-rr-holdings-plc-2025-full-year-results.aspx",
+        "titel": "Rolls-Royce Holdings plc 2025 Full Year Results",
+        "datum": "2026-02-26"
+      }
+    },
+    {
+      "was": "Produktion von Turbinenschaufeln im Werk Rotherham bis 2030 verdoppeln",
+      "kategorie": "produktion",
+      "kennzahl": "Ausstoß Turbinenschaufeln Rotherham",
+      "zielwert": "doppelt so viel",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Investition 19,3 Mio. GBP gestartet (März 2026)",
+      "status": "unklar",
+      "status_grund": "Die Investition läuft gerade erst an; Fortschrittszahlen gibt es noch nicht.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/24-03-2026-south-yorkshire-mayors-pound-2m-grant-unlocks-pound-19m-rr-investment-in-rotherham.aspx",
+        "titel": "South Yorkshire Mayor's £2m grant unlocks £19m Rolls-Royce investment in Rotherham advanced manufacturing capability",
+        "datum": "2026-03-24"
+      }
+    },
+    {
+      "was": "Treibhausgase aus Betrieb, Gebäuden und Triebwerkstests bis 2030 um 46 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Ausstoß Betrieb",
+      "zielwert": "-46 % gegenüber 2019",
+      "zahl": 46,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Fortschritt laut Firmenseite: 67 % des Weges geschafft",
+      "status": "auf_kurs",
+      "status_grund": "Die Firmenseite zeigt 67 % Fortschritt auf dem Weg zum Ziel 2030.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/sustainability/performance/target-progress.aspx",
+        "titel": "Rolls-Royce Target progress (abgerufen 29.12.2026)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 7000000000,
+      "waehrung": "GBP",
+      "jahr": 2028,
+      "zeitraum": "2026 bis 2028",
+      "text": "Rolls-Royce will in drei Jahren 7 bis 9 Mrd. GBP eigene Aktien zurückkaufen; davon läuft eine Tranche von 1,5 Mrd. GBP bis zu den Jahreszahlen am 25.02.2027.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+        "titel": "Rolls-Royce Holdings plc Trading Update",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 300000000,
+      "waehrung": "GBP",
+      "jahr": 2028,
+      "zeitraum": "ab 2026, fertig bis 2028 (Derby) bzw. 2031 (Bristol)",
+      "text": "Rolls-Royce investiert 300 Mio. GBP in Werke und Technik-Standorte in Großbritannien (Derby, Bristol, Glasgow, Rotherham, Ansty).",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/28-09-2026-rr-invests-pound-300-million-in-uk-manufacturing-and-engineering-facilities-to-drive-aerospace-and-defence-growth.aspx",
+        "titel": "Rolls-Royce invests £300 million in UK manufacturing and engineering facilities",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 2500000000,
+      "waehrung": "GBP",
+      "jahr": 2027,
+      "zeitraum": "10 Jahre",
+      "text": "Geplantes gemeinsames Forschungsprogramm mit der britischen Regierung über 2,5 Mrd. GBP für neue Triebwerke (u. a. Schmalrumpf-Flugzeuge); noch nicht endgültig vereinbart.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/28-10-2026-rr-to-power-economic-growth-and-boost-advanced-manufacturing-through-transformative-jet-engine-technology-programme.aspx",
+        "titel": "Rolls-Royce to power economic growth and boost advanced manufacturing through transformative jet engine technology programme",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-25",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026 (bis dahin soll die Rückkauf-Tranche von 1,5 Mrd. GBP fertig sein)",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
+        "titel": "Rolls-Royce Holdings plc Trading Update",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Neues Triebwerks-Wartungszentrum mit Turkish Technic in Istanbul soll bis Ende 2027 in Betrieb gehen",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/08-01-2026-rr-and-turkish-technic-break-ground-on-world-leading-aero-engine-maintenance-facility.aspx",
+        "titel": "Rolls-Royce and Turkish Technic break ground on world-leading aero engine maintenance facility",
+        "datum": "2026-01-08"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "GB",
+      "ort": "Derby (Raynesway, U-Boot-Reaktoren)",
+      "art": "werk",
+      "betrag": 600000000,
+      "waehrung": "GBP",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Vertrag über 600 Mio. GBP mit dem britischen Verteidigungsministerium für den Ausbau des Standorts, der doppelt so groß werden soll; Bau eines neuen Teile-Werks hat 2026 begonnen.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/14-12-2026-rr-awarded-site-expansion-contract-to-support-uk-and-australia-submarines-programmes.aspx",
+        "titel": "Rolls-Royce awarded site expansion contract to support UK and Australia submarines programmes",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "land": "GB",
+      "ort": "Derby (Civil Aerospace)",
+      "art": "werk",
+      "betrag": 140000000,
+      "waehrung": "GBP",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Mehr als 140 Mio. GBP für neue Technik- und Fertigungsgebäude; fertig bis 2028.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/28-09-2026-rr-invests-pound-300-million-in-uk-manufacturing-and-engineering-facilities-to-drive-aerospace-and-defence-growth.aspx",
+        "titel": "Rolls-Royce invests £300 million in UK manufacturing and engineering facilities",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "land": "GB",
+      "ort": "Bristol (Militär-Triebwerke)",
+      "art": "werk",
+      "betrag": 90000000,
+      "waehrung": "GBP",
+      "jahr": 2031,
+      "status": "geplant",
+      "text": "Über 90 Mio. GBP für die Modernisierung des Standorts mit mehr Wartungs-Kapazität; fertig bis 2031.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/28-09-2026-rr-invests-pound-300-million-in-uk-manufacturing-and-engineering-facilities-to-drive-aerospace-and-defence-growth.aspx",
+        "titel": "Rolls-Royce invests £300 million in UK manufacturing and engineering facilities",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "land": "GB",
+      "ort": "Bristol (neues Gebäude für Kampfjet-Antriebe)",
+      "art": "forschung",
+      "betrag": 100000000,
+      "waehrung": "GBP",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Bauauftrag über mehr als 100 Mio. GBP für ein vom Kunden bezahltes Forschungs-, Fertigungs- und Montagegebäude; Baustart für Ende 2026 geplant.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/21-07-2026-rr-awards-multi-million-pound-contract-to-mclaughlin-and-harvey-for-new-facility-in-bristol.aspx",
+        "titel": "Rolls-Royce awards multi-million pound contract to McLaughlin & Harvey for new facility in Bristol",
+        "datum": "2026-07-21"
+      }
+    },
+    {
+      "land": "GB",
+      "ort": "Inchinnan (Glasgow)",
+      "art": "werk",
+      "betrag": 43000000,
+      "waehrung": "GBP",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "43 Mio. GBP für neue Maschinen, damit dort neue Triebwerksteile gebaut werden können.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/28-09-2026-rr-invests-pound-300-million-in-uk-manufacturing-and-engineering-facilities-to-drive-aerospace-and-defence-growth.aspx",
+        "titel": "Rolls-Royce invests £300 million in UK manufacturing and engineering facilities",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "land": "GB",
+      "ort": "Rotherham (Advanced Blade Casting Facility)",
+      "art": "werk",
+      "betrag": 19300000,
+      "waehrung": "GBP",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "19,3 Mio. GBP (plus 2 Mio. GBP Förderung) für neue Maschinen; Ausstoß an Turbinenschaufeln soll sich bis 2030 verdoppeln.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/24-03-2026-south-yorkshire-mayors-pound-2m-grant-unlocks-pound-19m-rr-investment-in-rotherham.aspx",
+        "titel": "South Yorkshire Mayor's £2m grant unlocks £19m Rolls-Royce investment in Rotherham advanced manufacturing capability",
+        "datum": "2026-03-24"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Indianapolis, Indiana",
+      "art": "werk",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Investition von 1 Mrd. USD über zehn Jahre in Fertigung und Testanlagen für Militär-Triebwerke (B-52, MV-75, MQ-25) im August 2026 abgeschlossen.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/27-08-2026-rr-completes-dollars-1-billion-investment-in-indiana.aspx",
+        "titel": "Rolls-Royce Completes $1 Billion Investment in Indiana",
+        "datum": "2026-08-27"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Mankato, Minnesota",
+      "art": "werk",
+      "betrag": 24000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neues Logistik- und Betriebszentrum für 24 Mio. USD eröffnet; damit soll sich die Produktion von Notstrom-Anlagen (u. a. für Rechenzentren) mehr als verdoppeln.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/09-07-2026-rr-cuts-ribbon-on-new-usd-24m-expansion-in-mankato-minnesota.aspx",
+        "titel": "Rolls-Royce cuts ribbon on new $24m expansion in Mankato, Minnesota",
+        "datum": "2026-07-09"
+      }
+    },
+    {
+      "land": "TR",
+      "ort": "Istanbul (Flughafen, mit Turkish Technic)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Wartungszentrum für Trent-Triebwerke mit Platz für 200 Werkstatt-Besuche pro Jahr; Baustart Januar 2026, Betrieb bis Ende 2027.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/08-01-2026-rr-and-turkish-technic-break-ground-on-world-leading-aero-engine-maintenance-facility.aspx",
+        "titel": "Rolls-Royce and Turkish Technic break ground on world-leading aero engine maintenance facility",
+        "datum": "2026-01-08"
+      }
+    },
+    {
+      "land": "DE",
+      "ort": "Friedrichshafen",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neue Einzylinder-Prüfstände für die Motoren-Entwicklung (auch für Methanol) im Mai 2026 fertiggestellt.",
+      "quelle": {
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/07-05-2026-rr-invests-tens-of-millions-in-new-test-benches-in-friedrichshafen.aspx",
+        "titel": "Rolls-Royce invests tens of millions in new test benches in Friedrichshafen",
+        "datum": "2026-05-07"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

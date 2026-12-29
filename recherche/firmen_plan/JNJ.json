@@ -1,0 +1,316 @@
+{
+  "ticker": "JNJ",
+  "name": "Johnson & Johnson",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Konzern-Umsatz soll 2026-2032 jedes Jahr um 7-9 % wachsen (operativ)",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-Wachstum pro Jahr (CAGR)",
+      "zielwert": "7-9 % pro Jahr",
+      "zahl": 7,
+      "einheit": "Prozent",
+      "zieljahr": 2032,
+      "ausgang": "2026: operatives Wachstum 6,7-7,1 % (Prognose)",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 8.12.2026 genannt, es gibt noch keine Zwischenstände.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Zweistelliges operatives Umsatzwachstum im Jahr 2029",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-Wachstum 2029",
+      "zielwert": "mindestens 10 %",
+      "zahl": 10,
+      "einheit": "Prozent",
+      "zieljahr": 2029,
+      "ausgang": "2027 geplant: 5-6 %",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 8.12.2026 genannt, es gibt noch keine Zwischenstände.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Pharma-Sparte (Innovative Medicine) soll bis 2032 über 100 Mrd. USD Umsatz pro Jahr machen",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz Innovative Medicine",
+      "zielwert": "> 100 Mrd. USD",
+      "zahl": 100000000000,
+      "einheit": "USD",
+      "zieljahr": 2032,
+      "ausgang": "Q3 2026: 16,757 Mrd. USD im Quartal",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 8.12.2026 genannt, es gibt noch keine Zwischenstände.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Medizintechnik (MedTech) soll 2026-2032 jedes Jahr um 5-7 % wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-Wachstum MedTech (CAGR)",
+      "zielwert": "5-7 % pro Jahr",
+      "zahl": 5,
+      "einheit": "Prozent",
+      "zieljahr": 2032,
+      "ausgang": "Q3 2026: MedTech +2,5 % operativ",
+      "status": "hinten",
+      "status_grund": "Im 3. Quartal 2026 wuchs MedTech nur um 2,5 %, also unter dem Zielband.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Freier Cashflow soll 2029 auf 30 Mrd. USD steigen",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "30 Mrd. USD",
+      "zahl": 30000000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "2026 bis Q3: rund 15,1 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 8.12.2026 genannt, es gibt noch keine Zwischenstände.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Mehr als 17 Medikamente mit über 5 Mrd. USD Spitzenumsatz bis 2032",
+      "kategorie": "sonstiges",
+      "kennzahl": "Medikamente mit > 5 Mrd. USD Spitzenumsatz",
+      "zielwert": "17+",
+      "zahl": 17,
+      "einheit": "Medikamente",
+      "zieljahr": 2032,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 8.12.2026 genannt, es gibt noch keine Zwischenstände.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Mehr als 50 neue Therapien und Produkt-Erweiterungen bis 2032",
+      "kategorie": "sonstiges",
+      "kennzahl": "neue Therapien / Erweiterungen",
+      "zielwert": "> 50",
+      "zahl": 50,
+      "einheit": "Therapien",
+      "zieljahr": 2032,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 8.12.2026 genannt, es gibt noch keine Zwischenstände.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Neun MedTech-Plattformen mit je über 2 Mrd. USD Jahresumsatz bis 2032 (heute vier)",
+      "kategorie": "umsatz",
+      "kennzahl": "MedTech-Plattformen > 2 Mrd. USD",
+      "zielwert": "9",
+      "zahl": 9,
+      "einheit": "Plattformen",
+      "zieljahr": 2032,
+      "ausgang": "heute 4 Plattformen",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 8.12.2026 genannt, es gibt noch keine Zwischenstände.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Umsatz 2027 operativ +5-6 % (ohne 53. Woche +6-7 %)",
+      "kategorie": "wachstum",
+      "kennzahl": "operatives Umsatzwachstum 2027",
+      "zielwert": "5-6 %",
+      "zahl": 5,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "2026: +6,7-7,1 % (Prognose)",
+      "status": "unklar",
+      "status_grund": "Prognose für 2027 ist neu, erste Zahlen kommen im April 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2027 von 10,90 bis 11,10 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "bereinigter Gewinn je Aktie 2027",
+      "zielwert": "10,90-11,10 USD",
+      "zahl": null,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "2026: 10,15-10,25 USD (Prognose vom 1.12.2026)",
+      "status": "unklar",
+      "status_grund": "Prognose für 2027 ist neu, sie enthält Belastungen durch Zukäufe.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+        "titel": "Johnson & Johnson outlines strategy for accelerating growth and innovation (8-K Exhibit 99.1, Enterprise Business Review)",
+        "datum": "2026-12-08"
+      }
+    },
+    {
+      "was": "Bis 2028 weltweit die Nummer 1 bei Krebsmedikamenten werden",
+      "kategorie": "sonstiges",
+      "kennzahl": "Rang Onkologie",
+      "zielwert": "Platz 1",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Laut Chef Duato ist J&J auf Kurs, bis 2028 die führende Krebs-Firma zu sein.",
+      "quelle": {
+        "url": "https://www.fiercepharma.com/pharma/johnson-johnson-sets-bold-100b-pharma-sales-target-2032-growth-accelerates",
+        "titel": "Johnson & Johnson sets bold $100B pharma sales target by 2032 as growth accelerates",
+        "datum": "2026-12-08"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 55000000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "zeitraum": "bis Anfang 2029",
+      "text": "J&J investiert 55 Mrd. USD in Fabriken, Forschung und Technik in den USA bis Anfang 2029.",
+      "quelle": {
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
+        "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+        "datum": "2026-12-01"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-26",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen für das 4. Quartal 2026 (Telefonkonferenz 8:30 Uhr US-Ostküste)",
+      "quelle": {
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-investor-conference-call-on-fourth-quarter-results-2027",
+        "titel": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "datum": "2027-06-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abspaltung der Orthopädie-Sparte soll Mitte 2027 abgeschlossen sein",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm",
+        "titel": "Johnson & Johnson Form 10-Q, Q3 2026",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Montgomery County (Lower Gwynedd), Pennsylvania",
+      "art": "werk",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Neues Werk für Zelltherapien für mehr als 1 Mrd. USD, die Vorbereitung des Geländes hat begonnen.",
+      "quelle": {
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
+        "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Jacksonville, Florida",
+      "art": "werk",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Mehr als 1 Mrd. USD für Fertigung von ACUVUE-Kontaktlinsen, Betrieb ab 2028 geplant.",
+      "quelle": {
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
+        "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "land": "PR",
+      "ort": "San Lorenzo, Gurabo und Añasco",
+      "art": "werk",
+      "betrag": 750000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Fast 750 Mio. USD für drei Werke in Puerto Rico.",
+      "quelle": {
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
+        "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Irvine, Kalifornien",
+      "art": "forschung",
+      "betrag": 100000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Bau einer Erweiterung der Forschung für Herzrhythmus-Technik (über 100 Mio. USD) hat begonnen.",
+      "quelle": {
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
+        "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Wilson, North Carolina",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Erstes Werk in Wilson soll Ende 2026 zu über 80 % fertig sein, ein zweiter Bio-Campus ist geplant.",
+      "quelle": {
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
+        "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
+        "datum": "2026-12-01"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

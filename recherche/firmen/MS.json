@@ -1,0 +1,255 @@
+{
+  "ticker": "MS",
+  "name": "Morgan Stanley",
+  "stand": "2026-12-28",
+  "kurzprofil": "Morgan Stanley ist eine große US-Investmentbank und einer der größten Vermögensverwalter für Privatkunden (Wealth Management, E*TRADE). Geld verdient sie mit Aktien- und Anleihehandel, Beratung bei Übernahmen und Börsengängen sowie mit Gebühren auf 10,5 Billionen Dollar Kundenvermögen.",
+  "interessen": [
+    "Vermögensverwaltung für Privatkunden (Wealth Management)",
+    "Aktienhandel und Asien-Geschäft",
+    "Firmen vor dem Börsengang (Morgan Stanley at Work, EquityZen)",
+    "Token und digitale Aktienregister (Kauf von Vinyl Equity)",
+    "Mehr Ausgaben für Technik"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Morgan Stanley hat als Ziel eine Rendite auf das materielle Eigenkapital (ROTCE) von 20 % – bezogen auf ein normales Marktumfeld. Chef Ted Pick will weiter in Wachstum investieren und zugleich hohe Renditen für die Aktionäre liefern.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm",
+          "titel": "Morgan Stanley Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 lag die ROTCE bei 22,6 % und damit über dem 20-%-Ziel; der Umsatz stieg auf 20,3 Mrd. Dollar (Vorjahr 18,2 Mrd.). Das Wealth Management erzielte Rekordumsatz (9,1 Mrd. Dollar), eine Vorsteuermarge von 30,4 % und Rekord-Neugeld von 232 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Sachkosten stiegen im 3. Quartal auf 5,7 Mrd. Dollar (Vorjahr 4,8 Mrd.), unter anderem wegen höherer Technik-Ausgaben. Mit dem Kauf von Vinyl Equity investiert die Bank in digitale Aktienregister und künftige Token-Angebote.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.morganstanley.com/press-releases/morgan-stanley-to-acquire-vinyl-equity",
+          "titel": "Morgan Stanley to Acquire Digital-Native Transfer Agent Vinyl Equity (Unternehmensmitteilung)",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Ted Pick führt die Bank als Chef und Vorsitzender des Verwaltungsrats. Einen Wechsel an der Spitze haben wir für die letzten Monate nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Am 9. November 2026 kündigte Morgan Stanley den Kauf von Vinyl Equity an, einem digitalen Aktienregister-Dienstleister (Transfer Agent). Er soll Morgan Stanley at Work für Firmen vor und nach dem Börsengang stärken; Abschluss ist für das 1. Quartal 2027 geplant.",
+      "quellen": [
+        {
+          "url": "https://www.morganstanley.com/press-releases/morgan-stanley-to-acquire-vinyl-equity",
+          "titel": "Morgan Stanley to Acquire Digital-Native Transfer Agent Vinyl Equity (Unternehmensmitteilung)",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Ende September 2026 arbeiteten 83.728 Menschen bei Morgan Stanley, etwa 2 % mehr als ein Jahr zuvor (82.398). Im März 2026 gab es einen gezielten Stellenabbau, der 178 Mio. Dollar Abfindungen kostete; einen großen Abbau haben wir nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm",
+          "titel": "Morgan Stanley Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Vinyl soll laut Morgan Stanley wichtige Technik für künftige Token-Projekte (Blockchain, sofortige Abwicklung) liefern. Zusammen mit EquityZen und der Partnerschaft mit Carta baut die Bank ein Angebot für späte Start-ups vor dem Börsengang auf.",
+      "quellen": [
+        {
+          "url": "https://www.morganstanley.com/press-releases/morgan-stanley-to-acquire-vinyl-equity",
+          "titel": "Morgan Stanley to Acquire Digital-Native Transfer Agent Vinyl Equity (Unternehmensmitteilung)",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Mitte Oktober meldete Morgan Stanley starke Quartalszahlen (Gewinn je Aktie 3,03 Dollar), im November den Vinyl-Kauf. Trotzdem fiel die Aktie in den drei Monaten bis Anfang Dezember um 19,9 %; am 17. Dezember stieg sie in einer Erholung der Bankaktien um 4,08 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.morganstanley.com/press-releases/morgan-stanley-to-acquire-vinyl-equity",
+          "titel": "Morgan Stanley to Acquire Digital-Native Transfer Agent Vinyl Equity (Unternehmensmitteilung)",
+          "datum": "2026-11-09"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-ms-underperforming-090740774.html",
+          "titel": "Morgan Stanley Stock: Is MS Underperforming the Finance Sector? (Barchart via Yahoo Finance)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.tradingkey.com/news/market-movers/262353340-market-movers-ms-20261217",
+          "titel": "Morgan Stanley Stock (MS) Moved Up by 4.08% on Dec 17 (TradingKey)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "In mehreren Sammelklagen werfen Kunden Morgan Stanley und E*TRADE zu niedrige Zinsen auf geparkte Kundengelder (Cash Sweep) vor. Ein New Yorker Gericht hat am 8. September 2026 Teile abgewiesen, Ansprüche wegen Vertragsbruchs aber zugelassen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm",
+          "titel": "Morgan Stanley Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Ein großer Teil des Ergebnisses hängt an den Börsen: Der Aktienhandel brachte im 3. Quartal 5,8 Mrd. von 20,3 Mrd. Dollar Umsatz (+41 %). Der Umsatz in Asien stieg um 55 %, in Europa (EMEA) fiel er um 6 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm",
+          "titel": "Morgan Stanley Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Als große US-Bank unterliegt Morgan Stanley den Kapitalregeln der US-Notenbank; die harte Kernkapitalquote lag Ende September bei 14,9 % (Ende 2025: 15,0 %). Konkrete neue Belastungen durch Politik oder Zölle haben wir nicht belastbar gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm",
+          "titel": "Morgan Stanley Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Über 52 Wochen lief die Aktie schwächer als der Finanzsektor (+1,5 % gegenüber +6,6 %) und schwächer als der Rivale Goldman Sachs. Oppenheimer warnt, dass die Handelsgewinne der Investmentbanken ungewöhnlich hoch und womöglich nicht dauerhaft sind.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-ms-underperforming-090740774.html",
+          "titel": "Morgan Stanley Stock: Is MS Underperforming the Finance Sector? (Barchart via Yahoo Finance)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-stock-sees-050818907.html",
+          "titel": "Morgan Stanley (MS) Stock Sees Modest Fair Value Cut As Analysts Split On Earnings (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Morgan Stanley gibt keine Zahlen-Prognose, hält aber am ROTCE-Ziel von 20 % fest und will weiter investieren. Das Kundenvermögen in Wealth und Investment Management wuchs auf 10,5 Billionen Dollar, was künftige Gebühreneinnahmen stützt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm",
+          "titel": "Morgan Stanley Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "27 Analysten stufen die Aktie im Schnitt mit „Moderate Buy“ ein (mittleres Kursziel 215,96 Dollar, Stand 1. Dezember). UBS bleibt bei Kaufen (Ziel 240 Dollar), Wells Fargo senkte auf 195 Dollar (Equal Weight), Oppenheimer stufte von Underperform auf Perform hoch.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-ms-underperforming-090740774.html",
+          "titel": "Morgan Stanley Stock: Is MS Underperforming the Finance Sector? (Barchart via Yahoo Finance)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-stock-sees-050818907.html",
+          "titel": "Morgan Stanley (MS) Stock Sees Modest Fair Value Cut As Analysts Split On Earnings (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rendite über dem eigenen Ziel, Rekorde im Wealth Management und hohes Neugeld sprechen für Morgan Stanley. Dagegen stehen die starke Abhängigkeit von Handelsgewinnen, die schwache Aktie im Herbst und Sammelklagen wegen Kundenzinsen – insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm",
+          "titel": "Morgan Stanley Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-ms-underperforming-090740774.html",
+          "titel": "Morgan Stanley Stock: Is MS Underperforming the Finance Sector? (Barchart via Yahoo Finance)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm",
+          "titel": "Morgan Stanley Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-05"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Fast alle Zahlen stehen in den geöffneten Quellen (SEC 8-K Quartalsmitteilung, 10-Q, Vinyl-Mitteilung, Artikel); die Analysten-Angaben (UBS 240, Wells Fargo 195, Oppenheimer-Hochstufung, Schnitt 215,96 Dollar) stehen wörtlich im Text. Die Beschäftigtenzahlen waren falsch gerundet und das Jahresende-2025-Vergleichsjahr nicht belegt; ersetzt durch die Zahlen aus der Quartalsmitteilung, ergänzt um den Stellenabbau im März. Gesamturteil +1 bleibt (Mittel der Bereiche 0,5, keine schwere offene Gefahr).",
+    "gestrichen": [
+      {
+        "aussage": "„rund 84.000 Beschäftigte nach 83.000 Ende 2025“",
+        "grund": "nicht so in der Quelle; dort 83.728 (Sept. 2026) gegenüber 82.398 (Sept. 2025), Text ersetzt"
+      },
+      {
+        "aussage": "Datum der Simply-Wall-St-Quelle 20.12.2026",
+        "grund": "Veröffentlichung laut Seite am 21.12.2026, Datum berichtigt"
+      }
+    ]
+  }
+}

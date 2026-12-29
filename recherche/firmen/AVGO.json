@@ -1,0 +1,251 @@
+{
+  "ticker": "AVGO",
+  "name": "Broadcom",
+  "stand": "2026-12-28",
+  "kurzprofil": "Broadcom entwickelt Chips für Netzwerke und maßgeschneiderte KI-Chips für große Kunden (z. B. Google, OpenAI, Anthropic) und verkauft Infrastruktur-Software, vor allem VMware. Den größten Teil des Wachstums bringen die KI-Chips.",
+  "interessen": [
+    "Maßgeschneiderte KI-Chips (ASICs)",
+    "Netzwerk-Chips für KI-Rechenzentren",
+    "VMware-Software",
+    "Großaufträge von KI-Firmen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 2,
+      "text": "Broadcom erwartet, dass das starke KI-Wachstum weitergeht, und rechnet im 1. Quartal des Geschäftsjahres 2027 mit 26 Mrd. Dollar KI-Chip-Umsatz. Laut Motley Fool hob Broadcom zudem sein KI-Umsatzziel für das Geschäftsjahr 2027 an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "titel": "Broadcom Announces Fourth Quarter and Fiscal Year 2026 Financial Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/17/broadcoms-ai-revenue-is-contracted-to-double-in-2027-so-im-buying/",
+          "titel": "Broadcom’s AI Revenue is Contracted to Double in 2027, So I’m Buying (24/7 Wall St.)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/",
+          "titel": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (The Motley Fool)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 4. Quartal stieg der Umsatz um 97 % auf 35,4 Mrd. Dollar, der KI-Chip-Umsatz um 245 %. Die Ergebnisse lagen über den Erwartungen der Analysten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "titel": "Broadcom Announces Fourth Quarter and Fiscal Year 2026 Financial Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+          "titel": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% (CNBC)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Broadcom braucht wenig eigene Fabriken: Im Quartal flossen nur 0,9 Mrd. Dollar in Anlagen, der freie Mittelzufluss lag bei 13,3 Mrd. Dollar. Die Dividende stieg um 11 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "titel": "Broadcom Announces Fourth Quarter and Fiscal Year 2026 Financial Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Hock Tan bleibt Chef, Amie Thuener ist Finanzchefin. Ein früherer Manager behauptet, er sei entlassen worden, damit Aktien im Wert von 5 Mio. Dollar verfallen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "titel": "Broadcom Announces Fourth Quarter and Fiscal Year 2026 Financial Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/xuk58bnta",
+          "titel": "Broadcom executive claims he was fired to prevent $5 million stock vesting (CTech)",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine neue große Übernahme in den letzten 90 Tagen. Die VMware-Übernahme wird von Cloud-Anbietern weiter angefochten.",
+      "quellen": [
+        {
+          "url": "https://www.theregister.com/virtualization/2026/11/03/broadcom-denied-names-of-cloud-providers-backing-vmware-merger-challenge/5307178",
+          "titel": "Broadcom denied names of cloud providers backing VMware merger challenge (The Register)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Bei VMware gab es laut SDxCentral weitere Entlassungen, diesmal im Open-Source-Bereich.",
+      "quellen": [
+        {
+          "url": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/",
+          "titel": "VMware layoffs hit open source division: report (SDxCentral)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 2,
+      "text": "Broadcom entwickelt maßgeschneiderte KI-Chips für große KI-Firmen wie Anthropic, OpenAI, Google und Meta. Für eine große Chip-Bestellung von Anthropic legten Banken laut Observer eine Finanzierung über 63 Mrd. Dollar auf.",
+      "quellen": [
+        {
+          "url": "https://observer.com/2026/12/hock-tan-broadcom-anthropic-chip-leases/",
+          "titel": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal (Observer)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sdxcentral.com/news/broadcom-posts-record-q4-revenue-driven-by-booming-ai-chip-and-software-demand/",
+          "titel": "Broadcom posts record Q4 revenue driven by booming AI chip and software demand (SDxCentral)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Starke Quartalszahlen und eine angehobene KI-Prognose ließen die Aktie steigen. Einige Analysten, etwa Bank of America und Morgan Stanley, senkten dennoch ihre Kursziele.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/",
+          "titel": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (The Motley Fool)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "VMware-Kunden klagen über höhere Preise und Lizenzänderungen; Cloud-Anbieter fechten die VMware-Übernahme an. VMware selbst verklagt den Dienstleister Rimini Street.",
+      "quellen": [
+        {
+          "url": "https://www.channeldive.com/news/vmware-migration-headaches-rimini-street/832940/",
+          "titel": "VMware users continue to grapple with cost, licensing headaches (Channel Dive)",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://www.theregister.com/virtualization/2026/11/03/broadcom-denied-names-of-cloud-providers-backing-vmware-merger-challenge/5307178",
+          "titel": "Broadcom denied names of cloud providers backing VMware merger challenge (The Register)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.channeldive.com/news/broadcom-vmware-sues-rimini-street-licensing-dispute/876616/",
+          "titel": "VMware takes Rimini Street to court (Channel Dive)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der KI-Umsatz hängt an wenigen sehr großen Kunden wie Google, OpenAI und Anthropic. Fällt einer aus, trifft das Broadcom stark.",
+      "quellen": [
+        {
+          "url": "https://michaelparekh.substack.com/p/ai-googles-tpu-moment-with-openai",
+          "titel": "AI: Google’s TPU Moment, with OpenAI, Oracle & Anthropic. AI-RTZ #1254 (AI: Reset to Zero)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Broadcom hat in Teilen Europas die Verfügbarkeit und den Support von VMware geändert. Größere neue Strafen oder Zoll-Belastungen wurden in den letzten 90 Tagen nicht bekannt.",
+      "quellen": [
+        {
+          "url": "https://www.networkworld.com/article/4245379/broadcom-has-quietly-changed-vmware-availability-support-for-parts-of-europe.html",
+          "titel": "Broadcom has quietly changed VMware availability, support for parts of Europe (Network World)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 2,
+      "text": "Broadcom gilt als großer Gewinner des Trends zu eigenen KI-Chips der Cloud-Firmen. Konkurrent Marvell will mit Lumentum zukaufen, um aufzuholen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-could-biggest-winner-031533044.html",
+          "titel": "Broadcom (AVGO) Could Be the Biggest Winner From the Shift to Custom AI Chips (Yahoo Finance)",
+          "datum": "2026-11-26"
+        },
+        {
+          "url": "https://www.trendforce.com/presscenter/news/20261103-13294.html",
+          "titel": "Marvell’s Acquisition of Lumentum to Unite Optical and Electronic Capabilities, Potentially Challenging Broadcom’s Market Leadership, Says TrendForce (TrendForce)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+          "titel": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom (Tom's Hardware)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 1. Quartal 2027 erwartet Broadcom rund 38,7 Mrd. Dollar Umsatz (+100 %) und 26 Mrd. Dollar KI-Chip-Umsatz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "titel": "Broadcom Announces Fourth Quarter and Fiscal Year 2026 Financial Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Laut TipRanks raten 27 von 29 Analysten zum Kauf. Nach den Zahlen senkten aber etwa Bank of America und Morgan Stanley ihre Kursziele.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-avgo-rises-top-204349808.html",
+          "titel": "Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings – Here’s Why (Yahoo Finance)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/",
+          "titel": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance (The Motley Fool)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 2,
+      "text": "Broadcom wächst sehr stark, ist hoch profitabel und gibt einen starken Ausblick. Risiken sind wenige Großkunden und der Ärger um VMware. Insgesamt sehr positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "titel": "Broadcom Announces Fourth Quarter and Fiscal Year 2026 Financial Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+          "titel": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% (CNBC)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.channeldive.com/news/vmware-migration-headaches-rimini-street/832940/",
+          "titel": "VMware users continue to grapple with cost, licensing headaches (Channel Dive)",
+          "datum": "2026-10-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Kernzahlen stehen in Broadcoms Quartalsmitteilung bei der SEC und in CNBC/Motley Fool. Die Anthropic-Zahl war falsch dargestellt (Finanzierung, kein Auftrag) und wurde korrigiert; nicht öffnbare Quellen wurden entfernt. Gesamturteil bleibt sehr positiv.",
+    "gestrichen": [
+      "Auftrag mit Anthropic über 63 Mrd. Dollar – laut Observer ist das eine Bank-Finanzierung für die Chip-Bestellung, umformuliert",
+      "Über 50 Mrd. Dollar für OpenAI arrangiert – nur eine wenig belastbare Quelle (BigGo Finance), gestrichen",
+      "Morningstar sieht höhere Prognose 2027 – Morningstar nicht öffnbar (403), ersetzt durch TipRanks-Zahlen",
+      "'Beide Werte über den Erwartungen' (KI-Umsatz) – nur Gesamtergebnis als besser als erwartet belegt, umformuliert",
+      "Reuters-, Nasdaq-, Seeking-Alpha-Quellen – nicht öffnbar, entfernt bzw. durch Motley Fool/SEC ersetzt"
+    ]
+  }
+}

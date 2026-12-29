@@ -1,0 +1,293 @@
+{
+  "ticker": "HD",
+  "name": "Home Depot",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im Geschäftsjahr 2026 um etwa 4,5 % steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum gesamt GJ 2026",
+      "zielwert": "ca. +4,5 %",
+      "zahl": 4.5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Februar 2026: +2,5 bis +4,5 %",
+      "status": "auf_kurs",
+      "status_grund": "Im dritten Quartal stieg der Umsatz um 4,9 % auf 43,4 Mrd. USD; das Ziel liegt jetzt am oberen Ende der alten Spanne.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm",
+        "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Vergleichbare Umsätze (gleiche Filialen) im GJ 2026 um etwa 1,4 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Comparable sales GJ 2026",
+      "zielwert": "ca. +1,4 %",
+      "zahl": 1.4,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Februar 2026: 0 bis +2,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Im dritten Quartal lagen die vergleichbaren Umsätze bei +2,2 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm",
+        "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Etwa 15 neue Filialen im Geschäftsjahr 2026",
+      "kategorie": "wachstum",
+      "kennzahl": "Neue Filialen",
+      "zielwert": "ca. 15",
+      "zahl": 15,
+      "einheit": "Filialen",
+      "zieljahr": 2026,
+      "ausgang": "2.359 Filialen Anfang Februar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Ende Q3 hatte Home Depot 2.372 Filialen; im dritten Quartal kamen 6 in den USA und 2 in Mexiko dazu.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
+        "titel": "The Home Depot Form 10-Q Q3 GJ 2026",
+        "datum": "2026-11-20"
+      }
+    },
+    {
+      "was": "Bruttomarge im GJ 2026 von etwa 33,0 %",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge",
+      "zielwert": "ca. 33,0 %",
+      "zahl": 33.0,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Februar 2026: ca. 33,1 %",
+      "status": "hinten",
+      "status_grund": "Im November wurde das Ziel leicht von 33,1 % auf 33,0 % gesenkt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm",
+        "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Bereinigte operative Marge im GJ 2026 von etwa 12,8 %",
+      "kategorie": "marge",
+      "kennzahl": "Adjusted operating margin",
+      "zielwert": "ca. 12,8 %",
+      "zahl": 12.8,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Februar 2026: 12,8 bis 13,0 %",
+      "status": "hinten",
+      "status_grund": "Das Ziel liegt jetzt am unteren Ende der Februar-Spanne (GAAP-Marge ca. 12,4 %).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm",
+        "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie im GJ 2026 um etwa 1,5 % steigern (von 14,23 USD)",
+      "kategorie": "gewinn",
+      "kennzahl": "Verwässerter Gewinn je Aktie",
+      "zielwert": "ca. +1,5 %",
+      "zahl": 1.5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "GJ 2025: 14,23 USD; Februar-Ziel 0 bis +4,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Q3-Gewinn je Aktie 3,72 USD nach 3,62 USD im Vorjahr; bereinigt soll der Gewinn je Aktie um ca. 2,0 % steigen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm",
+        "titel": "The Home Depot Announces Third Quarter Fiscal 2026 Results; Updates Fiscal 2026 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Dividende 2,33 USD je Aktie pro Quartal (9,32 USD im Jahr)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Quartalsdividende je Aktie",
+      "zielwert": "2,33 USD je Quartal",
+      "zahl": 2.33,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Erhöhung um 1,3 % im Februar 2026",
+      "status": "erreicht",
+      "status_grund": "Auch im November 2026 wurden 2,33 USD beschlossen (159. Quartal in Folge mit Dividende).",
+      "quelle": {
+        "url": "https://ir.homedepot.com/news-releases/2026/11-19-2026-211556176",
+        "titel": "The Home Depot Declares Quarterly Dividend of $2.33",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Eigene Treibhausgase (Scope 1 und 2) bis 2030 um 42 % senken (Basis 2020)",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1- und -2-Emissionen absolut",
+      "zielwert": "-42 % gegenüber 2020",
+      "zahl": -42,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2020",
+      "status": "unklar",
+      "status_grund": "Home Depot stuft das Ziel im Bericht als „wird überprüft“ (under review) ein.",
+      "quelle": {
+        "url": "https://corporate.homedepot.com/document/7724",
+        "titel": "The Home Depot Living Our Values Report FY25",
+        "datum": "2026-08-28"
+      }
+    },
+    {
+      "was": "Emissionen durch verkaufte Produkte (Scope 3, Kategorie 11) bis 2030 um 42 % senken (Basis 2020)",
+      "kategorie": "klima",
+      "kennzahl": "Scope 3 Kat. 11 absolut",
+      "zielwert": "-42 % gegenüber 2020",
+      "zahl": -42,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2020",
+      "status": "unklar",
+      "status_grund": "Ziel wird laut Bericht überprüft (under review).",
+      "quelle": {
+        "url": "https://corporate.homedepot.com/document/7724",
+        "titel": "The Home Depot Living Our Values Report FY25",
+        "datum": "2026-08-28"
+      }
+    },
+    {
+      "was": "Strom für alle Standorte weltweit bis 2030 zu 100 % erneuerbar",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbarer Strom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ziel wird laut Bericht überprüft (under review).",
+      "quelle": {
+        "url": "https://corporate.homedepot.com/document/7724",
+        "titel": "The Home Depot Living Our Values Report FY25",
+        "datum": "2026-08-28"
+      }
+    },
+    {
+      "was": "85 % der Rasenmäher- und Handgeräte-Verkäufe (USA/Kanada) mit Akku statt Benzin bis 2028",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Akku-Geräte am Umsatz",
+      "zielwert": "85 %",
+      "zahl": 85,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Bericht als „in Arbeit“ (in progress) markiert, ohne Zwischenwert.",
+      "quelle": {
+        "url": "https://corporate.homedepot.com/document/7724",
+        "titel": "The Home Depot Living Our Values Report FY25",
+        "datum": "2026-08-28"
+      }
+    },
+    {
+      "was": "75.000 Aufstiegs-Chancen für Mitarbeiter in Filialen bis 2028 (über fünf Jahre)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Beförderungs- und Karrierechancen",
+      "zielwert": "75.000",
+      "zahl": 75000,
+      "einheit": "Chancen",
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Bericht als „in Arbeit“ (in progress) markiert, ohne Zwischenwert.",
+      "quelle": {
+        "url": "https://corporate.homedepot.com/document/7724",
+        "titel": "The Home Depot Living Our Values Report FY25",
+        "datum": "2026-08-28"
+      }
+    },
+    {
+      "was": "Stiftung: 750 Mio. USD für US-Veteranen bis 2030",
+      "kategorie": "sonstiges",
+      "kennzahl": "Spenden Home Depot Foundation",
+      "zielwert": "750 Mio. USD",
+      "zahl": 750,
+      "einheit": "Mio. USD",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand im Ziel-Überblick genannt.",
+      "quelle": {
+        "url": "https://corporate.homedepot.com/document/7724",
+        "titel": "The Home Depot Living Our Values Report FY25",
+        "datum": "2026-08-28"
+      }
+    },
+    {
+      "was": "Kunden helfen, von 2023 bis 2026 rund 100 Mrd. Gallonen Wasser zu sparen (Spar-Produkte)",
+      "kategorie": "klima",
+      "kennzahl": "Geschätzte Wasserersparnis der Kunden",
+      "zielwert": "100 Mrd. Gallonen",
+      "zahl": 100,
+      "einheit": "Mrd. Gallonen",
+      "zieljahr": 2026,
+      "ausgang": "Start 2023",
+      "status": "auf_kurs",
+      "status_grund": "Laut Bericht „deutliche Fortschritte“; 2025 wurden mehr als 20 Mio. WaterSense-Produkte verkauft.",
+      "quelle": {
+        "url": "https://corporate.homedepot.com/document/7724",
+        "titel": "The Home Depot Living Our Values Report FY25",
+        "datum": "2026-08-28"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 4000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Home Depot plant etwa 4 Mrd. USD Investitionen (ca. 2,5 % vom Umsatz) für neue und bestehende Filialen, Online und Profi-Kunden.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
+        "titel": "The Home Depot Form 10-Q Q3 GJ 2026",
+        "datum": "2026-11-20"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 11700000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Programm ohne Ablaufdatum (pausiert)",
+      "text": "Vom 15-Mrd.-USD-Rückkaufprogramm sind noch etwa 11,7 Mrd. USD frei; Rückkäufe sind seit März 2024 pausiert und bis 1. November 2026 nicht wieder aufgenommen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
+        "titel": "The Home Depot Form 10-Q Q3 GJ 2026",
+        "datum": "2026-11-20"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-23",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Geschäftsjahr 2026 (9 Uhr ET)",
+      "quelle": {
+        "url": "https://ir.homedepot.com/events-and-presentations",
+        "titel": "The Home Depot Investor Relations – Events & Presentations",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

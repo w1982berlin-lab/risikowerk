@@ -1,0 +1,371 @@
+{
+  "ticker": "0700.HK",
+  "name": "Tencent",
+  "stand": "2026-12-28",
+  "kurzprofil": "Tencent ist Chinas größter Internetkonzern (WeChat, Spiele, Werbung, Bezahldienst, Cloud). Geld verdient die Firma vor allem mit Online-Spielen, Werbung und Finanz-/Business-Diensten.",
+  "interessen": [
+    "KI-Modelle Hunyuan (Hy4.1, Hy3D)",
+    "KI-Büroassistent WorkBuddy",
+    "Cloud im Ausland",
+    "Spiele und Beteiligungen (Ubisoft/Vantage)",
+    "eigene Aktienrückkäufe"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Tencent nennt keine festen Zahlenziele. Chef Ma Huateng spricht von einer 'KI-Neugründung' der Firma und setzt auf eigene KI-Modelle (Hy4) und den KI-Assistenten WorkBuddy; die Spiele sollen die KI-Ausgaben mitfinanzieren.",
+      "quellen": [
+        {
+          "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf",
+          "titel": "Tencent Announces 2026 Third Quarter Results - Tencent (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/4623a028-c5da-4005-ba1a-922ebc082fa0",
+          "titel": "Tencent's Ma Huateng Declares 'AI Re-Founding,' Hands Tech Supremacy to 28-Year-Old Scientist - BigGo Finance",
+          "datum": "2026-11-29"
+        },
+        {
+          "url": "https://kr-asia.com/tencent-turns-to-consoles-for-growth-as-its-games-business-helps-fund-ai",
+          "titel": "Tencent turns to consoles for growth as its games business helps fund AI - KrASIA",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": -1,
+      "text": "Im 3. Quartal stieg der Umsatz um 8 % auf 207,3 Mrd. Yuan und lag damit unter den Erwartungen; der bereinigte Betriebsgewinn fiel um 6 % auf 68,1 Mrd. Yuan. Das Wachstum hat sich verlangsamt.",
+      "quellen": [
+        {
+          "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf",
+          "titel": "Tencent Announces 2026 Third Quarter Results - Tencent (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/72deef99-5323-42f8-9f6d-4b570f5341d3",
+          "titel": "Tencent's Q3 Revenue Rises 8% to 207.3 Billion Yuan as Heavy AI Spending Drags Operating Profit Down 6% - BigGo Finance",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.techinasia.com/news/tencent-q3-revenue-rises-8-misses-estimates-ai-push",
+          "titel": "Tencent Q3 revenue rises 8%, misses estimates despite AI push - Tech in Asia",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.wsj.com/tech/ai/tencent-profit-flatlines-amid-surging-ai-investments-revenue-growth-slows-0c1cfc57",
+          "titel": "Tencent Profit Flatlines Amid Surging AI Investments, Revenue Growth Slows - WSJ",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Die Investitionen (Capex) stiegen im 3. Quartal auf 81,4 Mrd. Yuan, gut sechsmal so viel wie vor einem Jahr. Wegen Vorauszahlungen für KI-Rechenleistung war der freie Geldfluss mit −69,1 Mrd. Yuan negativ; Aktien wurden im Quartal nur für rund 7 Mrd. HKD zurückgekauft.",
+      "quellen": [
+        {
+          "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf",
+          "titel": "Tencent Announces 2026 Third Quarter Results - Tencent (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.tradingview.com/news/gurufocus:df106d2d9094b:0-tencent-stocks-slip-1-26-as-sixfold-capex-jump-pushes-cash-flow-negative/",
+          "titel": "Tencent Stocks Slip 1.26% as Sixfold Capex Jump Pushes Cash Flow Negative - TradingView",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden. Ma Huateng hat die KI-Technik-Führung an einen jungen Forscher übergeben; das Hunyuan-KI-Team und das Labor Youtu wurden umgebaut.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/4623a028-c5da-4005-ba1a-922ebc082fa0",
+          "titel": "Tencent's Ma Huateng Declares 'AI Re-Founding,' Hands Tech Supremacy to 28-Year-Old Scientist - BigGo Finance",
+          "datum": "2026-11-29"
+        },
+        {
+          "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+          "titel": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source - South China Morning Post",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-products/",
+          "titel": "Tencent restructures pioneering AI research lab Youtu to bring research closer to products - TechNode",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Tencent investiert weitere 448 Mio. Euro in Ubisoft, davon 350 Mio. in die Tochter Vantage Studios (Anteil dann rund 30 %); das Geld hilft Ubisoft bei fälligen Schulden. Der YG-Entertainment-Anteil ging an Tencent Music; dazu kleinere Beteiligungen (z. B. Sarwa).",
+      "quellen": [
+        {
+          "url": "https://variety.com/2026/gaming/news/tencent-investment-ubisoft-ownership-vantage-studios-1236970150/",
+          "titel": "China's Tencent to Invest $487 Million More Into Ubisoft, Upping Its Ownership Stake in Vantage Studios - Variety",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+          "titel": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios - GamesIndustry.biz",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10975103",
+          "titel": "Tencent shifts YG stake to music arm, fueling Korea's hopes for China push - The Korea Herald",
+          "datum": "2026-12-20"
+        },
+        {
+          "url": "https://www.tradingview.com/news/financemagnates:be65e8233094b:0-tencent-backs-uae-trading-app-sarwa-in-40-million-deal/",
+          "titel": "Tencent Backs UAE Trading App Sarwa in $40 Million Deal - TradingView",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Gerüchte über 40–50 % Stellenabbau hat Tencent zurückgewiesen; laut Firma soll etwa die Hälfte der Belegschaft das bestehende Geschäft stärken und die andere Hälfte neue KI-Geschäfte aufbauen. Das Hunyuan-Team stellt weiter ein.",
+      "quellen": [
+        {
+          "url": "https://www.hrkatha.com/news/tencent-denies-plans-to-cut-half-its-workforce-says-ai-restructuring-remarks-were-misinterpreted/",
+          "titel": "Tencent denies plans to cut half its workforce, says AI restructuring remarks were misinterpreted - HR Katha",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://mlq.ai/news/tencent-restructures-hunyuan-ai-team-pushes-back-on-40-layoff-rumors/",
+          "titel": "Tencent restructures Hunyuan AI team, pushes back on 40% layoff rumors - MLQ.ai",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://crypto.news/tencent-hunyuan-40-percent-layoff-rumor-hiring/",
+          "titel": "Tencent’s Hunyuan is still hiring as insiders dispute 40% layoff rumor - Crypto News",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue KI-Modelle Hy4.1 Flash (offene Gewichte) und Hy3D 3.6, Sprachassistent Chatterfly. Der KI-Büroassistent WorkBuddy führt mit 194 Mio. Besuchen pro Monat; der Agent QClaw wurde nach neun Monaten eingestellt.",
+      "quellen": [
+        {
+          "url": "https://news.lavx.hu/article/tencent-hunyuan-releases-open-weight-hy4-1-flash-with-220b-parameters-and-1m-context",
+          "titel": "Tencent Hunyuan releases open-weight Hy4.1 Flash with 220B parameters and 1M context - news.lavx.hu",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/",
+          "titel": "Tencent Launches Hy3D 3.6 to Advance Professional 3D Asset Generation - Tencent",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://finance.biggo.com/news/d4fb424d-ef3b-4480-87ed-a825a60904ba",
+          "titel": "Tencent launches AI voice assistant Chatterfly, product lead says typing is no longer the core function - BigGo Finance",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://finance.biggo.com/news/fad07f60-414c-4712-872b-49036fe130c5",
+          "titel": "AI Office Agent Traffic Report Released: Tencent's WorkBuddy Tops the Market with 194 Million Monthly Visits - BigGo Finance",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.globaltimes.cn/page/202612/1376856.shtml",
+          "titel": "Tencent shuts down QClaw as China’s AI agent market shifts focus toward practical applications - Global Times",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Q3-Zahlen unter Erwartung, Aktie fiel auf ein 52-Wochen-Tief, weil die KI-Ausgaben den Gewinn drücken. Positiv: Intel-Chip-Zusagen und starke Nutzung von WorkBuddy.",
+      "quellen": [
+        {
+          "url": "https://www.moomoo.com/community/feed/top-movers-alert-tencent-ai-capex-shock-sends-stock-to-117640879407110",
+          "titel": "Top movers alert: Tencent AI capex shock sends stock to 52-week low while SMIC continues stock outperformance following record revenue - Moomoo",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://startupfortune.com/tencents-third-quarter-sales-miss-estimates-as-ai-spending-outruns-forecasts/",
+          "titel": "Tencent's third-quarter sales miss estimates as AI spending outruns forecasts - Startup Fortune",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.tradingview.com/news/seekingalpha:59a60b103094b:0-intel-wins-chip-purchase-commitments-from-bytedance-alibaba-and-tencent-amid-nvidia-s-china-challenges-reuters/",
+          "titel": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters - TradingView",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://finance.biggo.com/news/fad07f60-414c-4712-872b-49036fe130c5",
+          "titel": "AI Office Agent Traffic Report Released: Tencent's WorkBuddy Tops the Market with 194 Million Monthly Visits - BigGo Finance",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Strafen gefunden. Eine Sicherheitslücke in WeChat (Spyware, Zero-Click auf Android) wurde laut Tencent behoben.",
+      "quellen": [
+        {
+          "url": "https://www.newarab.com/news/tencent-confirms-wechat-issue-fixed-after-israeli-spyware-probe",
+          "titel": "Tencent confirms WeChat issue fixed after Israeli spyware probe - The New Arab",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+          "titel": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests - The Hacker News",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Tencent ist für KI stark von US-Chips (Nvidia) abhängig und verlagert Budgets zu chinesischen Chips und Intel. Das Geschäft hängt stark vom chinesischen Markt und von Spielen ab.",
+      "quellen": [
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+          "titel": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.tradingview.com/news/seekingalpha:59a60b103094b:0-intel-wins-chip-purchase-commitments-from-bytedance-alibaba-and-tencent-amid-nvidia-s-china-challenges-reuters/",
+          "titel": "Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters - TradingView",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://kr-asia.com/tencent-turns-to-consoles-for-growth-as-its-games-business-helps-fund-ai",
+          "titel": "Tencent turns to consoles for growth as its games business helps fund AI - KrASIA",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Chip-Regeln bremsen laut Tencent-Präsident Martin Lau kurzfristig die KI-Modellentwicklung in China. In den USA weist Senator Cotton auf eine Lücke hin, über die Alibaba und Tencent Zugang zu KI-Rechenzentren bekommen.",
+      "quellen": [
+        {
+          "url": "https://www.zaobao.com.sg/en/news/china/tencent-president-new-us-ai-chip-controls-will-slow-chinas-model-development-short-term",
+          "titel": "Tencent president: New US AI chip controls will slow China's model development in short term - 联合早报",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.straitstimes.com/business/tencent-says-new-us-chip-curbs-wont-hurt-cloud-revenue-may-slow-model-training",
+          "titel": "Tencent says new US chip curbs won’t hurt cloud revenue, may slow model training - The Straits Times",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://scanx.trade/stock-market-news/global/sen-cotton-flags-us-data-center-loophole-alibaba-tencent-ai-access/58362611",
+          "titel": "Sen. Cotton flags US data center loophole for Alibaba, Tencent AI access - scanx.trade",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Harter KI-Wettbewerb mit Alibaba und ByteDance, unter anderem eine teure Subventions-Schlacht um KI-Büroprogramme. Die KI-App Yuanbao blieb hinter den Erwartungen; Ausgaben dafür wurden gekürzt.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/0fd12ef0-8a55-49b6-aba6-1ce96bd1b206",
+          "titel": "China's Tencent, Alibaba and ByteDance Launch AI Office Subsidy War, Spending Over 1 Billion Yuan in Six Months to Capture the Entry Point - BigGo Finance",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://technode.com/2026/11/19/tencent-cuts-yuanbao-spending-after-ai-app-falls-short-of-expectations/",
+          "titel": "Tencent cuts Yuanbao spending after AI app falls short of expectations - TechNode",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://eu.36kr.com/en/p/4116017991517697",
+          "titel": "ByteDance, Tencent & Alibaba 2026 AI Battle: No Absolute Win, No Pause Allowed | DeepKr - eu.36kr.com",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Tencent gibt keine Zahlen-Prognose. Die Firma sagt, die US-Chip-Regeln schaden dem Cloud-Umsatz nicht, könnten aber das Modell-Training bremsen; die hohen KI-Kosten belasten den Gewinn.",
+      "quellen": [
+        {
+          "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf",
+          "titel": "Tencent Announces 2026 Third Quarter Results - Tencent (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.straitstimes.com/business/tencent-says-new-us-chip-curbs-wont-hurt-cloud-revenue-may-slow-model-training",
+          "titel": "Tencent says new US chip curbs won’t hurt cloud revenue, may slow model training - The Straits Times",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://au.finance.yahoo.com/news/tencent-revenue-growth-slows-ai-000800748.html",
+          "titel": "Tencent revenue growth slows as AI investment costs weigh on outlook - Yahoo Finance Australia",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die meisten Analysten bleiben positiv, senken aber Kursziele: Citi 'Kaufen' (Ziel 629 HKD), CMB International senkt von 705 auf 670 HKD, Morgan Stanley senkt um fast 13 % auf 480 HKD. Morningstar hält die Aktie für unterbewertet.",
+      "quellen": [
+        {
+          "url": "https://news.futunn.com/en/post/1007236817/citi-maintains-buy-rating-on-tencent-target-price-remains-at",
+          "titel": "Citi: Maintains \"Buy\" Rating on Tencent; Target Price Remains at HKD 629 - 富途牛牛",
+          "datum": "2026-12-12"
+        },
+        {
+          "url": "https://finance.biggo.com/news/b9f8026b-1354-4f23-8516-05eb0dbdea2e",
+          "titel": "Tencent's AI Spending Weighs on Margins, but CMB International Stays Bullish, Cuts Target Price to HK$670 - BigGo Finance",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.biggo.com/news/66c5567e-8dae-48e1-8c04-2e89c2742a68",
+          "titel": "Morgan Stanley Cuts Tencent Price Target by Nearly 13% on Concerns AI Capex Will Squeeze Near-Term Profit - BigGo Finance",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.morningstar.com/company-reports/1511302-tencent-earnings-ai-spending-has-peaked-and-the-selloff-is-overdone-shares-undervalued",
+          "titel": "Tencent Earnings: AI Spending Has Peaked and the Selloff Is Overdone; Shares Undervalued - Morningstar",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Starkes Kerngeschäft (Spiele, WeChat) finanziert eine sehr teure KI-Offensive. Kurzfristig drücken hohe Investitionen, schwächeres Wachstum und US-Chip-Regeln den Gewinn; langfristig gute Stellung bei KI-Büroprogrammen. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf",
+          "titel": "Tencent Announces 2026 Third Quarter Results - Tencent (Pressemitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://finance.biggo.com/news/72deef99-5323-42f8-9f6d-4b570f5341d3",
+          "titel": "Tencent's Q3 Revenue Rises 8% to 207.3 Billion Yuan as Heavy AI Spending Drags Operating Profit Down 6% - BigGo Finance",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.tradingview.com/news/gurufocus:df106d2d9094b:0-tencent-stocks-slip-1-26-as-sixfold-capex-jump-pushes-cash-flow-negative/",
+          "titel": "Tencent Stocks Slip 1.26% as Sixfold Capex Jump Pushes Cash Flow Negative - TradingView",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://finance.biggo.com/news/fad07f60-414c-4712-872b-49036fe130c5",
+          "titel": "AI Office Agent Traffic Report Released: Tencent's WorkBuddy Tops the Market with 194 Million Monthly Visits - BigGo Finance",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.zaobao.com.sg/en/news/china/tencent-president-new-us-ai-chip-controls-will-slow-chinas-model-development-short-term",
+          "titel": "Tencent president: New US AI chip controls will slow China's model development in short term - 联合早报",
+          "datum": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle 47 Google-News-Links durch Original-URLs ersetzt; Zahlen mit der Q3-Pressemitteilung von Tencent (Primärquelle, ergänzt bei Zielen, Ergebnissen, Investitionen, Ausblick) und den Artikeln abgeglichen. Ubisoft-Betrag, Rückkauf-Angabe und Zitat zur Belegschaft korrigiert; Reuters/WSJ/Morningstar nur per Überschrift prüfbar.",
+    "gestrichen": [
+      "Investitionen: 'Aktienrückkäufe um 90 % gedrosselt' – BigGo-Quelle vom 02.09.2026 (falsch datiert, älter als 90 Tage); ersetzt durch Rückkauf-Zahl aus der Q3-Mitteilung",
+      "Übernahmen: '448 Mio. Euro in Vantage Studios' – laut GamesIndustry 448 Mio. in Ubisoft, davon 350 Mio. in Vantage",
+      "Stellen: 'Ma Huateng sagte, die Hälfte solle in KI-Arbeit wechseln' – Quelle nennt Führungskräfte allgemein und eine Aufteilung in Kerngeschäft/KI-Neugeschäft",
+      "Politik: 'Cotton fordert Schließung der Zugänge' – Quelle belegt nur Hinweis auf eine Lücke"
+    ]
+  }
+}

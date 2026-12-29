@@ -1,0 +1,300 @@
+{
+  "ticker": "AIR.PA",
+  "name": "Airbus",
+  "stand": "2026-12-28",
+  "kurzprofil": "Airbus ist der größte Flugzeugbauer der Welt (A220, A320, A330, A350) und baut außerdem Hubschrauber, Militärflugzeuge und Satelliten. Das meiste Geld verdient die Firma mit dem Verkauf und der Wartung von Passagierflugzeugen.",
+  "interessen": [
+    "Mehr Flugzeuge pro Monat bauen",
+    "A321XLR und A350",
+    "Europäischer Satelliten-Zusammenschluss (Bromo)",
+    "Rüstung und Raumfahrt",
+    "Digitalisierung mit europäischer Cloud"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Airbus will die Produktion stark erhöhen: Bei der A320-Familie sollen bis Ende 2027 70 bis 75 Flugzeuge pro Monat gebaut werden, beim A350 12 pro Monat im Jahr 2028 und beim A220 13 pro Monat im Jahr 2028.",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.aerotime.aero/articles/airbus-begins-us-facility-expansion-in-pursuit-of-12-per-month-a350-build-rate",
+          "titel": "Airbus begins US facility expansion in pursuit of 12-per-month A350 build rate - AeroTime",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "In den ersten neun Monaten stieg der Umsatz um 7 % auf 50,6 Mrd. Euro und Airbus lieferte 547 statt 507 Flugzeuge aus. Für das Jahresziel von rund 870 Auslieferungen brauchte Airbus aber einen Rekord-Dezember mit 161 Flugzeugen (bisheriger Monatsrekord: 138).",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target",
+          "titel": "Airbus needs a record 161 deliveries in December to hit year-end target - AeroTime",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Airbus gab in neun Monaten 2.327 Mio. Euro für eigene Forschung und Entwicklung aus. In Kinston (USA) baut Airbus das A350-Werk für 203 Mio. US-Dollar aus, und die über 100 SAP-Systeme sollen in zehn Jahren auf etwa 30 Anwendungen in einer europäischen Cloud schrumpfen.",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://businesstodaync.com/airbus-kinston-global-transpark-expansion-300-jobs/",
+          "titel": "Airbus to add 300 jobs in $203 million expansion of its A350 composites plant in Kinston - Business Today NC",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://thenextweb.com/news/airbus-sap-systems-sovereign-cloud-10-years",
+          "titel": "Airbus plans to cut 100+ SAP systems to about 30, The Register reports - The Next Web",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Guillaume Faury bleibt CEO, Lars Wagner leitet die Verkehrsflugzeug-Sparte. Faury zeigte sich im Dezember zuversichtlich, das Auslieferungsziel zu schaffen.",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.aerotime.aero/articles/flydubai-order-airbus-a321neo-confirm",
+          "titel": "flydubai formalizes Dubai Airshow MoU with 150 Airbus A321neo order - AeroTime",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://aviationweek.com/air-transport/aircraft-propulsion/airbus-ceo-confident-meeting-record-2026-delivery-target",
+          "titel": "Airbus CEO Confident Of Meeting Record 2026 Delivery Target - Aviation Week",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Airbus verkauft sein US-Raumfahrtgeschäft in Florida an den Finanzinvestor Cerberus. Die Satellitensparte soll mit Teilen von Thales und Leonardo zum Projekt 'Bromo' verschmelzen (rund 25.000 Beschäftigte), dafür fehlt noch die EU-Zustimmung; die übernommenen Spirit-AeroSystems-Werke werden weiter eingegliedert.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/airbus-sell-us-space-unit-164911873.html",
+          "titel": "Airbus to sell US space unit to Cerberus Capital Management - Manufacturing Dive via Yahoo Finance",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.heise.de/en/news/Dispute-over-Bromo-puts-Europe-s-satellite-merger-to-the-test-11500876.html",
+          "titel": "Dispute over Bromo puts Europe's satellite merger to the test - heise online",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.politico.eu/article/europe-satellite-merger-tests-push-for-space-independence-airbus-leonardo-thales/",
+          "titel": "Europe's satellite merger tests drive for space independence - POLITICO",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Airbus stellt für den Produktionsausbau ein: Das Werk in Kinston (USA) bekommt 300 neue Vollzeitstellen. In der Rüstungs- und Raumfahrtsparte läuft dagegen ein Plan zur Anpassung der Belegschaft.",
+      "quellen": [
+        {
+          "url": "https://businesstodaync.com/airbus-kinston-global-transpark-expansion-300-jobs/",
+          "titel": "Airbus to add 300 jobs in $203 million expansion of its A350 composites plant in Kinston - Business Today NC",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.aerotime.aero/articles/airbus-begins-us-facility-expansion-in-pursuit-of-12-per-month-a350-build-rate",
+          "titel": "Airbus begins US facility expansion in pursuit of 12-per-month A350 build rate - AeroTime",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Nachfrage ist sehr hoch: In neun Monaten kamen 1.105 Netto-Bestellungen herein, der Auftragsbestand lag bei 9.310 Flugzeugen. Flydubai bestellte 150 A321neo (darunter Langstrecken-Versionen A321XLR) für 24 Mrd. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.aerotime.aero/articles/flydubai-order-airbus-a321neo-confirm",
+          "titel": "flydubai formalizes Dubai Airshow MoU with 150 Airbus A321neo order - AeroTime",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Bis Ende November lieferte Airbus 709 Flugzeuge aus; ob die rund 870 im Gesamtjahr erreicht werden, war bis zuletzt offen. Neuseeländische Ermittler warnten, dass über 13.000 Airbus-Flugzeuge einen Feuer-Schalter haben, der fehlerhaft ein Triebwerk abschalten kann; Airbus arbeitet an einer Änderung.",
+      "quellen": [
+        {
+          "url": "https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target",
+          "titel": "Airbus needs a record 161 deliveries in December to hit year-end target - AeroTime",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.airwaysmag.com/new-post/airbus-december-deliveries-2026",
+          "titel": "Airbus Needs a Record December to Reach 870 Deliveries - Airways Magazine",
+          "datum": "2026-12-26"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/travel/new-zealand-finds-design-problems-airbus-jet-switch-killed-engine-flig-rcna613955",
+          "titel": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight - NBC News (AP)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.cbc.ca/news/world/airbus-jets-engine-shutdown-risk-9.7454040",
+          "titel": "Some 13,000 Airbus jets may have risk of sudden engine shutdown, investigators warn - CBC News (AP)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine belastbare Meldung über große neue Klagen oder Strafen gefunden. Belastend ist der Sicherheitsbericht aus Neuseeland zum Feuer-Schalter, der laut Ermittlern vier Konstruktionsschwächen hat.",
+      "quellen": [
+        {
+          "url": "https://www.nbcnews.com/business/travel/new-zealand-finds-design-problems-airbus-jet-switch-killed-engine-flig-rcna613955",
+          "titel": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight - NBC News (AP)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Airbus hängt stark von wenigen Triebwerksherstellern ab (Pratt & Whitney, CFM). Laut CEO hat Pratt & Whitney die Lieferzusagen für 2026 eingehalten, für den weiteren Ausbau bleiben genug Triebwerke aber entscheidend.",
+      "quellen": [
+        {
+          "url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets",
+          "titel": "Airbus CEO: Pratt & Whitney supply no longer restricts delivery targets - AeroTime",
+          "datum": "2026-12-13"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-2027-really-matters-airbus-231032847.html",
+          "titel": "Why 2027 is what really matters for Airbus stock - Investing.com via Yahoo Finance",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Prognose für 2026 enthält die derzeit geltenden Zölle und setzt voraus, dass es keine neuen Störungen im Welthandel gibt. Der schwächere US-Dollar drückte auf den Umsatz, und der Satelliten-Zusammenschluss Bromo braucht noch die Zustimmung der EU.",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.politico.eu/article/europe-satellite-merger-tests-push-for-space-independence-airbus-leonardo-thales/",
+          "titel": "Europe's satellite merger tests drive for space independence - POLITICO",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Airbus liegt vor Boeing: Flydubai wendet sich mit der großen Bestellung von seiner reinen Boeing-Flotte ab. Bei der Digitalisierung stellt Airbus auf neue SAP-Software in einer europäischen Cloud um, was zehn Jahre dauern soll.",
+      "quellen": [
+        {
+          "url": "https://www.aerotime.aero/articles/flydubai-order-airbus-a321neo-confirm",
+          "titel": "flydubai formalizes Dubai Airshow MoU with 150 Airbus A321neo order - AeroTime",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://thenextweb.com/news/airbus-sap-systems-sovereign-cloud-10-years",
+          "titel": "Airbus plans to cut 100+ SAP systems to about 30, The Register reports - The Next Web",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 plant Airbus rund 870 Auslieferungen, ein bereinigtes EBIT von rund 7,5 Mrd. Euro und einen freien Mittelzufluss von rund 4,5 Mrd. Euro. Nach neun Monaten lag der freie Mittelzufluss aber noch bei minus 1,3 Mrd. Euro, und für die Auslieferungen brauchte Airbus einen Rekord-Dezember.",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target",
+          "titel": "Airbus needs a record 161 deliveries in December to hit year-end target - AeroTime",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die Analysten sind überwiegend positiv: Citi empfiehlt Kaufen mit Kursziel 243 Euro, laut TipRanks lautet der Konsens 'Strong Buy'. BofA meint, 2027 sei wegen der höheren Produktion wichtiger als das Jahresend-Ziel.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/EADSF/pressreleases/9423901/analysts-have-conflicting-sentiments-on-these-industrial-goods-companies-blink-charging-co-blnk-and-airbus-group-se-othereadsf/",
+          "titel": "Analysts Have Conflicting Sentiments on These Industrial Goods Companies: Blink Charging Co (BLNK) and Airbus Group SE - TipRanks via The Globe and Mail",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-2027-really-matters-airbus-231032847.html",
+          "titel": "Why 2027 is what really matters for Airbus stock - Investing.com via Yahoo Finance",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Airbus hat volle Auftragsbücher, wachsenden Umsatz und klare Pläne für mehr Produktion. Risiken sind das knappe Auslieferungsziel, der schwache Mittelzufluss, Abhängigkeit von Triebwerks-Lieferanten und Sicherheitsfragen wie der Feuer-Schalter.",
+      "quellen": [
+        {
+          "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+          "titel": "Airbus reports Nine-Month (9m) 2026 results - Airbus Pressemitteilung (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.airwaysmag.com/new-post/airbus-december-deliveries-2026",
+          "titel": "Airbus Needs a Record December to Reach 870 Deliveries - Airways Magazine",
+          "datum": "2026-12-26"
+        },
+        {
+          "url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets",
+          "titel": "Airbus CEO: Pratt & Whitney supply no longer restricts delivery targets - AeroTime",
+          "datum": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen mit der Neun-Monats-Mitteilung von Airbus (Primärquelle) und den Fachartikeln (AeroTime, Aviation Week, NBC/CBC, Business Today NC, TNW) abgeglichen; Daten stimmen. Die nur über ad-hoc-news/boerse-global.de belegten Angaben (Vertical Research 249 Euro, Citi 850–855 Auslieferungen) wurden gestrichen, die gesperrte NYT-Quelle zu Bromo durch heise und POLITICO ersetzt (25.000 Beschäftigte, EU-Prüfung offen).",
+    "gestrichen": [
+      "Analysten: 'Vertical Research erhöhte auf 249 Euro' – nur in einer ad-hoc-news/boerse-global.de-Zusammenfassung belegt, keine zweite unabhängige Quelle",
+      "Ausblick: 'Laut Citi reichen für das Gewinnziel auch 850 bis 855 Auslieferungen; der Mittelzufluss gilt als die schwierigere Hürde' – nur ad-hoc-news/boerse-global.de; ersetzt durch Mittelzufluss nach neun Monaten aus der Airbus-Mitteilung",
+      "Übernahmen/Politik: NYT-Quelle entfernt – Bezahlschranke, Seite nicht lesbar; Aussagen (rund 25.000 Beschäftigte, EU-Zustimmung fehlt) mit heise und POLITICO belegt"
+    ]
+  }
+}

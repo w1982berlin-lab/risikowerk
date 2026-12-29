@@ -1,0 +1,133 @@
+{
+  "ticker": "BNS.TO",
+  "name": "Scotiabank (Bank of Nova Scotia)",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Eigenkapitalrendite (ROE) über 14 % im Geschäftsjahr 2027 – ein Jahr früher als beim Investor Day geplant",
+      "kategorie": "rendite",
+      "kennzahl": "Bereinigte Eigenkapitalrendite (ROE)",
+      "zielwert": "über 14 %",
+      "zahl": 14,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "13,5 % bereinigt im Geschäftsjahr 2026 (11,8 % im Jahr davor)",
+      "status": "auf_kurs",
+      "status_grund": "Die bereinigte Eigenkapitalrendite stieg 2026 um 1,6 Prozentpunkte auf 13,5 %; die Bank erwartet das Mittelfristziel schon 2027 zu übertreffen.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+        "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie im Geschäftsjahr 2027 erneut zweistellig steigern",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum bereinigter Gewinn je Aktie",
+      "zielwert": "zweistellig (mindestens 10 %)",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "+20 % im Geschäftsjahr 2026",
+      "status": "auf_kurs",
+      "status_grund": "2026 stieg der Gewinn je Aktie um 20 %; die Bank peilt für 2027 erneut zweistelliges Wachstum an.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+        "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie mittelfristig jedes Jahr um mindestens 7 % steigern (Investor-Day-Ziel, gilt auch für 2027)",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum verwässerter Gewinn je Aktie",
+      "zielwert": "7 % oder mehr pro Jahr",
+      "zahl": 7,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "+20,0 % bereinigt im Geschäftsjahr 2026",
+      "status": "auf_kurs",
+      "status_grund": "2026 lag das bereinigte Wachstum beim Gewinn je Aktie mit 20,0 % deutlich über dem Ziel.",
+      "quelle": {
+        "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+        "titel": "Scotiabank reports fourth quarter and 2026 results",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Leicht positiver operativer Hebel im Geschäftsjahr 2027 (Erträge wachsen schneller als Kosten)",
+      "kategorie": "marge",
+      "kennzahl": "Operativer Hebel",
+      "zielwert": "leicht positiv",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "positiv 2,6 % im Geschäftsjahr 2026",
+      "status": "auf_kurs",
+      "status_grund": "2026 wuchsen die Erträge um 12 % und die Kosten um 10 %, der operative Hebel lag bei positiv 2,6 %.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+        "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Kreditausfälle (Quote der Wertberichtigungen auf notleidende Kredite) im Geschäftsjahr 2027 bei 45 bis 55 Basispunkten",
+      "kategorie": "sonstiges",
+      "kennzahl": "Impaired-PCL-Quote",
+      "zielwert": "45–55 Basispunkte",
+      "zahl": 55,
+      "einheit": "Basispunkte",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Die Bank sagt, die Ausfallquote habe sich im zweiten Halbjahr 2026 verbessert; ein Vergleichswert für 2027 liegt noch nicht vor.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+        "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 6000000000,
+      "waehrung": "CAD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (pro Jahr)",
+      "text": "Scotiabank gibt laut Chef fast 6 Mrd. kanadische Dollar pro Jahr für Technik aus (Zahl für 2027), deutlich mehr als im Vorjahr.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+        "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Chef Scott Thomson auf der RBCCM Canadian Bank CEO Conference (Fragerunde)",
+      "quelle": {
+        "url": "https://www.scotiabank.com/ca/en/about/investors-shareholders/events-and-presentations.html",
+        "titel": "Scotiabank – Events and Presentations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-13",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "195. Jahreshauptversammlung in Toronto (Scotiabank Centre, 9 Uhr Ostküstenzeit)",
+      "quelle": {
+        "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+        "titel": "Scotiabank reports fourth quarter and 2026 results (Annual Meeting Date for Fiscal 2026)",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

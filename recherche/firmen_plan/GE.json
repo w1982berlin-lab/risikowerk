@@ -1,0 +1,298 @@
+{
+  "ticker": "GE",
+  "name": "General Electric (GE Aerospace)",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Umsatz 2026 um etwa 19 bis 20 % steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Bereinigtes Umsatzwachstum",
+      "zielwert": "ca. +19 % bis +20 %",
+      "zahl": 19,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: 42,3 Mrd. $ (+21 %)",
+      "status": "auf_kurs",
+      "status_grund": "GE hob die Prognose im Oktober 2026 von 'hohen Zehnern' an, weil Aufträge um 49 % stiegen.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+        "titel": "GE Aerospace announces third quarter 2026 results",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Operativer Gewinn 2026 von 10,9 bis 11,0 Mrd. $",
+      "kategorie": "gewinn",
+      "kennzahl": "Operativer Gewinn (bereinigt)",
+      "zielwert": "10,9–11,0 Mrd. USD",
+      "zahl": 10900000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "2025: 9,1 Mrd. $; ursprüngliche Prognose 9,85–10,25 Mrd. $",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel wurde im Jahr zweimal angehoben, zuletzt am 20.10.2026.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+        "titel": "GE Aerospace announces third quarter 2026 results",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 8,00 bis 8,10 $",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes EPS",
+      "zielwert": "8,00–8,10 USD",
+      "zahl": 8.0,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "2025: 6,37 $",
+      "status": "auf_kurs",
+      "status_grund": "Im dritten Quartal stieg der bereinigte Gewinn je Aktie um 36 %, die Prognose wurde erhöht.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+        "titel": "GE Aerospace announces third quarter 2026 results",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Freier Cashflow 2026 von 9,1 bis 9,4 Mrd. $ (Umwandlung über 100 %)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "9,1–9,4 Mrd. USD",
+      "zahl": 9100000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "2025: 7,7 Mrd. $",
+      "status": "auf_kurs",
+      "status_grund": "Die Spanne wurde im Oktober von 8,9–9,2 Mrd. $ angehoben.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+        "titel": "GE Aerospace announces third quarter 2026 results",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Sparte Commercial Engines & Services: operativer Gewinn 2026 von 10,5 bis 10,6 Mrd. $",
+      "kategorie": "gewinn",
+      "kennzahl": "Operativer Gewinn CES",
+      "zielwert": "10,5–10,6 Mrd. USD",
+      "zahl": 10500000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "2025: 8,9 Mrd. $",
+      "status": "auf_kurs",
+      "status_grund": "Wegen starkem Servicegeschäft hob GE das Ziel von 10,25–10,35 Mrd. $ an.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+        "titel": "GE Aerospace announces third quarter 2026 results",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Sparte Defense & Propulsion Technologies: operativer Gewinn 2026 von 1,6 bis 1,7 Mrd. $",
+      "kategorie": "gewinn",
+      "kennzahl": "Operativer Gewinn DPT",
+      "zielwert": "1,6–1,7 Mrd. USD",
+      "zahl": 1600000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "GE bestätigte im Oktober Umsatzwachstum im niedrigen zweistelligen Bereich und diese Gewinnspanne.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+        "titel": "GE Aerospace announces third quarter 2026 results",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Commercial-Services-Umsatz 2027 im niedrigen zweistelligen Prozentbereich steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Commercial Services",
+      "zielwert": "niedrig zweistellig",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Auftragsbestand Commercial Services über 170 Mrd. $",
+      "status": "unklar",
+      "status_grund": "Erste Aussage zu 2027; gestützt auf über 170 Mrd. $ Service-Auftragsbestand.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
+        "titel": "GE Aerospace announces third quarter 2026 results",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Übernahme von Consolidated Precision Products (CPP) für 11,75 Mrd. $ abschließen",
+      "kategorie": "produktion",
+      "kennzahl": "Abschluss Übernahme (mehr Gusskapazität)",
+      "zielwert": "Abschluss 2. Halbjahr 2027",
+      "zahl": 11750000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Vertrag im 3. Quartal 2026 unterschrieben",
+      "status": "unklar",
+      "status_grund": "Der Abschluss braucht noch Genehmigungen der Behörden.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+        "titel": "GE Aerospace Form 10-Q for the quarter ended September 30, 2026",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "2026 rund 5.000 zusätzliche Beschäftigte in den USA einstellen",
+      "kategorie": "produktion",
+      "kennzahl": "Neueinstellungen USA",
+      "zielwert": "5.000",
+      "zahl": 5000,
+      "einheit": "Personen",
+      "zieljahr": 2026,
+      "ausgang": "2025: 5.000 Einstellungen",
+      "status": "unklar",
+      "status_grund": "Ein Zwischenstand zu den Einstellungen wurde nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-another-1b-us-manufacturing",
+        "titel": "GE Aerospace to Invest Another $1B in U.S. Manufacturing",
+        "datum": "2026-03-09"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Kalenderjahr 2026",
+      "text": "GE investiert 2026 weitere 1 Mrd. $ in US-Werke und Zulieferer in über 30 Orten in 17 Bundesstaaten.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-another-1b-us-manufacturing",
+        "titel": "GE Aerospace to Invest Another $1B in U.S. Manufacturing",
+        "datum": "2026-03-09"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 110000000,
+      "waehrung": "EUR",
+      "jahr": 2026,
+      "zeitraum": "Kalenderjahr 2026",
+      "text": "Mehr als 110 Mio. € fließen 2026 in europäische Werke, dazu rund 40 Mio. € in Wartungsbetriebe.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-eu110m-european-manufacturing-boost-workforce-development",
+        "titel": "GE Aerospace to Invest €110M+ in European Manufacturing, Boost Workforce Development",
+        "datum": "2026-03-18"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 11750000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Abschluss 2. Halbjahr 2027",
+      "text": "Kauf von CPP für 11,75 Mrd. $, bezahlt mit rund 7 Mrd. $ Bargeld und neuen Schulden.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+        "titel": "GE Aerospace Form 10-Q for the quarter ended September 30, 2026",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 3000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "pro Jahr",
+      "text": "GE gibt jährlich rund 3 Mrd. $ für Forschung und Entwicklung aus.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-350-million-new-southwest-ohio-facility",
+        "titel": "GE Aerospace to Invest $350 Million in New Southwest Ohio Facility",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 16004000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Rest des 20-Mrd.-$-Programms (Stand 30.09.2026)",
+      "text": "Vom 20-Mrd.-$-Rückkaufprogramm sind noch rund 16 Mrd. $ offen; 2026 wurden bis September 4,0 Mrd. $ unter dem Programm zurückgekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+        "titel": "GE Aerospace Form 10-Q for the quarter ended September 30, 2026",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Quartalsdividende, Zahlung 25.01.2027",
+      "text": "GE zahlt eine Quartalsdividende von 0,47 $ je Aktie.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2",
+        "titel": "GE Aerospace Board of Directors Authorizes Quarterly Dividend",
+        "datum": "2026-12-11"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen zum 4. Quartal 2026 (Webcast 7:30 Uhr US-Ostküste), wohl mit Prognose 2027",
+      "quelle": {
+        "url": "https://www.geaerospace.com/investor-relations/events-reports",
+        "titel": "GE Aerospace Investor Relations - Events & Reports",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-01-25",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,47 $ je Aktie",
+      "quelle": {
+        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2",
+        "titel": "GE Aerospace Board of Directors Authorizes Quarterly Dividend",
+        "datum": "2026-12-11"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Geplanter Abschluss der CPP-Übernahme im 2. Halbjahr 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+        "titel": "GE Aerospace Form 10-Q for the quarter ended September 30, 2026",
+        "datum": "2026-10-20"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Washington Court House, Ohio",
+      "art": "werk",
+      "betrag": 350000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Neues gesichertes Werk für Militärtriebwerke mit rund 350 Mio. $ und 250 neuen Jobs.",
+      "quelle": {
+        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-350-million-new-southwest-ohio-facility",
+        "titel": "GE Aerospace to Invest $350 Million in New Southwest Ohio Facility",
+        "datum": "2026-12-15"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

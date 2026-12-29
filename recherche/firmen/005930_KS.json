@@ -1,0 +1,250 @@
+{
+  "ticker": "005930.KS",
+  "name": "Samsung",
+  "stand": "2026-12-28",
+  "kurzprofil": "Samsung Electronics (Südkorea) stellt Speicherchips, Smartphones, Fernseher, Haushaltsgeräte und Bildschirme her und fertigt Chips für andere Firmen. Den größten Gewinn bringen derzeit Speicherchips.",
+  "interessen": [
+    "KI-Speicher HBM4",
+    "Chipfabriken in Texas (USA)",
+    "Kühlung für KI-Rechenzentren (Modexus)",
+    "KI-Agenten in Handys, TVs und Geräten",
+    "Auftragsfertigung 2 nm / 4 nm"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Samsung will 2027 die Führung bei Speicherchips ausbauen, mit 2-nm- und 4-nm-Chips in der Auftragsfertigung wachsen und das schwache Gerätegeschäft drehen.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "titel": "Samsung Electronics Announces Third Quarter 2026 Results – Samsung Global Newsroom",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10968850",
+          "titel": "Samsung puts device turnaround at heart of 2027 strategy - The Korea Herald",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 erzielte Samsung einen Rekordumsatz von 195,3 Billionen Won und 107,4 Billionen Won operativen Gewinn – als erste Tech-Firma über 100 Billionen Won in einem Quartal.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "titel": "Samsung Electronics Announces Third Quarter 2026 Results – Samsung Global Newsroom",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Investitionen stiegen im 3. Quartal auf 29 Billionen Won. In Texas will Samsung bis zu 133 Mrd. $ investieren und drei weitere Chipfabriken bauen.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "titel": "Samsung Electronics Announces Third Quarter 2026 Results – Samsung Global Newsroom",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+          "titel": "Samsung ups Texas investment to $133 billion, will build three more chip fabs - CNBC",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Co-Chef Roh Tae-moon (TM Roh) stellte im Dezember die KI-Strategie für Geräte vor. Ein Wechsel an der Konzernspitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.koreajoongangdaily.com/business/samsung-ceo-says-ai-should-remain-quiet-supportive-presence-instead-of-overbearing-force/13034827",
+          "titel": "Samsung CEO says AI should remain 'quiet, supportive presence' instead of 'overbearing force' - Korea JoongAng Daily",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/business/companies/20261222/samsung-to-expand-agentic-ai-across-entire-dx-portfolio",
+          "titel": "Samsung to expand agentic AI across entire DX portfolio - The Korea Times",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Samsung kauft den US-Kühlungsspezialisten Modexus für 14,5 Mrd. $, um bei KI-Rechenzentren mitzuverdienen, und sucht weitere Zukäufe.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+          "titel": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth - samsung.com",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10967850",
+          "titel": "Samsung eyes more deals after W25tr M&A push - The Korea Herald",
+          "datum": "2026-12-13"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Chip-Mitarbeiter erhalten für das 2. Halbjahr 2026 einen Bonus von 100 % des Grundgehalts.",
+      "quellen": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+          "titel": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions - Tom's Hardware",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Samsung verkauft deutlich mehr HBM4-Speicher und will 2027 KI-Agenten in TVs, Haushaltsgeräte und Handys bringen.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "titel": "Samsung Electronics Announces Third Quarter 2026 Results – Samsung Global Newsroom",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/business/companies/20261222/samsung-to-expand-agentic-ai-across-entire-dx-portfolio",
+          "titel": "Samsung to expand agentic AI across entire DX portfolio - The Korea Times",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Nach den Rekordzahlen fiel die Aktie in den ersten drei Handelstagen im Schnitt um 4,52 % pro Tag. Citi senkte im Dezember das Kursziel wegen starkem Won und schwächerer Speicher-Nachfrage.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/citi-cuts-samsung-electronics-stock-target-on-won-strength-softer-memory-market-outlook-93CH-5091952",
+          "titel": "Citi cuts Samsung Electronics stock target on won strength, softer memory market outlook - Investing.com",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.mk.co.kr/en/stock/12238324",
+          "titel": "Bought Shares on Record Earnings News, but Prices Keep Plunging... “What on Earth Is the Reason?” - 매일경제",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "In den USA läuft eine Klage wegen angeblicher DRAM-Preisabsprachen. In Korea wurden 12 Personen wegen Insiderhandels rund um den Kauf von Rainbow Robotics angeklagt.",
+      "quellen": [
+        {
+          "url": "https://www.technobaboy.com/2026/11/21/micron-samsung-sk-hynix-fail-to-stop-dram-price-fixing-lawsuit/",
+          "titel": "Micron, Samsung, SK Hynix fail to stop DRAM price-fixing lawsuit - Technobaboy",
+          "datum": "2026-11-21"
+        },
+        {
+          "url": "https://www.koreajoongangdaily.com/korea/12-charged-over-allegations-of-using-insider-info-on-samsung-acquisition-of-robotics-firm-to-reapnbsp178m/13029023",
+          "titel": "12 charged over allegations of using insider info on Samsung acquisition of robotics firm to reap $1.78M - Korea JoongAng Daily",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Gewinn hängt stark am Speichergeschäft; die Handy- und Netzwerk-Sparte machte im 3. Quartal 0,6 Billionen Won Verlust. Chinesische KI-Firmen wollen laut Bericht kleinere Speicher-Verträge mit Samsung.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "titel": "Samsung Electronics Announces Third Quarter 2026 Results – Samsung Global Newsroom",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+          "titel": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Exportregeln für Chips nach China (u. a. MATCH Act) und ein Steuerstreit in Mexiko, wo Samsung die Ofen-Produktion stoppt, belasten.",
+      "quellen": [
+        {
+          "url": "https://www.koreaherald.com/article/10978615",
+          "titel": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals? - The Korea Herald",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284187",
+          "titel": "Samsung Electronics to Put Halt to Oven Production in Mexico amid Tax Dispute - Businesskorea",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI treibt die Speichernachfrage. Laut Counterpoint soll Samsung 2027 mit rund 40 % die meisten HBM-Chips liefern, knapp vor SK hynix mit 37 %.",
+      "quellen": [
+        {
+          "url": "https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead",
+          "titel": "Samsung Electronics Expected to Lead HBM Shipments in 2027 with 40% Share - Counterpoint Research",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Samsung erwartet 2027 Rekord-Investitionen in KI-Infrastruktur und eine KI-Nachfrage, die das Angebot weit übersteigt. Die Auftragsfertigung soll mit dem neuen Werk in Taylor (Texas) wachsen.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "titel": "Samsung Electronics Announces Third Quarter 2026 Results – Samsung Global Newsroom",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Citi senkte im Dezember das Kursziel von 350.000 auf 300.000 Won, bleibt aber bei 'Kaufen'.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/citi-cuts-samsung-electronics-stock-target-on-won-strength-softer-memory-market-outlook-93CH-5091952",
+          "titel": "Citi cuts Samsung Electronics stock target on won strength, softer memory market outlook - Investing.com",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rekordgewinne, starke Stellung bei HBM und hohe Investitionen (Bereiche 10, 11, 21). Risiken: schwaches Gerätegeschäft, Klagen, US-Exportregeln und ein zyklischer Speichermarkt (17–19). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "titel": "Samsung Electronics Announces Third Quarter 2026 Results – Samsung Global Newsroom",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.technobaboy.com/2026/11/21/micron-samsung-sk-hynix-fail-to-stop-dram-price-fixing-lawsuit/",
+          "titel": "Micron, Samsung, SK Hynix fail to stop DRAM price-fixing lawsuit - Technobaboy",
+          "datum": "2026-11-21"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10978615",
+          "titel": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals? - The Korea Herald",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Kernzahlen (Quartal, Investitionen, Modexus, Texas, Counterpoint) stehen in den geöffneten Quellen. Aussagen, die nur auf gesperrten Seiten (WSJ, Bloomberg, Forbes, Benzinga, Reuters) oder auf BigGo/TradingView-Kurzmeldungen beruhten, wurden gestrichen.",
+    "gestrichen": [
+      "fuehrung/stellen: Gehälter von Managern in schwachen Sparten eingefroren – WSJ gesperrt, nur Überschrift eines verlinkten Artikels lesbar",
+      "produkte: neue Smart-Brille und Galaxy Watch – Samsung-US-Newsroom nicht erreichbar",
+      "nachrichten_90t/analysten: Kiwoom senkt Kursziel – nur BigGo-Zusammenfassung",
+      "analysten: Goldman Sachs bevorzugt Samsung für 2027 – nur TradingView-Kurzmeldung (GuruFocus)",
+      "klagen: Datenleck – Benzinga gesperrt (403)",
+      "politik: Streit um Zölle – in keiner geöffneten Quelle für Samsung belegt",
+      "konkurrenz_ki: SK hynix startet HBM4E früh – Reuters gesperrt",
+      "investitionen: Bloomberg-Quelle entfernt (gesperrt), Zahl über CNBC bestätigt"
+    ]
+  }
+}

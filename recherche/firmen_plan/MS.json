@@ -1,0 +1,144 @@
+{
+  "ticker": "MS",
+  "name": "Morgan Stanley",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Kundenvermögen in Vermögens- und Fondsverwaltung über 10 Billionen USD (laufendes Ziel ohne Jahr, Stand 2026)",
+      "kategorie": "kunden",
+      "kennzahl": "Kundenvermögen Wealth und Investment Management",
+      "zielwert": "10 Billionen USD und mehr",
+      "zahl": 10000000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "2025: 9,3 Billionen USD",
+      "status": "erreicht",
+      "status_grund": "Ende des 3. Quartals 2026 lag das Kundenvermögen bei 10,5 Billionen USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/a4q25msstrategicupdate.htm",
+        "titel": "Morgan Stanley Strategic Update, January 15, 2026 (8-K Exhibit)",
+        "datum": "2026-01-15"
+      }
+    },
+    {
+      "was": "Rendite auf das materielle Eigenkapital (ROTCE) von 20 % (laufendes Ziel ohne Jahr, Stand 2026)",
+      "kategorie": "rendite",
+      "kennzahl": "ROTCE",
+      "zielwert": "20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: 21,6 %",
+      "status": "erreicht",
+      "status_grund": "Im 3. Quartal 2026 lag die ROTCE bei 22,6 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/a4q25msstrategicupdate.htm",
+        "titel": "Morgan Stanley Strategic Update, January 15, 2026 (8-K Exhibit)",
+        "datum": "2026-01-15"
+      }
+    },
+    {
+      "was": "Kosten-Ertrags-Quote (Efficiency Ratio) von 70 % (laufendes Ziel ohne Jahr, Stand 2026)",
+      "kategorie": "marge",
+      "kennzahl": "Efficiency Ratio",
+      "zielwert": "70 %",
+      "zahl": 70,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Ziel laut Strategie-Update Januar 2026",
+      "status": "erreicht",
+      "status_grund": "In den ersten 9 Monaten 2026 lag die Quote bei 66 %, also besser als das Ziel.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/a4q25msstrategicupdate.htm",
+        "titel": "Morgan Stanley Strategic Update, January 15, 2026 (8-K Exhibit)",
+        "datum": "2026-01-15"
+      }
+    },
+    {
+      "was": "Vorsteuermarge in der Vermögensverwaltung (Wealth Management) von 30 % (laufendes Ziel ohne Jahr, Stand 2026)",
+      "kategorie": "marge",
+      "kennzahl": "WM-Vorsteuermarge",
+      "zielwert": "30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: 29 %",
+      "status": "erreicht",
+      "status_grund": "Im 3. Quartal 2026 lag die Vorsteuermarge bei 30,4 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/a4q25msstrategicupdate.htm",
+        "titel": "Morgan Stanley Strategic Update, January 15, 2026 (8-K Exhibit)",
+        "datum": "2026-01-15"
+      }
+    },
+    {
+      "was": "Bis 2030 insgesamt 1 Billion USD für nachhaltige Lösungen mobilisieren, davon 750 Mrd. USD für klimafreundliche Lösungen",
+      "kategorie": "klima",
+      "kennzahl": "mobilisierte nachhaltige Finanzierung seit 2018",
+      "zielwert": "1 Billion USD",
+      "zahl": 1000000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Ende 2025: 955 Mrd. USD seit 2018",
+      "status": "auf_kurs",
+      "status_grund": "Bis Ende 2025 hat Morgan Stanley schon 955 Mrd. USD mobilisiert.",
+      "quelle": {
+        "url": "https://www.morganstanley.com/about-us/sustainability-at-morgan-stanley",
+        "titel": "Sustainability at Morgan Stanley – Key Sustainability Goals and Metrics",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Netto-Null bei den finanzierten Emissionen bis 2050, mit Zwischenzielen 2030 für sechs Branchen",
+      "kategorie": "klima",
+      "kennzahl": "finanzierte Emissionen",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": "Zwischenziele 2030 für Autobau, Luftfahrt, Chemie, Energie, Bergbau und Strom",
+      "status": "unklar",
+      "status_grund": "Auf der Seite steht kein aktueller Fortschrittswert.",
+      "quelle": {
+        "url": "https://www.morganstanley.com/about-us/sustainability-at-morgan-stanley",
+        "titel": "Sustainability at Morgan Stanley – Key Sustainability Goals and Metrics",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 20000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "mehrjährig ab dem 3. Quartal 2026, ohne Ablaufdatum",
+      "text": "Der Vorstand hat ein mehrjähriges Aktienrückkaufprogramm über bis zu 20 Mrd. USD neu genehmigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000095010326009448/dp248866_8k.htm",
+        "titel": "Morgan Stanley Form 8-K (CCAR 2026: Dividende und Aktienrückkauf)",
+        "datum": "2026-06-24"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-14",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2026 (ca. 7:30 Uhr, Telefonkonferenz 9:30 Uhr New Yorker Zeit)",
+      "quelle": {
+        "url": "https://www.morganstanley.com/press-releases/morgan-stanley-schedules-4q-and-fy-2026-investor-call",
+        "titel": "Morgan Stanley Schedules Fourth Quarter and Full-Year 2026 Investor Conference Call",
+        "datum": "2026-02-19"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

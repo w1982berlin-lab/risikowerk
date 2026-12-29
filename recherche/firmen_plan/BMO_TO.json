@@ -1,0 +1,135 @@
+{
+  "ticker": "BMO.TO",
+  "name": "Bank of Montreal",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Eigenkapitalrendite (ROE) von 15 % am Ende des Geschäftsjahres 2027",
+      "kategorie": "rendite",
+      "kennzahl": "Bereinigte Eigenkapitalrendite (ROE)",
+      "zielwert": "15 %",
+      "zahl": 15,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "13,3 % bereinigt im Geschäftsjahr 2026 (11,3 % im Jahr davor)",
+      "status": "auf_kurs",
+      "status_grund": "Die bereinigte Eigenkapitalrendite stieg 2026 um 2 Prozentpunkte auf 13,3 %; laut Chef geht es schneller voran als erwartet.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+        "titel": "Bank of Montreal (BMO) Q4 2026 Earnings Call Transcript",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie jedes Jahr um 7 bis 10 % steigern (mittelfristiges Ziel, gilt auch für 2027)",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum bereinigter Gewinn je Aktie",
+      "zielwert": "7–10 % pro Jahr",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "+22,1 % bereinigt im Geschäftsjahr 2026",
+      "status": "auf_kurs",
+      "status_grund": "2026 stieg der bereinigte Gewinn je Aktie um 22,1 % auf 14,85 kanadische Dollar, also mehr als das Ziel.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+        "titel": "BMO Management's Discussion and Analysis Fiscal 2026 (Exhibit 99.2, SEC)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Positiver operativer Hebel von mindestens 2 % pro Jahr (mittelfristiges Ziel, gilt auch für 2027)",
+      "kategorie": "marge",
+      "kennzahl": "Bereinigter operativer Hebel (Umsatzwachstum minus Kostenwachstum)",
+      "zielwert": "2 % oder mehr",
+      "zahl": 2,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "1,5 % bereinigt im Geschäftsjahr 2026",
+      "status": "hinten",
+      "status_grund": "2026 lag der bereinigte operative Hebel nur bei 1,5 % und damit unter dem Ziel von 2 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/927971/000119312526485117/d12340dex992.htm",
+        "titel": "BMO Management's Discussion and Analysis Fiscal 2026 (Exhibit 99.2, SEC)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Harte Kernkapitalquote (CET1) im Zielband von 12,5 bis 13 % im Jahr 2027 halten",
+      "kategorie": "sonstiges",
+      "kennzahl": "CET1-Quote",
+      "zielwert": "12,5–13 %",
+      "zahl": 13,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "13,0 % am 31.10.2026",
+      "status": "auf_kurs",
+      "status_grund": "Die CET1-Quote lag Ende Oktober 2026 bei 13,0 % und damit am oberen Rand des Zielbands.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q4-2026-202802919.html",
+        "titel": "Bank of Montreal (BMO) Q4 2026 Earnings Call Transcript",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-02-24",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+        "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results (2027 Reporting Dates)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "datum": "2027-04-14",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Jahreshauptversammlung 2027",
+      "quelle": {
+        "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+        "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results (Annual Meeting 2027)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "datum": "2027-05-26",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal 2027",
+      "quelle": {
+        "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+        "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results (2027 Reporting Dates)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "datum": "2027-08-25",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal 2027",
+      "quelle": {
+        "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+        "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results (2027 Reporting Dates)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "datum": "2027-12-01",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
+        "titel": "BMO Financial Group Reports Fourth Quarter and Fiscal 2026 Results (2027 Reporting Dates)",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

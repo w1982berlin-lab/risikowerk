@@ -1,0 +1,122 @@
+{
+  "ticker": "NOVN.SW",
+  "name": "Novartis",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz soll von 2026 bis 2031 um 5 % pro Jahr wachsen (konstante Währungen)",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-CAGR (cc)",
+      "zielwert": "+5 % pro Jahr",
+      "zahl": 5,
+      "einheit": "% pro Jahr",
+      "zieljahr": 2031,
+      "ausgang": "Bisheriges Ziel: +5–6 % pro Jahr bis 2030; 2026 erwartet niedriges einstelliges Wachstum",
+      "status": "auf_kurs",
+      "status_grund": "Ziel am 19.11.2026 neu gesetzt; Novartis sieht sich laut Q3-Bericht gut auf Kurs für die mittelfristigen Ziele.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm", "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)", "datum": "2026-11-19"}
+    },
+    {
+      "was": "Kern-Betriebsmarge soll bis 2029 wieder über 40 % liegen",
+      "kategorie": "marge",
+      "kennzahl": "Core operating income margin",
+      "zielwert": "40 %+",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "Q3 2026: 41,6 % (ein Quartal)",
+      "status": "auf_kurs",
+      "status_grund": "Novartis sagt selbst, die Marge sei auf Kurs; im 3. Quartal 2026 lag sie bei 41,6 %.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm", "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)", "datum": "2026-11-19"}
+    },
+    {
+      "was": "Mehr als 35 mögliche zulassungsrelevante Studienergebnisse bis 2031",
+      "kategorie": "sonstiges",
+      "kennzahl": "Studien-Readouts",
+      "zielwert": "35+",
+      "zahl": 35,
+      "einheit": "Readouts",
+      "zieljahr": 2031,
+      "ausgang": "30+ wichtige Pipeline-Projekte, 10 davon in später Entwicklung mit Milliarden-Potenzial",
+      "status": "unklar",
+      "status_grund": "2026 gab es Rückschläge (pelacarsen, del-desiran), aber auch Zulassungen wie Rhapsido und Khondaya.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm", "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)", "datum": "2026-11-19"}
+    },
+    {
+      "was": "Umsatz 2026: Wachstum im niedrigen einstelligen Prozentbereich",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum (cc)",
+      "zielwert": "niedrig einstellig",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "9 Monate 2026: 0 % (cc), Q3 2026: +4 % (cc)",
+      "status": "auf_kurs",
+      "status_grund": "Ziel im Oktober 2026 unverändert bestätigt; Q3 wuchs mit +4 %.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026", "datum": "2026-10-27"}
+    },
+    {
+      "was": "Kern-Betriebsgewinn 2026: gleich bis leicht wachsend (niedrig einstellig)",
+      "kategorie": "gewinn",
+      "kennzahl": "Core operating income (cc)",
+      "zielwert": "stabil bis niedrig einstellig wachsend",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Vorher erwartet: leichter Rückgang",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 angehoben, weil Q3 beim Kern-Betriebsgewinn +10 % (cc) brachte.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026", "datum": "2026-10-27"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "zeitraum": "angekündigt Juli 2025, läuft noch",
+      "text": "Aktienrückkauf bis zu 10 Mrd. USD; Ende September 2026 waren noch bis zu 4,9 Mrd. USD offen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026", "datum": "2026-10-27"}
+    },
+    {
+      "art": "investitionen",
+      "betrag": 23000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "laufende US-Investitionszusage (Stand Februar 2026)",
+      "text": "Novartis baut mit einer US-Investition von 23 Mrd. USD neue Werke und Forschungszentren in den USA.",
+      "quelle": {"url": "https://menafn.com/1110787830/Novartis-To-Build-New-Radioligand-Therapy-Site-In-Denton-Texas-Delivering-More-NextGeneration-Treatments-To-Patients", "titel": "Novartis To Build New Radioligand Therapy Site In Denton, Texas (GlobeNewswire)", "datum": "2026-02-25"}
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-03",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen Q4 und Gesamtjahr 2026",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026 – Important dates", "datum": "2026-10-27"}
+    },
+    {
+      "datum": "2027-03-05",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Generalversammlung 2027",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026 – Important dates", "datum": "2026-10-27"}
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Denton, Texas",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Neues Werk für Radioligand-Krebstherapien (46.000 Quadratfuß), Baustart 2026 geplant, voll in Betrieb 2028; fünftes RLT-Werk in den USA.",
+      "quelle": {"url": "https://menafn.com/1110787830/Novartis-To-Build-New-Radioligand-Therapy-Site-In-Denton-Texas-Delivering-More-NextGeneration-Treatments-To-Patients", "titel": "Novartis To Build New Radioligand Therapy Site In Denton, Texas (GlobeNewswire)", "datum": "2026-02-25"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

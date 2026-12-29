@@ -1,0 +1,139 @@
+{
+  "ticker": "LRCX",
+  "name": "Lam Research",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im Dezember-Quartal 2026 rund 8,60 Mrd. USD (plus/minus 0,4 Mrd.)",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q2 GJ2027",
+      "zielwert": "8,60 Mrd. USD +/- 0,4 Mrd.",
+      "zahl": 8600000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Sept.-Quartal 2026: 8,22 Mrd. USD (Rekord)",
+      "status": "unklar",
+      "status_grund": "Das Quartal endete am 27.12.2026, die Zahlen kommen erst Ende Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+        "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bruttomarge im Dezember-Quartal 2026 rund 52,5 % (plus/minus 1 Punkt)",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge Q2 GJ2027",
+      "zielwert": "52,5 % +/- 1",
+      "zahl": 52.5,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Sept.-Quartal 2026: 52,3 % (GAAP)",
+      "status": "unklar",
+      "status_grund": "Das Quartal ist noch nicht berichtet; im September-Quartal lag die Marge bei 52,3 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+        "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Operative Marge im Dezember-Quartal 2026 rund 40,5 % (plus/minus 1 Punkt)",
+      "kategorie": "marge",
+      "kennzahl": "operative Marge Q2 GJ2027",
+      "zielwert": "40,5 % +/- 1",
+      "zahl": 40.5,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Sept.-Quartal 2026: 40,0 % (GAAP)",
+      "status": "unklar",
+      "status_grund": "Das Quartal ist noch nicht berichtet; im September-Quartal lag die operative Marge bei 40,0 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+        "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie im Dezember-Quartal 2026 rund 2,33 USD (plus/minus 0,15 USD)",
+      "kategorie": "gewinn",
+      "kennzahl": "verwässerter Gewinn je Aktie Q2 GJ2027",
+      "zielwert": "2,33 USD +/- 0,15",
+      "zahl": 2.33,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Sept.-Quartal 2026: 2,19 USD (GAAP)",
+      "status": "unklar",
+      "status_grund": "Das Quartal ist noch nicht berichtet; im September-Quartal waren es 2,19 USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+        "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 25000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "neuer Rahmen ab 05.11.2026, zusätzlich zu Restbeträgen, ohne Enddatum",
+      "text": "Lam darf eigene Aktien für bis zu 25 Mrd. USD zurückkaufen; dazu kommt eine Quartalsdividende von 0,33 USD je Aktie.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx_exx991xsharexrepurcha.htm",
+        "titel": "Lam Research announces $25 billion share repurchase authorization and quarterly dividend (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 629600000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "geplante Investition Silfex-Werk Indien",
+      "text": "Für das neue Silizium-Bauteile-Werk in Indien sind 629,6 Mio. USD geplant, als Teil eines 1-Mrd.-USD-Projekts.",
+      "quelle": {
+        "url": "https://economictimes.indiatimes.com/tech/technology/new-sez-advances-lam-researchs-1b-semiconductor-components-project-in-karnataka/articleshow/137116469.cms",
+        "titel": "New SEZ advances Lam Research's $1b semiconductor components project in Karnataka (The Economic Times)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-06",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,33 USD je Aktie",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx_exx991xsharexrepurcha.htm",
+        "titel": "Lam Research announces $25 billion share repurchase authorization and quarterly dividend (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IN",
+      "ort": "Doddaballapura bei Bengaluru, Karnataka",
+      "art": "werk",
+      "betrag": 629600000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Tochter Silfex India baut ein Werk für hochreine Silizium-Bauteile; Sonderwirtschaftszone am 24.12.2026 genehmigt.",
+      "quelle": {
+        "url": "https://economictimes.indiatimes.com/tech/technology/new-sez-advances-lam-researchs-1b-semiconductor-components-project-in-karnataka/articleshow/137116469.cms",
+        "titel": "New SEZ advances Lam Research's $1b semiconductor components project in Karnataka (The Economic Times)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

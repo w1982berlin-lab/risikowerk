@@ -1,0 +1,281 @@
+{
+  "ticker": "2330.TW",
+  "name": "TSMC",
+  "stand": "2026-12-28",
+  "kurzprofil": "TSMC ist der weltgrößte Auftragsfertiger für Chips und baut die modernsten Prozessoren für Kunden wie Apple, NVIDIA, AMD und Broadcom. Rund vier Fünftel des Wafer-Umsatzes kommen aus den fortschrittlichsten Technologien (7 Nanometer und kleiner).",
+  "interessen": [
+    "2-Nanometer-Fertigung und A14",
+    "KI-Chips und moderne Verpackung (Packaging)",
+    "Fabriken in Arizona und Texas",
+    "Kapazitätsausbau für KI-Kunden"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "TSMC baut die Fertigung in den USA massiv aus (Arizona, neu ein 2-nm-Werk in Texas für rund 22,6 Mrd. Dollar). Laut Taipei Times bleibt die US-Gesamtzusage bei 265 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://pr.tsmc.com/english/news/3364",
+          "titel": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas (TSMC Pressemitteilung)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958",
+          "titel": "TSMC reiterates US$265 billion investment in US (Taipei Times)",
+          "datum": "2026-12-06"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Der Umsatz im 3. Quartal stieg um 50,9 % (in Taiwan-Dollar) und lag über der eigenen Prognose; der Nettogewinn wuchs um 68,7 %. Von Januar bis November stieg der Umsatz um 45,3 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+          "titel": "TSMC Reports Third Quarter EPS of NT$29.43 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://pr.tsmc.com/english/news/3361",
+          "titel": "TSMC November 2026 Revenue Report (TSMC Pressemitteilung)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-q3-revenue-tops-own-113733291.html",
+          "titel": "TSMC Q3 Revenue Tops Its Own Guidance and the 19-Analyst Forecast (Yahoo Finance)",
+          "datum": "2026-10-08"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 2,
+      "text": "Der Vorstand genehmigte im November Investitionen von rund 40,9 Mrd. Dollar, vor allem für modernste Fertigung, Packaging und Fabrikbau. In Arizona begann der Bau der fünften Fabrik.",
+      "quellen": [
+        {
+          "url": "https://pr.tsmc.com/english/news/3352",
+          "titel": "TSMC Board of Directors Meeting Resolutions (TSMC Pressemitteilung)",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://pr.tsmc.com/english/news/3358",
+          "titel": "TSMC Celebrates Continued U.S. Expansion (TSMC Pressemitteilung)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "C.C. Wei bleibt Vorsitzender und Chef. Er kritisierte öffentlich die Anlagen-Lieferanten, weil sie nicht genug Maschinen liefern.",
+      "quellen": [
+        {
+          "url": "https://pr.tsmc.com/english/news/3358",
+          "titel": "TSMC Celebrates Continued U.S. Expansion (TSMC Pressemitteilung)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/did-not-us-enough-tools-154245239.html",
+          "titel": "'They did not give us enough tools': TSMC CEO roasts equipment suppliers over chip shortage (Yahoo Finance)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine Übernahmen oder Verkäufe in den letzten 90 Tagen gefunden; TSMC wächst über eigene Fabriken. Der Vorstand genehmigte eine Investmentgesellschaft (bis 500 Mio. Dollar) sowie Beteiligungen an Anthropic und OpenAI (je bis 500 Mio. Dollar).",
+      "quellen": [
+        {
+          "url": "https://pr.tsmc.com/english/news/3352",
+          "titel": "TSMC Board of Directors Meeting Resolutions (TSMC Pressemitteilung)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "TSMC stellt vor allem in Arizona ein (z. B. Jobmesse für Veteranen) und hat über 22.000 Beschäftigte in einem internen Lernprogramm geschult. Kein Stellenabbau bekannt.",
+      "quellen": [
+        {
+          "url": "https://www.yourvalley.net/phoenix-independent/stories/tsmc-arizona-to-host-hiring-event-for-veterans-nov-14,740255",
+          "titel": "TSMC Arizona to host hiring event for veterans Nov. 14 (Your Valley)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://esg.tsmc.com/en-US/articles/430",
+          "titel": "TSMC's Customized Organization-Driven Learning Program Enables Tailor-made Training for over 22,000 Participants (TSMC)",
+          "datum": "2026-11-22"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die 2-Nanometer-Fertigung läuft steil an und machte im 3. Quartal 8 % des Wafer-Umsatzes aus. Laut TSMC-Fahrplan springen die meisten Kunden von 2 nm direkt auf A14.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+          "titel": "TSMC Reports Third Quarter EPS of NT$29.43 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14",
+          "titel": "TSMC Sees Most Chipmakers Bypassing A16 on the Way to A14 (TechPowerUp)",
+          "datum": "2026-11-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Rekordgewinn und eine angehobene Jahresprognose standen im Oktober im Vordergrund. Im November stoppte TSMC laut Berichten wegen neuer US-Exportregeln Lieferungen an einige chinesische Chip-Entwickler, und ein Datenleck bei Mitarbeiterdaten wurde bekannt.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/15/tsmc-third-quarter-profit-global-ai-.html",
+          "titel": "TSMC posts record profit for a sixth straight quarter, beating estimates on AI boom (CNBC)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/policy/tsmc-reportedly-pauses-shipments-to-chinese-designers-after-u-s-export-rules-flag-decade-old-16nm-and-14nm-nodes-new-bis-controls-threaten-smartphone-tv-and-automotive-chips",
+          "titel": "TSMC reportedly pauses shipments to Chinese designers after U.S. export rules flag decade-old 16nm and 14nm nodes — new BIS controls threaten smartphone, TV, and automotive chips (Tom's Hardware)",
+          "datum": "2026-11-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
+          "titel": "TSMC Statement Regarding the Unauthorized Access of Employee Personal Data (SEC 6-K)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Strafen in den letzten 90 Tagen. TSMC bestätigte einen unbefugten Zugriff auf Mitarbeiterdaten über einen externen Cloud-Anbieter; Geschäftsgeheimnisse sind ein Dauerthema im Wettbewerb um Fachkräfte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
+          "titel": "TSMC Statement Regarding the Unauthorized Access of Employee Personal Data (SEC 6-K)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider",
+          "titel": "TSMC confirms employee data breach tied to cloud service provider (The Record from Recorded Future News)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/05/semiconductor-china-korea-talents-rivalry.html",
+          "titel": "Inside the chip talent war: Trade secrets and rising Chinese rivals (CNBC)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Die meisten Fabriken stehen in Taiwan, was bei Spannungen mit China ein großes Risiko ist; die US-Werke sollen das mindern. Zudem hängt TSMC an wenigen großen Kunden, die um Kapazität kämpfen.",
+      "quellen": [
+        {
+          "url": "https://pr.tsmc.com/english/news/3364",
+          "titel": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas (TSMC Pressemitteilung)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/15/nvidia-apple-broadcom-in-fierce-battle-to-make-chips-at-tsmc.html",
+          "titel": "TSMC chip capacity is ‘fierce’ battleground for AI customers, amid record quarter (CNBC)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+          "titel": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest (The New York Times)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Exportregeln erfassen nun auch ältere 16- und 14-nm-Technik; TSMC hat laut Berichten Lieferungen an chinesische Chip-Entwickler gestoppt. Gleichzeitig feierte US-Präsident Trump TSMCs Ausbau in Arizona.",
+      "quellen": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/policy/tsmc-reportedly-pauses-shipments-to-chinese-designers-after-u-s-export-rules-flag-decade-old-16nm-and-14nm-nodes-new-bis-controls-threaten-smartphone-tv-and-automotive-chips",
+          "titel": "TSMC reportedly pauses shipments to Chinese designers after U.S. export rules flag decade-old 16nm and 14nm nodes — new BIS controls threaten smartphone, TV, and automotive chips (Tom's Hardware)",
+          "datum": "2026-11-22"
+        },
+        {
+          "url": "https://www.kbtx.com/2026/12/04/live-trump-expected-tsmc-groundbreaking-latest-arizona-expansion/",
+          "titel": "Trump, tech CEOs celebrate TSMC’s expanded Arizona chip plant at groundbreaking (KBTX News 3)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 2,
+      "text": "TSMC ist der wichtigste Fertiger für KI-Chips; die Kapazität ist laut CNBC heiß umkämpft. Samsung und Intel hoffen, als zweite Quelle Kunden zu gewinnen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/15/nvidia-apple-broadcom-in-fierce-battle-to-make-chips-at-tsmc.html",
+          "titel": "TSMC chip capacity is ‘fierce’ battleground for AI customers, amid record quarter (CNBC)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+          "titel": "VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P (SemiAnalysis)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 4. Quartal erwartet TSMC 52,3 bis 54,3 Mrd. Dollar Umsatz und eine Bruttomarge von 65 bis 67 %, getragen vom Hochlauf der 2-nm-Technik.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+          "titel": "TSMC Reports Third Quarter EPS of NT$29.43 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-15"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Laut Zacks empfehlen 16 von 19 Analysten-Häusern einen starken Kauf. Trotz Rekordgewinn fiel die Aktie zeitweise, weil die Bruttomarge leicht sank und Sorgen um eine KI-Abkühlung aufkamen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-buy-wall-street-133004462.html",
+          "titel": "Is TSMC (TSM) a Buy as Wall Street Analysts Look Optimistic? (Yahoo Finance)",
+          "datum": "2026-11-27"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/10/23/taiwan-semiconductor-posted-record-profit-and-the/",
+          "titel": "Taiwan Semiconductor (TSMC) Posted Record Profit and the Stock Still Fell. Here's What the Market Is Worried About. (The Motley Fool)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "TSMC wächst sehr stark, ist hoch profitabel und für KI unverzichtbar. Hauptrisiken sind die Lage Taiwans, US-Exportregeln für China und die starke Abhängigkeit von wenigen Kunden. Insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/15/tsmc-third-quarter-profit-global-ai-.html",
+          "titel": "TSMC posts record profit for a sixth straight quarter, beating estimates on AI boom (CNBC)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/policy/tsmc-reportedly-pauses-shipments-to-chinese-designers-after-u-s-export-rules-flag-decade-old-16nm-and-14nm-nodes-new-bis-controls-threaten-smartphone-tv-and-automotive-chips",
+          "titel": "TSMC reportedly pauses shipments to Chinese designers after U.S. export rules flag decade-old 16nm and 14nm nodes — new BIS controls threaten smartphone, TV, and automotive chips (Tom's Hardware)",
+          "datum": "2026-11-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+          "titel": "TSMC Reports Third Quarter EPS of NT$29.43 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in TSMC-Mitteilungen (pr.tsmc.com, SEC 6-K) oder geöffneten Artikeln. Nicht öffnbare Quellen (Reuters, Seeking Alpha, FT-Bezahltext) wurden entfernt, einige Aussagen präzisiert. Gesamturteil bleibt positiv.",
+    "gestrichen": [
+      "Analysten sehen Rekordjahr 2027 – nur Seeking Alpha (403), gestrichen",
+      "Aktie fiel wegen Exportregeln und Kosten – laut Motley Fool waren Margen-Rückgang und KI-Sorgen der Grund, umformuliert",
+      "Samsung und Intel liegen bei modernster Technik zurück – so nicht in den Quellen, umformuliert",
+      "'Keine Übernahmen' ohne Hinweis auf genehmigte Beteiligungen an Anthropic/OpenAI – ergänzt laut TSMC-Vorstandsbeschluss",
+      "FT- und Reuters-Quellen (Bezahlschranke) – ersetzt durch Tom's Hardware"
+    ]
+  }
+}

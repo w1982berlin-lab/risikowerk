@@ -20,9 +20,13 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
 7. empfehlung.py 3 Empfehlungen + HTML-Dashboard            -> ausgabe/bericht.html
    start.py      führt 1–7 nacheinander aus (dazu die Lern-Abteilung vor Schritt 5, falls fällig,
                  und am Ende das Länder-Radar -> ausgabe/laender.html)
+8. bereich_investition.py / bereich_lq.py / bereich_zukunft.py   drei Säulen je 23 Bereiche
+                 -> ausgabe/investition23.json, laender/lq23.json, laender/zukunft.json
+9. ergebnis.py   erste Seite „Ergebnisse“ (rechnet nichts, zeigt nur) -> ausgabe/start.html
 ```
-`start.py --schnell` = ohne Download (gespeicherte Kurse; Länder-Radar mit `--offline`). Freiwillige Schritte
-(Lern-Abteilung, Prüf-Abteilung, Länder-Radar): scheitern sie, läuft der Rest weiter.
+`start.py --schnell` = ohne Download (gespeicherte Kurse; Länder-Radar und die drei Säulen mit `--offline`).
+Freiwillige Schritte (Lern-Abteilung, Prüf-Abteilung, Länder-Radar, Investition 23, Lebensqualität 23,
+Zukunft 23, Ergebnisse): scheitern sie, läuft der Rest weiter.
 
 ## Datenquellen (ohne Key, getestet)
 - Yahoo: `https://query1.finance.yahoo.com/v8/finance/chart/{TICKER}?range=10y&interval=1d`

@@ -1,0 +1,224 @@
+{
+  "ticker": "RELIANCE.NS",
+  "name": "Reliance Industries",
+  "stand": "2026-12-28",
+  "kurzprofil": "Reliance ist Indiens größter Privatkonzern mit Raffinerien und Chemie (Öl-zu-Chemie), Mobilfunk und Internet (Jio), Einzelhandel sowie Öl- und Gasförderung. Geld kommt vor allem aus Raffinerie-Produkten, Jio-Abos und dem Handel.",
+  "interessen": [
+    "Jio Platforms / Digital-Dienste",
+    "Neue Energie",
+    "Einzelhandel und Konsumgüter",
+    "KI (Jio-Accenture-Firma)",
+    "Rüstung (Triebwerke mit Rolls-Royce)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Reliance will Indiens Energie-Unabhängigkeit und Technik-Entwicklung stärken und mit Jio eigene Deep-Tech-Lösungen bauen. Investiert wird vor allem in Öl-zu-Chemie, Neue Energie und die Konsum-Geschäfte (Handel, Digital).",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im Quartal bis September 2026 stieg der Umsatz um 27,8 % auf den Rekord von 362.268 Crore Rupien, der Gewinn um 33,8 % auf 29.550 Crore. Die Tochter Jio Platforms ging erfolgreich an die Börse und ist nun Indiens zweitwertvollste Firma.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Im Quartal investierte Reliance 38.153 Crore Rupien, vor allem in Öl-zu-Chemie- und Neue-Energie-Projekte sowie in Läden und Vertrieb. Die Netto-Schulden lagen bei nur 0,47 mal dem Jahres-EBITDA.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Mukesh Ambani bleibt Vorsitzender und Geschäftsführer. Ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Reliance steigt mit ONGC Videsh und Repsol zu je einem Drittel in das Ölfeld Carabobo 1 Centro Norte in Venezuela ein. Jio und Accenture gründen zu gleichen Teilen eine KI-Firma mit zusammen rund 4.460 Crore Rupien Startkapital.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/16122026_MEDIA_RELEASE.pdf",
+          "titel": "Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project (RIL Media Release)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnbctv18.com/market/jio-accenture-ai-venture-rs4460-crore-investment-autonomous-enterprise-operations-artificial-intelligence-us-europe-company-share-price-20046596.htm",
+          "titel": "Jio, Accenture join hands for ₹4,460 crore global AI venture - CNBC TV18",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu großem Stellenabbau oder Einstellungsplänen in den letzten drei Monaten gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Reliance Jio Defence plant in Andhra Pradesh einen 400-Acre-Komplex für Kampfjet-Triebwerke, zusammen mit Rolls-Royce. Das Venezuela-Projekt soll die Förderung von rund 7.000 auf 210.000 Barrel pro Tag steigern.",
+      "quellen": [
+        {
+          "url": "https://www.cnbctv18.com/business/aviation/reliance-jio-defence-plans-400-acre-complex-to-make-engines-for-indias-next-fighter-jet-20061396.htm",
+          "titel": "Reliance Jio Defence plans 400-acre complex to make engines for India's next fighter jet - CNBC TV18",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/16122026_MEDIA_RELEASE.pdf",
+          "titel": "Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project (RIL Media Release)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Reliance einigte sich mit der Regierung im langen KG-D6-Gasstreit und zahlt 16.371 Crore Rupien. Trotz Rekordgewinnen fiel die Aktie 2026 um 22 % – das schlechteste Jahr seit 15 Jahren.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+          "titel": "Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest (RIL Media Release)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.businesstoday.in/markets/stocks/story/ril-shares-set-for-worst-returns-in-15-years-triggers-behind-the-fall-price-targets-575288-2026-12-23",
+          "titel": "RIL shares set for worst returns in 15 years; triggers behind the fall & price targets - Business Today",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Der Gas-Streit mit dem Staat (Forderung von 2016) ist per Vergleich beendet: Zahlung in zwei Raten (Dezember 2026 und April 2027), ohne Schuldeingeständnis. Das kostet Geld, beseitigt aber ein großes Rechtsrisiko.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+          "titel": "Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest (RIL Media Release)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Die Öl-zu-Chemie-Sparte hängt stark an Rohölpreisen und Raffinerie-Margen. Der Konflikt in Westasien sorgt laut Bericht für Unsicherheit bei Ölpreisen, Handelswegen und Lieferketten.",
+      "quellen": [
+        {
+          "url": "https://www.businesstoday.in/markets/stocks/story/ril-shares-set-for-worst-returns-in-15-years-triggers-behind-the-fall-price-targets-575288-2026-12-23",
+          "titel": "RIL shares set for worst returns in 15 years; triggers behind the fall & price targets - Business Today",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Höhere Abgaben der indischen Regierung und Verluste beim Inlands-Treibstoffverkauf belasteten die Ergebnisse. Der Einstieg in Venezuela bringt zusätzliches politisches Risiko.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/16122026_MEDIA_RELEASE.pdf",
+          "titel": "Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project (RIL Media Release)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Das Handels-EBITDA sank um 8,6 % – laut Firma wegen Investitionen in den Online-Handel, höherer Einkaufskosten und weil das Festtags-Geschäft ins nächste Quartal fiel. Dazu kommt laut Bericht wachsende Konkurrenz durch Schnell-Lieferdienste (Quick Commerce). Bei KI setzt Reliance auf die neue Firma mit Accenture.",
+      "quellen": [
+        {
+          "url": "https://www.businesstoday.in/markets/stocks/story/ril-shares-set-for-worst-returns-in-15-years-triggers-behind-the-fall-price-targets-575288-2026-12-23",
+          "titel": "RIL shares set for worst returns in 15 years; triggers behind the fall & price targets - Business Today",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.cnbctv18.com/market/jio-accenture-ai-venture-rs4460-crore-investment-autonomous-enterprise-operations-artificial-intelligence-us-europe-company-share-price-20046596.htm",
+          "titel": "Jio, Accenture join hands for ₹4,460 crore global AI venture - CNBC TV18",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Reliance nennt keine Zahlen-Prognose. Laut Chef halfen die Ausrichtung auf den Heimatmarkt und die gut verzahnten Geschäfte, die Schwankungen am Weltmarkt abzufedern.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Jefferies bleibt bei 'Kaufen', senkte aber das Kursziel von 1.710 auf 1.650 Rupien wegen Sorgen um das Handelsgeschäft.",
+      "quellen": [
+        {
+          "url": "https://www.businesstoday.in/markets/stocks/story/ril-shares-set-for-worst-returns-in-15-years-triggers-behind-the-fall-price-targets-575288-2026-12-23",
+          "titel": "RIL shares set for worst returns in 15 years; triggers behind the fall & price targets - Business Today",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rekordgewinn, niedrige Schulden, erfolgreicher Jio-Börsengang und beendeter Gas-Streit (Bereiche 10, 11, 17). Risiken: schwaches Handelsgeschäft, Abhängigkeit vom Ölpreis und schwache Aktie (18, 20, 22). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+          "titel": "Media Release: Consolidated results for quarter ended 30th September, 2026 (Reliance Industries Limited, 2Q FY27)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.businesstoday.in/markets/stocks/story/ril-shares-set-for-worst-returns-in-15-years-triggers-behind-the-fall-price-targets-575288-2026-12-23",
+          "titel": "RIL shares set for worst returns in 15 years; triggers behind the fall & price targets - Business Today",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen und Daten stehen in den Firmen-Mitteilungen bzw. den Berichten von CNBC TV18 und Business Today. Drei Formulierungen wurden genauer gemacht (Ursache für den Gewinnrückgang im Handel, Chef-Zitat, Beginn des Gas-Streits).",
+    "gestrichen": [
+      "konkurrenz_ki: Handels-EBITDA sank wegen Quick-Commerce-Konkurrenz – Firma nennt andere Gründe (Online-Handel-Investitionen, Kosten, Festtags-Verschiebung)",
+      "ausblick: disziplinierte Kapitalverteilung federt Schwankungen ab – im Zitat sind das zwei getrennte Aussagen",
+      "klagen: seit 2016 laufender Streit – die Quelle nennt nur die Forderung von 2016"
+    ]
+  }
+}

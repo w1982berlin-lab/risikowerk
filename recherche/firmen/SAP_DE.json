@@ -1,0 +1,229 @@
+{
+  "ticker": "SAP.DE",
+  "name": "SAP",
+  "stand": "2026-12-28",
+  "kurzprofil": "SAP ist Europas größter Softwarekonzern aus Walldorf. Er verkauft Unternehmenssoftware für Finanzen, Einkauf, Personal und Lieferketten (ERP), zunehmend als Cloud-Abo, und verdient an Lizenzen, Wartung und Cloud-Gebühren.",
+  "interessen": [
+    "Cloud-ERP (RISE with SAP)",
+    "KI-Agenten und Joule",
+    "Autonomous Enterprise",
+    "KI-Planung (Pigment-Kauf)",
+    "Daten-Plattform (Business Data Cloud)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "SAP will mit der Strategie „Autonomous Enterprise“ (KI-Agenten, die Entscheidungen vorbereiten und bei der Umsetzung helfen) wachsen. Das Gesamtumsatz-Wachstum soll 2027 schneller werden, die Kosten sollen dann nur mit 80–90 % des Umsatzwachstums steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+          "titel": "SAP Quarterly Statement Q3 2026 (Unternehmensbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment (SAP News Center)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal knackte SAP erstmals 10 Mrd. Euro Quartalsumsatz (+13 %); der Cloud-Umsatz stieg um 26 %, der operative Gewinn um 18 %. Der Cloud-Auftragsbestand wuchs auf 24,1 Mrd. Euro, und SAP erwartet beim Cloud-Umsatz nun das obere Ende der Prognose.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+          "titel": "SAP Quarterly Statement Q3 2026 (Unternehmensbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/",
+          "titel": "SAP Announces Q3 2026 Results (SAP News Center)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "SAP steckte in den ersten 9 Monaten 5,4 Mrd. Euro in Forschung und Entwicklung (+10 %) und kaufte 2026 mehrere KI- und Datenfirmen zu, z. B. Reltio, Dremio und Prior Labs. Zusätzlich kauft SAP eigene Aktien zurück.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+          "titel": "SAP Quarterly Statement Q3 2026 (Unternehmensbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sap-advances-2-3-prozent-as-oddo-bhf-lifts-target-to-250-and-buyback-nears-12-2-million-shares/70690844",
+          "titel": "SAP Advances 2.3% as ODDO BHF Lifts Target to €250 and Buyback Nears 12.2 Million Shares (ad-hoc-news / boerse-global.de)",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Vorstand Thomas Saueressig (zuständig für Kunden) verlässt SAP Ende März 2027; ab Januar übernimmt Emmanuel Raptopoulos übergangsweise. Ein Nachfolger wird gesucht.",
+      "quellen": [
+        {
+          "url": "https://news.sap.com/2026/11/thomas-saueressig-to-leave-sap-executive-board/",
+          "titel": "Thomas Saueressig to Leave SAP Executive Board (SAP News Center)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "SAP verhandelt exklusiv über den Kauf der KI-Planungsplattform Pigment; laut einer CNBC-Quelle für 3 Mrd. Dollar – der größte Zukauf seit 2019. Der Abschluss wird im ersten Halbjahr 2027 erwartet.",
+      "quellen": [
+        {
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment (SAP News Center)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+          "titel": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion (CNBC)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "SAP setzt auf seinen KI-Assistenten Joule („Joule Work“), der laut Firmenchef Kunden-Umstellungen auf die Cloud lohnender macht. Mit Pigment soll KI-gestützte Unternehmensplanung ein Kernstück der KI-Strategie werden.",
+      "quellen": [
+        {
+          "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/",
+          "titel": "SAP Announces Q3 2026 Results (SAP News Center)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment (SAP News Center)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Im Oktober meldete SAP ein Rekordquartal und erwartet beim Cloud-Umsatz nun das obere Ende der Prognose. Im November kündigte Vorstand Saueressig seinen Abschied an, im Dezember folgte der geplante Kauf von Pigment.",
+      "quellen": [
+        {
+          "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/",
+          "titel": "SAP Announces Q3 2026 Results (SAP News Center)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://news.sap.com/2026/11/thomas-saueressig-to-leave-sap-executive-board/",
+          "titel": "Thomas Saueressig to Leave SAP Executive Board (SAP News Center)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment (SAP News Center)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Der langjährige US-Rechtsstreit mit Teradata wurde im Februar 2026 per Vergleich beendet; dafür war eine Rückstellung von 387 Mio. Euro gebildet worden. Neue große Verfahren wurden nicht belastbar gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+          "titel": "SAP Quarterly Statement Q3 2026 (Unternehmensbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Der Umsatz ist breit verteilt: Im 3. Quartal kamen 4,8 Mrd. Euro aus Europa/Nahost/Afrika, 4,0 Mrd. aus Amerika und 1,5 Mrd. aus Asien-Pazifik. Die USA allein brachten 3,2 Mrd. Euro.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+          "titel": "SAP Quarterly Statement Q3 2026 (Unternehmensbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Anleger fürchten, dass KI einen Teil des Werts klassischer Unternehmenssoftware verdrängt; die SAP-Aktie fiel 2026 um etwa 9 % nach minus 12 % im Jahr 2025. SAP antwortet mit KI-Agenten und dem Zukauf von Pigment.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+          "titel": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion (CNBC)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment (SAP News Center)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet SAP Cloud-Umsatz am oberen Ende von 25,8–26,2 Mrd. Euro, einen operativen Gewinn (non-IFRS) von 11,8–12,2 Mrd. Euro und etwa 10 Mrd. Euro freien Geldfluss. 2027 soll das Umsatzwachstum anziehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+          "titel": "SAP Quarterly Statement Q3 2026 (Unternehmensbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "ODDO BHF hob das Kursziel auf 250 Euro, JPMorgan bleibt bei Übergewichten mit Kursziel 275 Euro.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sap-advances-2-3-prozent-as-oddo-bhf-lifts-target-to-250-and-buyback-nears-12-2-million-shares/70690844",
+          "titel": "SAP Advances 2.3% as ODDO BHF Lifts Target to €250 and Buyback Nears 12.2 Million Shares (ad-hoc-news / boerse-global.de)",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "SAP wächst stark in der Cloud, verdient mehr und hob die Prognose an. Die Sorge, dass KI klassische Software verdrängt, belastet die Aktie – SAP reagiert mit KI-Produkten und Zukäufen. Insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
+          "titel": "SAP Quarterly Statement Q3 2026 (Unternehmensbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+          "titel": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion (CNBC)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "titel": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment (SAP News Center)",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (SAP-Quartalsmitteilung als SEC 6-K, SAP News, CNBC, ad-hoc-news); Daten und 90-Tage-Regel stimmen. Nur die Formulierung „Cloud-Prognose angehoben“ wurde genauer gefasst (SAP erwartet das obere Ende der Spanne). Gesamturteil +1 bleibt, da fast alle Bereiche positiv sind und nur die KI-Konkurrenz klar belastet.",
+    "gestrichen": [
+      {
+        "aussage": "Cloud-Prognose wurde angehoben",
+        "grund": "Quelle sagt nur: Cloud-Umsatz am oberen Ende der unveränderten Spanne erwartet – umformuliert"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "ticker": "SHOP.TO",
+  "name": "Shopify",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 4. Quartal 2026 um einen Prozentsatz in den niedrigen Dreißigern steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum Q4 2026 zum Vorjahr",
+      "zielwert": "niedrige 30 %",
+      "zahl": 30,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: +32 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 wuchs der Umsatz um 32 % auf 3,742 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+        "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Bruttogewinn im 4. Quartal 2026 um einen Prozentsatz in den hohen Zwanzigern steigern",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum Bruttogewinn Q4 2026",
+      "zielwert": "hohe 20 %",
+      "zahl": null,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 1,781 Mrd. USD Bruttogewinn (Vorjahr 1,391 Mrd.)",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal stieg der Bruttogewinn auf 1,781 Mrd. USD nach 1,391 Mrd. USD im Vorjahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+        "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Betriebskosten im 4. Quartal 2026 bei 29 bis 30 % des Umsatzes halten",
+      "kategorie": "marge",
+      "kennzahl": "Betriebskosten in % vom Umsatz",
+      "zielwert": "29-30 %",
+      "zahl": 30,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026",
+      "status": "unklar",
+      "status_grund": "Das 4. Quartal ist noch nicht berichtet; die Zahlen kommen 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+        "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Marge beim freien Cashflow im 4. Quartal 2026 auf dem Niveau des 4. Quartals 2025 halten",
+      "kategorie": "marge",
+      "kennzahl": "Free-Cashflow-Marge Q4 2026",
+      "zielwert": "wie Q4 2025",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 22 %",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal lag die Free-Cashflow-Marge bei 22 % (Vorjahr 18 %); das 4. Quartal ist noch offen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+        "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (8-K Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 2524000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Rest am 30.09.2026 aus 5 Mrd. USD Rahmen, ohne Enddatum",
+      "text": "Vom Rückkauf-Rahmen über 5 Mrd. USD (2026 beschlossen) waren Ende September noch 2,524 Mrd. USD frei.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm",
+        "titel": "Shopify Form 10-Q, Quartal bis 30.09.2026",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 agenten/logbuch.jsonl
 laender/statistik.json
+laender/lq23.json
+laender/zukunft.json
+firmen/zahlen.json

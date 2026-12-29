@@ -1,0 +1,223 @@
+{
+  "ticker": "AZN.L",
+  "name": "AstraZeneca",
+  "stand": "2026-12-28",
+  "kurzprofil": "AstraZeneca ist ein britisch-schwedischer Pharmakonzern mit Medikamenten gegen Krebs (z. B. Tagrisso), Herz-, Nieren- und Atemwegserkrankungen sowie seltene Krankheiten (Alexion). Geld verdient er mit dem weltweiten Verkauf patentgeschützter Medikamente.",
+  "interessen": [
+    "Krebsmedikamente (Tagrisso, Antikörper)",
+    "Seltene Krankheiten (Alexion, Rhythm)",
+    "Seltene Formen von Fettleibigkeit (Imcivree)",
+    "Neues Forschungszentrum in Cambridge (USA)",
+    "Beteiligung an Summit Therapeutics"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet AstraZeneca ein Umsatzplus im mittleren bis hohen einstelligen Prozentbereich und ein Kern-Gewinnplus je Aktie im niedrigen zweistelligen Bereich. Das Umbauprogramm soll bis Ende 2029 jährlich 1,5 Mrd. Dollar einsparen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten 9 Monaten stieg der Umsatz um 7 % auf 46,9 Mrd. Dollar und der Kern-Gewinn je Aktie um 14 %; die Jahresprognose wurde bestätigt. Seit Ende 2025 gab es 47 Zulassungen in wichtigen Regionen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "AstraZeneca eröffnete im Oktober ein neues Forschungszentrum in Kendall Square (Cambridge, USA) für fast 2.000 Forscher und investierte 2 Mrd. Dollar in Aktien von Summit Therapeutics. Dazu kommt die Übernahme von Rhythm für 10,1 Mrd. Dollar bar plus bis zu 1,1 Mrd. Dollar Zusatzzahlung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/astrazeneca-inks-101b-rhythm-buyout-rare-obesity-franchise",
+          "titel": "AstraZeneca inks $10B Rhythm buyout for rare obesity franchise with blockbuster potential (Fierce Pharma)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "AstraZeneca kauft Rhythm Pharmaceuticals für 10,1 Mrd. Dollar bar plus etwa 1,1 Mrd. Dollar bei Erreichen eines Zulassungsziels (48 % Aufschlag). Rhythm verkauft Imcivree gegen seltene, genetisch bedingte Fettleibigkeit.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+          "titel": "AstraZeneca to acquire Rhythm Pharmaceuticals (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/astrazeneca-inks-101b-rhythm-buyout-rare-obesity-franchise",
+          "titel": "AstraZeneca inks $10B Rhythm buyout for rare obesity franchise with blockbuster potential (Fierce Pharma)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Das Programm „Reshaping for Sustainable Growth“ kostet einmalig bis zu 2,0 Mrd. Dollar und soll Mittel umschichten; genaue Stellenzahlen nennt der Quartalsbericht nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Positiv: 12 erfolgreiche Phase-III-Studien bis Ende Oktober. Negativ: Der Krebs-Antikörper Volrustomig, einst mit über 5 Mrd. Dollar Spitzenumsatz geplant, wurde nach schwachen Studiendaten ganz gestoppt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+          "titel": "AstraZeneca scraps volrustomig—once billed as a $5B opportunity—after Phase 3 setbacks (BioSpace)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Mitte Dezember kündigte AstraZeneca die Übernahme von Rhythm für 10,1 Mrd. Dollar bar an, eine Woche später den Stopp von Volrustomig. HSBC stufte die Aktie auf Kaufen hoch.",
+      "quellen": [
+        {
+          "url": "https://www.fiercepharma.com/pharma/astrazeneca-inks-101b-rhythm-buyout-rare-obesity-franchise",
+          "titel": "AstraZeneca inks $10B Rhythm buyout for rare obesity franchise with blockbuster potential (Fierce Pharma)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+          "titel": "AstraZeneca scraps volrustomig—once billed as a $5B opportunity—after Phase 3 setbacks (BioSpace)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/astrazeneca-stock-hsbc-upgrades-rating-to-buy-target-165-pounds/70662506",
+          "titel": "AstraZeneca stock: HSBC upgrades rating to Buy, target 165 pounds (ad-hoc-news)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Gegenwind kommt vom Patentablauf bei Farxiga und Brilinta und von staatlichen Sammel-Einkäufen (Preisdruck) in China.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "In China drücken staatliche Sammel-Einkäufe (volume-based procurement) die Preise.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Bei Krebs-Antikörpern mit zwei Angriffspunkten (bispezifisch) ist AstraZeneca mit Volrustomig gescheitert; HSBC sieht wachsende Risiken im Krebsportfolio, die einen großen Zukauf begünstigen könnten.",
+      "quellen": [
+        {
+          "url": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+          "titel": "AstraZeneca scraps volrustomig—once billed as a $5B opportunity—after Phase 3 setbacks (BioSpace)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/astrazeneca-stock-hsbc-upgrades-rating-to-buy-target-165-pounds/70662506",
+          "titel": "AstraZeneca stock: HSBC upgrades rating to Buy, target 165 pounds (ad-hoc-news)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Prognose 2026 bestätigt: Umsatz plus mittlerer bis hoher einstelliger Prozentsatz, Kern-Gewinn je Aktie plus niedriger zweistelliger Prozentsatz. Studienergebnisse 2027 sollen ein Potenzial von über 20 Mrd. Dollar haben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "HSBC stufte die Aktie von Halten auf Kaufen hoch und hob das Kursziel von 139 auf 165 Pfund. Jefferies vergleicht den Rhythm-Kauf mit der erfolgreichen Alexion-Übernahme.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/astrazeneca-stock-hsbc-upgrades-rating-to-buy-target-165-pounds/70662506",
+          "titel": "AstraZeneca stock: HSBC upgrades rating to Buy, target 165 pounds (ad-hoc-news)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/astrazeneca-inks-101b-rhythm-buyout-rare-obesity-franchise",
+          "titel": "AstraZeneca inks $10B Rhythm buyout for rare obesity franchise with blockbuster potential (Fierce Pharma)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Solides Wachstum, bestätigte Prognose und gezielte Zukäufe sprechen für AstraZeneca. Rückschläge in der Krebs-Forschung und Preisdruck in China dämpfen – insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009256/a0835b.htm",
+          "titel": "AstraZeneca results: 9M and Q3 2026 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/astrazeneca-inks-101b-rhythm-buyout-rare-obesity-franchise",
+          "titel": "AstraZeneca inks $10B Rhythm buyout for rare obesity franchise with blockbuster potential (Fierce Pharma)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+          "titel": "AstraZeneca scraps volrustomig—once billed as a $5B opportunity—after Phase 3 setbacks (BioSpace)",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen in der SEC-6-K zum 3. Quartal, der Rhythm-Meldung (SEC 6-K), Fierce Pharma, BioSpace und ad-hoc-news bestätigt. Die Summe '11,2 Mrd. Dollar' stand in keiner Quelle (nur 10,1 + 1,1) und das Forschungszentrum ist schon eröffnet; beides korrigiert.",
+    "gestrichen": [
+      "investitionen/nachrichten_90t: '11,2 Mrd. Dollar' ist eine selbst gerechnete Summe, nicht in der Quelle – durch 10,1 Mrd. bar plus bis zu 1,1 Mrd. ersetzt",
+      "investitionen: 'baut ein Forschungszentrum' falsch – laut Quelle im Oktober eröffnet; korrigiert",
+      "politik: Satz 'weitere Risiken nicht belastbar geprüft' entfernt (keine Aussage)"
+    ]
+  }
+}

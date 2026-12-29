@@ -1,0 +1,270 @@
+{
+  "ticker": "LIN",
+  "name": "Linde",
+  "stand": "2026-12-28",
+  "kurzprofil": "Linde ist der weltgrößte Anbieter von Industriegasen (z. B. Sauerstoff, Stickstoff, Wasserstoff, Spezialgase für Chipfabriken) und baut auch Gasanlagen. Geld verdient Linde vor allem mit langfristigen Lieferverträgen, oft mit eigenen Anlagen direkt beim Kunden.",
+  "interessen": [
+    "Gase für Chipfabriken und Rechenzentren (Elektronik)",
+    "Große Lieferprojekte mit Langzeitverträgen (Auftragsbestand ca. 11 Mrd. Dollar)",
+    "Preiserhöhungen und Kostensenkung",
+    "Umbau des US-Heimpflege-Geschäfts Lincare",
+    "Raumfahrt (Gase für Raketenstarts)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Linde will 2026 den bereinigten Gewinn je Aktie auf 17,82 bis 17,92 Dollar steigern (plus 8 bis 9 %). Die Firma will nach eigenen Worten branchenführende Ergebnisse liefern und investiert 2026 dafür 5,5 bis 6,0 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im Februar lag die Prognose für 2026 bei 17,40 bis 17,90 Dollar Gewinn je Aktie; im Oktober wurde sie auf 17,82 bis 17,92 Dollar angehoben. Im dritten Quartal gab es Rekordumsatz von 9,4 Mrd. Dollar (plus 9 %) und Rekord-Gewinn je Aktie von 4,59 Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426000913/lin_ex991.htm",
+          "titel": "Linde Reports Fourth-Quarter and Full-Year 2025 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-02-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Linde plant 2026 Investitionen von 5,5 bis 6,0 Mrd. Dollar, unter anderem für einen vertraglich gesicherten Projektbestand von 7,9 Mrd. Dollar. Im Bau sind Elektronik-Projekte von rund 2 Mrd. Dollar in den USA, Korea und China. Forschung ist klein (37 Mio. Dollar im Quartal).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm",
+          "titel": "Linde plc Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden; Sanjiv Lamba bleibt Chef. Das schwache US-Heimpflege-Geschäft Lincare berichtet seit dem dritten Quartal direkt an Finanzchef Matt White.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine großen Übernahmen gefunden. Für Lincare (umgerechnet rund 2,3 Mrd. Dollar Jahresumsatz) wurden im dritten Quartal nicht zahlungswirksame Belastungen von 183 Mio. Dollar gebucht; laut Gesprächs-Zusammenfassung werden strategische Optionen geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm",
+          "titel": "Linde plc Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Im dritten Quartal buchte Linde 425 Mio. Dollar für ein Sparprogramm, davon 200 Mio. Dollar für weltweite Abfindungen, vor allem in Regionen mit wenig Wachstum. Genaue Stellenzahlen nennt die Firma nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm",
+          "titel": "Linde plc Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Der Umsatz mit der Elektronik-Branche (Gase für Chipfabriken) wuchs im dritten Quartal um 15 %, Chemie und Energie um 12 %. Der Projekt-Auftragsbestand liegt bei 11 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Ende Oktober meldete Linde Rekordzahlen, ein Sparprogramm und eine höhere Jahresprognose. Im Dezember hoben Goldman Sachs (auf 610 Dollar) und Bernstein (auf 585 Dollar) ihre Kursziele an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/linde-stock-target-raised-to-610-by-goldman-sachs/70678017",
+          "titel": "Linde stock target raised to $610 by Goldman Sachs (ad-hoc-news)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/linde-stock-target-raised-to-585-us-dollars-by-bernstein-socgen/70694843",
+          "titel": "Linde stock target raised to 585 US dollars by Bernstein SocGen (ad-hoc-news)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Wegen der Sanktionen gegen Russland stoppte Linde 2022 Anlagenbau-Verträge; der russische Kunde RusChemAlliance und Gazprom (Amur-Gasanlage) streiten mit Linde vor Gerichten in Russland und anderswo. Ausgang und Zeitpunkt sind laut Linde nicht abschätzbar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm",
+          "titel": "Linde plc Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Linde ist breit über Branchen und Regionen gestreut (Amerika 3,6 Mrd., Europa/Nahost/Afrika 2,3 Mrd., Asien-Pazifik 2,0 Mrd. Dollar Umsatz im Quartal). Schwach ist Europa: Der Chef sieht dort kurzfristig keinen Grund für Wachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Russland-Sanktionen haben Gerichtsstreitigkeiten ausgelöst. Handelskonflikte und Zölle nennt Linde selbst als Risiko; konkrete Folgen werden im Quartalsbericht nicht beziffert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm",
+          "titel": "Linde plc Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Linde profitiert vom KI-Boom indirekt: Chipfabriken und Rechenzentren brauchen hochreine Gase. Goldman Sachs sieht Industriegase dank Langzeitverträgen mit Kostenweitergabe robuster als den Rest der Chemie.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/linde-stock-target-raised-to-610-by-goldman-sachs/70678017",
+          "titel": "Linde stock target raised to $610 by Goldman Sachs (ad-hoc-news)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das vierte Quartal erwartet Linde einen bereinigten Gewinn je Aktie von 4,40 bis 4,50 Dollar (plus 5 bis 7 %), für 2026 insgesamt 17,82 bis 17,92 Dollar. Die Nachfrage nach neuen Projekten, besonders Elektronik, sei weiter stark.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Goldman Sachs hob das Kursziel von 595 auf 610 Dollar (Kaufen), Bernstein SocGen auf 585 Dollar, Wells Fargo bestätigte Kaufen mit 570 Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/linde-stock-target-raised-to-610-by-goldman-sachs/70678017",
+          "titel": "Linde stock target raised to $610 by Goldman Sachs (ad-hoc-news)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/linde-stock-target-raised-to-585-us-dollars-by-bernstein-socgen/70694843",
+          "titel": "Linde stock target raised to 585 US dollars by Bernstein SocGen (ad-hoc-news)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/LIN-Q/pressreleases/9438258/linde-lin-receives-a-buy-from-wells-fargo/",
+          "titel": "Linde (LIN) Receives a Buy from Wells Fargo (TipRanks via The Globe and Mail)",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Linde wächst stabil, hob die Prognose an und profitiert von Chip- und Rechenzentrums-Nachfrage mit Langzeitverträgen. Dem stehen ein schwaches Europa, das Problemgeschäft Lincare, ein Sparprogramm mit Abfindungen und offene Russland-Rechtsstreitigkeiten gegenüber – insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+          "titel": "Linde Reports Third-Quarter 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+          "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm",
+          "titel": "Linde plc Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-10-29"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; die Zahlen stehen in der Linde-Mitteilung, im 10-Q, im Gesprächs-Protokoll und in den Analysten-Meldungen (Kursziele 610, 585 und 570 Dollar stehen im Text). Nur ein Satz zu den Elektronik-Projekten wurde genauer formuliert. Gesamturteil von +1 auf 0 gesenkt: Das Mittel der geprüften Bereiche liegt nur bei etwa 0,4 mit drei negativen Bereichen – gleiche Regel wie bei Amgen und Applied Materials.",
+    "gestrichen": [
+      {
+        "aussage": "Rund 2 Mrd. Dollar davon (vom Projektbestand 7,9 Mrd.) sind Elektronik-Projekte",
+        "grund": "Quelle sagt nur 'rund 2 Mrd. Dollar Elektronik-Projekte im Bau', nicht dass sie Teil der 7,9 Mrd. sind – umformuliert"
+      },
+      {
+        "aussage": "Gesamturteil +1 (leicht positiv)",
+        "grund": "Mittel der geprüften Bereiche etwa 0,4, drei Bereiche negativ (Stellen, Klagen, Politik); für einheitliche Bewertung auf 0 gesetzt"
+      }
+    ]
+  }
+}

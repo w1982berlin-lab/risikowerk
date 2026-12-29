@@ -1,0 +1,110 @@
+{
+  "ticker": "MA",
+  "name": "Mastercard",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Netto-Umsatz 2025-2027 pro Jahr am oberen Ende eines niedrigen zweistelligen Wachstums (währungsbereinigt)",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-Wachstum pro Jahr (CAGR 2025-2027)",
+      "zielwert": "oberes Ende niedrig zweistellig",
+      "zahl": null,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Basis 2024",
+      "status": "auf_kurs",
+      "status_grund": "Von Januar bis September 2026 wuchs der Netto-Umsatz um 15 % (währungsbereinigt 13 %).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139124000211/ma-20241113.htm",
+        "titel": "Mastercard Form 8-K: performance objectives 2025-2027 (Investment Community Meeting)",
+        "datum": "2024-11-13"
+      }
+    },
+    {
+      "was": "Operative Marge jedes Jahr mindestens 55 %",
+      "kategorie": "marge",
+      "kennzahl": "operative Marge",
+      "zielwert": "mindestens 55 %",
+      "zahl": 55,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Die operative Marge lag von Januar bis September 2026 bei 59,5 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139124000211/ma-20241113.htm",
+        "titel": "Mastercard Form 8-K: performance objectives 2025-2027 (Investment Community Meeting)",
+        "datum": "2024-11-13"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie 2025-2027 pro Jahr im mittleren Zehnerbereich steigern (bereinigt)",
+      "kategorie": "gewinn",
+      "kennzahl": "EPS-Wachstum pro Jahr (CAGR 2025-2027)",
+      "zielwert": "Mitte 10er-Prozent",
+      "zahl": null,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Basis 2024",
+      "status": "auf_kurs",
+      "status_grund": "Der bereinigte Gewinn je Aktie stieg von Januar bis September 2026 um 22 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139124000211/ma-20241113.htm",
+        "titel": "Mastercard Form 8-K: performance objectives 2025-2027 (Investment Community Meeting)",
+        "datum": "2024-11-13"
+      }
+    },
+    {
+      "was": "Umsatz mit Zusatzdiensten (Value-added services) 2025-2027 pro Jahr im hohen Zehnerbereich steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Zusatzdienste (CAGR 2025-2027)",
+      "zielwert": "hohe 10er-Prozent",
+      "zahl": null,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Basis 2024",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 wuchs der Umsatz mit Zusatzdiensten um 19 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139124000211/ma-20241113.htm",
+        "titel": "Mastercard Form 8-K: performance objectives 2025-2027 (Investment Community Meeting)",
+        "datum": "2024-11-13"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 16000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "neues Programm, startet nach Ende des 14-Mrd.-Programms (Rest Ende Nov. 2026: rund 4,1 Mrd. USD)",
+      "text": "Der Vorstand erlaubt neue Aktienrückkäufe bis 16 Mrd. USD.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-board-directors-announces-quarterly-214500483.html",
+        "titel": "Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program (Business Wire)",
+        "datum": "2026-12-01"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-09",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der um 15 % erhöhten Quartalsdividende von 1 USD je Aktie (Stichtag 8.1.2027)",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-board-directors-announces-quarterly-214500483.html",
+        "titel": "Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program (Business Wire)",
+        "datum": "2026-12-01"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

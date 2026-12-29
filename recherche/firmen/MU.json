@@ -1,0 +1,240 @@
+{
+  "ticker": "MU",
+  "name": "Micron Technology",
+  "stand": "2026-12-28",
+  "kurzprofil": "Micron aus Boise (USA) stellt Speicherchips her (DRAM, NAND und den KI-Speicher HBM). Das Geld kommt vor allem von Rechenzentren, Handys, PCs und Autos.",
+  "interessen": [
+    "KI-Speicher HBM",
+    "Fabriken in den USA (Idaho, New York, Virginia)",
+    "Rechenzentren",
+    "Auto-Speicher",
+    "Lange Lieferverträge mit Großkunden"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Micron baut die Fertigung in den USA stark aus (Idaho, Virginia, New York). Der Chef sagt, der Speichermarkt bleibe bis 2028 knapp.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-slides-nearly-7-023004891.html",
+          "titel": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market ‘Totally Undersupplied’ Through 2028 - Yahoo Finance",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Umsatz und Gewinn je Aktie lagen im 1. Geschäftsquartal 2027 über dem oberen Ende der eigenen Prognose. Der Umsatz stieg auf 63,6 Mrd. $ (Vorjahr 13,6 Mrd. $).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Im Quartal investierte Micron netto 11,7 Mrd. $ in Anlagen. Geplant ist u. a. ein HBM-Packaging-Werk in New York für rund 25 Mrd. $; insgesamt will Micron laut CNBC über 250 Mrd. $ in Idaho, New York und Virginia stecken. Das bindet viel Geld, wenn der Speicher-Zyklus kippt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.telecompaper.com/news/micron-unveils-usd-25-billion-project-to-build-new-york-hbm-packaging-facility--1592428",
+          "titel": "Micron unveils USD 25 billion project to build New York HBM packaging facility - Telecompaper",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "titel": "Micron beats on earnings as revenue more than quadruples. Stock still drops - CNBC",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Sanjay Mehrotra bleibt Vorsitzender und Chef. Ein Wechsel an der Spitze wurde in den letzten 90 Tagen nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine große Übernahme gemeldet. Micron schloss mit Wolfspeed eine mehrjährige Partnerschaft über 600 Mio. $, u. a. für Flächen beim neuen Werk in New York.",
+      "quellen": [
+        {
+          "url": "https://www.telecompaper.com/news/micron-unveils-usd-25-billion-project-to-build-new-york-hbm-packaging-facility--1592428",
+          "titel": "Micron unveils USD 25 billion project to build New York HBM packaging facility - Telecompaper",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Das neue Werk in New York soll rund 18.000 Stellen bringen, davon 3.000 direkt bei Micron. Der Finanzchef will aber, dass der Gewinn schneller wächst als die Zahl der Mitarbeiter.",
+      "quellen": [
+        {
+          "url": "https://www.telecompaper.com/news/micron-unveils-usd-25-billion-project-to-build-new-york-hbm-packaging-facility--1592428",
+          "titel": "Micron unveils USD 25 billion project to build New York HBM packaging facility - Telecompaper",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-people-deal-more-problems-150641854.html",
+          "titel": "Micron Can “Have People Deal With More Problems Rather Than Have More People,” Says Its CFO. Profits Should Outrun Headcount - Yahoo Finance",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Apple bezieht für 8,5 Mrd. $ Speicher aus Microns Werk in Virginia. Im Auto-Speicher liegt Micron laut Motley Fool vorne.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+          "titel": "Apple announces $8.5 billion deal with Micron for memory - CNBC",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/",
+          "titel": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone? - The Motley Fool",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Rekord-Quartal und höhere Prognose, trotzdem fiel die Aktie nach den Zahlen. Die Aktie liegt rund 36 % unter dem Hoch, nachdem sie 2026 stark gestiegen war.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "titel": "Micron beats on earnings as revenue more than quadruples. Stock still drops - CNBC",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/11/micron-is-down-36-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-the-end-of-2027/",
+          "titel": "Micron Is Down 36% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by the End of 2027. - The Motley Fool",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Ein Gericht ließ eine Sammelklage wegen angeblicher DRAM-Preisabsprachen gegen Micron, Samsung und SK hynix weiterlaufen.",
+      "quellen": [
+        {
+          "url": "https://www.technobaboy.com/2026/11/21/micron-samsung-sk-hynix-fail-to-stop-dram-price-fixing-lawsuit/",
+          "titel": "Micron, Samsung, SK Hynix fail to stop DRAM price-fixing lawsuit - Technobaboy",
+          "datum": "2026-11-21"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der größte Teil des Umsatzes kommt aus Rechenzentren: Cloud-Speicher und Rechenzentrums-Sparte brachten im Quartal je rund 20,9 Mrd. $ von 63,6 Mrd. $. Wenn die KI-Ausgaben sinken, trifft das Micron stark.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Der US-Kongress beschloss neue Exportregeln für Chips, China droht mit Gegenmaßnahmen. Neue Zölle belasteten im November Speicher-Aktien.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/i-think-amd-does-fine-and-mu-does-too-says-jim-cramer-micron-just-dropped-6-as-china-threatens-to-hit-back-over-u-s-chip-bill/",
+          "titel": "'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/25/micron-falls-7-as-a-weaker-dram-outlook-and-new-tariffs-hit-memory-stocks-sandisk-drops-7-are-micron-and-memory-stocks-now-a-value-play/",
+          "titel": "Micron Falls 7% as a Weaker DRAM Outlook and New Tariffs Hit Memory Stocks; SanDisk Drops 7%: Are Micron and Memory Stocks Now a Value Play? - 24/7 Wall St.",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI ist Haupttreiber der Nachfrage. Laut Counterpoint soll Samsung 2027 rund 40 % der HBM-Lieferungen haben und SK hynix 37 % – Micron muss sich gegen beide behaupten.",
+      "quellen": [
+        {
+          "url": "https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead",
+          "titel": "Samsung Electronics Expected to Lead HBM Shipments in 2027 with 40% Share - Counterpoint Research",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 2. Geschäftsquartal erwartet Micron 68,0 Mrd. $ Umsatz (±1,5 Mrd.) und rund 87 % Bruttomarge – wieder ein Rekord.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Wedbush bleibt bei 'Outperform', senkte aber das Kursziel von 1.400 auf 1.200 $ und erwartet nach dem 1. Quartal leicht fallende Preise für normalen Speicher.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-face-weaker-memory-174600302.html",
+          "titel": "Micron shares face weaker memory pricing outlook beyond first quarter, says Wedbush - Yahoo Finance",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Zahlen und Ausblick sind außergewöhnlich stark (Bereiche 10, 15, 21). Dagegen stehen ein sehr zyklisches Geschäft, hohe Abhängigkeit von KI-Rechenzentren, eine Preisabsprache-Klage und Handelsstreit mit China (Bereiche 17–19). Darum +1 statt +2.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.technobaboy.com/2026/11/21/micron-samsung-sk-hynix-fail-to-stop-dram-price-fixing-lawsuit/",
+          "titel": "Micron, Samsung, SK Hynix fail to stop DRAM price-fixing lawsuit - Technobaboy",
+          "datum": "2026-11-21"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/i-think-amd-does-fine-and-mu-does-too-says-jim-cramer-micron-just-dropped-6-as-china-threatens-to-hit-back-over-u-s-chip-bill/",
+          "titel": "'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen aus dem 8-K (Umsatz, Investitionen, Sparten, Prognose) sind bestätigt. Schwache Quellen (TIKR, note.com, TokenPost, Simply-Wall-St-Texte) und gesperrte Seiten (Bloomberg, Reuters) wurden ersetzt oder gestrichen.",
+    "gestrichen": [
+      "ziele: Micron will beim HBM vorne bleiben – in keiner geöffneten Quelle so gesagt",
+      "uebernahmen: 200 Mio. $ für 9,6 % an Wolfspeed – nur TokenPost; ersetzt durch Partnerschaft laut Telecompaper",
+      "uebernahmen: 3 Mrd. $ für Seltene Erden – nur Simply-Wall-St-Text",
+      "produkte: alle HBM-Kunden wollen mehr Menge – nur TIKR-Blog",
+      "konkurrenz_ki: SK hynix startete HBM4E früh – Reuters gesperrt",
+      "analysten: 'andere sehen Knappheit bis 2028' – nur Simply-Wall-St-Text",
+      "stellen: note.com (KI-Übersetzung) ersetzt durch Telecompaper; investitionen: briefs.co ersetzt durch CNBC",
+      "politik: Simply-Wall-St-Text entfernt, Aussage über 24/7 Wall St bestätigt"
+    ]
+  }
+}

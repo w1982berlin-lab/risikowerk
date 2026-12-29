@@ -532,7 +532,7 @@ class TestSeite(MitTemp):
     def test_inhalt_vollstaendig(self):
         s, _ = laender.pruefe_recherche(recherche_roh(), "DE", HEUTE)
         text = self.seite({"DE": s})
-        self.assertIn("LÄNDER-RADAR EUROPA", text)
+        self.assertIn("Länder-Radar Europa", text)
         for link in ('href="bericht.html"', 'href="../agenten/zentrale.html"', 'href="../erklaerung.html"'):
             self.assertIn(link, text)
         for iso in laender.ISO2:
@@ -548,7 +548,7 @@ class TestSeite(MitTemp):
         self.assertIn("100 = EU-Durchschnitt", text)
         self.assertIn("keine Prognose", text)
         self.assertIn("XX.json: kein Land", text, "Warnungen zu Recherche-Dateien werden gezeigt")
-        self.assertIn("MIT KI-RECHERCHE <b>1</b> (davon <b>1</b> Skeptiker-geprüft)", text)
+        self.assertIn("Mit KI-Recherche <b>1</b> (davon <b>1</b> Skeptiker-geprüft)", text)
 
     def test_ungepruefte_recherche_faerbt_die_karte_nicht(self):
         s, _ = laender.pruefe_recherche(recherche_roh(geprueft_von_skeptiker=False), "DE", HEUTE)
@@ -579,8 +579,8 @@ class TestSeite(MitTemp):
         self.assertTrue(os.path.exists(ziel))
         with open(ziel, encoding="utf-8") as f:
             text = f.read()
-        self.assertIn("OFFLINE", text)
-        self.assertIn("AMTLICHE ZAHLEN <b>0/360</b>", text)
+        self.assertIn("● Offline", text)
+        self.assertIn("Amtliche Zahlen <b>0/360</b>", text)
         st = daten.lies_json(pfade["STATISTIK_DATEI"])
         self.assertTrue(st["offline"])
 

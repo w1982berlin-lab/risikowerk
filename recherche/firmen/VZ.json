@@ -1,0 +1,288 @@
+{
+  "ticker": "VZ",
+  "name": "Verizon",
+  "stand": "2026-12-28",
+  "kurzprofil": "Verizon ist einer der größten Mobilfunk- und Internetanbieter der USA. Geld verdient der Konzern vor allem mit Handy-Verträgen, Glasfaser- und Funk-Internet für Haushalte sowie Netzdiensten für Firmen.",
+  "interessen": [
+    "Glasfaser-Ausbau (Frontier, Fidium)",
+    "Bündel aus Mobilfunk und Heim-Internet",
+    "Netze für KI-Rechenzentren (AI Connect, AWS)",
+    "Kundenbindung statt teurer Handy-Rabatte",
+    "Satelliten-Empfang mit AT&T und T-Mobile"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Verizon will mittelfristig 40 bis 50 Millionen Haushalte und Firmen mit Glasfaser erreichen; Ende 2026 sollen es über 32 Millionen sein. CEO Dan Schulman setzt auf Bündel aus Mobilfunk und Heim-Internet und will treue Kunden statt teurer Rabatte gewinnen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+          "titel": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum - Verizon (Pressemitteilung)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Verizon hob die Jahresprognose zum dritten Mal in Folge an. Im 3. Quartal kamen 406.000 Vertragskunden mit Handy hinzu (bestes 3. Quartal seit fünf Jahren), der Umsatz stieg um 1,5 % auf 34,3 Mrd. US-Dollar und der bereinigte Gewinn je Aktie um 8,3 % auf 1,31 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2026 plant Verizon Investitionen von 16,0 bis 16,5 Mrd. US-Dollar, auch für Netze für KI-Kunden (AI Connect). Mit Amazon Web Services schloss Verizon eine Vereinbarung im Wert von über 2 Mrd. US-Dollar für KI-Infrastruktur.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 1,
+      "text": "CEO Dan Schulman führt den Umbau seit gut einem Jahr und spricht von einem 'Rekord-Quartal'. Im September wurde Charles Phillips neu in den Verwaltungsrat gewählt; ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312526407520/d130372d8k.htm",
+          "titel": "Form 8-K Item 5.02: Election of Charles Phillips as director - Verizon (Börsenmitteilung)",
+          "datum": "2026-09-29"
+        },
+        {
+          "url": "https://observer.com/2026/12/verizon-ceo-dan-schulman-puts-8-billion-toward-bringing-together-home-internet-and-wireless/",
+          "titel": "Verizon CEO Dan Schulman Puts $8 Billion Toward Bringing Together Home Internet and Wireless - Observer",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Verizon will den Glasfaser-Anbieter Fidium für rund 6,5 Mrd. US-Dollar und Funkfrequenzen von Array für 1,5 Mrd. US-Dollar kaufen; beide Deals brauchen noch Genehmigungen. Bereits 2026 wurde die Übernahme von Frontier (20 Mrd. US-Dollar) abgeschlossen.",
+      "quellen": [
+        {
+          "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+          "titel": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum - Verizon (Pressemitteilung)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://observer.com/2026/12/verizon-ceo-dan-schulman-puts-8-billion-toward-bringing-together-home-internet-and-wireless/",
+          "titel": "Verizon CEO Dan Schulman Puts $8 Billion Toward Bringing Together Home Internet and Wireless - Observer",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Verizon hatte Ende September 93.300 Mitarbeiter; laut Light Reading schrumpfte die Belegschaft weiter, obwohl Anfang 2026 Frontier übernommen wurde. Ein angeblicher Mitarbeiter spricht in einem Forum von weiteren Kürzungen in Callcentern 2027, Verizon hat aber nichts angekündigt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.lightreading.com/ai-machine-learning/the-year-in-layoffs-and-job-cuts-ai-is-having-no-impact-yet-",
+          "titel": "The year in layoffs and job cuts: AI is having no impact (yet) - Light Reading",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.androidheadlines.com/2026/12/verizon-employee-call-center-layoffs-q1-2027.html",
+          "titel": "Verizon Employee Paints a Grim Picture for Call Centers in 2027 - Android Headlines",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue Tarife wie 'Simplicity' und ein erweitertes Treueprogramm senken die Kündigungsrate. Zusammen mit AT&T und T-Mobile wählte Verizon AST SpaceMobile als ersten Satelliten-Partner gegen Funklöcher (Vereinbarung noch nicht endgültig); AST erwartet den Start 2027.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.ubergizmo.com/2026/12/ast-spacemobile-dead-zones/",
+          "titel": "AT&T, T-Mobile, And Verizon Work Together To Eliminate Dead Zones For Good - Ubergizmo",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Positiv: starkes 3. Quartal mit erneut erhöhter Prognose und Zukäufe für rund 8 Mrd. US-Dollar (Fidium, Array). Negativ: Ein Software-Fehler im Verizon-Netz legte NFL-Headsets lahm, die Behörde FCC verzögerte die Kupfer-Abschaltung in neun Bundesstaaten und DZ Bank stufte die Aktie auf 'Sell' ab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+          "titel": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum - Verizon (Pressemitteilung)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-week-14-headset-issue-003845608.html",
+          "titel": "NFL on Week 14 headset issue: \"Verizon has acknowledged responsibility\" - ProFootballTalk / Yahoo Sports",
+          "datum": "2026-12-20"
+        },
+        {
+          "url": "https://www.lightreading.com/regulatory-politics/verizon-s-copper-shutdown-plan-hits-a-speed-bump",
+          "titel": "Verizon's copper shutdown plan hits a speed bump - Light Reading",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tuesday-biggest-dividend-stock-calls-135415465.html",
+          "titel": "Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More - 24/7 Wall St. / Yahoo Finance",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Große Strafen oder neue Großklagen wurden nicht gefunden. Laut NFL-Memo hat Verizon die Verantwortung für einen landesweiten Ausfall der Trainer-Headsets durch fehlerhafte Wartungssoftware übernommen.",
+      "quellen": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-week-14-headset-issue-003845608.html",
+          "titel": "NFL on Week 14 headset issue: \"Verizon has acknowledged responsibility\" - ProFootballTalk / Yahoo Sports",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Verizon verdient fast alles in den USA und hängt am gesättigten Mobilfunkmarkt. Die Netto-Schulden lagen Ende September bei 123,7 Mrd. US-Dollar (2,3-mal bereinigtes EBITDA); die neuen Zukäufe kosten weiteres Geld.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Behörde FCC genehmigte im November die Abschaltung alter Kupfernetze in neun Bundesstaaten, verlangte aber für neun weitere (u. a. Kalifornien, New York) mehr Prüfzeit. Die Käufe von Fidium und Array brauchen noch behördliche Zustimmung.",
+      "quellen": [
+        {
+          "url": "https://www.lightreading.com/regulatory-politics/verizon-s-copper-shutdown-plan-hits-a-speed-bump",
+          "titel": "Verizon's copper shutdown plan hits a speed bump - Light Reading",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+          "titel": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum - Verizon (Pressemitteilung)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "SpaceX greift mit Starlink Mobile und gekauften Frequenzen den Mobilfunk an; eine Expertin sieht AT&T und Verizon in der Defensive. Gleichzeitig verdient Verizon an KI über Glasfaser-Verträge für Rechenzentren, etwa mit AWS.",
+      "quellen": [
+        {
+          "url": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+          "titel": "2026 in Review: SpaceX disrupts like no other - Fierce Network",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Verizon jetzt 1,1 bis 1,2 Millionen neue Handy-Vertragskunden und einen bereinigten Gewinn je Aktie von 5,04 bis 5,06 US-Dollar (+7,0 bis 7,5 %). Der freie Mittelzufluss soll um fast 12 % wachsen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": -1,
+      "text": "Nach dem starken Kursanstieg sind Analysten vorsichtiger: DZ Bank stufte am 22. Dezember von 'Hold' auf 'Sell' mit Kursziel 43 US-Dollar ab. UBS bleibt bei 'Neutral' mit Kursziel 48 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tuesday-biggest-dividend-stock-calls-135415465.html",
+          "titel": "Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More - 24/7 Wall St. / Yahoo Finance",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://malaysia.news.yahoo.com/ubs-revisits-verizon-stock-12-180700755.html",
+          "titel": "UBS revisits Verizon stock 12-month price target after its big 2026 run - TheStreet / Yahoo",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Verizon läuft operativ sehr gut: dreimal erhöhte Prognose, viele neue Kunden und steigender Mittelzufluss. Dagegen stehen hohe Schulden, teure Zukäufe, neue Konkurrenz durch SpaceX und vorsichtigere Analysten nach dem Kursanstieg – insgesamt neutral bis leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+          "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results - Verizon (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum",
+          "titel": "Verizon meets customer demand for converged connectivity with acquisition of Fidium and Array Digital Infrastructure spectrum - Verizon (Pressemitteilung)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+          "titel": "2026 in Review: SpaceX disrupts like no other - Fierce Network",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tuesday-biggest-dividend-stock-calls-135415465.html",
+          "titel": "Tuesday’s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More - 24/7 Wall St. / Yahoo Finance",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Ziele, Quartalszahlen, Investitionen und Ausblick stehen in der geöffneten Verizon-Mitteilung (SEC 8-K, 26.10.2026) und der Pressemitteilung zu Fidium/Array; Phillips-Wahl per 8-K vom 29.09.2026 belegt. Die Herabstufungen durch BNP Paribas Exane und Wolfe Research standen nur bei TIKR und wurden gestrichen, die DZ-Bank-Abstufung ist durch 24/7 Wall St belegt; die Zahl von 13.000 gestrichenen Stellen stand in keiner Quelle. Gesamturteil von +1 auf 0 gesenkt (Mittel der Bereiche etwa 0,4, gerundet 0 – einheitlich mit den anderen Firmen).",
+    "gestrichen": [
+      {
+        "aussage": "BNP Paribas Exane und Wolfe Research senkten ihr Urteil ('mehrere Analysten stuften ab')",
+        "grund": "nur in einer TIKR-Zusammenfassung (Yahoo Finance) gefunden, keine bessere Quelle"
+      },
+      {
+        "aussage": "Abbau-Runde mit rund 13.000 Stellen",
+        "grund": "Zahl steht in keiner geöffneten Quelle"
+      },
+      {
+        "aussage": "TIKR-Quelle 'Is DZ Bank Wrong to Give Up on Verizon?' in Nachrichten, Abhängigkeit, Konkurrenz & KI, Analysten und Gesamturteil",
+        "grund": "schwache Aggregator-Quelle; Aussagen sind durch 8-K, Fierce Network bzw. 24/7 Wall St belegt oder gestrichen"
+      },
+      {
+        "aussage": "Satelliten-Start 'frühestens 2027 geplant'",
+        "grund": "Quelle sagt nur: AST erwartet den kommerziellen Start 2027, Vereinbarung noch nicht endgültig; Text angepasst"
+      }
+    ]
+  }
+}

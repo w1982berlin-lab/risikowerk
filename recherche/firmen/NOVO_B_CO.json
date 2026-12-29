@@ -1,0 +1,270 @@
+{
+  "ticker": "NOVO-B.CO",
+  "name": "Novo Nordisk",
+  "stand": "2026-12-28",
+  "kurzprofil": "Novo Nordisk ist ein dänischer Pharmakonzern, der vor allem Medikamente gegen Diabetes und Übergewicht herstellt (Ozempic, Wegovy). Geld verdient die Firma mit dem Verkauf dieser Mittel, besonders in den USA.",
+  "interessen": [
+    "Abnehm-Tablette Wegovy",
+    "Neue Abnehm-Spritze Glemway (CagriSema)",
+    "Direktverkauf und Telemedizin",
+    "Kostensenkung und Stellenabbau",
+    "Aufholen gegenüber Eli Lilly"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Novo will die Wegovy-Tablette 2027 in mehr als 20 Ländern anbieten und Anfang 2027 die neue Spritze CagriSema in den USA starten. Beim Kapitalmarkttag zielte die Firma bis 2030 nur auf ein Wachstum ähnlich wie die Konkurrenz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-down-21-2026-202049440.html",
+          "titel": "Novo Nordisk Is Down 21% in 2026 Despite the 'Strongest Ever GLP-1 Launch by Volume.' Time to Buy? - Yahoo Finance",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal stieg der bereinigte Umsatz um 4 % auf 79.195 Mio. DKK, der bereinigte Betriebsgewinn um 27 %; die Prognose wurde erhöht. Der berichtete Betriebsgewinn fiel aber um 9 %, weil Novo 8,7 Mrd. DKK abschreiben musste, unter anderem für das gescheiterte Herzmittel Ziltivekimab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-down-21-2026-202049440.html",
+          "titel": "Novo Nordisk Is Down 21% in 2026 Despite the 'Strongest Ever GLP-1 Launch by Volume.' Time to Buy? - Yahoo Finance",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Novo plant 2026 rund 50 Mrd. DKK Sachinvestitionen, weniger als die zuvor erwarteten 55 Mrd. Das Produktionsnetz wird verkleinert, dafür wurden 4,1 Mrd. DKK abgeschrieben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Mike Doustdar bleibt CEO, Lars Rebien Sørensen führt den Aufsichtsrat. Finanzchef Karsten Munk Knudsen geht Ende Dezember 2026; Nachfolger wird Luigi La Corte, bisher Finanzchef von Galderma.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung über neue größere Übernahmen oder Verkäufe in diesem Zeitraum gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Nach dem Plan von 2025, rund 9.000 Stellen zu streichen, haben inzwischen etwa 13.000 Beschäftigte die Firma verlassen. Im Dezember kamen weitere Kürzungen in Dänemark und den USA dazu, darunter 31 Stellen im Werk Bloomington.",
+      "quellen": [
+        {
+          "url": "https://www.inkl.com/news/ozempic-maker-novo-nordisk-announces-more-layoffs-in-us-and-denmark-after-13-000-employee-departures",
+          "titel": "Ozempic Maker Novo Nordisk Announces More Layoffs in US and Denmark After 13,000 Employee Departures - International Business Times UK via inkl",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die US-Behörde FDA hat am 17. Dezember die Abnehm-Spritze Glemway (CagriSema) zugelassen; in der Studie verloren Patienten im Schnitt 22,7 % Gewicht, Start ist Anfang Januar 2027. Die Wegovy-Tablette brachte im 3. Quartal 4.178 Mio. DKK US-Umsatz; Novo kündigte den Start in Dänemark und Schweden für Ende Dezember an.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-novos-glemway-cagrisema-221500668.html",
+          "titel": "FDA approves Novo's Glemway (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss - Novo Nordisk Pressemitteilung via Yahoo Finance",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+          "titel": "FDA approves next-generation weight loss treatment from Novo Nordisk - STAT",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-launch-wegovy-obesity-070405324.html",
+          "titel": "Novo Nordisk to launch its Wegovy obesity pill in Denmark on December 21 - Reuters via Yahoo Finance",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Wichtigste Nachricht ist die US-Zulassung von Glemway mit einem Monatspreis von 299 US-Dollar, günstiger als Zepbound und Wegovy. Ein Gericht wies die Klage von US-Anlegern ab; die Aktie lag Mitte Dezember dennoch 21 % unter dem Jahresanfang.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-novos-glemway-cagrisema-221500668.html",
+          "titel": "FDA approves Novo's Glemway (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss - Novo Nordisk Pressemitteilung via Yahoo Finance",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/securities-law/novo-nordisk-bats-away-investors-weight-loss-copycat-claims",
+          "titel": "Novo Nordisk Bats Away Investors' Weight Loss Copycat Claims - Bloomberg Law",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-down-21-2026-202049440.html",
+          "titel": "Novo Nordisk Is Down 21% in 2026 Despite the 'Strongest Ever GLP-1 Launch by Volume.' Time to Buy? - Yahoo Finance",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+          "titel": "Novo to undercut Lilly on price with new obesity drug - BioPharma Dive",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Ein US-Richter wies am 23. Dezember eine Sammelklage von Anlegern ab, die Novo vorwarfen, die Gefahr durch nachgemachte Abnehmmittel kleingeredet zu haben. Laut Bloomberg Law gilt die Abweisung aber nur vorerst.",
+      "quellen": [
+        {
+          "url": "https://news.bloomberglaw.com/securities-law/novo-nordisk-bats-away-investors-weight-loss-copycat-claims",
+          "titel": "Novo Nordisk Bats Away Investors' Weight Loss Copycat Claims - Bloomberg Law",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.inkl.com/news/novo-nordisk-investor-suit-over-compounded-wegovy-and-ozempic-rivals-dismissed-but-ruling-does-not-address-safety",
+          "titel": "Novo Nordisk Investor Suit Over Compounded Wegovy and Ozempic Rivals Dismissed, but Ruling Does Not Address Safety - Medical Daily via inkl",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Novo hängt fast ganz am Wirkstoff Semaglutid (Ozempic, Wegovy); fast alle anderen Hoffnungsträger enttäuschten. Das Wachstum kommt vor allem aus Abnehmmitteln, während China (−5 %) und Asien-Pazifik (−7 %) im Quartal schrumpften.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-down-21-2026-202049440.html",
+          "titel": "Novo Nordisk Is Down 21% in 2026 Despite the 'Strongest Ever GLP-1 Launch by Volume.' Time to Buy? - Yahoo Finance",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "In den USA sinken die erzielten Preise; Selbstzahler bezahlen für die Wegovy-Tablette 149 bis 299 US-Dollar im Monat. Positiv: Seit dem 1. Juli 2026 übernimmt Medicare über das 'Bridge'-Programm Abnehmmittel für die meisten Versicherten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/year-review-glp-1-pills-pricing-pressures-2026-kept-pharma-its-toes",
+          "titel": "Year in Review: From GLP-1 pills to pricing pressures, 2026 kept pharma on its toes - Fierce Pharma",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Eli Lilly wächst deutlich schneller und will sein nächstes Mittel Retatrutid bis Anfang 2027 einreichen. Glemway wirkte im direkten Vergleich schwächer als Lillys Mittel; Jefferies sieht Glemway deshalb eher als Übergangsprodukt mit kurzem Zeitfenster.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-down-21-2026-202049440.html",
+          "titel": "Novo Nordisk Is Down 21% in 2026 Despite the 'Strongest Ever GLP-1 Launch by Volume.' Time to Buy? - Yahoo Finance",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+          "titel": "Novo to undercut Lilly on price with new obesity drug - BioPharma Dive",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 erwartet Novo beim bereinigten Umsatz und Betriebsgewinn je −2 % bis +2 % (vorher −6 % bis 0 %). Die erste Prognose für 2027 kommt Anfang Februar; Beobachter rechnen wegen Preisdruck und Konkurrenz mit einem schwierigen Jahr.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/novos-2027-outlook-investors-expect-143400217.html",
+          "titel": "Novo's 2027 Outlook: What Should Investors Expect From the Stock? - Zacks via Yahoo Finance",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-down-21-2026-202049440.html",
+          "titel": "Novo Nordisk Is Down 21% in 2026 Despite the 'Strongest Ever GLP-1 Launch by Volume.' Time to Buy? - Yahoo Finance",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Laut TipRanks ist der Konsens 'Halten' mit einem mittleren Kursziel von 44,32 US-Dollar (für die US-Aktie); Scotiabank empfiehlt Kaufen mit Ziel 50 US-Dollar. Jefferies ist vorsichtig und hält Glemway eher für ein Übergangsprodukt.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVO/pressreleases/9393194/analysts-offer-insights-on-healthcare-companies-novo-nordisk-nvo-and-supernus-supn/",
+          "titel": "Analysts Offer Insights on Healthcare Companies: Novo Nordisk (NVO) and Supernus (SUPN) - TipRanks via The Globe and Mail",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+          "titel": "Novo to undercut Lilly on price with new obesity drug - BioPharma Dive",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Novo hat mit der Wegovy-Tablette und der Glemway-Zulassung neue Produkte und eine niedrige Bewertung. Dagegen stehen starke Konkurrenz durch Eli Lilly, sinkende Preise, enttäuschende Studien, viele Stellenstreichungen und eine Prognose um null Wachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm",
+          "titel": "Novo Nordisk – Financial report for the period 1 January 2026 to 30 September 2026 (Company announcement, Form 6-K, SEC)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-novos-glemway-cagrisema-221500668.html",
+          "titel": "FDA approves Novo's Glemway (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss - Novo Nordisk Pressemitteilung via Yahoo Finance",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-down-21-2026-202049440.html",
+          "titel": "Novo Nordisk Is Down 21% in 2026 Despite the 'Strongest Ever GLP-1 Launch by Volume.' Time to Buy? - Yahoo Finance",
+          "datum": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen mit dem Q3-Bericht (SEC 6-K, Primärquelle), der Glemway-Mitteilung, Yahoo/Reuters, TipRanks, Bloomberg Law (frei lesbarer Anfang) und IBTimes/inkl abgeglichen. Die ad-hoc-news/boerse-global.de-Belege wurden ersetzt: Preis 299 US-Dollar und Jefferies-Meinung jetzt über BioPharma Dive; die nur dort stehenden Aussagen zu Danske Bank und zur Jefferies-Preiswarnung wurden gestrichen.",
+    "gestrichen": [
+      "Analysten: 'Danske Bank sieht den Glemway-Preis als Angriff' – nur ad-hoc-news/boerse-global.de, keine zweite Quelle",
+      "Konkurrenz/KI: 'Jefferies warnt, der niedrige Preis könne die Preise im ganzen Novo-Sortiment drücken' – nur ad-hoc-news; laut BioPharma Dive sieht Jefferies Glemway als Übergangsprodukt",
+      "Klagen: 'Die Kläger könnten die Klage noch einmal neu einreichen' – so nicht im lesbaren Text; ersetzt durch 'nur vorerst abgewiesen' (Bloomberg Law)",
+      "Produkte: 'kam im Dezember nach Dänemark und Schweden' – Quelle vom 7.12. nennt nur geplante Starttermine; umformuliert"
+    ]
+  }
+}

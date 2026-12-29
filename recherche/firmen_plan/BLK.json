@@ -1,0 +1,135 @@
+{
+  "ticker": "BLK",
+  "name": "BlackRock",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz bis 2030 auf über 35 Mrd. USD steigern (ohne Markteffekte)",
+      "kategorie": "umsatz",
+      "kennzahl": "Gesamtumsatz",
+      "zielwert": "35+ Mrd. USD",
+      "zahl": 35000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "2024: 20 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 stieg der Umsatz um 19 % gegenüber dem Vorjahr.",
+      "quelle": {
+        "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+        "titel": "BlackRock 2025 Investor Day Präsentation",
+        "datum": "2025-06-12"
+      }
+    },
+    {
+      "was": "Bereinigten Betriebsgewinn bis 2030 etwa verdoppeln auf 15 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Betriebsgewinn (bereinigt)",
+      "zielwert": "ca. 15 Mrd. USD",
+      "zahl": 15000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "2024: 8 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 stieg der bereinigte Betriebsgewinn um 27 % bei 47,8 % Marge.",
+      "quelle": {
+        "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+        "titel": "BlackRock 2025 Investor Day Präsentation",
+        "datum": "2025-06-12"
+      }
+    },
+    {
+      "was": "Börsenwert bis 2030 etwa verdoppeln auf 280 Mrd. USD",
+      "kategorie": "sonstiges",
+      "kennzahl": "Börsenwert",
+      "zielwert": "ca. 280 Mrd. USD",
+      "zahl": 280000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "ca. 140 Mrd. USD (30.09.2024)",
+      "status": "unklar",
+      "status_grund": "Die Quartalsberichte nennen keinen Stand zu diesem Ziel.",
+      "quelle": {
+        "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+        "titel": "BlackRock 2025 Investor Day Präsentation",
+        "datum": "2025-06-12"
+      }
+    },
+    {
+      "was": "Privatmarkt-Geschäft und Technologie sollen 2030 über 30 % des Umsatzes bringen",
+      "kategorie": "umsatz",
+      "kennzahl": "Anteil Privatmärkte + Technologie am Umsatz",
+      "zielwert": "30+ %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2024: 15 %",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal 2026 wuchs der Technologie-Umsatz um 14 %; einen Gesamtanteil nennt BlackRock nicht.",
+      "quelle": {
+        "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+        "titel": "BlackRock 2025 Investor Day Präsentation",
+        "datum": "2025-06-12"
+      }
+    },
+    {
+      "was": "Von 2025 bis 2030 insgesamt 400 Mrd. USD neues Kundengeld für Privatmarkt-Fonds einsammeln",
+      "kategorie": "wachstum",
+      "kennzahl": "Fundraising Privatmärkte (kumuliert)",
+      "zielwert": "400 Mrd. USD",
+      "zahl": 400000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Start 2025",
+      "status": "auf_kurs",
+      "status_grund": "In den 12 Monaten bis zum 3. Quartal 2026 sammelte BlackRock 68 Mrd. USD für Privatmärkte ein.",
+      "quelle": {
+        "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+        "titel": "BlackRock 2025 Investor Day Präsentation",
+        "datum": "2025-06-12"
+      }
+    },
+    {
+      "was": "HPS-Privatmarkt-Produkte für vermögende Privatkunden: 60 Mrd. USD gebührenpflichtiges Vermögen bis 2030",
+      "kategorie": "kunden",
+      "kennzahl": "gebührenpflichtiges Vermögen (Wealth, HPS)",
+      "zielwert": "60 Mrd. USD",
+      "zahl": 60000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "1. Quartal 2025: 14 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Die Quartalsberichte nennen keinen eigenen Stand zu diesem Ziel.",
+      "quelle": {
+        "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+        "titel": "BlackRock 2025 Investor Day Präsentation",
+        "datum": "2025-06-12"
+      }
+    },
+    {
+      "was": "Umsatz der Systematic-Sparte (computergestütztes Investieren) bis 2030 gegenüber 2024 verdoppeln",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz BlackRock Systematic",
+      "zielwert": "2x Umsatz 2024",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "2024: 979 Mio. USD",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal 2026 nennt BlackRock starke Zuflüsse bei systematischen aktiven Aktienfonds, aber keinen Sparten-Umsatz.",
+      "quelle": {
+        "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+        "titel": "BlackRock 2025 Investor Day Präsentation",
+        "datum": "2025-06-12"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

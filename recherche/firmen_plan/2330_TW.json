@@ -1,0 +1,411 @@
+{
+ "ticker": "2330.TW",
+ "name": "TSMC",
+ "stand": "2026-12-29",
+ "ziele": [
+  {
+   "was": "Umsatz 2026 rund 44 % höher als 2025 (in US-Dollar)",
+   "kategorie": "wachstum",
+   "kennzahl": "Umsatzwachstum 2026 (USD)",
+   "zielwert": "ca. +44 %",
+   "zahl": 44,
+   "einheit": "%",
+   "zieljahr": 2026,
+   "ausgang": "Umsatz 2025",
+   "status": "auf_kurs",
+   "status_grund": "Der Umsatz wuchs bis November weiter kräftig; TSMC hat die Prognose im Oktober 2026 angehoben.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Umsatz im 4. Quartal 2026 von 52,3 bis 54,3 Mrd. Dollar",
+   "kategorie": "umsatz",
+   "kennzahl": "Quartalsumsatz Q4 2026",
+   "zielwert": "52,3–54,3 Mrd. USD",
+   "zahl": 52300000000,
+   "einheit": "USD",
+   "zieljahr": 2026,
+   "ausgang": "Q3 2026: 46,7 Mrd. Dollar",
+   "status": "unklar",
+   "status_grund": "Die Zahlen für das 4. Quartal kommen am 14.01.2027.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+    "titel": "TSMC Reports Third Quarter EPS of NT$29.43 (SEC 6-K)",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Bruttomarge im 4. Quartal 2026 von 65 bis 67 %",
+   "kategorie": "marge",
+   "kennzahl": "Bruttomarge Q4 2026",
+   "zielwert": "65–67 %",
+   "zahl": 65,
+   "einheit": "%",
+   "zieljahr": 2026,
+   "ausgang": "Q3 2026: 66,4 %",
+   "status": "unklar",
+   "status_grund": "Ergebnis kommt am 14.01.2027; die 2-nm-Anlaufkosten drücken leicht auf die Marge.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+    "titel": "TSMC Reports Third Quarter EPS of NT$29.43 (SEC 6-K)",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Betriebsmarge im 4. Quartal 2026 von 56,5 bis 58,5 %",
+   "kategorie": "marge",
+   "kennzahl": "Betriebsmarge Q4 2026",
+   "zielwert": "56,5–58,5 %",
+   "zahl": 56.5,
+   "einheit": "%",
+   "zieljahr": 2026,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Ergebnis kommt am 14.01.2027.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
+    "titel": "TSMC Reports Third Quarter EPS of NT$29.43 (SEC 6-K)",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Auslandsfabriken drücken die Bruttomarge 2026 nur um etwa 2 Prozentpunkte",
+   "kategorie": "marge",
+   "kennzahl": "Margen-Verwässerung durch Auslandswerke",
+   "zielwert": "ca. 2 %",
+   "zahl": 2,
+   "einheit": "%",
+   "zieljahr": 2026,
+   "ausgang": "früher höher erwartet",
+   "status": "auf_kurs",
+   "status_grund": "TSMC hat die Erwartung im Oktober 2026 verbessert; danach soll die Belastung auf 3 bis 4 % steigen.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Umsatz mit KI-Beschleunigern wächst jährlich um mittlere bis hohe 50 % (2024 bis 2029)",
+   "kategorie": "ki",
+   "kennzahl": "KI-Beschleuniger-Umsatz, jährliches Wachstum",
+   "zielwert": "mittlere bis hohe 50 % pro Jahr",
+   "zahl": null,
+   "einheit": "%",
+   "zieljahr": 2029,
+   "ausgang": "Basisjahr 2024",
+   "status": "auf_kurs",
+   "status_grund": "Der Chef sagt, die Nachfrage sei extrem stark und das Wachstum werde wohl eher höher ausfallen.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Jahreskapazität der N2-Technik (2 nm) mehr als verdoppeln",
+   "kategorie": "produktion",
+   "kennzahl": "N2-Kapazität",
+   "zielwert": "mehr als doppelt so hoch",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": "N2 seit Q4 2025 in Massenfertigung",
+   "status": "auf_kurs",
+   "status_grund": "N2 läuft laut TSMC mit guter Ausbeute in mehreren Phasen in Hsinchu und Kaohsiung hoch.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "A14-Technik: Testfertigung 2027, Massenfertigung ab 2028",
+   "kategorie": "produktion",
+   "kennzahl": "Start Massenfertigung A14",
+   "zielwert": "Massenfertigung 2028",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2028,
+   "ausgang": null,
+   "status": "auf_kurs",
+   "status_grund": "Die Testfertigung ist laut TSMC 'well on track' für 2027.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Neue 3-nm-Fabrik in Tainan startet Massenfertigung im 1. Halbjahr 2027",
+   "kategorie": "produktion",
+   "kennzahl": "Start Massenfertigung",
+   "zielwert": "1. Halbjahr 2027",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "auf_kurs",
+   "status_grund": "Laut TSMC 'well on track'.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Weitere 3-nm-Fabrik in Tainan: Massenfertigung im 1. Halbjahr 2028",
+   "kategorie": "produktion",
+   "kennzahl": "Start Massenfertigung",
+   "zielwert": "1. Halbjahr 2028",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2028,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Neu beschlossen wegen starker Nachfrage; noch kein Baufortschritt genannt.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Zweite Fabrik in Arizona: Massenfertigung ab dem 3. Quartal 2027",
+   "kategorie": "produktion",
+   "kennzahl": "Start Massenfertigung",
+   "zielwert": "Q3 2027",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": "Bau fertig, Maschinen werden eingebaut",
+   "status": "auf_kurs",
+   "status_grund": "Laut TSMC etwas früher als bisher geplant.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Zweite Fabrik in Japan mit 3-nm-Technik: Massenfertigung 2028",
+   "kategorie": "produktion",
+   "kennzahl": "Start Massenfertigung",
+   "zielwert": "2028",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2028,
+   "ausgang": null,
+   "status": "auf_kurs",
+   "status_grund": "Laut TSMC 'progressing well'.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "was": "Einsatz der neuen High-NA-EUV-Belichtungsmaschinen ab 2030",
+   "kategorie": "sonstiges",
+   "kennzahl": "Einsatz High-NA-EUV",
+   "zielwert": "ab 2030",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2030,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Plan laut Firmenchef, noch weit entfernt.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  }
+ ],
+ "geld": [
+  {
+   "art": "investitionen",
+   "betrag": 60000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "zeitraum": "Geschäftsjahr 2026",
+   "text": "TSMC bestätigt ein Investitionsbudget 2026 von 60 bis 64 Mrd. Dollar; 2026 bis 2028 sollen die Investitionen deutlich höher sein als in den drei Jahren davor.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "art": "investitionen",
+   "betrag": 40926700000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "zeitraum": "Freigabe vom 10.11.2026",
+   "text": "Der Vorstand gab rund 40,9 Mrd. Dollar frei: neue Fertigungskapazität, Packaging, Fabrikbau sowie Forschungs-Anlagen für 2027.",
+   "quelle": {
+    "url": "https://pr.tsmc.com/english/news/3352",
+    "titel": "TSMC Board of Directors Meeting Resolutions",
+    "datum": "2026-11-10"
+   }
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-08",
+   "genau": true,
+   "art": "sonstiges",
+   "was": "Monatsumsatz Dezember 2026 (damit steht der Jahresumsatz 2026 fest)",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/financial-calendar",
+    "titel": "TSMC Financial Calendar",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "datum": "2027-01-14",
+   "genau": true,
+   "art": "zahlen",
+   "was": "Zahlen 4. Quartal 2026 mit Telefonkonferenz",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/financial-calendar",
+    "titel": "TSMC Financial Calendar",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "datum": "2027-03-11",
+   "genau": true,
+   "art": "sonstiges",
+   "was": "Ex-Dividende: 9,0 Taiwan-Dollar je Aktie (für Q3 2026)",
+   "quelle": {
+    "url": "https://pr.tsmc.com/english/news/3352",
+    "titel": "TSMC Board of Directors Meeting Resolutions",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "datum": "2027-04-08",
+   "genau": true,
+   "art": "sonstiges",
+   "was": "Auszahlung der Dividende von 9,0 Taiwan-Dollar je Aktie",
+   "quelle": {
+    "url": "https://pr.tsmc.com/english/news/3352",
+    "titel": "TSMC Board of Directors Meeting Resolutions",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "datum": "2027-07-01",
+   "genau": false,
+   "art": "werk",
+   "was": "Zweite Fabrik in Arizona startet Massenfertigung (3. Quartal 2027)",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  }
+ ],
+ "standorte": [
+  {
+   "land": "US",
+   "ort": "Brazos County, Texas",
+   "art": "werk",
+   "betrag": 22600000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "status": "geplant",
+   "text": "Neue 2-nm-Chipfabrik für rund 22,6 Mrd. Dollar, über 2.000 Jobs; Landkauf und Maschinenbestellungen laufen.",
+   "quelle": {
+    "url": "https://pr.tsmc.com/english/news/3364",
+    "titel": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Phoenix, Arizona (5. Fabrik, Süd-Campus)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "im_bau",
+   "text": "Spatenstich für die fünfte Fabrik in Arizona am 4.12.2026; geplant sind 4 nm bis A14 und Packaging vor Ort.",
+   "quelle": {
+    "url": "https://pr.tsmc.com/english/news/3358",
+    "titel": "TSMC Breaks Ground on Fifth Arizona Fab, Unveils South Campus",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Phoenix, Arizona (2. Fabrik)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2027,
+   "status": "im_bau",
+   "text": "Bau fertig, Maschinen werden eingebaut; Massenfertigung ab dem 3. Quartal 2027.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "land": "TW",
+   "ort": "Tainan Science Park (neue 3-nm-Fabrik)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2027,
+   "status": "im_bau",
+   "text": "Neue 3-nm-Fabrik, Massenfertigung im 1. Halbjahr 2027.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "land": "TW",
+   "ort": "Tainan (weitere 3-nm-Fabrik)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2028,
+   "status": "geplant",
+   "text": "Zusätzliche 3-nm-Fabrik wegen starker Nachfrage, Massenfertigung im 1. Halbjahr 2028.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  },
+  {
+   "land": "JP",
+   "ort": "Japan (zweite Fabrik)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2028,
+   "status": "geplant",
+   "text": "Zweite Fabrik in Japan soll 3-nm-Chips fertigen, Massenfertigung 2028.",
+   "quelle": {
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "titel": "TSMC Q3 2026 Earnings Conference Transcript",
+    "datum": "2026-10-15"
+   }
+  }
+ ],
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

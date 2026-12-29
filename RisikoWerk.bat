@@ -4,9 +4,10 @@ title RisikoWerk
 cd /d "%~dp0"
 echo.
 echo   ==== RISIKOWERK ====
-echo   1) Agenten-Zentrale startet im Browser
-echo   2) Analyse wird gerechnet
-echo   3) Dashboard oeffnet sich
+echo   1) Ergebnisse oeffnen sich im Browser (Investition, Lebensqualitaet, Zukunft)
+echo   2) Analyse wird neu gerechnet
+echo   3) Neue Ergebnisse oeffnen sich
+echo   (freiwillig: Agenten-Zentrale = Live-Ansicht, kleiner Link oben auf der Seite)
 echo.
 start "RisikoWerk Live (Fenster offen lassen)" /min python live.py
 set PYTHONIOENCODING=utf-8
@@ -17,7 +18,11 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-start "" "ausgabe\bericht.html"
+if exist "ausgabe\start.html" (
+  start "" "ausgabe\start.html"
+) else (
+  start "" "ausgabe\bericht.html"
+)
 echo.
 echo   Fertig. Dieses Fenster kann geschlossen werden.
 timeout /t 8 >nul

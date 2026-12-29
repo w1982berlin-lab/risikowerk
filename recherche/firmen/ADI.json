@@ -1,0 +1,325 @@
+{
+  "ticker": "ADI",
+  "name": "Analog Devices",
+  "stand": "2026-12-28",
+  "kurzprofil": "Analog Devices (ADI) entwickelt und fertigt Analog-, Mixed-Signal- und Strom-Chips, die Signale aus der echten Welt messen und verarbeiten. Geld verdient die Firma vor allem mit Chips für Industrie, Autos, Kommunikation/Rechenzentren und Verbraucher-Elektronik.",
+  "interessen": [
+    "Rechenzentren und KI-Infrastruktur (Strom-Chips)",
+    "'Physical Intelligence' / KI direkt im Gerät (Edge-KI)",
+    "Industrie, Testgeräte und Rüstung",
+    "Ausbau der eigenen Fabriken",
+    "Zukäufe Alif und Empower"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "ADI will das Geld in drei Bereiche lenken: Forschung, mehr Fertigungskapazität und stetige Ausschüttungen an die Aktionäre. Langfristig sollen 100 % des freien Geldflusses an die Aktionäre zurückfließen; die Kosten sollen im Geschäftsjahr 2027 nur etwa halb so schnell wachsen wie der Umsatz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+          "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/25/analog-devices-3-key-takeaways-for-long-term-investors/",
+          "titel": "Analog Devices: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-adi-8-9-153003880.html",
+          "titel": "Analog Devices (ADI) Up 8.9% Since Last Earnings Report: Can It Continue? - Yahoo Finance (Zacks)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Rekordjahr: Im Geschäftsjahr 2026 stieg der Umsatz um 38 % auf 15,2 Mrd. US-Dollar, der bereinigte Gewinn je Aktie um 68 % auf 13,05 US-Dollar. Der freie Geldfluss lag bei 5,5 Mrd., davon gingen 5,4 Mrd. als Dividende und Aktienrückkauf an die Aktionäre.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+          "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen 2026 um 18 % auf rund 2,1 Mrd. US-Dollar; in Fabriken wurden 733 Mio. investiert. Für das Geschäftsjahr 2027 plant ADI 1,6–1,9 Mrd. US-Dollar für mehr Reinraum- und Testkapazität, die teils erst 2028 fertig wird.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+          "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/25/analog-devices-3-key-takeaways-for-long-term-investors/",
+          "titel": "Analog Devices: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/analog-devices-earnings-analysis-questions-answered-and-next-catalysts-93CH-5048853",
+          "titel": "Analog Devices earnings analysis: questions answered and next catalysts - Investing.com",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden: Vincent Roche ist weiter Chef und Vorsitzender des Verwaltungsrats, Richard Puccio Finanzchef. Bei der Hauptversammlung im März 2026 wurden die zehn vorgeschlagenen Verwaltungsräte gewählt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+          "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000022/adi-20260311.htm",
+          "titel": "Analog Devices Form 8-K (Annual Meeting, Items 5.02/5.07) - SEC (Börsenmitteilung)",
+          "datum": "2026-03-12"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "ADI hat Alif Semiconductor (KI-Prozessoren für Geräte) für 1,35 Mrd. US-Dollar in bar gekauft; der Kauf wurde am 3. November 2026 abgeschlossen. Schon im Sommer 2026 kam Empower Semiconductor (Strom-Chips) dazu.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057dex991.htm",
+          "titel": "Analog Devices to Acquire Alif Semiconductor, Adding an AI-Native Processing Platform to Advance Physical Intelligence - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-09-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Ende Oktober 2026 hatte ADI rund 24.800 Beschäftigte, davon etwa 14.500 in technischen Berufen. Es gab keine großen Abbau-Meldungen; kleinere Umbaukosten für Abfindungen fielen weiter an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Mit Alif kommen KI-Mikrocontroller für Geräte dazu, mit Empower Strom-Chips. Das Rechenzentrums-Geschäft wuchs zwei Quartale in Folge um mehr als 100 % und macht 13 % des Umsatzes aus; die Liste der Kundenprojekte (Design-Pipeline) wuchs um 40 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000119312526385938/d924057dex991.htm",
+          "titel": "Analog Devices to Acquire Alif Semiconductor, Adding an AI-Native Processing Platform to Advance Physical Intelligence - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-09-09"
+        },
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/25/analog-devices-3-key-takeaways-for-long-term-investors/",
+          "titel": "Analog Devices: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am 3. November schloss ADI den Alif-Kauf ab. Am 24. November meldete ADI Rekordzahlen, doch die Aktie fiel um gut 17 %, weil der Ausblick für das nächste Quartal nur flach war; im Monat danach erholte sie sich um rund 8,9 %.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-086-5049102",
+          "titel": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average up 0.86% - Investing.com",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/24/why-analog-devices-stock-fell-nearly-20-today/",
+          "titel": "Why Analog Devices Stock Fell Nearly 20% Today - The Motley Fool",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-adi-8-9-153003880.html",
+          "titel": "Analog Devices (ADI) Up 8.9% Since Last Earnings Report: Can It Continue? - Yahoo Finance (Zacks)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Klagen oder Strafen gefunden. Im Juni 2026 gab es einen Hackerangriff mit Datenabfluss, laut ADI ohne wesentliche Folgen fürs Geschäft. Die Ukraine meldete im Dezember einen ADI-Chip in einer russischen Rakete, was ein Ruf- und Exportkontroll-Risiko ist.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000119312526324223/d158253d8k.htm",
+          "titel": "Analog Devices Form 8-K Item 8.01 (Cybersecurity incident) - SEC (Börsenmitteilung)",
+          "datum": "2026-07-29"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/analog-devices-discloses-data-breach-says-operations-unaffected/",
+          "titel": "Analog Devices discloses data breach, says operations unaffected - BleepingComputer",
+          "datum": "2026-07-30"
+        },
+        {
+          "url": "https://www.slashgear.com/2356000/russia-ukraine-dan-t-missile-us-parts/",
+          "titel": "Ukraine Claims US Parts Are Powering Russia's New Dan-T Missiles - SlashGear",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China bringt rund 4,0 Mrd. der 15,2 Mrd. US-Dollar Umsatz. Zwei Händler stehen für 25 % und 17 % des Umsatzes, und wichtige Werke liegen auf den Philippinen, in Thailand und Irland.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "ADI nennt Zölle, Exportkontrollen (besonders zu China) und Spannungen um Taiwan als Risiken. Neue, strengere US-Regeln für Chip-Exporte nach China sollen ab 1. Januar gelten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+          "titel": "What to know about how new U.S. chip export controls may affect China and the world - PBS News (AP)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI-Rechenzentren sind für ADI vor allem Rückenwind (Strom- und Messchips), mehr als zwei Drittel des Wachstums kam aber aus anderen Märkten. Zacks verglich ADI mit Marvell und sieht ADI vorn, weil die breite Industrie-Basis widerstandsfähiger über die Konjunkturzyklen machen kann.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+          "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ADI/pressreleases/9293232/adi-vs-mrvl-which-ai-semiconductor-stock-has-the-edge-now/",
+          "titel": "ADI vs. MRVL: Which AI Semiconductor Stock Has the Edge Now? - The Globe and Mail (Zacks)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für das erste Quartal 2027 erwartet ADI etwa 4,4 Mrd. US-Dollar Umsatz (plus/minus 150 Mio.) und einen bereinigten Gewinn je Aktie von 3,82 US-Dollar. Der Umsatz läge damit etwa auf dem Niveau des Rekordquartals, der Gewinn je Aktie darunter (4,06 US-Dollar); das enttäuschte die Börse, der freie Geldfluss soll 2027 aber deutlich steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+          "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/analog-devices-earnings-analysis-questions-answered-and-next-catalysts-93CH-5048853",
+          "titel": "Analog Devices earnings analysis: questions answered and next catalysts - Investing.com",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/25/analog-devices-3-key-takeaways-for-long-term-investors/",
+          "titel": "Analog Devices: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die meisten Analysten bleiben positiv: TD Cowen 'Kaufen' mit Kursziel 410 US-Dollar (vorher 375), BMO 'Outperform' mit 430 und Bernstein mit 410. Truist blieb bei 'Halten' mit 323 US-Dollar; nach den Zahlen hatten mehrere Banken wie TD Cowen, Truist und Needham ihre Ziele gesenkt.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/analog-devices-stock-price-target-raised-to-410-by-td-cowen-on-growth-outlook-93CH-5079780",
+          "titel": "Analog Devices stock price target raised to $410 by TD Cowen on growth outlook - Investing.com",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/analog-devices-stock-price-target-cut-to-375-by-td-cowen-on-margin-miss-93CH-5051041",
+          "titel": "Analog Devices stock price target cut to $375 by TD Cowen on margin miss - Investing.com",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Sehr starkes Jahr mit Rekordumsatz, hohem Geldfluss und Rückenwind durch KI-Rechenzentren und Industrie, die meisten Analysten bleiben positiv. Dagegen stehen der hohe China-Anteil, neue Exportregeln, die zyklische Chip-Branche und ein nur flacher Quartalsausblick, der die Aktie stark fallen ließ – insgesamt neutral bis leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+          "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results - Analog Devices / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+          "titel": "Analog Devices Form 10-K for fiscal year ended October 31, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-086-5049102",
+          "titel": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average up 0.86% - Investing.com",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/analog-devices-stock-price-target-raised-to-410-by-td-cowen-on-growth-outlook-93CH-5079780",
+          "titel": "Analog Devices stock price target raised to $410 by TD Cowen on growth outlook - Investing.com",
+          "datum": "2026-12-10"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (Pressemitteilung und 10-K bei der SEC, 8-Ks, Motley Fool, Zacks, Investing.com); TipRanks-, TIKR-, AD-HOC-NEWS- und unklare Yahoo-Zusammenfassungen wurden ersetzt oder gestrichen, die Analysten-Angaben stützen sich jetzt auf Investing.com. Der Kurssturz nach den Zahlen lag laut Schlussbericht bei gut 17 % statt 15 %. Gesamturteil von +1 auf 0 gesenkt (Mittel der Bereiche etwa 0,4).",
+    "gestrichen": [
+      {
+        "aussage": "Quelle TipRanks-Bericht 'Earnings Call Signals Broad Growth Momentum' (Globe and Mail) in ziele_erreicht, investitionen, uebernahmen, produkte, konkurrenz_ki",
+        "grund": "Automatische TipRanks-Zusammenfassung; Aussagen sind durch Pressemitteilung, 10-K, Motley Fool bzw. Investing.com belegt"
+      },
+      {
+        "aussage": "Quelle BleepingComputer in 'stellen'",
+        "grund": "Behandelt den Hackerangriff, belegt nichts zu Beschäftigten"
+      },
+      {
+        "aussage": "'Aktie fiel um 15 %' (Yahoo/TIKR) und Quelle 'Why Is Analog Devices Stock Falling 7.6% Today?'",
+        "grund": "TIKR ist schwache Quelle, die zweite Yahoo-Zusammenfassung hat keinen erkennbaren Verlag; laut Investing.com-Schlussbericht fiel die Aktie um 17,37 %, Text auf 'gut 17 %' korrigiert"
+      },
+      {
+        "aussage": "'also etwa ein Viertel' (China-Anteil am Umsatz)",
+        "grund": "Selbst berechneter Anteil, steht so nicht in der Quelle"
+      },
+      {
+        "aussage": "'Im KI-Geschäft wird ADI oft mit Marvell verglichen' / 'weniger anfällig für Abschwünge'",
+        "grund": "Zacks sagt nur 'greater resilience across market cycles' in einem einzelnen Vergleich; Satz umformuliert"
+      },
+      {
+        "aussage": "Analysten-Quellen TipRanks (Bernstein, BMO auf Globe and Mail) und AD HOC NEWS (TD Cowen)",
+        "grund": "Schwache Quellen; dieselben Kursziele (TD Cowen 410, BMO 430, Bernstein 410, Truist 323) durch Investing.com bestätigt"
+      },
+      {
+        "aussage": "Gesamturteil-Quellen TIKR (Yahoo) und TipRanks (BMO)",
+        "grund": "Schwache Quellen, ersetzt durch Investing.com"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "ticker": "LIN",
+  "name": "Linde",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 17,82 bis 17,92 USD (plus 8 bis 9 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "bereinigter Gewinn je Aktie 2026",
+      "zielwert": "17,82–17,92 USD",
+      "zahl": 17.92,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Prognose im Februar 2026: 17,40–17,90 USD",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober wurde die Prognose angehoben; im 3. Quartal gab es Rekord-Gewinn je Aktie von 4,59 USD (plus 9 %).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+        "titel": "Linde Reports Third-Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Treibhausgas-Ausstoß bis 2035 um 35 % senken (gegenüber 2021)",
+      "kategorie": "klima",
+      "kennzahl": "absoluter Treibhausgas-Ausstoß vs. 2021",
+      "zielwert": "−35 %",
+      "zahl": 35,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "2025: −10 % gegenüber 2021",
+      "status": "auf_kurs",
+      "status_grund": "Bis 2025 sank der Ausstoß um 10 % gegenüber 2021, der Anteil von Strom aus CO2-armen und erneuerbaren Quellen stieg auf 50 %.",
+      "quelle": {
+        "url": "https://www.linde.com/news-and-media/2026/linde-expands-renewable-energy-sourcing-in-its-emea-and-apac-regions",
+        "titel": "Linde Expands Renewable Energy Sourcing in its EMEA and APAC Regions",
+        "datum": "2026-07-27"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 6000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (Spanne 5,5–6,0 Mrd. USD, obere Grenze)",
+      "text": "Linde erwartet 2026 Investitionen von 5,5 bis 6,0 Mrd. USD, auch für den Projektbestand von 7,9 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+        "titel": "Linde Reports Third-Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 4700000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "offen, Rest aus dem Programm von 2023 (15,0 Mrd. USD) per 30.9.2026",
+      "text": "Aus dem Rückkauf-Programm über 15,0 Mrd. USD von 2023 sind noch 4,7 Mrd. USD für Aktienrückkäufe offen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm",
+        "titel": "Linde plc Quartalsbericht Q3 2026 (SEC 10-Q)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Zahlen für das 4. Quartal 2026 und Prognose für 2027 (im Februar 2027)",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/linde-lin-q3-2026-earnings-call-transcript/",
+        "titel": "Linde (LIN) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Phoenix, Arizona",
+      "art": "werk",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Zwei neue Luftzerlegungs-Anlagen für einen großen Chip-Hersteller, Startjahr nicht genannt.",
+      "quelle": {
+        "url": "https://www.linde.com/news-and-media/2026/linde-to-invest-$1-billion-to-support-major-u,-d-,s,-d-,-semiconductor-facility-expansion",
+        "titel": "Linde to Invest $1 Billion to Support Major U.S. Semiconductor Facility Expansion",
+        "datum": "2026-07-31"
+      }
+    },
+    {
+      "land": "TW",
+      "ort": "Taiwan (Gemeinschaftsfirma Linde LienHwa)",
+      "art": "werk",
+      "betrag": 800000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Die Taiwan-Gemeinschaftsfirma investiert rund 800 Mio. USD für die Versorgung der Chip-Fertigung.",
+      "quelle": {
+        "url": "https://www.linde.com/news-and-media/2026/linde-to-invest-$1-billion-to-support-major-u,-d-,s,-d-,-semiconductor-facility-expansion",
+        "titel": "Linde to Invest $1 Billion to Support Major U.S. Semiconductor Facility Expansion",
+        "datum": "2026-07-31"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

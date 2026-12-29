@@ -1,0 +1,308 @@
+{
+  "ticker": "UNP",
+  "name": "Union Pacific Corporation",
+  "stand": "2026-12-28",
+  "kurzprofil": "Union Pacific betreibt eine der größten Güterbahnen der USA mit einem Netz in 23 westlichen Bundesstaaten. Geld verdient die Firma mit dem Transport von Containern, Autos, Kohle, Getreide, Chemie und Baustoffen.",
+  "interessen": [
+    "Übernahme von Norfolk Southern (erste Güterbahn von Küste zu Küste)",
+    "Effizienz und Sicherheit im Bahnbetrieb",
+    "Verlagerung von Lkw-Fracht auf die Schiene",
+    "Industrieparks an der Strecke",
+    "Batterie- und Hybrid-Lokomotiven"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Union Pacific bestätigt die Ziele vom Investorentag: Gewinn je Aktie bis 2027 jährlich im hohen einstelligen bis niedrigen zweistelligen Prozentbereich steigern, Preise über der Inflation und jedes Jahr höhere Dividenden. Großes Ziel ist die Übernahme von Norfolk Southern (85 Mrd. US-Dollar) für die erste Güterbahn von Küste zu Küste.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+          "titel": "Union Pacific Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://enotrans.org/article/the-union-pacific-norfolk-southern-merger-a-2026-recap/",
+          "titel": "The Union Pacific-Norfolk Southern Merger: A 2026 Recap - Eno Center for Transportation",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 stieg der Umsatz um 15 % auf 7,2 Mrd. US-Dollar und der Gewinn je Aktie um 16 % auf 3,49 US-Dollar; die Wagenladungen wuchsen um 6 %. Laut CEO hatte die Bahn 2026 die besten Unfallzahlen bei Mitarbeitern in ihrer Geschichte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+          "titel": "Union Pacific Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.up.com/news/people/jim-vena-whats-next-261222",
+          "titel": "Finishing Strong. Building What's Next - Union Pacific (CEO-Botschaft)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Der Investitionsplan für 2026 liegt bei 3,5 Mrd. US-Dollar. Union Pacific testet zwei Batterie-Lokomotiven in Südkalifornien, sechs Hybrid-Rangiereinheiten mit über 80 % weniger Kraftstoff sollen folgen; in Texas ist ein Industriepark geplant, der fertig rund 2,5 Mrd. US-Dollar wert sein könnte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+          "titel": "Union Pacific Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+          "titel": "More battery-powered locomotives headed to Union Pacific yards in 2027 - Electrek",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://coveringkaty.com/news/fort-bend/industrial-park-could-bring-thousands-of-jobs-and-help-pay-f/",
+          "titel": "Union Pacific's Rosenberg industrial park could bring thousands of jobs and help pay for Fort Bend County's growth - Covering Katy News",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Finanzchefin Jennifer Hamann geht Anfang 2027 nach 35 Jahren in Rente; die Nachfolge wird später bekannt gegeben. CEO Jim Vena steht unter Druck, weil die Bahnaufsicht STB seine Drohung mit höheren Preisen für Fusionsgegner untersuchen lässt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000305/a2026-10x168xkexhibit991.htm",
+          "titel": "Union Pacific Chief Financial Officer Jennifer Hamann to Retire After 35 Years of Service - SEC 8-K Exhibit 99.1",
+          "datum": "2026-10-16"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/union-pacific-fumbles-latest-stb-180200834.html",
+          "titel": "Union Pacific fumbles latest STB directives for Norfolk Southern merger - Supply Chain Dive (via Yahoo Finance)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Die Übernahme von Norfolk Southern wird von der Bahnaufsicht STB geprüft; 21 Parteien haben 54 Anträge auf Auflagen gestellt. Die Schlussplädoyers sind am 28. Mai fällig, der Zeitplan der STB läuft bis Mitte 2027. Platzt der Vertrag unter bestimmten Umständen, kann eine Strafzahlung von 2,5 Mrd. US-Dollar fällig werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000321/unp-20260930.htm",
+          "titel": "Union Pacific Form 10-Q für das 3. Quartal 2026 - SEC",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/union-pacific-norfolk-southern-merger-210312821.html",
+          "titel": "Union Pacific-Norfolk Southern merger: Regulator sets timeline for 54 condition requests - FreightWaves (via Yahoo Finance)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://enotrans.org/article/the-union-pacific-norfolk-southern-merger-a-2026-recap/",
+          "titel": "The Union Pacific-Norfolk Southern Merger: A 2026 Recap - Eno Center for Transportation",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
+          "titel": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines - NPR",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Kein Stellenabbau gemeldet; die Arbeitsproduktivität stieg im 3. Quartal um 5 %. Union Pacific hat Gewerkschaftsmitgliedern eine Jobgarantie für die Fusion versprochen, die Gewerkschaften zweifeln aber daran.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+          "titel": "Union Pacific Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
+          "titel": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines - NPR",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue Batterie-Lokomotiven werden in Südkalifornien getestet, weitere Tests folgen 2027. Mit der Fusion sollen jedes Jahr rund 2,1 Millionen Lkw-Ladungen von der Straße auf die Schiene wechseln.",
+      "quellen": [
+        {
+          "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+          "titel": "More battery-powered locomotives headed to Union Pacific yards in 2027 - Electrek",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://www.up.com/news/people/jim-vena-whats-next-261222",
+          "titel": "Finishing Strong. Building What's Next - Union Pacific (CEO-Botschaft)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Rekordergebnis im 3. Quartal und ein Kursplus von rund 26 % im Jahr 2026 stehen Rückschlägen bei der Fusion gegenüber: Drei Unterstützungsschreiben wurden zurückgezogen, nachdem zwei Personen erklärt hatten, die Briefe nicht geschrieben zu haben. Die STB verlangt bis 8. Januar weitere Unterlagen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+          "titel": "Union Pacific Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/13/union-pacific-is-up-more-than-20-this-year-but-1000-from-five-years-ago-is-worth-less-than-1400/",
+          "titel": "Union Pacific Is Up More Than 20% This Year, but $1,000 From Five Years Ago Is Worth Less Than $1,400 - 24/7 Wall St.",
+          "datum": "2026-12-13"
+        },
+        {
+          "url": "https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review",
+          "titel": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review - FreightWaves",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/union-pacific-fumbles-latest-stb-180200834.html",
+          "titel": "Union Pacific fumbles latest STB directives for Norfolk Southern merger - Supply Chain Dive (via Yahoo Finance)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die Bahnaufsicht STB rügte, Union Pacific habe ihre Anweisung zur Prüfung der CEO-Aussagen 'nicht vollständig befolgt'. Ein Berufungsgericht ließ zudem die Diskriminierungsklage eines Mitarbeiters wegen eines firmeneigenen Sehtests wieder zu.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/union-pacific-fumbles-latest-stb-180200834.html",
+          "titel": "Union Pacific fumbles latest STB directives for Norfolk Southern merger - Supply Chain Dive (via Yahoo Finance)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/",
+          "titel": "9th Circuit revives Union Pacific worker's eye-test disability claim - HR Dive",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Netz liegt nur in 23 westlichen US-Bundesstaaten; wichtig ist der Verkehr mit Mexiko, der im 3. Quartal 820 Mio. US-Dollar Frachtumsatz brachte (Vorjahr 752 Mio.). Eine Abhängigkeit von einem einzelnen Kunden wird nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000321/unp-20260930.htm",
+          "titel": "Union Pacific Form 10-Q für das 3. Quartal 2026 - SEC",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000305/a2026-10x168xkexhibit991.htm",
+          "titel": "Union Pacific Chief Financial Officer Jennifer Hamann to Retire After 35 Years of Service - SEC 8-K Exhibit 99.1",
+          "datum": "2026-10-16"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Fusion braucht die Zustimmung der STB; das Justizministerium will seine Einschätzung erst am 15. Januar 2027 abgeben. Bauernverbände und Gewerkschaften äußern Bedenken, neun Generalstaatsanwälte fordern eine gründliche Prüfung.",
+      "quellen": [
+        {
+          "url": "https://enotrans.org/article/the-union-pacific-norfolk-southern-merger-a-2026-recap/",
+          "titel": "The Union Pacific-Norfolk Southern Merger: A 2026 Recap - Eno Center for Transportation",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
+          "titel": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines - NPR",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.wowt.com/2026/12/11/regulators-order-review-statements-supporting-union-pacific-norfolk-southern-merger/",
+          "titel": "Regulators order review of statements supporting Union Pacific-Norfolk Southern merger - WOWT",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Mit der Fusion würde es nur noch fünf statt sechs große Güterbahnen geben; kleinere Bahnen und andere Großbahnen verlangen Auflagen. Gegenüber Lkw will die Bahn mit der Fusion jährlich rund 2,1 Millionen Ladungen auf die Schiene holen; zum Thema KI gibt es keine belastbare Meldung.",
+      "quellen": [
+        {
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
+          "titel": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines - NPR",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/union-pacific-norfolk-southern-merger-210312821.html",
+          "titel": "Union Pacific-Norfolk Southern merger: Regulator sets timeline for 54 condition requests - FreightWaves (via Yahoo Finance)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.up.com/news/people/jim-vena-whats-next-261222",
+          "titel": "Finishing Strong. Building What's Next - Union Pacific (CEO-Botschaft)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Union Pacific ein Gewinnwachstum je Aktie im hohen einstelligen Prozentbereich, passend zum Dreijahresziel. Die Betriebskosten-Quote soll sich im Kerngeschäft verbessern, wird aber durch hohe Treibstoffpreise belastet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+          "titel": "Union Pacific Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "BofA bleibt bei 'Kaufen' und hob das Kursziel auf 341 US-Dollar, weil die Frachtmengen stärker wachsen als erwartet. BMO bleibt bei 'Halten' mit 320 US-Dollar; der Analysten-Durchschnitt bei TipRanks lautet 'Strong Buy'.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/union-pacific-stock-bofa-lifts-target-to-usd-341-keeps-buy/70666051",
+          "titel": "Union Pacific stock: BofA lifts target to USD 341, keeps Buy - AD HOC NEWS (nach Investing.com)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/UNP-N/pressreleases/9138857/bmo-capital-sticks-to-its-hold-rating-for-union-pacific-unp/",
+          "titel": "BMO Capital Sticks to Its Hold Rating for Union Pacific (UNP) - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Das Bahngeschäft läuft sehr gut mit Rekordzahlen, besserer Sicherheit und solider Prognose. Dagegen steht die große Unsicherheit um die Norfolk-Southern-Fusion mit politischem Widerstand, Rügen der Aufsicht und offener Entscheidung bis Mitte 2027.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+          "titel": "Union Pacific Reports Third Quarter 2026 Results - SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://enotrans.org/article/the-union-pacific-norfolk-southern-merger-a-2026-recap/",
+          "titel": "The Union Pacific-Norfolk Southern Merger: A 2026 Recap - Eno Center for Transportation",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/union-pacific-fumbles-latest-stb-180200834.html",
+          "titel": "Union Pacific fumbles latest STB directives for Norfolk Southern merger - Supply Chain Dive (via Yahoo Finance)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
+          "titel": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines - NPR",
+          "datum": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen selbst geöffnet (SEC 8-K/10-Q, Union Pacific, FreightWaves, NPR, Eno, Analysten-Meldungen); Zahlen und Daten stimmen. Die Analysten-Zahlen (BofA 341, BMO 320, Konsens 'Strong Buy') stehen im geöffneten Text. Einzelne nicht belegte Details wurden gestrichen oder umformuliert, das Gesamturteil bleibt neutral.",
+    "gestrichen": [
+      "Abhängigkeit: 'Mexiko-Frachtumsatz +9 %' – Prozentzahl steht nicht im 10-Q (nur 820 und 752 Mio. US-Dollar), selbst gerechnet",
+      "Politik: 'Senatoren äußern Bedenken' – in den geöffneten Quellen nur eine Senatorin im Juli (älter als 90 Tage) genannt",
+      "Konkurrenz/KI: 'Auflagen wie Mitbenutzungsrechte' – Mitbenutzungsrechte in der Quelle nicht genannt",
+      "Investitionen: 'testet sechs Hybrid-Rangiereinheiten' – laut Electrek erst geplant, nicht im Test; umformuliert",
+      "Übernahmen: 'Entscheidung Mitte 2027 erwartet' – Quelle nennt nur den Zeitplan bis Mitte 2027; umformuliert",
+      "Ziele erreicht: Quelle 24/7 Wall St. entfernt – belegt keine Aussage dieses Bereichs"
+    ]
+  }
+}

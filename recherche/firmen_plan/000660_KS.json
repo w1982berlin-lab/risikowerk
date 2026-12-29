@@ -1,0 +1,348 @@
+{
+  "ticker": "000660.KS",
+  "name": "SK Hynix",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Aktionärsrendite für 2026 von rund 100 Billionen Won (mind. 50 % des freien Cashflows)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttung + Rückkauf GJ 2026",
+      "zielwert": "ca. 100 Bio. KRW",
+      "zahl": 100000000000000,
+      "einheit": "KRW",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: Dividende 14 Bio. KRW und Rückkauf 20 Bio. KRW beschlossen",
+      "status": "auf_kurs",
+      "status_grund": "Der Rückkauf über 40 Bio. Won ist laut Q3-Bericht erledigt, ein weiterer über 20 Bio. Won wurde beschlossen.",
+      "quelle": {
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "titel": "SK hynix Announces 3Q26 Financial Results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Langfrist-Verträge für mehr als 50 % der Produktion 2027 und 2028",
+      "kategorie": "kunden",
+      "kennzahl": "Anteil Kapazität mit Langfrist-Verträgen",
+      "zielwert": "> 50 %",
+      "zahl": 50,
+      "einheit": "Prozent",
+      "zieljahr": 2028,
+      "ausgang": "Verträge mit 14 Großkunden",
+      "status": "erreicht",
+      "status_grund": "Laut Q3-Bericht sind schon mehr als 50 % der Kapazität 2027-2028 vertraglich gesichert.",
+      "quelle": {
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "titel": "SK hynix Announces 3Q26 Financial Results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "HBM4 soll im 4. Quartal 2026 HBM3E bei Menge und Umsatz überholen",
+      "kategorie": "ki",
+      "kennzahl": "HBM4-Anteil",
+      "zielwert": "größer als HBM3E",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "HBM4-Lieferungen seit Q3 2026",
+      "status": "unklar",
+      "status_grund": "Die Zahlen für das 4. Quartal kommen erst Ende Januar 2027.",
+      "quelle": {
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "titel": "SK hynix Announces 3Q26 Financial Results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Neue Fabrik M15X bis Ende 2026 auf volle Kapazität hochfahren",
+      "kategorie": "produktion",
+      "kennzahl": "Auslastung M15X",
+      "zielwert": "maximale Kapazität",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ob das Ziel erreicht wurde, zeigt erst der Bericht zum 4. Quartal.",
+      "quelle": {
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "titel": "SK hynix Announces 3Q26 Financial Results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Mehr als die Hälfte der NAND-Kapazität in Korea im 4. Quartal 2026 auf 321-Lagen-Technik",
+      "kategorie": "produktion",
+      "kennzahl": "Anteil 321-Lagen-NAND",
+      "zielwert": "> 50 %",
+      "zahl": 50,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ob das Ziel erreicht wurde, zeigt erst der Bericht zum 4. Quartal.",
+      "quelle": {
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "titel": "SK hynix Announces 3Q26 Financial Results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Wafer-Produktionskapazität innerhalb von fünf Jahren (ab 2026) verdoppeln",
+      "kategorie": "produktion",
+      "kennzahl": "Wafer-Kapazität",
+      "zielwert": "x2",
+      "zahl": 2,
+      "einheit": "Faktor",
+      "zieljahr": 2031,
+      "ausgang": "Stand Mitte 2026",
+      "status": "unklar",
+      "status_grund": "Großer Ausbau läuft (Yongin, Cheongju), Zwischenstände gibt es nicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    },
+    {
+      "was": "Yongin-Cluster: erster Reinraum der vierten Fabrik bis 2033 fertig (rund 600 Bio. Won)",
+      "kategorie": "produktion",
+      "kennzahl": "Fabriken im Yongin-Cluster",
+      "zielwert": "4 Fabriken",
+      "zahl": 4,
+      "einheit": "Fabriken",
+      "zieljahr": 2033,
+      "ausgang": "Bau der ersten Fabrik seit Februar 2025",
+      "status": "auf_kurs",
+      "status_grund": "Der erste Reinraum der ersten Fabrik soll im 1. Quartal 2027 öffnen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    },
+    {
+      "was": "10 Mrd. USD in KI-Firmen über eine eigene US-Gesellschaft bis 2030 investieren",
+      "kategorie": "ki",
+      "kennzahl": "KI-Beteiligungen",
+      "zielwert": "10 Mrd. USD",
+      "zahl": 10000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Gesellschaft gegründet im März 2026",
+      "status": "unklar",
+      "status_grund": "Im Dezember 2026 beschloss der Vorstand zusätzlich 10 Mrd. USD für einen KI-Fonds im Jahr 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "dividende",
+      "betrag": 30000000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (teils Auszahlung 2027)",
+      "text": "Bardividenden von mindestens 30 Billionen Won für das Geschäftsjahr 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526476869/d135553dex991.htm",
+        "titel": "SK hynix 2026 Corporate Value-up Progress (6-K Exhibit 99.1)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 60000000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Aktienrückkäufe und Einziehungen von mindestens 60 Billionen Won für 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526476869/d135553dex991.htm",
+        "titel": "SK hynix 2026 Corporate Value-up Progress (6-K Exhibit 99.1)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Januar bis Dezember 2027",
+      "text": "SK Hynix zahlt 2027 rund 10 Mrd. USD (13,4 Bio. Won) in einen externen KI- und Halbleiter-Fonds ein.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526508936/d157104d6k.htm",
+        "titel": "SK hynix 6-K: Decision on Capital Contribution to an AI and Semiconductor Fund",
+        "datum": "2026-12-28"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 12200000000000,
+      "waehrung": "KRW",
+      "jahr": 2027,
+      "zeitraum": "Jahr 2027 (Yongin Fab 1 und P&T7)",
+      "text": "Für Yongin Fab 1 und das Packaging-Werk P&T7 sind 2027 zusammen 12,2 Bio. Won Investitionen geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Erster Reinraum der ersten Fabrik im Yongin-Cluster soll im 1. Quartal 2027 öffnen",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "hauptversammlung",
+      "was": "79. Hauptversammlung, in der Regel innerhalb von drei Monaten nach Geschäftsjahresende (Datum noch offen)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    },
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Spätestens drei Monate nach dem 27.11.2026 neue Mitteilung zu einem möglichen NAND-Werk von Solidigm in den USA",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526479067/d139543d6k.htm",
+        "titel": "SK hynix 6-K: Clarification Regarding Rumors or Media Reports (Solidigm US NAND plant)",
+        "datum": "2026-11-27"
+      }
+    },
+    {
+      "datum": "2027-06-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Spätestens sechs Monate nach dem 17.12.2026 neue Mitteilung zu einem möglichen Werk in Japan",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526500255/d376945d6k.htm",
+        "titel": "SK hynix 6-K: Response to Disclosure Inquiry (facility in Japan)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "datum": "2027-08-30",
+      "genau": true,
+      "art": "zulassung",
+      "was": "US-Handelsbehörde ITC will die Patent-Untersuchung (Klage von MonolithIC 3D) abschließen",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Bau des Packaging-Werks P&T7 in Cheongju soll bis Ende 2027 fertig sein",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "KR",
+      "ort": "Yongin (Halbleiter-Cluster, Phasen 1-6)",
+      "art": "werk",
+      "betrag": 35224600000000,
+      "waehrung": "KRW",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Plan über 35,2 Bio. Won für die Phasen 1 bis 6 des Clusters (bekannt gegeben im August 2026).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm",
+        "titel": "SK hynix Quarterly Business Report Q3 2026 (6-K)",
+        "datum": "2026-11-16"
+      }
+    },
+    {
+      "land": "KR",
+      "ort": "Cheongju (Fabrik M17)",
+      "art": "werk",
+      "betrag": 19100000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Im August 2026 angekündigte neue Speicherchip-Fabrik für 19,1 Bio. Won.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm",
+        "titel": "SK hynix Quarterly Business Report Q3 2026 (6-K)",
+        "datum": "2026-11-16"
+      }
+    },
+    {
+      "land": "KR",
+      "ort": "Cheongju (Packaging-Werk P&T7)",
+      "art": "werk",
+      "betrag": 7093100000000,
+      "waehrung": "KRW",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Werk für fortschrittliches Chip-Packaging, Bau ab April 2026, Investition auf 7,09 Bio. Won erhöht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm",
+        "titel": "SK hynix Quarterly Business Report Q3 2026 (6-K)",
+        "datum": "2026-11-16"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "West Lafayette, Indiana",
+      "art": "werk",
+      "betrag": 5900000000000,
+      "waehrung": "KRW",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Erstes US-Werk für HBM-Packaging mit Forschungszentrum, erster Reinraum in der 2. Jahreshälfte 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+        "titel": "SK hynix Prospectus (Form 424B4, ADS-Börsengang)",
+        "datum": "2026-07-10"
+      }
+    },
+    {
+      "land": "KR",
+      "ort": "Südwest-Region (neuer Cluster)",
+      "art": "werk",
+      "betrag": 400000000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Im Juni 2026 angekündigter neuer Produktions-Cluster für rund 400 Bio. Won, schrittweise Investitionen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm",
+        "titel": "SK hynix Quarterly Business Report Q3 2026 (6-K)",
+        "datum": "2026-11-16"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

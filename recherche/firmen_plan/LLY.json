@@ -1,0 +1,250 @@
+{
+ "ticker": "LLY",
+ "name": "Eli Lilly",
+ "stand": "2026-12-29",
+ "ziele": [
+  {
+   "was": "Umsatz 2026 von 91 bis 92 Mrd. USD",
+   "kategorie": "umsatz",
+   "kennzahl": "Umsatz",
+   "zielwert": "91–92 Mrd. USD",
+   "zahl": 91,
+   "einheit": "Mrd. USD",
+   "zieljahr": 2026,
+   "ausgang": "Vorherige Prognose 85–87 Mrd. USD",
+   "status": "auf_kurs",
+   "status_grund": "Im 3. Quartal stieg der Umsatz um 39 % auf 24,4 Mrd. USD, Lilly hob die Prognose an.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+    "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (SEC 8-K Anlage 99.1)",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "was": "Performance-Marge 2026 von 52,0 % bis 52,5 %",
+   "kategorie": "marge",
+   "kennzahl": "Performance-Marge (non-GAAP)",
+   "zielwert": "52,0–52,5 %",
+   "zahl": 52.0,
+   "einheit": "%",
+   "zieljahr": 2026,
+   "ausgang": "Vorher 49,0–50,5 %",
+   "status": "auf_kurs",
+   "status_grund": "Die Margen-Prognose wurde im Oktober 2026 deutlich angehoben.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+    "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (SEC 8-K Anlage 99.1)",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "was": "Gewinn je Aktie 2026 (non-GAAP) 35 bis 36 USD",
+   "kategorie": "gewinn",
+   "kennzahl": "EPS non-GAAP",
+   "zielwert": "35,00–36,00 USD",
+   "zahl": 35.0,
+   "einheit": "USD",
+   "zieljahr": 2026,
+   "ausgang": "Vorher 35,50–36,50 USD",
+   "status": "auf_kurs",
+   "status_grund": "Operativ um 4,07 USD angehoben, aber 4,57 USD Sonderkosten für Zukäufe drücken die Spanne leicht.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+    "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (SEC 8-K Anlage 99.1)",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "was": "Bis 2030 möglicherweise vier weitere Abnehm-Medikamente auf den Markt bringen",
+   "kategorie": "wachstum",
+   "kennzahl": "Neue Adipositas-Markteinführungen",
+   "zielwert": "4 Starts",
+   "zahl": 4,
+   "einheit": "Markteinführungen",
+   "zieljahr": 2030,
+   "ausgang": "Pipeline mit vier Phase-3-Wirkstoffen",
+   "status": "unklar",
+   "status_grund": "Lilly nennt das Ziel auf dem Innovation Day 2026; Zulassungen stehen noch aus.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/lilly-to-showcase-depth-and-breadth-of-clinical-stage-pipeline-at-innovation-day-2026-302958757.html",
+    "titel": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026 (PR Newswire)",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "was": "CO2-neutral im eigenen Betrieb (Scope 1 und 2)",
+   "kategorie": "klima",
+   "kennzahl": "CO2 Scope 1+2",
+   "zielwert": "neutral",
+   "zahl": 0,
+   "einheit": "t CO2e",
+   "zieljahr": 2030,
+   "ausgang": "kein aktueller Wert auf der Zielseite",
+   "status": "unklar",
+   "status_grund": "Die Zielseite nennt keinen aktuellen Fortschrittswert.",
+   "quelle": {
+    "url": "https://sustainability.lilly.com/goals",
+    "titel": "Lilly – Nachhaltigkeitsziele 2030",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "was": "100 % des gekauften Stroms aus erneuerbaren Quellen",
+   "kategorie": "klima",
+   "kennzahl": "Anteil Ökostrom",
+   "zielwert": "100 %",
+   "zahl": 100,
+   "einheit": "%",
+   "zieljahr": 2030,
+   "ausgang": "kein aktueller Wert auf der Zielseite",
+   "status": "unklar",
+   "status_grund": "Die Zielseite nennt keinen aktuellen Fortschrittswert.",
+   "quelle": {
+    "url": "https://sustainability.lilly.com/goals",
+    "titel": "Lilly – Nachhaltigkeitsziele 2030",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "was": "Jährlich 30 Mio. Menschen in armen Regionen besseren Zugang zu Medizin geben",
+   "kategorie": "kunden",
+   "kennzahl": "Erreichte Menschen pro Jahr",
+   "zielwert": "30 Mio.",
+   "zahl": 30,
+   "einheit": "Mio. Menschen",
+   "zieljahr": 2030,
+   "ausgang": "kein aktueller Wert auf der Zielseite",
+   "status": "unklar",
+   "status_grund": "Die Zielseite nennt keinen aktuellen Fortschrittswert.",
+   "quelle": {
+    "url": "https://sustainability.lilly.com/goals",
+    "titel": "Lilly – Nachhaltigkeitsziele 2030",
+    "datum": "2026-12-29"
+   }
+  }
+ ],
+ "geld": [
+  {
+   "art": "rueckkauf",
+   "betrag": 30000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "zeitraum": "beschlossen 07.12.2026, startet nach dem alten Programm, ohne Enddatum",
+   "text": "Neues Aktienrückkaufprogramm über bis zu 30 Mrd. USD.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+    "titel": "Eli Lilly – Form 8-K: Dividende Q1 2027 und neues Rückkaufprogramm (SEC)",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "art": "rueckkauf",
+   "betrag": 6000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "zeitraum": "Rest des 15-Mrd.-Programms vom Dezember 2024",
+   "text": "Vom alten 15-Mrd.-USD-Programm sind noch rund 6 Mrd. USD offen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+    "titel": "Eli Lilly – Form 8-K: Dividende Q1 2027 und neues Rückkaufprogramm (SEC)",
+    "datum": "2026-12-07"
+   }
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-03-10",
+   "genau": true,
+   "art": "sonstiges",
+   "was": "Zahlung der Dividende für Q1 2027: 1,99 USD je Aktie (+15 %), Stichtag 12.02.2027",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+    "titel": "Eli Lilly – Form 8-K: Dividende Q1 2027 und neues Rückkaufprogramm (SEC)",
+    "datum": "2026-12-07"
+   }
+  }
+ ],
+ "standorte": [
+  {
+   "land": "US",
+   "ort": "Lehigh Valley (Fogelsville), Pennsylvania",
+   "art": "werk",
+   "betrag": 3500000000,
+   "waehrung": "USD",
+   "jahr": 2031,
+   "status": "im_bau",
+   "text": "Neues Werk für Abnehm-Spritzen (u. a. Retatrutid) für 3,5 Mrd. USD; Baustart Nov. 2026, Betrieb bis 2031, 850 Jobs.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/lilly-breaks-ground-in-pennsylvanias-lehigh-valley-on-a-3-5-billion-site-to-make-next-generation-obesity-medicines-the-latest-of-10-new-us-sites-since-2020--302938234.html",
+    "titel": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site (PR Newswire)",
+    "datum": "2026-11-12"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Richmond (Goochland County), Virginia",
+   "art": "werk",
+   "betrag": 5000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "status": "im_bau",
+   "text": "Baustart Okt. 2026 für ein 5-Mrd.-USD-Werk für Krebsmedikamente (ADC), 650 Jobs.",
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69911363-eli-lilly-and-company-lilly-breaks-ground-in-richmond-to-expand-american-manufacturing-of-next-generation-cancer-medicines-advancing-its-build-out-o-008.htm",
+    "titel": "Lilly breaks ground in Richmond to expand American manufacturing of next-generation cancer medicines (PR Newswire via finanznachrichten)",
+    "datum": "2026-10-22"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Huntsville, Alabama",
+   "art": "werk",
+   "betrag": 6000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "status": "geplant",
+   "text": "Lilly-Campus für mehr als 6 Mrd. USD; die Stadt hat im Dezember 2026 einen Steuerbezirk (TIF 8) beschlossen, der das Gelände umfasst.",
+   "quelle": {
+    "url": "https://www.huntsvilleal.gov/city-of-huntsville-oks-creation-of-tif-8-for-various-projects-in-limestone-county/",
+    "titel": "City of Huntsville OKs creation of TIF 8 for various projects in Limestone County",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Houston, Texas",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "im_bau",
+   "text": "Baustart für ein Werk in Houston, einer von 10 neuen US-Standorten seit 2020.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+    "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (SEC 8-K Anlage 99.1)",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "land": "NL",
+   "ort": "Katwijk",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "geplant",
+   "text": "Große Fabrik für Abnehm-Medikamente (Fläche etwa 28 Fußballfelder); Genehmigung erteilt, aber 5 Einsprüche von Anwohnern.",
+   "quelle": {
+    "url": "https://www.omroepwest.nl/politiek/5191337/buren-in-beroep-tegen-bouw-van-eli-lilly-fabriek-heeft-een-ongekende-omvang",
+    "titel": "Buren in beroep tegen bouw van Eli Lilly-fabriek (Omroep West)",
+    "datum": "2026-12-23"
+   }
+  }
+ ],
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

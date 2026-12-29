@@ -1,0 +1,222 @@
+{
+  "ticker": "NESN.SW",
+  "name": "Nestlé",
+  "stand": "2026-12-28",
+  "kurzprofil": "Nestlé ist der weltgrößte Nahrungsmittelkonzern aus der Schweiz mit Marken wie Nescafé, Nespresso, Purina, KitKat und Maggi. Geld verdient er mit Kaffee, Tierfutter, Fertiggerichten, Süßwaren, Wasser und Ernährungsprodukten.",
+  "interessen": [
+    "Mengenwachstum statt Preiserhöhungen",
+    "Kaffee und Tierfutter (Purina)",
+    "Portfolio verkleinern (Vitamine, Eis)",
+    "Wassergeschäft (San Pellegrino, Perrier)",
+    "Schwellenländer (Indien, Mexiko)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Mittelfristig will Nestlé dauerhaft mehr als 2 % echtes Mengenwachstum (RIG) erreichen. Für 2026 sind 3–4 % organisches Wachstum, eine bessere operative Marge als 2025 und über 9 Mrd. Franken freier Geldfluss geplant.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Nach 9 Monaten lag das organische Wachstum bei 3,7 %, im 3. Quartal bei 4,0 % mit einem Mengenwachstum von 2,8 % – laut Nestlé auf Kurs zum Mittelfrist-Ziel. Die Prognose 2026 wurde bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Nestlé investiert gezielt in Wachstumsmärkte: In Mexiko kündigte der Konzern zusätzliche Investitionen von 1 Mrd. Dollar an. Gleichzeitig wird das Portfolio auf die stärksten Bereiche konzentriert.",
+      "quellen": [
+        {
+          "url": "https://mx.ibtimes.com/swiss-companies-invest-mexico-6598",
+          "titel": "Swiss Companies Accelerate Investment in Mexico as Nestlé, Givaudan and Others Expand (IBTimes Mexico)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Nestlé verkauft das US-Geschäft mit einfachen Vitaminen und Nahrungsergänzung (u. a. Nature's Bounty) für 1,0 Mrd. Dollar an Yellow Wood Partners. Nestlé Malaysia verkauft sein Eisgeschäft für 1,8 Mrd. Ringgit an Froneri.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.biggo.com/news/a7a47887-d244-4fb3-bd0d-e2def91c408f",
+          "titel": "Nestlé Malaysia to sell ice cream arm to Froneri in 1.8 billion ringgit cash deal (BigGo Finance)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Wachstumstreiber sind Tierfutter (Purina) und das Wassergeschäft mit Marken wie San Pellegrino und Perrier, das im 3. Quartal organisch um 12,3 % wuchs. Nespresso wuchs mit 2,5 % langsamer als der Konzern.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Anfang Dezember bestätigte Nestlé einen Hackerangriff, bei dem Daten von Mitarbeitenden, Kunden und Partnern abgeflossen sind; in den USA folgte eine Klage. Positiv: Ein thailändisches Gericht wies eine Milliardenklage des früheren Kaffee-Partners ab.",
+      "quellen": [
+        {
+          "url": "https://www.foxbusiness.com/technology/nestle-confirms-cyberattack-exposed-sensitive-employee-customer-partner-data",
+          "titel": "Nestlé confirms cyberattack exposed sensitive employee, customer and partner data (Fox Business)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/",
+          "titel": "Nestlé hit with lawsuit as cyberattack fallout escalates (FoodNavigator)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nestl-clears-thai-court-hurdle-while-redrawing-its-water-map-in-spain/70695053",
+          "titel": "Nestlé Clears Thai Court Hurdle While Redrawing Its Water Map in Spain (ad-hoc-news / boerse-global.de)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Nach dem Cyberangriff (Lösegeldforderung von 80 Mio. Dollar) wurde Nestlé in den USA verklagt, weitere Klagen sind möglich. In Thailand wurde eine Klage über 100 Mrd. Baht abgewiesen, ein Streit über 22 Mrd. Baht läuft weiter.",
+      "quellen": [
+        {
+          "url": "https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/",
+          "titel": "Nestlé hit with lawsuit as cyberattack fallout escalates (FoodNavigator)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/nestl-clears-thai-court-hurdle-while-redrawing-its-water-map-in-spain/70695053",
+          "titel": "Nestlé Clears Thai Court Hurdle While Redrawing Its Water Map in Spain (ad-hoc-news / boerse-global.de)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Nestlé ist weltweit breit gestreut; die größte Region Amerika brachte im 3. Quartal 10,1 Mrd. von 22,8 Mrd. Franken Umsatz. In den USA bremst die Schwäche einzelner Verbrauchergruppen.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Das Russland-Geschäft wurde per Präsidenten-Dekret unter vorübergehende staatliche Verwaltung gestellt und wird nicht mehr konsolidiert; dafür fällt eine nicht zahlungswirksame Belastung von etwa 1,4 Mrd. Franken an. Zölle beeinflussen die Marge.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "In Europa herrscht weiter starker Wettbewerb, Nestlé gewinnt dort aber Marktanteile. Ein klarer Vorsprung oder Rückstand bei KI wurde nicht belastbar geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Nestlé bestätigt für 2026 organisches Wachstum von 3–4 % mit steigendem Mengenwachstum, eine höhere operative Marge als 2025 und über 9 Mrd. Franken freien Geldfluss.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die Deutsche Bank stufte Nestlé von Halten auf Kaufen hoch und hob das Kursziel von 82 auf 93 Franken.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-nestle-l-082405722.html",
+          "titel": "Deutsche Bank upgrades Nestle, L'Oreal and cuts Danone in EU Staples rejig (Investing.com / Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Der Umbau zeigt Wirkung: mehr Mengenwachstum, bestätigte Prognose und ein schlankeres Portfolio. Dem stehen der Cyberangriff mit Klage, der Verlust der Kontrolle in Russland, Zölle und offene Rechtsstreitigkeiten in Thailand gegenüber – Stärken und Risiken halten sich etwa die Waage, daher neutral.",
+      "quellen": [
+        {
+          "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+          "titel": "Nine-month sales 2026 (Unternehmensmitteilung Nestlé; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/",
+          "titel": "Nestlé hit with lawsuit as cyberattack fallout escalates (FoodNavigator)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-nestle-l-082405722.html",
+          "titel": "Deutsche Bank upgrades Nestle, L'Oreal and cuts Danone in EU Staples rejig (Investing.com / Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (Nestlé-Mitteilung direkt auf nestle.com lesbar); die Zahlen stehen im Seitentext. Die Aussage zu schwächerer Nespresso-Nachfrage war nicht belegt und wurde korrigiert, ein Datum berichtigt. Das Gesamturteil wurde auf neutral gesenkt, weil Cyberangriff, Russland und Klagen die Fortschritte etwa aufwiegen.",
+    "gestrichen": [
+      {
+        "aussage": "Nespresso spürt schwächere Nachfrage",
+        "grund": "Quelle meldet für Nespresso 2,5 % organisches Wachstum, keine schwächere Nachfrage – umgeschrieben"
+      },
+      {
+        "aussage": "BigGo-Meldung zum Eis-Verkauf vom 16.12.2026",
+        "grund": "Seite ist am 17.12.2026 veröffentlicht – Datum korrigiert"
+      },
+      {
+        "aussage": "Gesamturteil +1",
+        "grund": "Mittel der geprüften Bereiche nur gut 0,3; Risiken wiegen die Stärken auf – auf 0 gesetzt"
+      }
+    ]
+  }
+}

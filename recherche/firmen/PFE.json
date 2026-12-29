@@ -1,0 +1,282 @@
+{
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "stand": "2026-12-28",
+  "kurzprofil": "Pfizer ist einer der größten Pharmakonzerne der Welt und stellt Medikamente und Impfstoffe her, etwa gegen Krebs, Herz-Kreislauf-Krankheiten, Migräne und Infektionen. Geld verdient die Firma mit dem Verkauf dieser Mittel an Großhändler, Kliniken und Regierungen weltweit.",
+  "interessen": [
+    "Krebsmedikamente (Padcev, Elrexfio, Talzenna)",
+    "Abnehm-Mittel (Berobenatide)",
+    "Kostensenkung mit Automatisierung und KI",
+    "Lizenz-Deals mit Biotech-Firmen in China",
+    "Ausgleich auslaufender Patente"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Pfizer will gegen Ende des Jahrzehnts wieder wachsen und bis dahin mit Sparprogrammen die Kosten senken. Die Dividende soll gehalten und langfristig erhöht werden, Aktienrückkäufe erst nach dem Schuldenabbau.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+          "titel": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal lag der Umsatz mit 16,6 Mrd. US-Dollar etwa auf Vorjahreshöhe; ohne COVID-Produkte wuchs er um 7 %, neue und zugekaufte Produkte um 32 %. Pfizer hob die Prognose 2026 auf 62–64 Mrd. US-Dollar Umsatz an und bestätigte sie im Dezember.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+          "titel": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten 2026 steckte Pfizer 8,3 Mrd. US-Dollar in eigene Forschung; 2026 wurden mehr als 20 Phase-3-Studien gestartet. Für 2027 plant die Firma 11,0 bis 12,0 Mrd. US-Dollar Forschungsausgaben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+          "titel": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Albert Bourla bleibt Chef. Die bisherige Interims-Finanzchefin Cecile Guegan, seit 2009 bei Pfizer, ist seit 1. November 2026 fest Finanzchefin – ein ruhiger Übergang.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000132/pfe-20261030.htm",
+          "titel": "Pfizer Inc. Form 8-K Item 5.02 (Cecile Guegan wird Finanzchefin) (SEC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+          "titel": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Statt großer Übernahmen setzt Pfizer auf Lizenz-Deals, etwa mit Innovent Biologics (einmalige Forschungs-Belastung 650 Mio. US-Dollar), Starna Therapeutics und HitGen aus China (mehr als 250 Mio. US-Dollar je Programm möglich). Blackstone Life Sciences finanziert das Abnehm-Mittel Berobenatide mit bis zu 1,5 Mrd. US-Dollar mit.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+          "titel": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen",
+          "titel": "Pfizer crafts $250M molecular glue partnership with China's HitGen - BioSpace",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Pfizer hat weitere Sparmöglichkeiten festgelegt, vor allem durch Digitalisierung, Automatisierung und KI; dafür rechnet die Firma bis 2029 mit einmaligen Kosten von rund 2,0 Mrd. US-Dollar, vor allem für Abfindungen und Digitalisierung. Das senkt Kosten, kostet aber Stellen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+          "titel": "Pfizer Inc. Form 10-Q für das Quartal bis 27.09.2026 (SEC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die EU-Kommission ließ Talzenna plus Xtandi für eine frühere Form von Prostatakrebs zu, in den USA kam die Zulassung im Oktober. Das Myelom-Mittel Elrexfio erreichte in einer Phase-3-Studie sein Hauptziel.",
+      "quellen": [
+        {
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-talzenna-plus-xtandi-approved-european-commission",
+          "titel": "Pfizer's TALZENNA Plus XTANDI Approved by European Commission for Earlier Metastatic Prostate Cancer - Pfizer (Pressemitteilung)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+          "titel": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Am 15. Dezember gab Pfizer eine schwache Prognose für 2027 ab: Umsatz und Gewinn sollen unter 2026 liegen, weil Patente auslaufen; die Aktie gab nach. Positiv waren die Zulassung in der EU und neue Partnerschaften.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/pfizer-fell-5-over-3-122540004.html",
+          "titel": "Pfizer Fell 5% Over 3 Months: This Wall Street Pro Expects 27% Gains Moving Forward - Yahoo Finance (24/7 Wall St.)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-talzenna-plus-xtandi-approved-european-commission",
+          "titel": "Pfizer's TALZENNA Plus XTANDI Approved by European Commission for Earlier Metastatic Prostate Cancer - Pfizer (Pressemitteilung)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen",
+          "titel": "Pfizer crafts $250M molecular glue partnership with China's HitGen - BioSpace",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Laut Quartalsbericht laufen zahlreiche Klagen wegen der Verhütungsspritze Depo-Provera (Vorwurf: Meningeome, also Tumore der Hirnhaut) sowie weitere Verfahren, etwa zu Zantac und Patentstreitigkeiten mit Moderna um den COVID-Impfstoff.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+          "titel": "Pfizer Inc. Form 10-Q für das Quartal bis 27.09.2026 (SEC)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Pfizer hängt stark von wenigen großen Medikamenten ab: Der Patentschutz-Verlust kostet 2027 rund 5 Mrd. US-Dollar Umsatz, vor allem durch Eliquis außerhalb der USA. Wenige große Großhändler machen einen wesentlichen Teil des Umsatzes aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/pfizer-fell-5-over-3-122540004.html",
+          "titel": "Pfizer Fell 5% Over 3 Months: This Wall Street Pro Expects 27% Gains Moving Forward - Yahoo Finance (24/7 Wall St.)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Pfizer hat mit der US-Regierung verbindliche Abkommen geschlossen: niedrigere Preise für US-Patienten, Verkauf über TrumpRx und mehr Produktion in den USA. Dafür ist der Pharma-Zoll nach Section 232 für Pfizer-Produkte bis 20. Januar 2029 null.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+          "titel": "Pfizer Inc. Form 10-Q für das Quartal bis 27.09.2026 (SEC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Generika und Biosimilars nehmen Pfizer ab 2027 Umsatz weg; beim Abnehm-Markt liegt Pfizer weit hinter Eli Lilly und Novo Nordisk, die erste Phase-3-Studie zu Berobenatide ist erst Ende September 2027 abgeschlossen. KI und Automatisierung nutzt Pfizer vor allem, um Kosten zu sparen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/",
+          "titel": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027 - The Motley Fool",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+          "titel": "Pfizer Inc. Form 10-Q für das Quartal bis 27.09.2026 (SEC)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": -1,
+      "text": "Für 2027 erwartet Pfizer 58,0 bis 61,0 Mrd. US-Dollar Umsatz und 2,70 bis 2,90 US-Dollar bereinigten Gewinn je Aktie – weniger als 2026 (62–64 Mrd. bzw. 2,95–3,05). Grund sind rund 5 Mrd. US-Dollar Umsatzverlust durch auslaufende Patente; 2028 soll der Tiefpunkt sein.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/pfizer-fell-5-over-3-122540004.html",
+          "titel": "Pfizer Fell 5% Over 3 Months: This Wall Street Pro Expects 27% Gains Moving Forward - Yahoo Finance (24/7 Wall St.)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gemischt: Von 28 Analysten raten 2 zum starken Kauf, 8 zum Kauf und 16 zum Halten. HSBC stufte auf 'Kaufen' hoch (Kursziel 35 US-Dollar), Bank of America (27) und Morgan Stanley (24) senkten nach der Prognose ihre Kursziele.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/pfizer-fell-5-over-3-122540004.html",
+          "titel": "Pfizer Fell 5% Over 3 Months: This Wall Street Pro Expects 27% Gains Moving Forward - Yahoo Finance (24/7 Wall St.)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Pfizer liefert solide Zahlen und hat eine volle Pipeline, steht aber vor einer großen Patentklippe: 2027 und 2028 sinken Umsatz und Gewinn. Hohe Dividende, Sparprogramme und neue Mittel stehen gegen Klagen, starke Konkurrenz bei Abnehm-Mitteln und schwachen Ausblick.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
+          "titel": "Pfizer Reports Strong Third-Quarter 2026 Results And Raises 2026 Guidance (Pressemitteilung, SEC 8-K Exhibit 99)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/pfizer-fell-5-over-3-122540004.html",
+          "titel": "Pfizer Fell 5% Over 3 Months: This Wall Street Pro Expects 27% Gains Moving Forward - Yahoo Finance (24/7 Wall St.)",
+          "datum": "2026-12-28"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (SEC 8-K/10-Q, Pfizer-Pressemitteilungen, BioSpace, Yahoo/24/7 Wall St., Motley Fool); Prognosen, Forschungsausgaben, Patentverlust und Kursziele stehen im Seitentext. Korrigiert wurden eine falsch zugeordnete Deal-Summe, eine selbst addierte Analystenzahl und zwei ungenaue Formulierungen; die Bewertungen bleiben.",
+    "gestrichen": [
+      "Übernahmen: 'rund 250 Mio. US-Dollar je Programm' für Innovent und Starna – Zahl gilt laut BioSpace nur für HitGen; Innovent mit belegter Belastung von 650 Mio. US-Dollar ersetzt",
+      "Analysten: '10 zum Kauf' – selbst addiert (Quelle: 2 Strong Buy + 8 Buy), aufgeteilt",
+      "Stellen: 'im 3. Quartal weitere Sparmaßnahmen beschlossen' – Quelle spricht von zusätzlich festgelegten Sparmöglichkeiten, umformuliert",
+      "Klagen: 'Hirntumore' – Quelle nennt Meningeome, präzisiert",
+      "Konkurrenz/KI: 'Zulassung von Berobenatide erst für 2028 geplant' – nicht in den Quellen dieses Bereichs, durch belegtes Studienende September 2027 (Motley Fool) ersetzt"
+    ]
+  }
+}

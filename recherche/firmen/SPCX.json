@@ -1,0 +1,270 @@
+{
+  "ticker": "SPCX",
+  "name": "SpaceX",
+  "stand": "2026-12-28",
+  "kurzprofil": "SpaceX baut und startet Raketen (Falcon 9, Starship), betreibt das Satelliten-Internet Starlink und hat mit dem Bereich 'Super Intelligence' (KI-Modelle wie Grok, Rechenzentren, Cursor) ein drittes Standbein. Starlink und das KI-Geschäft bringen den meisten Umsatz.",
+  "interessen": [
+    "Starship",
+    "Starlink und Starlink Mobile",
+    "KI-Rechenzentren",
+    "KI-Modelle Grok und Programmier-Tool Cursor",
+    "Neuer Weltraumbahnhof Starbase Louisiana"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "SpaceX will die KI-Infrastruktur stark ausbauen, dabei diszipliniert investieren und eine solide Bilanz auf Investment-Grade-Niveau halten. Geplant ist außerdem ein neuer Weltraumbahnhof in Louisiana für Tausende Starship-Flüge pro Jahr, erster Start 2029.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Die erste Starship-Mission mit Umsatz brachte im 3. Quartal 26 Starlink-V3-Satelliten ins All. Nach einem verschobenen Startversuch im Dezember gelang beim nächsten Testflug erstmals, Booster und Oberstufe in einer Mission wieder aufzufangen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+          "titel": "SpaceX aborts Starship test flight due to fuel leak (CNBC)",
+          "datum": "2026-12-20"
+        },
+        {
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+          "titel": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’ (The Guardian)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": -1,
+      "text": "Die Investitionen sind sehr hoch: 19,6 Mrd. Dollar in einem Quartal, davon 16,4 Mrd. für KI. Zusätzlich least SpaceX über Apollo KI-Rechner im Wert von bis zu 51,3 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+          "titel": "SpaceX Form 8-K Item 2.03 (Master Equipment Lease mit Apollo-Gesellschaft)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Elon Musk führt weiter; Board-Mitglied Donald Harrison ist im November ohne Streit ausgeschieden. Die Fusionsgespräche mit Tesla endeten im Dezember ohne Einigung, unter anderem über die Bewertung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm",
+          "titel": "SpaceX Form 8-K Item 5.02 (Rücktritt Director D. Harrison)",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html",
+          "titel": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next (CNBC)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pay-spacex-much-3-103516903.html",
+          "titel": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk (TIKR über Yahoo Finance)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "SpaceX hat das Programmier-KI-Start-up Cursor (Anysphere) übernommen und kauft Funk-Frequenzen im 800-MHz-Band für Starlink Mobile (Abschluss 2027 geplant).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
+          "titel": "SpaceX Form 8-K Item 2.01 (Abschluss Übernahme Anysphere/Cursor)",
+          "datum": "2026-08-14"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungswellen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Starship brachte erstmals Starlink-V3-Satelliten ins All, je Flug etwa zehnmal so viel Kapazität wie ein Falcon-9-Start. Starlink hatte Ende September 13,6 Mio. Privatkunden (Vorjahr 7,2 Mio.), der Monatsumsatz je Kunde sank aber von 83 auf 69 Dollar. Die KI-Rechenleistung stieg auf 1,7 Gigawatt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/science/spacexs-starship-soars-into-orbit-after-booster-malfunction-thwarts-double-catch-attempt",
+          "titel": "SpaceX’s Starship soars into orbit after booster malfunction thwarts double catch attempt (PBS)",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 161 % auf 14,6 Mrd. Dollar, SpaceX verdiente 4,4 Mrd. Dollar. Die Aktie gab nach dem Börsengang (Ausgabepreis 135 Dollar) zeitweise nach und lag am 21. Dezember laut AP bei gut 150 Dollar. Die Fusionsgespräche mit Tesla wurden ohne Einigung beendet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/27/spacex-stock-is-trading-below-its-usd135-ipo-price-history-says-what-other-giant-ipos-did-from-there/",
+          "titel": "SpaceX Stock Is Trading Below Its $135 IPO Price. History Says What Other Giant IPOs Did From There. (The Motley Fool)",
+          "datum": "2026-11-27"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+          "titel": "2 SpaceX shares arrive in millions of Trump Accounts for children (NPR)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html",
+          "titel": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next (CNBC)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "SpaceX scheiterte mit dem Versuch, eine Klage der NAACP wegen Luftverschmutzung durch ein Rechenzentrum in Memphis abweisen zu lassen. Eine weitere Klage betrifft den Tod eines Mitarbeiters.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/31/xai-naacp-clean-air-act-lawsuit-dismissal.html",
+          "titel": "SpaceX loses bid to toss NAACP lawsuit over Memphis data center air pollution (CNBC)",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://www.valleycentral.com/spacex/spacex-employee-died-after-being-denied-work-accommodations-lawsuit-alleges/",
+          "titel": "SpaceX employee died after being denied work accommodations, lawsuit alleges (ValleyCentral.com)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Ein einzelner KI-Kunde – laut Bloomberg Anthropic – brachte im 3. Quartal 34,5 % des Umsatzes. Anthropic soll ab Dezember bis zu 3,1 Mrd. Dollar im Monat zahlen, kann die Verträge aber ab Anfang 2027 mit 90 Tagen Frist kündigen. Die Raumfahrt-Sparte machte im Quartal leicht Verlust (7 Mio. Dollar).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pay-spacex-much-3-103516903.html",
+          "titel": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk (TIKR über Yahoo Finance)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "SpaceX und Elon Musk spendeten je eine Aktie in die staatlichen „Trump Accounts“ von Millionen Kindern. Musk gab laut AP 276 Mio. Dollar an republikanische Kandidaten, doch die Demokraten gewannen den Kongress zurück. Die große Nähe zur Politik ist damit auch ein Risiko.",
+      "quellen": [
+        {
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+          "titel": "2 SpaceX shares arrive in millions of Trump Accounts for children (NPR)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "SpaceX baut mit Grok, Grok Bot und Cursor ein eigenes KI-Geschäft auf. Das KI-Segment war im 3. Quartal mit 431 Mio. Dollar operativ im Plus, nach Verlusten im Vorquartal und im Vorjahr. Große KI-Firmen wie Anthropic und Google sind zugleich wichtige Mieter der SpaceX-Rechenzentren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pay-spacex-much-3-103516903.html",
+          "titel": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk (TIKR über Yahoo Finance)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden: Die Pressemitteilung nennt keine konkrete Zahlen-Prognose; der Ausblick wurde nur in der Telefonkonferenz besprochen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Von 33 Analysten raten laut Motley Fool 27 zum Kauf, 5 zum Halten und nur einer (CFRA) zum Verkauf, mit Kursziel 115 Dollar. Das durchschnittliche Kursziel lag Mitte November bei rund 246 Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/11/17/spacex-has-33-analysts-covering-it-and-just-1-strong-sell-here-s-what-that-analyst-sees-that-the-other-32-don-t/",
+          "titel": "SpaceX Has 33 Analysts Covering It and Just 1 “Strong Sell.” Here’s What That Analyst Sees That the Other 32 Don’t. (The Motley Fool)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "SpaceX wächst extrem schnell, war im 3. Quartal profitabel, und Starship gelang im Dezember erstmals die Bergung beider Stufen. Dagegen stehen riesige KI-Investitionen, die Abhängigkeit von wenigen KI-Kunden wie Anthropic, Klagen und eine schwankende Aktie. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+          "titel": "SpaceX Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+          "titel": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’ (The Guardian)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pay-spacex-much-3-103516903.html",
+          "titel": "Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk (TIKR über Yahoo Finance)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/31/xai-naacp-clean-air-act-lawsuit-dismissal.html",
+          "titel": "SpaceX loses bid to toss NAACP lawsuit over Memphis data center air pollution (CNBC)",
+          "datum": "2026-10-31"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Börsennotiz (Nasdaq: SPCX), Quartalszahlen, Starlink-Kunden und Investitionen sind durch die SEC-8-K-Mitteilung belegt; das Ende der Tesla-Fusionsgespräche durch CNBC und TIKR/Yahoo. Gesperrte Quellen (Reuters, Barron's, Nasdaq) und nicht bestätigte Aussagen wurden ersetzt oder gestrichen; der Starship-Text wurde auf den erfolgreichen Dezember-Flug aktualisiert.",
+    "gestrichen": [
+      "Aktie stieg nach den Zahlen um 10 % – nur Barron's (Bezahlschranke, nicht abrufbar), keine zweite Quelle",
+      "Analyst sieht die Aktie laut Barron's auf 100 Dollar fallen – Barron's nicht abrufbar; Motley Fool nennt für den einzigen Verkaufs-Analysten (CFRA) 115 Dollar",
+      "Aktie fiel unter den Ausgabepreis von 135 Dollar (als aktueller Stand) – laut AP/NPR lag sie am 21.12. bei gut 150 Dollar; umformuliert zu 'zeitweise nachgegeben'",
+      "FCC erlaubte bis zu eine Million Rechenzentren im All – nur Pressemitteilung von Earthjustice, keine Firmenquelle und keine zweite unabhängige Quelle",
+      "Starship-Testflug 16 wegen Treibstofflecks abgebrochen – nur ein verschobener Startversuch; der Flug gelang danach mit erstmaliger Bergung beider Stufen (Guardian)",
+      "Regierung verteilt SpaceX-Aktien über Trump Accounts – falsch: laut AP spendeten SpaceX und Musk je eine Aktie",
+      "Anthropic ist größter Kunde (Titel 'Biggest Customer') – Seitentitel lautet 'Biggest AI Risk'; Aussage auf belegte 34,5 % Umsatzanteil (laut Bloomberg Anthropic) umgeschrieben",
+      "KI-Segment 'erstmals' operativ im Plus – 'erstmals' nicht belegt; umformuliert zu 'nach Verlusten im Vorquartal und Vorjahr'",
+      "Quellen Reuters (Fusion), Nasdaq (Starlink), Barron's (2x), Marketplace (leer) und Earthjustice entfernt – nicht abrufbar bzw. Aussage gestrichen; Zahlen stattdessen aus SEC 8-K"
+    ]
+  }
+}

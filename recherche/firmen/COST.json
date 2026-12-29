@@ -1,0 +1,188 @@
+{
+  "ticker": "COST",
+  "name": "Costco",
+  "stand": "2026-12-28",
+  "kurzprofil": "Costco (USA) betreibt Mitglieder-Großmärkte (951 Märkte weltweit). Gewinn kommt vor allem aus den Mitgliedsbeiträgen, die Waren werden mit kleiner Marge verkauft.",
+  "interessen": [
+    "Neue Märkte (Warehouses) 2027",
+    "Mitgliedschaften",
+    "Eigenmarke Kirkland Signature",
+    "Online-Handel",
+    "Niedrige Preise (Zoll-Erstattungen an Kunden weitergeben)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Costco will im Geschäftsjahr 2027 rund 7,5 Mrd. $ in neue und umgebaute Märkte, Logistik und IT-Systeme stecken. Zoll-Erstattungen sollen als niedrigere Preise an die Mitglieder gehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+          "titel": "Costco Wholesale Corporation – Form 10-Q for the quarter ended November 22, 2026",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.allrecipes.com/costco-kirkland-signature-price-reductions-12404261",
+          "titel": "Costco’s CEO Quietly Announced Upcoming Changes to Kirkland Signature Products - Allrecipes",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 1. Geschäftsquartal 2027 stieg der Umsatz um 12,7 % auf 74,36 Mrd. $, der Gewinn auf 2,51 Mrd. $ (Vorjahr 2,0 Mrd.). Ein Teil kam aus Steuer- und Zoll-Sondereffekten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+          "titel": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results (8-K, Exhibit 99.1)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Im 1. Quartal eröffnete Costco 12 Märkte (davon 3 Umzüge) und investierte 2,18 Mrd. $; für das ganze Jahr sind rund 7,5 Mrd. $ geplant. Zusätzlich gab es eine Sonderdividende von 30 $ je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+          "titel": "Costco Wholesale Corporation – Form 10-Q for the quarter ended November 22, 2026",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+          "titel": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results (8-K, Exhibit 99.1)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Ron Vachris führt Costco weiter als Chef. Kein Wechsel gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.allrecipes.com/costco-kirkland-signature-price-reductions-12404261",
+          "titel": "Costco’s CEO Quietly Announced Upcoming Changes to Kirkland Signature Products - Allrecipes",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Übernahmen oder Verkäufen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Costco senkt die Preise bei beliebten Kirkland-Signature-Produkten. Große neue Geschäftsfelder gibt es nicht.",
+      "quellen": [
+        {
+          "url": "https://www.allrecipes.com/costco-kirkland-signature-price-reductions-12404261",
+          "titel": "Costco’s CEO Quietly Announced Upcoming Changes to Kirkland Signature Products - Allrecipes",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Costco erhielt bisher rund 489 Mio. $ Zoll-Erstattungen und senkt damit Preise für Mitglieder.",
+      "quellen": [
+        {
+          "url": "https://www.kiplinger.com/taxes/costco-cuts-prices-after-receiving-trump-tariff-refunds",
+          "titel": "Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds - Kiplinger",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu großen Klagen, Strafen oder Skandalen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "655 von 951 Märkten liegen in den USA und Puerto Rico. Die Mitgliedsbeiträge stiegen im Quartal nur um rund 6 % auf 1,41 Mrd. $, langsamer als der Umsatz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+          "titel": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results (8-K, Exhibit 99.1)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Erstattete Zölle (IEEPA) brachten im Quartal 0,26 $ je Aktie. Zölle bleiben aber ein Thema für die Einkaufspreise.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+          "titel": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results (8-K, Exhibit 99.1)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.kiplinger.com/taxes/costco-cuts-prices-after-receiving-trump-tariff-refunds",
+          "titel": "Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds - Kiplinger",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Digitale Umsätze wuchsen um 19,6 %. Im Wettbewerb setzt Costco vor allem auf niedrige Preise, z. B. durch weitergegebene Zoll-Erstattungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+          "titel": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results (8-K, Exhibit 99.1)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.kiplinger.com/taxes/costco-cuts-prices-after-receiving-trump-tariff-refunds",
+          "titel": "Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds - Kiplinger",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": null,
+      "text": "Costco veröffentlicht keine Zahlen-Prognose; nichts Belastbares gefunden.",
+      "quellen": []
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare, öffentlich zitierte Analysten-Meinung mit lesbarer Quelle gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Stabiles Wachstum, treue Mitglieder und solide Gewinne (Bereiche 9, 10, 16). Bremsen: Mitgliedsbeiträge wachsen langsamer als der Umsatz, und Zölle bleiben ein Thema (18, 19). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+          "titel": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results (8-K, Exhibit 99.1)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.kiplinger.com/taxes/costco-cuts-prices-after-receiving-trump-tariff-refunds",
+          "titel": "Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds - Kiplinger",
+          "datum": "2026-12-26"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen aus Quartalsmitteilung und 10-Q (SEC) bestätigt. Gesperrte Quellen (TheStreet, Inc., Kalkine, Nasdaq) und TIKR entfernt; Aussagen, die nur dort standen, gestrichen.",
+    "gestrichen": [
+      "ziele/produkte: \"Executive-Mitglieder sollen mehr Vorteile bekommen\" – Quellen (TheStreet, Inc.) gesperrt",
+      "ziele: \"Online-Geschäft\" als Investitionsziel – im 10-Q stehen IT-Systeme, Text angepasst",
+      "nachrichten_90t: \"Aktie gab wegen hoher Bewertung nach\" – Quelle (Kalkine) gesperrt",
+      "abhaengigkeit: \"Wachstum der Mitgliedsbeiträge hat sich deutlich verlangsamt\" – Nasdaq nicht abrufbar; ersetzt durch Zahl aus der Mitteilung",
+      "konkurrenz_ki: Inc.-Einschätzung (gesperrt) entfernt",
+      "analysten: \"UBS bleibt optimistisch\" (TheStreet gesperrt) und KGV-50-Frage (nur TIKR) gestrichen, Bereich auf null"
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "ticker": "GS",
+  "name": "Goldman Sachs",
+  "stand": "2026-12-28",
+  "kurzprofil": "Goldman Sachs ist eine US-Investmentbank mit Beratung bei Fusionen, Börsengängen, Wertpapierhandel sowie Vermögens- und Fondsverwaltung. Geld verdient sie mit Gebühren, Handelserträgen und Verwaltungsgebühren.",
+  "interessen": [
+    "Vermögens- und Fondsverwaltung",
+    "Alternative Anlagen (Private Equity, Kredite)",
+    "ETF-Zukäufe (NEOS, KraneShares)",
+    "Finanzierung von KI-Rechenzentren",
+    "KI für mehr Produktivität"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Goldman Sachs will vor allem das Vermögens- und Fondsgeschäft ausbauen: Dort soll mittelfristig eine Eigenkapitalrendite von etwa 17–19 % und eine Vorsteuer-Marge von rund 30 % erreicht werden, das Vermögen in alternativen Anlagen soll bis Ende 2030 auf 750 Mrd. Dollar wachsen. Das Apple-Card-Programm soll binnen rund 24 Monaten ab Dezember 2025 an einen anderen Herausgeber gehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm",
+          "titel": "Goldman Sachs Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stiegen die Erträge um 23 % auf 18,7 Mrd. Dollar und der Gewinn je Aktie um 39 % auf 17,01 Dollar; die Eigenkapitalrendite lag bei 18,7 %. Die verwalteten Kundengelder erreichten einen Rekord von 4,10 Billionen Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Goldman kauft gezielt Fondsanbieter zu: NEOS Investments (bis zu 2,25 Mrd. Dollar, abgeschlossen am 1. Dezember), LCN Capital Partners und nun die Themen-ETFs von KraneShares. Im 3. Quartal sammelte die Bank 37 Mrd. Dollar für alternative Anlagen ein.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-makes-third-etf-020816991.html",
+          "titel": "Goldman Sachs Makes Third ETF Deal in a Year With KraneShares Buy (ETF.com via Yahoo Finance)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "David Solomon führt die Bank weiter als Chef und Vorsitzender. Einen Wechsel an der Spitze haben wir in den Quellen nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Drei ETF-Zukäufe in etwa einem Jahr (Innovator, NEOS, KraneShares) stärken das Fondsgeschäft. Zusätzlich übernimmt Goldmans Alternatives-Sparte für 449 Mio. Dollar die Mehrheit am südkoreanischen Navigations- und Mobilitätsanbieter TMAP Mobility.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-makes-third-etf-020816991.html",
+          "titel": "Goldman Sachs Makes Third ETF Deal in a Year With KraneShares Buy (ETF.com via Yahoo Finance)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-bets-449-million-114139740.html",
+          "titel": "Goldman Sachs Bets $449 Million on South Korea's AI Mobility (GuruFocus via Yahoo Finance)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Ende September arbeiteten 47.500 Menschen bei Goldman, 2 % weniger als vor einem Jahr. Laut Bloomberg erwägt die Bank, wegen KI-Produktivität mindestens 10 % weniger junge Investmentbanker einzustellen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresults.htm",
+          "titel": "Goldman Sachs Reports Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/goldman-eyes-10-cut-junior-155525313.html",
+          "titel": "Goldman Eyes 10% Cut in Junior Banker Hiring as AI Savings Mount (Yahoo Finance)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Im Fondsgeschäft setzt Goldman auf aktive ETFs und Optionsstrategien (NEOS) sowie Themen-ETFs (KraneShares). Die Kreditkarten-Plattform mit Apple wird abgewickelt; deren Erträge brachen um 72 % ein.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-makes-third-etf-020816991.html",
+          "titel": "Goldman Sachs Makes Third ETF Deal in a Year With KraneShares Buy (ETF.com via Yahoo Finance)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Im Dezember schloss Goldman den NEOS-Kauf ab, kündigte den KraneShares-Deal an und erwog weniger Einstellungen junger Banker. Die Aktie lag zuletzt fast 30 % unter ihrem Hoch von Mitte Juli.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-makes-third-etf-020816991.html",
+          "titel": "Goldman Sachs Makes Third ETF Deal in a Year With KraneShares Buy (ETF.com via Yahoo Finance)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/goldman-eyes-10-cut-junior-155525313.html",
+          "titel": "Goldman Eyes 10% Cut in Junior Banker Hiring as AI Savings Mount (Yahoo Finance)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+          "titel": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027 (CNBC)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Goldman gehört zu acht Banken, die eine Klage von US-Städten zu Kommunalanleihen mit variablem Zins (VRDO) mit insgesamt 408 Mio. Dollar beilegen wollen, ohne Schuldeingeständnis; ein Richter prüft im Januar. Rückstellungen für Rechtsstreitigkeiten waren im 3. Quartal mit 23 Mio. Dollar gering.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/goldman-sachs-stock-joins-usd-408-million-municipal-bond-settlement/70695032",
+          "titel": "Goldman Sachs stock joins USD 408 million municipal bond settlement (ad-hoc-news)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresults.htm",
+          "titel": "Goldman Sachs Reports Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal kamen 63 % der Erträge aus Amerika, 17 % aus Europa/Nahost/Afrika und 20 % aus Asien. Stark abhängig ist Goldman vom Investmentbanking- und Handelszyklus: Das Segment Global Banking & Markets brachte 13,5 der 18,7 Mrd. Dollar Quartalserträge.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm",
+          "titel": "Goldman Sachs Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die US-Notenbank hält Goldmans Kapitalpuffer aus dem Stresstest (3,4 %) bis zur nächsten Festlegung 2027 unverändert. Laut Evercore könnte ein Machtwechsel 2028 Firmen zu schnelleren Fusionen vor strengeren Regeln bewegen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm",
+          "titel": "Goldman Sachs Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+          "titel": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027 (CNBC)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Goldman profitierte stark vom KI-Finanzierungsboom bei Anleihen und Börsengängen. Zweifel an der Dauer der KI-Investitionen drücken nun aber auf die Aktie; KI selbst soll intern Personal sparen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+          "titel": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027 (CNBC)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/goldman-eyes-10-cut-junior-155525313.html",
+          "titel": "Goldman Eyes 10% Cut in Junior Banker Hiring as AI Savings Mount (Yahoo Finance)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Eine konkrete Zahlenprognose gibt Goldman nicht. Der Auftragsbestand im Investmentbanking sank gegenüber Ende Juni und leicht gegenüber Ende 2025; Chef Solomon sieht die Bank trotzdem gut aufgestellt für langfristiges Gewinnwachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresults.htm",
+          "titel": "Goldman Sachs Reports Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Evercore ISI erwartet, dass viele große Firmenfusionen und robuster Aktienhandel die Aktie 2027 wieder kräftig steigen lassen könnten. Das Kurs-Gewinn-Verhältnis fiel von etwa 17 auf unter 11.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+          "titel": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027 (CNBC)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rekord-Erträge, hohe Rendite, klare Ziele und gezielte Zukäufe im Fondsgeschäft sprechen für Goldman Sachs; kein Bereich ist klar negativ. Abhängigkeit vom Investmentbanking-Zyklus, ein schrumpfender Auftragsbestand und Zweifel an der Dauer des KI-Booms dämpfen – insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm",
+          "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation (SEC 8-K Exhibit 99.2)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresults.htm",
+          "titel": "Goldman Sachs Reports Third Quarter 2026 Earnings Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+          "titel": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027 (CNBC)",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (SEC 8-K/10-Q, CNBC, Yahoo Finance, ad-hoc-news); Daten und 90-Tage-Regel stimmen. Die Ziele wurden mit den konkreten Zielen aus dem 10-Q ergänzt, die selbst errechnete Angabe „über 70 % der Erträge“ wurde durch die Originalzahlen ersetzt. Gesamturteil +1 bleibt, da kein Bereich negativ ist und die Ergebnisse stark sind.",
+    "gestrichen": [
+      {
+        "aussage": "Global Banking & Markets bringt über 70 % der Erträge",
+        "grund": "Prozentzahl steht nicht in der Quelle (selbst errechnet) – durch Originalzahlen 13,5 von 18,7 Mrd. Dollar ersetzt"
+      }
+    ]
+  }
+}

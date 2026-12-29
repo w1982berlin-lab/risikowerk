@@ -1,0 +1,224 @@
+{
+  "ticker": "CRWD",
+  "name": "CrowdStrike",
+  "stand": "2026-12-28",
+  "kurzprofil": "CrowdStrike verkauft Cybersicherheit aus der Cloud: Die Falcon-Plattform schützt Computer, Server, Cloud-Systeme und Identitäten vor Angriffen. Geld verdient die Firma mit wiederkehrenden Abo-Gebühren.",
+  "interessen": [
+    "Übernahme von Zscaler (Netzwerk-Sicherheit)",
+    "Cloud-Sicherheit",
+    "Falcon Flex (Plattform-Bündel)",
+    "KI-gestützte Angriffstests (Novee)",
+    "Identitäts-Sicherheit"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 2,
+      "text": "Für das Geschäftsjahr 2027 plant CrowdStrike etwa 6,08 Mrd. Dollar Umsatz und 6,71 Mrd. Dollar wiederkehrende Jahresumsätze (ARR). Mit Zscaler sollen es über 10 Mrd. Dollar ARR werden, plus etwa 1 Mrd. Dollar Umsatz- und 500 Mio. Dollar Kosten-Synergien.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+          "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm",
+          "titel": "CrowdStrike to acquire Zscaler (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz um 28 % auf 1,58 Mrd. Dollar, der ARR um 27 % auf 6,26 Mrd. Dollar. Der freie Geldfluss lag bei 474 Mio. Dollar; der Chef nannte es das beste Quartal der Firmengeschichte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+          "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "CrowdStrike investiert vor allem über Zukäufe: Zscaler für etwa 43,9 Mrd. Dollar in Aktien und laut Bericht das Start-up Novee (KI-Angriffstests) für 350 bis 400 Mio. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm",
+          "titel": "CrowdStrike to acquire Zscaler (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/crowdstrike-stock-calcalist-reports-potential-novee-deal/70671423",
+          "titel": "CrowdStrike stock: Calcalist reports potential Novee deal (ad-hoc-news)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Zscaler-Gründer Jay Chaudhry soll nach dem Abschluss das Zscaler-Geschäft weiterführen und in den CrowdStrike-Verwaltungsrat einziehen. An der CrowdStrike-Spitze gab es keinen Wechsel.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm",
+          "titel": "CrowdStrike to acquire Zscaler (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Die größte Cybersicherheits-Übernahme bisher: CrowdStrike kauft Zscaler mit 1,135 eigenen Aktien je Zscaler-Aktie (34 % Aufschlag); Abschluss voraussichtlich in der zweiten Hälfte des Geschäftsjahres 2028. Die Altaktionäre behalten etwa 84 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm",
+          "titel": "CrowdStrike to acquire Zscaler (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+          "titel": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks (Yahoo Finance)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Kunden bündeln immer mehr Schutz auf der Falcon-Plattform über Falcon Flex. Mit Zscaler kommt Netzwerk-Sicherheit dazu, die bisher fehlte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+          "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+          "titel": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks (Yahoo Finance)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 2,
+      "text": "Am 23. November kündigte CrowdStrike Rekordzahlen und die Zscaler-Übernahme an. Am 3. Dezember stieg die Aktie um etwa 13 %, nachdem NSA und andere US-Behörden vor durch KI entdeckten Schwächen in Verschlüsselung warnten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+          "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm",
+          "titel": "CrowdStrike to acquire Zscaler (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/",
+          "titel": "CrowdStrike Stock Surges 13% as NSA Encryption Warning Lifts Cloudflare, Palo Alto (FinanceFeeds)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "CrowdStrike hat viele Firmenkunden; die Zscaler-Übernahme bringt aber etwa ein Jahr Unsicherheit durch Behördenprüfung, zögernde Kunden und angreifende Konkurrenten.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+          "titel": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks (Yahoo Finance)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "US-Behörden drängen auf schnellere Sicherheits-Updates und Post-Quanten-Verschlüsselung, was die Nachfrage nach Cybersicherheit erhöht. Die Übernahme muss noch von Behörden genehmigt werden.",
+      "quellen": [
+        {
+          "url": "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/",
+          "titel": "CrowdStrike Stock Surges 13% as NSA Encryption Warning Lifts Cloudflare, Palo Alto (FinanceFeeds)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm",
+          "titel": "CrowdStrike to acquire Zscaler (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Durch KI entdeckte Schwachstellen erhöhen den Bedarf an Schutz. Die Zusammenführung zweier unterschiedlicher Plattformen ist aber schwierig.",
+      "quellen": [
+        {
+          "url": "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/",
+          "titel": "CrowdStrike Stock Surges 13% as NSA Encryption Warning Lifts Cloudflare, Palo Alto (FinanceFeeds)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+          "titel": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks (Yahoo Finance)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Prognose Geschäftsjahr 2027: Umsatz 6,078 bis 6,084 Mrd. Dollar, ARR 6,71 Mrd. Dollar, bereinigter Betriebsgewinn etwa 1,54 Mrd. Dollar und bereinigter Gewinn je Aktie 1,28 Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+          "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Gemischt: Truist hob das Kursziel auf 340 Dollar, RBC auf 280 Dollar; StoneX senkte es wegen des Übernahme-Risikos von 325 auf 250 Dollar.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+          "titel": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks (Yahoo Finance)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starkes Wachstum, steigende Gewinne und hohe Nachfrage durch KI-Angriffe. Risiken sind die riesige Aktien-Übernahme (Verwässerung, Integration) und die hohe Bewertung nach rund 116 % Kursplus 2026 – insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+          "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm",
+          "titel": "CrowdStrike to acquire Zscaler (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+          "titel": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks (Yahoo Finance)",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den SEC-Mitteilungen vom 23.11.2026 (Quartalszahlen mit Prognose-Tabelle, Zscaler-Übernahme) sowie bei Yahoo, FinanceFeeds und ad-hoc-news. Der Novee-Kauf ist nur ein Pressebericht (Calcalist) und als solcher gekennzeichnet.",
+    "gestrichen": []
+  }
+}

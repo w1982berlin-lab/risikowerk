@@ -2,7 +2,9 @@
 
     python live.py
 
-Öffnet die Agenten-Zentrale im Browser. Beenden mit Strg+C.
+Öffnet die Ergebnis-Seite (ausgabe/start.html) im Browser – gibt es sie noch nicht, das Dashboard.
+Die Agenten-Zentrale (Live-Ansicht der Agenten) bleibt unter /agenten/zentrale.html erreichbar.
+Beenden mit Strg+C.
 """
 import functools
 import http.server
@@ -41,8 +43,21 @@ def host_ok(host):
     return name in HOSTS
 
 
+def startseite(ordner=ORDNER):
+    """Erste Seite im Browser: Ergebnisse (ausgabe/start.html), sonst das Dashboard."""
+    if os.path.exists(os.path.join(ordner, "ausgabe", "start.html")):
+        return "/ausgabe/start.html"
+    return "/ausgabe/bericht.html"
+
+
 class Handler(http.server.SimpleHTTPRequestHandler):
     def send_head(self):
+        if host_ok(self.headers.get("Host")) and urllib.parse.urlsplit(self.path).path in ("", "/"):
+            self.send_response(302)                     # "/" -> Ergebnis-Seite
+            self.send_header("Location", startseite())
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return None
         if not host_ok(self.headers.get("Host")) or not erlaubt(self.path):
             self.send_error(404, "Nicht freigegeben")
             return None
@@ -67,9 +82,12 @@ def main():
             continue
     if server is None:
         raise SystemExit("Kein freier Port gefunden.")
-    url = f"http://127.0.0.1:{port}/agenten/zentrale.html"
+    url = f"http://127.0.0.1:{port}{startseite()}"
     print(f"RisikoWerk Live läuft: {url}", flush=True)
+    print(f"Ergebnisse:           http://127.0.0.1:{port}/ausgabe/start.html", flush=True)
     print(f"Dashboard:            http://127.0.0.1:{port}/ausgabe/bericht.html", flush=True)
+    print(f"Firmen-Radar:         http://127.0.0.1:{port}/ausgabe/firmen.html", flush=True)
+    print(f"Agenten-Zentrale:     http://127.0.0.1:{port}/agenten/zentrale.html (Live-Ansicht, freiwillig)", flush=True)
     print("Beenden mit Strg+C")
     threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

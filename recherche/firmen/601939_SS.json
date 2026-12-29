@@ -1,0 +1,177 @@
+{
+  "ticker": "601939.SS",
+  "name": "China Construction Bank",
+  "stand": "2026-12-28",
+  "kurzprofil": "Die China Construction Bank ist eine der vier großen staatlichen Banken Chinas. Sie verdient vor allem mit Krediten an Firmen und Privatleute (auch Baukredite) und mit Gebühren.",
+  "interessen": [
+    "Technologie-Finanzierung (Sci-Tech-Kredite)",
+    "Grüne Kredite",
+    "Kredite für Kleinfirmen (Inclusive Finance)",
+    "Renten-Finanzprodukte",
+    "Pläne für den 15. Fünfjahresplan"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Der Vorstand beschloss Pläne für den 15. Fünfjahresplan, u. a. für Technologie-, Kleinfirmen- und Renten-Finanzierung. Die Bank folgt damit den Vorgaben des Staates.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001387.pdf",
+          "titel": "China Construction Bank – Announcement on the Resolutions of the Meeting of the Board of Directors (30 November 2026) (HKEXnews)",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten 2026 stieg der Gewinn um 6,65 %. Die Quote fauler Kredite sank leicht auf 1,29 %, die Kostenquote auf 23,50 %.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000754.pdf",
+          "titel": "China Construction Bank – Third Quarter Report of 2026 (HKEXnews)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Bank vergibt mehr Kredite an Technologie-Firmen (schneller als der Durchschnitt) und hat grüne Kredite von 6,50 Billionen Yuan.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000754.pdf",
+          "titel": "China Construction Bank – Third Quarter Report of 2026 (HKEXnews)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Zhang Jinliang bleibt Vorsitzender. Tang Wei kam als nicht-geschäftsführende Direktorin neu in den Vorstand; für 2027 wird der Wirtschaftsprüfer gewechselt (Pflichtwechsel).",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001387.pdf",
+          "titel": "China Construction Bank – Announcement on the Resolutions of the Meeting of the Board of Directors (30 November 2026) (HKEXnews)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1117/2026111700743.pdf",
+          "titel": "China Construction Bank – Announcement on the Appointment of Ms. Tang Wei as Non-executive Director (HKEXnews)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Übernahmen oder Verkäufen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Neue Kredite für Technologie-Firmen ('Sci-Tech Innovation Loan') und eine erneuerte Fonds-Auswahl ('CCB Yanxuan') zusammen mit Fullgoal Fund.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000754.pdf",
+          "titel": "China Construction Bank – Third Quarter Report of 2026 (HKEXnews)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-28/doc-inkfrvss6138629.shtml",
+          "titel": "“建行严选”焕新升级，富国基金携手建设银行共建多元配置新体验 - 新浪财经",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Im Dezember erneuerte die Bank ihre Fonds-Auswahl für Kunden mit Fullgoal Fund. Gleichzeitig erhielt die Filiale in Fujian eine Strafe der Finanzaufsicht.",
+      "quellen": [
+        {
+          "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-28/doc-inkfrvss6138629.shtml",
+          "titel": "“建行严选”焕新升级，富国基金携手建设银行共建多元配置新体验 - 新浪财经",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.cls.cn/detail/2573108",
+          "titel": "建行福建省分行被罚325万元，涉以不正当方式吸收存款等 - 财联社",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Die Filiale in Fujian erhielt eine Strafe von 3,25 Mio. Yuan, u. a. wegen unzulässiger Einlagenwerbung. Für eine Bank dieser Größe ist das klein.",
+      "quellen": [
+        {
+          "url": "https://www.cls.cn/detail/2573108",
+          "titel": "建行福建省分行被罚325万元，涉以不正当方式吸收存款等 - 财联社",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Die Bank hängt fast ganz an der chinesischen Wirtschaft. Die Kreditausfall-Vorsorge stieg in neun Monaten um 21,81 %.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000754.pdf",
+          "titel": "China Construction Bank – Third Quarter Report of 2026 (HKEXnews)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Bank ist staatlich und hängt stark an der Zinspolitik Chinas. Die Nettozinsmarge ist mit 1,36 % sehr niedrig (gleich wie im Vorjahr).",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000754.pdf",
+          "titel": "China Construction Bank – Third Quarter Report of 2026 (HKEXnews)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Konkurrenz durch KI oder Digitalbanken speziell für CCB gefunden.",
+      "quellen": []
+    },
+    "ausblick": {
+      "bewertung": null,
+      "text": "Die Bank veröffentlicht keine Zahlen-Prognose; nichts Belastbares gefunden.",
+      "quellen": []
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare, öffentlich zitierte Analysten-Meinung mit guter Quelle gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Stabile Gewinne, leicht sinkende Quote fauler Kredite und staatliche Rückendeckung (Bereiche 9, 10). Dagegen stehen geringe Zinsmarge, stark steigende Kreditvorsorge und starke Abhängigkeit von China und der Zinspolitik (18, 19). Darum 0.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000754.pdf",
+          "titel": "China Construction Bank – Third Quarter Report of 2026 (HKEXnews)",
+          "datum": "2026-10-30"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen aus dem Quartalsbericht und den Vorstandsmitteilungen (HKEX) bestätigt; die Strafe steht im Volltext bei CLS. Aussagen, die nur auf BigGo-Zusammenfassungen oder leeren Seiten (moomoo, dahecube) beruhten, gestrichen.",
+    "gestrichen": [
+      "nachrichten_90t: \"Festland-Anleger kauften im Dezember vermehrt CCB-Aktien in Hongkong\" und \"Gewicht von Banken in Dividenden-Indizes gesenkt\" – nur BigGo-Zusammenfassungen",
+      "politik: \"China will 2027 wieder Zins- und Reservesatz-Senkungen nutzen\" – nur BigGo-Zusammenfassung",
+      "analysten: \"Goldman Sachs erwartet rund 8 % Gesamtrendite für chinesische Bankaktien\" – nur BigGo, moomoo-Seite leer; Bereich auf null",
+      "klagen: dahecube-Quelle (leere Seite) entfernt",
+      "gesamturteil: \"solide Kapitalquoten\" – in der geöffneten Quelle nicht gefunden"
+    ]
+  }
+}

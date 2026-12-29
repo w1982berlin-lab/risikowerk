@@ -1,0 +1,296 @@
+{
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "stand": "2026-12-28",
+  "kurzprofil": "Microsoft verkauft Software (Windows, Office/Microsoft 365) und vermietet Rechenleistung über die Cloud Azure. Die Cloud ist inzwischen der größte Wachstumstreiber, dazu kommen Spiele (Xbox) und LinkedIn.",
+  "interessen": [
+    "Azure-Cloud und KI-Rechenzentren",
+    "Copilot und KI-Agenten",
+    "Eigene, günstigere KI-Modelle",
+    "Partnerschaft mit OpenAI",
+    "Sicherheit von KI"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Microsoft nennt keine festen Mittelfristziele für Umsatz oder Gewinn. Erklärte Richtung: Firmen sollen mit Microsoft eigene KI aufbauen; dafür bietet Microsoft auch eigene, günstigere Modelle an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+          "titel": "Microsoft Announces First Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.geekwire.com/2026/microsoft-jabs-at-openai-and-anthropic-touting-cheaper-customizable-ai-models-of-its-own/",
+          "titel": "Microsoft jabs at OpenAI and Anthropic, touting cheaper, customizable AI models of its own (GeekWire)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 1. Geschäftsquartal stieg der Umsatz um 19 % auf 92,3 Mrd. Dollar, die Microsoft Cloud wuchs um 30 %. Laut Finanzchefin Amy Hood lagen Umsatz, Betriebsgewinn und Gewinn je Aktie über den eigenen Erwartungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+          "titel": "Microsoft Announces First Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html",
+          "titel": "Microsoft stock jumps 4% as cloud growth drives earnings and revenue beat (CNBC)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Microsoft gab im Quartal 39,4 Mrd. Dollar für Anlagen aus, vor allem für Rechenzentren. Laut Financial Times fielen die Ausgaben niedriger aus als gedacht, weil sich Rechenzentren verzögerten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+          "titel": "Microsoft Announces First Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+          "titel": "Microsoft FY27 Q1 Earnings Conference Call (Microsoft Investor Relations)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.ft.com/content/93f53cb4-1fc8-4ca5-aa91-186b77b03d92?syn-25a6b1a6=1",
+          "titel": "Microsoft blames data centre delays for lower capital expenditure (Financial Times)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Satya Nadella bleibt Chef und Vorsitzender, Amy Hood Finanzchefin; kein Wechsel an der Spitze. Nadella entschuldigte sich öffentlich für einen großen Ausfall von Microsoft 365.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+          "titel": "Microsoft Announces First Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.itpro.com/software/microsoft/satya-nadella-issues-apology-to-customers-in-wake-of-microsoft-365-outage",
+          "titel": "Satya Nadella issues apology to customers in wake of Microsoft 365 outage (IT Pro)",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Zuletzt wurden keine großen Übernahmen gemeldet. Laut The Information hat Microsoft einen Kauf von Substack erwogen.",
+      "quellen": [
+        {
+          "url": "https://www.theinformation.com/briefings/microsoft-considered-buying-substack",
+          "titel": "Microsoft Considered Buying Substack (The Information)",
+          "datum": "2026-11-29"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Microsoft hat 60.000 Beschäftigten ein freiwilliges Abfindungsangebot gemacht und schließt Entlassungen nicht aus. Kurz zuvor wurden Tausende Stellen gestrichen.",
+      "quellen": [
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/o1fsu9ede",
+          "titel": "Microsoft offers buyouts to 60,000 workers but says layoffs remain an option (CTech)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6m24klyjr8no",
+          "titel": "Microsoft profits soar days after announcing thousands of layoffs (BBC)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+          "titel": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely (CNBC)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Auf der Ignite stellte Microsoft neue Copilot-Funktionen vor; Copilot gibt es jetzt auch ohne Microsoft-365-Lizenz. Mit Salesforce entstand das gemeinsame Angebot Copilotforce.",
+      "quellen": [
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+          "titel": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work (Microsoft)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Microsoft-launches-standalone-Copilot-no-Microsoft-365-licence-needed.1465178.0.html",
+          "titel": "Microsoft launches standalone Copilot, no Microsoft 365 licence needed (Notebookcheck)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
+          "titel": "Salesforce and Microsoft Announce Copilotforce (Salesforce)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Starke Quartalszahlen mit 48 % Azure-Wachstum ließen die Aktie zunächst steigen. Später belasteten ein langer Ausfall von Microsoft 365 und Warnungen vor einem möglichen KI-Winter den Kurs.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html",
+          "titel": "Microsoft stock jumps 4% as cloud growth drives earnings and revenue beat (CNBC)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.itpro.com/software/microsoft/satya-nadella-issues-apology-to-customers-in-wake-of-microsoft-365-outage",
+          "titel": "Satya Nadella issues apology to customers in wake of Microsoft 365 outage (IT Pro)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/",
+          "titel": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now? (Investor's Business Daily)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Nach dem Ausfall wurde in Kanada eine Sammelklage beantragt; ein Gericht muss sie noch zulassen. In einem Kartellverfahren von ChatGPT-Nutzern erreichte Microsoft eine teilweise Abweisung.",
+      "quellen": [
+        {
+          "url": "https://www.newsweek.com/microsoft-hit-lawsuit-canada-over-global-outage-12731787",
+          "titel": "Microsoft Hit With Lawsuit in Canada Over Global Outage (Newsweek)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.pymnts.com/cpi-posts/microsoft-wins-partial-dismissal-of-chatgpt-users-antitrust-case/",
+          "titel": "CPI | Microsoft Wins Partial Dismissal of ChatGPT Users’ Antitrust Case (PYMNTS.com)",
+          "datum": "2026-09-29"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Microsoft ist eng mit OpenAI verbunden und hat laut TechCrunch im Quartal 10 Mrd. Dollar Umsatz mit OpenAI verbucht. OpenAI bietet seine Modelle nun aber auch über Googles Cloud an.",
+      "quellen": [
+        {
+          "url": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
+          "titel": "Microsoft recorded $10 billion in revenue from OpenAI (TechCrunch)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/21/openai-bring-its-ai-models-to-googles-cloud-expands-beyond-microsoft.html",
+          "titel": "OpenAI to bring AI models to Google's cloud, in further expansion beyond Microsoft (CNBC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die US-Regierung drängt die EU, Regeln für große Tech-Firmen zu lockern. Neue Strafen gegen Microsoft wurden zuletzt nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.politico.eu/article/us-renews-push-for-eu-to-soften-big-tech-rules/",
+          "titel": "US renews push for EU to soften Big Tech rules (POLITICO.eu)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Microsoft verdient an KI über Azure und Copilot und entwickelt eigene Modelle als Alternative zu OpenAI und Anthropic. Laut Bloomberg gründen Microsoft, Nvidia und OpenAI eine Gruppe, damit KI-Agenten zusammenarbeiten können.",
+      "quellen": [
+        {
+          "url": "https://www.geekwire.com/2026/microsoft-jabs-at-openai-and-anthropic-touting-cheaper-customizable-ai-models-of-its-own/",
+          "titel": "Microsoft jabs at OpenAI and Anthropic, touting cheaper, customizable AI models of its own (GeekWire)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-6618316",
+          "titel": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable (Reuters via CNA)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/microsoft-stock-msft-fiscal-q1-2027-earnings/",
+          "titel": "Microsoft Tops Quarterly Estimates As Azure Growth Accelerates (Investor's Business Daily)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das laufende Quartal erwartet Microsoft 96 bis 97,1 Mrd. Dollar Umsatz (+18 bis 19 %) und ein Azure-Wachstum von 49 bis 50 % (währungsbereinigt). Die Investitionen sollen in dem Quartal über 50 Mrd. Dollar liegen.",
+      "quellen": [
+        {
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+          "titel": "Microsoft FY27 Q1 Earnings Conference Call (Microsoft Investor Relations)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Nach den Quartalszahlen lobten viele bekannte Analysten die Ergebnisse. Anfang Dezember warnten Analysten laut Investor's Business Daily vor einem möglichen KI-Winter.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/article/wall-streets-top-analysts-are-loving-microsofts-q1-results-161837180.html",
+          "titel": "Wall Street's top analysts are loving Microsoft's Q1 results (Yahoo Finance)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/",
+          "titel": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now? (Investor's Business Daily)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Microsoft wächst stark mit Cloud und KI und übertraf die eigenen Erwartungen. Risiken sind Stellenabbau, die Abhängigkeit von OpenAI, der große Ausfall und die hohen KI-Ausgaben. Insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+          "titel": "Microsoft Announces First Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html",
+          "titel": "Microsoft stock jumps 4% as cloud growth drives earnings and revenue beat (CNBC)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
+          "titel": "Microsoft recorded $10 billion in revenue from OpenAI (TechCrunch)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/o1fsu9ede",
+          "titel": "Microsoft offers buyouts to 60,000 workers but says layoffs remain an option (CTech)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.ft.com/content/93f53cb4-1fc8-4ca5-aa91-186b77b03d92?syn-25a6b1a6=1",
+          "titel": "Microsoft blames data centre delays for lower capital expenditure (Financial Times)",
+          "datum": "2026-10-28"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Nach Korrekturen stehen alle Zahlen im Text geöffneter Quellen; Pflichtbereiche stützen sich auf Microsofts Pressemitteilung (8-K) und die Investor-Relations-Seite zur Telefonkonferenz. Gesperrte Quellen (Reuters, Barron's, Seeking Alpha, KCCI) wurden ersetzt oder die Aussagen gestrichen.",
+    "gestrichen": [
+      "'kauft Land (z. B. in Iowa und Ohio)' – KCCI-Quelle gesperrt (451), Ohio in keiner Quelle",
+      "'Barron's hält die Aktie trotz Kursrückgang für kaufenswert' – Barron's nicht öffenbar; Bewertung Analysten 1 → 0",
+      "'weltweiter Ausfall … und Sorgen um die KI-Ausgaben' – präzisiert auf langen Microsoft-365-Ausfall und Warnung vor KI-Winter (IBD); Reuters-Quelle (401) entfernt",
+      "'schnelleres Azure-Wachstum' – ersetzt durch belegte 48 %",
+      "'in Kanada eine Sammelklage eingereicht' – laut Newsweek erst beantragt, noch nicht zugelassen",
+      "'OpenAI nutzt nun auch Googles Cloud' – laut CNBC bietet OpenAI seine Modelle über Googles Cloud an; umformuliert",
+      "Reuters (KI-Agenten-Gruppe) – nicht öffenbar; ersetzt durch Reuters-Text bei CNA",
+      "Seeking Alpha (ausblick) – nicht öffenbar; Zahlen stehen in Microsofts Investor-Relations-Seite",
+      "'in den letzten 90 Tagen' (uebernahmen, politik) – Zahl ohne Quelle; umformuliert"
+    ]
+  }
+}

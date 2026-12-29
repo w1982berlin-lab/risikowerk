@@ -1,0 +1,280 @@
+{
+  "ticker": "T",
+  "name": "AT&T",
+  "stand": "2026-12-28",
+  "kurzprofil": "AT&T ist einer der größten Telefon- und Internetanbieter der USA. Geld verdient die Firma mit Mobilfunk-Verträgen, Glasfaser- und Funk-Internet für Haushalte und Firmen sowie mit dem schrumpfenden alten Festnetz.",
+  "interessen": [
+    "Glasfaser-Ausbau",
+    "5G-Mobilfunk und neues Frequenzspektrum",
+    "Kombi-Angebote aus Internet und Mobilfunk",
+    "Satelliten-Mobilfunk gegen Funklöcher (mit AST SpaceMobile)",
+    "Abschaltung des Kupfer-Festnetzes",
+    "Aktienrückkäufe"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "AT&T will bis Ende 2030 mehr als 60 Millionen Standorte mit Glasfaser erreichen und von 2026 bis 2028 über 45 Mrd. US-Dollar an Aktionäre zurückgeben. Die Verschuldung soll 2029 wieder bei etwa dem 2,5-Fachen des bereinigten EBITDA liegen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/john-stankey-to-update-shareholders-at-the-ubs-global-media-and-communications-conference-on-dec-8-302959616.html",
+          "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8 - AT&T (PR Newswire, Original-Pressemitteilung)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 5,3 % auf 32,3 Mrd. US-Dollar, der bereinigte Gewinn je Aktie auf 0,65 US-Dollar (Vorjahr 0,54). Mit 769.000 neuen Internet-Kunden gab es ein Rekordquartal; der ausgewiesene Gewinn je Aktie fiel wegen einer Abschreibung auf Mexiko auf 0,13 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "AT&T plant 2026 Investitionen von 23 bis 24 Mrd. US-Dollar und senkt sie für 2027 und 2028 auf 22 bis 23 Mrd. pro Jahr. Im Juli kaufte die Firma Funkfrequenzen von EchoStar für 22.650 Mio. US-Dollar, teils mit Krediten finanziert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/t-20260930.htm",
+          "titel": "AT&T Inc. Form 10-Q (Q3 2026) - SEC",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/john-stankey-to-update-shareholders-at-the-ubs-global-media-and-communications-conference-on-dec-8-302959616.html",
+          "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8 - AT&T (PR Newswire, Original-Pressemitteilung)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Finanzchef Pascal Desroches geht Ende 2026 in Ruhestand, Nachfolgerin wird ab 1. Januar 2027 Jennifer Biry. Auch Marketing-Chefin Lori Lee geht; ihre Stelle fällt mit dem Mexiko-Verkauf weg.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm",
+          "titel": "AT&T Form 8-K Item 5.02 (Finanzchef-Wechsel, Lori Lee) - SEC",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "AT&T verkauft sein Mobilfunkgeschäft in Mexiko für rund 2 Mrd. US-Dollar an Grupo Televisa und Fintech Holdings; der Abschluss ist für das 1. Quartal 2027 geplant. Dafür buchte AT&T eine Abschreibung von 2,6 Mrd. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.riotimesonline.com/att-books-2-6-billion-charge-mexico-sale-2026/",
+          "titel": "US Group AT&T Books US$2.6B Mexico Sale Charge - The Rio Times",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal fielen Kosten für den Abbau von Stellen an. Für den Abschluss des Mexiko-Verkaufs erwartet AT&T laut Bericht weitere 800 Mio. US-Dollar Abfindungskosten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.riotimesonline.com/att-books-2-6-billion-charge-mexico-sale-2026/",
+          "titel": "US Group AT&T Books US$2.6B Mexico Sale Charge - The Rio Times",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "AT&T, Verizon und T-Mobile haben ein Gemeinschaftsunternehmen gegen Funklöcher gegründet; erster Satelliten-Partner ist AST SpaceMobile, der Dienst soll 2027 starten. Daneben erreicht das Glasfasernetz inzwischen mehr als 40 Millionen Standorte.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/t-t-mobile-verizon-joint-140000400.html",
+          "titel": "AT&T, T-Mobile, and Verizon Joint Venture Selects AST SpaceMobile as First Strategic Direct-to-Device Satellite Partner - Pressemitteilung via Yahoo Finance",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/john-stankey-to-update-shareholders-at-the-ubs-global-media-and-communications-conference-on-dec-8-302959616.html",
+          "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8 - AT&T (PR Newswire, Original-Pressemitteilung)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Starkes 3. Quartal und Verkauf von AT&T Mexiko. Am 8. Dezember sagte CEO Stankey, das 4. Quartal sei für Internet-Kunden schwächer; die Aktie fiel zur Eröffnung um 4,8 %, schloss aber nur leicht im Minus. Im Dezember einigte sich AT&T in mehreren Fällen zu Datenlecks.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/09/atts-ceo-just-sparked-a-rally-in-comcast-and-charter-stock/",
+          "titel": "AT&T's CEO Just Sparked a Rally in Comcast and Charter Stock - 24/7 Wall St.",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/national/2026/12/22/896834.htm",
+          "titel": "AT&T Agrees to $75M Cybersecurity Investment in Deal With FCC - Insurance Journal",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/john-stankey-to-update-shareholders-at-the-ubs-global-media-and-communications-conference-on-dec-8-302959616.html",
+          "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8 - AT&T (PR Newswire, Original-Pressemitteilung)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Wegen Datenlecks zahlt AT&T 59 Mio. US-Dollar an 43 US-Bundesstaaten. Mit der FCC einigte sich AT&T auf 75 Mio. US-Dollar zusätzliche Investitionen in Cybersicherheit und 15 Mio. an das US-Finanzministerium; dazu kommt ein Vergleich über 177 Mio. US-Dollar mit Kunden.",
+      "quellen": [
+        {
+          "url": "https://bigislandnow.com/2026/12/24/att-settles-with-hawaii-and-42-other-states-for-59-million-over-customer-data-breach/",
+          "titel": "AT&T settles with Hawai'i and 42 other states for $59 million over customer data breach - Big Island Now",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/national/2026/12/22/896834.htm",
+          "titel": "AT&T Agrees to $75M Cybersecurity Investment in Deal With FCC - Insurance Journal",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+          "titel": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it - 9to5Mac",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Geschäft hängt fast ganz am US-Markt; mit dem Verkauf von AT&T Mexiko wird die Firma noch stärker auf die USA ausgerichtet. Der Ausstieg kostet laut Finanzchef etwa 400 bis 500 Mio. US-Dollar Cashflow pro Jahr.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.riotimesonline.com/att-books-2-6-billion-charge-mexico-sale-2026/",
+          "titel": "US Group AT&T Books US$2.6B Mexico Sale Charge - The Rio Times",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "Die FCC hat am 20. November Teile der kalifornischen Versorgungspflicht aufgehoben, sodass AT&T das alte Festnetz für etwa 200.000 Kunden abschalten kann. Kalifornien und mehrere Gruppen klagen dagegen.",
+      "quellen": [
+        {
+          "url": "https://plumassun.org/2026/12/21/3-groups-seek-court-review-of-fcc-landline-decision/",
+          "titel": "3 groups seek court review of FCC landline decision - The Plumas Sun",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.androidheadlines.com/2026/12/california-is-suing-the-fcc-over-atts-copper-network-shutdown-plan.html",
+          "titel": "California is suing the FCC over AT&T's copper network shutdown plan - Android Headlines",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "SpaceX will mit Starlink Mobile direkt gegen AT&T, Verizon und T-Mobile antreten und kauft dafür Frequenzen. Zudem kosteten Preisänderungen laut Stankey im 4. Quartal Neukunden.",
+      "quellen": [
+        {
+          "url": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+          "titel": "2026 in Review: SpaceX disrupts like no other - Fierce Network",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/09/atts-ceo-just-sparked-a-rally-in-comcast-and-charter-stock/",
+          "titel": "AT&T's CEO Just Sparked a Rally in Comcast and Charter Stock - 24/7 Wall St.",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "AT&T erhöhte die Prognose: Das bereinigte EBITDA soll 2026 um 4 % oder mehr wachsen, der bereinigte Gewinn je Aktie liegt bei etwa 2,40 US-Dollar. Für 2026 erwartet die Firma über 18 Mrd. US-Dollar freien Cashflow, für das 4. Quartal etwa 6 Mrd.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/john-stankey-to-update-shareholders-at-the-ubs-global-media-and-communications-conference-on-dec-8-302959616.html",
+          "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8 - AT&T (PR Newswire, Original-Pressemitteilung)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Goldman Sachs hob das Kursziel von 27 auf 30 US-Dollar (Kaufen), Citi senkte es von 28 auf 27 US-Dollar. Das durchschnittliche Kursziel sank laut Bericht auf 27,50 US-Dollar; als Hauptrisiko gilt der Einstieg von SpaceX in den Mobilfunk.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-raises-t-target-123659093.html",
+          "titel": "Goldman Sachs Raises Its AT&T Target to $30. Is It Still Too Low? - Yahoo Finance",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "AT&T läuft operativ stabil mit mehr Glasfaser-Kunden, höherer Prognose und hohen Rückzahlungen an Aktionäre. Dagegen stehen Strafen und Vergleiche wegen Datenlecks, ein schwächeres 4. Quartal bei Internet-Kunden und neue Konkurrenz durch SpaceX.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+          "titel": "AT&T Delivers Strong Third-Quarter 2026 Results - AT&T (8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/john-stankey-to-update-shareholders-at-the-ubs-global-media-and-communications-conference-on-dec-8-302959616.html",
+          "titel": "John Stankey to Update Shareholders at the UBS Global Media and Communications Conference on Dec. 8 - AT&T (PR Newswire, Original-Pressemitteilung)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+          "titel": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it - 9to5Mac",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+          "titel": "2026 in Review: SpaceX disrupts like no other - Fierce Network",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet und alle Zahlen im Seitentext gefunden (SEC 8-K/10-Q, Original-Pressemitteilung bei PR Newswire, Fachpresse). Der Yahoo-Abdruck der Dezember-Mitteilung wurde durch das Original bei PR Newswire ersetzt; die EchoStar-Summe wurde auf die Angabe im 10-Q (22.650 Mio.) umgestellt und die Glasfaserzahl auf den neuesten Stand (über 40 Millionen) gebracht. Der Grund für das gesunkene Durchschnitts-Kursziel (SpaceX) steht so nicht im Bericht und wurde umformuliert.",
+    "gestrichen": [
+      "Analysten: 'Durchschnittliches Kursziel fiel vor allem wegen der Sorge vor SpaceX' – Begründung so nicht im geöffneten Text, umformuliert",
+      "Produkte: 'Glasfasernetz über 39 Millionen Standorte' – veraltet, ersetzt durch 'mehr als 40 Millionen' aus der Mitteilung vom 7.12.2026"
+    ]
+  }
+}

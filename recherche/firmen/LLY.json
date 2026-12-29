@@ -1,0 +1,302 @@
+{
+  "ticker": "LLY",
+  "name": "Eli Lilly",
+  "stand": "2026-12-28",
+  "kurzprofil": "Eli Lilly ist ein US-Pharmakonzern und verdient das meiste Geld mit Medikamenten gegen Diabetes und Übergewicht (Mounjaro, Zepbound). Weitere Felder sind Krebs, Immunologie und Neurologie.",
+  "interessen": [
+    "Abnehm- und Diabetes-Medikamente (GLP-1)",
+    "Abnehm-Pille Foundayo (Orforglipron)",
+    "Neue Fabriken in den USA",
+    "Zukäufe von Biotech-Firmen",
+    "Retatrutid (nächste Generation)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 2,
+      "text": "Lilly hat die Umsatzprognose 2026 um 5,5 Mrd. Dollar in der Mitte angehoben, auf 91 bis 92 Mrd. Dollar. Weitere Phase-3-Studien (z. B. EloraTZP) sollen im 4. Quartal starten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Der Umsatz stieg im 3. Quartal um 39 % auf 24,4 Mrd. Dollar, vor allem durch Mounjaro und Zepbound. Mehrere Zulassungen in den USA kamen hinzu.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-soars-5-mounjaro-170322320.html",
+          "titel": "Eli Lilly Soars 5% as Mounjaro and Zepbound Demand Drives $5.5 Billion Guidance Raise (Yahoo Finance)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 2,
+      "text": "Die Forschungsausgaben stiegen um 23 % auf 4,2 Mrd. Dollar im Quartal. Lilly baut neue Fabriken (z. B. für 3,5 Mrd. Dollar in Pennsylvania), erhöht die Dividende um 15 % und plant Aktienrückkäufe bis 30 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+          "titel": "Eli Lilly Form 8-K Item 8.01 (Dividende und neues Rückkaufprogramm)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611121530PR_NEWS_USPRX____DE96420-1",
+          "titel": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site to make next-generation obesity medicines (Pressemitteilung, PR Newswire über FT.com)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Dave Ricks bleibt Chef. Der langjährige Auslandschef Patrik Jonsson geht in den Ruhestand; Ilya Yuffa leitet die neu gebündelten weltweiten Märkte.",
+      "quellen": [
+        {
+          "url": "https://markets.businessinsider.com/news/stocks/eli-lilly-names-ilya-yuffa-as-president-lilly-global-markets-1036673788",
+          "titel": "Eli Lilly names Ilya Yuffa as president, Lilly Global Markets (Business Insider Markets)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-international-business-chief-204724453.html",
+          "titel": "Eli Lilly international business chief Jonsson to retire; Yuffa to head global markets unit (Yahoo Finance)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/glp-1s-took-eli-lilly-103000424.html",
+          "titel": "GLP-1s Took Eli Lilly To $1 Trillion. CEO Dave Ricks Is Betting Billions He Can Do It Again (über finance.yahoo.com)",
+          "datum": "2026-10-15"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Lilly kauft weiter Biotech-Firmen zu, zuletzt Calytrix für bis zu 1,5 Mrd. Dollar; abgeschlossen wurden AtaiBeckley und Merida Biosciences. Die Finanzchefin spricht von bewussten Wetten auf künftige Umsätze.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/lilly-adds-buyout-streak-1-124400667.html",
+          "titel": "Lilly adds to buyout streak with $1.5B purchase of startup Calytrix (über finance.yahoo.com)",
+          "datum": "2026-11-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/eli-lilly-stock-eli-lilly-earnings-q3-2026/",
+          "titel": "Eli Lilly CFO On Acquisition Spree: 'We Are Taking Bets' On Future Revenue (Investor's Business Daily)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Die neue Fabrik in Pennsylvania soll laut Lilly 850 gut bezahlte Stellen schaffen. Ein Stellenabbau wurde nicht bekannt.",
+      "quellen": [
+        {
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611121530PR_NEWS_USPRX____DE96420-1",
+          "titel": "Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site to make next-generation obesity medicines (Pressemitteilung, PR Newswire über FT.com)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Abnehm-Pille Foundayo (Orforglipron) wurde in der EU und in China zugelassen, in den USA kam die Zulassung für Typ-2-Diabetes hinzu. Bei den Verkäufen und Rezepten liegt sie aber hinter Novos Wegovy-Pille.",
+      "quellen": [
+        {
+          "url": "https://www.securities.io/lillys-foundayo-pill-wins-eu-approval-for-obesity-and-type-2-diabetes/",
+          "titel": "Lilly’s Foundayo Pill Wins EU Approval for Obesity and Type 2 Diabetes (über securities.io)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://medicalxpress.com/news/2026-11-china-oral-glp-weight-loss.html",
+          "titel": "China approves first oral GLP-1 weight-loss pill (Medical Xpress)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/novo-counterpunch-lilly-rounds-out-us-foundayo-label-type-2-diabetes-nod",
+          "titel": "In Novo counterpunch, Lilly rounds out US Foundayo label with Type 2 diabetes nod (Fierce Pharma)",
+          "datum": "2026-12-13"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/general/wegovy-pill-outperforms-foundayo-as-medicare-drives-novo-s-third-guidance-lift/ar-AA2gLAz6",
+          "titel": "Wegovy Pill Outperforms Foundayo as Medicare Drives Novo's Third Guidance Lift (über msn.com)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/eli-lilly-stock-eli-lilly-earnings-q3-2026/",
+          "titel": "Eli Lilly CFO On Acquisition Spree: 'We Are Taking Bets' On Future Revenue (Investor's Business Daily)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Starke Quartalszahlen und eine angehobene Prognose ließen die Aktie steigen. Lilly ist als erster Hersteller mit einer GLP-1-Abnehmpille in China zugelassen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-soars-5-mounjaro-170322320.html",
+          "titel": "Eli Lilly Soars 5% as Mounjaro and Zepbound Demand Drives $5.5 Billion Guidance Raise (Yahoo Finance)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/14/eli-lilly-beats-novo-nordisk-to-china-approval-for-first-oral-glp-1-weight-loss-drug",
+          "titel": "Eli Lilly beats Novo Nordisk to China approval for first oral GLP-1 weight-loss drug (The Star)",
+          "datum": "2026-11-14"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 1,
+      "text": "Ein Richter wies eine Klage des Tampa General Hospital wegen 340B-Datenforderungen ab; das Krankenhaus hat aber eine geänderte Klage eingereicht. Novo Nordisk scheiterte mit dem Versuch, Lilly-Werbung zu stoppen.",
+      "quellen": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/tampa-general-loses-340b-lawsuit-165251802.html",
+          "titel": "Tampa General loses 340B lawsuit against Eli Lilly (Yahoo News)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.wusf.org/health-news-florida/2026-12-14/tampa-general-files-amended-complaint-against-eli-lilly-over-340b-drug-discounts",
+          "titel": "Tampa General files amended complaint against Eli Lilly over 340B drug discounts (WUSF)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.reuters.com/world/us-judge-lets-eli-lilly-continue-ads-weight-loss-drugs-rules-against-novo-2026-10-26/",
+          "titel": "US judge refuses to block Eli Lilly weight-loss drug ads, rules against Novo Nordisk (Reuters)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.msn.com/da-dk/finans/generelt/novo-nordisk-loses-court-bid-against-eli-lilly-s-weight-loss-drug-ads-judge-says-sales-impact-was-negligible-updated/ar-AA2gay8U",
+          "titel": "Novo Nordisk loses court bid against Eli Lilly's weight-loss drug ads (Benzinga, über msn.com)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Mounjaro und Zepbound (beide mit dem Wirkstoff Tirzepatid) bringen laut Motley Fool rund 65 % des Umsatzes. Der US-Markt ist der wichtigste.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/26/eli-lilly-is-now-worth-nearly-9-novo-nordisks-heres-how-the-gap-got-so-wide/",
+          "titel": "Eli Lilly Is Now Worth 7 Novo Nordisks. Here’s How the Gap Got So Wide. (über fool.com)",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Regierung Trump und die Demokraten wollen beide Medikamentenpreise senken; die Branche bereitet sich auf Gegenwehr vor. Bisher wuchs Lilly trotz Preisdruck stark.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/money/general/trump-and-democrats-are-aligning-to-cut-drug-prices-pharma-is-preparing-its-defenses/ar-AA2iuNIE",
+          "titel": "Trump and Democrats are aligning to cut drug prices. Pharma is preparing its defenses. (über msn.com)",
+          "datum": "2026-11-29"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/year-review-glp-1-pills-pricing-pressures-2026-kept-pharma-its-toes",
+          "titel": "Year in Review: From GLP-1 pills to pricing pressures, 2026 kept pharma on its toes (Fierce Pharma)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Lilly liegt bei Abnehm-Mitteln vor Novo Nordisk und ist laut Motley Fool ein Vielfaches wert. Bei den Pillen holt Novo mit der Wegovy-Pille auf.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/11/26/eli-lilly-is-now-worth-nearly-9-novo-nordisks-heres-how-the-gap-got-so-wide/",
+          "titel": "Eli Lilly Is Now Worth 7 Novo Nordisks. Here’s How the Gap Got So Wide. (über fool.com)",
+          "datum": "2026-11-26"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/general/wegovy-pill-outperforms-foundayo-as-medicare-drives-novo-s-third-guidance-lift/ar-AA2gLAz6",
+          "titel": "Wegovy Pill Outperforms Foundayo as Medicare Drives Novo's Third Guidance Lift (über msn.com)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für 2026 erwartet Lilly 91 bis 92 Mrd. Dollar Umsatz und einen Gewinn je Aktie von 35 bis 36 Dollar (ohne Sonderposten).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Analysten hoben zuletzt Kursziele an (z. B. JPMorgan und UBS), der geschätzte faire Wert stieg leicht. Die hohe Bewertung bleibt ein Diskussionspunkt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-stock-fair-151130038.html",
+          "titel": "Eli Lilly (LLY) Stock Fair Value Edges Higher After Obesity Data And Analyst Target Lifts (Yahoo Finance)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/15/the-obesity-drug-boom-is-aging-heres-my-honest-take-on-whether-investors-should-still-buy-eli-lilly-and-novo-nordisk/",
+          "titel": "The Obesity-Drug Boom Is Aging. Here's My Honest Take on Whether Investors Should Still Buy Eli Lilly and Novo Nordisk (The Motley Fool)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 2,
+      "text": "Lilly wächst sehr stark, hebt die Prognose an, bringt neue Medikamente durch und investiert kräftig. Risiken sind die Abhängigkeit von wenigen Mitteln, Preisdruck und Novo als Konkurrent. Insgesamt sehr positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
+          "titel": "Lilly reports third-quarter 2026 financial results, raises full-year guidance (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/general/trump-and-democrats-are-aligning-to-cut-drug-prices-pharma-is-preparing-its-defenses/ar-AA2iuNIE",
+          "titel": "Trump and Democrats are aligning to cut drug prices. Pharma is preparing its defenses. (über msn.com)",
+          "datum": "2026-11-29"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/general/wegovy-pill-outperforms-foundayo-as-medicare-drives-novo-s-third-guidance-lift/ar-AA2gLAz6",
+          "titel": "Wegovy Pill Outperforms Foundayo as Medicare Drives Novo's Third Guidance Lift (über msn.com)",
+          "datum": "2026-11-04"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Prognose, Quartalszahlen, Investitionen und Ausblick sind durch Lilly-Pressemitteilungen und SEC-Unterlagen belegt. Gesperrte Quellen wurden durch die Original-Pressemitteilung bzw. eine lesbare Kopie ersetzt, eine Reuters-Aussage gestrichen und kleine Ungenauigkeiten korrigiert.",
+    "gestrichen": [
+      "Reuters sieht technisch Raum für weitere Kursgewinne – Quelle gesperrt (401), nicht überprüfbar",
+      "'Calytrix für 1,5 Mrd. Dollar' – Quelle sagt 'bis zu 1,5 Mrd.', korrigiert",
+      "'laut Nasdaq-Bericht' – Quelle ist Motley Fool, korrigiert",
+      "'zwei Wirkstoff-Familien' – Mounjaro und Zepbound sind derselbe Wirkstoff, umgeschrieben",
+      "streetinsider.com (gesperrt) – durch Lilly-Pressemitteilung (PR Newswire über FT.com) ersetzt"
+    ]
+  }
+}

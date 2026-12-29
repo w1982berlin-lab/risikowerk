@@ -1,0 +1,106 @@
+{
+  "ticker": "601288.SS",
+  "name": "Agricultural Bank of China",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Jedes Jahr 2026 bis 2028 mindestens 10 % des Konzerngewinns als Bardividende ausschütten",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Bardividende in % des Nettogewinns",
+      "zielwert": ">= 10 %",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "Zwischendividende 2026: 0,1297 RMB je Aktie, zusammen 45.393 Mio. RMB",
+      "status": "auf_kurs",
+      "status_grund": "Die Zwischendividende 2026 wurde im Oktober und November 2026 ausgezahlt.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0910/2026091001179.pdf",
+        "titel": "Circular of the 2026 Second Extraordinary Shareholders' Meeting (incl. Shareholder Return Plan 2026-2028)",
+        "datum": "2026-09-10"
+      }
+    },
+    {
+      "was": "Hartes Kernkapital (CET1) mit einer A-Aktien-Ausgabe an ausgewählte Investoren von bis zu 160 Mrd. RMB stärken",
+      "kategorie": "schulden",
+      "kennzahl": "Erlös der Kapitalerhöhung",
+      "zielwert": "<= 160 Mrd. RMB",
+      "zahl": 160000000000,
+      "einheit": "CNY",
+      "zieljahr": 2027,
+      "ausgang": "CET1-Quote 30.09.2026: 10,90 %",
+      "status": "auf_kurs",
+      "status_grund": "Die Hauptversammlung hat zugestimmt, die Börsenaufsicht CSRC hat die Ausgabe im Dezember 2026 genehmigt.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000544.pdf",
+        "titel": "Agricultural Bank of China - The Third Quarterly Report of 2026",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Grüne Umstellung der Bank entlang der nationalen Klima-Meilensteine 2030, 2035 und 2060, inklusive CO2-Neutralität des eigenen Betriebs",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Neutralität (nationale Meilensteine)",
+      "zielwert": "CO2-neutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2060,
+      "ausgang": "Grüne Kredite Ende Juni 2026: 6,53 Billionen RMB (+10,4 %)",
+      "status": "unklar",
+      "status_grund": "Die Bank nennt keine eigene Zahl mit Jahr, nur die nationalen Meilensteine; grüne Kredite wachsen zweistellig.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400566.pdf",
+        "titel": "Agricultural Bank of China - 2026 Interim Report",
+        "datum": "2026-09-24"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 5000000000,
+      "waehrung": "CNY",
+      "jahr": 2027,
+      "zeitraum": "beschlossen 18.12.2026, noch behördliche Schritte offen",
+      "text": "Die Bank investiert 5,0 Mrd. RMB eigenes Kapital in den staatlichen China Internet Investment Fund.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801503.pdf",
+        "titel": "Announcement on External Investment",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": 45393000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Zwischendividende 1. Halbjahr 2026 (bereits gezahlt)",
+      "text": "Zwischendividende von 0,1297 RMB je Aktie, zusammen 45.393 Mio. RMB.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000544.pdf",
+        "titel": "Agricultural Bank of China - The Third Quarterly Report of 2026",
+        "datum": "2026-10-30"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-27",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Erste außerordentliche Hauptversammlung 2027 in Peking",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801479.pdf",
+        "titel": "Announcement on the Resolutions of the Board of Directors",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

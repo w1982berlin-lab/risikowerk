@@ -1,0 +1,227 @@
+{
+  "ticker": "CSCO",
+  "name": "Cisco",
+  "stand": "2026-12-28",
+  "kurzprofil": "Cisco (USA) verkauft Netzwerk-Technik (Switches, Router, WLAN), IT-Sicherheit und Software wie Splunk. Kunden sind Firmen, Behörden, Telekom-Anbieter und große Cloud-Konzerne.",
+  "interessen": [
+    "Netzwerke für KI-Rechenzentren",
+    "IT-Sicherheit",
+    "KI-Agenten im Betrieb (AgenticOps)",
+    "Erneuerung alter Firmennetze",
+    "Quanten-sichere Netze"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Cisco sieht sich am Anfang eines mehrjährigen 'Netzwerk-Superzyklus' durch KI. Der KI-Umsatz mit großen Cloud-Firmen soll im Geschäftsjahr 2027 auf rund 9 Mrd. $ steigen, mehr als doppelt so viel wie 2026.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.tradingview.com/news/marketbeat:411a90eae094b:0-cisco-systems-sees-100-billion-refresh-opportunity-as-ai-and-security-drive-network-upgrades/",
+          "titel": "Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades - TradingView",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 1. Quartal des Geschäftsjahrs 2027 stieg der Umsatz um 24 % auf 18,5 Mrd. $ – das stärkste Wachstum seit über 15 Jahren. Umsatz, Marge und Gewinn lagen über der eigenen Prognose.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Cisco gab im Quartal 3,7 Mrd. $ an Aktionäre zurück und kaufte die Sicherheitsfirma WideField. Große neue Investitionsprogramme wurden nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Chuck Robbins bleibt Vorsitzender und Chef. Er verkaufte im November nach einem festen Plan Aktien für rund 27 Mio. $.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-ceo-just-sold-27-180227022.html",
+          "titel": "Cisco’s CEO Just Sold $27 Million of Stock in 3 Days - Yahoo Finance",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Nur kleinere Zukäufe, z. B. die Sicherheitsfirma WideField Security.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Cisco baut weiter Stellen ab (Umbauplan vom Mai 2026, bis Ende Geschäftsjahr 2027) und hat rund 8.000 Mitarbeiter weniger als vor zwei Jahren. Das hebt die Marge, verunsichert aber Beschäftigte.",
+      "quellen": [
+        {
+          "url": "https://www.sdxcentral.com/news/cisco-lays-off-more-employees/",
+          "titel": "Cisco lays off more employees - SDxCentral",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/cf59bgl7v",
+          "titel": "Cisco posts its fastest growth in 15 years with about 8,000 fewer employees than two years ago - CTech",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue quanten-sichere Speichernetz-Switches und KI-Agenten-Werkzeuge für Netzwerk-Betreiber. Laut Cisco steht eine Erneuerung von Netzen im Wert von rund 100 Mrd. $ an.",
+      "quellen": [
+        {
+          "url": "https://blogs.cisco.com/datacenter/a-quantum-safe-foundation-for-storage-networking-cisco-mds-modular-platforms-and-64g-fabric-switches",
+          "titel": "A Quantum-Safe Foundation for Storage Networking: Cisco MDS Modular Platforms and 64G Fabric Switches - Cisco Blogs",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://blogs.cisco.com/partner/this-is-the-way-how-msps-turn-cisco-iq-apis-and-mcp-into-practical-agenticops",
+          "titel": "This Is the Way: How MSPs Turn Cisco IQ APIs and MCP into Practical AgenticOps - Cisco Blogs",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.tradingview.com/news/marketbeat:411a90eae094b:0-cisco-systems-sees-100-billion-refresh-opportunity-as-ai-and-security-drive-network-upgrades/",
+          "titel": "Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades - TradingView",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Trotz angehobener Prognose fiel die Aktie nach den Zahlen um rund 15 %. Im Dezember lag sie aber rund 56 % im Plus seit Jahresbeginn.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/21/cisco-stock-fell-15-5-despite-its-strongest-growth-in-15-years-is-the-dividend-safe/",
+          "titel": "Cisco Stock Fell 15.5% Despite Its Strongest Growth in 15 Years. Is the Dividend Safe? - 24/7 Wall St.",
+          "datum": "2026-11-21"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/16/cisco-stock-is-making-a-comeback-few-expected/",
+          "titel": "Cisco Stock Is Making a Comeback Few Expected - 24/7 Wall St.",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Cisco warnte vor einer aktiv ausgenutzten, besonders schweren Sicherheitslücke (CVSS 10) in Firewalls. Große Klagen oder Strafen wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "titel": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls - The Hacker News",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Wachstum ist breit: zweistellig in allen Regionen und Kundengruppen. Der KI-Teil hängt aber an wenigen großen Cloud-Firmen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "Nichts Belastbares mit Quelle aus den letzten 90 Tagen zu Zöllen oder Regulierung speziell für Cisco gefunden.",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI bringt Cisco viele Aufträge, aber Konkurrent Arista ist stark.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/jim-cramers-cheaper-way-to-play-the-cybersecurity-boom-cisco-and-arista-stock/",
+          "titel": "Jim Cramer’s Cheaper Way to Play the Cybersecurity Boom: Cisco and Arista Stock - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Cisco hob die Jahresprognose an: Umsatz 74,8–75,8 Mrd. $ im Geschäftsjahr 2027, Gewinn je Aktie (bereinigt) 5,47–5,53 $.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die Finanzseite 24/7 Wall St. empfiehlt 'Kaufen' mit einem Kursziel von 134 $.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/16/cisco-stock-is-making-a-comeback-few-expected/",
+          "titel": "Cisco Stock Is Making a Comeback Few Expected - 24/7 Wall St.",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Bestes Wachstum seit 15 Jahren, angehobene Prognose und großer KI-Rückenwind (Bereiche 10, 15, 21). Dagegen stehen starke Konkurrenz, Abhängigkeit von Cloud-Kunden und Sicherheitslücken (17, 18, 20). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000170/exhibit991pressrelease-q1f.htm",
+          "titel": "Cisco Reports First Quarter Earnings, Fiscal 2027 (8-K, Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "titel": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls - The Hacker News",
+          "datum": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Quartalszahlen, Ziele, Stellenabbau-Plan und Prognose sind im 8-K bestätigt. Gesperrte oder schwache Quellen (Investing.com, Benzinga, Reuters, Zacks, Yahoo-Kurzberichte) wurden entfernt und die Texte angepasst.",
+    "gestrichen": [
+      "fuehrung: Investing.com-Quelle entfernt – nicht lesbar (403)",
+      "nachrichten_90t: bester Dow-Jones-Wert des Jahres – Benzinga nicht lesbar (403)",
+      "klagen: Yahoo-Kurzbericht als Zweitquelle entfernt (schwach)",
+      "konkurrenz_ki: Sorgen über langsameren Ausbau von KI-Rechenzentren – nur Simply-Wall-St-artiger Yahoo-Bericht",
+      "ausblick: Reuters-Quelle entfernt – nicht lesbar (401); Zahlen stehen im 8-K",
+      "analysten: Zacks 'Bull of the Day' – Zacks-Seite nicht lesbar (leer/Weiterleitungen)"
+    ]
+  }
+}

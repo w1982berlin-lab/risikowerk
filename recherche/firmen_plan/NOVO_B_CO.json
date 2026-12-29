@@ -1,0 +1,234 @@
+{
+  "ticker": "NOVO-B.CO",
+  "name": "Novo Nordisk",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Umsatz 2026 zwischen −2 % und +2 % (konstante Wechselkurse)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum 2026 (bereinigt, CER)",
+      "zielwert": "−2 % bis +2 %",
+      "zahl": 2,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "August-Prognose: −6 % bis 0 %",
+      "status": "auf_kurs",
+      "status_grund": "Novo hob die Prognose im November 2026 an; nach 9 Monaten lag der bereinigte Umsatz 2 % höher, Adipositas-Mittel +20 %.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}
+    },
+    {
+      "was": "Bereinigter Betriebsgewinn 2026 zwischen −2 % und +2 % (konstante Wechselkurse)",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum bereinigter Betriebsgewinn 2026",
+      "zielwert": "−2 % bis +2 %",
+      "zahl": 2,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "August-Prognose: −6 % bis 0 %",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten stieg der bereinigte Betriebsgewinn um 8 % auf rund 98 Mrd. DKK, im 3. Quartal um 27 %.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}
+    },
+    {
+      "was": "Freier Cashflow 2026 zwischen 60 und 70 Mrd. DKK",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cashflow 2026",
+      "zielwert": "60-70 Mrd. DKK",
+      "zahl": 70000000000,
+      "einheit": "DKK",
+      "zieljahr": 2026,
+      "ausgang": "August-Prognose: 45-55 Mrd. DKK",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten lag der freie Cashflow bei 83,8 Mrd. DKK; die US-Preissenkung ab 2027 wird den Cashflow 2027 belasten.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}
+    },
+    {
+      "was": "Programm Changing Diabetes in Children: 100.000 Kinder bis 2030 erreichen",
+      "kategorie": "kunden",
+      "kennzahl": "Erreichte Kinder (kumuliert)",
+      "zielwert": "100.000",
+      "zahl": 100000,
+      "einheit": "Kinder",
+      "zieljahr": 2030,
+      "ausgang": "Sept. 2025: 76.693",
+      "status": "auf_kurs",
+      "status_grund": "Bis Ende September 2026 wurden 93.885 Kinder erreicht, 22 % mehr als ein Jahr zuvor.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}
+    },
+    {
+      "was": "Netto-Null-Emissionen in der ganzen Wertschöpfungskette bis 2045",
+      "kategorie": "klima",
+      "kennzahl": "CO2e-Emissionen Wertschöpfungskette",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2045,
+      "ausgang": "9M 2025: 1,921 Mio. t CO2e",
+      "status": "unklar",
+      "status_grund": "In den ersten 9 Monaten 2026 sanken die Gesamtemissionen um 5 % auf 1,831 Mio. t CO2e; das Ziel ist sehr langfristig.",
+      "quelle": {"url": "https://www.novonordisk.com/sustainable-business/zero-environmental-impact.html", "titel": "Novo Nordisk: Zero environmental impact", "datum": "2026-12-29"}
+    },
+    {
+      "was": "Emissionen aus eigenem Betrieb bis 2033 um 75 % senken",
+      "kategorie": "klima",
+      "kennzahl": "Emissionen eigener Betrieb",
+      "zielwert": "−75 %",
+      "zahl": 75,
+      "einheit": "%",
+      "zieljahr": 2033,
+      "ausgang": "Basisjahr 2024",
+      "status": "unklar",
+      "status_grund": "In 9 Monaten 2026 sanken Scope 1 nur um 3 % und Scope 2 um 2 %.",
+      "quelle": {"url": "https://www.novonordisk.com/sustainable-business/zero-environmental-impact.html", "titel": "Novo Nordisk: Zero environmental impact", "datum": "2026-12-29"}
+    },
+    {
+      "was": "Emissionen in der Wertschöpfungskette bis 2033 um 33 % senken (Basis 2024)",
+      "kategorie": "klima",
+      "kennzahl": "Emissionen Wertschöpfungskette",
+      "zielwert": "−33 %",
+      "zahl": 33,
+      "einheit": "%",
+      "zieljahr": 2033,
+      "ausgang": "Basisjahr 2024",
+      "status": "unklar",
+      "status_grund": "Die Scope-3-Emissionen fielen in 9 Monaten 2026 um 5 %, vor allem bei Transport und Vertrieb.",
+      "quelle": {"url": "https://www.novonordisk.com/sustainable-business/zero-environmental-impact.html", "titel": "Novo Nordisk: Zero environmental impact", "datum": "2026-12-29"}
+    },
+    {
+      "was": "Die 30 meistverkauften Produkte bis Ende 2027 auf Kreislauf-Design und Ökobilanz prüfen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Produkte mit Ökobilanz",
+      "zielwert": "Top 30 Produkte",
+      "zahl": 30,
+      "einheit": "Produkte",
+      "zieljahr": 2027,
+      "ausgang": "laufendes Programm",
+      "status": "unklar",
+      "status_grund": "Novo nennt keinen Zwischenstand.",
+      "quelle": {"url": "https://www.novonordisk.com/sustainable-business/zero-environmental-impact.html", "titel": "Novo Nordisk: Zero environmental impact", "datum": "2026-12-29"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 50000000000,
+      "waehrung": "DKK",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (Prognose)",
+      "text": "Rund 50 Mrd. DKK Sachinvestitionen für Wirkstoff-, Abfüll- und Verpackungskapazität (2025: 60 Mrd.); in den nächsten Jahren sollen sie weiter sinken.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 15000000000,
+      "waehrung": "DKK",
+      "jahr": 2026,
+      "zeitraum": "12 Monate ab 4. Februar 2026",
+      "text": "Aktienrückkauf von bis zu 15 Mrd. DKK; bis 2. November 2026 waren rund 11,6 Mrd. DKK umgesetzt.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}
+    }
+  ],
+  "termine": [
+    {"datum": "2027-01-01", "genau": true, "art": "sonstiges", "was": "USA: Listenpreis von Wegovy und Ozempic sinkt auf 675 US-Dollar", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-01-01", "genau": false, "art": "produkt", "was": "US-Marktstart der Abnehmspritze Glemway (CagriSema) Anfang Januar 2027", "quelle": {"url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/", "titel": "FDA approves CagriSema weight loss treatment, branded Glemway", "datum": "2026-12-17"}},
+    {"datum": "2027-01-01", "genau": false, "art": "produkt", "was": "Breiter EU-Start des Bluter-Mittels Frehemgo (denecimig) ab Anfang 2027", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-01-01", "genau": false, "art": "zulassung", "was": "USA: Entscheidung und geplanter Start von denecimig im 1. Halbjahr 2027", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-02-01", "genau": true, "art": "sonstiges", "was": "Ende der laufenden Rückkauf-Tranche über 11,2 Mrd. DKK", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-02-03", "genau": true, "art": "zahlen", "was": "Jahreszahlen und Geschäftsbericht 2026", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-03-18", "genau": true, "art": "hauptversammlung", "was": "Hauptversammlung 2027", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-05-05", "genau": true, "art": "zahlen", "was": "Zahlen 1. Quartal 2027", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-08-04", "genau": true, "art": "zahlen", "was": "Halbjahreszahlen 2027", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}},
+    {"datum": "2027-11-03", "genau": true, "art": "zahlen", "was": "Zahlen 9 Monate 2027", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm", "titel": "Novo Nordisk Form 6-K: Financial report for the period 1 January 2026 to 30 September 2026", "datum": "2026-11-04"}}
+  ],
+  "standorte": [
+    {
+      "land": "DK",
+      "ort": "Kalundborg (Wirkstoff-Werk, Ausbau)",
+      "art": "werk",
+      "betrag": 49600000000,
+      "waehrung": "DKK",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Ausbau der Wirkstoff-Produktion auf 170.000 m², voll in Betrieb 2029; Ende 2025 waren 23,1 Mrd. DKK ausgegeben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    },
+    {
+      "land": "DK",
+      "ort": "Kalundborg (Reinigung und Rückgewinnung)",
+      "art": "werk",
+      "betrag": 22300000000,
+      "waehrung": "DKK",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Neue Reinigungs- und Rückgewinnungsanlagen für Wirkstoffe, in Betrieb 2027; Ende 2025 waren 20,3 Mrd. DKK ausgegeben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    },
+    {
+      "land": "US",
+      "ort": "Clayton, North Carolina (Abfüllung und Fertigung)",
+      "art": "werk",
+      "betrag": 27000000000,
+      "waehrung": "DKK",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Ausbau für sterile Abfüllung und Endfertigung auf 130.000 m², voll in Betrieb 2029; Ende 2025 waren 13,4 Mrd. DKK ausgegeben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    },
+    {
+      "land": "FR",
+      "ort": "Chartres (Abfüllung, Fertigung, Labor)",
+      "art": "werk",
+      "betrag": 16900000000,
+      "waehrung": "DKK",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Ausbau des Werks, schrittweise fertig von 2026 bis 2028; Ende 2025 waren 6,8 Mrd. DKK ausgegeben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    },
+    {
+      "land": "DK",
+      "ort": "Hillerød (Wirkstoff-Werk, Ausbau)",
+      "art": "werk",
+      "betrag": 15900000000,
+      "waehrung": "DKK",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Ausbau der Wirkstoff-Produktion um 65.000 m², in Betrieb 2028; Ende 2025 waren 10,7 Mrd. DKK ausgegeben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    },
+    {
+      "land": "DK",
+      "ort": "Odense (neues Werk)",
+      "art": "werk",
+      "betrag": 8500000000,
+      "waehrung": "DKK",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Neues Werk für sterile Abfüllung und Endfertigung (40.000 m²), voll in Betrieb 2027; Ende 2025 waren 3,6 Mrd. DKK ausgegeben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    },
+    {
+      "land": "CN",
+      "ort": "Tianjin (Abfüllung, Ausbau)",
+      "art": "werk",
+      "betrag": 4100000000,
+      "waehrung": "DKK",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Ausbau um sterile Abfüllung (25.000 m²), voll in Betrieb 2028; Ende 2025 waren 2,1 Mrd. DKK ausgegeben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    },
+    {
+      "land": "DK",
+      "ort": "Hillerød (Qualitätskontrolle)",
+      "art": "werk",
+      "betrag": 2900000000,
+      "waehrung": "DKK",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Mehr Kapazität für Qualitätskontrolle (53.000 m²), voll in Betrieb 2027.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm", "titel": "Novo Nordisk Annual Report 2025 (Form 20-F)", "datum": "2026-02-04"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

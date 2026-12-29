@@ -1,0 +1,151 @@
+{
+  "ticker": "RY.TO",
+  "name": "Royal Bank of Canada",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Durch Künstliche Intelligenz 700 Mio. bis 1 Mrd. CAD zusätzlichen Unternehmenswert schaffen",
+      "kategorie": "ki",
+      "kennzahl": "zusätzlicher Unternehmenswert durch KI",
+      "zielwert": "0,7–1 Mrd. CAD",
+      "zahl": 1000000000,
+      "einheit": "CAD",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2025 gesetzt",
+      "status": "unklar",
+      "status_grund": "Im Jahresbericht 2026 sagt RBC, KI bringe schon messbaren Nutzen in der ganzen Bank, nennt aber keinen Zwischenstand in Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Insgesamt 2 Mrd. CAD in Gemeinden investieren (Spenden, Programme, Stiftungen)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Gemeinwohl-Investitionen gesamt",
+      "zielwert": "2 Mrd. CAD",
+      "zahl": 2000000000,
+      "einheit": "CAD",
+      "zieljahr": 2035,
+      "ausgang": "2026: über 225 Mio. CAD in einem Jahr",
+      "status": "unklar",
+      "status_grund": "2026 investierte RBC mit ihren Stiftungen über 225 Mio. CAD; einen Gesamtstand seit Start nennt der Bericht nicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Aktienrückkauf: bis zu 45 Mio. eigene Aktien zurückkaufen (Programm bis 11. Juni 2027)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "zurückgekaufte Aktien (NCIB)",
+      "zielwert": "bis 45 Mio. Aktien",
+      "zahl": 45000000,
+      "einheit": "Aktien",
+      "zieljahr": 2027,
+      "ausgang": "Start 12.06.2026",
+      "status": "unklar",
+      "status_grund": "Seit Start des Programms bis Ende Oktober 2026 kaufte RBC rund 12,65 Mio. Aktien für etwa 3,6 Mrd. CAD zurück.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Verkauf der Beteiligung an Moneris abschließen, erwarteter Gewinn rund 475 Mio. CAD nach Steuern",
+      "kategorie": "sonstiges",
+      "kennzahl": "Gewinn aus Moneris-Verkauf",
+      "zielwert": "ca. 475 Mio. CAD (Abschluss 1. Halbjahr GJ 2027)",
+      "zahl": 475000000,
+      "einheit": "CAD",
+      "zieljahr": 2027,
+      "ausgang": "Vertrag vom 10.08.2026",
+      "status": "unklar",
+      "status_grund": "Laut Jahresbericht soll der Verkauf im 1. Halbjahr des Geschäftsjahres 2027 abschließen; die Genehmigungen der Behörden stehen noch aus.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Chef Dave McKay spricht auf der RBC Capital Markets Canadian Bank CEO Conference",
+      "quelle": {
+        "url": "https://www.rbc.com/investor-relations/events-and-presentations.html",
+        "titel": "Investor Events and Presentations - RBC",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-02-25",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-04-08",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-05-27",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-08-26",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-12-02",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+        "titel": "Royal Bank of Canada Annual Report 2026 (Form 6-K Exhibit 99.1)",
+        "datum": "2026-12-03"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

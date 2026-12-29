@@ -1,0 +1,132 @@
+{
+  "ticker": "CRWD",
+  "name": "CrowdStrike",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Wiederkehrender Jahresumsatz (ARR) Ende Geschäftsjahr 2027 (31.01.2027) von rund 6,71 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Ending ARR",
+      "zielwert": "6.712,2–6.716,2 Mio. USD",
+      "zahl": 6716.2,
+      "einheit": "Mio. USD",
+      "zieljahr": 2027,
+      "ausgang": "31.10.2026: 6,26 Mrd. USD (+27 %)",
+      "status": "auf_kurs",
+      "status_grund": "Q3 brachte Rekord-Zuwachs von 419 Mio. USD neuem ARR; die Jahresprognose wurde angehoben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm", "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    },
+    {
+      "was": "Umsatz im Geschäftsjahr 2027 (bis 31.01.2027) von rund 6,08 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Gesamtumsatz Geschäftsjahr",
+      "zielwert": "6.078,1–6.084,1 Mio. USD",
+      "zahl": 6084.1,
+      "einheit": "Mio. USD",
+      "zieljahr": 2027,
+      "ausgang": "Q3 GJ2027: Umsatz 1,58 Mrd. USD (+28 %)",
+      "status": "auf_kurs",
+      "status_grund": "CrowdStrike hat die Jahresprognose nach dem besten Quartal der Firmengeschichte erhöht.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm", "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    },
+    {
+      "was": "Bereinigter operativer Gewinn (Non-GAAP) im Geschäftsjahr 2027 von rund 1,54 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP operativer Gewinn",
+      "zielwert": "1.540,9–1.544,3 Mio. USD",
+      "zahl": 1544.3,
+      "einheit": "Mio. USD",
+      "zieljahr": 2027,
+      "ausgang": "Q3 GJ2027: 405,5 Mio. USD",
+      "status": "auf_kurs",
+      "status_grund": "Prognose im November angehoben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm", "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    },
+    {
+      "was": "Neues ARR im Geschäftsjahr 2027 soll um 45 % wachsen (Mitte der Prognose)",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Net New ARR",
+      "zielwert": "45 %",
+      "zahl": 45,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Q3 GJ2027: Net New ARR +58 %",
+      "status": "auf_kurs",
+      "status_grund": "Die Prognose wurde um 10,6 Prozentpunkte angehoben.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm", "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    },
+    {
+      "was": "Nach Kauf von Zscaler: zusammen mehr als 10 Mrd. USD ARR beim Abschluss (2. Hälfte Geschäftsjahr 2028)",
+      "kategorie": "wachstum",
+      "kennzahl": "gemeinsamer ARR beim Abschluss",
+      "zielwert": "über 10 Mrd. USD",
+      "zahl": 10,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2028,
+      "ausgang": "Zscaler allein: 3,9 Mrd. USD ARR im letzten Quartal",
+      "status": "unklar",
+      "status_grund": "Kauf ist erst vereinbart; Zustimmung der Zscaler-Aktionäre und Behörden fehlt noch.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm", "titel": "CrowdStrike to Acquire Zscaler (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    },
+    {
+      "was": "Zscaler-Kauf: ca. 1 Mrd. USD zusätzlicher Jahresumsatz durch Synergien, 30 Monate nach Abschluss (also etwa 2030)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz-Synergien (Jahresrate)",
+      "zielwert": "ca. 1 Mrd. USD pro Jahr",
+      "zahl": 1,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2030,
+      "ausgang": "Kauf noch nicht abgeschlossen",
+      "status": "unklar",
+      "status_grund": "Ziel beginnt erst nach dem Abschluss des Kaufs.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm", "titel": "CrowdStrike to Acquire Zscaler (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    },
+    {
+      "was": "Zscaler-Kauf: 500 Mio. USD Kosten-Einsparung pro Jahr, 18 bis 24 Monate nach Abschluss (also etwa 2029)",
+      "kategorie": "marge",
+      "kennzahl": "Kosten-Synergien (Jahresrate)",
+      "zielwert": "500 Mio. USD pro Jahr",
+      "zahl": 500,
+      "einheit": "Mio. USD",
+      "zieljahr": 2029,
+      "ausgang": "Kauf noch nicht abgeschlossen",
+      "status": "unklar",
+      "status_grund": "Einsparungen vor allem bei Rechenzentren und Lieferanten; Start erst nach Abschluss.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm", "titel": "CrowdStrike to Acquire Zscaler (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 1500000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "ohne festes Ende (1 Mrd. ab Juni 2025, +0,5 Mrd. ab April 2026)",
+      "text": "Aktienrückkauf-Programm über insgesamt 1,5 Mrd. USD; Ende Oktober 2026 waren noch 1,3 Mrd. USD frei.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm", "titel": "CrowdStrike Form 10-Q Q3 Fiscal 2027", "datum": "2026-11-23"}
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-08-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Geplanter Abschluss der Zscaler-Übernahme (2. Hälfte Geschäftsjahr 2028, Aug. 2027 bis Jan. 2028)",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm", "titel": "CrowdStrike to Acquire Zscaler (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    }
+  ],
+  "standorte": [
+    {
+      "land": "SA",
+      "ort": "Saudi-Arabien",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Start einer souveränen Cloud in Saudi-Arabien für Behörden, kritische Infrastruktur und Firmen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm", "titel": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results (SEC 8-K, Exhibit 99.1)", "datum": "2026-11-23"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

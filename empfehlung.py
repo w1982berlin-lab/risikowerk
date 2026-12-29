@@ -22,14 +22,16 @@ import risiko
 import szenarien
 
 KLASSEN_INFO = {
-    "aktien": {"name": "Aktien & ETFs", "farbe": "#22d3ee", "form": "kreis"},
-    "krypto": {"name": "Krypto", "farbe": "#ff4fd8", "form": "raute"},
-    "immobilien": {"name": "Immobilien", "farbe": "#a3e635", "form": "quadrat"},
-    "anleihen": {"name": "Anleihen", "farbe": "#8b9cff", "form": "dreieck"},
-    "gold": {"name": "Gold", "farbe": "#fbbf24", "form": "dreieck_unten"},
+    "aktien": {"name": "Aktien & ETFs", "farbe": "#0071e3", "form": "kreis"},
+    "krypto": {"name": "Krypto", "farbe": "#d4520c", "form": "raute"},
+    "immobilien": {"name": "Immobilien", "farbe": "#1d8a3a", "form": "quadrat"},
+    "anleihen": {"name": "Anleihen", "farbe": "#5e5ce6", "form": "dreieck"},
+    "gold": {"name": "Gold", "farbe": "#c69026", "form": "dreieck_unten"},
 }
-PAKET_FARBE = "#f8fafc"
-BENCH_FARBE = "#7d8fb0"
+PAKET_FARBE = "#1d1d1f"
+BENCH_FARBE = "#86868b"
+# Ampel-Farben (design.md): Grafik-Farbe und dunklere Schrift-Farbe (Kontrast WCAG AA auf Weiß)
+GRUEN, GRUEN_TEXT, ORANGE, ROT = "#1d8a3a", "#187a33", "#b25000", "#d70015"
 
 
 # ================================================================ Formatierung (deutsch)
@@ -395,7 +397,7 @@ def svg_linien(serien, titel_y="Wert (Start = 100)"):
     for s in reversed(serien):                 # Paket (erste Serie) zuletzt = oben
         xs = s["x"].astype(int)
         pts = " ".join(f"{fx(d):.1f},{fy(v):.1f}" for d, v in zip(xs, s["y"]) if np.isfinite(v))
-        dash = ' stroke-dasharray="6 5"' if s.get("gestrichelt") else ' filter="url(#glow)"'
+        dash = ' stroke-dasharray="6 5"' if s.get("gestrichelt") else ""
         o.append(f'<polyline points="{pts}" fill="none" stroke="{s["farbe"]}" stroke-width="{s.get("dick", 2)}"'
                  f' stroke-linejoin="round" stroke-linecap="round"{dash}/>')
         labels.append([fy(s["y"][-1]), s])
@@ -486,9 +488,9 @@ def svg_karte(kz, bw, gewaehlt):
                f"Schwankung p. a.: {pct(vx)}\nScore: {zahl(bw['anlagen'][t].get('score'), 1)}"
                + ("\nEMPFOHLEN" if gew else ""))
         if gew:
-            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="13" fill="none" stroke="{info["farbe"]}" stroke-width="2" class="pulsring" filter="url(#glow)"/>')
+            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="13" fill="none" stroke="{info["farbe"]}" stroke-width="1.6"/>')
         o.append(form_svg(info["form"], x, y, 6.5 if gew else 5.5, info["farbe"],
-                          f'stroke="#05080f" stroke-width="1.5" data-tip="{e(tip)}" class="punkt"'))
+                          f'stroke="#fff" stroke-width="1.5" data-tip="{e(tip)}" class="punkt"'))
         if vx > GRENZE:
             text = f"{t.replace('-USD', '')} {zahl(vx*100, 0)}|{zahl(vy*100, 0)} %"
             o.append(f'<text x="{x+11:.1f}" y="{y+4:.1f}" class="lbl {"strong" if gew else "dim"}">{e(text)}</text>')
@@ -510,12 +512,12 @@ def svg_karte(kz, bw, gewaehlt):
 
 
 def farbe_korr(v):
-    """Kalt (cyan, gegenläufig) – neutral (dunkel) – heiß (rot-pink, gleichlaufend)."""
+    """Kalt (blau, gegenläufig) – neutral (hellgrau) – heiß (rot, gleichlaufend)."""
     if v is None:
-        return "#141c2c"
-    neutral = np.array([0x1a, 0x24, 0x38])
-    ziel = np.array([0xff, 0x4d, 0x6d]) if v > 0 else np.array([0x22, 0xd3, 0xee])
-    c = (neutral + (ziel - neutral) * min(1.0, abs(v)) ** 0.9).round().astype(int)
+        return "#e8e8ed"
+    neutral = np.array([0xf2, 0xf2, 0xf2])
+    ziel = np.array([0xd7, 0x00, 0x15]) if v > 0 else np.array([0x00, 0x71, 0xe3])
+    c = (neutral + (ziel - neutral) * min(1.0, abs(v)) ** 1.2).round().astype(int)
     return "#%02x%02x%02x" % tuple(c)
 
 
@@ -578,7 +580,7 @@ def svg_faecher(mc, start, jahre):
     o.append(f'<line x1="{L}" x2="{W-R}" y1="{fy(start):.1f}" y2="{fy(start):.1f}" class="base"/>'
              f'<text x="{L+6}" y="{fy(start)+16:.1f}" class="ax">Einsatz {euro(start)}</text>')
     med = " ".join(f"{fx(x):.1f},{fy(v):.1f}" for x, v in zip(xs, werte["p50"]))
-    o.append(f'<polyline points="{med}" fill="none" stroke="#22d3ee" stroke-width="2.5" filter="url(#glow)"/>')
+    o.append(f'<polyline points="{med}" fill="none" stroke="#0071e3" stroke-width="2"/>')
     labels = [[fy(werte["p95"][-1]), "Gut (95 %)", werte["p95"][-1]],
               [fy(werte["p50"][-1]), "Mitte", werte["p50"][-1]],
               [fy(werte["p5"][-1]), "Schlecht (5 %)", werte["p5"][-1]]]
@@ -616,15 +618,15 @@ def svg_gauge(wert, max_wert=0.40):
                 f'stroke="{farbe}" stroke-width="{breite}" stroke-linecap="round" {extra}/>')
     a = max(0.005, min(1.0, wert / max_wert))
     if wert < 0.08:
-        farbe, wort = "#34d399", "RUHIG"
+        farbe, wort = GRUEN_TEXT, "RUHIG"
     elif wert < 0.15:
-        farbe, wort = "#fbbf24", "MITTEL"
+        farbe, wort = ORANGE, "MITTEL"
     else:
-        farbe, wort = "#ff5d6c", "WILD"
-    o = ['<svg viewBox="0 0 220 200" class="gauge" role="img" aria-label="Schwankung des Pakets">', bogen(0, 1, "#1a2438", 14)]
-    for lo, hi, c in ((0, 0.08, "#34d399"), (0.08, 0.15, "#fbbf24"), (0.15, max_wert, "#ff5d6c")):
+        farbe, wort = ROT, "WILD"
+    o = ['<svg viewBox="0 0 220 200" class="gauge" role="img" aria-label="Schwankung des Pakets">', bogen(0, 1, "#e8e8ed", 14)]
+    for lo, hi, c in ((0, 0.08, GRUEN), (0.08, 0.15, ORANGE), (0.15, max_wert, ROT)):
         o.append(bogen(lo / max_wert, hi / max_wert, c, 3, 'stroke-opacity=".7" stroke-linecap="butt"', r + 13))
-    o.append(bogen(0, a, farbe, 14, 'filter="url(#glow)"'))
+    o.append(bogen(0, a, farbe, 14))
     for v in (0, 0.1, 0.2, 0.3, 0.4):
         x, y = punkt(v / max_wert, r - 24)
         o.append(f'<text x="{x:.1f}" y="{y+4:.1f}" class="ax" text-anchor="middle">{int(v*100)}</text>')
@@ -753,7 +755,7 @@ def svg_donut(gewaehlt, w, kz, start):
     umfang = 2 * math.pi * r
     o = [f'<svg viewBox="0 0 320 320" class="donut" role="img" aria-label="Aufteilung: '
          + e(", ".join(f"{w[i]} % {kz['anlagen'][t]['name']}" for i, t in enumerate(gewaehlt))) + '">',
-         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#141e33" stroke-width="{sw}"/>']
+         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#f0f0f3" stroke-width="{sw}"/>']
     luecke = 3.0
     pos = 0.0
     marker = []
@@ -767,7 +769,7 @@ def svg_donut(gewaehlt, w, kz, start):
                  f'transform="rotate(-90 {cx} {cy})" class="seg" data-tip="{e(tip)}"/>')
         mitte = (pos + laenge / 2) / umfang * 2 * math.pi - math.pi / 2
         mx, my = cx + r * math.cos(mitte), cy + r * math.sin(mitte)
-        marker.append(f'<g transform="translate({mx - 15:.1f},{my - 15:.1f})" style="color:#05080f" aria-hidden="true">'
+        marker.append(f'<g transform="translate({mx - 15:.1f},{my - 15:.1f})" style="color:#fff" aria-hidden="true">'
                       f'<svg width="30" height="30" viewBox="0 0 32 32">{KLASSEN_ICON.get(z["klasse"], "")}</svg></g>')
         pos += laenge
     o += marker
@@ -792,26 +794,26 @@ def svg_tacho(vola):
         return cx + rr * math.cos(th), cy - rr * math.sin(th)
 
     o = ['<svg viewBox="-18 0 296 160" class="bildsvg" role="img" aria-label="Schwankung des Pakets auf einer Skala ruhig, mittel, wild">']
-    zonen = [(0, 1 / 3, "#34d399", "ruhig"), (1 / 3, 2 / 3, "#fbbf24", "mittel"), (2 / 3, 1, "#ff5d6c", "wild")]
+    zonen = [(0, 1 / 3, GRUEN, "ruhig"), (1 / 3, 2 / 3, ORANGE, "mittel"), (2 / 3, 1, ROT, "wild")]
     a_jetzt = max(0.0, min(1.0, anteil(vola)))
     for lo, hi, c, wort in zonen:
         x0, y0 = pkt(lo + 0.006, r)
         x1, y1 = pkt(hi - 0.006, r)
         aktiv = lo <= a_jetzt <= hi
         o.append(f'<path d="M{x0:.1f},{y0:.1f} A{r},{r} 0 0 1 {x1:.1f},{y1:.1f}" fill="none" stroke="{c}" '
-                 f'stroke-width="22" stroke-opacity="{1 if aktiv else 0.35}"/>')
+                 f'stroke-width="22" stroke-opacity="{1 if aktiv else 0.22}"/>')
         lx, ly = pkt((lo + hi) / 2, r + 24)
         anker = "end" if hi <= 1 / 3 else ("start" if lo >= 2 / 3 else "middle")
         o.append(f'<text x="{lx:.1f}" y="{ly + 4:.1f}" text-anchor="{anker}" class="t-zone{" an" if aktiv else ""}"'
-                 f'{f" fill={chr(34)}{c}{chr(34)}" if aktiv else ""}>{wort}</text>')
+                 f'{f" fill={chr(34)}{GRUEN_TEXT if c == GRUEN else c}{chr(34)}" if aktiv else ""}>{wort}</text>')
     nx, ny = pkt(a_jetzt, r - 16)
-    o.append(f'<line x1="{cx}" y1="{cy}" x2="{nx:.1f}" y2="{ny:.1f}" stroke="#fff" stroke-width="4" stroke-linecap="round" class="nadel"/>'
-             f'<circle cx="{cx}" cy="{cy}" r="9" fill="#fff"/><circle cx="{cx}" cy="{cy}" r="4" fill="#05080f"/></svg>')
+    o.append(f'<line x1="{cx}" y1="{cy}" x2="{nx:.1f}" y2="{ny:.1f}" stroke="#1d1d1f" stroke-width="3" stroke-linecap="round" class="nadel"/>'
+             f'<circle cx="{cx}" cy="{cy}" r="8" fill="#1d1d1f"/><circle cx="{cx}" cy="{cy}" r="3" fill="#fff"/></svg>')
     if vola < 0.08:
-        return "".join(o), "RUHIG", "#34d399"
+        return "".join(o), "RUHIG", GRUEN_TEXT
     if vola < 0.15:
-        return "".join(o), "MITTEL", "#fbbf24"
-    return "".join(o), "WILD", "#ff5d6c"
+        return "".join(o), "MITTEL", ORANGE
+    return "".join(o), "WILD", ROT
 
 
 def svg_muenzen(start, rest):
@@ -825,19 +827,19 @@ def svg_muenzen(start, rest):
             idx = s * je + m
             y = 118 - m * 11
             if idx < voll:
-                o.append(f'<ellipse cx="{x}" cy="{y + 4}" rx="14" ry="5.5" fill="#b45309"/>'
-                         f'<ellipse cx="{x}" cy="{y}" rx="14" ry="5.5" fill="#fbbf24" stroke="#fde68a" stroke-width="1"/>')
+                o.append(f'<ellipse cx="{x}" cy="{y + 4}" rx="14" ry="5.5" fill="#a87a1f"/>'
+                         f'<ellipse cx="{x}" cy="{y}" rx="14" ry="5.5" fill="#d8a640" stroke="#ecc66f" stroke-width="1"/>')
             else:
-                o.append(f'<ellipse cx="{x}" cy="{y}" rx="14" ry="5.5" fill="none" stroke="#ff5d6c" '
-                         f'stroke-width="1.3" stroke-dasharray="3 2.5" opacity=".75"/>')
+                o.append(f'<ellipse cx="{x}" cy="{y}" rx="14" ry="5.5" fill="none" stroke="#d70015" '
+                         f'stroke-width="1.2" stroke-dasharray="3 2.5" opacity=".6"/>')
     o.append(f'<text x="180" y="144" text-anchor="middle" class="t-klein">1 Stapel = {euro(start / stapel)}</text></svg>')
     return "".join(o)
 
 
 def svg_zukunft(start, m):
-    werte = [("schlecht", m["p5"], "#ff5d6c", "Nur 1 von 20 simulierten Zukünften war noch schlechter."),
-             ("normal", m["p50"], "#22d3ee", "Die Mitte: die Hälfte der Zukünfte lag darüber, die Hälfte darunter."),
-             ("gut", m["p95"], "#34d399", "Nur 1 von 20 simulierten Zukünften war noch besser.")]
+    werte = [("schlecht", m["p5"], ROT, "Nur 1 von 20 simulierten Zukünften war noch schlechter."),
+             ("normal", m["p50"], "#0071e3", "Die Mitte: die Hälfte der Zukünfte lag darüber, die Hälfte darunter."),
+             ("gut", m["p95"], GRUEN, "Nur 1 von 20 simulierten Zukünften war noch besser.")]
     oben, unten = 26, 150
     hoch = max(max(v for _, v, _, _ in werte), 1.0) * 1.12
     y = lambda v: unten - (unten - oben) * v / hoch
@@ -847,12 +849,12 @@ def svg_zukunft(start, m):
         x = 36 + i * 88
         yt = y(v)
         o.append(f'<path d="M{x},{unten} V{yt + 4:.1f} Q{x},{yt:.1f} {x + 4},{yt:.1f} H{x + 52} Q{x + 56},{yt:.1f} {x + 56},{yt + 4:.1f} V{unten} Z" '
-                 f'fill="{farbe}" fill-opacity=".85" class="balken" data-tip="{e(name + ": " + euro(start * v) + chr(10) + erkl)}"/>')
+                 f'fill="{farbe}" fill-opacity=".9" class="balken" data-tip="{e(name + ": " + euro(start * v) + chr(10) + erkl)}"/>')
         o.append(f'<text x="{x + 28}" y="{yt - 8:.1f}" text-anchor="middle" class="t-wert">{euro(start * v)}</text>'
                  f'<text x="{x + 28}" y="{unten + 20}" text-anchor="middle" class="t-zone an">{name}</text>')
     ys = y(1.0)
-    o.append(f'<line x1="22" x2="290" y1="{ys:.1f}" y2="{ys:.1f}" stroke="#e8f1ff" stroke-width="1.5" stroke-dasharray="5 4"/>'
-             f'<line x1="22" x2="290" y1="{unten}" y2="{unten}" stroke="#56698c" stroke-width="1"/></svg>')
+    o.append(f'<line x1="22" x2="290" y1="{ys:.1f}" y2="{ys:.1f}" stroke="#6e6e73" stroke-width="1.5" stroke-dasharray="5 4"/>'
+             f'<line x1="22" x2="290" y1="{unten}" y2="{unten}" stroke="#d2d2d7" stroke-width="1"/></svg>')
     return "".join(o)
 
 
@@ -932,7 +934,7 @@ def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
 
     if m:
         bild3 = panel(f'<h3 class="titel">{euro(start)} in 5 Jahren? {hilfe("simulation")}</h3>{svg_zukunft(start, m)}'
-                      f'<div class="t-legende"><svg viewBox="0 0 26 6" width="26" height="6" aria-hidden="true"><line x1="0" x2="26" y1="3" y2="3" stroke="#e8f1ff" stroke-width="1.5" stroke-dasharray="5 4"/></svg> gestrichelt = Einsatz {euro(start)}</div>'
+                      f'<div class="t-legende"><svg viewBox="0 0 26 6" width="26" height="6" aria-hidden="true"><line x1="0" x2="26" y1="3" y2="3" stroke="#6e6e73" stroke-width="1.5" stroke-dasharray="5 4"/></svg> gestrichelt = Einsatz {euro(start)}</div>'
                       f'<p>In <b>{zahl((1 - m["verlust_wahrscheinlichkeit"]) * 100, 0)} von 100</b> simulierten Zukünften war nach 5 Jahren '
                       f'mehr Geld da als am Anfang. <span class="notiz">{e(simulation_vorsicht(gewaehlt, w, kz))}</span></p>', glow=False)
     else:
@@ -960,7 +962,7 @@ def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
          "Was weniger brachte als der sichere Zins, kommt nur rein, wenn es in seiner Klasse nichts Besseres gibt."),
     ]
     if bewertung.nur_kaufbare_empfehlen(profil):
-        regeln.append(("#4f8cff", "Nur was du kaufen kannst",
+        regeln.append(("var(--blau)", "Nur was du kaufen kannst",
                        "Empfohlen wird nur, was Privatanleger in der EU kaufen können. US-Fonds ohne Basisinformationsblatt "
                        "(z. B. SPY, AGG) stehen nur grau zum Vergleich da."))
     if (profil.get("filter") or {}).get("anleihen_rendite_bis_faelligkeit_nutzen", True) is not False:
@@ -981,7 +983,7 @@ def einfach_html(gewaehlt, w, paket, kz, bw, profil, hinweise):
 
 # ================================================================ Prüf-Abteilung (Zeitmaschine)
 
-PRUEF_FARBEN = {"risikowerk": PAKET_FARBE, "welt": BENCH_FARBE, "mischung": "#ff4fd8", "sechzig_vierzig": "#ff9f43"}
+PRUEF_FARBEN = {"risikowerk": PAKET_FARBE, "welt": BENCH_FARBE, "mischung": "#af52de", "sechzig_vierzig": ORANGE}
 PRUEF_KURZ = {"risikowerk": "RisikoWerk", "welt": "Weltmarkt", "mischung": "Gleich-Mix", "sechzig_vierzig": "60/40"}
 PRUEF_ERKL = {
     "risikowerk": "Die 3 Empfehlungen, die RisikoWerk am Stichtag gegeben hätte.",
@@ -1176,7 +1178,7 @@ def pruefung_html(pr, profil, herkunft=None):
             c = k["kurven"][s]
             serien.append({"name": pr["strategien"][s], "kurz": PRUEF_KURZ[s], "farbe": PRUEF_FARBEN[s],
                            "x": np.array(c["tage"], dtype="datetime64[D]"), "y": np.array(c["wert"], dtype=float),
-                           "dick": 3.4 if s == "risikowerk" else 2.2, "gestrichelt": s == "welt"})
+                           "dick": 2.6 if s == "risikowerk" else 1.8, "gestrichelt": s == "welt"})
         legende = '<div class="legende">' + "".join(
             f'<span><svg viewBox="0 0 14 14"><line x1="0" y1="7" x2="14" y2="7" stroke="{x["farbe"]}" stroke-width="3"'
             f'{" stroke-dasharray=" + chr(34) + "3 2" + chr(34) if x.get("gestrichelt") else ""}/></svg>{e(x["name"])}</span>'
@@ -1216,7 +1218,7 @@ def pruefung_html(pr, profil, herkunft=None):
 
 # ================================================================ Fach-Abteilungen
 
-ABTEILUNG_FARBE = {"aktien": "#22d3ee", "krypto": "#ff4fd8", "immobilien": "#a3e635", "anleihen_gold": "#8b9cff"}
+ABTEILUNG_FARBE = {"aktien": "#0071e3", "krypto": "#d4520c", "immobilien": "#1d8a3a", "anleihen_gold": "#5e5ce6"}
 FIRMA_SVG = ('<svg viewBox="0 0 64 64" class="kopfbild" aria-hidden="true"><rect x="10" y="14" width="26" height="44" fill="none" '
              'stroke="currentColor" stroke-width="3.5"/><rect x="36" y="28" width="18" height="30" fill="none" stroke="currentColor" '
              'stroke-width="3.5"/><path d="M16 22h4M26 22h4M16 31h4M26 31h4M16 40h4M26 40h4M42 36h6M42 45h6M20 58v-8h6v8" '
@@ -1364,11 +1366,11 @@ def abteilungen_html(ab, gewaehlt, w, final, bw, profil):
         aus = ('<div class="notiz">Ausgeschlossen: ' + ", ".join(f'{e(x["ticker"])} ({e(x["grund"])})' for x in a["ausgeschlossen"])
                + "</div>") if a["ausgeschlossen"] else ""
         breit = " breit" if len(a["klassen"]) > 1 else ""
-        karten.append(f'<div class="abteil{breit}" style="--k:{farbe}"><div class="frame cut"><div class="inner cut">'
+        karten.append(f'<div class="abteil{breit}" style="--k:{farbe}"><div class="frame"><div class="inner">'
                       f'<div class="akopf"><div class="aicons">{icons}</div><div><div class="aname">{e(a["name"])}</div>'
                       f'<div class="notiz">{a["anzahl_bewertet"]} Anlagen bewertet</div></div>{badge}</div>'
                       f'<div class="ateile">{"".join(teile)}</div>{aus}</div></div></div>')
-    kopf = (f'<div class="kopfzeile" style="--k:#ff9f43">{FIRMA_SVG}<p><b>Vier Fach-Abteilungen – wie Spezialisten-Teams.</b> '
+    kopf = (f'<div class="kopfzeile" style="--k:var(--orange)">{FIRMA_SVG}<p><b>Vier Fach-Abteilungen – wie Spezialisten-Teams.</b> '
             'Jede schaut nur auf ihren Markt und zeigt ihre besten 3 nach Score (Podest). Die Fach-Agenten recherchieren dazu und '
             'geben einen <b>Tipp</b> ab (Vertrauen 1–5 Sterne). Der Tipp ist nur <b>Zünglein an der Waage</b>: Liegen zwei Anlagen '
             f'derselben Klasse höchstens <b>{zahl(schwelle, 1)} Punkte</b> auseinander, gewinnt der Tipp – sonst entscheidet allein der Score. '
@@ -1376,7 +1378,7 @@ def abteilungen_html(ab, gewaehlt, w, final, bw, profil):
             'Aufs Podest kommen nur Anlagen, die man in der EU kaufen kann; US-Fonds stehen grau darunter zum Vergleich.</p></div>')
     urteil = (f'<div class="urteil orange">{n_im} von {len(ab)} Abteilungen sind im Paket vertreten.'
               '<small>★ = im Paket (mit Anteil) · 🎯 = Tipp der Abteilung · Maus auf einen Podest-Platz = Gründe und Abzüge</small></div>')
-    return (panel(f'<h3 class="titel">So arbeiten die Abteilungen</h3>{kopf}{urteil}', "#ff9f43", glow=False)
+    return (panel(f'<h3 class="titel">So arbeiten die Abteilungen</h3>{kopf}{urteil}', "var(--orange)", glow=False)
             + f'<div class="abstand"></div><div class="abteilungen">{"".join(karten)}</div>')
 
 
@@ -1416,7 +1418,7 @@ GEHIRN_SVG = ('<svg viewBox="0 0 64 64" class="kopfbild" aria-hidden="true"><pat
 
 def bilanz_chips(picks):
     return "".join(
-        f'<div class="chip" style="--k:{KLASSEN_INFO.get(p["klasse"], {}).get("farbe", "#fff")}" '
+        f'<div class="chip" style="--k:{KLASSEN_INFO.get(p["klasse"], {}).get("farbe", "#86868b")}" '
         f'data-tip="{e(p["name"] + " (" + p["ticker"] + ")" + chr(10) + str(p["anteil"]) + " % · Kurs damals " + euro2(p.get("kurs_eur")) + (" am " + datum(p["kurs_datum"]) if p.get("kurs_datum") else ""))}">'
         f'{icon(p["klasse"])}<b>{p["anteil"]} %</b><span>{e(p["ticker"].replace("-USD", ""))}</span></div>'
         for p in picks)
@@ -1486,7 +1488,7 @@ def bilanz_html(bil):
         for h in [1, 3, 6, 12]:
             z = zus.get(str(h))
             if not z:
-                teile.append(f'<div class="kachel leer" style="--k:#2a3a58"><small>Nach {HORIZONT_NAME[h]}</small><b>–</b>'
+                teile.append(f'<div class="kachel leer" style="--k:#86868b"><small>Nach {HORIZONT_NAME[h]}</small><b>–</b>'
                              f'<span>noch nicht erreicht</span></div>')
                 continue
             teile.append(f'<div class="kachel" style="--k:var(--amber)"><small>Nach {HORIZONT_NAME[h]}</small>'
@@ -1693,420 +1695,401 @@ def naechster_tag(tag, tage):
 # ================================================================ HTML
 
 CSS = """
-:root{--bg:#05080f;--panel:#0a1120;--panel2:#0e182b;--line:#1c2a44;--text:#e8f1ff;--text2:#a9bbd6;--muted:#8193b3;
---cyan:#22d3ee;--magenta:#ff4fd8;--lime:#a3e635;--amber:#fbbf24;--violet:#8b9cff;--red:#ff5d6c;--green:#34d399;
---mono:Consolas,"Cascadia Mono","Courier New",monospace;--sans:"Segoe UI","Segoe UI Variable",Tahoma,Arial,sans-serif}
+:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#0071e3;--gruen:#1d8a3a;--rot:#d70015;--orange:#b25000;
+--gruen-t:#187a33;--fein:#e8e8ed;--feld:#f5f5f7;--panel:#ffffff;--line:var(--linie);--muted:#6e6e73;
+--cyan:var(--blau);--magenta:#af52de;--lime:var(--gruen);--amber:var(--orange);--violet:#5e5ce6;--red:var(--rot);--green:var(--gruen);
+--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Arial,sans-serif;
+--mono:ui-monospace,"SF Mono",Consolas,monospace}
 *{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;color:var(--text);font:15px/1.5 var(--sans);min-height:100vh;
-background:radial-gradient(1200px 600px at 15% -10%,rgba(34,211,238,.12),transparent 60%),
-radial-gradient(900px 500px at 100% 0%,rgba(255,79,216,.10),transparent 60%),
-linear-gradient(rgba(34,211,238,.045) 1px,transparent 1px) 0 0/32px 32px,
-linear-gradient(90deg,rgba(34,211,238,.045) 1px,transparent 1px) 0 0/32px 32px,var(--bg)}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
-background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px)}
-.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 60px}
-h2{font:700 15px/1.2 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);margin:44px 0 14px;
-text-shadow:0 0 10px rgba(34,211,238,.6);display:flex;align-items:center;gap:12px}
-h2::before{content:"";width:10px;height:10px;background:var(--cyan);box-shadow:0 0 10px var(--cyan);transform:rotate(45deg);flex:none}
-h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(34,211,238,.6),transparent)}
-h2 small{font:400 13px var(--sans);letter-spacing:0;text-transform:none;color:var(--text2);text-shadow:none}
-h3.titel{font:700 12.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin:0 0 8px}
-.cut{--c:14px;clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c))}
-.frame{padding:1px;background:linear-gradient(135deg,var(--k,var(--cyan)),rgba(120,150,200,.18) 30%,rgba(120,150,200,.18) 70%,var(--k,var(--cyan)))}
-.frame>.inner{background:linear-gradient(180deg,var(--panel2),var(--panel));padding:18px 20px;height:100%}
-.glow{filter:drop-shadow(0 0 9px color-mix(in srgb,var(--k,var(--cyan)) 30%,transparent))}
-.top{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:end;margin-bottom:16px}
-.logo{font:800 46px/1 var(--mono);letter-spacing:.18em;color:#fff;margin:0;
-text-shadow:0 0 6px rgba(34,211,238,.9),0 0 22px rgba(34,211,238,.55),0 0 44px rgba(255,79,216,.35)}
-.logo span{color:var(--cyan)}
-.mission{font:600 14px var(--mono);letter-spacing:.28em;color:var(--magenta);text-transform:uppercase;margin-top:10px;text-shadow:0 0 8px rgba(255,79,216,.6)}
-.zeit{text-align:right;font:13px var(--mono);color:var(--text2)}
-.zentrale{display:inline-block;margin-top:6px;color:var(--magenta);text-decoration:none;font:700 12px var(--mono);letter-spacing:.14em;
-text-transform:uppercase;border:1px solid rgba(255,79,216,.5);padding:2px 8px}
-.zentrale+.zentrale{margin-left:8px;color:var(--cyan);border-color:rgba(34,211,238,.5)}
-.zentrale:hover{background:rgba(255,79,216,.12);text-shadow:0 0 8px var(--magenta)}
-.zeit b{display:block;font-size:24px;color:var(--text);letter-spacing:.08em}
-.status{font:13px var(--mono);color:var(--text2);letter-spacing:.04em;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
-.status .on{color:var(--green);text-shadow:0 0 8px var(--green);font-weight:700}
-.status .on::before{content:"● ";animation:blink 1.6s infinite}
-.status b{color:var(--text)}
-.summe{margin:18px 0 4px;font:700 16px var(--mono);color:var(--text);letter-spacing:.03em}
-.summe .ok{color:var(--green);text-shadow:0 0 8px var(--green)}
-.karten{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
-.karte .inner{padding:18px 18px 16px;display:flex;flex-direction:column;gap:12px}
-.karte.nr1{animation:puls 3.2s ease-in-out infinite}
+/* --kt = Klassenfarbe für Schrift (dunkler, damit WCAG AA), --kg = für große Zahlen */
+*{--kt:color-mix(in srgb,var(--k,var(--blau)) 72%,#000);--kg:color-mix(in srgb,var(--k,var(--blau)) 86%,#000)}
+html{background:var(--bg);-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{margin:0;color:var(--text);font:17px/1.47 var(--sans);background:var(--bg);min-height:100vh;
+-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.topbar{position:sticky;top:0;z-index:60;height:52px;background:rgba(251,251,253,.8);
+-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+.tb-in{max-width:1100px;margin:0 auto;height:100%;padding:0 22px;display:flex;align-items:center;gap:24px}
+.tb-logo{font-weight:600;font-size:19px;letter-spacing:-.01em;color:var(--text);text-decoration:none;flex:none}
+.tb-links{display:flex;gap:28px;margin-left:auto;overflow-x:auto;white-space:nowrap;scrollbar-width:none;min-width:0}
+.tb-links::-webkit-scrollbar{display:none}
+.tb-links a{font-size:13px;color:var(--text);opacity:.82;text-decoration:none;transition:opacity .2s,color .2s}
+.tb-links a:hover{opacity:1;color:var(--blau)}
+.tb-links a[aria-current]{opacity:1;font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px 96px}
+header.hero{padding:76px 0 0;text-align:center}
+.top{display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:36px}
+.logo{font:700 56px/1.07 var(--sans);letter-spacing:-.02em;color:var(--text);margin:0}
+.logo span{color:var(--text)}
+.mission{font-size:21px;line-height:1.38;color:var(--text2);margin-top:12px}
+.zeit{font-size:14px;color:var(--text2)}
+.zeit b{font-weight:600;color:var(--text);margin-right:8px}
+.status{font-size:14px;color:var(--text2);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:center}
+.status .on{color:var(--gruen-t);font-weight:600}
+.status .on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gruen);margin-right:8px;vertical-align:1px}
+.status b{color:var(--text);font-weight:600}
+.sprung{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:24px 0 0}
+.sprung a{color:var(--blau);text-decoration:none;font-size:14px;padding:8px 18px;border-radius:980px;background:var(--flaeche);
+box-shadow:0 1px 4px rgba(0,0,0,.06);transition:background .2s,color .2s}
+.sprung a:hover{background:var(--blau);color:#fff}
+h2{font:700 40px/1.1 var(--sans);letter-spacing:-.02em;color:var(--text);margin:112px 0 28px}
+h2 small{display:block;font:400 19px/1.4 var(--sans);letter-spacing:0;color:var(--text2);margin-top:8px}
+h2.profi{margin-top:128px;padding-top:64px;border-top:1px solid var(--linie)}
+.profi-info{color:var(--text2);font-size:17px;margin:-14px 0 0;max-width:720px}
+.profi-info+h2{margin-top:64px}
+h3.titel{font:600 21px/1.24 var(--sans);letter-spacing:-.01em;color:var(--text);margin:0 0 18px}
+h3.titel.unter{margin-top:32px}
+.frame{background:var(--flaeche);border-radius:18px;box-shadow:0 2px 12px rgba(0,0,0,.06);height:100%}
+.frame>.inner{padding:28px 32px;height:100%}
+.summe{margin:24px 0 4px;font-size:17px;font-weight:600;color:var(--text)}
+.summe .ok{color:var(--gruen-t)}
+.karten{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.karte .inner{padding:26px 24px 24px;display:flex;flex-direction:column;gap:16px}
 .kopf{display:flex;align-items:center;gap:12px}
-.rang{font:800 21px var(--mono);color:#05080f;background:var(--k);width:54px;height:46px;display:grid;place-items:center;flex:none;
-clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
-.icon{width:34px;height:34px;color:var(--k);filter:drop-shadow(0 0 6px var(--k));flex:none}
-.klasse{font:700 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--k)}
-.lvl{margin-left:auto;text-align:right;font:11px var(--mono);color:var(--text2);letter-spacing:.14em}
-.lvl b{display:block;font-size:28px;line-height:1.05;color:var(--text);letter-spacing:0;text-shadow:0 0 10px var(--k)}
-.name{font:700 20px/1.25 var(--sans);margin:0}
-.ticker{font:12.5px var(--mono);color:var(--muted)}
-.anteil{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0}
-.anteil b{font:800 50px/1 var(--mono);color:var(--k);text-shadow:0 0 16px color-mix(in srgb,var(--k) 70%,transparent)}
-.anteil span{font-size:13px;color:var(--text2)}
-.stats{display:grid;gap:7px}
-.stat{display:grid;grid-template-columns:112px 1fr 30px;gap:8px;align-items:center;font-size:12.5px;color:var(--text2)}
-.bar{height:9px;background:#141e33;clip-path:polygon(0 0,100% 0,calc(100% - 5px) 100%,0 100%)}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,color-mix(in srgb,var(--k) 45%,transparent),var(--k))}
-.stat em{font:700 12.5px var(--mono);font-style:normal;color:var(--text);text-align:right}
-.mini{display:grid;grid-template-columns:1fr 1fr;gap:7px 14px;font-size:12px;color:var(--text2)}
-.mini b{display:block;font:700 15px var(--mono);color:var(--text)}
-.box{background:rgba(255,255,255,.03);border-left:3px solid var(--k,var(--cyan));padding:8px 11px}
-.box h4{margin:0 0 4px;font:700 11.5px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--text2)}
-.box.schaden{--k:var(--red)}
-.hp{height:10px;background:rgba(255,93,108,.28);margin:6px 0 3px;position:relative;clip-path:polygon(0 0,100% 0,calc(100% - 6px) 100%,0 100%)}
-.hp i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#15803d,var(--green))}
-.liste{margin:0;padding:0;list-style:none;font-size:13.5px}
-.liste li{padding:3px 0 3px 20px;position:relative}
-.liste.plus li::before{content:"▲";position:absolute;left:1px;color:var(--lime);font-size:10px;top:7px}
-.liste.minus li::before{content:"▼";position:absolute;left:1px;color:var(--red);font-size:10px;top:7px}
-.liste.punkte li::before{content:"◆";position:absolute;left:1px;color:var(--k,var(--cyan));font-size:10px;top:7px}
-.notiz{font-size:12.5px;color:var(--muted)}
-.paket{display:grid;grid-template-columns:240px 1fr;gap:22px;align-items:center}
+.rang{font:600 14px var(--sans);color:#fff;background:var(--kt);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:none}
+.icon{width:32px;height:32px;color:var(--k);flex:none}
+.klasse{font-size:14px;font-weight:600;color:var(--kt)}
+.lvl{margin-left:auto;text-align:right;font-size:12px;color:var(--text2);white-space:nowrap}
+.lvl b{display:block;font:600 30px/1.05 var(--sans);letter-spacing:-.01em;color:var(--text)}
+.name{font:600 21px/1.24 var(--sans);letter-spacing:-.01em;margin:0}
+.ticker{font-size:13px;font-weight:400;color:var(--text2)}
+.anteil{display:flex;align-items:center;gap:14px;border-top:1px solid var(--fein);border-bottom:1px solid var(--fein);padding:14px 0}
+.anteil b{font:600 48px/1 var(--sans);letter-spacing:-.02em;color:var(--kg)}
+.anteil span{font-size:13px;line-height:1.4;color:var(--text2)}
+.stats{display:grid;gap:9px}
+.stat{display:grid;grid-template-columns:104px minmax(0,1fr) 30px;gap:10px;align-items:center;font-size:13px;color:var(--text2)}
+.bar{height:6px;background:var(--fein);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--k);border-radius:3px}
+.stat em{font-style:normal;font-weight:600;font-size:13px;color:var(--text);text-align:right}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;font-size:12px;line-height:1.4;color:var(--text2)}
+.mini b{display:block;font-size:17px;font-weight:600;color:var(--text);margin-top:2px}
+.box{background:var(--feld);border-radius:12px;padding:12px 14px;font-size:14px}
+.box h4{margin:0 0 6px;font:600 14px var(--sans);color:var(--text)}
+.hp{height:8px;background:rgba(215,0,21,.16);border-radius:4px;margin:8px 0 4px;position:relative;overflow:hidden}
+.hp i{position:absolute;inset:0 auto 0 0;background:var(--gruen);border-radius:4px}
+.liste{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.45}
+.liste li{padding:3px 0 3px 18px;position:relative}
+.liste.plus li::before{content:"▲";position:absolute;left:1px;color:var(--gruen);font-size:9px;top:8px}
+.liste.minus li::before{content:"▼";position:absolute;left:1px;color:var(--rot);font-size:9px;top:8px}
+.liste.punkte li::before{content:"";position:absolute;left:3px;top:11px;width:5px;height:5px;border-radius:50%;background:var(--k,var(--text2))}
+.notiz{font-size:13px;color:var(--text2)}
+.paket{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;align-items:center}
 .gauge{width:230px;height:auto;display:block;margin:0 auto}
-.gauge-wert{font:800 30px var(--mono);fill:var(--text)}
-.gauge-wort{font:700 13px var(--mono);letter-spacing:.3em}
-.gauge .ax{fill:var(--text2);font:11px var(--mono)}
-.werte{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
-.wert{background:rgba(255,255,255,.03);padding:9px 12px;border-left:2px solid var(--line)}
-.wert small{display:block;color:var(--text2);font-size:12px}
-.wert b{font:700 20px var(--mono)}
+.gauge-wert{font:600 30px var(--sans);fill:var(--text)}
+.gauge-wort{font:600 13px var(--sans);letter-spacing:.06em}
+.gauge .ax{fill:var(--text2);font:11px var(--sans)}
+.werte{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.wert{background:var(--feld);border-radius:12px;padding:12px 14px}
+.wert small{display:block;color:var(--text2);font-size:12px;line-height:1.4;margin-bottom:2px}
+.wert b{font-size:21px;font-weight:600;letter-spacing:-.01em}
 .health{grid-column:1/-1}
-.health .hp{height:16px}
-.korr{border-collapse:collapse;font:13px var(--mono);margin-top:4px}
-.korr td,.korr th{padding:4px 10px;border:1px solid var(--line);text-align:center}
+.health .hp{height:12px;border-radius:6px}
+.korr{border-collapse:separate;border-spacing:3px;font-size:13px;margin-top:6px}
+.korr td,.korr th{padding:5px 10px;text-align:center;border-radius:6px}
+.korr th{font-weight:600;color:var(--text2)}
 .chart{width:100%;height:auto;display:block}
-.chart .grid{stroke:#1a2740;stroke-width:1}
+.chart .grid{stroke:var(--fein);stroke-width:1}
 .chart .grid.v{stroke-dasharray:2 4}
-.chart .base{stroke:#56698c;stroke-width:1;stroke-dasharray:4 4}
-.chart .ax{fill:var(--text2);font:12px var(--mono)}
-.chart .lbl{fill:var(--text);font:12px var(--mono)}
+.chart .base{stroke:#aeaeb2;stroke-width:1;stroke-dasharray:4 4}
+.chart .ax{fill:var(--text2);font:12px var(--sans)}
+.chart .lbl{fill:var(--text);font:12px var(--sans)}
 .chart .lbl.dim{fill:var(--text2);font-size:11px}
-.chart .lbl.strong{font-weight:700;fill:#fff}
+.chart .lbl.strong{font-weight:600;fill:var(--text)}
 .chart .hit{fill:transparent;cursor:crosshair}
-.chart .xhair{stroke:rgba(232,241,255,.55);stroke-width:1;opacity:0;pointer-events:none}
-.chart .zone{fill:rgba(255,79,216,.06);stroke:rgba(255,79,216,.35);stroke-dasharray:4 4}
-.chart .band1{fill:rgba(34,211,238,.12);stroke:rgba(34,211,238,.35)}
-.chart .band2{fill:rgba(34,211,238,.24)}
+.chart .xhair{stroke:rgba(0,0,0,.3);stroke-width:1;opacity:0;pointer-events:none}
+.chart .zone{fill:rgba(212,82,12,.04);stroke:rgba(212,82,12,.3);stroke-dasharray:4 4}
+.chart .band1{fill:rgba(0,113,227,.09);stroke:rgba(0,113,227,.22)}
+.chart .band2{fill:rgba(0,113,227,.18)}
 .chart .punkt,.chart .zelle{cursor:pointer}
-.chart .zelle:hover,.chart .punkt:hover{stroke:#fff;stroke-width:1.5}
-.chart .rahmen{fill:none;stroke:rgba(255,255,255,.5);stroke-width:1;pointer-events:none}
-.legende{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--text2);margin:0 0 8px}
+.chart .zelle:hover,.chart .punkt:hover{stroke:var(--text);stroke-width:1.5}
+.chart .rahmen{fill:none;stroke:var(--text);stroke-width:1;pointer-events:none}
+.legende{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--text2);margin:0 0 12px}
 .legende span{display:inline-flex;align-items:center;gap:6px}
 .legende svg{width:14px;height:14px}
-.erkl{font-size:13px;color:var(--text2);margin:8px 0 0}
-.zwei{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.abstand{height:18px}
+.erkl{font-size:14px;line-height:1.5;color:var(--text2);margin:14px 0 0}
+.wrap>.erkl{max-width:820px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.abstand{height:20px}
 .tabwrap,.chartwrap{overflow-x:auto}
-.atstand{display:block;margin:6px 0 2px;color:var(--muted);font-size:11.5px}
+.atstand{display:block;margin:6px 0 2px;color:var(--text2);font-size:12px}
 .zwei>*{min-width:0}
 table.alle{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
-table.alle th{position:sticky;top:0;background:#0f1b30;color:var(--cyan);font:700 11px var(--mono);letter-spacing:.08em;
-text-transform:uppercase;text-align:right;padding:8px 7px;border-bottom:1px solid var(--cyan);cursor:pointer;user-select:none}
+table.alle th{position:sticky;top:0;background:var(--flaeche);color:var(--text2);font:600 12px/1.3 var(--sans);text-align:right;
+padding:10px 8px;border-bottom:1px solid var(--linie);cursor:pointer;user-select:none;white-space:normal;vertical-align:bottom;transition:color .2s}
+table.alle th:hover{color:var(--blau)}
 table.alle th:nth-child(-n+4){text-align:left}
-table.alle th{white-space:normal;vertical-align:bottom;line-height:1.3;letter-spacing:.04em}
-table.alle td{padding:6px 7px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--mono)}
-table.alle td:nth-child(-n+4){text-align:left;font-family:var(--sans)}
-table.alle tr:hover td{background:rgba(34,211,238,.07)}
-table.alle tr.empf td{background:rgba(163,230,53,.08)}
-table.alle tr.aus td{color:var(--muted)}
-table.alle tr.vgl td{color:var(--muted);opacity:.62}
-table.alle tr.vgl:hover td{opacity:1}
+table.alle td{padding:8px;border-bottom:1px solid var(--fein);text-align:right}
+table.alle td:nth-child(-n+4){text-align:left}
+table.alle tr:hover td{background:var(--feld)}
+table.alle tr.empf td{background:rgba(29,138,58,.07)}
+table.alle tr.aus td,table.alle tr.vgl td{color:var(--text2)}
 table.alle td .kb{margin-top:3px}
 table.alle td:nth-child(3){white-space:normal;min-width:170px;max-width:230px}
-.tabwrap.breit::before{content:"◂ breite Tabelle – seitlich scrollen ▸";position:sticky;left:0;display:block;width:max-content;font:700 10.5px var(--mono);letter-spacing:.14em;color:var(--cyan);opacity:.75;padding:2px 0 6px}
-.neg{color:#ff8a95}.pos{color:#86efac}
-.tag{display:inline-block;padding:1px 7px;font:700 11px var(--mono);letter-spacing:.06em;border:1px solid currentColor}
-.dot{display:inline-block;width:9px;height:9px;margin-right:7px;transform:rotate(45deg)}
-.rech{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px}
-.rech h3{margin:0 0 6px;font:700 14px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k)}
-.rech h4{margin:10px 0 2px;font:700 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text2)}
-.rech p{margin:6px 0;font-size:13.5px}
-.rech ul{margin:4px 0;padding-left:18px;font-size:13px}
-.rech a{color:var(--cyan);text-decoration:none;word-break:break-word}
+.tabwrap.breit::before{content:"‹ breite Tabelle – seitlich scrollen ›";position:sticky;left:0;display:block;width:max-content;font-size:12px;color:var(--text2);padding:0 0 8px}
+.neg{color:var(--rot)}.pos{color:var(--gruen-t)}
+.tag{display:inline-block;padding:1px 9px;font:600 11px/1.6 var(--sans);letter-spacing:.02em;border-radius:980px;border:1px solid currentColor}
+.dot{display:inline-block;width:9px;height:9px;margin-right:7px;border-radius:50%}
+.rech{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:20px;align-items:start}
+.rech h3{margin:0 0 6px;font:600 21px/1.24 var(--sans);letter-spacing:-.01em;color:var(--text);display:flex;align-items:center;gap:10px}
+.rech h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--k);flex:none}
+.rech h4{margin:18px 0 4px;font:600 15px var(--sans);color:var(--text)}
+.rech p{margin:8px 0;font-size:15px}
+.rech ul{margin:4px 0;padding-left:18px;font-size:14px}
+.rech li{margin:3px 0}
+.rech a{color:var(--blau);text-decoration:none;word-break:break-word}
 .rech a:hover{text-decoration:underline}
-.warn{color:var(--amber);font-size:12.5px}
-.ok2{color:var(--green);font-size:12.5px}
-.leer{color:var(--muted)}
-.system{margin-top:40px;font:13.5px/1.65 var(--mono);color:var(--text)}
-.system .inner{border-left:4px solid var(--amber);background:repeating-linear-gradient(135deg,rgba(251,191,36,.06) 0 12px,transparent 12px 24px),var(--panel)}
-.system b{color:var(--amber);letter-spacing:.2em}
-#tip{position:fixed;z-index:100;pointer-events:none;opacity:0;white-space:pre-line;background:rgba(5,8,15,.96);left:0;top:0;
-border:1px solid var(--cyan);box-shadow:0 0 14px rgba(34,211,238,.45);color:var(--text);font:12.5px/1.45 var(--mono);padding:8px 10px;max-width:min(340px,calc(100vw - 16px))}
-.fade{animation:einblenden .7s ease-out both}
-.d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.31s}
-.karte.nr1{animation:einblenden .7s ease-out both,puls 3.2s ease-in-out .8s infinite}
-@keyframes einblenden{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes puls{0%,100%{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--k) 30%,transparent))}50%{filter:drop-shadow(0 0 22px color-mix(in srgb,var(--k) 70%,transparent))}}
-@keyframes blink{50%{opacity:.3}}
-.pulsring{animation:blink 2.4s infinite}
-.q{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1px solid var(--cyan);color:var(--cyan);
-font:700 11px/1 var(--mono);cursor:help;margin-left:6px;vertical-align:2px;letter-spacing:0;text-transform:none;text-shadow:none;flex:none}
-.q:hover,.q:focus{background:var(--cyan);color:#05080f;outline:none;box-shadow:0 0 10px var(--cyan)}
-.sprung{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 0}
-.sprung a{color:var(--text);text-decoration:none;font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;
-border:1px solid var(--line);padding:6px 12px;background:rgba(255,255,255,.03)}
-.sprung a:hover{border-color:var(--cyan);color:var(--cyan)}
-.einfach{display:grid;grid-template-columns:330px 1fr;gap:30px;align-items:center}
-.donut{width:100%;max-width:330px;display:block;margin:0 auto}
+.warn{color:var(--orange);font-size:13px}
+.ok2{color:var(--gruen-t);font-size:13px}
+.leer{color:var(--text2)}
+.system{margin-top:96px}
+.system .inner{font-size:14px;line-height:1.6;color:var(--text2)}
+.system b{color:var(--text)}
+#tip{position:fixed;z-index:100;pointer-events:none;opacity:0;white-space:pre-line;left:0;top:0;background:rgba(255,255,255,.97);
+color:var(--text);font:13px/1.45 var(--sans);padding:10px 12px;border-radius:12px;border:1px solid rgba(0,0,0,.06);
+box-shadow:0 8px 28px rgba(0,0,0,.14);max-width:min(340px,calc(100vw - 16px));transition:opacity .15s}
+.q{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;border:1px solid #aeaeb2;color:var(--text2);
+font:600 11px/1 var(--sans);cursor:help;margin-left:6px;vertical-align:2px;letter-spacing:0;text-transform:none;flex:none;transition:background .2s,color .2s,border-color .2s}
+.q:hover,.q:focus{background:var(--blau);border-color:var(--blau);color:#fff;outline:none}
+.einfach{display:grid;grid-template-columns:320px minmax(0,1fr);gap:40px;align-items:center}
+.donut{width:100%;max-width:320px;display:block;margin:0 auto}
 .donut .seg{cursor:pointer;transition:stroke-width .2s}
 .donut .seg:hover{stroke-width:44}
-.d-gross{font:800 30px var(--mono);fill:var(--text)}
-.d-klein{font:13px var(--mono);fill:var(--text2);letter-spacing:.12em}
-.pick{display:grid;grid-template-columns:46px 108px 1fr;gap:4px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.d-gross{font:600 30px var(--sans);letter-spacing:-.01em;fill:var(--text)}
+.d-klein{font:14px var(--sans);fill:var(--text2)}
+.pick{display:grid;grid-template-columns:44px 104px minmax(0,1fr);gap:4px 16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--fein)}
 .pick:last-child{border-bottom:0}
-.pick .icon{width:44px;height:44px}
-.pick .pz{font:800 40px/1 var(--mono);color:var(--k);text-shadow:0 0 14px color-mix(in srgb,var(--k) 60%,transparent)}
-.pick .rolle{font:700 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k)}
-.pick .pn{font:700 18px/1.3 var(--sans);margin:2px 0}
-.pick .geld{font:700 14px var(--mono);color:var(--text)}
-.pick .warum{color:var(--text2);font-size:15px;margin-top:3px}
-.pick .warum b{color:var(--lime);font-family:var(--mono);letter-spacing:.06em}
-.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.pick .icon{width:40px;height:40px}
+.pick .pz{font:600 40px/1 var(--sans);letter-spacing:-.02em;color:var(--kg)}
+.pick .rolle{font-size:13px;font-weight:600;color:var(--kt)}
+.pick .pn{font:600 19px/1.3 var(--sans);margin:2px 0}
+.pick .geld{font-size:15px;color:var(--text)}
+.pick .warum{color:var(--text2);font-size:15px;margin-top:4px}
+.pick .warum b{color:var(--text);font-weight:600}
+.drei{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
 .drei>div{height:100%}
-.drei .inner{display:flex;flex-direction:column;gap:6px}
-.drei p{margin:4px 0 0;font-size:14.5px;color:var(--text2)}
+.drei .inner{display:flex;flex-direction:column;gap:8px}
+.drei p{margin:6px 0 0;font-size:15px;color:var(--text2)}
 .drei p b{color:var(--text)}
 .bildsvg{width:100%;height:auto;display:block;max-height:190px}
-.bildsvg .balken{cursor:pointer}
+.bildsvg .balken{cursor:pointer;transition:fill-opacity .2s}
 .bildsvg .balken:hover{fill-opacity:1}
-.t-zone{font:700 13px var(--mono);fill:var(--text2);letter-spacing:.06em}
+.t-zone{font:600 13px var(--sans);fill:var(--text2)}
 .t-zone.an{fill:var(--text)}
-.t-wert{font:700 14px var(--mono);fill:var(--text)}
-.t-klein{font:11.5px var(--mono);fill:var(--text2)}
-.t-legende{font:12px var(--mono);color:var(--text2);text-align:center;display:flex;gap:8px;align-items:center;justify-content:center}
-.gross{font:800 28px/1.1 var(--mono);letter-spacing:.08em;text-align:center}
-.regeln{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.regel{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.03);padding:10px 12px;border-left:3px solid var(--k);font-size:14px;color:var(--text2)}
-.regel b{color:var(--text)}
-.regel .nr{font:800 22px/1 var(--mono);color:var(--k);min-width:18px}
-a.link{color:var(--cyan)}
-h2.profi{margin-top:72px;font-size:19px;color:var(--magenta);text-shadow:0 0 12px rgba(255,79,216,.6)}
-h2.profi::before{background:var(--magenta);box-shadow:0 0 10px var(--magenta)}
-h2.profi::after{background:linear-gradient(90deg,rgba(255,79,216,.6),transparent)}
-.profi-info{color:var(--text2);font-size:14px;margin:-6px 0 6px}
-h2.pruef{color:var(--lime);text-shadow:0 0 10px rgba(163,230,53,.6)}
-h2.pruef::before{background:var(--lime);box-shadow:0 0 10px var(--lime)}
-h2.pruef::after{background:linear-gradient(90deg,rgba(163,230,53,.6),transparent)}
-.abzug{font-size:12.5px;color:var(--amber)}
-.zeitmaschine{display:flex;gap:16px;align-items:flex-start;color:var(--text2);font-size:14.5px}
-.zeitmaschine p{margin:0}
-.zeitmaschine b{color:var(--text)}
-.uhr{width:54px;height:54px;flex:none;color:var(--lime);filter:drop-shadow(0 0 8px var(--lime))}
-.urteil{font:800 26px/1.3 var(--sans);color:#fff;margin:16px 0 8px;padding:12px 16px;border-left:4px solid var(--lime);
-background:rgba(163,230,53,.07);text-shadow:0 0 14px rgba(163,230,53,.45)}
+.t-wert{font:600 14px var(--sans);fill:var(--text)}
+.t-klein{font:12px var(--sans);fill:var(--text2)}
+.t-legende{font-size:12px;color:var(--text2);text-align:center;display:flex;gap:8px;align-items:center;justify-content:center}
+.gross{font:600 32px/1.1 var(--sans);letter-spacing:-.01em;text-align:center}
+.regeln{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.regel{display:flex;gap:12px;align-items:flex-start;background:var(--feld);border-radius:14px;padding:16px;font-size:14px;line-height:1.45;color:var(--text2)}
+.regel b{color:var(--text);font-weight:600}
+.regel .nr{font:600 20px/1 var(--sans);color:var(--kt);min-width:16px}
+a.link{color:var(--blau);text-decoration:none}
+a.link:hover{text-decoration:underline}
+.abzug{font-size:13px;color:var(--orange)}
+.zeitmaschine,.kopfzeile{display:flex;gap:18px;align-items:flex-start;color:var(--text2);font-size:15px}
+.zeitmaschine p,.kopfzeile p{margin:0}
+.zeitmaschine b,.kopfzeile b{color:var(--text)}
+.uhr,.kopfbild{width:48px;height:48px;flex:none;color:var(--k)}
+.urteil{font:600 28px/1.25 var(--sans);letter-spacing:-.015em;color:var(--text);margin:28px 0 12px}
+.urteil small{display:block;font:400 14px/1.45 var(--sans);letter-spacing:0;color:var(--text2);margin-top:6px}
 .urteil-saetze li{font-size:15px;color:var(--text2)}
-.duelle{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
-.duell{background:rgba(255,255,255,.03);border-top:3px solid var(--k);padding:10px 12px;display:flex;flex-direction:column;gap:8px}
-.dkopf span{display:block;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--text2)}
-.dkopf b{font:700 15px var(--sans);color:var(--text)}
+.duelle{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.duell{background:var(--feld);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.dkopf span{display:block;font-size:12px;color:var(--text2)}
+.dkopf b{font:600 15px var(--sans);color:var(--text)}
 .dzahl{display:flex;align-items:baseline;gap:8px}
-.dzahl b{font:800 40px/1 var(--mono);color:var(--k);text-shadow:0 0 14px color-mix(in srgb,var(--k) 60%,transparent)}
-.dzahl span{font:13px var(--mono);color:var(--text2)}
+.dzahl b{font:600 40px/1 var(--sans);letter-spacing:-.02em;color:var(--kg)}
+.dzahl span{font-size:13px;color:var(--text2)}
 .streifen{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:2px}
-.streifen i{height:20px;background:#1a2438;cursor:pointer}
-.streifen i.sieg{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,.6)}
-.streifen i.nieder{background:var(--red);opacity:.85}
-.streifen i:hover{outline:1px solid #fff}
-.streifen i.gelernt{background-image:repeating-linear-gradient(135deg,rgba(5,8,15,.62) 0 2px,transparent 2px 5px)}
-.qkarte.gelernt{background:repeating-linear-gradient(135deg,rgba(251,191,36,.09) 0 6px,rgba(255,255,255,.02) 6px 12px);border-color:rgba(251,191,36,.45)}
-.qlern{font:700 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px solid var(--amber);padding:0 4px;cursor:help}
-.schraffur{display:inline-block;width:22px;height:12px;vertical-align:-1px;border:1px solid var(--amber);
-background:repeating-linear-gradient(135deg,var(--amber) 0 2px,transparent 2px 5px)}
-.lernwarn{margin:14px 0 4px;padding:12px 16px;border:1px solid var(--amber);border-left:6px solid var(--amber);color:var(--text);
-font:600 16px/1.45 var(--sans);background:repeating-linear-gradient(135deg,rgba(251,191,36,.10) 0 12px,rgba(251,191,36,.03) 12px 24px)}
-.lernwarn b{display:block;color:var(--amber);font:800 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
-.lernwarn small{display:block;font:400 13.5px/1.5 var(--sans);color:var(--text2);margin-top:6px}
-.kacheln{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 12px}
-.kachel{background:rgba(255,255,255,.03);border-left:3px solid var(--k);padding:8px 12px}
-.kachel small{display:block;font:700 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k)}
-.kachel b{display:block;font:800 26px/1.2 var(--mono);color:var(--text)}
-.kachel span{font-size:12.5px;color:var(--text2)}
-.zeitstrahl{display:flex;flex-direction:column;gap:8px;margin-top:6px}
-.jahr{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:stretch}
-.jz{font:800 20px var(--mono);color:var(--cyan);display:grid;place-items:center;border-right:2px solid var(--cyan);text-shadow:0 0 10px rgba(34,211,238,.6)}
-.quartale{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.qkarte{background:rgba(255,255,255,.03);border:1px solid var(--line);padding:7px 9px}
-.qkopf{display:flex;align-items:center;gap:8px;font:700 12px var(--mono);color:var(--text2);margin-bottom:5px}
-.qkopf>span:first-child{letter-spacing:.12em}
-.qerg{font:800 15px var(--mono);margin-left:auto;cursor:help}
-.qvs{font:700 11px var(--mono);padding:1px 5px;border:1px solid currentColor;cursor:help;white-space:nowrap}
-.qvs.sieg{color:var(--green)}.qvs.nieder{color:var(--red)}
-.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-.chip{display:flex;flex-direction:column;align-items:center;gap:1px;padding:4px 2px;background:rgba(0,0,0,.25);border-bottom:2px solid var(--k)}
+.streifen i{height:18px;background:var(--fein);border-radius:3px;cursor:pointer}
+.streifen i.sieg{background:var(--gruen)}
+.streifen i.nieder{background:var(--rot);opacity:.85}
+.streifen i:hover{outline:2px solid var(--text);outline-offset:1px}
+.streifen i.gelernt{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.6) 0 2px,transparent 2px 5px)}
+.qkarte.gelernt{background:repeating-linear-gradient(135deg,rgba(178,80,0,.07) 0 6px,#fff 6px 12px);border-color:rgba(178,80,0,.35)}
+.qlern{font:600 10px/1.6 var(--sans);color:var(--orange);border:1px solid var(--orange);border-radius:980px;padding:0 6px;cursor:help}
+.schraffur{display:inline-block;width:22px;height:12px;vertical-align:-1px;border:1px solid var(--orange);border-radius:3px;
+background:repeating-linear-gradient(135deg,var(--orange) 0 2px,transparent 2px 5px)}
+.lernwarn{margin:20px 0 6px;padding:16px 18px;border-radius:14px;background:rgba(178,80,0,.07);color:var(--text);font:400 16px/1.47 var(--sans)}
+.lernwarn b{display:block;color:var(--orange);font:600 14px var(--sans);margin-bottom:4px}
+.lernwarn small{display:block;font:400 14px/1.5 var(--sans);color:var(--text2);margin-top:6px}
+.kacheln{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 16px}
+.kachel{background:var(--feld);border-radius:14px;padding:14px 16px}
+.kachel small{display:block;font-size:13px;font-weight:600;color:var(--kt)}
+.kachel b{display:block;font:600 26px/1.2 var(--sans);letter-spacing:-.01em;color:var(--text);margin:4px 0}
+.kachel span{font-size:13px;color:var(--text2)}
+.zeitstrahl{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.jahr{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:stretch}
+.jz{font:600 19px var(--sans);color:var(--text);display:grid;place-items:center;border-right:1px solid var(--linie)}
+.quartale{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.qkarte{background:#fff;border:1px solid var(--fein);border-radius:12px;padding:10px}
+.qkopf{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--text2);margin-bottom:6px}
+.qerg{font-size:15px;font-weight:600;margin-left:auto;cursor:help}
+.qvs{font:600 11px/1.6 var(--sans);padding:0 7px;border-radius:980px;border:1px solid currentColor;cursor:help;white-space:nowrap}
+.qvs.sieg{color:var(--gruen-t)}.qvs.nieder{color:var(--rot)}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.chip{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 2px;background:var(--feld);border-radius:10px}
 .chip .icon{width:20px;height:20px}
-.chip b{font:800 13px var(--mono);color:var(--k)}
-.chip span{font:11px var(--mono);color:var(--text2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.chip b{font-size:13px;font-weight:600;color:var(--kt)}
+.chip span{font-size:11px;color:var(--text2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .legende .icon{width:18px;height:18px}
-.liste.ehrlich li{padding-left:24px;margin:3px 0;color:var(--text2)}
-.liste.ehrlich li::before{content:"⚠";position:absolute;left:1px;color:var(--amber);font-size:13px;top:3px}
-.offline{margin:0 0 14px;padding:10px 16px;border:1px solid var(--amber);border-left:6px solid var(--amber);color:var(--amber);
-font:700 14px/1.45 var(--mono);letter-spacing:.04em;background:repeating-linear-gradient(135deg,rgba(251,191,36,.10) 0 12px,rgba(251,191,36,.03) 12px 24px)}
-.offline b{letter-spacing:.18em}
-.offline span{display:block;font:400 13px var(--sans);color:var(--text2);letter-spacing:0}
-h2.bilanz{color:var(--amber);text-shadow:0 0 10px rgba(251,191,36,.55)}
-h2.bilanz::before{background:var(--amber);box-shadow:0 0 10px var(--amber)}
-h2.bilanz::after{background:linear-gradient(90deg,rgba(251,191,36,.6),transparent)}
-h2.lernen{color:var(--violet);text-shadow:0 0 10px rgba(139,156,255,.6)}
-h2.lernen::before{background:var(--violet);box-shadow:0 0 10px var(--violet)}
-h2.lernen::after{background:linear-gradient(90deg,rgba(139,156,255,.6),transparent)}
-h3.titel.unter{margin-top:18px}
-.kopfzeile{display:flex;gap:16px;align-items:flex-start;color:var(--text2);font-size:14.5px}
-.kopfzeile p{margin:0}
-.kopfzeile b{color:var(--text)}
-.kopfbild{width:54px;height:54px;flex:none;color:var(--k);filter:drop-shadow(0 0 8px var(--k))}
-.urteil.gelb{border-left-color:var(--amber);background:rgba(251,191,36,.07);text-shadow:0 0 14px rgba(251,191,36,.4)}
-.urteil.lila{border-left-color:var(--violet);background:rgba(139,156,255,.08);text-shadow:0 0 14px rgba(139,156,255,.45)}
-.urteil.gruen{border-left-color:var(--green);background:rgba(52,211,153,.08);text-shadow:0 0 14px rgba(52,211,153,.45)}
-.urteil small{display:block;font:400 13px var(--mono);color:var(--text2);text-shadow:none;margin-top:4px}
-.bigtext{font-size:15.5px;color:var(--text);margin:6px 0 12px}
-.kachel.leer b{color:var(--muted)}
-.tbkarte{background:rgba(255,255,255,.03);border:1px solid var(--line);padding:12px 14px;margin-top:6px}
-.tbkopf{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:8px}
-.tbkopf span{font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.liste.ehrlich li{padding-left:24px;margin:4px 0;color:var(--text2)}
+.liste.ehrlich li::before{content:"⚠";position:absolute;left:1px;color:var(--orange);font-size:13px;top:4px}
+.offline{margin:24px 0 0;padding:14px 18px;border-radius:14px;background:rgba(178,80,0,.08);color:var(--orange);font:600 15px/1.45 var(--sans)}
+.offline b{font-weight:700}
+.offline span{display:block;font:400 14px var(--sans);color:var(--text2)}
+.offline.schnell{background:rgba(0,113,227,.07);color:var(--blau)}
+.bigtext{font-size:17px;color:var(--text);margin:8px 0 16px}
+.kachel.leer b{color:var(--text2)}
+.tbkarte{background:var(--feld);border-radius:14px;padding:16px 18px;margin-top:8px}
+.tbkopf{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:10px}
+.tbkopf span{font-size:15px;font-weight:600;color:var(--text)}
 .tbkopf small{font-size:13px;color:var(--text2)}
 .tbkarte .chips{max-width:420px}
-.meilen{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:14px;position:relative}
-.meilen::before{content:"";position:absolute;left:12.5%;right:12.5%;top:17px;height:3px;background:#22304d}
+.tbkarte .chip{background:#fff}
+.meilen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:18px;position:relative}
+.meilen::before{content:"";position:absolute;left:12.5%;right:12.5%;top:17px;height:2px;background:var(--linie)}
 .mk{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;text-align:center}
-.mk i{width:36px;height:36px;display:grid;place-items:center;font:800 14px var(--mono);font-style:normal;color:var(--muted);
-background:var(--panel);border:2px solid #2a3a58;transform:rotate(45deg);margin-bottom:6px}
-.mk i em{font-style:normal;display:inline-block;transform:rotate(-45deg)}
-.mk b{font:700 13px var(--mono);color:var(--text)}
-.mk span{font:12px var(--mono);color:var(--text2)}
-.mk.fertig i{color:#05080f;background:var(--amber);border-color:var(--amber);box-shadow:0 0 10px rgba(251,191,36,.6)}
-.mk.fertig.sieg i{background:var(--green);border-color:var(--green)}
-.mk.fertig.nieder i{background:var(--red);border-color:var(--red)}
+.mk i{width:36px;height:36px;display:grid;place-items:center;font:600 14px var(--sans);font-style:normal;color:var(--text2);
+background:#fff;border:2px solid var(--linie);border-radius:50%;margin-bottom:6px}
+.mk i em{font-style:normal}
+.mk b{font-size:13px;font-weight:600;color:var(--text)}
+.mk span{font-size:12px;color:var(--text2)}
+.mk.fertig i{color:#fff;background:var(--orange);border-color:var(--orange)}
+.mk.fertig.sieg i{background:var(--gruen-t);border-color:var(--gruen-t)}
+.mk.fertig.nieder i{background:var(--rot);border-color:var(--rot)}
 table.tagebuch{width:100%;border-collapse:collapse;font-size:13px}
-table.tagebuch th{color:var(--amber);font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:6px 8px;border-bottom:1px solid var(--amber)}
-table.tagebuch td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle;font-family:var(--mono)}
+table.tagebuch th{color:var(--text2);font:600 12px var(--sans);text-align:left;padding:8px;border-bottom:1px solid var(--linie)}
+table.tagebuch td{padding:8px;border-bottom:1px solid var(--fein);vertical-align:middle}
 table.tagebuch td.dat{white-space:nowrap;color:var(--text)}
 table.tagebuch td b{display:block;font-size:14px}
 table.tagebuch td span{font-size:11px}
-table.tagebuch td span.sieg{color:var(--green)}table.tagebuch td span.nieder{color:var(--red)}
-table.tagebuch td.wartet{color:var(--muted);font-size:12px}
+table.tagebuch td span.sieg{color:var(--gruen-t)}table.tagebuch td span.nieder{color:var(--rot)}
+table.tagebuch td.wartet{color:var(--text2);font-size:12px}
 table.tagebuch .chips{min-width:230px}
-.zwei.lernen{margin-top:14px;align-items:start}
-.lzeile{display:grid;grid-template-columns:190px 1fr;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid rgba(28,42,68,.6)}
-.lzeile.geaendert .lname{color:var(--cyan)}
+.zwei.lernen{margin-top:18px;align-items:start}
+.lzeile{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--fein)}
+.lzeile.geaendert .lname{color:var(--blau);font-weight:600}
 .lname{font-size:13px;color:var(--text2)}
 .lbars{display:grid;gap:3px}
 .lb{display:grid;grid-template-columns:1fr 78px;gap:8px;align-items:center;cursor:default}
-.lb i{display:block;height:9px;min-width:2px;font-style:normal}
-.lb.alt i{background:#5b6b8c}
-.lb.neu i{background:linear-gradient(90deg,rgba(34,211,238,.45),var(--cyan));box-shadow:0 0 6px rgba(34,211,238,.5)}
-.lb span{font:700 12px var(--mono);color:var(--text);text-align:right;white-space:nowrap}
-.lq{display:inline-block;width:14px;height:9px}
-.lq.alt{background:#5b6b8c}.lq.neu{background:var(--cyan)}
-.lzeit{display:flex;gap:3px;margin:4px 0 12px;height:30px}
-.lz{display:flex;align-items:center;justify-content:center;font:700 11.5px var(--mono);color:#05080f;letter-spacing:.04em;overflow:hidden;white-space:nowrap;cursor:help}
-.lz.training{background:var(--cyan)}
-.lz.abstand{background:repeating-linear-gradient(135deg,#2a3a58 0 6px,#1a2438 6px 12px);color:var(--text);font-size:10px;letter-spacing:0}
-.lz.bestaetigung{background:var(--lime)}
+.lb i{display:block;height:8px;min-width:2px;border-radius:4px;font-style:normal}
+.lb.alt i{background:#c7c7cc}
+.lb.neu i{background:var(--blau)}
+.lb span{font-size:12px;font-weight:600;color:var(--text);text-align:right;white-space:nowrap}
+.lq{display:inline-block;width:14px;height:8px;border-radius:4px}
+.lq.alt{background:#c7c7cc}.lq.neu{background:var(--blau)}
+.lzeit{display:flex;gap:3px;margin:6px 0 14px;height:30px}
+.lz{display:flex;align-items:center;justify-content:center;font:600 12px var(--sans);color:#fff;overflow:hidden;white-space:nowrap;cursor:help;border-radius:8px}
+.lz.training{background:var(--blau)}
+.lz.abstand{background:repeating-linear-gradient(135deg,#d2d2d7 0 6px,#e8e8ed 6px 12px);color:var(--text);font-size:10px}
+.lz.bestaetigung{background:var(--gruen-t)}
 .ltests{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ltest{background:rgba(255,255,255,.03);border-top:3px solid var(--violet);padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.ltest{background:var(--feld);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .ltkopf{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.ltkopf b{font:700 14px var(--sans)}
-.ltest .lzeile{grid-template-columns:86px 1fr}
+.ltkopf b{font:600 15px var(--sans)}
+.ltest .lzeile{grid-template-columns:86px minmax(0,1fr)}
 .ltest .lb{grid-template-columns:1fr 48px}
-.lrausch{margin-top:4px;padding-top:6px;border-top:1px dashed rgba(139,156,255,.35);cursor:help}
-.lrkopf{display:flex;justify-content:space-between;font-size:12.5px;color:var(--text2)}
-.lrkopf b{font:700 12px var(--mono)}.lrkopf b.ja{color:var(--green)}.lrkopf b.nein{color:var(--red)}
-.lmeter{position:relative;height:10px;background:rgba(255,255,255,.06);margin:4px 0}
-.lmeter i{position:absolute;left:0;top:0;bottom:0}.lmeter i.ja{background:var(--green)}.lmeter i.nein{background:#5b6b8c}
-.lmeter u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--amber);box-shadow:0 0 6px var(--amber)}
-.lrtext{font:12px var(--mono);color:var(--text2)}
-.ljahre{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:12.5px;color:var(--text2)}
+.lrausch{margin-top:4px;padding-top:8px;border-top:1px dashed var(--linie);cursor:help}
+.lrkopf{display:flex;justify-content:space-between;font-size:13px;color:var(--text2)}
+.lrkopf b{font-size:13px;font-weight:600}.lrkopf b.ja{color:var(--gruen-t)}.lrkopf b.nein{color:var(--rot)}
+.lmeter{position:relative;height:8px;background:var(--fein);border-radius:4px;margin:6px 0}
+.lmeter i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}.lmeter i.ja{background:var(--gruen)}.lmeter i.nein{background:#aeaeb2}
+.lmeter u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--orange)}
+.lrtext{font-size:12px;color:var(--text2)}
+.ljahre{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:13px;color:var(--text2)}
 .ljahre span{margin-right:4px}
 .lj{display:inline-block;width:12px;height:12px;border-radius:50%;cursor:help}
-.lj.besser{background:var(--green)}.lj.gleich{background:#5b6b8c}.lj.schlechter{background:var(--red)}
-.badge{font:700 11px var(--mono);padding:2px 7px;border:1px solid currentColor;white-space:nowrap}
-.kb{display:inline-flex;align-items:center;gap:4px;font:700 10.5px/1.5 var(--mono);padding:0 5px;white-space:nowrap;vertical-align:middle;letter-spacing:.02em}
-.kb.ja{color:#9cc2ff;border:1px solid rgba(79,140,255,.55);background:rgba(29,79,196,.16)}
-.kb.nein{color:var(--muted);border:1px dashed #5b6b86}
+.lj.besser{background:var(--gruen)}.lj.gleich{background:#aeaeb2}.lj.schlechter{background:var(--rot)}
+.badge{font:600 11px/1.6 var(--sans);padding:1px 8px;border-radius:980px;border:1px solid currentColor;white-space:nowrap}
+.kb{display:inline-flex;align-items:center;gap:4px;font:600 11px/1.6 var(--sans);padding:0 7px;border-radius:980px;white-space:nowrap;vertical-align:middle}
+.kb.ja{color:#0058b0;background:rgba(0,113,227,.09)}
+.kb.nein{color:var(--text2);border:1px dashed #aeaeb2}
 .kb .euf{width:16px;height:11px;flex:none}
-.stufe .kb{margin:1px 0 2px;font-size:9.5px;padding:0 3px}
-.avgl{margin-top:8px;padding:6px 8px;border:1px dashed #3a4a66;opacity:.8;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
-.avgl-t{font-size:12px;color:var(--muted);width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.vchip{font:700 12px var(--mono);color:var(--muted);border:1px solid #3a4a66;padding:0 6px;cursor:help;white-space:nowrap}
-.vchip i{font-style:normal;font-weight:400;opacity:.8}
-.badge.gruen{color:var(--green)}.badge.rot{color:var(--red)}.badge.grau{color:var(--muted)}
-table.lwerte{width:100%;border-collapse:collapse;font:12px var(--mono);color:var(--text2)}
-table.lwerte th{font-weight:700;text-align:right;color:var(--text2);padding:2px 4px}
+.stufe .kb{margin:1px 0 2px;font-size:9.5px;padding:0 4px}
+.avgl{margin-top:10px;padding:8px 10px;border:1px dashed var(--linie);border-radius:10px;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.avgl-t{font-size:12px;color:var(--text2);width:100%;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.vchip{font:600 12px/1.6 var(--sans);color:var(--text2);border:1px solid var(--linie);border-radius:980px;padding:0 8px;cursor:help;white-space:nowrap}
+.vchip i{font-style:normal;font-weight:400}
+.badge.gruen{color:var(--gruen-t)}.badge.rot{color:var(--rot)}.badge.grau{color:var(--text2)}
+table.lwerte{width:100%;border-collapse:collapse;font-size:12px;color:var(--text2)}
+table.lwerte th{font-weight:600;text-align:right;color:var(--text2);padding:2px 4px}
 table.lwerte td{text-align:right;padding:2px 4px;color:var(--text);white-space:nowrap}
-table.lwerte td:first-child{text-align:left;color:var(--text2);font-family:var(--sans);white-space:normal}
-.liste-klein{margin:2px 0 0;padding-left:16px;font-size:12px;color:var(--amber)}
-.lverlauf{display:flex;flex-wrap:wrap;gap:3px;margin-top:8px;align-items:center}
-.lverlauf span{font-size:12.5px;color:var(--muted);margin-right:6px}
-.lverlauf i{width:16px;height:16px;background:#3a4a68;cursor:help}
-.lverlauf i.zurueck{background:var(--amber);box-shadow:0 0 6px rgba(251,191,36,.5)}
-.lverlauf i.sieg{background:var(--green);box-shadow:0 0 6px rgba(52,211,153,.6)}
-h2.abteil{color:#ff9f43;text-shadow:0 0 10px rgba(255,159,67,.55)}
-h2.abteil::before{background:#ff9f43;box-shadow:0 0 10px #ff9f43}
-h2.abteil::after{background:linear-gradient(90deg,rgba(255,159,67,.6),transparent)}
-.urteil.orange{border-left-color:#ff9f43;background:rgba(255,159,67,.08);text-shadow:0 0 14px rgba(255,159,67,.4)}
-.abteilungen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+table.lwerte td:first-child{text-align:left;color:var(--text2);white-space:normal}
+.liste-klein{margin:2px 0 0;padding-left:16px;font-size:12px;color:var(--orange)}
+.lverlauf{display:flex;flex-wrap:wrap;gap:3px;margin-top:10px;align-items:center}
+.lverlauf span{font-size:13px;color:var(--text2);margin-right:6px}
+.lverlauf i{width:14px;height:14px;border-radius:3px;background:#d2d2d7;cursor:help}
+.lverlauf i.zurueck{background:#c69026}
+.lverlauf i.sieg{background:var(--gruen)}
+.abteilungen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
 .abteil>.frame{height:100%}
 .abteil.breit{grid-column:1/-1}
-.abteil .inner{display:flex;flex-direction:column;gap:10px}
+.abteil .inner{display:flex;flex-direction:column;gap:14px}
 .akopf{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .aicons{display:flex;gap:4px}
 .aicons span{color:var(--k)}
-.aname{font:800 16px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k);text-shadow:0 0 10px color-mix(in srgb,var(--k) 60%,transparent)}
-.abadge{margin-left:auto;font:700 11.5px var(--mono);letter-spacing:.06em;padding:3px 8px;border:1px solid currentColor;max-width:100%}
-.abadge.im{color:var(--green);background:rgba(52,211,153,.08);box-shadow:0 0 8px rgba(52,211,153,.35)}
-.abadge.nicht{color:var(--muted)}
-.ateile{display:grid;grid-template-columns:1fr;gap:16px}
-.abteil.breit .ateile{grid-template-columns:1fr 1fr;gap:22px}
-.ateil{display:flex;flex-direction:column;gap:8px;min-width:0}
-.aklasse{display:flex;align-items:center;gap:8px;font:700 12.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--k);
-border-bottom:1px solid var(--line);padding-bottom:4px}
+.aname{font:600 21px/1.24 var(--sans);letter-spacing:-.01em;color:var(--text)}
+.abadge{margin-left:auto;font:600 12px/1.5 var(--sans);padding:3px 10px;border-radius:980px;max-width:100%}
+.abadge.im{color:var(--gruen-t);background:rgba(29,138,58,.1)}
+.abadge.nicht{color:var(--text2);background:var(--feld)}
+.ateile{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.abteil.breit .ateile{grid-template-columns:1fr 1fr;gap:28px}
+.ateil{display:flex;flex-direction:column;gap:10px;min-width:0}
+.aklasse{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--kt);border-bottom:1px solid var(--fein);padding-bottom:6px}
 .aklasse .icon{width:22px;height:22px}
-.podest{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;align-items:end;height:150px;padding:0 4px;border-bottom:2px solid var(--line);width:100%;max-width:440px;margin:0 auto}
+.podest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end;height:150px;padding:0 4px;border-bottom:1px solid var(--linie);width:100%;max-width:440px;margin:0 auto}
 .stufe{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0;cursor:help}
 .stufe>*{flex-shrink:0}
-.stufe .block{width:100%;display:grid;place-items:center;background:linear-gradient(180deg,color-mix(in srgb,var(--kk,var(--k)) 55%,transparent),color-mix(in srgb,var(--kk,var(--k)) 14%,transparent));
-border-top:3px solid var(--kk,var(--k));clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}
+.stufe .block{width:100%;display:grid;place-items:center;background:color-mix(in srgb,var(--kk,var(--k)) 20%,#fff);
+border-top:3px solid var(--kk,var(--k));border-radius:8px 8px 0 0}
 .stufe.s1 .block{height:62px}.stufe.s2 .block{height:44px}.stufe.s3 .block{height:30px}
-.stufe .block b{font:800 18px var(--mono);color:#05080f}
+.stufe .block b{font:600 18px var(--sans);color:var(--text)}
 .stufe.s3 .block b{font-size:15px}
-.stufe.frei .block{background:#141e33;border-top-color:#2a3a58}
-.stufe.frei .block b{color:var(--muted)}
-.pticker{font:800 13.5px var(--mono);color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-.pscore{font:700 12px var(--mono);color:var(--text2);margin-bottom:3px}
+.stufe.frei .block{background:var(--feld);border-top-color:var(--linie)}
+.stufe.frei .block b{color:var(--text2)}
+.pticker{font-size:14px;font-weight:600;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.pscore{font-size:12px;color:var(--text2);margin-bottom:3px}
 .marken{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;min-height:18px;margin-bottom:2px}
-.mpaket,.mtipp{font:700 10.5px var(--mono);padding:0 4px;white-space:nowrap}
-.mpaket{color:#05080f;background:var(--green);box-shadow:0 0 8px rgba(52,211,153,.6)}
-.mtipp{color:#ff9f43;border:1px solid #ff9f43}
-.stufe.impaket .block{box-shadow:0 0 0 1px var(--green) inset;filter:drop-shadow(0 0 8px rgba(52,211,153,.55))}
-.aliste{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.aliste li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;font-size:13px}
-.aliste .pl{font:800 14px var(--mono);color:var(--k);text-align:center}
-.aliste .an{font-weight:700;color:var(--text);line-height:1.3}
-.aliste .ast{color:var(--lime);font:12px var(--mono)}
+.mpaket,.mtipp{font:600 10.5px/1.6 var(--sans);padding:0 6px;border-radius:980px;white-space:nowrap}
+.mpaket{color:#fff;background:var(--gruen-t)}
+.mtipp{color:var(--orange);border:1px solid var(--orange)}
+.stufe.impaket .block{box-shadow:inset 0 0 0 2px var(--gruen)}
+.aliste{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.aliste li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;align-items:start;font-size:14px}
+.aliste .pl{font-size:15px;font-weight:600;color:var(--kt);text-align:center}
+.aliste .an{font-weight:600;color:var(--text);line-height:1.35}
+.aliste .ast{color:var(--gruen-t);font-size:12px}
 .aliste .abzug{font-size:12px}
-.atipp{background:rgba(255,159,67,.06);border-left:3px solid #ff9f43;padding:8px 10px;font-size:13px;color:var(--text2)}
-.atipp.leer{background:rgba(255,255,255,.02);border-left-color:#2a3a58;color:var(--muted)}
-.atipp p{margin:4px 0;color:var(--text)}
+.atipp{background:rgba(178,80,0,.06);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--text2)}
+.atipp.leer{background:var(--feld);color:var(--text2)}
+.atipp p{margin:6px 0;color:var(--text);font-size:14px}
 .atkopf{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
-.atkopf b{color:#ff9f43;font-family:var(--mono);letter-spacing:.04em}
-.atkopf small{color:var(--text2);font:12px var(--mono)}
-.atbadges{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.sterne{color:var(--amber);letter-spacing:1px;font-size:15px;text-shadow:0 0 6px rgba(251,191,36,.6)}
-.sterne i{font-style:normal;color:#2a3a58;text-shadow:none}
-.aregel{font:12px var(--mono);color:var(--muted)}
-.aregel.an{color:var(--amber)}
-.offline.schnell{border-color:var(--cyan);color:var(--cyan);background:repeating-linear-gradient(135deg,rgba(34,211,238,.10) 0 12px,rgba(34,211,238,.03) 12px 24px)}
+.atkopf b{color:var(--orange);font-weight:600}
+.atkopf small{color:var(--text2);font-size:12px}
+.atbadges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.sterne{color:#9a6b12;letter-spacing:1px;font-size:15px}
+.sterne i{font-style:normal;color:#c7c7cc}
+.aregel{font-size:12px;color:var(--text2)}
+.aregel.an{color:var(--orange)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle,.abteilungen,.abteil.breit .ateile{grid-template-columns:minmax(0,1fr)}.paket{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.zeit{text-align:left}
-.kacheln,.quartale,.ltests{grid-template-columns:repeat(2,minmax(0,1fr))}.lzeile{grid-template-columns:140px minmax(0,1fr)}}
+@media (max-width:1000px){.karten,.zwei,.drei,.einfach,.regeln,.duelle,.abteilungen,.abteil.breit .ateile{grid-template-columns:minmax(0,1fr)}.paket{grid-template-columns:minmax(0,1fr)}
+.kacheln,.quartale,.ltests{grid-template-columns:repeat(2,minmax(0,1fr))}.lzeile{grid-template-columns:140px minmax(0,1fr)}
+.regeln{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Handy: alles in eine Spalte, breite Diagramme/Tabellen seitlich wischbar statt Seite sprengen */
-@media (max-width:600px){.wrap{padding:16px 12px 50px}.frame>.inner{padding:14px 14px}.jahr{grid-template-columns:minmax(0,1fr);gap:6px}.jz{place-items:start;border-right:0;border-bottom:2px solid var(--cyan);font-size:17px;padding-bottom:2px}.quartale{gap:8px}.qkopf{flex-wrap:wrap;gap:3px 8px}.qkarte{padding:6px 7px}.pick{grid-template-columns:46px minmax(0,1fr);gap:4px 12px}.pick>div:last-child{grid-column:1/-1}.pick .pz{font-size:34px}.ltests{grid-template-columns:minmax(0,1fr)}.lzeile{grid-template-columns:118px minmax(0,1fr)}.lz{display:block;line-height:30px;text-align:center;text-overflow:ellipsis;padding:0 3px;font-size:10px;letter-spacing:0}.chartwrap .chart{min-width:640px}.chartwrap .chart.heat{min-width:600px}.chartwrap::before,.tabwrap::before{content:"◂ seitlich wischen ▸";position:sticky;left:0;display:block;width:max-content;font:700 10.5px var(--mono);letter-spacing:.14em;color:var(--cyan);opacity:.75;padding:2px 0 6px}}
-@media print{body::after{display:none}}
+@media (max-width:600px){body{font-size:16px}.wrap{padding:0 16px 64px}.tb-in{padding:0 0 0 16px;gap:16px}.tb-logo{font-size:17px}.tb-links{gap:18px;padding-right:28px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+header.hero{padding:44px 0 0}.top{margin-bottom:28px;gap:12px}.logo{font-size:36px}.mission{font-size:17px;margin-top:8px}
+.status{gap:6px 18px;font-size:13px}.sprung{gap:8px}.sprung a{font-size:13px;padding:7px 14px}
+h2{font-size:28px;margin:64px 0 20px}h2 small{font-size:16px}h2.profi{margin-top:72px;padding-top:44px}.profi-info{font-size:16px;margin-top:-8px}.profi-info+h2{margin-top:48px}
+h3.titel{font-size:19px}.frame>.inner{padding:20px 18px}.karte .inner{padding:20px 18px}.urteil{font-size:22px}
+.regeln{grid-template-columns:minmax(0,1fr)}.einfach{gap:12px}.uhr,.kopfbild{width:36px;height:36px}.zeitmaschine,.kopfzeile{gap:12px}.kachel{padding:12px}.kachel span{font-size:12px}.kachel b{font-size:23px}.anteil b{font-size:42px}.lvl b{font-size:26px}
+.jahr{grid-template-columns:minmax(0,1fr);gap:6px}.jz{place-items:start;border-right:0;border-bottom:1px solid var(--linie);font-size:17px;padding-bottom:2px}
+.quartale{gap:8px}.qkopf{flex-wrap:wrap;gap:3px 8px}.qkarte{padding:8px}.pick{grid-template-columns:44px minmax(0,1fr);gap:4px 12px}.pick>div:last-child{grid-column:1/-1}.pick .pz{font-size:34px}
+.ltests{grid-template-columns:minmax(0,1fr)}.lzeile{grid-template-columns:118px minmax(0,1fr)}
+.lz{display:block;line-height:30px;text-align:center;text-overflow:ellipsis;padding:0 3px;font-size:10px}
+.chartwrap .chart{min-width:640px}.chartwrap .chart.heat{min-width:600px}
+.chartwrap::before,.tabwrap::before{content:"‹ seitlich wischen ›";position:sticky;left:0;display:block;width:max-content;font-size:12px;color:var(--text2);padding:0 0 8px}
+.system{margin-top:64px}}
+@media print{.topbar{position:static}}
 """
 
 JS = """
@@ -2148,14 +2131,15 @@ document.querySelectorAll('table.alle th').forEach(function(th,i){
 
 
 def panel(inhalt, farbe="var(--cyan)", glow=True, extra_klasse=""):
-    return (f'<div class="{"glow " if glow else ""}{extra_klasse}" style="--k:{farbe}"><div class="frame cut">'
-            f'<div class="inner cut">{inhalt}</div></div></div>')
+    """glow bleibt als Parameter (Aufrufer), hat im ruhigen Stil keine Wirkung mehr."""
+    return (f'<div class="{extra_klasse}" style="--k:{farbe}"><div class="frame">'
+            f'<div class="inner">{inhalt}</div></div></div>')
 
 
 def klasse_legende():
     return '<div class="legende">' + "".join(
         f'<span><svg viewBox="0 0 14 14">{form_svg(i["form"], 7, 7, 4.6, i["farbe"])}</svg>{e(i["name"])}</span>'
-        for i in KLASSEN_INFO.values()) + '<span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Empfehlung</span></div>'
+        for i in KLASSEN_INFO.values()) + '<span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#1d1d1f" stroke-width="1.5"/></svg>Empfehlung</span></div>'
 
 
 def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
@@ -2191,11 +2175,11 @@ def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
               f'(5 000 Verläufe aus den Kursbewegungen seit {datum(m.get("basis_von", ""))})</div></div>')
     var_m = z.get("var95_1m")
     return f"""
-<div class="karte glow fade d{nr}{' nr1' if nr == 1 else ''}" style="--k:{info['farbe']}">
- <div class="frame cut" style="height:100%"><div class="inner cut">
+<div class="karte d{nr}{' nr1' if nr == 1 else ''}" style="--k:{info['farbe']}">
+ <div class="frame" style="height:100%"><div class="inner">
   <div class="kopf"><div class="rang">#{nr}</div>{icon(z['klasse'])}
    <div><div class="klasse">{e(info['name'])}</div><div class="ticker">{e(t)} · {e(z['region'])}</div>{kauf_badge(b)}</div>
-   <div class="lvl">LEVEL{hilfe("score")}<b>{zahl(final[t]['score'], 0)}</b>Note / 100</div></div>
+   <div class="lvl">Level{hilfe("score")}<b>{zahl(final[t]['score'], 0)}</b>Note / 100</div></div>
   <h3 class="name">{e(z['name'])}</h3>
   <div class="anteil"><b>{anteil} %</b><span>Anteil im Paket<br>erlaubt: höchstens {b['max_anteil']} %</span></div>
   <div class="stats">{stats}</div>{abzug}
@@ -2208,7 +2192,7 @@ def karte_html(nr, t, anteil, kz, bw, sz, final, pro, contra, profil):
    <div>Läuft mit Weltmarkt{hilfe("beta")}<b>{zahl(z['beta'], 2)}</b></div>
   </div>
   {hp}{mc}
-  <div class="box" style="--k:var(--lime)"><h4>Stärken</h4><ul class="liste plus">{''.join(f'<li>{e(x)}</li>' for x in pro)}</ul></div>
+  <div class="box" style="--k:var(--gruen)"><h4>Stärken</h4><ul class="liste plus">{''.join(f'<li>{e(x)}</li>' for x in pro)}</ul></div>
   <div class="box" style="--k:var(--red)"><h4>Schwächen</h4><ul class="liste minus">{''.join(f'<li>{e(x)}</li>' for x in contra)}</ul></div>
   <div class="notiz">Nachrichten-Stimmung: <b>{b.get('stimmung', 0):+d}</b> (Skala −2 bis +2) · {e(b.get('recherche_notiz') or '')}</div>
  </div></div>
@@ -2235,14 +2219,15 @@ def paket_html(paket, gewaehlt, w, kz, profil):
     zeilen = ""
     for a in gewaehlt:
         zeilen += f"<tr><th>{e(a.replace('-USD', ''))}</th>" + "".join(
-            f'<td style="background:{farbe_korr(bewertung.korrelation(kz, a, b))}">{zahl(bewertung.korrelation(kz, a, b), 2)}</td>'
+            f'<td style="background:color-mix(in srgb,{farbe_korr(bewertung.korrelation(kz, a, b))} 55%,#fff)">'
+            f'{zahl(bewertung.korrelation(kz, a, b), 2)}</td>'
             for b in gewaehlt) + "</tr>"
     mc_txt = (f"{euro(start*m['p5'])} / {euro(start*m['p50'])} / {euro(start*m['p95'])}" if m else "–")
     inhalt = f"""
  <div class="paket">
   <div>{svg_gauge(k['vola_pa'])}</div>
   <div class="werte">
-   <div class="wert health"><small>LEBENSBALKEN{hilfe("verlust")} · größter Verlust des Pakets bisher (vom {datum(k['drawdown_hoch'])} bis {datum(k['drawdown_tief'])})</small>
+   <div class="wert health"><small>Lebensbalken{hilfe("verlust")} · größter Verlust des Pakets bisher (vom {datum(k['drawdown_hoch'])} bis {datum(k['drawdown_tief'])})</small>
      <b class="neg">{pct(k['max_drawdown'])}</b> <span class="notiz">→ von {euro(start)} wären zwischendurch {euro(start*rest)} übrig gewesen</span>
      <div class="hp"><i style="width:{rest*100:.0f}%"></i></div></div>
    <div class="wert"><small>Ø Gewinn pro Jahr (Rückblick){hilfe("rendite")}</small><b class="{'pos' if k['rendite_pa'] >= 0 else 'neg'}">{pct(k['rendite_pa'])}</b></div>
@@ -2281,7 +2266,7 @@ def tabelle_html(kz, bw, gewaehlt):
         z, b = kz["anlagen"][t], bw["anlagen"][t]
         info = KLASSEN_INFO[z["klasse"]]
         if t in gewaehlt:
-            status, cls = '<span class="tag" style="color:var(--lime)">EMPFOHLEN</span>', "empf"
+            status, cls = '<span class="tag" style="color:var(--gruen-t)">EMPFOHLEN</span>', "empf"
         elif b["ausgeschlossen"]:
             status, cls = f'<span class="tag" style="color:var(--muted)" title="{e(b["grund"])}">AUSGESCHLOSSEN</span>', "aus"
         elif b.get("nur_vergleich"):
@@ -2449,13 +2434,13 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
     beginn = max(ende - np.timedelta64(int(365.25 * 5), "D"), paket["tage"][0])
     m = paket["tage"] >= beginn
     serien = [{"name": "Paket (alle 3 zusammen)", "kurz": "PAKET", "farbe": PAKET_FARBE, "x": paket["tage"][m],
-               "y": paket["wert"][m] / paket["wert"][m][0] * 100, "dick": 3.2}]
+               "y": paket["wert"][m] / paket["wert"][m][0] * 100, "dick": 2.6}]
     for t in gewaehlt:
         k = kurse[t]
         mm = k["tage"] >= beginn
         serien.append({"name": kz["anlagen"][t]["name"], "kurz": t.replace("-USD", ""),
                        "farbe": KLASSEN_INFO[kz["anlagen"][t]["klasse"]]["farbe"],
-                       "x": k["tage"][mm], "y": k["preise"][mm] / k["preise"][mm][0] * 100, "dick": 2})
+                       "x": k["tage"][mm], "y": k["preise"][mm] / k["preise"][mm][0] * 100, "dick": 1.8})
     bench = kz.get("benchmark", "URTH")
     if bench in kurse:
         k = kurse[bench]
@@ -2477,22 +2462,21 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RisikoWerk – Bericht {jetzt:%d.%m.%Y}</title><style>{CSS}</style></head>
 <body><div id="tip" role="tooltip"></div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/>
-<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>
+<nav class="topbar" aria-label="Seiten"><div class="tb-in"><a class="tb-logo" href="start.html">RisikoWerk</a>
+ <div class="tb-links"><a class="zentrale" href="start.html">Ergebnisse</a><a href="bericht.html" aria-current="page">Dashboard</a><a class="zentrale" href="laender.html">Länder-Radar</a><a class="zentrale" href="firmen.html">Firmen-Radar</a><a class="zentrale" href="../agenten/zentrale.html">Agenten-Zentrale</a><a class="zentrale" href="../erklaerung.html">So funktioniert's</a></div></div></nav>
 <div class="wrap">
  {offline_banner(status)}
- <header>
+ <header class="hero">
   <div class="top">
-   <div><h1 class="logo">RISIKO<span>WERK</span></h1><div class="mission">Mission: Marktanalyse · Profil „{e(profil['name'])}“</div></div>
-   <div class="zeit"><b>{jetzt:%d.%m.%Y}</b>{jetzt:%H:%M} Uhr · Kurse bis {datum(kurse_bis)}<br><a class="zentrale" href="../agenten/zentrale.html">▸ Agenten-Zentrale</a><a class="zentrale" href="laender.html">◈ Länder-Radar</a><a class="zentrale" href="../erklaerung.html">? So funktioniert's</a></div>
+   <div><h1 class="logo">Risiko<span>Werk</span></h1><div class="mission">Mission: Marktanalyse · Profil „{e(profil['name'])}“</div></div>
+   <div class="zeit"><b>{jetzt:%d.%m.%Y}</b>{jetzt:%H:%M} Uhr · Kurse bis {datum(kurse_bis)}</div>
   </div>
-  {panel(f'''<div class="status"><span class="on">SYSTEME ONLINE</span>
+  {panel(f'''<div class="status"><span class="on">Systeme online</span>
    <span><b>{n_geladen}</b>/{n_anlagen} Anlagen gescannt</span><span><b>{n_bewertet}</b> bewertet</span>
    <span><b>{n_rech}</b>/5 Recherche-Module · <b>{n_quellen}</b> Quellen</span>
    <span><b>{zahl((mc or {}).get('pfade', 0), 0)}</b> Zukunfts-Simulationen</span>
    <span><b>{n_fehl}</b> Ausfälle</span><span>Währung <b>EUR</b></span></div>''', glow=False)}
-  <nav class="sprung"><a href="#einfach">▸ Einfach erklärt</a><a href="#abteilungen">▸ Abteilungen</a><a href="#pruefung">▸ Prüf-Abteilung</a><a href="#bilanz">▸ Bilanz</a><a href="#gelernt">▸ Gelernt</a><a href="#profi">▸ Profi-Details</a><a href="#tabelle">▸ Alle Anlagen</a></nav>
+  <nav class="sprung"><a href="#einfach">Einfach erklärt</a><a href="#abteilungen">Abteilungen</a><a href="#pruefung">Prüf-Abteilung</a><a href="#bilanz">Bilanz</a><a href="#gelernt">Gelernt</a><a href="#profi">Profi-Details</a><a href="#tabelle">Alle Anlagen</a></nav>
  </header>
 
  <h2 id="einfach">Einfach erklärt <small>das Wichtigste auf einen Blick</small></h2>
@@ -2515,7 +2499,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
 
  <h2>Die 3 Empfehlungen im Detail <small>aus 3 verschiedenen Anlage-Klassen</small></h2>
  <div class="karten">{karten}</div>
- <p class="summe">PAKET: {summe} = <span class="ok">100 %</span></p>
+ <p class="summe">Paket: {summe} = <span class="ok">100 %</span></p>
  <p class="erkl">Die drei Anteile ergeben zusammen genau 100 % des Anlagebetrags. Höchstanteile je Klasse:
  {", ".join(f"{KLASSEN_INFO[kl]['name']} {v} %" for kl, v in profil['max_anteil_klasse'].items())}; Anlagen, die früher mehr als
  {abs(profil['filter']['drawdown_grenze'])*100:.0f} % verloren haben, höchstens {profil['filter']['max_anteil_bei_drawdown']} %; keine zwei fast
@@ -2535,8 +2519,8 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
  <div class="abstand"></div>
  <div class="zwei">
   {panel(f'<h3 class="titel">Korrelations-Heatmap (Monatsrenditen)</h3>{svg_heatmap(kz, gewaehlt)}'
-         '<p class="erkl">Heiß (rot) = steigen und fallen meist gemeinsam. Kalt (cyan) = laufen gegeneinander. Dunkel = unabhängig. '
-         'Weiß umrahmt: die Empfehlungen. Maus auf ein Feld = genauer Wert.</p>')}
+         '<p class="erkl">Heiß (rot) = steigen und fallen meist gemeinsam. Kalt (blau) = laufen gegeneinander. Hellgrau = unabhängig. '
+         'Dunkel umrahmt: die Empfehlungen. Maus auf ein Feld = genauer Wert.</p>')}
   {panel(f'<h3 class="titel">Monte-Carlo-Fächer – Paket, {euro(start)} über 5 Jahre</h3>'
          + (svg_faecher(mc, start, profil['monte_carlo']['jahre']) if mc else '<p class="leer">zu wenig Daten</p>')
          + f'<p class="erkl">{zahl((mc or {}).get("pfade", 0), 0)} mögliche Zukünfte, gebaut aus echten Tagesbewegungen des Pakets seit '
@@ -2554,8 +2538,8 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
  <h2>Ausfälle &amp; übersprungene Anlagen</h2>
  {ausfall_html(status, kz, bw, doppelt, max_korr)}
 
- {panel(f'''<b>⚠ SYSTEM-HINWEIS</b><br>
-  <b style="letter-spacing:.05em">Analyse, keine Anlageberatung, keine Garantie.</b> Alle Zahlen beruhen auf vergangenen Kursen (Yahoo Finance, CoinGecko)
+ {panel(f'''<b>⚠ System-Hinweis</b><br>
+  <b>Analyse, keine Anlageberatung, keine Garantie.</b> Alle Zahlen beruhen auf vergangenen Kursen (Yahoo Finance, CoinGecko)
   und auf öffentlich zugänglichen Quellen. Die Vergangenheit sagt die Zukunft nicht sicher voraus; Verluste – bei einzelnen Anlagen bis zum
   Totalverlust – sind möglich. Steuern, Gebühren und Inflation sind nicht berücksichtigt. Vor einer Entscheidung bitte selbst prüfen
   oder eine unabhängige Beratung nutzen.<br>

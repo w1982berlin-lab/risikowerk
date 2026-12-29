@@ -1,0 +1,221 @@
+{
+  "ticker": "ABBV",
+  "name": "AbbVie",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 zwischen 13,95 und 13,99 US-Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes verwässertes EPS",
+      "zielwert": "13,95–13,99 USD",
+      "zahl": 13.99,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Vorherige Spanne: 13,76–13,96 USD",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 hob AbbVie die Spanne erneut an, der Umsatz im 3. Quartal stieg um 10,3 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+        "titel": "AbbVie Reports Third-Quarter 2026 Financial Results",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Quartalsdividende ab Februar 2027 auf 1,82 US-Dollar je Aktie erhöhen (+5,2 %)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Quartalsdividende je Aktie",
+      "zielwert": "1,82 USD",
+      "zahl": 1.82,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "2026: 1,73 USD je Quartal",
+      "status": "auf_kurs",
+      "status_grund": "Der Vorstand hat die Erhöhung bereits beschlossen, erste Zahlung am 16.02.2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+        "titel": "AbbVie Reports Third-Quarter 2026 Financial Results",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "100 Mrd. US-Dollar in den USA für Forschung und Investitionen (inkl. Fabriken) im nächsten Jahrzehnt",
+      "kategorie": "produktion",
+      "kennzahl": "US-Investitionen und Forschung",
+      "zielwert": "100 Mrd. USD",
+      "zahl": 100000000000,
+      "einheit": "USD",
+      "zieljahr": 2035,
+      "ausgang": "Zusage im Rahmen einer freiwilligen Vereinbarung mit der US-Regierung",
+      "status": "auf_kurs",
+      "status_grund": "Laut Quartalsbericht kündigte AbbVie 2026 u. a. einen neuen Campus in North Carolina und zwei neue Werke in Illinois an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm",
+        "titel": "AbbVie Inc. – Quarterly Report (Form 10-Q) for the quarter ended September 30, 2026",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 100000000000,
+      "waehrung": "USD",
+      "jahr": 2035,
+      "zeitraum": "nächstes Jahrzehnt (Zusage 2025/2026)",
+      "text": "AbbVie hat 100 Mrd. US-Dollar für Forschung und Investitionen in den USA im nächsten Jahrzehnt zugesagt, im Gegenzug drei Jahre ohne Zölle.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm",
+        "titel": "AbbVie Inc. – Quarterly Report (Form 10-Q) for the quarter ended September 30, 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 1400000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "2026 bis Ende 2028",
+      "text": "Für den neuen Campus in Durham investiert AbbVie 1,4 Mrd. US-Dollar, die größte Einzelinvestition der Firma.",
+      "quelle": {
+        "url": "https://news.abbvie.com/2026-04-22-AbbVie-Selects-North-Carolina-for-New-1-4-Billion-Manufacturing-Campus",
+        "titel": "AbbVie Selects North Carolina for New $1.4 Billion Manufacturing Campus",
+        "datum": "2026-04-22"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 1800000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "verbleibende Ermächtigung am 30.09.2026, ohne Frist",
+      "text": "Für Aktienrückkäufe sind noch rund 1,8 Mrd. US-Dollar genehmigt; 2026 wurden bis September Aktien für 1,1 Mrd. US-Dollar gekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm",
+        "titel": "AbbVie Inc. – Quarterly Report (Form 10-Q) for the quarter ended September 30, 2026",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-16",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Erste Zahlung der erhöhten Quartalsdividende von 1,82 US-Dollar (Stichtag 15.01.2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+        "titel": "AbbVie Reports Third-Quarter 2026 Financial Results",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "zulassung",
+      "was": "Zulassungsantrag für Lutikizumab gegen Hidradenitis suppurativa geplant (2. Halbjahr 2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+        "titel": "AbbVie Reports Third-Quarter 2026 Financial Results",
+        "datum": "2026-10-30"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Durham, North Carolina",
+      "art": "werk",
+      "betrag": 1400000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Neuer 185-Acre-Campus für Spritzen-Medikamente mit 734 Jobs, Bau ab 2026, fertig bis Ende 2028.",
+      "quelle": {
+        "url": "https://news.abbvie.com/2026-04-22-AbbVie-Selects-North-Carolina-for-New-1-4-Billion-Manufacturing-Campus",
+        "titel": "AbbVie Selects North Carolina for New $1.4 Billion Manufacturing Campus",
+        "datum": "2026-04-22"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "North Chicago, Illinois (2 neue Wirkstoff-Fabriken)",
+      "art": "werk",
+      "betrag": 380000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Zwei neue Wirkstoff-Fabriken für Nerven- und Abnehm-Medikamente, Baubeginn Frühjahr 2026, voll in Betrieb 2029.",
+      "quelle": {
+        "url": "https://news.abbvie.com/2026-02-23-AbbVie-to-Invest-380-Million-in-North-Chicago-to-Further-Expand-Active-Pharmaceutical-Ingredient-Manufacturing-in-the-United-States",
+        "titel": "AbbVie to Invest $380 Million in North Chicago to Further Expand Active Pharmaceutical Ingredient Manufacturing in the United States",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "North Chicago, Illinois (Wirkstoff-Fabrik)",
+      "art": "werk",
+      "betrag": 195000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Seit September 2025 wird eine neue Wirkstoff-Fabrik gebaut, die bis 2027 voll arbeiten soll.",
+      "quelle": {
+        "url": "https://news.abbvie.com/2025-09-29-AbbVie-Breaks-Ground-on-New-North-Chicago-Active-Pharmaceutical-Ingredient-Manufacturing-Facility",
+        "titel": "AbbVie Breaks Ground on New North Chicago Active Pharmaceutical Ingredient Manufacturing Facility",
+        "datum": "2025-09-29"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Worcester, Massachusetts",
+      "art": "werk",
+      "betrag": 70000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Seit September 2025 baut AbbVie die Biologika-Produktion und Labore in Worcester aus (Jahr = Baubeginn).",
+      "quelle": {
+        "url": "https://news.abbvie.com/2025-09-30-AbbVie-Begins-Construction-on-70-Million-Expansion-to-Further-Increase-Biologics-Manufacturing-and-R-D-Presence-in-the-U-S",
+        "titel": "AbbVie Begins Construction on $70 Million Expansion to Further Increase Biologics Manufacturing and R&D Presence in the U.S.",
+        "datum": "2025-09-30"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Tempe, Arizona",
+      "art": "werk",
+      "betrag": 175000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "AbbVie kauft ein Werk für Spritzen-Geräte in Tempe von West und will mehr als 175 Mio. US-Dollar für Kauf und Modernisierung ausgeben; Abschluss war für Mitte 2026 geplant.",
+      "quelle": {
+        "url": "https://news.abbvie.com/2026-01-12-AbbVie-to-Acquire-Arizona-Manufacturing-Facility,-Further-Strengthening-Manufacturing-Capabilities-in-the-United-States",
+        "titel": "AbbVie to Acquire Arizona Manufacturing Facility, Further Strengthening Manufacturing Capabilities in the United States",
+        "datum": "2026-01-12"
+      }
+    },
+    {
+      "land": "PR",
+      "ort": "Barceloneta, Puerto Rico",
+      "art": "werk",
+      "betrag": 217000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "AbbVie modernisiert sein Biologika-Werk in Puerto Rico für 217 Mio. US-Dollar, voll in Betrieb bis 2030.",
+      "quelle": {
+        "url": "https://news.abbvie.com/2026-11-19-AbbVie-to-Invest-More-than-200-Million-in-Puerto-Rico-to-Modernize-Barceloneta-Manufacturing-Campus",
+        "titel": "AbbVie to Invest More than $200 Million in Puerto Rico to Modernize Barceloneta Manufacturing Campus",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

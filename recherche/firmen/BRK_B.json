@@ -1,0 +1,292 @@
+{
+  "ticker": "BRK-B",
+  "name": "Berkshire Hathaway",
+  "stand": "2026-12-28",
+  "kurzprofil": "Berkshire Hathaway ist eine Holding mit Versicherungen (z. B. GEICO), der Eisenbahn BNSF, Energieversorgern und vielen Industrie- und Handelsfirmen. Dazu kommt ein großes Aktienpaket und sehr viel Bargeld in US-Staatsanleihen.",
+  "interessen": [
+    "Versicherungen",
+    "Eisenbahn BNSF und Energie",
+    "Aktienrückkäufe",
+    "Beteiligungen (z. B. Delta Air Lines, Lennar)",
+    "Große Bargeld-Reserve"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Berkshire nennt keine Umsatz- oder Gewinnziele. Feste Regel: Aktien werden nur zurückgekauft, wenn der Chef sie unter dem inneren Wert sieht und genug Bargeld bleibt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "titel": "Berkshire Hathaway Form 10-Q 3. Quartal 2026 (SEC)",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Der operative Gewinn sank im 3. Quartal auf 12,7 Mrd. Dollar (Vorjahr 13,5 Mrd.), vor allem wegen schwächerer Versicherung. BNSF, Energie und Industrie verdienten mehr.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+          "titel": "Berkshire Hathaway Third Quarter 2026 News Release (SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-07"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Berkshire hält kurzfristige US-Staatsanleihen von 336,7 Mrd. Dollar und kaufte im Quartal für 9,6 Mrd. Dollar eigene Aktien zurück. Neu aufgestockt wurden Delta Air Lines (über 10 %) und Lennar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "titel": "Berkshire Hathaway Form 10-Q 3. Quartal 2026 (SEC)",
+          "datum": "2026-11-09"
+        },
+        {
+          "url": "https://www.moneycontrol.com/news/business/markets/berkshire-hathaway-spends-9-6-billion-on-buybacks-as-greg-abel-steps-up-ai-bets-14074613.html",
+          "titel": "Berkshire Hathaway spends $9.6 billion on buybacks as Greg Abel steps up AI bets (Moneycontrol)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/top-stocks/new-berkshire-buys-push-its-delta-stake-above-10/ar-AA2jZf2U",
+          "titel": "New Berkshire buys push its Delta stake above 10% (CNBC, über msn.com)",
+          "datum": "2026-12-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+          "titel": "Berkshire Hathaway Third Quarter 2026 News Release (SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/60471.xml",
+          "titel": "Berkshire Hathaway Form 13F-HR 3. Quartal 2026, Beteiligungsliste (SEC)",
+          "datum": "2026-11-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503583/ownership.xml",
+          "titel": "Berkshire Hathaway Form 3 zu Delta Air Lines (über 10 % Eigentümer, SEC)",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Greg Abel führt Berkshire als Chef. Warren Buffett ist am 1. Dezember im Alter von 96 Jahren gestorben; Abel ist nun ganz auf sich gestellt.",
+      "quellen": [
+        {
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "titel": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus (Pressemitteilung)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/general/greg-abel-on-his-own-at-berkshire-following-warren-buffett-s-death/ar-AA2iO6yV",
+          "titel": "Greg Abel on his own at Berkshire following Warren Buffett's death (Reuters, über msn.com)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+          "titel": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96 (NBC News)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Seit dem Abschluss der Taylor-Morrison-Übernahme im Juli meldete Berkshire keine neue große Übernahme. Zuletzt kaufte Berkshire vor allem Aktien zu, etwa bei Delta und Lennar.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/money/top-stocks/new-berkshire-buys-push-its-delta-stake-above-10/ar-AA2jZf2U",
+          "titel": "New Berkshire buys push its Delta stake above 10% (CNBC, über msn.com)",
+          "datum": "2026-12-20"
+        },
+        {
+          "url": "https://www.berkshirehathaway.com/news/2026news.html",
+          "titel": "Berkshire Hathaway 2026 News Releases (Übersicht der Pressemitteilungen)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/60471.xml",
+          "titel": "Berkshire Hathaway Form 13F-HR 3. Quartal 2026, Beteiligungsliste (SEC)",
+          "datum": "2026-11-16"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu größeren Stellenänderungen bei Berkshire in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden: Als Holding bringt Berkshire selbst kaum neue Produkte; relevante Projekte der Töchter wurden nicht gefunden.",
+      "quellen": []
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Der Tod von Warren Buffett war die wichtigste Nachricht. Davor fiel der operative Gewinn, während Berkshire für 9,6 Mrd. Dollar eigene Aktien zurückkaufte.",
+      "quellen": [
+        {
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "titel": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus (Pressemitteilung)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+          "titel": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96 (NBC News)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.moneycontrol.com/news/business/markets/berkshire-hathaway-spends-9-6-billion-on-buybacks-as-greg-abel-steps-up-ai-bets-14074613.html",
+          "titel": "Berkshire Hathaway spends $9.6 billion on buybacks as Greg Abel steps up AI bets (Moneycontrol)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+          "titel": "Berkshire Hathaway Third Quarter 2026 News Release (SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-07"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Bei der Tochter PacifiCorp geht es um Waldbrand-Klagen in Milliardenhöhe; der Oberste Gerichtshof von Oregon prüft sie. Zudem will ein Berkshire-Versorger eine historische Preiserhöhung in Kalifornien.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+          "titel": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims (CNBC)",
+          "datum": "2026-11-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/07/berkshire-hathaways-utility-is-asking-for-a-historic-rate-hike-in-california/",
+          "titel": "Berkshire Hathaway’s Utility Is Asking for a Historic Rate Hike in California (über 247wallst.com)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.opb.org/article/2026/11/04/wildfire-survivors-lawsuit-utility-company-fire-oregon/",
+          "titel": "Wildfire survivors pack courtroom for PacifiCorp lawsuit (OPB)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Berkshire ist mit Versicherung, Eisenbahn, Energie, Industrie und Handel sehr breit aufgestellt. Das große Aktienpaket sorgt aber laut Berkshire für starke Schwankungen beim Gewinn.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+          "titel": "Berkshire Hathaway Third Quarter 2026 News Release (SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "titel": "Berkshire Hathaway Form 10-Q 3. Quartal 2026 (SEC)",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Für die Versorger sind Behörden und Gerichte (Strompreise, Waldbrand-Haftung) wichtig. Darüber hinaus keine besonderen politischen Belastungen gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.opb.org/article/2026/11/04/wildfire-survivors-lawsuit-utility-company-fire-oregon/",
+          "titel": "Wildfire survivors pack courtroom for PacifiCorp lawsuit (OPB)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/07/berkshire-hathaways-utility-is-asking-for-a-historic-rate-hike-in-california/",
+          "titel": "Berkshire Hathaway’s Utility Is Asking for a Historic Rate Hike in California (über 247wallst.com)",
+          "datum": "2026-11-07"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Berkshire besteht vor allem aus Firmen der 'alten Wirtschaft'. Anleger suchen die Aktie laut 24/7 Wall St. gerade als sicheren Hafen abseits der KI-Werte.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/07/forget-the-ai-friday-rally-why-big-money-is-still-fleeing-to-warren-buffetts-berkshire-hathaway/",
+          "titel": "Forget the AI Friday Rally: Why Big Money Is Still Fleeing to Warren Buffett’s Berkshire Hathaway (über 247wallst.com)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/general/greg-abel-on-his-own-at-berkshire-following-warren-buffett-s-death/ar-AA2iO6yV",
+          "titel": "Greg Abel on his own at Berkshire following Warren Buffett's death (Reuters, über msn.com)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Im Quartalsbericht gibt Berkshire keine Prognose ab und warnt selbst, dass Anlagegewinne eines Quartals meist wenig aussagen. Die sehr große Reserve in kurzfristigen Staatsanleihen gibt Spielraum für Käufe.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+          "titel": "Berkshire Hathaway Third Quarter 2026 News Release (SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "titel": "Berkshire Hathaway Form 10-Q 3. Quartal 2026 (SEC)",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Analysten sind uneinig; der faire Wert wurde nach gemischten Anpassungen leicht erhöht. Manche halten Berkshire nach Buffett für in guten Händen, würden aber auf einen günstigeren Preis warten.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-stock-fair-180626765.html",
+          "titel": "Berkshire Hathaway (BRK.A) Stock Fair Value Edges Higher After Split Analyst Revisions (Yahoo Finance)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.tipranks.com/news/article/berkshire-hathaway-brk-b-is-in-safe-hands-after-buffett-but-id-wait-for-a-better-price",
+          "titel": "Berkshire Hathaway (BRK.B) Is in Safe Hands After Buffett, but I'd Wait for a Better Price (TipRanks)",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Berkshire ist sehr solide, breit gestreut und hat enorme Reserven. Der Gewinn sank aber, Buffetts Tod ist ein Einschnitt, und bei den Versorgern drohen Waldbrand-Kosten. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+          "titel": "Berkshire Hathaway Third Quarter 2026 News Release (SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-07"
+        },
+        {
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "titel": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus (Pressemitteilung)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/general/greg-abel-on-his-own-at-berkshire-following-warren-buffett-s-death/ar-AA2iO6yV",
+          "titel": "Greg Abel on his own at Berkshire following Warren Buffett's death (Reuters, über msn.com)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+          "titel": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims (CNBC)",
+          "datum": "2026-11-28"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Buffetts Tod am 1. Dezember 2026 ist durch die Berkshire-Pressemitteilung selbst sowie NBC News und Reuters bestätigt; Munger starb laut Reuters schon 2023. Gewinn, Rückkäufe von 9,6 Mrd. Dollar und Staatsanleihen stehen in Pressemitteilung und 10-Q, die Zukäufe bei Delta und Lennar in den SEC-Meldungen (13F, Form 3). Gesperrte Quellen wurden ersetzt und unbelegte Formulierungen umgeschrieben.",
+    "gestrichen": [
+      "Reuters-Quelle (Gewinn/Rückkäufe) – gesperrt (401); ersetzt durch Berkshire-Pressemitteilung (SEC 8-K)",
+      "WSJ-Quelle zu Lennar – gesperrt (401); Zukauf durch 13F-Vergleich Q2/Q3 und Reuters belegt",
+      "USA-Today-Quelle zu PacifiCorp – nicht abrufbar (402); ersetzt durch OPB",
+      "'hängt von keinem einzelnen Kunden ab; stark auf die USA ausgerichtet' – steht nicht in der Quelle",
+      "'kaum direkt vom KI-Wandel betroffen' – nicht belegt; umformuliert mit Reuters ('alte Wirtschaft')",
+      "'grundsätzlich keine Prognose' – so nicht in der Quelle; umformuliert",
+      "'Keine große Übernahme in den letzten 90 Tagen' – umformuliert und mit Berkshire-Pressemitteilungs-Übersicht belegt"
+    ]
+  }
+}

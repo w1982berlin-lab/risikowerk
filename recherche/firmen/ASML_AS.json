@@ -1,0 +1,220 @@
+{
+  "ticker": "ASML.AS",
+  "name": "ASML",
+  "stand": "2026-12-28",
+  "kurzprofil": "ASML (Niederlande) baut Lithografie-Maschinen, mit denen Chips belichtet werden; bei den modernsten EUV-Maschinen ist ASML weltweit der einzige Anbieter. Geld kommt aus Maschinenverkauf und Service.",
+  "interessen": [
+    "EUV- und High-NA-EUV-Maschinen",
+    "Kapazitätsausbau (+30 % 2027)",
+    "Service für bestehende Maschinen",
+    "China-Geschäft trotz US-Regeln",
+    "KI-Chip-Nachfrage (TSMC, Speicherhersteller)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "ASML will die Kapazität für EUV- und DUV-Maschinen 2027 um 30 % erhöhen und prüft weitere 30 % für 2028. Trotz neuer US-Regeln sollen die Ausbaupläne weiterlaufen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+          "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (Form 6-K, Exhibit 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+          "titel": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk - Tom's Hardware",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 erzielte ASML einen Rekordumsatz von 11,7 Mrd. € (oberes Ende der Prognose) und 5,0 Mrd. € Gewinn. Die Jahresprognose wurde laut Bericht zum dritten Mal angehoben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+          "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (Form 6-K, Exhibit 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://startupfortune.com/asml-raises-2026-sales-outlook-for-a-third-time-as-ai-demand-outruns-supply/",
+          "titel": "ASML raises 2026 sales outlook for a third time as AI demand outruns supply - Startup Fortune",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "ASML erwartet im 4. Quartal 2026 rund 1,2 Mrd. € Forschungskosten und baut die Produktion aus. Das Aktienrückkaufprogramm vom Januar 2026 wurde im Dezember abgeschlossen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+          "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (Form 6-K, Exhibit 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-completion-current-130000860.html",
+          "titel": "ASML reports transactions and completion of its current share buyback program - Yahoo Finance",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Christophe Fouquet (Chef) und Roger Dassen (Finanzchef) führen die Firma weiter. Kein Wechsel gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+          "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (Form 6-K, Exhibit 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Übernahmen oder Verkäufen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 2,
+      "text": "Die Nachfrage nach Maschinen ist größer als das Angebot; manche Kunden fragen laut Chef schon nach Liefer-Plätzen für 2029 und 2030. Upgrades für vorhandene Maschinen sollen mehr Leistung liefern.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+          "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (Form 6-K, Exhibit 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://startupfortune.com/asml-raises-2026-sales-outlook-for-a-third-time-as-ai-demand-outruns-supply/",
+          "titel": "ASML raises 2026 sales outlook for a third time as AI demand outruns supply - Startup Fortune",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Der US-Kongress beschloss strengere Exportregeln für Chip-Technik nach China (MATCH Act). Die in den USA gehandelte ASML-Aktie fiel am 22. Dezember um 4,2 %.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "titel": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/22/why-asml-holding-stock-slumped-today/",
+          "titel": "Why ASML Holding Stock Slumped Today - The Motley Fool",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Klagen, Strafen oder Skandalen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China ist ein großer Markt: Laut Bericht könnten durch das US-Gesetz bis zu 4,8 Mrd. $ Jahresumsatz betroffen sein. Außerdem hängt ASML an wenigen Großkunden; der größte ist TSMC.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/",
+          "titel": "Congress Just Put $4.8 Billion of ASML's Annual Revenue at Risk. The Long-Term Damage Could Be Even Worse. - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "titel": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die USA wollen Verkauf und auch Wartung von Maschinen in China einschränken. ASML und die EU-Kommission kritisieren das; ASML plant laut Bericht, bei US-Abgeordneten für Änderungen zu werben.",
+      "quellen": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+          "titel": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk - Tom's Hardware",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+          "titel": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia - CNBC",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI-Chips brauchen ASML-Maschinen, und bei EUV hat ASML keinen Konkurrenten. ASML warnt aber, dass die US-Regeln Chinas eigene Maschinen-Entwicklung beschleunigen könnten.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "titel": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://startupfortune.com/asml-raises-2026-sales-outlook-for-a-third-time-as-ai-demand-outruns-supply/",
+          "titel": "ASML raises 2026 sales outlook for a third time as AI demand outruns supply - Startup Fortune",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 4. Quartal erwartet ASML 14,2–15,2 Mrd. € Umsatz, für 2026 insgesamt 44–45 Mrd. €. Das geplante Angebot reicht 2027 und 2028 nicht für die ganze Nachfrage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+          "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (Form 6-K, Exhibit 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Öffentlich zitierte Analysten schauen vor allem auf das China-Risiko: JPMorgan warnt, das Wartungsgeschäft in China könnte sich halbieren; UBS sieht bis zu 5 Mrd. $ Jahresumsatz betroffen.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/22/congress-just-put-4-8-billion-of-asmls-annual-revenue-at-risk-the-long-term-damage-could-be-even-worse/",
+          "titel": "Congress Just Put $4.8 Billion of ASML's Annual Revenue at Risk. The Long-Term Damage Could Be Even Worse. - 24/7 Wall St.",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Einzigartige Stellung bei EUV, Rekordzahlen und mehr Nachfrage als Angebot (Bereiche 10, 15, 20, 21). Das große Risiko sind neue US-Exportregeln für China (16, 18, 19). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+          "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 (Form 6-K, Exhibit 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "titel": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen aus der ASML-Mitteilung (SEC 6-K) bestätigt. Gesperrte Quellen (Reuters, AP, MarketWatch, Morningstar) und dünne Quellen (SCMP, TIKR) ersetzt oder gestrichen; Aussagen danach belegt.",
+    "gestrichen": [
+      "nachrichten_90t: \"Aktie liegt rund ein Drittel unter dem Hoch\" – Quelle (Nasdaq) nicht abrufbar, Zahl nicht bestätigt",
+      "konkurrenz_ki: \"Chinas größter DUV-Hersteller hängt laut SCMP wegen fehlender Teile zurück\" – SCMP nur als Überschrift lesbar, Morningstar gesperrt",
+      "analysten: \"Morningstar zählt ASML zu den wichtigsten KI-Gewinnern\" – Morningstar-Seite gesperrt (403), ersetzt durch zitierte JPMorgan/UBS-Aussagen",
+      "politik: \"die Niederlande wehren sich\" – in geöffneten Quellen nur EU-Kommission genannt; AP gesperrt",
+      "investitionen: \"1,2 Mrd. € Forschung pro Quartal\" – Quelle nennt nur das 4. Quartal, Text angepasst",
+      "produkte: MarketWatch (gesperrt) und Yahoo-Hedgefonds-Liste ersetzt durch ASML-Mitteilung und Startup Fortune"
+    ]
+  }
+}

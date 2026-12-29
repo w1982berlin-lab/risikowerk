@@ -1,0 +1,271 @@
+{
+  "ticker": "TMUS",
+  "name": "T-Mobile US",
+  "stand": "2026-12-28",
+  "kurzprofil": "T-Mobile US ist einer der drei großen Mobilfunkanbieter der USA und gehört mehrheitlich der Deutschen Telekom. Geld verdient die Firma vor allem mit Handy-Verträgen (Marken T-Mobile, Metro, Mint Mobile) und Heim-Internet über 5G und Glasfaser.",
+  "interessen": [
+    "Bestes 5G-Netz und mehr Frequenzen",
+    "Kunden in kleineren Städten und auf dem Land",
+    "Premium-Tarife und Tarifbaukasten T-Mix",
+    "Satelliten-Empfang (Starlink, AST SpaceMobile)",
+    "KI im Betrieb und für vernetzte Roboter (Physical AI)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "T-Mobile will mit dem 'besten Netz, bestem Preis-Leistungs-Verhältnis und bestem Kundenerlebnis' weiter wachsen. 2027 will die Firma mehr in Läden in kleineren Märkten und auf dem Land investieren und sich für 'Physical AI' und 6G aufstellen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm",
+          "titel": "Srini Gopalan Updates Shareholders at the UBS Global Media and Communications Conference on Dec. 7 - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+          "titel": "T-Mobile Q3 2026 Earnings Release - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stiegen die Service-Umsätze um 6 % auf 19,4 Mrd. US-Dollar und der Nettogewinn um 27 % auf 3,5 Mrd. US-Dollar; die Gewinnprognose wurde in der Mitte angehoben. Schwächer: Nur 274.000 neue Vertragskonten statt 396.000 im Vorjahr, die Kündigungsrate stieg auf 1,09 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+          "titel": "T-Mobile Q3 2026 Earnings Release - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/verizon-stock-is-up-23-and-t-mobile-is-down-19-which-is-the-better-buy/",
+          "titel": "Verizon Stock Is Up 23% and T-Mobile Is Down 19%. Which Is the Better Buy? - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Für 2026 plant T-Mobile Investitionen von rund 10,0 Mrd. US-Dollar. Das Management sagte, dass künftig mehr Geld in Frequenz-Auktionen 2027 und 2028 fließen dürfte, möglicherweise zulasten der Aktienrückkäufe.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+          "titel": "T-Mobile Q3 2026 Earnings Release - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-stock-ready-spectrum-180507599.html",
+          "titel": "Is T-Mobile Stock Ready For Spectrum Eating Its Buybacks? - Trefis / Yahoo Finance",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Srini Gopalan führt T-Mobile als CEO. Der frühere Chef Mike Sievert verließ zum 1. November den Verwaltungsrat; im Dezember wurde Jan Hofmeyr als Vertreter der Deutschen Telekom neu in den Verwaltungsrat gewählt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+          "titel": "T-Mobile Q3 2026 Earnings Release - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526435233/d130644d8k.htm",
+          "titel": "Form 8-K Item 5.02: G. Michael Sievert resigns from the Board - T-Mobile US (Börsenmitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/d199747d8k.htm",
+          "titel": "Form 8-K Item 5.02: Jan Hofmeyr elected to the Board as Deutsche Telekom designee - T-Mobile US (Börsenmitteilung)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "T-Mobile kauft 58 Frequenz-Lizenzen im 600-MHz-Band von Bluewater für 435 Landkreise in 27 Bundesstaaten; der Preis ist nicht bekannt. Laut Light Reading hält der Kauf die Frequenzen auch von SpaceX fern; große neue Übernahmen gab es nicht.",
+      "quellen": [
+        {
+          "url": "https://www.lightreading.com/5g/t-mobile-grabs-for-bluewater-s-600mhz-licenses-keeping-them-out-of-spacex-s-reach",
+          "titel": "T-Mobile grabs for Bluewater's 600MHz licenses, keeping them out of SpaceX's reach - Light Reading",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/t-mobile-files-to-acquire-600mhz-spectrum-from-bluewater/",
+          "titel": "T-Mobile files to acquire 600MHz spectrum from Bluewater - Data Center Dynamics",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Mit dem Tarifbaukasten T-Mix will T-Mobile flexibel auf Angebote der Konkurrenz reagieren. Zusammen mit AT&T und Verizon wurde AST SpaceMobile als erster Satelliten-Partner gewählt; intern findet ein KI-System mit Claude Softwarefehler in Minuten statt Stunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm",
+          "titel": "Srini Gopalan Updates Shareholders at the UBS Global Media and Communications Conference on Dec. 7 - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
+          "titel": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner - Light Reading",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.mobileworldlive.com/t-mobile-us/t-mobile-us-uses-claude-to-trace-software-faults-in-minutes/",
+          "titel": "T-Mobile US uses Claude to trace software faults in minutes - Mobile World Live",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Die Aktie fiel 2026 um rund 19 %; am 9. Oktober brach sie um 13,3 % ein, nachdem SpaceX Frequenzen kaufte, die T-Mobile einmal besessen hatte. Dazu kamen eine neue Klage des Bundesstaats Washington und die Wahl von AST SpaceMobile als Satelliten-Partner.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/verizon-stock-is-up-23-and-t-mobile-is-down-19-which-is-the-better-buy/",
+          "titel": "Verizon Stock Is Up 23% and T-Mobile Is Down 19%. Which Is the Better Buy? - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.phonearena.com/news/t-mobile-2021-data-breach-washington-state-attorney-general-lawsuit_id185792",
+          "titel": "Additional protections sought for T-Mobile customers - PhoneArena",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
+          "titel": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner - Light Reading",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Der Bundesstaat Washington verklagt T-Mobile wegen des Datenlecks von 2021, das über 2 Millionen Verbraucher im Staat betraf. T-Mobile hatte für dieses Leck bereits 350 Mio. US-Dollar in einer Sammelklage gezahlt.",
+      "quellen": [
+        {
+          "url": "https://www.phonearena.com/news/t-mobile-2021-data-breach-washington-state-attorney-general-lawsuit_id185792",
+          "titel": "Additional protections sought for T-Mobile customers - PhoneArena",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "T-Mobile verdient fast alles in den USA und wird von der Deutschen Telekom als Mehrheitseigner geprägt. Die Schulden entsprechen laut Trefis etwa 64 % des Börsenwerts; teure Frequenz-Auktionen könnten sie erhöhen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/d199747d8k.htm",
+          "titel": "Form 8-K Item 5.02: Jan Hofmeyr elected to the Board as Deutsche Telekom designee - T-Mobile US (Börsenmitteilung)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-stock-ready-spectrum-180507599.html",
+          "titel": "Is T-Mobile Stock Ready For Spectrum Eating Its Buybacks? - Trefis / Yahoo Finance",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Behörde FCC plant Frequenz-Auktionen, für die T-Mobile viel Geld ausgeben dürfte. Über den Frequenzkauf von SpaceX, der den Wettbewerb verschärfen könnte, hat die FCC laut 24/7 Wall St. noch nicht entschieden.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-stock-ready-spectrum-180507599.html",
+          "titel": "Is T-Mobile Stock Ready For Spectrum Eating Its Buybacks? - Trefis / Yahoo Finance",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/verizon-stock-is-up-23-and-t-mobile-is-down-19-which-is-the-better-buy/",
+          "titel": "Verizon Stock Is Up 23% and T-Mobile Is Down 19%. Which Is the Better Buy? - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "SpaceX will mit Starlink Mobile und eigenen Frequenzen ein Mobilfunk-Konkurrent werden; diese Angst gilt als Hauptgrund für den Kurssturz. Zugleich holt Verizon bei Neukunden auf, während T-Mobiles Kündigungsrate steigt.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/verizon-stock-is-up-23-and-t-mobile-is-down-19-which-is-the-better-buy/",
+          "titel": "Verizon Stock Is Up 23% and T-Mobile Is Down 19%. Which Is the Better Buy? - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+          "titel": "2026 in Review: SpaceX disrupts like no other - Fierce Network",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 erwartet T-Mobile ein Core Adjusted EBITDA von 37,35 bis 37,45 Mrd. US-Dollar und einen bereinigten freien Mittelzufluss von 18,7 bis 18,8 Mrd. US-Dollar (beides in der Mitte angehoben). Für 2027 rechnet die Firma aber mit höheren Handy-Subventionen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+          "titel": "T-Mobile Q3 2026 Earnings Release - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm",
+          "titel": "Srini Gopalan Updates Shareholders at the UBS Global Media and Communications Conference on Dec. 7 - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden – die Kursziel-Meldungen von UBS, JPMorgan und Morgan Stanley standen nur bei Zusammenfassungs-Diensten (AD HOC NEWS, TipRanks).",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Die Zahlen sind gut (Gewinn +27 %, Prognose angehoben), doch die Aktie fiel 2026 um rund 19 %. Neue Konkurrenz durch SpaceX, langsameres Kundenwachstum, steigende Kündigungen, höhere Subventionen 2027 und neue Klagen wiegen etwa so schwer wie die Stärken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+          "titel": "T-Mobile Q3 2026 Earnings Release - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/21/verizon-stock-is-up-23-and-t-mobile-is-down-19-which-is-the-better-buy/",
+          "titel": "Verizon Stock Is Up 23% and T-Mobile Is Down 19%. Which Is the Better Buy? - 24/7 Wall St.",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm",
+          "titel": "Srini Gopalan Updates Shareholders at the UBS Global Media and Communications Conference on Dec. 7 - T-Mobile US (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (Q3-Bericht und 8-K-Mitteilungen bei der SEC, Light Reading, DCD, PhoneArena, 24/7 Wall St., Trefis); Daten stimmen. Der Bereich Analysten ruhte nur auf AD HOC NEWS und einem TipRanks-Nachdruck und wurde auf null gesetzt, weil keine seriöse Quelle zu öffnen war. Gesamturteil 0 bleibt (Mittel der Bereiche etwa 0,0).",
+    "gestrichen": [
+      {
+        "aussage": "UBS bestätigt 'Buy' mit Kursziel 235 US-Dollar (AD HOC NEWS, 14.12.2026)",
+        "grund": "nur Zusammenfassungs-Dienst AD HOC NEWS; keine seriöse Quelle mit der Zahl zu öffnen"
+      },
+      {
+        "aussage": "JPMorgan senkt Kursziel von 235 auf 225 US-Dollar (AD HOC NEWS, 19.12.2026)",
+        "grund": "nur AD HOC NEWS; MarketScreener-Meldung nicht zu öffnen (leere Seite)"
+      },
+      {
+        "aussage": "Morgan Stanley bleibt bei 'Buy' mit Kursziel 180 US-Dollar (The Globe and Mail / TipRanks)",
+        "grund": "TipRanks-Nachdruck = schwache Quelle; MarketScreener-Meldung nicht zu öffnen"
+      },
+      {
+        "aussage": "Quelle AD HOC NEWS (UBS-Kursziel) im Gesamturteil",
+        "grund": "schwache Quelle, Aussage gestrichen"
+      }
+    ]
+  }
+}

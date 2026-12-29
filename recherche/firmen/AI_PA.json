@@ -1,0 +1,265 @@
+{
+  "ticker": "AI.PA",
+  "name": "Air Liquide",
+  "stand": "2026-12-28",
+  "kurzprofil": "Air Liquide ist einer der weltgrößten Hersteller von Industrie- und Medizingasen wie Sauerstoff, Stickstoff und Wasserstoff. Geld verdient die Firma mit Gaslieferungen an Industrie, Chipfabriken und Krankenhäuser sowie mit der Heimversorgung von Patienten.",
+  "interessen": [
+    "Gase für Chipfabriken (KI-Boom)",
+    "Strategieplan BEYOND bis 2030",
+    "Wasserstoff und Energiewende",
+    "Heim-Gesundheitsversorgung",
+    "Aktienrückkauf 4 Mrd. Euro"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Mit dem neuen Plan BEYOND will Air Liquide den Gewinn je Aktie bis 2030 um rund 10 % pro Jahr und den Umsatz um rund 5 % pro Jahr steigern; die Kapitalrendite (ROCE) soll 2030 über 11 % liegen. Über 40 Mrd. Euro sollen eingesetzt werden, davon rund 24 Mrd. für das Wachstum, dazu ein Aktienrückkauf von 4 Mrd. Euro bis Ende 2028.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.airliquide.com/stories/shareholding/beyond-2030-investing-growth-and-sharing-value",
+          "titel": "BEYOND 2030: investing in growth and sharing value - Air Liquide",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im dritten Quartal 2026 meldete Air Liquide knapp 7,3 Mrd. Euro Umsatz, vergleichbar +3 %; die Elektronik wuchs um 12 %, das Geschäft mit Industriekunden um 5 %. Bis Ende September wurden 441 Mio. Euro Effizienzgewinne erreicht, die Ziele für 2026 und 2027 wurden bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/air-liquide-shares-hit-a-record-high-touching-eur196-20-intraday/31013.html",
+          "titel": "Air Liquide shares hit a record high, touching €196.20 intraday - Idéal Investisseur",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Seit Jahresbeginn wurden Investitionen von mehr als 4,1 Mrd. Euro beschlossen, die laufenden Projekte liegen auf dem Rekordwert von 6,2 Mrd. Euro; in der Elektronik haben sich die Investitionen fast verdoppelt. Dazu kommen z. B. über 100 Mio. US-Dollar für eine neue Anlage im Mittleren Westen der USA.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-11-24/air-liquide-invest-over-100m-usd-enhance-supply-chain-resilience-and-drive-growth-dynamic-us-midwest",
+          "titel": "Air Liquide to invest over 100M USD to enhance supply chain resilience and drive growth in the dynamic U.S. Midwest region - Air Liquide (Pressemitteilung)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.airliquide.com/stories/shareholding/beyond-2030-investing-growth-and-sharing-value",
+          "titel": "BEYOND 2030: investing in growth and sharing value - Air Liquide",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: François Jackow führt Air Liquide weiter. Der aktivistische Investor Elliott ist eingestiegen und drängt auf bessere Gewinnmargen.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.semafor.com/article/08/31/2026/elliott-takes-a-stake-in-french-giant-air-liquide",
+          "titel": "Elliott has a stake in French giant Air Liquide - Semafor",
+          "datum": "2026-08-31"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Air Liquide hat den Kauf von Lumiar Healthcare in Brasilien (rund 650 Mitarbeiter, Heim-Beatmung und Sauerstoff) abgeschlossen. Der geplante Verkauf des britischen Heim-Sauerstoffgeschäfts an Vivisol ist dagegen nach Bedenken der Kartellbehörde CMA geplatzt.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-12-01/air-liquide-completes-acquisition-lumiar-major-player-healthcare-brazil",
+          "titel": "Air Liquide completes the acquisition of Lumiar, a major player in Healthcare in Brazil - Air Liquide (Pressemitteilung)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.gasworld.com/story/vivisol-abandons-air-liquide-home-oxygen-acquisition/2265062.article/",
+          "titel": "Vivisol abandons Air Liquide home oxygen acquisition - gasworld",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Laut Le Figaro prüft Air Liquide den Abbau von 50 bis 60 Stellen am Standort Sassenage bei Grenoble, vor allem im Wasserstoffbereich. Bei rund 65.000 Mitarbeitern weltweit ist das ein kleiner Schritt.",
+      "quellen": [
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/air-liquide-reportedly-considering-cutting-around-fifty-jobs-near-grenoble/30643.html",
+          "titel": "Air Liquide reportedly considering cutting around fifty jobs near Grenoble - Idéal Investisseur",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-12-01/air-liquide-completes-acquisition-lumiar-major-player-healthcare-brazil",
+          "titel": "Air Liquide completes the acquisition of Lumiar, a major player in Healthcare in Brazil - Air Liquide (Pressemitteilung)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue Gas-Anlagen für Chipfabriken: über 170 Mio. Euro in Japan, über 150 Mio. US-Dollar in Idaho und über 170 Mio. US-Dollar für SK hynix in Indiana. Die 200-MW-Anlage für grünen Wasserstoff in Rotterdam (ELYgator) soll Ende 2027 in Betrieb gehen.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.hydrogeninsight.com/production/-no-impact-on-construction-of-air-liquide-s-green-hydrogen-project-in-rotterdam-after-h-pipeline-fire/2-1-2087718",
+          "titel": "‘No impact’ on construction of Air Liquide’s green hydrogen project in Rotterdam after H₂ pipeline fire - Hydrogen Insight",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Neuer Strategieplan, gute Quartalszahlen, Start des Aktienrückkaufs und der Lumiar-Kauf; die Aktie erreichte am 4. Dezember ein Rekordhoch von 196,20 Euro und lag 13,26 % über dem Stand von drei Monaten zuvor.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/air-liquide-shares-hit-a-record-high-touching-eur196-20-intraday/31013.html",
+          "titel": "Air Liquide shares hit a record high, touching €196.20 intraday - Idéal Investisseur",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-12-01/air-liquide-completes-acquisition-lumiar-major-player-healthcare-brazil",
+          "titel": "Air Liquide completes the acquisition of Lumiar, a major player in Healthcare in Brazil - Air Liquide (Pressemitteilung)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung über Klagen, Strafen oder Skandale gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Das Geschäft ist breit verteilt: 4,3 Mio. Kunden und Patienten in 59 Ländern. Das Wachstum kam zuletzt vor allem aus Asien-Pazifik (+7 %) und Amerika (+6 %), die Elektronik hängt stark an der Chip-Nachfrage.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die britische Kartellbehörde CMA hat den Verkauf eines Heim-Sauerstoffgeschäfts in Südwestengland verhindert. Größere Belastungen durch Zölle oder neue Regeln wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.gasworld.com/story/vivisol-abandons-air-liquide-home-oxygen-acquisition/2265062.article/",
+          "titel": "Vivisol abandons Air Liquide home oxygen acquisition - gasworld",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Hauptkonkurrent ist Linde, das höhere Margen hat; deshalb war Air Liquide an der Börse günstiger bewertet. KI ist eher eine Chance: Chipfabriken für KI brauchen viele hochreine Gase, die Elektronik wuchs im Quartal um 12 %.",
+      "quellen": [
+        {
+          "url": "https://www.semafor.com/article/08/31/2026/elliott-takes-a-stake-in-french-giant-air-liquide",
+          "titel": "Elliott has a stake in French giant Air Liquide - Semafor",
+          "datum": "2026-08-31"
+        },
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Air Liquide ist zuversichtlich, 2026 die operative Marge um 100 Basispunkte zu steigern und mehr wiederkehrenden Nettogewinn zu erzielen; 2027 sollen weitere 100 Basispunkte folgen. Der Ausblick für beide Jahre wurde bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.airliquide.com/stories/shareholding/beyond-2030-investing-growth-and-sharing-value",
+          "titel": "BEYOND 2030: investing in growth and sharing value - Air Liquide",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Bernstein bleibt bei 'Outperform' und hob das Kursziel auf 205 Euro, Mizuho hob das Ziel auf 215 Euro. RBC bleibt vorsichtig bei 'Halten' mit Kursziel 200 Euro.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/air-liquide-stock-bernstein-lifts-target-to-eur-205/70701962",
+          "titel": "Air Liquide stock: Bernstein lifts target to EUR 205 - AD HOC NEWS",
+          "datum": "2026-12-26"
+        },
+        {
+          "url": "https://www.boursorama.com/bourse/actualites/les-changements-de-recommandations-adp-inventiva-air-liquide-8c8c854d979c06920a5c19b59e93e348",
+          "titel": "Les changements de recommandations : ADP, Inventiva, Air Liquide - Boursorama",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/AIQUY/pressreleases/9344089/air-liquide-0nwf-receives-a-hold-from-rbc-capital/",
+          "titel": "Air Liquide (0NWF) Receives a Hold from RBC Capital - The Globe and Mail",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Solide Firma mit klarem Plan bis 2030, Rekord-Investitionen und Rückenwind durch den Chip- und KI-Boom. Risiken sind die sehr hohen Investitionen, kleinere Rückschläge (Kartellamt, Wasserstoff-Stellen) und ein Kurs nahe dem Rekordhoch, bei dem manche Analysten nur 'Halten' empfehlen.",
+      "quellen": [
+        {
+          "url": "https://www.airliquide.com/group/press-releases-news/2026-10-29/q3-2026-results-air-liquide-accelerates-driven-sales-growth-and-launch-its-strategic-plan",
+          "titel": "Q3 2026 Results: Air Liquide accelerates, driven by sales growth and the launch of its strategic plan - Air Liquide (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.airliquide.com/stories/shareholding/beyond-2030-investing-growth-and-sharing-value",
+          "titel": "BEYOND 2030: investing in growth and sharing value - Air Liquide",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/air-liquide-shares-hit-a-record-high-touching-eur196-20-intraday/31013.html",
+          "titel": "Air Liquide shares hit a record high, touching €196.20 intraday - Idéal Investisseur",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/AIQUY/pressreleases/9344089/air-liquide-0nwf-receives-a-hold-from-rbc-capital/",
+          "titel": "Air Liquide (0NWF) Receives a Hold from RBC Capital - The Globe and Mail",
+          "datum": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Air-Liquide-Mitteilungen (Q3, BEYOND, Investitionen, Lumiar) und den Artikeln; die Analysten-Angaben sind mit Bank, Einstufung und Datum belegt. Nichts gestrichen, Gesamturteil +1 bleibt.",
+    "gestrichen": []
+  }
+}

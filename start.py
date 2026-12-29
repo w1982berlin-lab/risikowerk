@@ -8,6 +8,11 @@ Die Lern-Abteilung (lernen.py) läuft hier nur, wenn ihre letzte Runde mindesten
 (einstellbar in profil.json, Abschnitt "lernen"); sonst kostet sie keine Zeit. Am Ende schreibt
 der Lauf seine Empfehlung ins Tagebuch (lernen/tagebuch.jsonl, höchstens ein Eintrag pro Tag).
 
+Nach dem Länder-Radar folgen die drei Säulen (je 23 Bereiche): Investition, Lebensqualität, Zukunft –
+dann der Firmen-Radar (Zahlen der 136 Firmen + Seite ausgabe/firmen.html) und ganz zuletzt die erste Seite
+ausgabe/start.html („Ergebnisse“), damit sie alles Vorherige zeigt. Diese Schritte sind freiwillig.
+„Firmen-Zahlen“ baut die Firmenliste NICHT neu (nur firmen.py liste tut das).
+
 Während des Laufs steht in ausgabe/fortschritt.json, welcher Schritt gerade läuft – die
 Agenten-Zentrale (agenten/zentrale.html über live.py) zeigt das als Fortschrittsbalken.
 """
@@ -20,8 +25,14 @@ import traceback
 
 import daten  # stellt auch die Umlaute in der Konsole richtig ein
 import backtest
+import bereich_investition
+import bereich_lq
+import bereich_zukunft
 import bewertung
 import empfehlung
+import ergebnis
+import firmen
+import firmen_seite
 import laender
 import lernen
 import risiko
@@ -68,6 +79,41 @@ def laender_radar(schnell):
         laender.main(["--offline"] if schnell or war_offline else [])
     finally:
         daten.setze_offline(war_offline)   # laender.main setzt den Netz-Schalter selbst
+
+
+def drei_saeulen(modul, schnell):
+    """Ein Säulen-Schritt (Investition / Lebensqualität / Zukunft, je 23 Bereiche).
+    Im Schnell-Modus (oder wenn schon offline) nur aus dem Speicher – kein Download."""
+    war_offline = daten.ist_offline()
+    try:
+        modul.main(["--offline"] if schnell or war_offline else [])
+    finally:
+        daten.setze_offline(war_offline)   # die Module setzen den Netz-Schalter selbst
+
+
+def _zahl_werte(z):
+    """Anzahl vorhandener Werte in firmen/zahlen.json (aus 'abdeckung')."""
+    try:
+        return sum(int(a.get("mit_wert") or 0) for a in ((z or {}).get("abdeckung") or {}).get("werte", {}).values())
+    except (AttributeError, TypeError, ValueError):
+        return 0
+
+
+def firmen_zahlen(schnell):
+    """Firmen-Radar F2: Bereiche 1–8 der Firmen aus firmen/liste.json neu (die Liste selbst bleibt).
+    Im Schnell-Modus (oder offline) nur aus cache/firmen/. Hat der Speicher-Lauf WENIGER Werte als die
+    vorhandene firmen/zahlen.json (z. B. Speicher unvollständig), bleibt die alte Datei."""
+    war_offline = daten.ist_offline()
+    offline = schnell or war_offline
+    alt = daten.lies_json(firmen.ZAHLEN_DATEI) if offline else None
+    try:
+        neu = firmen.zahlen_laden(offline=offline)
+    finally:
+        daten.setze_offline(war_offline)   # zahlen_laden setzt den Netz-Schalter selbst
+    if alt and isinstance(neu, dict) and _zahl_werte(neu) < _zahl_werte(alt):
+        daten.schreib_json(firmen.ZAHLEN_DATEI, alt)
+        print(f"   Hinweis: aus dem Speicher nur {_zahl_werte(neu)} statt {_zahl_werte(alt)} Werte – "
+              f"die bisherige firmen/zahlen.json bleibt.")
 
 
 FORTSCHRITT_DATEI = None   # None = ausgabe/fortschritt.json (Tests setzen einen Temp-Pfad)
@@ -147,9 +193,16 @@ def main():
         ("Prüf-Abteilung", backtest.main),
         ("Empfehlungen", lambda: empfehlung.main(tagebuch_schreiben=True)),
         ("Länder-Radar", lambda: laender_radar(schnell)),
+        ("Investition 23", lambda: drei_saeulen(bereich_investition, schnell)),
+        ("Lebensqualität 23", lambda: drei_saeulen(bereich_lq, schnell)),
+        ("Zukunft 23", lambda: drei_saeulen(bereich_zukunft, schnell)),
+        ("Firmen-Zahlen", lambda: firmen_zahlen(schnell)),
+        ("Firmen-Radar", firmen_seite.main),          # ausgabe/firmen.html
+        ("Ergebnisse", ergebnis.main),                # erste Seite: ausgabe/start.html – immer zuletzt
     ]
     # Ohne diese Schritte geht es trotzdem weiter (der Bericht zeigt dann einen Hinweis)
-    freiwillig = {"Prüf-Abteilung", "Lern-Abteilung", "Länder-Radar"}
+    freiwillig = {"Prüf-Abteilung", "Lern-Abteilung", "Länder-Radar", "Investition 23", "Lebensqualität 23",
+                  "Zukunft 23", "Firmen-Zahlen", "Firmen-Radar", "Ergebnisse"}
     fs = Fortschritt([name for name, _ in schritte], schnell)
     i = 0
     try:
@@ -186,8 +239,11 @@ def main():
         raise
     fs.abschluss("ok")
     pfad = os.path.join(daten.AUSGABE, "bericht.html")
+    start_seite = os.path.join(daten.AUSGABE, "start.html")
     print("=" * 64)
     print(f"  FERTIG in {time.time() - t0:.0f} Sekunden." + ("  (Schnell-Modus: gespeicherte Kurse)" if schnell else ""))
+    if os.path.exists(start_seite):
+        print(f"  Ergebnisse öffnen (Doppelklick): {start_seite}")
     print(f"  Bericht öffnen (Doppelklick): {pfad}")
     print("=" * 64)
     return 0

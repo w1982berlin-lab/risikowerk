@@ -1,0 +1,306 @@
+{
+  "ticker": "RIO.L",
+  "name": "Rio Tinto",
+  "stand": "2026-12-28",
+  "kurzprofil": "Rio Tinto ist einer der größten Bergbaukonzerne der Welt. Geld verdient die Firma vor allem mit Eisenerz aus Australien, dazu mit Kupfer, Aluminium und zunehmend Lithium.",
+  "interessen": [
+    "Kupfer-Wachstum (Oyu Tolgoi, Kennecott)",
+    "Simandou-Eisenerz in Guinea",
+    "Lithium in Argentinien",
+    "Kapitalfreisetzung durch Verkäufe",
+    "Produktivität und Kostensenkung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Rio Tinto will bis 2030 rund 1 Mio. Tonnen Kupfer im Jahr fördern und die Produktion (in Kupfer gerechnet) von 2024 bis 2030 um 3 % pro Jahr steigern. 2027 sollen weitere rund 1 Mrd. US-Dollar Produktivitätsgewinne dazukommen.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-rio-tinto-copper-production-capital/",
+          "titel": "Rio Tinto plans to ramp up copper production after unlocking US$12-billion in capital - The Globe and Mail",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Rio hat sein Produktivitätsziel von 1,8 Mrd. US-Dollar für 2026 übertroffen und rund 12 Mrd. US-Dollar Kapital freigesetzt, mehr als die geplanten 5–10 Mrd. Die Kupferproduktion 2026 soll am oberen Ende der Spanne von 800–870 Tausend Tonnen liegen; Oyu Tolgoi lag im 3. Quartal 27 % über dem Vorjahr.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69829059-rio-tinto-releases-third-quarter-2026-production-results-004.htm",
+          "titel": "Rio Tinto releases third quarter 2026 production results - Rio Tinto via Business Wire/finanznachrichten.de (Börsenmitteilung)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Rio investiert 2,9 Mrd. US-Dollar, um die Kupfermine Kennecott (USA) bis mindestens 2041 zu verlängern, und gibt 144 Mio. US-Dollar für das Kupferprojekt Resolution in Arizona frei. Die Sachinvestitionen sollen 2026 und 2027 jeweils bis zu rund 11 Mrd. US-Dollar betragen; rund 4 Mrd. zusätzlich sollen ins Kupfer-Wachstum fließen.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-invests-2-9-billion-to-extend-life-of-kennecott-copper-mine",
+          "titel": "Rio Tinto invests $2.9 billion to extend life of Kennecott copper mine - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-approves-144-million-investment-to-advance-resolution-copper-project",
+          "titel": "Rio Tinto approves $144 million investment to advance Resolution Copper project - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein CEO-Wechsel: Simon Trott führt den Konzern als Chief Executive, Peter Cunningham ist Finanzchef. Er setzt auf einen 'stärkeren, schärferen und einfacheren' Konzern.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69829059-rio-tinto-releases-third-quarter-2026-production-results-004.htm",
+          "titel": "Rio Tinto releases third quarter 2026 production results - Rio Tinto via Business Wire/finanznachrichten.de (Börsenmitteilung)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Rio verkauft 60 % des Borate-Geschäfts (Unternehmenswert 1,7 Mrd. US-Dollar) und erhöht für 228 Mio. US-Dollar seinen Anteil an McEwen Copper (Kupferprojekt Los Azules, Argentinien) auf 35,4 %. Fusionsgespräche mit Glencore scheiterten im Februar, Glencore hält einen Deal aber weiter für denkbar.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rio-tinto-nearly-doubles-stake-142300372.html",
+          "titel": "Rio Tinto Nearly Doubles Stake in McEwen Copper With $228M Deal - Yahoo Finance (Zacks)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-rio-tinto-copper-production-capital/",
+          "titel": "Rio Tinto plans to ramp up copper production after unlocking US$12-billion in capital - The Globe and Mail",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://miningmx.com/news/2026-12-18-glencore-has-unfinished-business-with-rio/",
+          "titel": "Glencore has unfinished business with Rio - Miningmx",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Keine großen Abbau-Meldungen im Zeitraum. Für die Aluminiumhütte Bell Bay (Tasmanien) sicherte Rio im Gegenzug für staatliche Hilfe eine Mindestbelegschaft bis mindestens 2031 zu; laut ABC sind es etwa 500 Stellen.",
+      "quellen": [
+        {
+          "url": "https://www.abc.net.au/news/2026-11-12/rio-tinto-bell-bay-aluminium-j%C3%A9r%C3%B4me-p%C3%A9cresse-tasmania/107372608",
+          "titel": "Rio Tinto boss says minimum workforce guaranteed for five years at Bell Bay Aluminium - ABC News",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Das Eisenerzprojekt Simandou erreichte im 3. Quartal eine Jahresrate von rund 10 Mio. Tonnen, Mine und Hafen sind zu 92 % bzw. 95 % fertig. Lithium-Projekte in Argentinien laufen an, und mit Hindalco prüft Rio eine Aluminiumhütte in Indien mit rund 375.000 Tonnen Jahreskapazität.",
+      "quellen": [
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69829059-rio-tinto-releases-third-quarter-2026-production-results-004.htm",
+          "titel": "Rio Tinto releases third quarter 2026 production results - Rio Tinto via Business Wire/finanznachrichten.de (Börsenmitteilung)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india",
+          "titel": "Hindalco and Rio Tinto sign MoU to explore joint venture to expand smelting capacity in India - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Positiv: Investorentag mit Kapitalfreisetzung und Wachstumsplan. Negativ: ein Erdbeben-Ereignis in der Mine Oyu Tolgoi (drei Verletzte, Untertagebetrieb kurz gestoppt) und ein Eisenerzpreis auf dem tiefsten Stand seit November 2022; die Aktie fiel am 14. Dezember um 4,36 %.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/seismic-event-at-oyu-tolgoi",
+          "titel": "Seismic event at Oyu Tolgoi - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/update-on-oyu-tolgoi-seismic-event",
+          "titel": "Update on Oyu Tolgoi seismic event - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.riotimesonline.com/iron-ore-markets-latam-monday-december-14-2026/",
+          "titel": "Iron Ore Miner Vale Falls 5.1% as Rio Tinto Slides | Iron Ore, Dec 14 - The Rio Times",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Ein Gericht in Québec genehmigte einen Vergleich zur Turquoise-Hill-Sammelklage über 22.663.980 kanadische Dollar – für Rio eine kleine Summe. Für Altlasten der Panguna-Mine (Bougainville) zahlt Rio freiwillig 250 Mio. US-Dollar in einen Fonds.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-rio-130708283.html",
+          "titel": "Learn Why The Bull Case For Rio Tinto (LSE:RIO) Could Change Following Class Action Settlement Approval - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-20"
+        },
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-bcl-and-abg-to-establish-fund-to-support-panguna-mine-legacy-impact-response",
+          "titel": "Rio Tinto, BCL and ABG to establish fund to support Panguna mine legacy impact response - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-11-16"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Rio hängt stark am Eisenerz und damit an der Nachfrage aus China. Schwache chinesische Nachfrage und mehr Angebot drückten den Preis am 14. Dezember auf 85,55 US-Dollar je Tonne, den tiefsten Stand seit November 2022.",
+      "quellen": [
+        {
+          "url": "https://www.riotimesonline.com/iron-ore-markets-latam-monday-december-14-2026/",
+          "titel": "Iron Ore Miner Vale Falls 5.1% as Rio Tinto Slides | Iron Ore, Dec 14 - The Rio Times",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://nai500.com/blog/2026/12/global-iron-ore-surplus-widens-as-rio-tinto-speeds-up-simandou-project-rattling-the-market/",
+          "titel": "Global Iron Ore Surplus Widens as Rio Tinto Speeds Up Simandou Project, Rattling the Market - NAI 500",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Rio ist auf gute Beziehungen zu Regierungen angewiesen: In Tasmanien sichert ein staatliches Hilfspaket von 200 Mio. (australischen) Dollar die Hütte Bell Bay. In der Mongolei bleibt der Wiederanlauf der Untertage-Mine Oyu Tolgoi ein Risiko.",
+      "quellen": [
+        {
+          "url": "https://www.abc.net.au/news/2026-11-12/rio-tinto-bell-bay-aluminium-j%C3%A9r%C3%B4me-p%C3%A9cresse-tasmania/107372608",
+          "titel": "Rio Tinto boss says minimum workforce guaranteed for five years at Bell Bay Aluminium - ABC News",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rio-tinto-stock-faces-oyu-tolgoi-restart-and-logistics-risks/70465643",
+          "titel": "Rio Tinto stock faces Oyu Tolgoi restart and logistics risks - AD HOC NEWS",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69829059-rio-tinto-releases-third-quarter-2026-production-results-004.htm",
+          "titel": "Rio Tinto releases third quarter 2026 production results - Rio Tinto via Business Wire/finanznachrichten.de (Börsenmitteilung)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Mehr Angebot, vor allem aus Simandou, drückt den Eisenerzpreis; auch die Aktien der Konkurrenten BHP und Vale fielen deshalb. Beim Kupfer profitiert Rio dagegen von Nachfrage durch Stromnetze und KI-Rechenzentren.",
+      "quellen": [
+        {
+          "url": "https://nai500.com/blog/2026/12/global-iron-ore-surplus-widens-as-rio-tinto-speeds-up-simandou-project-rattling-the-market/",
+          "titel": "Global Iron Ore Surplus Widens as Rio Tinto Speeds Up Simandou Project, Rattling the Market - NAI 500",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.riotimesonline.com/iron-ore-markets-latam-monday-december-14-2026/",
+          "titel": "Iron Ore Miner Vale Falls 5.1% as Rio Tinto Slides | Iron Ore, Dec 14 - The Rio Times",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-rio-tinto-copper-production-capital/",
+          "titel": "Rio Tinto plans to ramp up copper production after unlocking US$12-billion in capital - The Globe and Mail",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 erwartet Rio rund 8 % mehr Kupfer (890–980 Tausend Tonnen) und 358–383 Mio. Tonnen Eisenerz-Verkäufe. Die Netto-Schulden sollen nach den Verkäufen von rund 14 auf rund 10 Mrd. US-Dollar sinken; etwa 2 Mrd. sind für zusätzliche Ausschüttungen geplant.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "UBS bestätigt 'Kaufen' mit Kursziel 7.000 Pence (18 % Luft nach oben). RBC hob das Ziel auf 6.600 Pence, bleibt aber neutral ('Sector Perform') wegen Sorgen ums Eisenerz.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/commodities/articles/rio-tinto-wins-ubs-backing-150000511.html",
+          "titel": "Rio Tinto wins UBS backing as copper growth strengthens investment case - Yahoo Finance (Proactive)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1103660/rio-tinto-price-target-raised-by-rbc-despite-mounting-iron-ore-concerns-1103660.html",
+          "titel": "Rio Tinto price target raised by RBC despite mounting iron ore concerns - Proactive Investors",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rio Tinto hat 2026 seine Ziele übertroffen, viel Kapital freigesetzt und wächst beim Kupfer kräftig. Risiken sind der fallende Eisenerzpreis, die Abhängigkeit von China und Betriebsrisiken in Oyu Tolgoi.",
+      "quellen": [
+        {
+          "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+          "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth - Rio Tinto (Pressemitteilung)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69829059-rio-tinto-releases-third-quarter-2026-production-results-004.htm",
+          "titel": "Rio Tinto releases third quarter 2026 production results - Rio Tinto via Business Wire/finanznachrichten.de (Börsenmitteilung)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.riotimesonline.com/iron-ore-markets-latam-monday-december-14-2026/",
+          "titel": "Iron Ore Miner Vale Falls 5.1% as Rio Tinto Slides | Iron Ore, Dec 14 - The Rio Times",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1103660/rio-tinto-price-target-raised-by-rbc-despite-mounting-iron-ore-concerns-1103660.html",
+          "titel": "Rio Tinto price target raised by RBC despite mounting iron ore concerns - Proactive Investors",
+          "datum": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Fast alle Zahlen stehen in den geöffneten Rio-Tinto-Mitteilungen und Artikeln. Gerundete bzw. nicht belegte Angaben (Vergleichssumme, Eisenerzpreis, Länderrisiko Guinea, Angebot von BHP/Vale) wurden an den Quellentext angepasst. Gesamturteil +1 bleibt: Ziele übertroffen, Kupfer-Wachstum, aber Eisenerz-Risiko.",
+    "gestrichen": [
+      "klagen: 'rund 22,7 Mio.' – ersetzt durch die genaue Summe 22.663.980 CAD aus der Quelle",
+      "abhaengigkeit: Eisenerzpreis 'rund 86 US-Dollar' und 'China kauft den Großteil des Seehandels' – Quelle nennt 85,55 US-Dollar, Anteil Chinas steht nicht in den Quellen",
+      "politik: Länder-Risiko Guinea (Simandou) – in den Quellen nicht belegt",
+      "konkurrenz_ki: 'mehr Angebot von BHP und Vale' – Quellen nennen nur fallende Aktien der beiden, Mehrangebot vor allem aus Simandou"
+    ]
+  }
+}

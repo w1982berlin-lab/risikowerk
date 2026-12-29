@@ -1,0 +1,248 @@
+{
+  "ticker": "LRCX",
+  "name": "Lam Research",
+  "stand": "2026-12-28",
+  "kurzprofil": "Lam Research baut Maschinen, mit denen Computerchips geätzt und beschichtet werden. Geld kommt aus dem Verkauf dieser Anlagen sowie aus Service, Ersatzteilen und Upgrades.",
+  "interessen": [
+    "KI-Chips",
+    "Speicherchips (DRAM, NAND)",
+    "Ätzen und Beschichten",
+    "Fertigungs-Kapazität",
+    "Aktienrückkäufe"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Lam will mit Investitionen in neue Chip-Technik und Fertigungs-Kapazität schneller wachsen als der Markt für Chip-Fertigungsanlagen. Ein Teil des freien Geldes soll über Dividenden und Rückkäufe an die Aktionäre gehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+          "titel": "Lam Research Form 10-Q for the quarter ended September 27, 2026 (SEC)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im Quartal bis Ende September 2026 erzielte Lam einen Rekordumsatz von 8,22 Mrd. $ nach 6,72 Mrd. $ im Vorquartal. Die operative Marge stieg auf 40,0 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Lam steckte im Quartal 8,1 % des Umsatzes in Forschung und 257,7 Mio. $ in Anlagen und Labore. Mit der UC Berkeley vereinbarte Lam eine Forschungs-Partnerschaft über mehr als 25 Mio. $; zudem kaufte Lam große Bürogebäude in San Jose.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+          "titel": "Lam Research Form 10-Q for the quarter ended September 27, 2026 (SEC)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/lam-research-lrcx-commits-25-070925787.html",
+          "titel": "Lam Research (LRCX) Commits $25 Million To Semiconductor Partnership - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/lam-research-buys-big-san-jose-office-buildings/",
+          "titel": "Lam Research Buys Big San Jose Office Buildings - Hoodline",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Tim Archer bleibt Chef. Zwei Direktoren schieden am 2. November 2026 aus dem Verwaltungsrat aus, der damit von 12 auf 10 Mitglieder schrumpft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000043/lrcx-20260824.htm",
+          "titel": "Lam Research Form 8-K, Item 5.02 (Rücktritt zweier Direktoren)",
+          "datum": "2026-08-27"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu größeren Übernahmen oder Verkäufen gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Ende September 2026 hatte Lam rund 24.300 Beschäftigte. Im Vorquartal bis Juni 2026 fielen Kosten für einen Personal-Umbau an; neuer Abbau wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+          "titel": "Lam Research Form 10-Q for the quarter ended September 27, 2026 (SEC)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Lam liefert Ätz- und Beschichtungsanlagen für die neuesten Chips; im Quartal wuchs vor allem das Geschäft mit neuen Systemen. Die neue Partnerschaft mit der UC Berkeley zielt auf Chip-Bauteile der nächsten Generation für KI.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/lam-research-lrcx-commits-25-070925787.html",
+          "titel": "Lam Research (LRCX) Commits $25 Million To Semiconductor Partnership - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Die Aktie liegt rund 59 % unter ihrem Rekord vom Juni; der Rückgang begann schon im Juli, zuletzt drückte das neue China-Exportgesetz. TSMC-Chef C.C. Wei sagte dagegen, die Ausrüster hätten nicht genug Anlagen geliefert, was auf hohe Nachfrage hindeutet.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/",
+          "titel": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-ceo-says-toolmakers-did-035731987.html",
+          "titel": "TSMC’s CEO Says Toolmakers “Did Not Give Us Enough Tools.” That’s Good News for ASML - Yahoo Finance",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu großen Klagen, Strafen oder Skandalen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China brachte im September-Quartal 35 % des Umsatzes, Korea 20 % und Taiwan 18 %. Laut 10-Q hängt Lam von einer kleinen Zahl großer Kunden ab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+          "titel": "Lam Research Form 10-Q for the quarter ended September 27, 2026 (SEC)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -2,
+      "text": "Der US-Kongress beschloss strengere Exportregeln für Chips und Chip-Anlagen nach China, die auch Wartung und Service treffen. Trump will das Gesetz nicht unterschreiben, lässt es aber zum 1. Januar 2027 in Kraft treten. Laut Reuters machen Lam, KLA und Applied Materials jeweils fast ein Drittel ihres Umsatzes in China.",
+      "quellen": [
+        {
+          "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
+          "titel": "New US chip Bill threatens to widen tech war pain to suppliers, allies (Reuters) - The Straits Times",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1/",
+          "titel": "Trump Won't Sign AI Chip Export Bill Over Concerns About China Ties but Will Let It Become Law on January 1 - TrendForce",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI treibt laut Lam die Nachfrage nach Chips und deren Komplexität und damit nach Lams Anlagen. Wichtige Konkurrenten sind Applied Materials, KLA und Tokyo Electron.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
+          "titel": "New US chip Bill threatens to widen tech war pain to suppliers, allies (Reuters) - The Straits Times",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das Quartal bis Ende Dezember 2026 erwartet Lam 8,60 Mrd. $ Umsatz (plus/minus 400 Mio. $) und eine operative Marge von 40,5 %. Dazu beschloss der Vorstand ein neues Rückkaufprogramm über 25 Mrd. $ und eine Quartalsdividende von 0,33 $.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx_exx991xsharexrepurcha.htm",
+          "titel": "Lam Research announces $25 billion share repurchase authorization and quarterly dividend (8-K, Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Mizuho senkte das Kursziel von 360 auf 275 $, bleibt aber bei 'Outperform'. Cantor Fitzgerald senkte das Ziel von 500 auf 250 $ und erwartet eine Erholung der Chip-Aktien.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-cut-lam-research-target-200851542.html",
+          "titel": "Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside - Yahoo Finance",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/25-upside-lam-research-cantor-114245611.html",
+          "titel": "25% Upside for Lam Research? Cantor Fitzgerald Thinks So, and Here’s How - Yahoo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Rekordumsatz, hohe Marge und eine gute Prognose sprechen für Lam. Das neue US-Exportgesetz, das zum 1. Januar 2027 in Kraft tritt, bedroht aber das große China-Geschäft samt Service, und die Aktie ist stark gefallen. Darum 0.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+          "titel": "Lam Research Corporation Reports Financial Results for the Quarter Ended September 27, 2026 (8-K, Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.straitstimes.com/world/united-states/new-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies",
+          "titel": "New US chip Bill threatens to widen tech war pain to suppliers, allies (Reuters) - The Straits Times",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1/",
+          "titel": "Trump Won't Sign AI Chip Export Bill Over Concerns About China Ties but Will Let It Become Law on January 1 - TrendForce",
+          "datum": "2026-12-28"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den SEC-Unterlagen bzw. den geöffneten Artikeln. Die US-News-Seite ließ sich nicht öffnen und wurde durch denselben Reuters-Text bei The Straits Times ersetzt; der Stand zum Exportgesetz wurde aktualisiert (Trump unterschreibt nicht, lässt es aber in Kraft treten).",
+    "gestrichen": [
+      "nachrichten_90t: Aktie vor allem aus Sorge vor Exportregeln gefallen – Quelle sagt, der Rückgang begann schon im Juli, Monate vor dem Gesetz; umformuliert",
+      "politik: Trump kündigte an, das Gesetz zu unterschreiben – überholt, laut TrendForce (28.12.) unterschreibt er nicht, lässt es aber zum 1.1.2027 Gesetz werden",
+      "politik/konkurrenz_ki/gesamturteil: Quelle US News (Reuters) – Seite nicht abrufbar; durch Straits-Times-Abdruck desselben Reuters-Textes ersetzt"
+    ]
+  }
+}

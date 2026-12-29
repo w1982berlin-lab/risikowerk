@@ -1,0 +1,218 @@
+{
+  "ticker": "TMO",
+  "name": "Thermo Fisher Scientific",
+  "stand": "2026-12-28",
+  "kurzprofil": "Thermo Fisher Scientific liefert Laborgeräte, Verbrauchsmaterial, Analyse-Instrumente und Dienstleistungen für Pharmafirmen, Forschung und Kliniken, etwa Auftragsfertigung und klinische Studien. Rund 60 % des Umsatzes kommen von Pharma- und Biotech-Kunden.",
+  "interessen": [
+    "Pharma- und Biotech-Kunden (Biotech-Erholung)",
+    "Proteomik und Analytik",
+    "Elektronenmikroskope für Chips und Materialforschung",
+    "Klinische Studien-Dienstleistungen",
+    "KI und Rückverlagerung der Produktion"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Thermo Fisher peilt langfristig 3 bis 6 % organisches Wachstum an; 2027 soll das Wachstum innerhalb dieses Rahmens stärker werden. Für 2026 wurde die Prognose auf 25,13 bis 25,43 Dollar bereinigten Gewinn je Aktie angehoben; Chef Casper sieht die Firma gut aufgestellt für ein „exzellentes 2026“.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/thermo-fisher-stock-ceo-points-to-stronger-2027-growth/70538146",
+          "titel": "Thermo Fisher stock: CEO points to stronger 2027 growth (ad-hoc-news)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/04/thermo-fishers-ceo-sold-7-million-of-stock-should-investors-worry/",
+          "titel": "Thermo Fisher’s CEO Sold $7 Million of Stock. Should Investors Worry? (24/7 Wall St.)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "titel": "Thermo Fisher Scientific Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz um 9 % auf 12,14 Mrd. Dollar (organisch +6 %), der bereinigte Gewinn je Aktie um 15 % auf 6,68 Dollar. Die bereinigte operative Marge stieg auf 24,5 % (Vorjahr 23,3 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "titel": "Thermo Fisher Scientific Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "In 9 Monaten investierte Thermo Fisher 1,263 Mrd. Dollar in Anlagen und gab 1,048 Mrd. Dollar für Forschung aus. Das Elektronenmikroskopie-Zentrum in Hillsboro (Oregon) wurde mehr als verdoppelt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "titel": "Thermo Fisher Scientific Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/thermo-fisher-scientific-tmo-doubles-021947207.html",
+          "titel": "Thermo Fisher Scientific (TMO) Doubles Oregon NanoPort Capacity For Chip And Lab Research (Yahoo Finance)",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Marc Casper bleibt Vorsitzender und Chef. Er verkaufte Anfang Dezember Aktien für 7,21 Mio. Dollar nach einem vorab festgelegten Plan und hält weiter Aktien für etwa 85 Mio. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "titel": "Thermo Fisher Scientific Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/04/thermo-fishers-ceo-sold-7-million-of-stock-should-investors-worry/",
+          "titel": "Thermo Fisher’s CEO Sold $7 Million of Stock. Should Investors Worry? (24/7 Wall St.)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal hat Thermo Fisher das Mikrobiologie-Geschäft verkauft. Eine neue große Übernahme wurde in den Quellen nicht genannt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "titel": "Thermo Fisher Scientific Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die FDA erweiterte die Zulassung des EXENT-Analysegeräts: Es darf nun auch den Krankheitsverlauf bei multiplem Myelom überwachen – laut Firma eine Premiere für Massenspektrometrie. Dazu kommt mehr Kapazität für Elektronenmikroskopie für die Chipindustrie.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-expands-clinicians-130000977.html",
+          "titel": "Thermo Fisher Scientific Expands Clinicians' Ability to Monitor Multiple Myeloma with First-of-Its-Kind FDA Clearance (Pressemitteilung via Yahoo Finance)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/thermo-fisher-scientific-tmo-doubles-021947207.html",
+          "titel": "Thermo Fisher Scientific (TMO) Doubles Oregon NanoPort Capacity For Chip And Lab Research (Yahoo Finance)",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Die Aktie stieg in einem Monat um 6,35 % und in 52 Wochen um 25,4 % (Stand 17. Dezember), getragen von der Erholung der Biotech-Ausgaben. Der Chef kündigte stärkeres Wachstum für 2027 an.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/life-sciences-demand-recovery-biotech-141044514.html",
+          "titel": "Life Sciences Demand Recovery and Biotech R&D Spending Optimism Lifted Thermo Fisher (TMO) (Yahoo Finance)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/thermo-fisher-stock-ceo-points-to-stronger-2027-growth/70538146",
+          "titel": "Thermo Fisher stock: CEO points to stronger 2027 growth (ad-hoc-news)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Etwa 60 % des Umsatzes kommen von Pharma- und Biotech-Firmen, deren Forschungsbudgets schwanken. China wuchs zuletzt zweistellig, Hochschul- und Staatskunden gelten als stabiler.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/thermo-fisher-stock-ceo-points-to-stronger-2027-growth/70538146",
+          "titel": "Thermo Fisher stock: CEO points to stronger 2027 growth (ad-hoc-news)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Thermo Fisher nennt KI, Rückverlagerung von Produktion, Proteomik und Werkzeuge für klinische Studien als Wachstumstreiber. KI kann so eher Nachfrage nach Analysegeräten schaffen.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/thermo-fisher-stock-ceo-points-to-stronger-2027-growth/70538146",
+          "titel": "Thermo Fisher stock: CEO points to stronger 2027 growth (ad-hoc-news)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "2026: bereinigter Gewinn je Aktie 25,13 bis 25,43 Dollar und freier Geldfluss 7,0 bis 7,5 Mrd. Dollar. Die Firma sieht sich laut Quartalsmitteilung gut aufgestellt für ein „exzellentes 2026“; die formale Prognose für 2027 kommt Anfang Februar.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/04/thermo-fishers-ceo-sold-7-million-of-stock-should-investors-worry/",
+          "titel": "Thermo Fisher’s CEO Sold $7 Million of Stock. Should Investors Worry? (24/7 Wall St.)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/thermo-fisher-stock-ceo-points-to-stronger-2027-growth/70538146",
+          "titel": "Thermo Fisher stock: CEO points to stronger 2027 growth (ad-hoc-news)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "titel": "Thermo Fisher Scientific Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 2,
+      "text": "Alle 28 beobachtenden Analysten raten laut 24/7 Wall St. zum Kaufen; das durchschnittliche Kursziel liegt bei 755,12 Dollar. Die Aktie ist mit einem KGV von 37 aber teurer als in den Jahren 2021 bis 2025.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/04/thermo-fishers-ceo-sold-7-million-of-stock-should-investors-worry/",
+          "titel": "Thermo Fisher’s CEO Sold $7 Million of Stock. Should Investors Worry? (24/7 Wall St.)",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Wachstum zieht wieder an, Margen steigen und die Prognose wurde angehoben. Die hohe Bewertung und die Abhängigkeit von Pharma-Budgets sind die Hauptrisiken – insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/q32026earnings8kex99_1.htm",
+          "titel": "Thermo Fisher Scientific Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/thermo-fisher-stock-ceo-points-to-stronger-2027-growth/70538146",
+          "titel": "Thermo Fisher stock: CEO points to stronger 2027 growth (ad-hoc-news)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/04/thermo-fishers-ceo-sold-7-million-of-stock-should-investors-worry/",
+          "titel": "Thermo Fisher’s CEO Sold $7 Million of Stock. Should Investors Worry? (24/7 Wall St.)",
+          "datum": "2026-12-04"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (SEC 8-K zum 3. Quartal, ad-hoc-news, 24/7 Wall St., Yahoo/Business Wire). Die angehobene Prognose 2026 (25,13–25,43 Dollar) steht nicht in der SEC-Mitteilung selbst, sondern nur bei 24/7 Wall St. (Zweitquelle); die SEC-Mitteilung bestätigt aber das Zitat zum 'exzellenten 2026'.",
+    "gestrichen": []
+  }
+}

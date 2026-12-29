@@ -1,0 +1,269 @@
+{
+  "ticker": "ABT",
+  "name": "Abbott Laboratories",
+  "stand": "2026-12-28",
+  "kurzprofil": "Abbott Laboratories ist ein breit aufgestellter US-Gesundheitskonzern mit Medizintechnik (z. B. Herzgeräte, FreeStyle-Libre-Zuckersensoren), Labor- und Krebs-Diagnostik, Nachahmer-Medikamenten für Schwellenländer und Ernährung (Similac, Ensure). Geld verdient die Firma mit dem Verkauf dieser Produkte an Kliniken, Labore, Apotheken und Verbraucher weltweit.",
+  "interessen": [
+    "Abspaltung der Ernährungssparte",
+    "Krebs-Diagnostik (Exact Sciences, Cologuard)",
+    "Zuckersensoren (Libre)",
+    "Herzrhythmus-Behandlung",
+    "Schwellenländer"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Abbott will die Ernährungssparte (rund 8,5 Mrd. US-Dollar Umsatz) bis Ende 2027 steuerfrei als eigene Firma an die Börse bringen. Das verbleibende Abbott mit rund 42 Mrd. US-Dollar Umsatz soll schneller wachsen und eine höhere Marge haben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/tm2627971d1_ex99-1.htm",
+          "titel": "Abbott announces its intention to separate its global Nutrition business into an independent, publicly traded company - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.ksl.com/article/51639100/abbott-plans-to-spin-off-nutrition-business-cuts-2026-sales-growth-view",
+          "titel": "Abbott cuts 2026 sales growth view, plans to spin off nutrition business - KSL.com (Reuters)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal stieg der Umsatz um 14,5 % (vergleichbar 7,0 %), vor allem durch den Kauf von Exact Sciences. Das Jahresziel für vergleichbares Umsatzwachstum wurde aber von 6,5–7,5 % auf rund 6 % gesenkt; die Aktie fiel am Tag der Zahlen um 4 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.ksl.com/article/51639100/abbott-plans-to-spin-off-nutrition-business-cuts-2026-sales-growth-view",
+          "titel": "Abbott cuts 2026 sales growth view, plans to spin off nutrition business - KSL.com (Reuters)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen im Quartal um 20,1 % auf 920 Mio. US-Dollar. Für Exact Sciences zahlte Abbott rund 20,6 Mrd. US-Dollar, finanziert vor allem mit neuen Anleihen über 20,0 Mrd.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026070154/abt-20260930.htm",
+          "titel": "Abbott Laboratories Form 10-Q for the quarter ended September 30, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Robert B. Ford bleibt Chairman und CEO. Die Sondervereinbarungen für den Fall einer Übernahme wurden für die übrigen Top-Manager bis Ende 2028 verlängert; die von Ford läuft Ende 2026 aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926127273/tm2629582d1_8k.htm",
+          "titel": "Abbott Laboratories Form 8-K Item 5.02 - SEC (Börsenmitteilung)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Im März 2026 schloss Abbott den Kauf von Exact Sciences (Cologuard) für rund 20,6 Mrd. US-Dollar ab und ist damit groß in der Krebs-Diagnostik. Gleichzeitig soll die Ernährungssparte abgespalten werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026070154/abt-20260930.htm",
+          "titel": "Abbott Laboratories Form 10-Q for the quarter ended September 30, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/tm2627971d1_ex99-1.htm",
+          "titel": "Abbott announces its intention to separate its global Nutrition business into an independent, publicly traded company - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung zu Stellenabbau gefunden; bei der Abspaltung gehen rund 16.000 Beschäftigte in die neue Ernährungsfirma",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/tm2627971d1_ex99-1.htm",
+          "titel": "Abbott announces its intention to separate its global Nutrition business into an independent, publicly traded company - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu zugelassen wurden u. a. Libre Duo (erster Sensor für Zucker und Ketone), der Herzkatheter TactiFlex Duo und der Bluttest SimpleScreen CRC zur Darmkrebs-Früherkennung. Die Krebs-Diagnostik wuchs vergleichbar um 13,8 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Viele schlechte Nachrichten: ein Datenleck bei der Krebs-Diagnostik mit laut Berichten fast 14,5 Mio. Betroffenen, ein Rückruf von Ernährungsprodukten und strengere Medicare-Pläne für Zuckersensoren, nach denen die Aktie um 4 % fiel. Positiv: Morgan Stanley startete die Bewertung mit 'Overweight'.",
+      "quellen": [
+        {
+          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+          "titel": "Abbott Data Breach Reportedly Impacts 14.5 Million People - SecurityWeek",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.newsnationnow.com/us-news/recalls/abbott-ensure-nutrition-products-recalled-fda/",
+          "titel": "Ensure, other Abbott products recalled over possible spoilage - NewsNation",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+          "titel": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors - Fierce Biotech",
+          "datum": "2026-12-06"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+          "titel": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more - CNBC",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Für Klagen wegen Frühchen-Nahrung (Darmkrankheit NEC) buchte Abbott im 3. Quartal rund 670 Mio. US-Dollar für Vergleiche, darunter für rund 2.000 weitere Kinder. Weitere Fälle laufen, mehrere davon in der Berufung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026070154/abt-20260930.htm",
+          "titel": "Abbott Laboratories Form 10-Q for the quarter ended September 30, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Abbott ist breit verteilt: Im 3. Quartal kamen 5,5 Mrd. von 13,0 Mrd. US-Dollar Umsatz aus den USA, der Rest aus dem Ausland, verteilt auf vier Sparten. Kein einzelnes Land oder Kunde dominiert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die US-Krankenversicherung Medicare will die Erstattung von Zuckersensoren strenger regeln als erwartet; die Abbott-Aktie fiel daraufhin um 4 %. Die FDA stufte Rückrufe von drei Libre-Apps in die strengste Klasse I ein.",
+      "quellen": [
+        {
+          "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+          "titel": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors - Fierce Biotech",
+          "datum": "2026-12-06"
+        },
+        {
+          "url": "https://medtruth.com/articles/fda-regulation/abbott-libre-app-recall/",
+          "titel": "FDA Class I Recall Targets Abbott FreeStyle Libre and Lingo Apps - MedTruth",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Bei Zuckersensoren konkurriert Abbott vor allem mit Dexcom; die Sensor-Umsätze (Libre) wuchsen im Quartal nur noch um 7,3 %. Bei Herzrhythmus-Geräten wuchs Abbott dagegen zweistellig.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+          "titel": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors - Fierce Biotech",
+          "datum": "2026-12-06"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 erwartet Abbott rund 6 % vergleichbares Umsatzwachstum und einen bereinigten Gewinn je Aktie von 5,50–5,55 US-Dollar (Mitte bestätigt). Die Prognose für 2027 kommt im Januar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.ksl.com/article/51639100/abbott-plans-to-spin-off-nutrition-business-cuts-2026-sales-growth-view",
+          "titel": "Abbott cuts 2026 sales growth view, plans to spin off nutrition business - KSL.com (Reuters)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Morgan Stanley startete die Bewertung mit 'Overweight' und einem Kursziel von 119 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/big-monday-wall-street-analyst-calls-like-anthropic.html",
+          "titel": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more - CNBC",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Abbott ist breit aufgestellt und wächst mit Exact Sciences und neuen Produkten, die Abspaltung der Ernährung kann Wert schaffen. Dagegen stehen eine gesenkte Umsatzprognose, Klagen, ein großes Datenleck, Rückrufe und Medicare-Druck bei Zuckersensoren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+          "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/tm2627971d1_ex99-1.htm",
+          "titel": "Abbott announces its intention to separate its global Nutrition business into an independent, publicly traded company - Abbott (Pressemitteilung)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.ksl.com/article/51639100/abbott-plans-to-spin-off-nutrition-business-cuts-2026-sales-growth-view",
+          "titel": "Abbott cuts 2026 sales growth view, plans to spin off nutrition business - KSL.com (Reuters)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+          "titel": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors - Fierce Biotech",
+          "datum": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Zahlen stehen in den geöffneten Firmenquellen (Q3-Pressemitteilung, Abspaltungs-Mitteilung, 10-Q, 8-K) und in Reuters/KSL, SecurityWeek, Fierce Biotech, CNBC und NewsNation. Zwei schwache Quellen (KI-Text von Kalkine, TipRanks-Nachdruck) wurden gestrichen, das 8-K-Datum korrigiert und die Datenleck-Zahl als Bericht gekennzeichnet. Gesamturteil 0 bleibt (Mittel der Bereiche etwa 0,2).",
+    "gestrichen": [
+      {
+        "aussage": "Ein Berufungsgericht gab Abbott in einem Streit um eine Herzpumpe recht (Kalkine Media, 23.12.2026)",
+        "grund": "nur automatisch erzeugter Text ohne Gericht/Parteien; keine bessere Quelle gefunden, im 10-Q nicht erwähnt"
+      },
+      {
+        "aussage": "RBC Capital bestätigte 'Buy' mit Kursziel 125 US-Dollar (The Globe and Mail / TipRanks)",
+        "grund": "TipRanks-Nachdruck ist schwache Quelle; keine starke Quelle bestätigt es"
+      },
+      {
+        "aussage": "Datum der 8-K-Quelle (Item 5.02) 2026-11-16",
+        "grund": "laut EDGAR am 2026-11-13 eingereicht; Datum korrigiert"
+      }
+    ]
+  }
+}

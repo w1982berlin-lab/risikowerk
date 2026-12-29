@@ -8,7 +8,7 @@ import live
 class TestFreigabe(unittest.TestCase):
     def test_erlaubt(self):
         for p in ("/agenten/zentrale.html", "/agenten/logbuch.jsonl?t=123", "/PLAN_24H.md?t=1",
-                  "/ausgabe/bericht.html", "/ausgabe/laender.html#DE", "/erklaerung.html",
+                  "/ausgabe/bericht.html", "/ausgabe/laender.html#DE", "/erklaerung.html", "/ausgabe/start.html",
                   "/agenten/../ausgabe/bericht.html"):
             self.assertTrue(live.erlaubt(p), p)
 
@@ -24,6 +24,17 @@ class TestFreigabe(unittest.TestCase):
             self.assertTrue(live.host_ok(h), h)
         for h in ("", None, "evil.example:8767", "127.0.0.1.evil.example", "[::1]:8765"):
             self.assertFalse(live.host_ok(h), h)
+
+
+class TestStartseite(unittest.TestCase):
+    def test_ergebnisse_zuerst_sonst_dashboard(self):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, "ausgabe"))
+            self.assertEqual(live.startseite(tmp), "/ausgabe/bericht.html")
+            open(os.path.join(tmp, "ausgabe", "start.html"), "w").close()
+            self.assertEqual(live.startseite(tmp), "/ausgabe/start.html")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,284 @@
+{
+  "ticker": "ENEL.MI",
+  "name": "Enel",
+  "stand": "2026-12-28",
+  "kurzprofil": "Enel ist Italiens größter Stromkonzern und betreibt Stromnetze und Kraftwerke (vor allem Wasser, Wind und Sonne) in Europa und Amerika. Geld verdient Enel mit Netzgebühren, Stromerzeugung und dem Verkauf von Strom und Gas an Kunden.",
+  "interessen": [
+    "Ausbau der Stromnetze",
+    "Erneuerbare Energien in den USA",
+    "Rechenzentren als Stromkunden",
+    "Steigende Dividende und Aktienrückkauf",
+    "KI und Cloud im Konzern"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Im Plan 2026–2028 will Enel 53 Mrd. Euro investieren, 10 Mrd. mehr als im alten Plan. Der Gewinn je Aktie soll bis 2028 auf 0,80–0,82 Euro steigen und die Dividende um rund 6 % pro Jahr wachsen.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+          "titel": "Enel, 2026-2028 strategic plan: 53 billion euros of investments, up by 10 billion euros on previous plan, to accelerate group growth with focus on the most dynamic geographies - Enel (Pressemitteilung)",
+          "datum": "2026-02-23"
+        },
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten 2026 stieg der Umsatz um 8,9 % auf rund 65 Mrd. Euro, das bereinigte EBITDA um 4 % und der bereinigte Nettogewinn um 6 % auf rund 6 Mrd. Euro. Treiber waren Spanien und Amerika, in Italien sanken die Margen wegen niedrigerer Preise für Haushaltskunden.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Bis 2028 sind 53 Mrd. Euro Investitionen geplant, davon 20 Mrd. in erneuerbare Energien. In den ersten neun Monaten flossen 1,66 Mrd. Euro in Erneuerbare (+57,6 %); die Netto-Schulden stiegen dadurch auf rund 66,2 Mrd. Euro (+15,7 % seit Jahresende).",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+          "titel": "Enel, 2026-2028 strategic plan: 53 billion euros of investments, up by 10 billion euros on previous plan, to accelerate group growth with focus on the most dynamic geographies - Enel (Pressemitteilung)",
+          "datum": "2026-02-23"
+        },
+        {
+          "url": "https://www.milanofinanza.it/news/enel-raddoppia-gli-investimenti-nel-green-e-fa-shopping-in-italia-202612161957221454",
+          "titel": "Enel raddoppia gli investimenti nel green e fa shopping in Italia - MilanoFinanza",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gemeldet: Flavio Cattaneo führt Enel weiter. Er widersprach öffentlich dem Energieminister in der Frage, ob stillgelegte Kohlekraftwerke wieder angefahren werden sollen; Cattaneo will sie abbauen.",
+      "quellen": [
+        {
+          "url": "https://www.quotidianodipuglia.it/brindisi/brindisi_ad_enel_cattaneo_centrali_carbone_riaccenderle_vanno_smantellate_ministro_pichetto_fratin_non_d_accordo-9912974.html",
+          "titel": "Cattaneo e le centrali a carbone: «Riaccenderle? Vanno smantellate». Ma il ministro Pichetto Fratin non è d'accordo - Quotidiano di Puglia",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Enel kauft in den USA zu: Ein Windpark mit 205 MW wurde für rund 355 Mio. US-Dollar übernommen, dazu kommen Solar-Portfolios mit 810 MW und ein Vertrag über weitere 317 MW in South Carolina.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/media/explore/search-press-releases/press/2026/12/enel-completes-the-acquisition-of-a-205-mw-wind-farm-in-the-united-states",
+          "titel": "Enel completes the acquisition of a 205 MW wind farm in the United States - Enel (Pressemitteilung)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://pulse2.com/enel-completes-355-million-purchase-of-white-creek-wind-project-from-excelsior-energy-capital/",
+          "titel": "Enel Completes $355 Million Purchase Of White Creek Wind Project From Excelsior Energy Capital - Pulse 2.0",
+          "datum": "2026-12-26"
+        },
+        {
+          "url": "https://www.milanofinanza.it/news/enel-raddoppia-gli-investimenti-nel-green-e-fa-shopping-in-italia-202612161957221454",
+          "titel": "Enel raddoppia gli investimenti nel green e fa shopping in Italia - MilanoFinanza",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Für das italienische Stromnetz stellt Enel zwischen 2024 und 2026 rund 3.000 Menschen ein. Mit den Gewerkschaften wurde eine Einigung über die neue Netz-Organisation erzielt.",
+      "quellen": [
+        {
+          "url": "https://www.ilmessaggero.it/italia/accordo_enel_sindacati_nuovo_modello_organizzativo_rete-9753301.html",
+          "titel": "Enel e sindacati, raggiunto l’accordo sul nuovo modello organizzativo della rete - Il Messaggero",
+          "datum": "2026-09-09"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Enel baut ein Geschäft mit Rechenzentren auf und bietet dafür eigene Industrie-Standorte mit Netzanschluss an; acht Standorte sind ausgewählt. Im Konzern werden KI-Werkzeuge eingeführt und alle Anwendungen in die Cloud verlagert.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+          "titel": "Enel, 2026-2028 strategic plan: 53 billion euros of investments, up by 10 billion euros on previous plan, to accelerate group growth with focus on the most dynamic geographies - Enel (Pressemitteilung)",
+          "datum": "2026-02-23"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Ordentliche Neun-Monats-Zahlen, höhere Zwischendividende und weitere Käufe von US-Wind- und Solarparks. Dagegen droht in Brasilien der Verlust der Strom-Konzession in São Paulo, S&P stufte die Tochter Enel Américas auf 'BB' herab; außerdem genehmigte der Vorstand bis zu 3 Mrd. Euro neue Hybrid-Anleihen.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/enel-stock-brazil-regulator-pauses-vote-on-sao-paulo-license/70531733",
+          "titel": "Enel stock: Brazil regulator pauses vote on Sao Paulo license - AD HOC NEWS",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.riotimesonline.com/sp-cuts-enel-americas-enel-colombia-brazil-concession-risk/",
+          "titel": "S&P Cuts Enel Américas Deeper Into Junk on Brazil Grid Risk - The Rio Times",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.enel.com/media/explore/search-press-releases/press/2026/12/enel-completes-the-acquisition-of-a-205-mw-wind-farm-in-the-united-states",
+          "titel": "Enel completes the acquisition of a 205 MW wind farm in the United States - Enel (Pressemitteilung)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/enel-approves-3-billion-hybrid-084000576.html",
+          "titel": "Enel Approves Up to €3 Billion in Hybrid Bond Issuances - Yahoo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die brasilianische Regulierungsbehörde Aneel wirft Enel São Paulo wiederholte Versäumnisse bei großen Stromausfällen (2023–2025) vor. Vier von fünf Direktoren waren für ein Ende der Konzession, die Abstimmung wurde aber vertagt.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/enel-stock-brazil-regulator-pauses-vote-on-sao-paulo-license/70531733",
+          "titel": "Enel stock: Brazil regulator pauses vote on Sao Paulo license - AD HOC NEWS",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Über 90 % des für 2026–2028 erwarteten bereinigten EBITDA sollen aus regulierten oder vertraglich gesicherten Geschäften kommen, das macht die Erträge planbar. Wichtig sind Italien, Spanien und Lateinamerika; Italien schwächelt und in Brasilien gibt es Konzessions-Risiken.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+          "titel": "Enel, 2026-2028 strategic plan: 53 billion euros of investments, up by 10 billion euros on previous plan, to accelerate group growth with focus on the most dynamic geographies - Enel (Pressemitteilung)",
+          "datum": "2026-02-23"
+        },
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.riotimesonline.com/sp-cuts-enel-americas-enel-colombia-brazil-concession-risk/",
+          "titel": "S&P Cuts Enel Américas Deeper Into Junk on Brazil Grid Risk - The Rio Times",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Ein italienisches Energie-Dekret vom Februar 2026 erhöhte die Netto-Schulden um rund 1,5 Mrd. Euro. In Brasilien droht der Entzug der São-Paulo-Konzession, deshalb senkte S&P die Bonität von Enel Américas.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.riotimesonline.com/sp-cuts-enel-americas-enel-colombia-brazil-concession-risk/",
+          "titel": "S&P Cuts Enel Américas Deeper Into Junk on Brazil Grid Risk - The Rio Times",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/enel-stock-brazil-regulator-pauses-vote-on-sao-paulo-license/70531733",
+          "titel": "Enel stock: Brazil regulator pauses vote on Sao Paulo license - AD HOC NEWS",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Der KI-Boom treibt die Stromnachfrage durch Rechenzentren; Enel will davon mit Standorten, Netzanschlüssen und langfristigen Stromverträgen profitieren.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+          "titel": "Enel, 2026-2028 strategic plan: 53 billion euros of investments, up by 10 billion euros on previous plan, to accelerate group growth with focus on the most dynamic geographies - Enel (Pressemitteilung)",
+          "datum": "2026-02-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Enel einen bereinigten Gewinn je Aktie von rund 0,74 Euro, also am oberen Ende der Prognose von 0,72–0,74 Euro. Die Zwischendividende für 2026 steigt um 7 % auf 0,245 Euro je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+          "titel": "Enel, 2026-2028 strategic plan: 53 billion euros of investments, up by 10 billion euros on previous plan, to accelerate group growth with focus on the most dynamic geographies - Enel (Pressemitteilung)",
+          "datum": "2026-02-23"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "J.P. Morgan (Kaufen, Kursziel 10,80 Euro) und Jefferies (Kaufen, 11,40 Euro) sind positiv, RBC bleibt bei 'Underperform' mit Ziel 8,60 Euro. Der Analysten-Durchschnitt liegt laut TipRanks bei 10,34 Euro ('Moderate Buy').",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENLAY/pressreleases/9241142/jp-morgan-sticks-to-their-buy-rating-for-enel-spa-0nre/",
+          "titel": "J.P. Morgan Sticks to Their Buy Rating for Enel S.p.A. (0NRE) - The Globe and Mail",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENLAY/pressreleases/9285086/jefferies-remains-a-buy-on-enel-spa-0nre/",
+          "titel": "Jefferies Remains a Buy on Enel S.p.A. (0NRE) - The Globe and Mail",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/enel-stock-rbc-cuts-target-to-8-60-euros-keeps-underperform/70525843",
+          "titel": "Enel stock: RBC cuts target to 8.60 euros, keeps Underperform - AD HOC NEWS",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Großer Versorger mit planbaren, meist regulierten Erträgen, steigendem Gewinn je Aktie und wachsender Dividende; der Strombedarf von Rechenzentren hilft. Risiken sind die stark steigenden Schulden, schwache Margen in Italien und der mögliche Verlust der Konzession in São Paulo.",
+      "quellen": [
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+          "titel": "Enel: in the nine months of 2026, growth in results is led by Spain and the Americas while margins in Italy continue to decline due to lower prices applied to residential customers with fixed offers - Enel (Pressemitteilung)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+          "titel": "Enel, 2026-2028 strategic plan: 53 billion euros of investments, up by 10 billion euros on previous plan, to accelerate group growth with focus on the most dynamic geographies - Enel (Pressemitteilung)",
+          "datum": "2026-02-23"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/enel-stock-brazil-regulator-pauses-vote-on-sao-paulo-license/70531733",
+          "titel": "Enel stock: Brazil regulator pauses vote on Sao Paulo license - AD HOC NEWS",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.riotimesonline.com/sp-cuts-enel-americas-enel-colombia-brazil-concession-risk/",
+          "titel": "S&P Cuts Enel Américas Deeper Into Junk on Brazil Grid Risk - The Rio Times",
+          "datum": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Enel-Pressemitteilungen ließen sich nur als PDF lesen; dort stehen alle Zahlen (Plan 2026–2028 und Neun-Monats-Zahlen), deshalb wurden die Links auf die PDFs umgestellt. Der Reuters-Artikel ließ sich nicht öffnen und wurde gestrichen. Das positive Gesamturteil passt zu den Bereichsnoten.",
+    "gestrichen": [
+      "produkte: Quelle Reuters (Rechenzentrums-Dienste im Februar-Plan) – Seite nicht abrufbar, Aussage steht aber im Strategieplan",
+      "konkurrenz_ki: Im neuen Plan im Februar sollen auch Dienste für Rechenzentren vorgestellt werden – nur durch nicht abrufbaren Reuters-Artikel belegt"
+    ]
+  }
+}

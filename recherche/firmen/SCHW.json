@@ -1,0 +1,270 @@
+{
+  "ticker": "SCHW",
+  "name": "Charles Schwab",
+  "stand": "2026-12-28",
+  "kurzprofil": "Charles Schwab ist einer der größten Online-Broker und Vermögensverwalter der USA mit rund 13 Billionen US-Dollar Kundenvermögen. Geld verdient die Firma vor allem mit Zinsen auf Kundengelder und Kredite, mit Verwaltungsgebühren und mit dem Wertpapierhandel.",
+  "interessen": [
+    "Vermögensberatung (Schwab Wealth Advisory)",
+    "Wertpapier-Kredite (Margin, Pledged Asset Line)",
+    "KI-Assistent Charley und Claude für Berater",
+    "Krypto-Handel",
+    "Privatmarkt-Plattform Forge"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Schwab will mehr Kunden für bezahlte Beratung gewinnen: Heute zahlen laut Firma etwa 5 % der Privatkunden für Beratung, mehr als 30 % wären dazu bereit. Für 2027 nennt die Firma Investitionen in Technik, KI und Effizienz als Schwerpunkt.",
+      "quellen": [
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+          "titel": "Schwab Delivers Record Net New Assets & Earnings - Charles Schwab (8-K Exhibit 99.1)",
+          "datum": "2026-10-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal erreichte Schwab Rekorde: Umsatz 7,2 Mrd. US-Dollar (+17 %), Gewinn je Aktie 1,62 US-Dollar (+29 %) und 190,4 Mrd. US-Dollar neue Kundengelder. Das Umsatzwachstum für 2026 liegt aber etwas unter der im Sommer genannten Spanne.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+          "titel": "Schwab Delivers Record Net New Assets & Earnings - Charles Schwab (8-K Exhibit 99.1)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Schwab investiert in Technik, KI, Finanzplanung und mehr Vermögensberater; KI spart Beratern in den Filialen laut Firma Stunden pro Tag. Für die Integration von Forge fielen im 3. Quartal 10 Mio. US-Dollar Kosten an.",
+      "quellen": [
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/schw-20260930.htm",
+          "titel": "The Charles Schwab Corporation Form 10-Q (Q3 2026) - SEC",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Keine Chefwechsel; Rick Wurster bleibt CEO. Der Verwaltungsrat wurde von 13 auf 14 Mitglieder vergrößert, neu ist Stephen Klar, früher Präsident von Wellington Management.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526493280/d183716d8k.htm",
+          "titel": "Charles Schwab Form 8-K Item 5.02 (Wahl Stephen Klar) - SEC",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+          "titel": "Schwab Delivers Record Net New Assets & Earnings - Charles Schwab (8-K Exhibit 99.1)",
+          "datum": "2026-10-15"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Die Übernahme der Privatmarkt-Plattform Forge Global wurde am 2. März 2026 für 636 Mio. US-Dollar abgeschlossen. Wegen Gegenwind im Markt senkte Schwab die Forge-Gebühren um bis zu 60 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/schw-20260930.htm",
+          "titel": "The Charles Schwab Corporation Form 10-Q (Q3 2026) - SEC",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://riabiz.com/a/2026/12/11/schwab-slashes-forge-commissions-up-to-60-as-it-encounters-headwinds-in-bid-to-make-the-platform-into-private-markets-discount-brokerage",
+          "titel": "Schwab slashes Forge commissions up to 60% as it encounters headwinds - RIABiz",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Zum Quartalsende hatte Schwab 33,9 Tausend Vollzeitstellen, 4 % mehr als ein Jahr zuvor; die Firma stellt weitere Finanz- und Vermögensberater ein. Gleichzeitig betreuen Kundenberater dank KI deutlich mehr Konten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/schw-20260930.htm",
+          "titel": "The Charles Schwab Corporation Form 10-Q (Q3 2026) - SEC",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu sind der KI-Assistent Charley für Privatkunden, Claude for Financial Advisors für unabhängige Berater (mit Anthropic), Einzelaktien-Futures auf thinkorswim und mehr Kryptowährungen in Schwab Crypto.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+          "titel": "Schwab Delivers Record Net New Assets & Earnings - Charles Schwab (8-K Exhibit 99.1)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Positiv: Rekordquartal und im November 74,6 Mrd. US-Dollar neue Kundengelder, ein Rekord für diesen Monat. Negativ: Die Desktop-Handelsplattform thinkorswim fiel im Dezember zwei Tage aus, nachdem eine Sicherheitsprüfung auffällige Aktivitäten fand; wenige Tage später gab es erneut Störungen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/schwab-reports-monthly-activity-highlights-134500433.html",
+          "titel": "Schwab Reports Monthly Activity Highlights - Business Wire (Firmenmitteilung) via Yahoo Finance",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+          "titel": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear - CNBC",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-says-thinkorswim-issues-014008305.html",
+          "titel": "Charles Schwab Says Thinkorswim Issues Fixed After Platform Faces Second Reported Disruption In A Week - Yahoo Finance (Stocktwits)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung über neue Klagen oder Strafen im Zeitraum gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Schwab hängt stark von den US-Aktienmärkten ab: Wertpapier-Kredite folgen laut Finanzchef den Aktienkursen. Im November sanken die Margin-Kredite um 9 % auf 179,3 Mrd. US-Dollar, das Kundenvermögen fiel um 2 %.",
+      "quellen": [
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://stocknews.com/p/charles-schwabs-record-inflows-tell-a-different-story-than-its-stock-price",
+          "titel": "Charles Schwab's Record Inflows Tell a Different Story Than Its Stock Price - StockNews",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/schwab-reports-monthly-activity-highlights-134500433.html",
+          "titel": "Schwab Reports Monthly Activity Highlights - Business Wire (Firmenmitteilung) via Yahoo Finance",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Im Quartalsbericht nennt Schwab neue Risiken durch das Krypto-Angebot, etwa Regulierung, Betrug und Diebstahl. Sonst meldet die Firma keine wesentlich neuen Risiken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/schw-20260930.htm",
+          "titel": "The Charles Schwab Corporation Form 10-Q (Q3 2026) - SEC",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Rivalen wie Robinhood und Interactive Brokers setzen Schwab unter Druck; beim Kursanstieg nach dem Ausfall stiegen sie deutlich stärker. KI nutzt Schwab vor allem für Effizienz, ohne die persönliche Beratung zu ersetzen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+          "titel": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear - CNBC",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://stocknews.com/p/charles-schwabs-record-inflows-tell-a-different-story-than-its-stock-price",
+          "titel": "Charles Schwab's Record Inflows Tell a Different Story Than Its Stock Price - StockNews",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Schwab rund 17 % mehr Umsatz und über 30 % mehr Gewinn. Das liegt beim Umsatz etwas unter der Sommer-Prognose, weil schwächere Aktienmärkte und weniger Margin-Kredite belasten.",
+      "quellen": [
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-sees-revenue-growth-181311342.html",
+          "titel": "Charles Schwab Sees Revenue Growth Below Prior Outlook, but Earnings Up Over 30% - Yahoo Finance (MarketBeat)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gemischt: BMO Capital bleibt bei Halten mit Kursziel 97 US-Dollar, William Blair bei Kaufen. Laut StockNews liegt das durchschnittliche Kursziel bei 117,77 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/SCHW/pressreleases/9363123/charles-schwab-schw-gets-a-hold-from-bmo-capital/",
+          "titel": "Charles Schwab (SCHW) Gets a Hold from BMO Capital - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://stocknews.com/p/charles-schwabs-record-inflows-tell-a-different-story-than-its-stock-price",
+          "titel": "Charles Schwab's Record Inflows Tell a Different Story Than Its Stock Price - StockNews",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Schwab wächst stark mit Rekord-Kundengeldern und über 30 % Gewinnplus und investiert in KI und Beratung. Risiken sind die Abhängigkeit von den Aktienmärkten, die thinkorswim-Ausfälle und starke Konkurrenz; die Aktie lief 2026 schwach.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000035/a3q26exhibit991.htm",
+          "titel": "Schwab Delivers Record Net New Assets & Earnings - Charles Schwab (8-K Exhibit 99.1)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://content.schwab.com/web/retail/public/about-schwab/Goldman-Sachs-Financial-Services-Conference-Transcript-120826.pdf",
+          "titel": "Goldman Sachs Financial Services Conference – Transcript - Charles Schwab",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+          "titel": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear - CNBC",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://stocknews.com/p/charles-schwabs-record-inflows-tell-a-different-story-than-its-stock-price",
+          "titel": "Charles Schwab's Record Inflows Tell a Different Story Than Its Stock Price - StockNews",
+          "datum": "2026-12-25"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (SEC 8-K/10-Q, Konferenz-Transkript von Schwab, CNBC, RIABiz, StockNews, TipRanks-Text bei The Globe and Mail); alle Zahlen wurden im Seitentext gefunden. Angepasst: Stellenzahl auf die Angabe im 10-Q (33,9 Tausend) umgeschrieben und das Datum der Stocktwits-Meldung auf den 22.12.2026 korrigiert. Die Monatszahlen stammen aus der Business-Wire-Mitteilung von Schwab (Abdruck bei Yahoo), ein Original-Link war nicht abrufbar.",
+    "gestrichen": []
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "ticker": "CB",
+  "name": "Chubb",
+  "stand": "2026-12-28",
+  "kurzprofil": "Chubb ist einer der größten Sach- und Unfallversicherer der Welt mit Sitz in Zürich. Geld verdient die Firma mit Versicherungsprämien für Firmen und Privatkunden, mit Lebensversicherungen in Asien und mit Erträgen aus ihren großen Kapitalanlagen.",
+  "interessen": [
+    "KI und Digitalisierung im Versicherungsbetrieb",
+    "Wachstum in Asien und Lateinamerika",
+    "Disziplinierte Preise statt Masse",
+    "Übernahme von ASSA Seguros",
+    "Höhere Zinserträge aus Kapitalanlagen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Chubb strebt mittelfristig eine Kern-Eigenkapitalrendite von rund 14 % und zweistelliges Wachstum des materiellen Buchwerts je Aktie an. Bis 2029 sollen über 90 % des Geschäfts digital und mit KI umgebaut sein, mit 20 % weniger Personal und einer um 1,5 Punkte besseren Schaden-Kosten-Quote.",
+      "quellen": [
+        {
+          "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+          "titel": "Chubb Limited Investor Presentation December 2026 - Chubb (Börsenmitteilung, 8-K)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Nettogewinn leicht auf 2,84 Mrd. US-Dollar, der Kerngewinn sank wegen höherer Katastrophenschäden um 2,2 %; die Schaden-Kosten-Quote lag bei sehr guten 84,1 %. In den ersten neun Monaten erreichte der Kerngewinn mit 8,60 Mrd. US-Dollar (+21 %) einen Rekord.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Chubb baut den Betrieb mit KI und Digitalisierung um: 25 % der Geschäfte sind im Umbau, bis Ende 2027 sollen es über 50 % sein, Einsparungen von mehreren hundert Millionen US-Dollar sind schon erreicht. Den Anteil privater Kapitalanlagen (22 Mrd. US-Dollar) will die Firma auf rund 15 % des Portfolios erhöhen.",
+      "quellen": [
+        {
+          "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+          "titel": "Chubb Limited Investor Presentation December 2026 - Chubb (Börsenmitteilung, 8-K)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Evan Greenberg bleibt Vorsitzender und Chef. Im Oktober 2026 besetzte Chubb mehrere Führungsposten in der Schadenabteilung neu; ein Chefwechsel ist nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://news.chubb.com/2026-10-15-Chubb-Announces-Claims-Leadership-Appointments",
+          "titel": "Chubb Announces Claims Leadership Appointments - Chubb (Pressemitteilung)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://news.chubb.com/2026-12-02-Evan-Greenberg,-Chubb-Chairman-and-Chief-Executive-Officer,-to-Participate-in-a-Fireside-Chat-with-John-Waldron,-President-and-Chief-Operating-Officer-of-Goldman-Sachs,-at-the-Goldman-Sachs-U-S-Financial-Services-Conference-on-December-8,-2026",
+          "titel": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat at the Goldman Sachs U.S. Financial Services Conference - Chubb (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Chubb kauft für rund 1,2 Mrd. US-Dollar in bar ASSA Seguros, den größten privaten Versicherer Mittelamerikas; der Abschluss wird 2027 erwartet. Der Verkauf der Beteiligung an USI Insurance Services an Aon bringt einen Gewinn von rund 460 Mio. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://news.chubb.com/2026-12-22-Chubb-to-Acquire-ASSA-Seguros,-Grupo-ASSAs-Insurance-Business-and-the-1-Privately-Held-Insurer-in-Central-America,-for-1-2-Billion",
+          "titel": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion - Chubb (Pressemitteilung)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.insurancejournal.com/news/international/2026/12/22/896814.htm",
+          "titel": "Chubb to Acquire Top Privately Held Central American Insurer for $1.2 Billion - Insurance Journal",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Chubb hat 2026 die Belegschaft um 5 % verkleinert und will sie über vier Jahre, bis 2029, um 20 % senken, vor allem durch KI. Das spart Kosten, bedeutet aber deutlich weniger Stellen.",
+      "quellen": [
+        {
+          "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+          "titel": "Chubb Limited Investor Presentation December 2026 - Chubb (Börsenmitteilung, 8-K)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/chubb-at-goldman-sachs-conference-growth-discipline-and-ai-caution-93CH-5074284",
+          "titel": "Chubb at Goldman Sachs conference: growth, discipline and AI caution - Investing.com",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Chubb betreibt eine eigene Insurtech-Sparte mit 1,7 Mrd. US-Dollar Geschäft und ist laut Firma größter Direktvertreiber von Unfall- und Krankenversicherungen in Asien. Große neue Produkte wurden zuletzt nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+          "titel": "Chubb Limited Investor Presentation December 2026 - Chubb (Börsenmitteilung, 8-K)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Rekordgewinn nach neun Monaten und Kauf von ASSA Seguros. Gleichzeitig spricht der Chef von einem weichen Versicherungsmarkt, Raymond James stufte ab und ein früherer Landeschef in Australien klagt wegen angeblich irreführender Buchungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://news.chubb.com/2026-12-22-Chubb-to-Acquire-ASSA-Seguros,-Grupo-ASSAs-Insurance-Business-and-the-1-Privately-Held-Insurer-in-Central-America,-for-1-2-Billion",
+          "titel": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion - Chubb (Pressemitteilung)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/chubb-at-goldman-sachs-conference-growth-discipline-and-ai-caution-93CH-5074284",
+          "titel": "Chubb at Goldman Sachs conference: growth, discipline and AI caution - Investing.com",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/raymond-james-cuts-chubb-stock-rating-lowers-price-target-to-400-93CH-5099977",
+          "titel": "Raymond James cuts Chubb stock rating, lowers price target to $400 - Investing.com",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.insurancenews.com.au/local/fired-chubb-manager-claims-up-to-64m-for-future-income-loss",
+          "titel": "Fired Chubb boss claims up to $64m for future income loss - insuranceNEWS.com.au",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Der frühere Chubb-Chef für Australien und Neuseeland klagt vor dem australischen Bundesgericht: Er sei nach Hinweisen auf irreführende Prämien-Buchungen entlassen worden. Chubb sagt, eine externe Prüfung habe die Vorwürfe als unbegründet befunden, und wehrt sich.",
+      "quellen": [
+        {
+          "url": "https://www.insurancenews.com.au/local/fired-chubb-manager-claims-up-to-64m-for-future-income-loss",
+          "titel": "Fired Chubb boss claims up to $64m for future income loss - insuranceNEWS.com.au",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.businessinsurance.com/ex-chubb-executive-claims-dismissal-after-raising-accounting-concerns/",
+          "titel": "Ex-Chubb executive claims dismissal after raising accounting concerns - Business Insurance",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Chubb ist breit aufgestellt: Nordamerika bringt 56 % des Geschäfts, das Ausland 44 % in 51 Ländern. Ein Risiko bleiben Naturkatastrophen; im 3. Quartal lagen die Katastrophenschäden bei 705 Mio. US-Dollar (Vorjahr 285 Mio.).",
+      "quellen": [
+        {
+          "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+          "titel": "Chubb Limited Investor Presentation December 2026 - Chubb (Börsenmitteilung, 8-K)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Laut Greenberg ist der Versicherungsmarkt weich, weil zu viel Kapital um begrenzte Nachfrage konkurriert; Chubb verzichtete in Nordamerika auf über 800 Mio. US-Dollar Geschäft mit zu niedrigen Preisen. KI nutzt Chubb vor allem, um effizienter zu werden.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/transcripts/chubb-at-goldman-sachs-conference-growth-discipline-and-ai-caution-93CH-5074284",
+          "titel": "Chubb at Goldman Sachs conference: growth, discipline and AI caution - Investing.com",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Eine Zahlen-Prognose gibt Chubb nicht. Greenberg erwartet starkes Wachstum bei Gewinn je Aktie und zweistelliges Wachstum des Buchwerts sowie wieder mehr Wachstum im nordamerikanischen Firmengeschäft, der Markt wird aber härter umkämpft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/chubb-at-goldman-sachs-conference-growth-discipline-and-ai-caution-93CH-5074284",
+          "titel": "Chubb at Goldman Sachs conference: growth, discipline and AI caution - Investing.com",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Raymond James stufte Chubb von \"Strong Buy\" auf \"Outperform\" ab und senkte das Kursziel von 425 auf 400 US-Dollar, wegen Preisdruck im Firmengeschäft. Laut Raymond James (FactSet) empfehlen nur 7 von 20 Analysten den Kauf.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/raymond-james-cuts-chubb-stock-rating-lowers-price-target-to-400-93CH-5099977",
+          "titel": "Raymond James cuts Chubb stock rating, lowers price target to $400 - Investing.com",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Chubb ist sehr profitabel, breit aufgestellt und wächst mit Zukäufen und KI-Effizienz. Dagegen stehen ein weicher Versicherungsmarkt mit Preisdruck, vorsichtigere Analysten und eine Klage wegen Buchungsvorwürfen in Australien.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526426866/d160822dex991.htm",
+          "titel": "Chubb Reports Third Quarter Per Share Net Income and Record Core Operating Income of $7.30 and $7.66 - Chubb (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+          "titel": "Chubb Limited Investor Presentation December 2026 - Chubb (Börsenmitteilung, 8-K)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://news.chubb.com/2026-12-22-Chubb-to-Acquire-ASSA-Seguros,-Grupo-ASSAs-Insurance-Business-and-the-1-Privately-Held-Insurer-in-Central-America,-for-1-2-Billion",
+          "titel": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business and the #1 Privately Held Insurer in Central America, for $1.2 Billion - Chubb (Pressemitteilung)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/raymond-james-cuts-chubb-stock-rating-lowers-price-target-to-400-93CH-5099977",
+          "titel": "Raymond James cuts Chubb stock rating, lowers price target to $400 - Investing.com",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen und Aussagen stehen in den geöffneten Quellen (Chubb-Mitteilungen, SEC-Quartalsbericht, Investor-Präsentation, Fachpresse); die Investing.com-Seiten wurden per Web-Abruf bestätigt. Nur zwei Formulierungen wurden genauer gefasst.",
+    "gestrichen": [
+      "ziele_erreicht: Schaden-Kosten-Quote 84,1 % war als Neun-Monats-Wert lesbar – ist der Wert des 3. Quartals, Satz umgestellt",
+      "ziele: 'Buchwert je Aktie' – Quelle nennt materiellen Buchwert (tangible book value), präzisiert"
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "ticker": "ANET",
+  "name": "Arista Networks",
+  "stand": "2026-12-28",
+  "kurzprofil": "Arista Networks baut schnelle Netzwerk-Switches und Router samt Software für Rechenzentren, Cloud-Anbieter und große Firmen. Geld verdient Arista vor allem mit Ethernet-Netzen für KI-Rechenzentren.",
+  "interessen": [
+    "Ethernet-Netze für KI-Rechenzentren (AI Fabrics)",
+    "Rack-Systeme für viele KI-Chips (Etherlink)",
+    "Große Cloud-Kunden und Neoclouds",
+    "Netzwerk-Sicherheit mit KI",
+    "Firmen-Rechenzentren"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 2,
+      "text": "Für 2027 plant Arista etwa 18,5 Mrd. Dollar Umsatz (plus 38 bis 40 %), eine Bruttomarge von 62 bis 64 % und eine operative Marge von etwa 49 %. Der Umsatz mit KI-Netzen soll sich von 3,5 auf 7 Mrd. Dollar verdoppeln; für das 4. Quartal 2026 plant Arista 3,9 bis 4,0 Mrd. Dollar Umsatz.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html",
+          "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (Yahoo Finance)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/arista-networks-at-barclays-conference-growth-stays-strong-but-eases-93CH-5080174",
+          "titel": "Arista Networks at Barclays conference: growth stays strong, but eases (Investing.com)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+          "titel": "Arista Networks Reports Third Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal wuchs der Umsatz um 58,5 % auf 3,66 Mrd. Dollar – das stärkste Wachstum seit dem Börsengang. Der Gewinn lag bei 1,56 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+          "titel": "Arista Networks Reports Third Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen im 3. Quartal auf 486,9 Mio. Dollar (Vorjahr 326,0 Mio.); geplant sind 9 bis 11 % des Umsatzes. Um Bauteile zu sichern, hat Arista Kaufverpflichtungen von 11 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+          "titel": "Arista Networks Reports Third Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/arista-networks-at-barclays-conference-growth-stays-strong-but-eases-93CH-5080174",
+          "titel": "Arista Networks at Barclays conference: growth stays strong, but eases (Investing.com)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html",
+          "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (Yahoo Finance)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine Übernahmen in den letzten 90 Tagen; auf der Barclays-Konferenz wurde keine genannt.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/transcripts/arista-networks-at-barclays-conference-growth-stays-strong-but-eases-93CH-5080174",
+          "titel": "Arista Networks at Barclays conference: growth stays strong, but eases (Investing.com)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu sind offene Rack-Systeme für KI (Etherlink SU-144 für 144 KI-Chips je Rack) und der Arista 7800 AI Spine. Dazu kommen KI-gestützte Sicherheitsfunktionen in Zusammenarbeit mit Anthropic, Google und OpenAI.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+          "titel": "Arista Networks Reports Third Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Anfang Dezember bestätigte Arista den Umsatzplan von 18,5 Mrd. Dollar für 2027. Das Wachstum bleibt hoch, verlangsamt sich aber von etwa 50 % (2026) auf 38 bis 40 % (2027).",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html",
+          "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (Yahoo Finance)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.investing.com/news/transcripts/arista-networks-at-barclays-conference-growth-stays-strong-but-eases-93CH-5080174",
+          "titel": "Arista Networks at Barclays conference: growth stays strong, but eases (Investing.com)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Von etwa 11,9 Mrd. Dollar Umsatz kommen rund 9,5 Mrd. aus den USA. Bei neuen KI-Cloud-Kunden (Neoclouds) ist Arista vorsichtig, weil deren Finanzierung unsicher ist.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html",
+          "titel": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock (Yahoo Finance)",
+          "datum": "2026-11-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html",
+          "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (Yahoo Finance)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Importzölle treffen den Ausbau von KI-Rechenzentren und könnten die Margen von Netzwerk-Herstellern wie Arista drücken; genaue Zahlen nennt die Quelle nicht.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html",
+          "titel": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock (Yahoo Finance)",
+          "datum": "2026-11-29"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Arista profitiert direkt vom KI-Boom. Die Firma sieht sich im Vorteil gegenüber billigen White-Box-Geräten und warnt vor Abhängigkeit von geschlossenen Systemen wie Nvidias NVLink; Netze innerhalb der Racks sind 2027 vor allem Testprojekte, nennenswerter Umsatz kommt erst später.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/transcripts/arista-networks-at-barclays-conference-growth-stays-strong-but-eases-93CH-5080174",
+          "titel": "Arista Networks at Barclays conference: growth stays strong, but eases (Investing.com)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 4. Quartal erwartet Arista 3,9 bis 4,0 Mrd. Dollar Umsatz und eine operative Marge von 48 bis 49 %. Für 2027 bleibt der Plan bei etwa 18,5 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+          "titel": "Arista Networks Reports Third Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html",
+          "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (Yahoo Finance)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "26 Analysten sehen im Mittel ein Kursziel von 250,31 Dollar (Spanne 205 bis 305 Dollar), bei einem Kurs von 174,73 Dollar Ende November. Zacks stuft die Aktie mit Rang 2 (Kaufen) ein.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-43-135504501.html",
+          "titel": "Wall Street Analysts See a 43.26% Upside in Arista Networks (ANET) (Yahoo Finance)",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starkes Wachstum und klare Ziele für 2027 durch KI-Rechenzentren. Risiken sind die Abhängigkeit vom US-Markt und vom KI-Ausbau sowie neue Zölle – insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+          "titel": "Arista Networks Reports Third Quarter 2026 Financial Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html",
+          "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (Yahoo Finance)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-hit-arista-hpe-180722405.html",
+          "titel": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock (Yahoo Finance)",
+          "datum": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen in SEC-Meldung (3. Quartal), Yahoo-Artikeln und dem Barclays-Konferenzbericht (Investing.com, per WebFetch geöffnet) bestätigt. Nur die Jahreszahl 2028 bei den Rack-Netzen stand so nicht in der Quelle und wurde umgeschrieben.",
+    "gestrichen": [
+      "konkurrenz_ki: 'erst ab 2028 nennenswert Umsatz' – Quelle sagt nur 'später', Jahreszahl gestrichen"
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "ticker": "HSBA.L",
+  "name": "HSBC",
+  "stand": "2026-12-28",
+  "kurzprofil": "HSBC ist eine britische Großbank mit Schwerpunkt Asien, vor allem Hongkong. Sie verdient Geld mit Zinsen aus Krediten und Einlagen, mit Vermögensberatung (Wealth) sowie mit Firmenkunden-, Handels- und Zahlungsgeschäften.",
+  "interessen": [
+    "Vermögensgeschäft in Asien (Wealth)",
+    "Integration der Hang Seng Bank",
+    "Vereinfachung und Kostensenkung",
+    "Stablecoin und digitales Geld",
+    "Aktienrückkäufe"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "HSBC will 2026, 2027 und 2028 jeweils eine Eigenkapitalrendite (RoTE, ohne Sondereffekte) von 17 % oder mehr erreichen. Der Umsatz soll jedes Jahr wachsen, 2028 um 5 %; etwa die Hälfte des Gewinns soll als Dividende ausgeschüttet werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten 9 Monaten 2026 stieg der Vorsteuergewinn um 26 % auf 29,2 Mrd. Dollar; die Rendite ohne Sondereffekte lag bei 18,8 % und damit über dem Ziel. HSBC sieht sich zuversichtlich, die Ziele zu erreichen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "HSBC steckt mehr Geld in Technologie und das Vermögensgeschäft (Wealth); dafür wird die Organisation vereinfacht und Kosten werden gespart. Die Kosten sollen 2026 nur um etwa 1 % steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Finanzchefin Pam Kaur hat angekündigt, ihr Amt 2027 abzugeben (spätestens zur Hauptversammlung 2027). Die Nachfolge wird gesucht, intern und extern.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426008240/a2346u.htm",
+          "titel": "HSBC Holdings plc – Group CFO Succession (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-09-10"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Nach der Komplett-Übernahme der Hang Seng Bank legt HSBC deren Fondsgesellschaft mit der eigenen zusammen; beide verwalteten Ende September zusammen 948 Mrd. Dollar. Gleichzeitig zieht sich HSBC aus dem Privatkundengeschäft in Australien zurück und verkauft das Geschäft in Malta.",
+      "quellen": [
+        {
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-to-merge-hang-sengs-asset-management-business-with-its-own/articleshow/136943765.cms",
+          "titel": "HSBC to merge Hang Seng's asset management business with its own (The Economic Times / Reuters)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "HSBC baut durch die Vereinfachung der Organisation Kosten ab; genaue Stellenzahlen nennt der Quartalsbericht nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "HSBCs Hongkong-Dollar-Stablecoin RedCoin hat mehr als 100.000 Nutzer. Gleichzeitig sperrt HSBC fremde KI-Assistenten (z. B. von OpenAI und Meta) vom Zugriff auf Kundenkonten aus, bis es einen sicheren Weg gibt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/hsbc-redcoin-stablecoin-surpasses-100k-081738734.html",
+          "titel": "HSBC's RedCoin Stablecoin Surpasses 100K Users, Bank Eyes Further Digital Asset Expansion (Yahoo Finance)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+          "titel": "HSBC prevents AI agents from accessing customer accounts (The Guardian)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Im Oktober fiel die Aktie um 15 %: erst aus Angst vor einer höheren britischen Bankensteuer, dann nach dem Quartalsbericht, weil das Vermögensgeschäft nicht mehr wuchs und die Prognose nur bestätigt wurde. Im Dezember kündigte HSBC eine Eigenkapital-Minderung von 8,5 Mrd. Dollar durch eine neue Bilanzierung der BoCom-Beteiligung an.",
+      "quellen": [
+        {
+          "url": "https://uk.finance.yahoo.com/news/hsbc-kept-promises-why-share-073000774.html",
+          "titel": "HSBC kept its promises. So why has its share price lost a fifth of its value since August? (Stockopedia / Yahoo Finance UK)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/a4948h.htm",
+          "titel": "Announcement of forthcoming accounting election in relation to BoCom (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "HSBC geht im Dezember verstärkt vor Gericht gegen säumige Immobilien-Kreditnehmer in Hongkong vor, u. a. mit Auflösungsanträgen zu Bauträger-Krediten über mehr als 200 Mio. Dollar. Das zeigt anhaltende Probleme mit Gewerbeimmobilien in Hongkong.",
+      "quellen": [
+        {
+          "url": "https://tradersunion.com/news/institutions/show/4877875-hsbc-hong-kong-property-loans-legal-action/",
+          "titel": "HSBC steps up legal action over Hong Kong property loans (Traders Union)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "HSBC verdient in Hongkong mehr als in Großbritannien und hängt stark vom Hongkonger Immobilien- und Vermögensmarkt ab. Für Hongkong-Gewerbeimmobilien fielen in den ersten 9 Monaten 2026 noch 0,3 Mrd. Dollar Kreditvorsorge an (im Vorjahreszeitraum 0,7 Mrd.).",
+      "quellen": [
+        {
+          "url": "https://uk.finance.yahoo.com/news/hsbc-kept-promises-why-share-073000774.html",
+          "titel": "HSBC kept its promises. So why has its share price lost a fifth of its value since August? (Stockopedia / Yahoo Finance UK)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Pläne für eine höhere britische Bankensteuer drückten im Oktober die Aktie, die Erhöhung fiel im Haushalt dann kleiner aus als befürchtet. Die Auswirkungen der Basel-3.1-Regeln werden noch geprüft.",
+      "quellen": [
+        {
+          "url": "https://uk.finance.yahoo.com/news/hsbc-kept-promises-why-share-073000774.html",
+          "titel": "HSBC kept its promises. So why has its share price lost a fifth of its value since August? (Stockopedia / Yahoo Finance UK)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "HSBC investiert in Technologie, ist bei autonomen KI-Assistenten aber vorsichtig und blockiert sie vorerst für Kundenkonten.",
+      "quellen": [
+        {
+          "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+          "titel": "HSBC prevents AI agents from accessing customer accounts (The Guardian)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet HSBC ein Zinsergebnis im Bankgeschäft von mindestens 46 Mrd. Dollar und Kreditausfälle von etwa 0,45 % der Kredite. Bis zum Jahresergebnis soll ein weiterer Aktienrückkauf über bis zu 1 Mrd. Dollar laufen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "HSBC liefert hohe Renditen über dem eigenen Ziel, Aktienrückkäufe und bestätigt seine Ziele. Dem stehen die starke Abhängigkeit von Hongkong (Immobilien), das stockende Vermögensgeschäft, der Kurssturz im Oktober und die Eigenkapital-Minderung durch BoCom gegenüber – insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+          "titel": "HSBC Holdings plc Earnings Release 3Q26 (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://uk.finance.yahoo.com/news/hsbc-kept-promises-why-share-073000774.html",
+          "titel": "HSBC kept its promises. So why has its share price lost a fifth of its value since August? (Stockopedia / Yahoo Finance UK)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/a4948h.htm",
+          "titel": "Announcement of forthcoming accounting election in relation to BoCom (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (SEC 6-K Quartalsbericht, CFO-Mitteilung vom 10.09.2026, BoCom-Mitteilung, Artikel); Ziele und Ausblick sind durch die Firmenmitteilung belegt. Zwei Texte wurden genauer gefasst (Hongkong-Vorsorge mit Vorjahresvergleich, Gründe für den Kursrückgang). Gesamturteil von +1 auf 0 gesenkt: Das Mittel der Bereiche liegt nur bei etwa 0,2, die Risiken wiegen so schwer wie die Stärken.",
+    "gestrichen": [
+      {
+        "aussage": "„das Vermögensgeschäft wuchs langsamer“",
+        "grund": "Quelle sagt genauer: es wuchs nach zwei starken Quartalen nicht mehr; Text angepasst"
+      },
+      {
+        "aussage": "Gesamturteil +1 (leicht positiv)",
+        "grund": "Mittel der geprüften Bereiche nur etwa 0,2; Hongkong-Abhängigkeit, Kurssturz und BoCom-Minderung wiegen die Stärken auf – auf 0 gesetzt"
+      }
+    ]
+  }
+}

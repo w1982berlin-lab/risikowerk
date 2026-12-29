@@ -1,0 +1,269 @@
+{
+  "ticker": "STX",
+  "name": "Seagate Technology",
+  "stand": "2026-12-28",
+  "kurzprofil": "Seagate baut Festplatten (HDD) mit großer Kapazität, vor allem für Rechenzentren und Cloud-Anbieter. Geld verdient die Firma fast nur mit dem Verkauf dieser Speicher-Laufwerke.",
+  "interessen": [
+    "HAMR-Festplatten (Mozaic 4 und 5)",
+    "Datenspeicher für KI und Cloud",
+    "Langfristige Lieferverträge mit Cloud-Kunden",
+    "Schuldenabbau und Aktienrückkäufe",
+    "Preiserhöhungen bei knappem Angebot"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Seagate will mit der HAMR-Technik mehr Speicher pro Platte bauen und sieht eine mehrjährige Wachstumsphase. Langfristig soll die lieferbare Speichermenge (Exabyte) um etwa 25 % pro Jahr (\"mid-20%\") wachsen; ab 2027 will die Firma deutlich mehr eigene Aktien zurückkaufen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results - Seagate Technology (Pressemitteilung)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+          "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im Quartal bis 2. Oktober 2026 stieg der Umsatz auf 4,2 Mrd. US-Dollar (Vorjahr 2,6 Mrd.), der Nettogewinn auf 1,76 Mrd. US-Dollar. Umsatz und Gewinn je Aktie lagen über der eigenen Prognose; die Firma tilgte 1,2 Mrd. US-Dollar Schulden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results - Seagate Technology (Pressemitteilung)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+          "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Seagate investierte im Quartal 211 Mio. US-Dollar in Anlagen und 200 Mio. US-Dollar in Produktentwicklung. Im Geschäftsjahr 2027 sollen die Investitionen bei 4 bis 6 % des Umsatzes bleiben, vor allem für den Umstieg auf HAMR.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results - Seagate Technology (Pressemitteilung)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+          "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Dave Mosley bleibt Chef und Verwaltungsratsvorsitzender; ein Verwaltungsrat (Shankar Arumugavelu) trat zur Hauptversammlung 2026 nicht wieder an. Mosley verkauft laut Form 144 weiter Aktien (90.000 Stück, rund 51 Mio. US-Dollar) nach einem vorab festgelegten Plan.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000201/stx-20260902.htm",
+          "titel": "Seagate Technology Form 8-K (Item 5.02): Director not standing for re-election - Seagate Technology (Börsenmitteilung)",
+          "datum": "2026-09-04"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/02/seagates-ceo-is-selling-50-million-of-stock-with-shares-down-48-from-the-high/",
+          "titel": "Seagate's CEO Is Selling $50 Million of Stock With Shares Down 48% From the High - 24/7 Wall St.",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Seagate und Toshiba haben laut einem Bloomberg-Bericht erste Gespräche über den Kauf des Festplatten-Lesekopf-Geschäfts von TDK geführt; Toshiba bestreitet Teile des Berichts. Ein Abschluss ist nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.storagereview.com/news/seagate-toshiba-reportedly-pursue-tdk-hdd-head-business",
+          "titel": "Seagate and Toshiba Reportedly Pursue TDK HDD Head Business as Nearline Demand Accelerates - StorageReview.com",
+          "datum": "2026-10-09"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die neuen Mozaic-4-Festplatten (HAMR) werden hochgefahren; Microsoft hat eine gemeinsame Lösung mit Broadcom-Technik zugelassen. Die nächste Generation Mozaic 5 mit 50 Terabyte und mehr soll Ende 2027 in die Kundenprüfung gehen.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+          "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "titel": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling - Tom's Hardware",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Rekordquartal, und die Liefermengen für 2027 sind laut Bericht ausverkauft. Trotzdem lag die Aktie Anfang Dezember rund 48 % unter dem Juni-Hoch, Goldman Sachs stufte ab und der Chef verkauft Aktien; dazu Ärger um eine vernichtete Sammler-SSD eines Kunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results - Seagate Technology (Pressemitteilung)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "titel": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling - Tom's Hardware",
+          "datum": "2026-12-12"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/02/seagates-ceo-is-selling-50-million-of-stock-with-shares-down-48-from-the-high/",
+          "titel": "Seagate's CEO Is Selling $50 Million of Stock With Shares Down 48% From the High - 24/7 Wall St.",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-losing-confidence-seagate-214024825.html",
+          "titel": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here - Yahoo Finance (Barchart)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+          "titel": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash - Tom's Hardware",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Eine Anleger-Sammelklage soll für 175 Mio. US-Dollar beigelegt werden (rund 70 Mio. zahlen Versicherer). Wegen früherer Huawei-Lieferungen zahlt Seagate 300 Mio. US-Dollar in Raten an das US-Handelsministerium; dazu laufen Patentklagen (Lambeth, IP Bridge).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+          "titel": "Seagate Technology Holdings plc Form 10-Q für das Quartal bis 2. Oktober 2026 - Seagate Technology (Börsenmitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Rechenzentrums-Kunden machten 90 % der gelieferten Speichermenge aus, große Cloud-Firmen sind über langfristige Verträge gebunden. Gefertigt wird vor allem in Asien (China, Malaysia, Singapur, Thailand), dazu in Nordirland und den USA.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+          "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+          "titel": "Seagate Technology Holdings plc Form 10-Q für das Quartal bis 2. Oktober 2026 - Seagate Technology (Börsenmitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Seagate nennt Zölle und Handelsbeschränkungen als Risiko. Aus dem Huawei-Fall muss die Firma Auflagen des US-Handelsministeriums (BIS) erfüllen und vierteljährlich 15 Mio. US-Dollar zahlen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+          "titel": "Seagate Technology Holdings plc Form 10-Q für das Quartal bis 2. Oktober 2026 - Seagate Technology (Börsenmitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results - Seagate Technology (Pressemitteilung)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI und Cloud treiben die Nachfrage nach Speicher stark an. Goldman Sachs warnt aber, dass Toshibas Ausbau der Festplatten-Produktion das knappe Angebot und damit die hohen Preise schwächen könnte.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-losing-confidence-seagate-214024825.html",
+          "titel": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here - Yahoo Finance (Barchart)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "titel": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling - Tom's Hardware",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das Quartal bis Dezember 2026 erwartet Seagate 4,8 Mrd. US-Dollar Umsatz (plus/minus 100 Mio.) und einen bereinigten Gewinn je Aktie von 9,20 US-Dollar. Der Großteil der Liefermenge ist über langfristige Verträge bis 2028 verplant.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results - Seagate Technology (Pressemitteilung)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+          "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "titel": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling - Tom's Hardware",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Goldman Sachs stufte auf \"Neutral\" ab (Kursziel 700 US-Dollar), Morgan Stanley senkte das Ziel auf 1.070 US-Dollar bei \"Overweight\". Der Durchschnitt der Analysten bleibt laut Barchart bei \"Strong Buy\".",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-losing-confidence-seagate-214024825.html",
+          "titel": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here - Yahoo Finance (Barchart)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Seagate verdient so viel wie nie, hat Schulden abgebaut und für 2027 kaum noch freie Lieferkapazität. Risiken sind der zyklische Markt, mehr Konkurrenz-Kapazität (Toshiba), Klagen und die stark schwankende Aktie.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+          "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results - Seagate Technology (Pressemitteilung)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+          "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-losing-confidence-seagate-214024825.html",
+          "titel": "Wall Street Is Losing Confidence in Seagate Stock. How You Should Play It Here - Yahoo Finance (Barchart)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+          "titel": "Seagate Technology Holdings plc Form 10-Q für das Quartal bis 2. Oktober 2026 - Seagate Technology (Börsenmitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (SEC-Quartalsmitteilung und 10-Q, Gesprächsprotokoll, Fachpresse). Das Datum der Quartalsmitteilung ist richtig: bei der SEC am 27.10.2026 (16:12 Uhr US-Ostküste) eingereicht, die Telefonkonferenz war am selben Tag; die Datumszeile 'Singapur – 28. Oktober' ist Ortszeit Singapur.",
+    "gestrichen": [
+      "ziele: 'verkaufte Speichermenge' – laut Protokoll geht es um das lieferbare Exabyte-Angebot (supply), umformuliert",
+      "ziele_erreicht: 'Quartal bis Oktober' präzisiert auf Quartal bis 2. Oktober 2026",
+      "uebernahmen: Hinweis ergänzt, dass Toshiba den Bloomberg-Bericht bestreitet"
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "ticker": "7203.T",
+  "name": "Toyota",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Operativer Gewinn im Geschäftsjahr bis März 2027 von 3,9 Bio. Yen",
+      "kategorie": "gewinn",
+      "kennzahl": "Operativer Gewinn GJ 2027 (April 2026–März 2027)",
+      "zielwert": "3,9 Bio. Yen",
+      "zahl": 3900000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 3,77 Bio. Yen (3.766,2 Mrd.)",
+      "status": "auf_kurs",
+      "status_grund": "Im ersten Halbjahr kamen 2,19 Bio. Yen zusammen; am 5.11.2026 wurde die Prognose von 3,4 auf 3,9 Bio. Yen angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Umsatz im Geschäftsjahr bis März 2027 von 53,5 Bio. Yen",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz GJ 2027",
+      "zielwert": "53,5 Bio. Yen",
+      "zahl": 53500000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 50,68 Bio. Yen (50.684,9 Mrd.)",
+      "status": "hinten",
+      "status_grund": "Die Umsatz-Prognose wurde am 5.11.2026 von 54,0 auf 53,5 Bio. Yen gesenkt; im Halbjahr waren es 26,96 Bio. Yen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "10,3 Mio. verkaufte Toyota- und Lexus-Autos im Geschäftsjahr bis März 2027",
+      "kategorie": "produktion",
+      "kennzahl": "Verkauf Toyota + Lexus GJ 2027",
+      "zielwert": "10,3 Mio. Fahrzeuge",
+      "zahl": 10300000,
+      "einheit": "Fahrzeuge",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 10,477 Mio. Fahrzeuge",
+      "status": "hinten",
+      "status_grund": "Die Verkaufs-Prognose wurde von 10,5 auf 10,3 Mio. gesenkt; im Halbjahr lag der Verkauf mit 5,06 Mio. bei 96 % des Vorjahres.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "5,741 Mio. elektrifizierte Autos (Hybrid, Plug-in, Elektro, Wasserstoff) im Geschäftsjahr bis März 2027",
+      "kategorie": "produktion",
+      "kennzahl": "Verkauf elektrifizierte Fahrzeuge GJ 2027",
+      "zielwert": "5,741 Mio. Fahrzeuge",
+      "zahl": 5741000,
+      "einheit": "Fahrzeuge",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 5,04 Mio. Fahrzeuge",
+      "status": "hinten",
+      "status_grund": "Die Prognose wurde von 5,905 auf 5,741 Mio. gesenkt, im Halbjahr gab es aber 14 % mehr elektrifizierte Autos als im Vorjahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "463.000 reine Elektroautos (BEV) im Geschäftsjahr bis März 2027",
+      "kategorie": "klima",
+      "kennzahl": "Verkauf Elektroautos (BEV) GJ 2027",
+      "zielwert": "463.000 Fahrzeuge",
+      "zahl": 463000,
+      "einheit": "Fahrzeuge",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 243.000 Elektroautos",
+      "status": "hinten",
+      "status_grund": "Die Elektroauto-Prognose wurde von 533.000 auf 463.000 gesenkt; im Halbjahr waren es 231.000 (mehr als doppelt so viele wie im Vorjahr).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Dividende von 100 Yen je Aktie für das Geschäftsjahr bis März 2027 (plus 5 Yen)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie GJ 2027",
+      "zielwert": "100 Yen",
+      "zahl": 100,
+      "einheit": "JPY je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 95 Yen",
+      "status": "auf_kurs",
+      "status_grund": "Die Zwischendividende von 50 Yen (plus 5 Yen) ist beschlossen, die Jahres-Prognose von 100 Yen bleibt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Gewinn aus Service, Finanzierung und Teilen (Wertschöpfungskette) jedes Jahr um 150 Mrd. Yen steigern, bis Geschäftsjahr 2031",
+      "kategorie": "gewinn",
+      "kennzahl": "Zuwachs Gewinn Wertschöpfungskette pro Jahr",
+      "zielwert": "+150 Mrd. Yen pro Jahr",
+      "zahl": 150000000000,
+      "einheit": "JPY",
+      "zieljahr": 2031,
+      "ausgang": "Basis GJ 2026 (bis März 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Für das laufende Geschäftsjahr rechnet Toyota beim Gewinn aus der Wertschöpfungskette mit plus 150 Mrd. Yen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "400.000 Roboter in Toyota-Werken, Konzernfirmen und bei Zulieferern einsetzen (Zeitraum 2028–2040)",
+      "kategorie": "sonstiges",
+      "kennzahl": "eingesetzte Roboter (kumuliert)",
+      "zielwert": "400.000 Roboter",
+      "zahl": 400000,
+      "einheit": "Roboter",
+      "zieljahr": 2040,
+      "ausgang": "Start: neue Einheit Toyota Robotics ab Januar 2027",
+      "status": "unklar",
+      "status_grund": "Das Roboter-Geschäft beginnt erst; die neue Einheit Toyota Robotics startet im Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Klimaneutral bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Neutralität",
+      "zielwert": "klimaneutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": "keine Zahl genannt",
+      "status": "unklar",
+      "status_grund": "Toyota nennt das Ziel als Grundsatz, aber keine Zwischenzahlen in der Halbjahres-Präsentation.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+        "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 2300000000000,
+      "waehrung": "JPY",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (April 2026–März 2027), Prognose",
+      "text": "Toyota plant im Geschäftsjahr bis März 2027 Sachinvestitionen von 2.300 Mrd. Yen (Vorjahr 2.390,6 Mrd.).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex992.htm",
+        "titel": "Toyota FY2027 Semi-Annual Financial Summary (SEC 6-K Exhibit 99.2)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 1600000000000,
+      "waehrung": "JPY",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (April 2026–März 2027), Prognose",
+      "text": "Für Forschung und Entwicklung plant Toyota 1.600 Mrd. Yen (Vorjahr 1.522,8 Mrd.).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex992.htm",
+        "titel": "Toyota FY2027 Semi-Annual Financial Summary (SEC 6-K Exhibit 99.2)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 1300000000000,
+      "waehrung": "JPY",
+      "jahr": 2027,
+      "zeitraum": "5.8.2026 bis 4.8.2027 (Höchstbetrag)",
+      "text": "Toyota darf bis 4.8.2027 eigene Aktien für bis zu 1.300 Mrd. Yen zurückkaufen (vorher 1.000 Mrd. Yen).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex994.htm",
+        "titel": "Toyota: Notice Concerning Partial Amendment to the Matters Relating to the Repurchase of Shares (SEC 6-K Exhibit 99.4)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Neue Einheit Toyota Robotics und neuer Konzern-Umbau treten in Kraft",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex991.htm",
+        "titel": "TMC Announces Changes to Organizational Structure and Executive Positions (SEC 6-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Beginn der Verlagerung der Autoproduktion aus dem Stammwerk Motomachi (im Jahr 2027)",
+      "quelle": {
+        "url": "https://tribune.net.ph/2026/12/27/toyota-to-overhaul-motomachi-plant",
+        "titel": "Toyota to overhaul Motomachi plant (Daily Tribune)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Buffalo, West Virginia",
+      "art": "werk",
+      "betrag": 541000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neue Fertigungslinie für Hybrid-Getriebe der 6. Generation, Start am 16.12.2026, 80 neue Stellen.",
+      "quelle": {
+        "url": "https://pressroom.toyota.com/toyota-west-virginia-powers-forward-with-sixth-generation-hybrid-transaxle/",
+        "titel": "Toyota West Virginia Powers Forward with Sixth-Generation Hybrid Transaxle",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Princeton, Indiana",
+      "art": "buero",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Neues Gebäude für rund 200 Produktions-Ingenieure am Werk Indiana, fertig im Herbst 2027 geplant.",
+      "quelle": {
+        "url": "https://pressroom.toyota.com/building-for-the-long-term-production-engineerings-new-home-in-indiana/",
+        "titel": "Building for the Long Term: Production Engineering's New Home in Indiana",
+        "datum": "2026-12-11"
+      }
+    },
+    {
+      "land": "JP",
+      "ort": "Toyota City, Werk Motomachi",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2033,
+      "status": "geplant",
+      "text": "Das Stammwerk wird grundlegend umgebaut: Serienlinien stoppen bis 2029, ab 2033 soll wieder produziert werden.",
+      "quelle": {
+        "url": "https://tribune.net.ph/2026/12/27/toyota-to-overhaul-motomachi-plant",
+        "titel": "Toyota to overhaul Motomachi plant (Daily Tribune)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

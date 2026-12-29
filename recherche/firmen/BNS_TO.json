@@ -1,0 +1,298 @@
+{
+  "ticker": "BNS.TO",
+  "name": "Scotiabank",
+  "stand": "2026-12-28",
+  "kurzprofil": "Die Bank of Nova Scotia (Scotiabank) ist eine der fünf großen Banken Kanadas mit starkem Auslandsgeschäft in Mexiko, Peru, Chile und der Karibik. Sie verdient Geld mit Krediten und Konten, Vermögensverwaltung sowie Investmentbanking und Handel.",
+  "interessen": [
+    "Umbau-Strategie mit Fokus auf Nordamerika",
+    "höhere Eigenkapitalrendite",
+    "Vermögensverwaltung",
+    "KI-Werkzeuge für Berater",
+    "Cyber-Sicherheit"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Seit dem Investorentag 2023 gelten als mittelfristige Ziele: mindestens 7 % Gewinnwachstum je Aktie, eine Eigenkapitalrendite von 14 % plus, positive operative Hebelwirkung und starke Kapitalquoten. Die Bank will diese Ziele schon 2027 übertreffen, ein Jahr früher als geplant.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "2026 stieg der bereinigte Gewinn je Aktie um 20 % auf 8,51 CAD, die operative Hebelwirkung war mit 3,1 % positiv. Die bereinigte Eigenkapitalrendite verbesserte sich auf 13,5 % (Vorjahr 11,8 %), liegt aber noch knapp unter dem Ziel von 14 %.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Scotiabank gibt laut CEO fast 6 Mrd. CAD pro Jahr für Technik aus, ein wachsender Teil davon für Cyber-Sicherheit; dazu investiert sie in Personal fürs Kapitalmarktgeschäft. 2026 flossen 8,8 Mrd. CAD über Dividenden und Aktienrückkäufe an die Aktionäre.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/bmo-scotiabank-eye-mortgage-pressure-174728652.html",
+          "titel": "BMO and Scotiabank eye mortgage ‘pressure,’ AI risks in earnings - Global News via Yahoo News Canada",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Scott Thomson führt die Bank weiter und setzt seinen 2023 gestarteten Umbau fort. Neu im Führungsteam ist Luke Gee als Chef für Daten und KI; er kommt von der TD Bank.",
+      "quellen": [
+        {
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/",
+          "titel": "Scotiabank posts jump in Q4 profit as turnaround plan progresses - BNN Bloomberg (The Canadian Press)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.cdomagazine.tech/leadership-moves/scotiabank-appoints-luke-gee-evp-chief-data-and-ai-officer",
+          "titel": "Scotiabank Appoints Luke Gee EVP, Chief Data and AI Officer - CDO Magazine",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Scotiabank konzentriert sich stärker auf Nordamerika: Am 1. Dezember schloss sie den Kauf der US-Bank MapleMark (Dallas) ab. Außerdem kaufte sie für 600 Mio. CAD die restlichen Aktien ihrer Tochter in Jamaika und bekommt nun 100 % von deren Gewinn.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-completes-acquisition-of-maplemark-bank-851262988.html",
+          "titel": "Scotiabank completes acquisition of MapleMark Bank - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://jamaica-gleaner.com/article/business/20261209/all-scotia-group-ja-profit-now-flows-canadian-parent",
+          "titel": "All Scotia Group Ja profit now flows to Canadian parent - Jamaica Gleaner",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "2026 gab es keine neuen Kosten für Stellenabbau, nachdem 2025 noch 373 Mio. CAD für Umbau und Abfindungen angefallen waren. Im Investmentbanking stellt die Bank gezielt neue Leute ein.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Im November startete Scotiabank den KI-Assistenten Commercial Navigator für alle Firmenkundenberater in Kanada, der die Kreditprüfung beschleunigt. Seit 2023 gewann die Bank fast 700.000 neue Privatkunden als Hauptbank.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/scotiabank-launches-ai-powered-commercial-160000219.html",
+          "titel": "Scotiabank Launches AI-Powered Commercial Navigator to Give Teams More Time with Clients - Scotiabank via CNW/Yahoo Finance (Pressemitteilung)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am 2. Dezember meldete Scotiabank einen Quartalsgewinn von 2,78 Mrd. CAD (Vorjahr 2,21 Mrd.), genau im Rahmen der Erwartungen; das Auslandsgeschäft schwächelte, die Dividende blieb bei 1,14 CAD je Quartal. Dazu kamen die Übernahme von MapleMark und der Komplettkauf der Jamaika-Tochter.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/",
+          "titel": "Scotiabank posts jump in Q4 profit as turnaround plan progresses - BNN Bloomberg (The Canadian Press)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.proactiveinvestors.com/companies/news/1102835/scotiabank-beats-credit-loss-expectations-as-quarterly-profit-rises-but-international-growth-disappoints-1102835.html",
+          "titel": "Scotiabank beats credit-loss expectations as quarterly profit rises, but international growth disappoints - Proactive Investors",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/four-canadas-big-banks-raise-151200064.html",
+          "titel": "Four of Canada's Big Banks Raise Dividends as the Bank of Canada Prepares Its Final 2026 Rate Call - Yahoo Finance",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen neuen Strafen gefunden: 2026 musste die Bank keine neuen Rechtsrückstellungen bilden (2025 noch 74 Mio. CAD).",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Kanada ist das wichtigste Standbein (Privat- und Firmenkunden 4.067 Mio. CAD Gewinn 2026), das Auslandsgeschäft brachte 2.908 Mio. CAD. Dort belasten mehr Kreditausfälle in Mexiko und eine schwächere Wirtschaft in Chile.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Neuverhandlung des Handelsabkommens CUSMA (USMCA) ist ein Risiko, weil Scotiabank in Kanada und Mexiko stark vertreten ist. Steigende Zinsen der Bank of Canada setzen zudem Kreditnehmer und Hypotheken unter Druck.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/bmo-scotiabank-eye-mortgage-pressure-174728652.html",
+          "titel": "BMO and Scotiabank eye mortgage ‘pressure,’ AI risks in earnings - Global News via Yahoo News Canada",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Scotiabank setzt KI für Berater ein und hat einen eigenen KI-Chef geholt. Gleichzeitig nennt CEO Thomson KI-gestützte Cyber-Angriffe das 'Risiko Nummer eins'.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/scotiabank-launches-ai-powered-commercial-160000219.html",
+          "titel": "Scotiabank Launches AI-Powered Commercial Navigator to Give Teams More Time with Clients - Scotiabank via CNW/Yahoo Finance (Pressemitteilung)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.cdomagazine.tech/leadership-moves/scotiabank-appoints-luke-gee-evp-chief-data-and-ai-officer",
+          "titel": "Scotiabank Appoints Luke Gee EVP, Chief Data and AI Officer - CDO Magazine",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/bmo-scotiabank-eye-mortgage-pressure-174728652.html",
+          "titel": "BMO and Scotiabank eye mortgage ‘pressure,’ AI risks in earnings - Global News via Yahoo News Canada",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 peilt Scotiabank erneut zweistelliges Wachstum beim Gewinn je Aktie an, mit einer Eigenkapitalrendite über 14 %. Die Vorsorge für ausgefallene Kredite soll bei 45–55 Basispunkten liegen; für Kanada erwartet die Bank stärkeres Wirtschaftswachstum.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/",
+          "titel": "Scotiabank posts jump in Q4 profit as turnaround plan progresses - BNN Bloomberg (The Canadian Press)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gemischt: TD Securities (Buy, Kursziel 139 CAD) und Raymond James (Outperform, 137,50 CAD) sind positiv, RBC (Sector Perform, 134 CAD), Desjardins (Hold, 130 CAD) und Barclays (Equal Weight, 145 CAD) neutral. Jefferies nannte das Quartal keinen starken Start.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENB-T/pressreleases/9133875/canadian-analyst-ratings-updates-december-3rd-2026/",
+          "titel": "Canadian Analyst Ratings Updates: December 3rd, 2026 - The Globe and Mail",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/",
+          "titel": "Scotiabank posts jump in Q4 profit as turnaround plan progresses - BNN Bloomberg (The Canadian Press)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Der Umbau unter CEO Thomson greift: deutlich mehr Gewinn, höhere Rendite, und die Mittelfristziele sollen 2027 übertroffen werden. Dem stehen fast gleich große Risiken gegenüber, daher neutral: Risiken sind das schwächere Auslandsgeschäft (Mexiko, Chile), der Handelsstreit um CUSMA, Druck bei Hypotheken und Cyber-Gefahren; die Dividende wurde diesmal nicht erhöht.",
+      "quellen": [
+        {
+          "url": "https://www.newswire.ca/news-releases/scotiabank-reports-fourth-quarter-and-2026-results-817208503.html",
+          "titel": "Scotiabank reports fourth quarter and 2026 results - Scotiabank via Cision Newswire (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
+          "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript - Yahoo Finance",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/",
+          "titel": "Scotiabank posts jump in Q4 profit as turnaround plan progresses - BNN Bloomberg (The Canadian Press)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENB-T/pressreleases/9133875/canadian-analyst-ratings-updates-december-3rd-2026/",
+          "titel": "Canadian Analyst Ratings Updates: December 3rd, 2026 - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in der Quartalsmitteilung, im Abschrift-Text der Telefonkonferenz (fast 6 Mrd. CAD Technik, 45–55 Basispunkte) oder in den Zeitungsartikeln; Analysten sind mit Bank und Datum belegt. Die Bereichsnoten sind im Schnitt nur leicht positiv (Politik negativ, Analysten und Nachrichten neutral), daher wurde das Gesamturteil auf neutral gesenkt.",
+    "gestrichen": [
+      "gesamturteil: Bewertung +1 – folgt nicht aus den Bereichsnoten (Schnitt rund 0,36), auf 0 gesenkt"
+    ]
+  }
+}

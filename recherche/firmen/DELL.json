@@ -1,0 +1,253 @@
+{
+  "ticker": "DELL",
+  "name": "Dell",
+  "stand": "2026-12-28",
+  "kurzprofil": "Dell Technologies ist ein US-Hersteller von Servern, Speichersystemen, PCs und Notebooks. Geld verdient Dell heute vor allem mit Servern für KI-Rechenzentren (Infrastructure Solutions Group); das PC-Geschäft (Client Solutions Group) wächst nur noch langsam.",
+  "interessen": [
+    "KI-Server und komplette KI-Racks (Dell AI Factory)",
+    "Großkunden und neue KI-Cloud-Anbieter",
+    "Speicher und Netzwerk für Rechenzentren",
+    "Aktienrückkäufe (25 Mrd. Dollar mehr)",
+    "Kostensenkung und schlankere Abläufe"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 2,
+      "text": "Dell hat seine Jahresziele für das Geschäftsjahr 2027 (bis Ende Januar 2027) deutlich angehoben: Umsatz 202 Mrd. Dollar statt 192 Mrd. (+78 %), davon 78 Mrd. mit KI-Servern, und ein bereinigter Gewinn je Aktie von 29,68 Dollar statt 25,50.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal erreichte Dell Rekorde: Umsatz 54,9 Mrd. Dollar (+103 %), bereinigter Gewinn je Aktie 9,45 Dollar (+265 %). Der Auftragsbestand für KI-Server stieg auf 132,3 Mrd. Dollar, nachdem im Quartal Bestellungen über 60,2 Mrd. Dollar eingingen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten investierte Dell 3,2 Mrd. Dollar in Anlagen und Software (Vorjahr 1,9 Mrd.); die Forschungsausgaben stiegen im Quartal um 29 % auf 973 Mio. Dollar. Für Aktienrückkäufe gab Dell in neun Monaten 9,8 Mrd. Dollar aus, der Verwaltungsrat genehmigte weitere 25 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "titel": "Dell Technologies Quartalsbericht Q3 Geschäftsjahr 2027 (SEC Form 10-Q)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Chefjurist Richard Rothberg geht zum 1. Februar 2027 in den Ruhestand; Nachfolger wird der langjährige Dell-Jurist Christopher Garcia. An der Konzernspitze (Michael Dell, Vize-Chef Jeff Clarke, Finanzchef David Kennedy) gab es keinen Wechsel.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/d163575d8k.htm",
+          "titel": "Dell Technologies Form 8-K: Wechsel beim Chefjuristen (SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Dell baut weiter Stellen ab: Die Abfindungskosten lagen in den ersten neun Monaten bei 584 Mio. Dollar (Vorjahr 449 Mio.). Die Betriebskosten fielen auf 7 % des Umsatzes, den niedrigsten Wert in der 42-jährigen Firmengeschichte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "titel": "Dell Technologies Quartalsbericht Q3 Geschäftsjahr 2027 (SEC Form 10-Q)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Mehr als 7.500 Kunden nutzen laut Dell die „Dell AI Factory“. Dell testet komplette KI-Racks vor der Auslieferung und baut sie innerhalb von sechs Stunden beim Kunden auf, damit sie schneller laufen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am 24. November meldete Dell Rekordzahlen, eine höhere Prognose und 25 Mrd. Dollar zusätzliche Aktienrückkäufe. Trotzdem lag die Aktie Anfang Dezember 39,8 % unter ihrem Rekord vom September, aber 181 % über dem Stand von Ende 2025. Am 28. Dezember fiel sie wegen neuer Chip-Exportregeln um 3,7 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/dell-has-a-132-billion-ai-backlog-and-trades-at-10-times-forward-earnings-buy-the-dip/",
+          "titel": "Dell Has a $132 Billion AI Backlog and Trades at 10 Times Forward Earnings. Buy the Dip? (24/7 Wall St.)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://tradersunion.com/news/stocks/show/4886461-dell-technologies-slides-3-7percent-today/",
+          "titel": "What's behind Dell Technologies' latest 3.7% stock pullback? (Traders Union)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Seit Januar 2026 läuft in Texas eine Sammelklage von Teilnehmern des Dell-Betriebsrentenplans (401(k)), die dem Unternehmen schlechte Verwaltung vorwirft; Dell will sich wehren. Größere Strafen oder Skandale haben wir nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "titel": "Dell Technologies Quartalsbericht Q3 Geschäftsjahr 2027 (SEC Form 10-Q)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Dell hängt stark vom KI-Boom ab: Die Server-Sparte brachte im Quartal 91 % des Segment-Betriebsgewinns. Knappe und deutlich teurere Speicherchips treiben die Kosten; Barclays und BofA warnen vor Risiken durch die Abhängigkeit von neuen KI-Cloud-Kunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "titel": "Dell Technologies Quartalsbericht Q3 Geschäftsjahr 2027 (SEC Form 10-Q)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-stock-fair-220626955.html",
+          "titel": "Dell Technologies (DELL) Stock Fair Value Falls As Analysts Turn More Cautious On AI Valuation (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-06"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Am 28. Dezember fiel die Aktie um 3,7 %, nachdem Präsident Trump angekündigt hatte, das neue Gesetz zu Chip-Exportkontrollen (Export Controls Modernization Act) ohne Unterschrift in Kraft treten zu lassen. Dell selbst nennt Zölle, Handelsschranken und geopolitische Konflikte als Risiken.",
+      "quellen": [
+        {
+          "url": "https://tradersunion.com/news/stocks/show/4886461-dell-technologies-slides-3-7percent-today/",
+          "titel": "What's behind Dell Technologies' latest 3.7% stock pullback? (Traders Union)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "titel": "Dell Technologies Quartalsbericht Q3 Geschäftsjahr 2027 (SEC Form 10-Q)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Dell profitiert stark von KI, verdient aber an KI-Servern nur dünne Margen; die Bruttomarge des ganzen Konzerns lag im Quartal bei 21 %. Laut Finanzchef Kennedy ist die Nachfrage weit größer als das Angebot der Branche.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/dell-has-a-132-billion-ai-backlog-and-trades-at-10-times-forward-earnings-buy-the-dip/",
+          "titel": "Dell Has a $132 Billion AI Backlog and Trades at 10 Times Forward Earnings. Buy the Dip? (24/7 Wall St.)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 4. Quartal erwartet Dell 56,3 Mrd. Dollar Umsatz (+69 %) und einen bereinigten Gewinn je Aktie von 8,40 Dollar. Für das ganze Geschäftsjahr nennt Dell 202 Mrd. Dollar Umsatz und 29,68 Dollar bereinigten Gewinn je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "RBC, Bernstein, BofA, Goldman Sachs, Piper Sandler und Raymond James loben die Umsetzung und die KI-Aufträge. Barclays, Evercore ISI, BofA und Mizuho senkten aber ihre Kursziele, weil KI-Hardware an der Börse niedriger bewertet wird.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-stock-fair-220626955.html",
+          "titel": "Dell Technologies (DELL) Stock Fair Value Falls As Analysts Turn More Cautious On AI Valuation (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-06"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rekordwachstum, ein riesiger KI-Auftragsbestand und eine angehobene Prognose sprechen klar für Dell. Dagegen stehen dünne Margen, teure Speicherchips, die starke Abhängigkeit vom KI-Boom und eine Aktie weit unter ihrem Hoch – insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+          "titel": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+          "titel": "Dell Technologies Quartalsbericht Q3 Geschäftsjahr 2027 (SEC Form 10-Q)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/10/dell-has-a-132-billion-ai-backlog-and-trades-at-10-times-forward-earnings-buy-the-dip/",
+          "titel": "Dell Has a $132 Billion AI Backlog and Trades at 10 Times Forward Earnings. Buy the Dip? (24/7 Wall St.)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-stock-fair-220626955.html",
+          "titel": "Dell Technologies (DELL) Stock Fair Value Falls As Analysts Turn More Cautious On AI Valuation (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Zahlen aus der Dell-Mitteilung, dem 10-Q und den Artikeln stehen im Text, die Analysten-Namen stehen wörtlich in der Simply-Wall-St-Zusammenfassung (ohne Kursziele). Ein falsches Datum wurde korrigiert, für die Rückkäufe das 10-Q als Quelle ergänzt.",
+    "gestrichen": [
+      {
+        "aussage": "lag die Aktie am 10. Dezember 39,8 % unter ihrem Rekord",
+        "grund": "Der Schlusskurs im Artikel ist vom Mittwoch (9. Dezember), nicht vom 10. – zu 'Anfang Dezember' geändert"
+      },
+      {
+        "aussage": "Für Aktienrückkäufe 9,8 Mrd. Dollar (nur Quelle Pressemitteilung)",
+        "grund": "Zahl steht nicht in der Pressemitteilung, sondern im 10-Q – Quelle ergänzt"
+      },
+      {
+        "aussage": "(die Bruttomarge lag im Quartal bei 21 %) als Marge der KI-Server",
+        "grund": "21 % ist die Bruttomarge des ganzen Konzerns – klargestellt"
+      }
+    ]
+  }
+}

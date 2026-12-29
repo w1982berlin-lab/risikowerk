@@ -14,10 +14,15 @@ KI-Agenten lesen dazu die Nachrichten im Internet – am Ende stehen **genau 3 E
 ```
 🖱️  Doppelklick auf  RisikoWerk.bat
         │
-        ├─ 1) 🛰️ Agenten-Zentrale öffnet sich im Browser   (python live.py)
+        ├─ 1) ⭐ Ergebnisse öffnen sich im Browser          (python live.py → ausgabe/start.html)
         ├─ 2) 🧮 Analyse wird gerechnet                      (python start.py)
-        └─ 3) 📊 Dashboard öffnet sich                       (ausgabe/bericht.html)
+        └─ 3) ⭐ neue Ergebnisse öffnen sich                 (ausgabe/start.html)
 ```
+
+**Die erste Seite heißt „Ergebnisse“** (`ausgabe/start.html`): drei Säulen mit **je 23 Bereichen** –
+💶 **Investition** (das Paket gegen MSCI World und 60/40, mit Ampel) · 😊 **Lebensqualität** (30 Länder) ·
+🔭 **Zukunft** (Länder-Prognosen + Paket in 5 Jahren). Jede Zahl mit Quelle; fehlt eine, steht grau „keine Daten“.
+Die Agenten-Zentrale (Live-Ansicht der Agenten) ist nur noch ein kleiner Link oben rechts.
 
 | Was du willst | Befehl (im Ordner `risikowerk`) |
 |---|---|
@@ -26,9 +31,11 @@ KI-Agenten lesen dazu die Nachrichten im Internet – am Ende stehen **genau 3 E
 | 🔄 Kurse auf jeden Fall frisch laden | `python start.py --neu` |
 | 🛰️ Nur die Agenten-Zentrale (Live-Ansicht) | `python live.py` (Beenden: Strg+C) |
 | 🗺️ Nur das Länder-Radar neu bauen | `python laender.py` (`--neu`, `--offline`) |
+| ⭐ Nur die Ergebnis-Seite neu bauen (aus den gespeicherten Säulen) | `python ergebnis.py` |
+| 💶😊🔭 Eine Säule neu rechnen | `python bereich_investition.py` · `python bereich_lq.py` · `python bereich_zukunft.py` (je `--offline`) |
 | 🕵️ **Komplett neue Recherche** mit Agenten | in **Claude Code** `/analyse` eintippen |
 
-Danach `ausgabe/bericht.html` doppelklicken – funktioniert auch ohne Internet.
+Danach `ausgabe/start.html` (Ergebnisse) oder `ausgabe/bericht.html` (Dashboard) doppelklicken – funktioniert auch ohne Internet.
 Benötigt: Python 3 mit `numpy`. **Kein API-Schlüssel, kein Konto.**
 
 **Erste Installation** (einmalig, auf einem neuen PC):
@@ -56,6 +63,11 @@ Die Agenten sind Claude-Code-Helfer. Python selbst fragt nie eine KI. Anleitung:
 ---
 
 ## 🖥️ Die Seiten
+
+### ⭐ Ergebnisse – `ausgabe/start.html` (erste Seite)
+Oben ein Satz Ergebnis und drei große Karten, darunter je Säule die 23 Bereiche: Investition als Kacheln
+(Paket · MSCI World · 60/40, Ampel besser/ähnlich/schlechter), Lebensqualität und Zukunft als Rangliste
+plus Land-Auswahl (Deutschland vorgewählt) mit allen Werten, Jahr, Punkten und Quelle. Rechenweg sichtbar.
 
 ### 📊 Dashboard – `ausgabe/bericht.html`
 Oben „Einfach erklärt“ (siehe Bild ganz oben), darunter die Abteilungen, die Zeitmaschine, Bilanz, „Gelernt“ und Profi-Details.

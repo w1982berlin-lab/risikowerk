@@ -1,0 +1,238 @@
+{
+  "ticker": "6501.T",
+  "name": "Hitachi",
+  "stand": "2026-12-28",
+  "kurzprofil": "Hitachi ist ein japanischer Technik-Konzern mit den Bereichen Digitale Systeme und IT, Energie (Stromnetze von Hitachi Energy), Bahn (Hitachi Rail) und Industrie. Geld verdient er mit Anlagen, Software und wiederkehrenden digitalen Diensten.",
+  "interessen": [
+    "Stromnetze und Hochspannungs-Gleichstrom (HVDC)",
+    "Rechenzentren",
+    "Digitalplattform Lumada/HMAX",
+    "KI-gestützte Produktivität",
+    "Bahntechnik"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Hitachi will mit dem Plan 'Inspire 2027' vor allem über wiederkehrende digitale Dienste (Lumada/HMAX) wachsen. In der Software-Integration soll KI die Produktivität bis Ende des Geschäftsjahres 2026 um rund 20 % und 2027 um rund 30 % steigern.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/261028_summary.pdf",
+          "titel": "Hitachi – Q&A Summary: Web Conference on Q2 FY2026 Earnings (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im Halbjahr stieg der Umsatz um 17 % auf 5.614 Mrd. Yen, der bereinigte operative Gewinn (Adj. EBITA) von 561,8 auf 699,6 Mrd. Yen. Der Nettogewinn sank von 472,8 auf 416,6 Mrd. Yen, weil im Vorjahr ein Gewinn aus dem Verkauf eines Klimaanlagen-Gemeinschaftsunternehmens enthalten war.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Q.pdf",
+          "titel": "Hitachi Announces Consolidated Financial Results for the Second Quarter Ended September 30, 2026 (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Hitachi investiert weiter in neue Fabrik-Kapazität vor allem im Energiebereich sowie in Lumada/HMAX, Forschung und KI-Fachkräfte; im zweiten Halbjahr sollen Investitionen in die KI-Nutzung beschleunigt werden.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Keine Meldung über einen Chefwechsel im Konzern gefunden. Im Digitalbereich wurden GlobalLogic und Hitachi Digital Services unter einer gemeinsamen Führung zusammengelegt.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/261028_summary.pdf",
+          "titel": "Hitachi – Q&A Summary: Web Conference on Q2 FY2026 Earnings (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Hitachi hat die Zukäufe Clever Devices (Bahn-Software) und Canduct Group (Energie) abgeschlossen. GlobalLogic und Hitachi Digital Services werden zusammengeführt.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/261028_summary.pdf",
+          "titel": "Hitachi – Q&A Summary: Web Conference on Q2 FY2026 Earnings (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Keine Meldung über großen Stellenabbau gefunden. Hitachi investiert gezielt in Ausbildung und Anwerbung von KI-Fachkräften.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Der Umsatz mit der Digitalplattform Lumada stieg im Halbjahr um 31 %; das strengere Programm HMAX soll stark wachsen. Hitachi Vantara wurde von GigaOm erneut als führend bei Datenspeichern für KI eingestuft.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/261028_summary.pdf",
+          "titel": "Hitachi – Q&A Summary: Web Conference on Q2 FY2026 Earnings (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/hitachi-vantara-named-a-leader-in-2026-gigaom-radar-for-storage-for-ai-workloads-marking-second-consecutive-year-302970069.html",
+          "titel": "Hitachi Vantara Named a Leader in 2026 GigaOm Radar for Storage for AI Workloads - PR Newswire (Pressemitteilung)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Hitachi hob Ende Oktober die Jahresprognose an. Die Aktie hat über fünf Jahre rund 400 % gewonnen, was Fragen nach der Bewertung aufwirft.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/en/press/articles/2026/10/1028/",
+          "titel": "Consolidated Financial Results for the Second Quarter Ended September 30, 2026 - Hitachi (Pressemitteilung)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-tse-6501-reasonable-400-140703935.html",
+          "titel": "Is Hitachi (TSE:6501) Reasonable After A 400% Run And AI Push? - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die Bahnbehörde von Honolulu (HART) will ihre Klage gegen das Gemeinschaftsunternehmen Hitachi Rail Honolulu um einen Betrugsvorwurf erweitern, nachdem eine Schlichtung ohne Einigung endete.",
+      "quellen": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/hart-seeks-expand-fraud-allegations-171500543.html",
+          "titel": "HART seeks to expand fraud allegations in litigation against Hitachi Rail - Honolulu Star-Advertiser via Yahoo News",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Hitachi ist breit über Branchen und Regionen verteilt. Ein großer Teil des Wachstums kommt aber aus Stromnetzen und Rechenzentren, also aus dem aktuellen Boom bei Elektrifizierung und KI.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Hitachi beobachtet nach eigener Aussage die Folgen geopolitischer Risiken und höherer Zinsen auf Aufträge und Nachfrage. Ergebnisse werden zudem durch Wechselkurse beeinflusst.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Hitachi nutzt KI vor allem, um die eigene Produktivität in IT-Projekten zu steigern, und arbeitet beim Thema KI-Sicherheit mit Partnern wie Anthropic. Im Energiebereich hilft die hohe Nachfrage nach Netzausbau gegen Konkurrenten.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/261028_summary.pdf",
+          "titel": "Hitachi – Q&A Summary: Web Conference on Q2 FY2026 Earnings (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Hitachi hat die Prognose für das Geschäftsjahr 2026 erhöht: Umsatz rund 12.000 Mrd. Yen (plus 300 Mrd.) und Nettogewinn 920 Mrd. Yen (plus 20 Mrd.).",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.hitachi.com/en/press/articles/2026/10/1028/",
+          "titel": "Consolidated Financial Results for the Second Quarter Ended September 30, 2026 - Hitachi (Pressemitteilung)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare, öffentlich zitierte Analystenmeinung zur Hitachi-Aktie in den letzten Wochen gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Hitachi wächst kräftig mit Stromnetzen, Rechenzentren und digitalen Diensten und hat die Prognose angehoben. Risiken sind die hohe Bewertung nach dem starken Kursanstieg, Klagen im Bahngeschäft und Wechselkurse.",
+      "quellen": [
+        {
+          "url": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+          "titel": "Hitachi – Q2 FY2026 Earnings Presentation, CFO Tomomi Kato (PDF)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hitachi-tse-6501-reasonable-400-140703935.html",
+          "titel": "Is Hitachi (TSE:6501) Reasonable After A 400% Run And AI Push? - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/hart-seeks-expand-fraud-allegations-171500543.html",
+          "titel": "HART seeks to expand fraud allegations in litigation against Hitachi Rail - Honolulu Star-Advertiser via Yahoo News",
+          "datum": "2026-12-26"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Ziele, Investitionen und Ausblick sind durch Hitachi-Unterlagen vom 28.10.2026 belegt, Nachrichten liegen im 90-Tage-Fenster. Beim Halbjahresergebnis standen '27 % mehr bereinigter Gewinn' und 'rund 12 % weniger Nettogewinn' so nicht in der Quelle und wurden durch die gemeldeten Yen-Beträge ersetzt.",
+    "gestrichen": [
+      "Ziele erreicht: 'bereinigter operativer Gewinn +27 %' – Quelle nennt 561,8 → 699,6 Mrd. Yen, keine 27 %; durch Beträge ersetzt",
+      "Ziele erreicht: 'Nettogewinn fiel um rund 12 %' – selbst gerechnet; durch die gemeldeten Beträge ersetzt"
+    ]
+  }
+}

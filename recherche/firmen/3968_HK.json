@@ -1,0 +1,183 @@
+{
+  "ticker": "3968.HK",
+  "name": "CM Bank",
+  "stand": "2026-12-28",
+  "kurzprofil": "China Merchants Bank ist eine große chinesische Geschäftsbank, bekannt für ihr starkes Privatkunden- und Vermögensverwaltungsgeschäft. Geld verdient sie vor allem mit Zinsen aus Krediten sowie mit Gebühren aus Vermögensverwaltung, Karten und Zahlungsverkehr.",
+  "interessen": [
+    "Vermögensverwaltung für Privatkunden",
+    "Firmenkredite",
+    "Elektronischer Zahlungsverkehr",
+    "Stabile Dividende",
+    "Risikokontrolle im Immobiliensektor"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": null,
+      "text": "Keine konkreten mittelfristigen Zahlenziele in den geöffneten Firmenquellen gefunden.",
+      "quellen": []
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Von Januar bis September 2026 stiegen die Erträge um 5,37 % auf 264,764 Mrd. Yuan, der Gewinn nur um 2,38 % auf 116,476 Mrd. Yuan. Die Quote fauler Kredite blieb stabil bei 0,94 %; für das erste Halbjahr zahlt die Bank 1,043 Yuan Dividende je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001614.pdf",
+          "titel": "China Merchants Bank - Third Quarterly Report of 2026 (H Share) - HKEX",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120402134.pdf",
+          "titel": "China Merchants Bank - Announcement on 2026 Interim Profit Distribution Plan - HKEX",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Die Bank stärkte ihr Kapital mit einer unbefristeten Anleihe (AT1) über 23,0 Mrd. Yuan zu 1,90 % Zins. Konkrete Zahlen zu Technik- oder Forschungsausgaben wurden in den geöffneten Quellen nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701301.pdf",
+          "titel": "China Merchants Bank - Announcement on the Completion of the Issuance of Undated Additional Tier 1 Capital Bonds - HKEX",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Keine Meldung über einen Wechsel an der Spitze gefunden; im Oktober wurde nur ein gemeinsamer Firmensekretär ausgetauscht.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002297.pdf",
+          "titel": "China Merchants Bank - Change of Joint Company Secretary - HKEX",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Übernahmen oder Verkäufen gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Gebühren aus der Vermögensverwaltung stiegen in neun Monaten um 13,71 % auf 23,504 Mrd. Yuan. Kartengebühren fielen dagegen um 10,34 %, weil weniger mit Kreditkarte im Laden bezahlt wurde.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001614.pdf",
+          "titel": "China Merchants Bank - Third Quarterly Report of 2026 (H Share) - HKEX",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Die Bank wies Berichte zurück, rund 230 Mio. Kundendaten seien im Darknet aufgetaucht; die Daten passten nicht zu echten Kundendaten. Außerdem beschloss sie die Zwischendividende und gab eine AT1-Anleihe aus.",
+      "quellen": [
+        {
+          "url": "https://www.caixinglobal.com/2026-12-25/exclusive-china-merchants-bank-says-230-million-dark-web-customer-records-are-fake-102519006.html",
+          "titel": "Exclusive: China Merchants Bank Says 230 Million Dark-Web Customer Records Are Fake - Caixin Global",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/china-merchants-bank-says-leaked-104856790.html",
+          "titel": "China Merchants Bank says leaked data claim is fake - Caixin Global (Investing.com via Yahoo Finance)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120402134.pdf",
+          "titel": "China Merchants Bank - Announcement on 2026 Interim Profit Distribution Plan - HKEX",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Klagen oder Strafen gefunden; den angeblichen Datenabfluss bestreitet die Bank.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Als chinesische Bank hängt CMB stark von der Wirtschaft und Zinspolitik in China ab. Die Privatkredite sind seit Jahresanfang leicht geschrumpft, weil Konsum und Hauskäufe sich noch erholen.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001614.pdf",
+          "titel": "China Merchants Bank - Third Quarterly Report of 2026 (H Share) - HKEX",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Niedrige Zinsen in China drücken die Zinsmarge, die in neun Monaten auf 1,82 % sank (minus 5 Basispunkte). Im Immobiliensektor folgt die Bank den staatlichen Vorgaben zum neuen Modell der Immobilienentwicklung.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001614.pdf",
+          "titel": "China Merchants Bank - Third Quarterly Report of 2026 (H Share) - HKEX",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "JPMorgan sieht steigende Risiken durch KI-gestützte Cyberangriffe, chinesische Banken seien aber vergleichsweise gut geschützt. Der Streit um angeblich gestohlene Kundendaten zeigt, wie wichtig Datensicherheit für die Bank ist.",
+      "quellen": [
+        {
+          "url": "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_news_detail.php?section=research&newsid=20261221487&code=3988",
+          "titel": "JPMorgan sees lower AI cyberattack risks for Chinese banks, with rising expectations of RRR cut, can mainland banks continue their rally? - etnet",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.caixinglobal.com/2026-12-25/exclusive-china-merchants-bank-says-230-million-dark-web-customer-records-are-fake-102519006.html",
+          "titel": "Exclusive: China Merchants Bank Says 230 Million Dark-Web Customer Records Are Fake - Caixin Global",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": null,
+      "text": "Keine konkrete Prognose der Bank in den geöffneten Firmenquellen gefunden.",
+      "quellen": []
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Ein bei etnet zitierter Analyst nennt den Kurs von CMB stabil, rät wegen der schwachen Konjunktur aber eher zu defensiven Großbanken, da CMB stärker vom Vermögensgeschäft abhängt.",
+      "quellen": [
+        {
+          "url": "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_news_detail.php?section=research&newsid=20261221487&code=3988",
+          "titel": "JPMorgan sees lower AI cyberattack risks for Chinese banks, with rising expectations of RRR cut, can mainland banks continue their rally? - etnet",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Solide, gut kapitalisierte Bank mit stabiler Kreditqualität und wachsendem Vermögensgeschäft, aber nur schwachem Gewinnwachstum. Niedrige Zinsen, die schwache chinesische Konjunktur und Immobilienrisiken bremsen.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001614.pdf",
+          "titel": "China Merchants Bank - Third Quarterly Report of 2026 (H Share) - HKEX",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_news_detail.php?section=research&newsid=20261221487&code=3988",
+          "titel": "JPMorgan sees lower AI cyberattack risks for Chinese banks - etnet",
+          "datum": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen mit dem Quartalsbericht, der Dividenden- und der AT1-Mitteilung an der HKEX abgeglichen; sie stimmen. Korrigiert: Privatkredite wachsen nicht langsam, sondern sind leicht gesunken. Viele Bereiche bleiben mangels belastbarer Quellen leer (null).",
+    "gestrichen": [
+      "Abhängigkeit: 'Privatkredite wachsen langsam' – laut Quartalsbericht sanken die Privatkredite um 1,28 % gegenüber Jahresende; Text korrigiert"
+    ]
+  }
+}

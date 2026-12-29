@@ -1,0 +1,204 @@
+{
+  "ticker": "RO.SW",
+  "name": "Roche",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Konzernumsatz 2026 im mittleren einstelligen Prozentbereich steigern (konstante Währungen)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum (CER)",
+      "zielwert": "mittlerer einstelliger Bereich",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "9 Monate 2026: +6 % (CER), Umsatz 46.493 Mio. CHF",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten liegt das Wachstum bei +6 %, Roche bestätigte den Ausblick am 22.10.2026.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Kerngewinn je Aktie 2026 im hohen einstelligen Prozentbereich steigern (konstante Währungen)",
+      "kategorie": "gewinn",
+      "kennzahl": "Core EPS Wachstum (CER)",
+      "zielwert": "hoher einstelliger Bereich",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Roche hat das Gewinnziel mit den Zahlen zum dritten Quartal bestätigt.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Dividende in Schweizer Franken weiter erhöhen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie (CHF)",
+      "zielwert": "höher als im Vorjahr",
+      "zahl": null,
+      "einheit": "CHF",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Roche nennt die Erhöhung ausdrücklich im bestätigten Ausblick 2026; Beschluss an der Generalversammlung am 9.3.2027.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Bis 2030 bis zu 20 neue Medikamente zu den Patienten bringen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Neue Medikamente (Zulassungen)",
+      "zielwert": "bis zu 20",
+      "zahl": 20,
+      "einheit": "Medikamente",
+      "zieljahr": 2030,
+      "ausgang": "2026: fünf weitere Kandidaten in die letzte Studienphase gebracht",
+      "status": "auf_kurs",
+      "status_grund": "Roche brachte 2026 fünf weitere Mittel in die Endphase und hat mehrere Zulassungen erhalten.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen im eigenen Betrieb und in der Lieferkette bis 2045",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2045,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Die Ziele sind von SBTi bestätigt, ein aktueller Fortschrittswert steht nicht auf der Seite.",
+      "quelle": {
+        "url": "https://www.roche.com/about/sustainability/climate-change",
+        "titel": "Roche Sustainability - Climate change",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 50000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "mehrjähriges Programm (Zeitraum in der Quelle nicht genannt)",
+      "text": "Roche und Genentech investieren 50 Mrd. $ in Produktion und Forschung in den USA.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 750000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Ankündigung September 2026",
+      "text": "Rund 750 Mio. $ für die Verdopplung des Werks in Hillsboro (Oregon) mit 250 neuen Jobs.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-28",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026 vor Börsenstart (07:00 MEZ)",
+      "quelle": {
+        "url": "https://www.roche.com/investors/updates/inv-update-2026-12-22",
+        "titel": "Invitation to Roche's Full Year Results 2026 Presentation",
+        "datum": "2026-12-22"
+      }
+    },
+    {
+      "datum": "2027-03-09",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Generalversammlung 2027 (Dividende, Wahl von Christophe Weber in den Verwaltungsrat)",
+      "quelle": {
+        "url": "https://www.roche.com/about/governance/annual-general-meetings",
+        "titel": "Roche Annual General Meeting",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "zulassung",
+      "was": "FDA-Entscheidung zu Vamikibart bei uveitischem Makulaödem bis Juli 2027",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "zulassung",
+      "was": "EU-Entscheidung (EMA) zu Enspryng bei MOGAD im 3. Quartal 2027",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Hillsboro, Oregon",
+      "art": "werk",
+      "betrag": 750000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Genentech verdoppelt das Werk für Spritzen und Injektionsgeräte, rund 250 neue Jobs.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Boston, Massachusetts (Innovation Center Boston)",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neues Forschungszentrum für Herz-, Nieren- und Stoffwechselkrankheiten sowie KI wurde eröffnet.",
+      "quelle": {
+        "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+        "titel": "Roche continues strong momentum in the third quarter with sales growth of +7% at constant exchange rates",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

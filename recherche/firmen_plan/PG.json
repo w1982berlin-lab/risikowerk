@@ -1,0 +1,187 @@
+{
+  "ticker": "PG",
+  "name": "Procter & Gamble",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Organisches Umsatzwachstum von 1 bis 3 % im Geschäftsjahr 2027 (bis Juni 2027)",
+      "kategorie": "umsatz",
+      "kennzahl": "Organisches Umsatzwachstum",
+      "zielwert": "+1 % bis +3 %",
+      "zahl": 3,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Geschäftsjahr 2026 als Basis",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal stieg der organische Umsatz um 4 %, also über der Zielspanne.",
+      "quelle": {
+        "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+        "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Kern-Gewinn je Aktie 6,89 bis 7,11 US-Dollar im Geschäftsjahr 2027 (0 bis +3 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "Core EPS",
+      "zielwert": "6,89–7,11 USD",
+      "zahl": 7.11,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "6,89 USD im Geschäftsjahr 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal stieg der Kern-Gewinn je Aktie um 1 % auf 2,00 US-Dollar, P&G sieht sich in der Spanne.",
+      "quelle": {
+        "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+        "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Freier-Cashflow-Produktivität von 85 bis 90 % im Geschäftsjahr 2027",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free-Cashflow-Produktivität",
+      "zielwert": "85–90 %",
+      "zahl": 90,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal lag die Free-Cashflow-Produktivität bei 93 %.",
+      "quelle": {
+        "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+        "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Abbau von bis zu 7.000 Bürostellen (nicht in Fabriken) bis Ende Geschäftsjahr 2027",
+      "kategorie": "sonstiges",
+      "kennzahl": "Stellenabbau Verwaltung",
+      "zielwert": "bis zu 7.000 Stellen",
+      "zahl": 7000,
+      "einheit": "Stellen",
+      "zieljahr": 2027,
+      "ausgang": "Plan von Juni 2025, rund 2 Mrd. USD Umbaukosten über zwei Jahre",
+      "status": "auf_kurs",
+      "status_grund": "Laut P&G ist über die Hälfte der Umbaukosten schon im Geschäftsjahr 2026 angefallen, der Rest folgt 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+        "titel": "Procter & Gamble Form 10-K for fiscal year ended June 30, 2026 (SEC)",
+        "datum": "2026-08-04"
+      }
+    },
+    {
+      "was": "Lieferkette 3.0: 1,8 Mrd. US-Dollar Einsparungen bis 2030",
+      "kategorie": "produktion",
+      "kennzahl": "Produktivitäts-Einsparungen Lieferkette",
+      "zielwert": "1,8 Mrd. USD",
+      "zahl": 1800000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ziel wurde am Investor Day im November 2026 genannt, Fortschritt noch nicht berichtet.",
+      "quelle": {
+        "url": "https://s204.q4cdn.com/332108499/files/content_files/PG-Investor-Day-2026-web.pdf",
+        "titel": "P&G Investor Day 2026 Presentation",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Lieferkette 3.0: über 90 % Free-Cashflow-Produktivität und 20–30 % weniger Personal in der Fertigung bis 2030",
+      "kategorie": "produktion",
+      "kennzahl": "FCF-Produktivität / Personal Produktion",
+      "zielwert": "90 %+ und 20–30 % weniger Personal",
+      "zahl": 90,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Neues Ziel vom Investor Day November 2026, noch kein Fortschrittsbericht.",
+      "quelle": {
+        "url": "https://s204.q4cdn.com/332108499/files/content_files/PG-Investor-Day-2026-web.pdf",
+        "titel": "P&G Investor Day 2026 Presentation",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Netto-Null bei Treibhausgasen bis 2040",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2040,
+      "ausgang": "Ziel seit 2021",
+      "status": "unklar",
+      "status_grund": "P&G schreibt im Jahresbericht nur, dass einige Umweltziele erreicht wurden, ohne Stand zum Netto-Null-Ziel.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+        "titel": "Procter & Gamble Form 10-K for fiscal year ended June 30, 2026 (SEC)",
+        "datum": "2026-08-04"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "dividende",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (Juli 2026 bis Juni 2027)",
+      "text": "P&G will im Geschäftsjahr 2027 über 10 Mrd. US-Dollar Dividende zahlen.",
+      "quelle": {
+        "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+        "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 5000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (Juli 2026 bis Juni 2027)",
+      "text": "P&G will im Geschäftsjahr 2027 eigene Aktien für rund 5 Mrd. US-Dollar zurückkaufen.",
+      "quelle": {
+        "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+        "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (Juli 2026 bis Juni 2027)",
+      "text": "Investitionen sollen 4,5 bis 5,5 % des Umsatzes im Geschäftsjahr 2027 betragen; einen festen Betrag nennt P&G nicht.",
+      "quelle": {
+        "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
+        "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-22",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal Geschäftsjahr 2026/27 (Webcast 8:30 Uhr US-Ostküste)",
+      "quelle": {
+        "url": "https://www.pginvestor.com/news/news-details/2026/PG-to-Webcast-Discussion-of-Second-Quarter-FY-2627-Earnings-Results-on-January-22/default.aspx",
+        "titel": "P&G to Webcast Discussion of Second Quarter FY 26/27 Earnings Results on January 22",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

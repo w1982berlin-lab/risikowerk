@@ -1,0 +1,210 @@
+{
+  "ticker": "WELL",
+  "name": "Welltower",
+  "stand": "2026-12-28",
+  "kurzprofil": "Welltower ist ein US-Immobilienkonzern (REIT) für Seniorenwohnungen, betreutes Wohnen und Ärztehäuser in den USA, Kanada und Großbritannien. Geld kommt aus Mieten und Betriebs-Erträgen dieser Häuser.",
+  "interessen": [
+    "Betreute Seniorenwohnungen",
+    "Zukäufe von Immobilien",
+    "Daten-Science-Plattform",
+    "Welltower Business System",
+    "Alternde Gesellschaft"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Welltower will den Gewinn je Aktie langfristig stetig steigern (\"North Star\"). Dafür setzt die Firma auf Zukäufe von Seniorenwohnungen, eine eigene Daten-Plattform und ein eigenes Betriebs-System.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 stieg das bereinigte FFO je Aktie um 24,6 % auf 1,67 $. Die Erträge vergleichbarer Objekte wuchsen um 15,8 %, bei betreuten Seniorenwohnungen sogar um 21,0 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Seit Jahresbeginn hat Welltower Investitionen von 21,0 Mrd. $ abgeschlossen oder vertraglich vereinbart. Zur Finanzierung kann die Firma über ein neues Programm Aktien für bis zu 7,5 Mrd. $ ausgeben, was bestehende Anteile verwässern kann.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000162828026078686/well-20261211.htm",
+          "titel": "Welltower Inc. 8-K: Equity Distribution Agreement",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/welltower-stock-company-establishes-7-5-billion-equity-program/70671094",
+          "titel": "Welltower stock: company establishes $7.5 billion equity program - AD HOC NEWS",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu einem Chef- oder Vorstandswechsel in den letzten drei Monaten gefunden.",
+      "quellen": []
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal kaufte Welltower 43 Seniorenwohn-Anlagen für 2,7 Mrd. $. Gleichzeitig verkaufte die Firma 25 Ärztehäuser und sieben Seniorenanlagen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungsplänen in den letzten drei Monaten gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu neuen Produkten oder Projekten in den letzten drei Monaten gefunden.",
+      "quellen": []
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Die Aktie schloss kurz vor Weihnachten zum zweiten Mal in Folge auf Rekordhoch (259 $) und lag im Jahr rund 41 % im Plus. Im Dezember startete Welltower ein neues Aktien-Ausgabeprogramm.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-welltower-the-stock-that-rents-to-grandma-just-closed-at-another-record/",
+          "titel": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record - 24/7 Wall St.",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000162828026078686/well-20261211.htm",
+          "titel": "Welltower Inc. 8-K: Equity Distribution Agreement",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Laut Quartalsbericht gibt es nur übliche Rechtsstreitigkeiten, die das Geschäft nicht wesentlich belasten sollen. Eine große Klage oder Strafe wurde nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000046/well-20260930.htm",
+          "titel": "Welltower Inc. Quarterly Report Q3 2026 (10-Q)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Wachstum hängt stark an betreuten Seniorenwohnungen und an den Betreibern dieser Häuser. Pleiten von Betreibern oder Mietern nennt die Firma selbst als Risiko.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000046/well-20260930.htm",
+          "titel": "Welltower Inc. Quarterly Report Q3 2026 (10-Q)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Regeln und Erstattungen der staatlichen Programme Medicare und Medicaid können das Geschäft beeinflussen. Eine akute neue Belastung wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000046/well-20260930.htm",
+          "titel": "Welltower Inc. Quarterly Report Q3 2026 (10-Q)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Welltower nutzt eine eigene Daten-Science-Plattform für Investitionen und ein eigenes Technik-System für den Betrieb. Die Aktie ist aber teuer: rund 45-mal das FFO der letzten zwölf Monate.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-welltower-the-stock-that-rents-to-grandma-just-closed-at-another-record/",
+          "titel": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record - 24/7 Wall St.",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Welltower hob die Prognose 2026 für das bereinigte FFO auf 6,47–6,53 $ je Aktie an (vorher 6,36–6,44 $). Erwartet wird ein Ertragsplus vergleichbarer Objekte von 15,0 % bis 16,25 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Laut Barchart bewerten 22 Analysten die Aktie im Schnitt mit \"Starker Kauf\", mittleres Kursziel 265,86 $. Citi gibt Welltower mit 15,9 % das größte Gewicht in seinem REIT-Musterdepot für 2027.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/welltower-stock-outperforming-dow-064556719.html",
+          "titel": "Is Welltower Stock Outperforming the Dow? (Barchart) - Yahoo Finance",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://finance.yahoo.com/real-estate/articles/citi-reveals-top-reit-stocks-205734138.html",
+          "titel": "Citi Reveals Its Top REIT Stocks for 2027 - Yahoo Finance",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Starkes Wachstum, angehobene Prognose und viele Zukäufe (Bereiche 10, 11, 21). Risiken sind die hohe Bewertung, mögliche Verwässerung durch neue Aktien und die Abhängigkeit von Seniorenwohnungen (18, 20). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+          "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-welltower-the-stock-that-rents-to-grandma-just-closed-at-another-record/",
+          "titel": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record - 24/7 Wall St.",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/766704/000162828026078686/well-20261211.htm",
+          "titel": "Welltower Inc. 8-K: Equity Distribution Agreement",
+          "datum": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den SEC-Unterlagen bzw. den geöffneten Artikeln. Nur das Datum des Rekordschlusses wurde unscharf formuliert, weil der Artikel vom 23.12. vor Börsenschluss erschien und den Vortag meint.",
+    "gestrichen": [
+      "nachrichten_90t: Rekordschluss 'am 23. Dezember' – Artikel erschien am 23.12. um 15 Uhr vor Börsenschluss, Tag nicht eindeutig; umformuliert"
+    ]
+  }
+}

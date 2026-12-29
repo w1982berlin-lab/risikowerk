@@ -1,0 +1,244 @@
+{
+  "ticker": "CAT",
+  "name": "Caterpillar",
+  "stand": "2026-12-28",
+  "kurzprofil": "Caterpillar ist der weltgrößte Hersteller von Bau- und Bergbaumaschinen und baut außerdem Motoren, Generatoren und Gasturbinen. Zuletzt wuchs vor allem das Geschäft mit Stromerzeugung für Rechenzentren.",
+  "interessen": [
+    "Strom für KI-Rechenzentren (Generatoren, Turbinen)",
+    "Kompakte Baumaschinen (Werk in North Carolina)",
+    "Bergbau-Maschinen",
+    "Rückgabe des freien Geldflusses an Aktionäre",
+    "Automatisierte Fertigung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Caterpillar ein Umsatzplus im mittleren bis hohen zehn-Prozent-Bereich. Die Firma will fast den gesamten freien Geldfluss aus dem Maschinengeschäft über Dividenden und Rückkäufe an die Aktionäre geben; im 3. Quartal waren es 2,0 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/01/caterpillar-3-key-takeaways-for-long-term-investors/",
+          "titel": "Caterpillar: 3 Key Takeaways for Long-Term Investors (The Motley Fool)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz um 17 % auf 20,7 Mrd. Dollar bei 20,6 % bereinigter operativer Marge. Der Auftragsbestand erreichte den Rekord von 78 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/01/caterpillar-3-key-takeaways-for-long-term-investors/",
+          "titel": "Caterpillar: 3 Key Takeaways for Long-Term Investors (The Motley Fool)",
+          "datum": "2026-11-01"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Caterpillar investiert 1 Mrd. Dollar, unter anderem in ein neues Werk in Sanford (North Carolina), um mehr kompakte Baumaschinen zu bauen; dort entstehen auch Stellen für Automatisierung und Robotik. In den ersten 9 Monaten 2026 lagen die Investitionen (ohne vermietete Geräte) bei 2,01 Mrd. Dollar (Vorjahr 1,92 Mrd.).",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/caterpillar-plans-1-billion-expansion-080543037.html",
+          "titel": "Caterpillar plans $1 billion expansion in North Carolina (Yahoo Finance)",
+          "datum": "2026-10-01"
+        },
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/01/caterpillar-3-key-takeaways-for-long-term-investors/",
+          "titel": "Caterpillar: 3 Key Takeaways for Long-Term Investors (The Motley Fool)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Joe Creed ist Vorsitzender und Chef. Derrick York (bisher Solar Turbines) leitet seit 1. November die Bergbau-Sparte; Denise Johnson geht am 1. Februar 2027 in den Ruhestand.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926116198/tm2627668d1_ex99-1.htm",
+          "titel": "Caterpillar announces leadership transition (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-15"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Nachfrage nach Turbinen und großen Motoren für Rechenzentren ist sehr hoch: Bestellungen reichen bei Motoren bis 2029 und bei Turbinen bis 2030. Der Umsatz mit Stromerzeugung an Endkunden stieg um 75 %.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/01/caterpillar-3-key-takeaways-for-long-term-investors/",
+          "titel": "Caterpillar: 3 Key Takeaways for Long-Term Investors (The Motley Fool)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Am 10. Dezember fiel die Aktie um 6 %, weil Nscale den Bau eines KI-Rechenzentrums pausierte, an dem ein Generator-Auftrag über 3,4 Mrd. Dollar hängt. In drei Monaten verlor die Aktie über 32 %.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
+          "titel": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal (Yahoo Finance)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
+          "titel": "Caterpillar has struggled recently. Barclays says it's a buy heading into 2027 (CNBC)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Eine Sammelklage von Aktionären (Zeitraum 29. Januar bis 9. Dezember 2026) wirft Caterpillar vor, die Dauer der KI-Nachfrage überschätzt und hohe Lagerbestände bei Händlern verschwiegen zu haben. Eine Klasse ist noch nicht zugelassen.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html",
+          "titel": "CAT Investors Have Opportunity to Lead Caterpillar Inc. Securities Fraud Lawsuit (PR Newswire, Rosen Law Firm)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Ein wachsender Teil des Wachstums hängt an KI-Rechenzentren, deren Finanzierung unsicherer wird. Der pausierte Nscale-Auftrag entspricht etwa 4 % des Auftragsbestands.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
+          "titel": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal (Yahoo Finance)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Im 3. Quartal verbuchte Caterpillar 128 Mio. Dollar Rückerstattungen von Zöllen (IEEPA).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI ist Chance und Risiko zugleich: Rechenzentren brauchen viel Strom, aber Zweifel an der Finanzierung der KI-Projekte belasten die Aktie stark.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
+          "titel": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal (Yahoo Finance)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
+          "titel": "Caterpillar has struggled recently. Barclays says it's a buy heading into 2027 (CNBC)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Caterpillar erwartet für 2026 ein Umsatzplus im mittleren bis hohen zehn-Prozent-Bereich. Chef Joe Creed sieht die Firma dank starker Bestellungen und Rekord-Auftragsbestand für ein starkes Jahr gerüstet; laut Yahoo Finance rechnet der Markt für 2027 mit etwa 19 % Gewinnwachstum.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/takeaways/2026/11/01/caterpillar-3-key-takeaways-for-long-term-investors/",
+          "titel": "Caterpillar: 3 Key Takeaways for Long-Term Investors (The Motley Fool)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
+          "titel": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal (Yahoo Finance)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Barclays stufte am 16. Dezember auf Overweight hoch, senkte aber das Kursziel von 900 auf 625 Dollar. Von 30 Analysten raten 19 zum Kaufen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/16/caterpillar-stock-barclays-upgrade.html",
+          "titel": "Caterpillar has struggled recently. Barclays says it's a buy heading into 2027 (CNBC)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Operativ sehr stark mit kräftigem Umsatzplus und Rekord-Auftragsbestand. Die Abhängigkeit vom KI-Rechenzentrums-Boom, eine Aktionärsklage und der Kurssturz zeigen aber hohe Unsicherheit – insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
+          "titel": "Caterpillar Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
+          "titel": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal (Yahoo Finance)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-caterpillar-inc-securities-fraud-lawsuit-302973755.html",
+          "titel": "CAT Investors Have Opportunity to Lead Caterpillar Inc. Securities Fraud Lawsuit (PR Newswire, Rosen Law Firm)",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen in der SEC-Mitteilung zum 3. Quartal, bei Motley Fool, Yahoo, CNBC und PR Newswire bestätigt. Der Umsatz von 20,7 Mrd. Dollar wird in der Quelle nicht als Rekord bezeichnet (nur der Auftragsbestand); das wurde gestrichen und die Werks-Beschreibung genauer gefasst.",
+    "gestrichen": [
+      "ziele_erreicht: 'Umsatz ein Rekord' – steht nicht in den Quellen (nur Rekord-Auftragsbestand); gestrichen",
+      "investitionen: 'Werk in Sanford' ist laut Quelle ein neues Werk; präzisiert",
+      "politik: Satz 'weitere Effekte nicht belastbar geprüft' entfernt (keine Aussage)",
+      "gesamturteil: 'Rekord-Umsatz' nicht belegt – an die geprüften Bereiche angepasst"
+    ]
+  }
+}

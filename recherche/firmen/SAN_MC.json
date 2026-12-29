@@ -1,0 +1,243 @@
+{
+  "ticker": "SAN.MC",
+  "name": "Santander",
+  "stand": "2026-12-28",
+  "kurzprofil": "Banco Santander ist Spaniens größte Bank mit Geschäft in Europa und Amerika (u. a. Spanien, Großbritannien, USA, Brasilien, Mexiko). Geld verdient die Bank vor allem mit Zinsen aus Krediten und mit Gebühren.",
+  "interessen": [
+    "Zukäufe in den USA und Großbritannien (Webster, TSB)",
+    "Komplette Übernahme von Santander Brasil",
+    "Kostensenkung durch 'ONE Transformation'",
+    "Digitalbank Openbank und Zahlungsverkehr",
+    "Hohe Ausschüttungen an Aktionäre"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 2,
+      "text": "Bis 2028 will Santander mehr als 20 Mrd. Euro Gewinn, eine Eigenkapitalrendite (RoTE) über 20 % und mehr als 210 Mio. Kunden. Die Bardividende je Aktie soll sich von 2026 bis 2028 verdoppeln.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm",
+          "titel": "Santander 9M 2026 results press release - Banco Santander 6-K (SEC)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Santander expects to exceed €15 billion in underlying profit for 2026 - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "In den ersten neun Monaten 2026 stieg der bereinigte Gewinn um 16 % auf 11,2 Mrd. Euro, der Gewinn je Aktie um 25 %. Für 2026 erwartet die Bank über 15 Mrd. Euro Gewinn; ohne Zukäufe rund 14,5 Mrd. und damit mehr als das Ziel von mindestens 14,1 Mrd.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm",
+          "titel": "Santander 9M 2026 results press release - Banco Santander 6-K (SEC)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Santander expects to exceed €15 billion in underlying profit for 2026 - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Santander wächst vor allem durch Zukäufe: Webster in den USA wurde im August übernommen und brachte 4,2 Mio. Kunden. Das Programm 'ONE Transformation' soll die Technik vereinheitlichen; die Kosten sanken ohne Zukäufe um 1 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm",
+          "titel": "Santander 9M 2026 results press release - Banco Santander 6-K (SEC)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "An der Konzernspitze kein Wechsel: Ana Botín bleibt Präsidentin. Bei Santander Brasil gibt es zum 1. Januar 2027 neue Vorstandsmitglieder.",
+      "quellen": [
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/BSBR/pressreleases/9403628/banco-santander-brasil-approves-executive-leadership-changes-effective-jan-1-2027/",
+          "titel": "Banco Santander (Brasil) Approves Executive Leadership Changes Effective Jan. 1, 2027 - TipRanks via The Globe and Mail",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Santander will die restlichen rund 10 % von Santander Brasil gegen neue eigene Aktien kaufen; dafür würden etwa 166 Mio. neue Aktien ausgegeben. Die übernommene britische Bank TSB soll nach Gerichtsprüfung im März 2027 in Santander UK aufgehen.",
+      "quellen": [
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.express.co.uk/news/uk/2277191/santander-tsb-date-merge",
+          "titel": "Exact date in 2027 major bank will merge into Santander after 215 years on high street - Express",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "In der spanischen Technik-Tochter SGTO einigte sich Santander mit Gewerkschaften auf den Abbau von 1.730 Stellen, 25 % weniger als zuerst geplant. Das senkt Kosten, ist aber für Beschäftigte schlecht.",
+      "quellen": [
+        {
+          "url": "https://mx.ibtimes.com/santander-technology-job-cuts-8477",
+          "titel": "Santander agrees job-cut plan affecting 1,730 technology workers - IBTimes MX",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Digitalbank Openbank (mit dem Konsumentenkredit-Geschäft) steigerte den Vorsteuergewinn ohne britische Sonderlasten um 13 %. Der Zahlungsbereich verdoppelte seinen Gewinn mehr als.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm",
+          "titel": "Santander 9M 2026 results press release - Banco Santander 6-K (SEC)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Santander erhöhte die Gewinnerwartung für 2026 auf über 15 Mrd. Euro und startete das Tauschangebot für Santander Brasil. Negativ: Das oberste Gericht Spaniens bestätigte eine Entschädigung von 41,4 Mio. Euro an Andrea Orcel.",
+      "quellen": [
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/BCDRF/pressreleases/9428080/santander-launches-up-to-17-billion-santander-brasil-exchange-offer-initial-period-expected-to-end-jan-28-2027/",
+          "titel": "Santander Launches Up to €1.7 Billion Santander Brasil Exchange Offer, Initial Period Expected to End Jan. 28, 2027 - TipRanks via The Globe and Mail",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.rte.ie/news/business/2026/1223/1603876-spainish-court-orders-santander-to-pay-orcel-41-4m/",
+          "titel": "Spain's top court orders Santander to pay Orcel €41.4m for breaching contract - RTÉ",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Spaniens oberstes Gericht verurteilte Santander zu 41,4 Mio. Euro Entschädigung an Andrea Orcel wegen der geplatzten Chef-Ernennung; die Bank rechnet mit Kosten von 26,4 Mio. Euro. In Großbritannien belasten Rückstellungen für Autokredit-Entschädigungen; die Aufsicht FCA hat ihr Entschädigungsprogramm über 9,1 Mrd. Pfund wegen Fehlern in ihren Daten abgesagt, wie es weitergeht, ist offen.",
+      "quellen": [
+        {
+          "url": "https://www.rte.ie/news/business/2026/1223/1603876-spainish-court-orders-santander-to-pay-orcel-41-4m/",
+          "titel": "Spain's top court orders Santander to pay Orcel €41.4m for breaching contract - RTÉ",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm",
+          "titel": "Santander 9M 2026 results press release - Banco Santander 6-K (SEC)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+          "titel": "'Total embarrassment': FCA ditches £9.1bn car finance compensation scheme - The Guardian",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Santander ist auf mehrere Länder in Europa und Amerika verteilt; mit Webster und TSB wächst das Gewicht der USA und Großbritanniens. Brasilien bleibt ein wichtiger Markt, den Santander mit dem Kauf der restlichen Anteile noch stärker an sich bindet.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/banco-santander-san-acquisitions-tsb-174316151.html",
+          "titel": "Banco Santander (SAN): Acquisitions of TSB and Webster Financial Strengthen U.S. and UK Scale - Yahoo Finance",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Als Bank hängt Santander stark von Aufsicht und Kapitalregeln ab; die Kernkapitalquote soll bei 12,8–13 % liegen. Die britische Autokredit-Affäre zeigt, wie Regulierung Gewinne belasten kann.",
+      "quellen": [
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+          "titel": "'Total embarrassment': FCA ditches £9.1bn car finance compensation scheme - The Guardian",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Santander setzt auf eine gemeinsame Technik-Plattform und Digitalgeschäft (Openbank, Zahlungen), um effizienter zu werden; die Kostenquote verbesserte sich auf 42,6 %. Konkurrenz kommt von großen europäischen Banken und Digitalbanken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm",
+          "titel": "Santander 9M 2026 results press release - Banco Santander 6-K (SEC)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Santander erwartet für 2026 über 15 Mrd. Euro bereinigten Gewinn, niedrigere Kosten als geplant und eine Kernkapitalquote von 12,8–13 %. Mit dem geplanten Aktienrückkauf will die Bank die Zusage von mindestens 10 Mrd. Euro Rückkäufen deutlich übertreffen.",
+      "quellen": [
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Santander expects to exceed €15 billion in underlying profit for 2026 - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die jüngste bei TipRanks erfasste Einstufung ist 'Kaufen' mit Kursziel 13,35 Euro (Deutsche Bank). Eine breite öffentliche Übersicht weiterer Analysten wurde nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/BCDRF/pressreleases/9428080/santander-launches-up-to-17-billion-santander-brasil-exchange-offer-initial-period-expected-to-end-jan-28-2027/",
+          "titel": "Santander Launches Up to €1.7 Billion Santander Brasil Exchange Offer - TipRanks via The Globe and Mail",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Santander übertrifft die eigenen Ziele 2026, wächst durch Zukäufe und plant hohe Ausschüttungen. Risiken sind die Integration von Webster und TSB, Rechtsfälle wie Orcel und die britische Autokredit-Affäre sowie die Abhängigkeit von Brasilien.",
+      "quellen": [
+        {
+          "url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting",
+          "titel": "2026 Santander Extraordinary General Meeting - Banco Santander (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm",
+          "titel": "Santander 9M 2026 results press release - Banco Santander 6-K (SEC)",
+          "datum": "2026-10-28"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen mit der Ergebnis-Mitteilung (SEC 6-K) und der Pressemitteilung zur Hauptversammlung vom 15.12. (Primärquellen) sowie den Artikeln abgeglichen; sie stimmen, auch Kursziel 13,35 Euro (Deutsche Bank) und Tauschangebot (TipRanks). Nur die Darstellung zur FCA wurde präzisiert: Das Programm wurde abgesagt, nicht nur vorerst gestoppt.",
+    "gestrichen": [
+      "Klagen: 'FCA hat das Entschädigungsprogramm vorerst gestoppt' – laut Guardian ganz abgesagt (scrapped); Text präzisiert"
+    ]
+  }
+}

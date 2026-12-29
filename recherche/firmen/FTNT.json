@@ -1,0 +1,288 @@
+{
+  "ticker": "FTNT",
+  "name": "Fortinet",
+  "stand": "2026-12-28",
+  "kurzprofil": "Fortinet ist ein großer US-Anbieter für Cybersicherheit und bekannt für seine FortiGate-Firewalls mit eigenen Chips. Geld verdient die Firma mit dem Verkauf der Geräte und vor allem mit Abos für Sicherheits-Updates, Support und Cloud-Dienste.",
+  "interessen": [
+    "Firewalls mit eigenen Chips (FortiASIC)",
+    "Sicherheit für KI-Anwendungen",
+    "SASE (Sicherheit aus der Cloud)",
+    "KI-Assistent FortiAgent",
+    "Rechenzentren und eigene Immobilien"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Fortinet will mit seiner einheitlichen Plattform die Grundlage für die Sicherheit von KI-Systemen sein; die Prognose für die Rechnungsstellung (Billings) wurde 2026 zum dritten Mal erhöht. Das Aktienrückkaufprogramm wurde um 1,2 Mrd. US-Dollar aufgestockt, offen sind noch 2 Mrd.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 20 % auf 2,08 Mrd. US-Dollar, der Produktumsatz um 37 % und die Billings um 29 % auf 2,34 Mrd. Schwächer war das wiederkehrende Service-Geschäft (nur +13 %); die Jahresprognose dafür wurde gesenkt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/fortinet-stock-is-up-70-from-its-post-crash-low-time-to-take-profits-above-200/",
+          "titel": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben lagen im 3. Quartal bei 213,4 Mio. US-Dollar (Vorjahr 202,4 Mio.). Fortinet investiert in eigene Rechenzentren und Immobilien: 95,8 Mio. US-Dollar für Grundstücke in den USA und Brasilien, dazu ein vereinbarter Kauf in Tokio für 136,8 Mio.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+          "titel": "Fortinet, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Gründer Ken Xie ist weiter Chef und Vorsitzender. Finanzchefin Christiane Ohlgart verkaufte nur 43 Aktien über einen vorab festgelegten Plan, das ist unauffällig.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.stocktitan.net/sec-filings/FTNT/form-4-fortinet-inc-insider-trading-activity-e8007b9a194a.html",
+          "titel": "Fortinet CFO Ohlgart sells 43 shares of common stock (Form 4) - Stock Titan",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Nur kleine Zukäufe: Im 3. Quartal kaufte Fortinet eine Firma für KI-Sicherheit für 13,4 Mio. US-Dollar. Große Übernahmen gab es nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+          "titel": "Fortinet, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Kein Stellenabbau gemeldet: Ende September hatte Fortinet 15.540 Beschäftigte, 3 % mehr als ein Jahr zuvor (15.015). Die Firma will vor allem im Vertrieb weiter einstellen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+          "titel": "Fortinet, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu sind der KI-Assistent FortiAgent für Netzwerk- und Sicherheitsteams sowie ein Cloud-Dienst, der KI-Nutzung in Firmen überwacht und schützt (FortiGuard Inline AI Security). Gartner sieht Fortinet bei Firewalls erneut als führend.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.stocktitan.net/news/FTNT/fortinet-introduces-forti-agent-to-unify-network-and-security-q4t62akoh5xs.html",
+          "titel": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric (GlobeNewswire) - Stock Titan",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-fortinet-stock-surging-today-115744737.html",
+          "titel": "Why Is Fortinet Stock Surging Today? - Yahoo Finance",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Nach den Q3-Zahlen fiel die Aktie am 29. Oktober um 20,1 %, weil die Service-Prognose gesenkt wurde. Danach folgte eine starke Erholung: plus 70,1 % vom Tief im November bis zum Rekord-Schlusskurs von 202,14 US-Dollar am 24. Dezember, getrieben von der Angst vor KI-Hackerangriffen.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/fortinet-stock-is-up-70-from-its-post-crash-low-time-to-take-profits-above-200/",
+          "titel": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+          "titel": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more - CNBC",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-fortinet-stock-surging-today-115744737.html",
+          "titel": "Why Is Fortinet Stock Surging Today? - Yahoo Finance",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Eine Sammelklage von Aktionären aus dem Jahr 2025 läuft noch; Fortinet hält sie für unbegründet. Dazu wurden im Dezember kritische Lücken in FortiManager (Schweregrad 9,6) und FortiWeb (9,8) aktiv von Angreifern ausgenutzt, was dem Ruf schadet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+          "titel": "Fortinet, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+          "titel": "Fortinet warns of critical FortiManager flaw exploited in attacks - BleepingComputer",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+          "titel": "Critical Fortinet authentication bypass flaw under attack - The Register",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+          "titel": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products - Help Net Security",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Fortinet verkauft fast alles über Großhändler: Drei Distributoren standen im 3. Quartal für 27 %, 14 % und 12 % des Umsatzes. Dahinter stehen aber über eine Million Kunden weltweit; die Geräte lassen Auftragsfertiger bauen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+          "titel": "Fortinet, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Fortinet erwartet durch die US-Zölle keine spürbare Belastung der Bruttomarge. Die US-Behörde CISA verpflichtete Bundesbehörden, die FortiManager-Lücke schnell zu schließen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+          "titel": "Fortinet, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+          "titel": "Fortinet warns of critical FortiManager flaw exploited in attacks - BleepingComputer",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI macht Hackerangriffe leichter und häufiger, das treibt die Nachfrage nach Sicherheitsprodukten. Fortinet arbeitet mit 33 % operativer Marge deutlich profitabler als Palo Alto (3 %) oder CrowdStrike (negativ). Steigende Bauteilkosten gab Fortinet bisher über höhere Preise an die Kunden weiter.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+          "titel": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more - CNBC",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/fortinet-stock-is-up-70-from-its-post-crash-low-time-to-take-profits-above-200/",
+          "titel": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-fortinet-stock-surging-today-115744737.html",
+          "titel": "Why Is Fortinet Stock Surging Today? - Yahoo Finance",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Fortinet 8,125 bis 8,215 Mrd. US-Dollar Umsatz, für das 4. Quartal 2,155 bis 2,245 Mrd. Das Wachstum im Abo-Geschäft soll 2027 laut Management auf einen niedrigen bis mittleren zweistelligen Prozentbereich steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-fortinet-stock-surging-today-115744737.html",
+          "titel": "Why Is Fortinet Stock Surging Today? - Yahoo Finance",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/fortinet-stock-is-up-70-from-its-post-crash-low-time-to-take-profits-above-200/",
+          "titel": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gespalten: Scotiabank (240 US-Dollar) und TD Cowen (225) sind positiv, BofA neutral (190), Wells Fargo (145) und Mizuho (140) skeptisch. Das durchschnittliche Kursziel von 157,97 US-Dollar liegt unter dem aktuellen Kurs.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/fortinet-stock-is-up-70-from-its-post-crash-low-time-to-take-profits-above-200/",
+          "titel": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/08/why-fortinet-stock-rallied-on-tuesday/",
+          "titel": "Why Fortinet Stock Rallied on Tuesday - The Motley Fool",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://nai500.com/blog/2026/12/fortinet-shares-surge-nearly-10-on-analyst-target-raises-and-ai-cybersecurity-demand/",
+          "titel": "Fortinet Shares Surge Nearly 10% on Analyst Target Raises and AI Cybersecurity Demand - NAI 500",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Fortinet wächst stark, ist sehr profitabel und profitiert von der Angst vor KI-Hackerangriffen. Risiken sind das schwächere Service-Geschäft, ausgenutzte Sicherheitslücken in eigenen Produkten, eine laufende Aktionärsklage und die hohe Bewertung nach dem Kurssprung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm",
+          "titel": "Fortinet Reports Strong Third Quarter 2026 Financial Results (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/fortinet-stock-is-up-70-from-its-post-crash-low-time-to-take-profits-above-200/",
+          "titel": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200? - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+          "titel": "Fortinet warns of critical FortiManager flaw exploited in attacks - BleepingComputer",
+          "datum": "2026-12-10"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen selbst geöffnet: 8-K (Exhibit 99.1) und 10-Q bestätigen Ziele, Ergebnisse, Investitionen, Ausblick, Zukäufe, Beschäftigte und Kundenabhängigkeit; Analysten-Kursziele stehen wörtlich in 24/7 Wall St., Motley Fool und NAI 500. Nur eine nicht belegte Aussage zur Geräte-Marge wurde ersetzt; Daten und 90-Tage-Fenster stimmen.",
+    "gestrichen": [
+      "Konkurrenz & KI: 'Druck gibt es bei der Marge der Geräte' – in keiner geöffneten Quelle so gefunden, ersetzt durch belegte Aussage zu weitergegebenen Bauteilkosten (24/7 Wall St.)"
+    ]
+  }
+}

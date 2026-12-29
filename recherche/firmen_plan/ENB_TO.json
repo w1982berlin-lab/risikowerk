@@ -1,0 +1,347 @@
+{
+  "ticker": "ENB.TO",
+  "name": "Enbridge",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigtes EBITDA 2026 von 20,2 bis 20,8 Mrd. CAD",
+      "kategorie": "gewinn",
+      "kennzahl": "Adjusted EBITDA",
+      "zielwert": "20,2–20,8 Mrd. CAD",
+      "zahl": 20800000000,
+      "einheit": "CAD",
+      "zieljahr": 2026,
+      "ausgang": "9 Monate 2026: 15,0 Mrd. CAD",
+      "status": "auf_kurs",
+      "status_grund": "Enbridge erwartet, das Jahr in der Mitte der Spanne abzuschließen.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Ausschüttbarer Cashflow je Aktie 2026 von 5,70 bis 6,10 CAD",
+      "kategorie": "gewinn",
+      "kennzahl": "DCF je Aktie",
+      "zielwert": "5,70–6,10 CAD",
+      "zahl": 6.1,
+      "einheit": "CAD",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Enbridge erwartet, das Jahr in der Mitte der Spanne abzuschließen.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Bereinigtes EBITDA 2027 von 21,2 bis 22,0 Mrd. CAD (rund 5,5 % mehr)",
+      "kategorie": "gewinn",
+      "kennzahl": "Adjusted EBITDA",
+      "zielwert": "21,2–22,0 Mrd. CAD",
+      "zahl": 22000000000,
+      "einheit": "CAD",
+      "zieljahr": 2027,
+      "ausgang": "2026: 20,2–20,8 Mrd. CAD erwartet",
+      "status": "unklar",
+      "status_grund": "Neue Prognose; Wachstum soll aus neuen Projekten für rund 18 Mrd. CAD kommen, die 2027 in Betrieb gehen.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Ausschüttbarer Cashflow je Aktie 2027 von 5,90 bis 6,30 CAD",
+      "kategorie": "gewinn",
+      "kennzahl": "DCF je Aktie",
+      "zielwert": "5,90–6,30 CAD",
+      "zahl": 6.3,
+      "einheit": "CAD",
+      "zieljahr": 2027,
+      "ausgang": "2026: 5,70–6,10 CAD",
+      "status": "unklar",
+      "status_grund": "Neue Prognose; höhere Zinskosten durch mehr Schulden bremsen etwas.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "EBITDA, Gewinn je Aktie und Cashflow je Aktie mittelfristig um rund 5 % pro Jahr steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum EBITDA/EPS/DCF je Aktie",
+      "zielwert": "rund 5 % pro Jahr",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Die Mitte der Prognose 2027 bedeutet rund 5,5 % mehr EBITDA.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Verschuldung von 4,5- bis 5,0-fachem EBITDA",
+      "kategorie": "schulden",
+      "kennzahl": "Debt-to-EBITDA",
+      "zielwert": "4,5–5,0x",
+      "zahl": 5.0,
+      "einheit": "x",
+      "zieljahr": 2027,
+      "ausgang": "Ende Q3 2026: 5,1x",
+      "status": "hinten",
+      "status_grund": "Ende September lag der Wert mit 5,1x leicht über dem Zielbereich, vor allem wegen des Wechselkurses.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "was": "Neue Projekte für 10 bis 20 Mrd. CAD bis 2027 ankündigen",
+      "kategorie": "wachstum",
+      "kennzahl": "Neu angekündigte Projekte",
+      "zielwert": "10–20 Mrd. CAD",
+      "zahl": 20000000000,
+      "einheit": "CAD",
+      "zieljahr": 2027,
+      "ausgang": "gesicherter Projektbestand rund 38 Mrd. CAD",
+      "status": "auf_kurs",
+      "status_grund": "Enbridge hat 2026 laufend neue Projekte in den Bestand aufgenommen und sieht sich gut aufgestellt.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "was": "Dividende 2027 auf 4,00 CAD je Aktie erhöhen (+3,1 %, 32. Erhöhung in Folge)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie",
+      "zielwert": "4,00 CAD pro Jahr",
+      "zahl": 4.0,
+      "einheit": "CAD",
+      "zieljahr": 2027,
+      "ausgang": "2026: 3,88 CAD",
+      "status": "auf_kurs",
+      "status_grund": "Die Erhöhung ist beschlossen und gilt ab der Zahlung am 1. März 2027.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Netto-Null-Treibhausgase aus dem eigenen Betrieb bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen Betrieb",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Auf der Seite steht kein aktueller Zwischenstand.",
+      "quelle": {
+        "url": "https://www.enbridge.com/sustainability",
+        "titel": "Sustainability - Enbridge",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 11000000000,
+      "waehrung": "CAD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Enbridge will 2027 rund 11 Mrd. CAD in Wachstum investieren (ohne Instandhaltung).",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 4000000000,
+      "waehrung": "CAD",
+      "jahr": 2028,
+      "zeitraum": "bis Inbetriebnahme 2028",
+      "text": "Die Sunrise-Erweiterung der B.C.-Gasleitung kostet rund 4 Mrd. CAD; KKR und Apollo geben bis zu 2 Mrd. CAD dazu.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "zulassung",
+      "was": "Entscheid der Behörde in Ohio über neue Gastarife von Enbridge Gas Ohio (bis spätestens 1. Quartal 2027)",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "datum": "2027-03-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Erste Zahlung der erhöhten Quartalsdividende von 1,00 CAD je Aktie (Stichtag 16. Februar 2027)",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "datum": "2027-03-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Neue Gastarife von Enbridge Gas Ohio sollen in Kraft treten (rund 145 Mio. US-Dollar mehr Umsatz pro Jahr)",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Erweiterung der Ölleitung Pony Express (PXP2) soll Ende 2027 in Betrieb gehen",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "CA",
+      "ort": "British Columbia (Westcoast-Gasleitung, Sunrise)",
+      "art": "energie",
+      "betrag": 4000000000,
+      "waehrung": "CAD",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Erweiterung der B.C.-Gasleitung für rund 4 Mrd. CAD, Inbetriebnahme 2028.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "land": "CA",
+      "ort": "Alberta (Long Lake Expansion)",
+      "art": "energie",
+      "betrag": 200000000,
+      "waehrung": "CAD",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Neue Zweigleitung und Tank für Ölsand-Kunden CNOOC, 0,2 Mrd. CAD, beschlossen, Betrieb ab 2028.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Pony Express Pipeline (PXP2), Rockies bis Cushing",
+      "art": "energie",
+      "betrag": 300000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Ausbau der Pony-Express-Ölleitung auf rund 515.000 Barrel pro Tag für 0,3 Mrd. US-Dollar; kommt mit dem Tallgrass-Kauf.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "US-Golfküste (Gasspeicher)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Ausbau von Gasspeichern um fast 90 Mrd. Kubikfuß an der US-Golfküste und in British Columbia.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Moriah Energy Center und T15 (Enbridge Gas North Carolina)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Neue Gas-Anlagen in North Carolina sollen 2027 teilweise in Betrieb gehen.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Clear Fork Solar",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Solarpark, der 2027 in Betrieb gehen soll (neben Cowboy Phase 1, Easter und Cone).",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Courseulles (Offshore-Windpark)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Offshore-Windpark vor Frankreich, der 2027 in Betrieb gehen soll.",
+      "quelle": {
+        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

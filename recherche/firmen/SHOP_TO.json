@@ -1,0 +1,232 @@
+{
+  "ticker": "SHOP.TO",
+  "name": "Shopify",
+  "stand": "2026-12-28",
+  "kurzprofil": "Shopify aus Kanada bietet Software, mit der Händler Online-Shops und Ladenkassen betreiben. Geld verdient die Firma mit Monats-Abos und vor allem mit Zahlungsabwicklung (Shop Pay), Krediten und weiteren Händler-Diensten.",
+  "interessen": [
+    "Einkaufen über KI-Assistenten (Agentic Commerce, z. B. ChatGPT, Claude, Gemini)",
+    "KI-Werkzeuge für Händler (Sidekick, Shell)",
+    "Bezahldienst Shop Pay",
+    "Wachstum im Ausland",
+    "Große Marken als Kunden (Enterprise)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Shopify will den Handel in jede Oberfläche und zu jedem KI-Agenten bringen. Für das vierte Quartal 2026 erwartet die Firma ein Umsatzplus im niedrigen 30er-Prozentbereich (\"low-thirties\") und eine Free-Cashflow-Marge wie im Vorjahresquartal.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+          "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Für das dritte Quartal hatte Shopify ein Umsatzplus im niedrigen 30er-Prozentbereich versprochen und lieferte 32 %. Die Betriebskosten (1,213 Mrd. Dollar bei 3,742 Mrd. Dollar Umsatz) blieben unter den angekündigten 33 bis 34 % des Umsatzes, die Free-Cashflow-Marge erreichte 22 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000046/exhibit991pressreleaseq220.htm",
+          "titel": "Shopify Delivers Big: 30%+ Growth Across GMV, Revenue, Gross Profit, and Free Cash Flow (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-08-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+          "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen im dritten Quartal auf 497 Mio. Dollar (Vorjahr 375 Mio.). Gleichzeitig kaufte Shopify 2026 bis Ende September eigene Aktien für 2,47 Mrd. Dollar zurück.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+          "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm",
+          "titel": "Shopify Inc. Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden. Im Juli trat Aufsichtsrat Prashanth Mahendra-Rajah zurück, weil er ins US-Handelsministerium wechselte; Board-Chef Joe Natale übernimmt den Prüfungsausschuss.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000035/shop-20260702.htm",
+          "titel": "Shopify Inc. 8-K Item 5.02 – Rücktritt Aufsichtsratsmitglied (SEC 8-K)",
+          "datum": "2026-07-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Im Dezember startete Shopify \"Shell\", eine App, in der ein Team von KI-Agenten Händlern eigene Software baut – auch für Dienstleister und digitale Produkte. Zum Black Friday stiegen Bestellungen über KI-Kanäle laut Shopify um das 6,6-Fache.",
+      "quellen": [
+        {
+          "url": "https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/",
+          "titel": "Shopify Gives Merchants AI Agents to Build Custom Software (PYMNTS)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm",
+          "titel": "Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Shopify-Händler setzten am Black-Friday-Wochenende 18,1 Mrd. Dollar um (plus 24 %). Trotzdem fiel die Aktie Ende November um rund 4 %, weil Deutsche Bank den sinkenden Anteil des Black Friday am Quartal betonte; im Dezember folgten höhere Kursziele.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm",
+          "titel": "Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://247wallst.com/investing/etf/2026/11/30/why-shopify-stock-dropped-after-a-7-6-billion-black-friday-and-which-etfs-felt-it/",
+          "titel": "Why Shopify Stock Dropped After a $7.6 Billion Black Friday, and Which ETFs Felt It (24/7 Wall St.)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/shopify-stock-piper-sandler-lifts-target-to-190-us-dollars/70686325",
+          "titel": "Shopify stock: Piper Sandler lifts target to 190 US dollars (ad-hoc-news)",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 1,
+      "text": "Laut Quartalsbericht hat Shopify keine wesentlichen laufenden Klagen oder Forderungen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm",
+          "titel": "Shopify Inc. Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "63 % des Umsatzes kommen von Händlern in den USA, 20 % aus Europa und 5 % aus Kanada. Damit hängt Shopify stark am US-Konsum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm",
+          "titel": "Shopify Inc. Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Shopify nennt Zölle, Handelskriege und Handelsbeschränkungen als Risiko für seine Händler. Konkrete Folgen werden im Quartalsbericht nicht beziffert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm",
+          "titel": "Shopify Inc. Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Shopify verbindet Händler mit KI-Assistenten wie ChatGPT, Claude und Google Gemini und sieht diese als neuen Weg zu Kunden und neuen Händlern. Risiko: Die Kaufentscheidung wandert auf fremde KI-Plattformen.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/shopify-shop-q3-2026-earnings-call-transcript/",
+          "titel": "Shopify (SHOP) Q3 2026 Earnings Call Transcript (The Motley Fool)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm",
+          "titel": "Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das vierte Quartal erwartet Shopify Umsatzwachstum im niedrigen 30er-Prozentbereich, Bruttogewinn-Wachstum im hohen 20er-Bereich und Kosten von 29 bis 30 % des Umsatzes.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+          "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Piper Sandler hob das Kursziel von 172 auf 190 Dollar (Übergewichten). Barclays (145 Dollar) und ATB Cormark (237 kanad. Dollar) raten zum Halten; laut TipRanks ist der Durchschnitt \"Strong Buy\" mit 180,80 Dollar Kursziel.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/shopify-stock-piper-sandler-lifts-target-to-190-us-dollars/70686325",
+          "titel": "Shopify stock: Piper Sandler lifts target to 190 US dollars (ad-hoc-news)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ONTO/pressreleases/9363788/analysts-conflicted-on-these-technology-names-shopify-shop-and-onto-innovation-onto/",
+          "titel": "Analysts Conflicted on These Technology Names: Shopify (SHOP) and Onto Innovation (ONTO) (TipRanks via The Globe and Mail)",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Shopify wächst über 30 % bei steigendem Gewinn und hält seine Prognosen ein; KI-Einkauf ist eine große Chance. Die starke Abhängigkeit vom US-Konsum und mögliche Zoll-Folgen für Händler bremsen – insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/exhibit991pressreleaseq320.htm",
+          "titel": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22% (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm",
+          "titel": "Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm",
+          "titel": "Shopify Inc. Quartalsbericht Q3 2026 (SEC 10-Q)",
+          "datum": "2026-11-03"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Zahlen aus Shopify-Mitteilungen, 10-Q und den Analysten-Meldungen (Piper Sandler 190, Barclays 145, ATB Cormark 237 kanad. Dollar, TipRanks 180,80) stehen im Text. Drei Sätze mit selbst errechneten oder ungenauen Zahlen wurden umformuliert.",
+    "gestrichen": [
+      {
+        "aussage": "Umsatzplus von etwa 30 bis 35 %",
+        "grund": "Firma sagt nur 'low-thirties'; Spanne 30–35 % steht nicht in der Quelle"
+      },
+      {
+        "aussage": "Die Kosten lagen mit rund 32 % des Umsatzes",
+        "grund": "32 % ist selbst errechnet und steht nicht im Text – ersetzt durch die genannten Beträge"
+      },
+      {
+        "aussage": "fiel die Aktie am 30. November um knapp 4 %",
+        "grund": "Quelle nennt kein genaues Handelsdatum und 'roughly 4%' – zu 'Ende November um rund 4 %' umformuliert"
+      }
+    ]
+  }
+}

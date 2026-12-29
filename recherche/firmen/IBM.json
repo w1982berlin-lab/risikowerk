@@ -1,0 +1,235 @@
+{
+  "ticker": "IBM",
+  "name": "IBM",
+  "stand": "2026-12-28",
+  "kurzprofil": "IBM verkauft Software (z. B. Red Hat, KI- und Daten-Software), IT-Beratung und Großrechner/Infrastruktur an Firmen und Behörden. Am meisten verdient IBM mit Software; dazu kommt der Aufbau eines Quantencomputer-Geschäfts.",
+  "interessen": [
+    "Quantencomputer",
+    "Post-Quanten-Verschlüsselung (Sicherheit)",
+    "KI-Software und KI-Agenten für Firmen",
+    "Hybrid-Cloud mit Red Hat",
+    "Zukäufe (11,4 Mrd. Dollar bis September 2026)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für 2026 plant IBM 4 bis 5 % Umsatzwachstum (konstante Währungen) und über 1 Mrd. Dollar mehr freien Geldfluss. Im Quantengeschäft peilt IBM bis 2030 fast 5 Mrd. Dollar Auftragsvolumen pro Jahr und in zehn Jahren ein Umsatzpotenzial von 30 Mrd. Dollar an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+          "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade (IBM Newsroom)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal wuchs der Umsatz um 6 % (konstante Währungen) auf 17,1 Mrd. Dollar, Software um 9 %. Der freie Geldfluss lag in 9 Monaten bei 7,8 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "IBM will über fünf Jahre mehr als 10 Mrd. Dollar in Quantencomputer investieren (angekündigt im Mai) und hat 2026 bis Ende September 11,4 Mrd. Dollar für Zukäufe ausgegeben.",
+      "quellen": [
+        {
+          "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+          "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade (IBM Newsroom)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Arvind Krishna bleibt Chef und treibt das Thema Quanten-Sicherheit voran. Kein Wechsel an der Spitze in den letzten 90 Tagen gefunden.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/07/ibm-is-up-8-over-the-past-week-and-bank-of-america-just-raised-its-target-to-300-on-a-post-quantum-encryption-push-can-the-stock-get-there-by-2027/",
+          "titel": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 (24/7 Wall St.)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "IBM hat bis Ende September 2026 insgesamt 11,4 Mrd. Dollar in Übernahmen investiert; einzelne Käufe nennt der Quartalsbericht nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Im Dezember verloren in Costa Rica rund 230 Beschäftigte ihre Stelle. Zudem sponsert IBM seit November für die meisten Beratungsstellen keine US-Visa mehr.",
+      "quellen": [
+        {
+          "url": "https://www.deccanchronicle.com/world/ibm-layoffs-230-employees-sacked-in-costa-rica-in-10-minute-meeting-india-on-watch-2014817",
+          "titel": "IBM Layoffs: 230 Employees Lose Jobs After 10-Minute Meeting (Deccan Chronicle)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Der Quantenprozessor Nighthawk r2 schafft bis zu 7.500 Operationen auf 120 Qubits; über 350 Organisationen nutzen IBM-Quantenrechner. IBM bietet zudem Werkzeuge für den Umstieg auf Post-Quanten-Verschlüsselung an.",
+      "quellen": [
+        {
+          "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+          "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade (IBM Newsroom)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/07/ibm-is-up-8-over-the-past-week-and-bank-of-america-just-raised-its-target-to-300-on-a-post-quantum-encryption-push-can-the-stock-get-there-by-2027/",
+          "titel": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 (24/7 Wall St.)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 2,
+      "text": "Am 10. Dezember stellte IBM Umsatzziele für Quantencomputer vor (bis 30 Mrd. Dollar pro Jahr in zehn Jahren). Die Aktie stieg Anfang Dezember in einer Woche um 8 %, Analysten hoben die Kursziele an.",
+      "quellen": [
+        {
+          "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+          "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade (IBM Newsroom)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/07/ibm-is-up-8-over-the-past-week-and-bank-of-america-just-raised-its-target-to-300-on-a-post-quantum-encryption-push-can-the-stock-get-there-by-2027/",
+          "titel": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 (24/7 Wall St.)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ibm-stock-barclays-keeps-overweight-rating-lifts-target-to-320/70688767",
+          "titel": "IBM stock: Barclays keeps Overweight rating, lifts target to $320 (ad-hoc-news)",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "IBM ist über viele Branchen und Länder verteilt. Behörden sind ein wichtiger Kunde, etwa bei der vom US-Geheimdienst NSA geforderten Umstellung auf Post-Quanten-Verschlüsselung.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/07/ibm-is-up-8-over-the-past-week-and-bank-of-america-just-raised-its-target-to-300-on-a-post-quantum-encryption-push-can-the-stock-get-there-by-2027/",
+          "titel": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 (24/7 Wall St.)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "Die NSA verlangt von Betreibern nationaler Sicherheitssysteme einen schnelleren Umstieg auf Post-Quanten-Verschlüsselung. IBM hat drei der vier NIST-Standards mitentwickelt und kann davon profitieren.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/07/ibm-is-up-8-over-the-past-week-and-bank-of-america-just-raised-its-target-to-300-on-a-post-quantum-encryption-push-can-the-stock-get-there-by-2027/",
+          "titel": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 (24/7 Wall St.)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "IBM sieht Kunden KI breit in ihren Abläufen einsetzen und wächst im Software-Geschäft. Bei Quantencomputern sieht sich IBM als führend.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+          "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade (IBM Newsroom)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "IBM bestätigt für 2026 4 bis 5 % Umsatzwachstum in konstanten Währungen und mehr als 1 Mrd. Dollar mehr freien Geldfluss als im Vorjahr.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Bank of America hob das Kursziel von 280 auf 300 Dollar (Kaufen), Barclays von 277 auf 320 Dollar (Overweight).",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/07/ibm-is-up-8-over-the-past-week-and-bank-of-america-just-raised-its-target-to-300-on-a-post-quantum-encryption-push-can-the-stock-get-there-by-2027/",
+          "titel": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 (24/7 Wall St.)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ibm-stock-barclays-keeps-overweight-rating-lifts-target-to-320/70688767",
+          "titel": "IBM stock: Barclays keeps Overweight rating, lifts target to $320 (ad-hoc-news)",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Stabiles Wachstum, starker Geldfluss und ein glaubwürdiger Plan für Quantencomputer und Quanten-Sicherheit. Risiken sind die hohen Erwartungen an Quanten-Umsätze und Stellenabbau (z. B. in Costa Rica) – insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021xex991.htm",
+          "titel": "IBM Reports Third-Quarter 2026 Results (Pressemitteilung, SEC 8-K)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade",
+          "titel": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade (IBM Newsroom)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/07/ibm-is-up-8-over-the-past-week-and-bank-of-america-just-raised-its-target-to-300-on-a-post-quantum-encryption-push-can-the-stock-get-there-by-2027/",
+          "titel": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 (24/7 Wall St.)",
+          "datum": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen in der SEC-Mitteilung zum 3. Quartal, im IBM-Newsroom, bei 24/7 Wall St., ad-hoc-news und Deccan Chronicle bestätigt. Drei Details ohne Beleg ('erstmals', 'Personalverwaltung', genau 10 statt 'mehr als 10' Mrd.) wurden korrigiert.",
+    "gestrichen": [
+      "nachrichten_90t: 'erstmals' – steht nicht in der Quelle; gestrichen",
+      "stellen: '(Personalverwaltung und Verwaltung)' – nicht im geöffneten Artikeltext; gestrichen",
+      "investitionen: '10 Mrd. Dollar' – Quelle sagt 'mehr als 10 Mrd.'; präzisiert",
+      "gesamturteil: 'Stellenabbau in der Beratung' nicht belegt – an die geprüften Bereiche angepasst"
+    ]
+  }
+}

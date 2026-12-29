@@ -1,0 +1,254 @@
+{
+  "ticker": "2222.SR",
+  "name": "Saudi Aramco",
+  "stand": "2026-12-28",
+  "kurzprofil": "Saudi Aramco ist der staatlich kontrollierte Öl- und Gaskonzern Saudi-Arabiens und einer der größten Ölförderer der Welt. Das Geld kommt vor allem aus dem Verkauf von Rohöl, dazu aus Raffinerien, Chemie und Gas.",
+  "interessen": [
+    "Öl- und Gasförderung (Zuluf, Jafurah)",
+    "Alternative Exportwege und Speicher im Ausland",
+    "Chemie (Shaheen-Projekt in Südkorea)",
+    "Künstliche Intelligenz (Beteiligung an HUMAIN)",
+    "Bergbau (mit Maaden)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Aramco treibt große Förderprojekte voran (Zuluf, Jafurah Phase zwei, Gasanlagen) und sucht zusätzliche Speicher im Ausland und alternative Exportwege. Neu ist der Einstieg in KI und Bergbau.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
+          "titel": "Aramco announces third quarter 2026 results (Aramco Pressemitteilung)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der bereinigte Nettogewinn auf 31,2 Mrd. Dollar (Vorjahr 28,6 Mrd.), der freie Mittelzufluss auf 28,2 Mrd. Dollar. Die Zuluf-Erweiterung hat die Förderung aufgenommen.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
+          "titel": "Aramco announces third quarter 2026 results (Aramco Pressemitteilung)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://gulfnews.com/business/aramco-profit-rises-9-after-east-west-pipeline-attacks-1.500734222",
+          "titel": "Aramco profit rises 9% after East-West pipeline attacks (Gulf News)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Aramco investiert in Förderung, Gas und Chemie; in Südkorea wurde das Chemie-Projekt Shaheen mit S-OIL eröffnet. Für 49 % an der KI-Firma HUMAIN brachte Aramco KI-Anlagen und rund 2,6 Mrd. Dollar Bargeld ein.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-and-s-oil-inaugurate-shaheen-project",
+          "titel": "Aramco and S-OIL inaugurate Shaheen Project (Aramco Pressemitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humains-global-growth",
+          "titel": "PIF and Aramco close HUMAIN transaction to accelerate HUMAIN's global growth (Aramco Pressemitteilung)",
+          "datum": "2026-11-01"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Amin Nasser bleibt Chef und warnt öffentlich vor einer ernsten Öl-Knappheit. Kein Wechsel an der Spitze gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/05/aramco-saudi-arabia-iran-hormuz-oil-energy.html",
+          "titel": "Saudi Aramco chief says replenishing global oil stockpiles could take two years (CNBC)",
+          "datum": "2026-10-05"
+        },
+        {
+          "url": "https://www.rigzone.com/news/wire/aramco_ceo_says_oil_supply_buffer_is_scarily_thin-05-oct-2026-184773-article/",
+          "titel": "Aramco CEO Says Oil Supply Buffer Is 'Scarily Thin' (Rigzone)",
+          "datum": "2026-10-05"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Aramco hat den Kauf von 49 % an der saudischen KI-Firma HUMAIN abgeschlossen und ein Gemeinschaftsunternehmen mit Maaden für Bergbau vereinbart.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humains-global-growth",
+          "titel": "PIF and Aramco close HUMAIN transaction to accelerate HUMAIN's global growth (Aramco Pressemitteilung)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.arabnews.com/finance/aramco-closes-26bn-deal-for-49-stake-in-humain-3009220",
+          "titel": "Aramco closes $2.6bn deal for 49% stake in Humain (Arab News)",
+          "datum": "2026-11-01"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungswellen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Zuluf-Erweiterung fördert, das Chemie-Projekt Shaheen in Südkorea ist eröffnet. Laut eigener Mitteilung prüft Aramco zusätzliche Speicher im Ausland und neue Exportwege.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-and-s-oil-inaugurate-shaheen-project",
+          "titel": "Aramco and S-OIL inaugurate Shaheen Project (Aramco Pressemitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
+          "titel": "Aramco announces third quarter 2026 results (Aramco Pressemitteilung)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Huthi-Rebellen griffen im Oktober die Aramco-Zentrale an; trotzdem stieg der bereinigte Gewinn im 3. Quartal um 9 % dank höherer Ölpreise und starker Raffinerie-Margen. Laut OPEC-Bericht kürzte Saudi-Arabien im November die Ölförderung um mehr als 10 %.",
+      "quellen": [
+        {
+          "url": "https://www.koreatimes.co.kr/world/20261015/iran-backed-houthis-strike-saudi-oil-company-aramcos-headquarters-officials-say",
+          "titel": "Iran-backed Houthis strike Saudi oil company Aramco's headquarters, officials say (AP, über Korea Times)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://gulfnews.com/business/aramco-profit-rises-9-after-east-west-pipeline-attacks-1.500734222",
+          "titel": "Aramco profit rises 9% after East-West pipeline attacks (Gulf News)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/world/saudi-arabia-oil-production-cuts-november-russia-6715661",
+          "titel": "Saudi Arabia cuts oil production sharply in November (Reuters, über CNA)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine großen Klagen oder Strafen gegen Aramco in den letzten 90 Tagen gefunden. Kritik gibt es an der FIFA-Partnerschaft mit Aramco aus Klimaschutz-Sicht.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-ca/news/other/fifa-faces-formal-un-complaint-as-climate-failure-allegations-emerge/ar-AA2hCVe5",
+          "titel": "FIFA faces formal UN complaint as climate failure allegations emerge (über msn.com)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Aramco hängt fast vollständig vom Ölpreis und vom saudischen Staat als Eigentümer ab. Laut WSJ entlastet der Gewinn die Staatsfinanzen, die Dividende ist für den Staat sehr wichtig.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/money/economy/saudi-aramco-profit-surges-offering-some-relief-to-kingdom-s-finances/ar-AA2gDugr",
+          "titel": "Saudi Aramco profit surges, offering some relief to kingdom’s finances (über msn.com)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
+          "titel": "Aramco announces third quarter 2026 results (Aramco Pressemitteilung)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -2,
+      "text": "Der Krieg mit Iran und Angriffe der Huthis auf Anlagen belasten direkt; Nasser spricht von einer Verschärfung der globalen Energie-Versorgungskrise. In der OPEC+ gibt es Streit über die Fördermengen für 2027.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
+          "titel": "Aramco announces third quarter 2026 results (Aramco Pressemitteilung)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/saudi-aramco-headquarters-hit-by-houthi-strikes-as-regional-tensions-continue-to-escalate-101791941647607.html",
+          "titel": "Saudi Aramco headquarters hit by Houthi strikes as regional tensions continue to escalate (Hindustan Times)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/ar-AA2itQzP",
+          "titel": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge (über msn.com)",
+          "datum": "2026-11-29"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Aramco nutzt KI und steigt über HUMAIN selbst in den KI-Markt ein. Langfristig bleibt der Wandel weg vom Öl ein Risiko für das Kerngeschäft.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humains-global-growth",
+          "titel": "PIF and Aramco close HUMAIN transaction to accelerate HUMAIN's global growth (Aramco Pressemitteilung)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.msn.com/en-ae/news/other/aramco-generates-53-billion-in-value-from-its-technologies-half-of-it-from-ai/ar-AA2iO6XR",
+          "titel": "Aramco Generates $5.3 Billion in Value from its Technologies, Half of it from AI (über msn.com)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Aramco gibt keine Zahlen-Prognose. Chef Nasser sagt, das Auffüllen der weltweiten Öl-Lager könne zwei Jahre dauern; die Ost-West-Pipeline gebe Flexibilität beim Export.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
+          "titel": "Aramco announces third quarter 2026 results (Aramco Pressemitteilung)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/05/aramco-saudi-arabia-iran-hormuz-oil-energy.html",
+          "titel": "Saudi Aramco chief says replenishing global oil stockpiles could take two years (CNBC)",
+          "datum": "2026-10-05"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine öffentlich zitierten Kursziele oder Empfehlungen aus den letzten 90 Tagen gefunden. Laut OilPrice.com übertraf der Quartalsgewinn die von Bloomberg gesammelte Analysten-Schätzung.",
+      "quellen": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Aramco-Profit-Beats-Expectations-as-Oil-Prices-Soar.html",
+          "titel": "Saudi Aramco Profit Beats Expectations as Oil Prices Soar (OilPrice.com)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Aramco verdient sehr viel und hat kaum Schulden (Verschuldungsgrad 5,5 %). Krieg, Angriffe auf Anlagen, schwankende Fördermengen und die Abhängigkeit vom Ölpreis machen die Lage aber unsicher. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
+          "titel": "Aramco announces third quarter 2026 results (Aramco Pressemitteilung)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/world/20261015/iran-backed-houthis-strike-saudi-oil-company-aramcos-headquarters-officials-say",
+          "titel": "Iran-backed Houthis strike Saudi oil company Aramco's headquarters, officials say (AP, über Korea Times)",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/world/saudi-arabia-oil-production-cuts-november-russia-6715661",
+          "titel": "Saudi Arabia cuts oil production sharply in November (Reuters, über CNA)",
+          "datum": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Kennzahlen, Krieg mit Iran (CNBC, Rigzone/Bloomberg, WSJ), Huthi-Angriff (AP, Hindustan Times), Förderkürzung (Reuters/CNA) und OPEC+-Streit bestätigt. Zwei nicht belegbare Aussagen wurden gestrichen, die HUMAIN-Angabe präzisiert. Gesamturteil bleibt neutral.",
+    "gestrichen": [
+      "Aramco begann mit dem Ausbau einer Exportroute, die die Straße von Hormus umgeht (Pipeline-Ausbau um 3 Mio. Barrel/Tag) – nur ein Bericht (Aerospace and Mechanical Insider über msn, beruft sich auf MEED), keine Firmenquelle und keine zweite unabhängige Quelle; zudem nur Vorplanung, kein Ausbau",
+      "Im Dezember senkte Aramco die Preise für Asien deutlich – in keiner der angegebenen Quellen enthalten",
+      "Für 2,6 Mrd. Dollar übernahm Aramco 49 % an HUMAIN – ungenau: laut Aramco 2,6 Mrd. Dollar Bargeld plus eingebrachte KI-Anlagen (umformuliert)"
+    ]
+  }
+}

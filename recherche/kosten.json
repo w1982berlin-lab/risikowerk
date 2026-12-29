@@ -1,0 +1,56 @@
+{
+  "thema": "Laufende Kosten (TER) und Euro-Anteil der Bausteine – für Säule 1 Investition, Bereiche 20 und 21",
+  "abgerufen": "2026-12-28",
+  "hinweis": "Nur Angaben der Anbieter (Produktseite bzw. FAQ). Nichts geschätzt. TER in Prozent pro Jahr.",
+  "ter": {
+    "IWDA.AS": {
+      "name": "iShares Core MSCI World UCITS ETF (Acc)",
+      "isin": "IE00B4L5Y983",
+      "ter_prozent": 0.20,
+      "text_anbieter": "Gesamtkostenquote (TER) 0,20%",
+      "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251882/ishares-msci-world-ucits-etf-acc-fund",
+      "stand_seite": "2026-12-24",
+      "abgerufen": "2026-12-28"
+    },
+    "EXHE.DE": {
+      "name": "iShares Pfandbriefe UCITS ETF (DE)",
+      "isin": "DE0002635265",
+      "ter_prozent": 0.10,
+      "text_anbieter": "Gesamtkostenquote (TER) 0,10%",
+      "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251778/ishares-pfandbriefe-ucits-etf-de-fund",
+      "stand_seite": null,
+      "abgerufen": "2026-12-28"
+    },
+    "4GLD.DE": {
+      "name": "Xetra-Gold (ETC, Deutsche Börse Commodities GmbH)",
+      "isin": "DE000A0S9GB0",
+      "ter_prozent": 0.0,
+      "text_anbieter": "Ein Ausgabeaufschlag wird nicht erhoben, ebenso fallen keine Managementgebühren an. Für die Verwahrung fallen Entgelte in Höhe von 0,025 Prozent an, die von der Clearstream Europe AG, der Verwahrstelle, monatlich im Rahmen der Depotentgelt-Berechnung in Abzug gebracht werden. Inwieweit dieses Entgelt (zzgl. gesetzliche Mehrwertsteuer) an den Anleger weiterbelastet wird, hängt von dem Vertragsverhältnis zwischen dem Käufer von Xetra-Gold und seiner depotführenden Bank ab.",
+      "verwahrentgelt_prozent_pro_monat": 0.025,
+      "verwahrentgelt_prozent_pro_jahr": 0.30,
+      "verwahrentgelt_hinweis": "Kein TER (keine Managementgebühr). Das Verwahrentgelt 0,025 % pro Monat (= 0,30 % pro Jahr, zzgl. MwSt.) berechnet Clearstream der Depotbank; ob es beim Anleger ankommt, hängt von der eigenen Bank ab.",
+      "quelle_url": "https://www.xetra-gold.com/in-gold-investieren/faqs/",
+      "stand_seite": null,
+      "abgerufen": "2026-12-28"
+    },
+    "EUNH.DE": {
+      "name": "iShares Core € Govt Bond UCITS ETF",
+      "isin": "IE00B4WXJJ64",
+      "ter_prozent": 0.07,
+      "text_anbieter": "Gesamtkostenquote (TER): 0,07%",
+      "quelle_url": "https://www.ishares.com/de/privatanleger/de/produkte/251740/ishares-euro-government-bond-ucits-etf",
+      "stand_seite": "2026-12-24",
+      "abgerufen": "2026-12-28",
+      "wofuer": "Anleihen-Teil der Vergleichs-Mischung 60/40 (wie in backtest.py: vergleich_anleihen = EUNH.DE)"
+    }
+  },
+  "euro_anteil": {
+    "regel": "Gezählt wird nur, was ganz in Euro angelegt ist (kein Wechselkurs-Risiko). Ein Fonds mit Wertpapieren in vielen Währungen zählt 0 %, auch wenn er in Euro gehandelt wird – iShares veröffentlicht für den MSCI World keine vollständige Währungsaufteilung, deshalb wird der kleine Euro-Aktien-Teil darin nicht mitgezählt (Wert = Untergrenze, gleiche Regel für Paket, MSCI World und 60/40).",
+    "bausteine": {
+      "IWDA.AS": {"euro_prozent": 0, "grund": "Aktien aus vielen Ländern, rund 70 % USA (recherche/aktien.json); gehandelt in Euro, aber der Wert hängt am Dollar und anderen Währungen."},
+      "EXHE.DE": {"euro_prozent": 100, "grund": "Deutsche Pfandbriefe in Euro – kein Wechselkurs-Risiko für Euro-Anleger (recherche/anleihen.json)."},
+      "4GLD.DE": {"euro_prozent": 0, "grund": "Gold wird weltweit in US-Dollar bewertet; der Euro-Preis schwankt mit dem Wechselkurs."},
+      "EUNH.DE": {"euro_prozent": 100, "grund": "Staatsanleihen der Euro-Länder in Euro."}
+    }
+  }
+}

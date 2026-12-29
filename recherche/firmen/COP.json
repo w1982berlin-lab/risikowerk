@@ -1,0 +1,245 @@
+{
+  "ticker": "COP",
+  "name": "ConocoPhillips",
+  "stand": "2026-12-28",
+  "kurzprofil": "ConocoPhillips ist einer der größten unabhängigen Öl- und Gasförderer der Welt mit Schwerpunkt in den USA (Perm-Becken, Eagle Ford, Bakken, Alaska). Geld verdient die Firma mit dem Verkauf von Rohöl, Erdgas und Flüssiggas (LNG).",
+  "interessen": [
+    "Schieferöl im Perm-Becken (Lower 48)",
+    "Großprojekt Willow in Alaska",
+    "Flüssiggas (LNG)",
+    "Verkauf von Randgeschäften wie Norwegen",
+    "Hohe Ausschüttungen an Aktionäre"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "ConocoPhillips will 2026 rund 45 % des operativen Cashflows an Aktionäre zurückgeben und die Dividende so stark steigern wie das beste Viertel im S&P 500. Bis 2029 soll der freie Cashflow um 7 Mrd. US-Dollar steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Gewinn auf 4,0 Mrd. US-Dollar oder 3,34 US-Dollar je Aktie (Vorjahr 1,38), vor allem wegen höherer Preise. Die Förderung sank bereinigt um 2 %, weil der Nahost-Konflikt die Produktion in Katar traf; die Dividende stieg um 11 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal investierte die Firma 3,1 Mrd. US-Dollar. Beim Alaska-Projekt Willow sind über 75 % der Modul-Fertigung erledigt, erstes Öl ist für Anfang 2029 geplant; das LNG-Abnahmeportfolio wuchs auf 13 Mio. Tonnen pro Jahr.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm",
+          "titel": "ConocoPhillips Form 10-Q (Q3 2026) - SEC",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Im Zeitraum wurde kein Chefwechsel gemeldet; Andy O'Brien führt die Firma als Präsident und CEO.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "ConocoPhillips verkauft sein Norwegen-Geschäft und den Anteil am Teesside-Ölterminal für 4,425 Mrd. US-Dollar an Vår Energi; netto fließen etwa 2,5 Mrd. US-Dollar. Der Erlös soll 2027 auch für zusätzliche Aktienrückkäufe genutzt werden, der Abschluss ist bis Ende des 1. Quartals 2027 geplant.",
+      "quellen": [
+        {
+          "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/",
+          "titel": "ConocoPhillips announces agreement to sell Norway business and Teesside asset to Vår Energi - ConocoPhillips",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.worldoil.com/news/2026/11/23/conocophillips-to-sell-norway-business-teesside-stake-to-var-energi-for-4-4-billion/",
+          "titel": "ConocoPhillips to sell Norway business, Teesside stake to Vår Energi for $4.4 billion - World Oil",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Ende Oktober baute ConocoPhillips erneut Stellen in Kanada ab (Calgary, Surmont, Montney), ohne Zahlen zu nennen. Weltweit sank die Belegschaft von 11.800 Ende 2024 auf 9.900 Ende 2025.",
+      "quellen": [
+        {
+          "url": "https://www.hcamag.com/ca/specialization/recruitment/conocophillips-announces-another-round-of-layoffs/595122",
+          "titel": "ConocoPhillips announces another round of layoffs - Human Resources Director",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://ca.finance.yahoo.com/news/conocophillips-cuts-calgary-jobs-oil-120000200.html",
+          "titel": "ConocoPhillips cuts Calgary jobs with oil above US$100 - Yahoo Finance Canada",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Im Perm-Becken erreichte die Firma eine Rekord-Effizienz mit 15 % mehr Pumpstunden als im Vorjahresschnitt. In Kanada startete Surmont Pad 104W-B früher als geplant und unter Budget.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Wichtigste Meldungen: Verkauf des Norwegen-Geschäfts, 11 % höhere Dividende und ein starker Gewinnanstieg. Die Aktie stieg laut Bericht bis Ende November 2026 um 48 %, weil sich der Brent-Ölpreis nach der Schließung der Straße von Hormus fast verdoppelte; ohne Preisabsicherung könnten die Gewinne bei sinkendem Ölpreis aber fallen.",
+      "quellen": [
+        {
+          "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/",
+          "titel": "ConocoPhillips announces agreement to sell Norway business and Teesside asset to Vår Energi - ConocoPhillips",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/27/conocophillips-is-up-more-than-40-this-year-and-1000-from-five-years-ago-is-worth-more-than-2000/",
+          "titel": "ConocoPhillips Is Up More Than 40% This Year - 24/7 Wall St.",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine neuen Strafen gemeldet. Laufende Klimaklagen staatlicher Stellen in mehreren US-Bundesstaaten hält die Firma für unbegründet; aus Schiedssprüchen gegen Venezuela (8,5 Mrd. US-Dollar plus Zinsen) hat sie erst etwa 795 Mio. US-Dollar erhalten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm",
+          "titel": "ConocoPhillips Form 10-Q (Q3 2026) - SEC",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Der größte Teil der Förderung kommt aus den USA: allein das US-Festland ohne Alaska (Lower 48) liefert 1.517 von 2.302 Tausend Barrel Öläquivalent pro Tag. Der Gewinn hängt stark vom Ölpreis ab, da die Firma ihre Preise nicht absichert; dazu kommen Risiken in Katar und im Irak.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/27/conocophillips-is-up-more-than-40-this-year-and-1000-from-five-years-ago-is-worth-more-than-2000/",
+          "titel": "ConocoPhillips Is Up More Than 40% This Year - 24/7 Wall St.",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Der Nahost-Konflikt senkte die Förderung in Katar, trieb aber den Ölpreis hoch. CEO O'Brien sprach im Dezember in Bagdad mit dem irakischen Regierungschef über neue Ölprojekte.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.iraqinews.com/iraq/totalenergies-and-conocophillips-ceos-return-to-baghdad-for-oil-investment-talks/",
+          "titel": "TotalEnergies and ConocoPhillips CEOs return to Baghdad for oil investment talks - Iraqi News",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Laut Management liegt die Gewinnschwelle vor Dividende im mittleren 40-Dollar-Bereich je Barrel WTI und soll langfristig sinken; die Firma sieht ihr Portfolio als eines der besten der Branche. Zur Rolle von KI fand sich keine belastbare Meldung.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/27/conocophillips-is-up-more-than-40-this-year-and-1000-from-five-years-ago-is-worth-more-than-2000/",
+          "titel": "ConocoPhillips Is Up More Than 40% This Year - 24/7 Wall St.",
+          "datum": "2026-11-27"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 4. Quartal erwartet ConocoPhillips eine Förderung von 2,32 bis 2,36 Mio. Barrel Öläquivalent pro Tag; Investitions- und Kostenprognose für 2026 bleiben unverändert. Der freie Cashflow soll bis 2029 um 7 Mrd. US-Dollar steigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "J.P. Morgan bleibt bei Halten mit Kursziel 135 US-Dollar, Piper Sandler ebenfalls bei Halten; insgesamt gilt laut TipRanks 'Moderate Buy' mit durchschnittlichem Kursziel von 155,17 US-Dollar. 24/7 Wall St. sieht die Aktie leicht positiv, warnt aber vor fallenden Gewinnen bei sinkendem Ölpreis.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/COP-N/pressreleases/9309451/conocophillips-cop-gets-a-hold-from-j-p-morgan/",
+          "titel": "Conocophillips (COP) Gets a Hold from J.P. Morgan - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/27/conocophillips-is-up-more-than-40-this-year-and-1000-from-five-years-ago-is-worth-more-than-2000/",
+          "titel": "ConocoPhillips Is Up More Than 40% This Year - 24/7 Wall St.",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "ConocoPhillips verdient dank hoher Ölpreise deutlich mehr, erhöht die Dividende und verkauft Randgeschäfte für Aktienrückkäufe. Hauptrisiko ist ein weiter fallender Ölpreis sowie Unsicherheit im Nahen Osten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+          "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% - ConocoPhillips (8-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/",
+          "titel": "ConocoPhillips announces agreement to sell Norway business and Teesside asset to Vår Energi - ConocoPhillips",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/27/conocophillips-is-up-more-than-40-this-year-and-1000-from-five-years-ago-is-worth-more-than-2000/",
+          "titel": "ConocoPhillips Is Up More Than 40% This Year - 24/7 Wall St.",
+          "datum": "2026-11-27"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (SEC 8-K/10-Q, Firmen-Pressemitteilung, World Oil, 24/7 Wall St., TipRanks-Text bei The Globe and Mail, Iraqi News, HRD, Yahoo Kanada); alle Zahlen und Daten wurden im Seitentext gefunden. Korrigiert: Die 1.517 Tausend Barrel gelten nur für Lower 48 (nicht ganz USA); unbelegte Aussagen zu KI und zum Ölpreis-Rückgang seit Oktober wurden gestrichen bzw. durch belegte Aussagen ersetzt.",
+    "gestrichen": [
+      "Nachrichten: 'seit Ende Oktober fiel der Ölpreis aber wieder deutlich' – nur in einem Hinweis auf einen anderen Artikel, nicht im geöffneten Bericht selbst belegt",
+      "Konkurrenz & KI: 'KI spielt für das Geschäft keine große Rolle' – keine Quelle dafür",
+      "Abhängigkeit: '1.517 von 2.302 Tausend Barrel aus den USA' – die Zahl gilt laut Quelle nur für Lower 48, umformuliert"
+    ]
+  }
+}

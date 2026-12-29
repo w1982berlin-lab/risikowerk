@@ -1,0 +1,179 @@
+{
+  "ticker": "OR.PA",
+  "name": "L'Oréal",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "2026 ein weiteres Jahr mit Wachstum bei Umsatz und Gewinn, schneller als der Schönheitsmarkt",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz und Gewinn",
+      "zielwert": "Wachstum",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "2025: 44,05 Mrd. EUR Umsatz",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten 2026 stieg der Umsatz vergleichbar um 6,9 % auf 35,33 Mrd. Euro.",
+      "quelle": {
+        "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+        "titel": "L'Oréal: Sales at 30 September 2026",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Bis 2030 100 % erneuerbare Energie an eigenen Standorten und Läden",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbare Energie",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Auf der Seite nennt L'Oréal keinen aktuellen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.loreal.com/en/commitments-and-responsibilities/for-the-planet/",
+        "titel": "L'Oréal for the Future - Commitments for the planet (Updated: September 2026)",
+        "datum": "2026-09-01"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß Scope 1 und 2 bis 2030 um 57 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Scope 1+2 vs. 2019",
+      "zielwert": "-57 %",
+      "zahl": 57,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2019",
+      "status": "unklar",
+      "status_grund": "Auf der Seite nennt L'Oréal keinen aktuellen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.loreal.com/en/commitments-and-responsibilities/for-the-planet/",
+        "titel": "L'Oréal for the Future - Commitments for the planet (Updated: September 2026)",
+        "datum": "2026-09-01"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß Scope 3 (Einkauf, Transport, Dienstreisen) bis 2030 um 28 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Scope 3 vs. 2019",
+      "zielwert": "-28 %",
+      "zahl": 28,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2019",
+      "status": "unklar",
+      "status_grund": "Auf der Seite nennt L'Oréal keinen aktuellen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.loreal.com/en/commitments-and-responsibilities/for-the-planet/",
+        "titel": "L'Oréal for the Future - Commitments for the planet (Updated: September 2026)",
+        "datum": "2026-09-01"
+      }
+    },
+    {
+      "was": "Neues Plastik für Verpackungen bis 2030 um 50 % senken (gegenüber 2019)",
+      "kategorie": "produktion",
+      "kennzahl": "Neuplastik in Verpackungen vs. 2019",
+      "zielwert": "-50 %",
+      "zahl": 50,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2019",
+      "status": "unklar",
+      "status_grund": "Auf der Seite nennt L'Oréal keinen aktuellen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.loreal.com/en/commitments-and-responsibilities/for-the-planet/",
+        "titel": "L'Oréal for the Future - Commitments for the planet (Updated: September 2026)",
+        "datum": "2026-09-01"
+      }
+    },
+    {
+      "was": "Klima-Notfallfonds: zusätzlich 20 Mio. Euro bis 2030 für vom Klimawandel betroffene Menschen",
+      "kategorie": "klima",
+      "kennzahl": "Zusage Klimafonds",
+      "zielwert": "20 Mio. EUR",
+      "zahl": 20000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Die Zusage wurde im 1. Halbjahr 2026 erneuert, Auszahlungen bis 2030.",
+      "quelle": {
+        "url": "https://www.loreal-finance.com/fr/communique-de-presse/resultats-semestriels-2026",
+        "titel": "L'Oréal : Résultats semestriels 2026",
+        "datum": "2026-07-29"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-02-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026 (nach Börsenschluss)",
+      "quelle": {
+        "url": "https://www.loreal-finance.com/fr/agenda-financier",
+        "titel": "L'Oréal Finance - Agenda financier",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-02-12",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Jährliche Finanz-Informationsveranstaltung für Analysten (9:00 Uhr Paris)",
+      "quelle": {
+        "url": "https://www.loreal-finance.com/fr/agenda-financier",
+        "titel": "L'Oréal Finance - Agenda financier",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Weltweite 50-Jahres-Lizenz für Gucci-Parfum und -Kosmetik geht an L'Oréal über (vorbehaltlich Genehmigungen)",
+      "quelle": {
+        "url": "https://www.loreal-finance.com/fr/communique-de-presse/resultats-semestriels-2026",
+        "titel": "L'Oréal : Résultats semestriels 2026",
+        "datum": "2026-07-29"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Erste Gucci-Beauty-Produkte von L'Oréal sollen Ende 2027 erscheinen",
+      "quelle": {
+        "url": "https://ouispeakfashion.com/loreal-capital-markets-day-gucci-beauty-2027/",
+        "titel": "L'Oréal Targets End of 2027 for First Gucci Beauty Launches (Oui Speak Fashion)",
+        "datum": "2026-12-03"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IN",
+      "ort": "Indien (Ort nicht genannt)",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Neues Beauty-Tech-Zentrum in Indien für KI-Lösungen (generative und agentische KI) angekündigt.",
+      "quelle": {
+        "url": "https://www.loreal-finance.com/fr/communique-de-presse/resultats-annuels-2025",
+        "titel": "L'Oréal : Résultats annuels 2025",
+        "datum": "2026-02-12"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

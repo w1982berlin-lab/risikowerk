@@ -1,0 +1,366 @@
+{
+  "ticker": "XOM",
+  "name": "Exxon Mobil",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Gewinn bis 2030 um 25 Mrd. USD steigern (gegenüber 2024, bei gleichen Preisen und Margen)",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinnwachstum vs. 2024",
+      "zielwert": "+25 Mrd. USD",
+      "zahl": 25000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2024",
+      "status": "auf_kurs",
+      "status_grund": "Am 1.12.2026 sagt Exxon, man sei auf Kurs für die Pläne bis 2030.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "was": "Cashflow bis 2030 um 35 Mrd. USD steigern (gegenüber 2024, bei gleichen Preisen und Margen)",
+      "kategorie": "gewinn",
+      "kennzahl": "Cashflow-Wachstum vs. 2024",
+      "zielwert": "+35 Mrd. USD",
+      "zahl": 35000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2024",
+      "status": "auf_kurs",
+      "status_grund": "Am 1.12.2026 bestätigt Exxon das Cashflow-Ziel von 35 Mrd. USD.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "was": "Strukturelle Kosten bis 2030 um 20 Mrd. USD senken (gegenüber 2019)",
+      "kategorie": "marge",
+      "kennzahl": "strukturelle Einsparungen vs. 2019",
+      "zielwert": "20 Mrd. USD",
+      "zahl": 20000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2019",
+      "status": "auf_kurs",
+      "status_grund": "Bis zum 3. Quartal 2026 sind schon 16,9 Mrd. USD Einsparungen seit 2019 erreicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26991.htm",
+        "titel": "ExxonMobil Announces Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Förderung bis 2030 auf 5,5 Mio. Barrel Öl-Äquivalent pro Tag steigern",
+      "kategorie": "produktion",
+      "kennzahl": "Upstream-Förderung",
+      "zielwert": "5,5 Mio. boe/Tag",
+      "zahl": 5500000,
+      "einheit": "Barrel Öl-Äquivalent pro Tag",
+      "zieljahr": 2030,
+      "ausgang": "Q3 2026: 4,496 Mio. boe/Tag",
+      "status": "auf_kurs",
+      "status_grund": "Für 2027 plant Exxon schon etwa 5 Mio. boe/Tag, das Ziel 2030 wurde bestätigt.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/news-events/corporate-plan-update",
+        "titel": "ExxonMobil Corporate Plan Update (Plan to 2030)",
+        "datum": "2025-12-09"
+      }
+    },
+    {
+      "was": "Förderung 2027 rund 5 Mio. Barrel Öl-Äquivalent pro Tag, davon 2 Mio. aus dem Perm-Becken",
+      "kategorie": "produktion",
+      "kennzahl": "Upstream-Förderung 2027",
+      "zielwert": "ca. 5 Mio. boe/Tag",
+      "zahl": 5000000,
+      "einheit": "Barrel Öl-Äquivalent pro Tag",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: 4,496 Mio. boe/Tag",
+      "status": "unklar",
+      "status_grund": "Die Prognose setzt voraus, dass die Straße von Hormus 2027 ganz offen ist.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "was": "Guyana-Förderung 2027 über 1 Mio. Barrel pro Tag mit sechs Förderschiffen (FPSO)",
+      "kategorie": "produktion",
+      "kennzahl": "Brutto-Förderung Guyana",
+      "zielwert": "> 1 Mio. Barrel/Tag",
+      "zahl": 1000000,
+      "einheit": "Barrel pro Tag",
+      "zieljahr": 2027,
+      "ausgang": "installierte Kapazität 1,1 Mio. Barrel/Tag nach Uaru-Start (Nov. 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Mit dem Start von Uaru im November 2026 liegt die installierte Kapazität schon bei 1,1 Mio. Barrel pro Tag.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1216/exxonmobil-starts-production-at-uaru-raising-guyanas",
+        "titel": "ExxonMobil starts production at Uaru, raising Guyana's installed capacity to 1.1 million barrels per day",
+        "datum": "2026-11-16"
+      }
+    },
+    {
+      "was": "CCS-Mengen (CO2-Abscheidung und -Speicherung) 2027 um 20 % steigern",
+      "kategorie": "klima",
+      "kennzahl": "CCS-Volumen",
+      "zielwert": "+20 %",
+      "zahl": 20,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Start bei Nucor im 3. Quartal 2026",
+      "status": "unklar",
+      "status_grund": "Es gibt noch keine Zahlen für 2027, das Ziel ist neu.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "was": "Methan-Intensität bis 2030 um 70-80 % senken (gegenüber 2016)",
+      "kategorie": "klima",
+      "kennzahl": "Methan-Intensität vs. 2016",
+      "zielwert": "-70 bis -80 %",
+      "zahl": 70,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2016",
+      "status": "auf_kurs",
+      "status_grund": "Exxon erwartet, das Methan-Ziel für 2030 schon 2026 zu erreichen.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/news-events/corporate-plan-update",
+        "titel": "ExxonMobil Corporate Plan Update (Plan to 2030)",
+        "datum": "2025-12-09"
+      }
+    },
+    {
+      "was": "Treibhausgas-Intensität des Konzerns bis 2030 um 20-30 % senken (gegenüber 2016)",
+      "kategorie": "klima",
+      "kennzahl": "THG-Intensität vs. 2016",
+      "zielwert": "-20 bis -30 %",
+      "zahl": 20,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2016",
+      "status": "erreicht",
+      "status_grund": "Laut Plan-Update hat Exxon die Ziele für Treibhausgas und Abfackeln schon erreicht.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/news-events/corporate-plan-update",
+        "titel": "ExxonMobil Corporate Plan Update (Plan to 2030)",
+        "datum": "2025-12-09"
+      }
+    },
+    {
+      "was": "Netto-Null bei Scope 1 und 2 im Perm-Becken (eigene Anlagen) bis 2035",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1/2-Emissionen Perm",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2035,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Exxon nennt es nur als Ambition, ohne Zwischenstand.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26991.htm",
+        "titel": "ExxonMobil Announces Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Netto-Null bei Scope 1 und 2 für alle selbst betriebenen Anlagen bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1/2-Emissionen",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Exxon nennt es nur als Ambition, ohne Zwischenstand.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000018/livef8k3q26991.htm",
+        "titel": "ExxonMobil Announces Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-30"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 30000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (Spanne 28-30 Mrd. USD, obere Grenze)",
+      "text": "Exxon plant 2027 Bar-Investitionen von 28 bis 30 Mrd. USD.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 32000000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "pro Jahr 2027-2030 (Spanne 28-32 Mrd. USD, obere Grenze)",
+      "text": "Laut Plan bis 2030 investiert Exxon 28 bis 32 Mrd. USD pro Jahr.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/news-events/corporate-plan-update",
+        "titel": "ExxonMobil Corporate Plan Update (Plan to 2030)",
+        "datum": "2025-12-09"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 20000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Exxon will 2027 eigene Aktien für 20 Mrd. USD zurückkaufen (bei normalen Marktbedingungen).",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 12500000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "zeitraum": "bis zum Start von Longtail 2030",
+      "text": "Für das Gasfeld Longtail in Guyana sind zusätzlich 12,5 Mrd. USD Investitionen geplant.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1214/exxonmobil-advances-next-phase-of-guyana-development-with",
+        "titel": "ExxonMobil Advances Next Phase of Guyana Development with Longtail",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Uaru (Guyana) soll im 1. Quartal 2027 die volle Startleistung von 250.000 Barrel pro Tag erreichen",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1216/exxonmobil-starts-production-at-uaru-raising-guyanas",
+        "titel": "ExxonMobil starts production at Uaru, raising Guyana's installed capacity to 1.1 million barrels per day",
+        "datum": "2026-11-16"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Start von zwei weiteren Verflüssigungs-Linien bei Golden Pass LNG im Jahr 2027",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Förderstart Whiptail (6. Projekt in Guyana) in der 2. Jahreshälfte 2027",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
+        "datum": "2026-12-01"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "PG",
+      "ort": "Gulf Province (Papua LNG)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2031,
+      "status": "geplant",
+      "text": "Neues LNG-Projekt mit rund 6 Mio. Tonnen pro Jahr, Investitionsentscheidung am 17.12.2026, Start 2031 geplant.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1219/exxonmobil-reaches-final-investment-decision-on-papua-lng",
+        "titel": "ExxonMobil Reaches Final Investment Decision on Papua LNG",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "land": "GY",
+      "ort": "Stabroek-Block, Longtail",
+      "art": "energie",
+      "betrag": 12500000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Achtes Projekt im Stabroek-Block für Gas und Kondensat, Start 2030 geplant.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1214/exxonmobil-advances-next-phase-of-guyana-development-with",
+        "titel": "ExxonMobil Advances Next Phase of Guyana Development with Longtail",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "GY",
+      "ort": "Stabroek-Block, Whiptail",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Sechstes Förderprojekt vor Guyana ist im Bau und soll 2027 starten.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1214/exxonmobil-advances-next-phase-of-guyana-development-with",
+        "titel": "ExxonMobil Advances Next Phase of Guyana Development with Longtail",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "GY",
+      "ort": "Stabroek-Block, Hammerhead",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Siebtes Förderprojekt vor Guyana ist im Bau und soll 2029 starten.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1214/exxonmobil-advances-next-phase-of-guyana-development-with",
+        "titel": "ExxonMobil Advances Next Phase of Guyana Development with Longtail",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "GY",
+      "ort": "Stabroek-Block, Uaru (FPSO Errea Wittu)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Fünftes Förderschiff mit 250.000 Barrel pro Tag Kapazität hat im November 2026 die Förderung begonnen.",
+      "quelle": {
+        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1216/exxonmobil-starts-production-at-uaru-raising-guyanas",
+        "titel": "ExxonMobil starts production at Uaru, raising Guyana's installed capacity to 1.1 million barrels per day",
+        "datum": "2026-11-16"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

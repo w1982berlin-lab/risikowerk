@@ -1,0 +1,265 @@
+{
+ "ticker": "SPCX",
+ "name": "SpaceX",
+ "stand": "2026-12-29",
+ "ziele": [
+  {
+   "was": "Starship bringt ab dem 2. Halbjahr 2026 Nutzlast (Starlink-V3-Satelliten) in den Orbit",
+   "kategorie": "produktion",
+   "kennzahl": "erste Starship-Nutzlast im Orbit",
+   "zielwert": "2. Halbjahr 2026",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2026,
+   "ausgang": "Juni 2026: nur Testflüge",
+   "status": "erreicht",
+   "status_grund": "Im 3. Quartal brachte der erste bezahlte Starship-Flug 26 Starlink-V3-Satelliten ins All.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+    "titel": "SpaceX Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-20"
+   }
+  },
+  {
+   "was": "Vier einsatzbereite Starship-Startrampen bis Ende 2027 (u. a. zwei neue Rampen an SLC-37, Florida)",
+   "kategorie": "produktion",
+   "kennzahl": "Starship-Startrampen",
+   "zielwert": "4",
+   "zahl": 4,
+   "einheit": "Rampen",
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Kein neuer Zwischenstand in den Quartalszahlen veröffentlicht.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "Space Exploration Technologies Corp. Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "was": "Neue Mobilfunk-Satelliten (V2 Mobile) ab 2027 mit Starship starten",
+   "kategorie": "produktion",
+   "kennzahl": "Start V2-Mobile-Satelliten",
+   "zielwert": "ab 2027",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Starship fliegt inzwischen mit Nutzlast, die V2-Mobile-Starts stehen noch aus.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "Space Exploration Technologies Corp. Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "was": "Kauf von 800-MHz-Funkfrequenzen für Starlink Mobile abschließen",
+   "kategorie": "sonstiges",
+   "kennzahl": "Abschluss Frequenzkauf",
+   "zielwert": "1. Halbjahr 2027",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": "Vertrag vom 8.10.2026",
+   "status": "unklar",
+   "status_grund": "Abschluss hängt noch von Behörden-Genehmigungen ab.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+    "titel": "SpaceX Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-20"
+   }
+  },
+  {
+   "was": "Neuer Weltraumbahnhof Starbase Louisiana: erster Start",
+   "kategorie": "produktion",
+   "kennzahl": "erster Start",
+   "zielwert": "2029",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2029,
+   "ausgang": "Planung angekündigt",
+   "status": "unklar",
+   "status_grund": "Erst im 3. Quartal 2026 angekündigt, Bau noch nicht begonnen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+    "titel": "SpaceX Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-20"
+   }
+  },
+  {
+   "was": "Erste KI-Rechenmodule im Erdorbit bis Ende des Jahrzehnts",
+   "kategorie": "ki",
+   "kennzahl": "orbitale KI-Rechenleistung",
+   "zielwert": "erste Module",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2030,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Langfristiges Ziel aus dem Börsenprospekt, noch keine Zwischenstände.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "Space Exploration Technologies Corp. Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "was": "KI-Rechenzentrum Colossus 3 (Arizona, 6 Gigawatt) bis Ende 2028 fertig bauen",
+   "kategorie": "ki",
+   "kennzahl": "Rechenzentrums-Leistung",
+   "zielwert": "6 GW",
+   "zahl": 6,
+   "einheit": "GW",
+   "zieljahr": 2028,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Die Bezirks-Planungskommission stimmte zu, es fehlen noch weitere Genehmigungen.",
+   "quelle": {
+    "url": "https://www.latimes.com/business/story/2026-12-10/spacex-wins-key-approval-for-its-50-billion-data-center",
+    "titel": "SpaceX wins key approval for its $50-billion data center (Los Angeles Times)",
+    "datum": "2026-12-10"
+   }
+  }
+ ],
+ "geld": [
+  {
+   "art": "investitionen",
+   "betrag": 51300000000,
+   "waehrung": "USD",
+   "jahr": 2027,
+   "zeitraum": "Leasing über rund 5 Jahre, Start ab 1. Halbjahr 2027",
+   "text": "Leasing von KI-Rechnern (GPU-Pods) über eine Apollo-Gesellschaft im Wert von bis zu 51,3 Mrd. Dollar; 15 % Anzahlung je Tranche.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+    "titel": "SpaceX Form 8-K Item 2.03: Master Equipment Lease mit Apollo-Gesellschaft (SEC)",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "art": "investitionen",
+   "betrag": 828000000,
+   "waehrung": "USD",
+   "jahr": 2027,
+   "zeitraum": "Jahr 2027",
+   "text": "Für den Kauf der EchoStar-Funkfrequenzen plant SpaceX 2027 Zahlungen von 828 Mio. Dollar.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "titel": "SpaceX Form 10-Q Q3 2026 (SEC)",
+    "datum": "2026-10-22"
+   }
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-11-01",
+   "genau": false,
+   "art": "zulassung",
+   "was": "Abschluss des EchoStar-Frequenzkaufs, angenommen für den 30.11.2027 (spätestens 30.11.2028)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "titel": "SpaceX Form 10-Q Q3 2026 (SEC)",
+    "datum": "2026-10-22"
+   }
+  }
+ ],
+ "standorte": [
+  {
+   "land": "US",
+   "ort": "Cochise County, Arizona (Colossus 3)",
+   "art": "rechenzentrum",
+   "betrag": 50000000000,
+   "waehrung": "USD",
+   "jahr": 2028,
+   "status": "geplant",
+   "text": "KI-Rechenzentrum mit 6 GW für 50 Mrd. Dollar; Fertigstellung bis Ende 2028 angestrebt, weitere Genehmigungen fehlen.",
+   "quelle": {
+    "url": "https://www.latimes.com/business/story/2026-12-10/spacex-wins-key-approval-for-its-50-billion-data-center",
+    "titel": "SpaceX wins key approval for its $50-billion data center (Los Angeles Times)",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Starbase, Texas",
+   "art": "rechenzentrum",
+   "betrag": 24000000000,
+   "waehrung": "USD",
+   "jahr": null,
+   "status": "geplant",
+   "text": "Super-Rechenzentrum für 24 Mrd. Dollar am Starbase-Gelände, Strom aus Brennstoffzellen mit rund 4,3 GW.",
+   "quelle": {
+    "url": "https://www.cnbctv18.com/technology/spacex-picks-bloom-energy-fuel-cells-to-power-its-24-billion-texas-data-centre-20044955.htm",
+    "titel": "SpaceX picks Bloom Energy fuel cells to power its $24 billion Texas data centre (CNBC TV18/Bloomberg)",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Louisiana (Starbase Louisiana)",
+   "art": "sonstiges",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2029,
+   "status": "geplant",
+   "text": "Neuer Weltraumbahnhof für Tausende Starship-Flüge pro Jahr, erster Start 2029 geplant.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+    "titel": "SpaceX Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-10-20"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Cape Canaveral, Florida (SLC-37)",
+   "art": "sonstiges",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2027,
+   "status": "geplant",
+   "text": "Zwei neue Starship-Startrampen mit bis zu zwei Türmen; zusammen vier Starship-Rampen bis Ende 2027.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "Space Exploration Technologies Corp. Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Starbase, Texas (Gigabay)",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "geplant",
+   "text": "Neue Montagehalle Gigabay mit 24 Arbeitszellen für Starship und Super Heavy.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "Space Exploration Technologies Corp. Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-06-12"
+   }
+  },
+  {
+   "land": "US",
+   "ort": "Bastrop, Texas",
+   "art": "werk",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "geplant",
+   "text": "Starlink-Fabrik soll 2026 mehr als doppelt so groß werden, auch für Solarzellen und KI-Satelliten.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "titel": "Space Exploration Technologies Corp. Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-06-12"
+   }
+  }
+ ],
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

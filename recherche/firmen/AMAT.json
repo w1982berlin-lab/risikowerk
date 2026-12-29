@@ -1,0 +1,241 @@
+{
+  "ticker": "AMAT",
+  "name": "Applied Materials",
+  "stand": "2026-12-28",
+  "kurzprofil": "Applied Materials ist ein großer US-Hersteller von Maschinen für die Chip-Produktion. Geld verdient die Firma mit dem Verkauf dieser Anlagen an Chipfabriken sowie mit Service und Ersatzteilen.",
+  "interessen": [
+    "Anlagen für KI-Chips",
+    "Advanced Packaging / Hybrid Bonding (Besi)",
+    "EPIC-Forschungszentrum",
+    "Speicherchip-Anlagen",
+    "Neue Transistoren und Verbindungen (mit Intel)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Applied will dank KI-Nachfrage über mehrere Jahre bei Umsatz und Gewinn wachsen und den Markt für Chip-Fertigungsanlagen übertreffen. Das Halbleiter-Anlagengeschäft soll im Kalenderjahr 2026 um mehr als 40 % zulegen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Rekordjahr 2026: Umsatz plus 21 % auf 34,45 Mrd. Dollar, bereinigter Gewinn je Aktie plus 37 % auf 12,89 Dollar. Im 4. Quartal stieg der Umsatz um 53 % auf den Rekord von 10,41 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Ausgaben für Forschung und Entwicklung stiegen auf 4,18 Mrd. Dollar (Vorjahr 3,57 Mrd.). Applied eröffnete das EPIC-Center im Silicon Valley, die weltweit größte Anlage für gemeinsame Chip-Prozessforschung, mit inzwischen 15 Partnern wie Intel und Kioxia.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Gary Dickerson bleibt Chef, Brice Hill Finanzchef. Im August kam Akash Palkhiwala neu in den Board und den Prüfungsausschuss.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026059257/amat-20260827.htm",
+          "titel": "Applied Materials 8-K: Wahl von Akash Palkhiwala in den Board (SEC 8-K)",
+          "datum": "2026-08-27"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Applied stockt seine Beteiligung am niederländischen Packaging-Anlagenbauer Besi auf rund 20 % auf, um bei Hybrid-Bonding für KI-Chips enger zusammenzuarbeiten. Mehr als 20 % und einen Board-Sitz strebt Applied nicht an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/ex991prforprojectbasil.htm",
+          "titel": "Applied Materials to Increase its Strategic Investment in BE Semiconductor Industries (Unternehmensmitteilung, SEC 8-K)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Die Zahl der Vollzeit-Beschäftigten stieg binnen eines Jahres von 36.500 auf rund 41.500. Die Kosten des Stellenabbau-Programms von 2025 (181 Mio. Dollar) fielen größtenteils schon im 4. Quartal 2025 an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "titel": "Applied Materials Geschäftsbericht Geschäftsjahr 2026 (SEC 10-K)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Applied setzt auf Anlagen für KI-Chips: modernste Transistoren, Verbindungen und Chip-Stapelung (Advanced Packaging). Speicher-Anlagen machten zuletzt 42 % des Halbleiter-Anlagenumsatzes aus, nach 34 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-drew-233046990.html",
+          "titel": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales (Insider Monkey via Yahoo Finance)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Nach Rekordzahlen im November fiel die Aktie im Dezember: Am 22. Dezember verlor sie 5,6 %, nachdem der US-Kongress ein Gesetz für strengere Chip-Exportkontrollen gegenüber China beschlossen hatte. Summit Insights stufte die Aktie auf Halten ab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://en.fnnews.com/news/202612230847223338",
+          "titel": "U.S. Semiconductor Index Sinks 6% Intraday on China Export Curbs, Nvidia Downgrade (Financial News, Korea)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-drew-233046990.html",
+          "titel": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales (Insider Monkey via Yahoo Finance)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Im Februar 2026 legte Applied den Streit mit der US-Exportbehörde BIS über China-Lieferungen bei und zahlte 253 Mio. Dollar; dazu kommen Auflagen für interne Prüfungen. Neue Verfahren in den letzten 90 Tagen fanden wir nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "titel": "Applied Materials Geschäftsbericht Geschäftsjahr 2026 (SEC 10-K)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China brachte im Geschäftsjahr 2026 27 % des Umsatzes, Taiwan 26 %, Korea 18 %. Drei Kunden standen für rund 20 %, 15 % und 11 % des Umsatzes.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "titel": "Applied Materials Geschäftsbericht Geschäftsjahr 2026 (SEC 10-K)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "US-Exportkontrollen beschränken Verkäufe nach China und stärken chinesische Konkurrenten. Das im Dezember vom Kongress beschlossene Exportkontroll-Gesetz soll auch Verbündete zu strengeren Regeln für Anlagen nach China drängen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "titel": "Applied Materials Geschäftsbericht Geschäftsjahr 2026 (SEC 10-K)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://en.fnnews.com/news/202612230847223338",
+          "titel": "U.S. Semiconductor Index Sinks 6% Intraday on China Export Curbs, Nvidia Downgrade (Financial News, Korea)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI treibt die Nachfrage nach Applied-Anlagen stark. Ein Analyst erwartet aber, dass Chipfabriken 2027 knappen Reinraum-Platz bevorzugt für Belichtungsmaschinen von ASML nutzen; in China wächst lokale Konkurrenz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-drew-233046990.html",
+          "titel": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales (Insider Monkey via Yahoo Finance)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "titel": "Applied Materials Geschäftsbericht Geschäftsjahr 2026 (SEC 10-K)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 1. Quartal des Geschäftsjahrs 2027 erwartet Applied 11,1 Mrd. Dollar Umsatz (±0,5 Mrd.) und 4,35 Dollar bereinigten Gewinn je Aktie (±0,20) – beides über dem Rekordquartal davor.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Summit Insights stufte die Aktie nach den Rekordzahlen von Kaufen auf Halten ab, wegen begrenzten Platzes in den Chipfabriken. Weitere öffentlich zitierte Einstufungen wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-drew-233046990.html",
+          "titel": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales (Insider Monkey via Yahoo Finance)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Rekordzahlen, eine starke Prognose und die KI-Nachfrage sprechen klar für Applied Materials. Dem stehen gleich schwer die hohe China-Abhängigkeit (27 % des Umsatzes), das neue US-Exportkontroll-Gesetz, drei Großkunden mit fast der Hälfte des Umsatzes und eine Abstufung gegenüber – Chancen und Risiken halten sich etwa die Waage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+          "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (Unternehmensmitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "titel": "Applied Materials Geschäftsbericht Geschäftsjahr 2026 (SEC 10-K)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://en.fnnews.com/news/202612230847223338",
+          "titel": "U.S. Semiconductor Index Sinks 6% Intraday on China Export Curbs, Nvidia Downgrade (Financial News, Korea)",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (SEC 8-K, 10-K, Financial News, Yahoo Finance); Daten und 90-Tage-Regel stimmen. Die nicht belegte Aussage „Umbauprogramm weitgehend abgeschlossen“ wurde umformuliert. Weil China-Abhängigkeit, Exportregeln und Kundenballung (drei negative Bereiche) gleich schwer wiegen wie die starken Zahlen, wurde das Gesamturteil von +1 auf 0 gesenkt.",
+    "gestrichen": [
+      {
+        "aussage": "Das Umbauprogramm von 2025 ist weitgehend abgeschlossen",
+        "grund": "So nicht in der Quelle; 10-K sagt nur, dass die meisten Kosten im 4. Quartal 2025 anfielen – umformuliert"
+      }
+    ]
+  }
+}

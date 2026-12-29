@@ -1,0 +1,287 @@
+{
+  "ticker": "NVDA",
+  "name": "NVIDIA",
+  "stand": "2026-12-28",
+  "kurzprofil": "NVIDIA entwickelt Grafik- und KI-Chips samt Software (CUDA) und ganze Rechner-Racks für Rechenzentren. Über 90 % des Umsatzes kommen inzwischen aus dem Rechenzentrums-Geschäft.",
+  "interessen": [
+    "KI-Rechenzentren (Vera Rubin)",
+    "Komplette Rack-Systeme",
+    "KI-Agenten-Standards",
+    "Beteiligungen (z. B. SpaceX, Reflection AI)",
+    "Energieeffiziente Rechenzentren"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "NVIDIA hat laut Berichten seinen Ausblick bis 2028 angehoben. Die Produkt-Roadmap sei im Plan, sagte die Firma bei den Quartalszahlen.",
+      "quellen": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/11/17/nvidia-tops-estimates-issues-strong-guidance-adds-usd150-billion-to-buyback-authorization",
+          "titel": "Nvidia shares rise after big earnings beat, 2028 outlook raise despite leadership uncertainty (CoinDesk)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Der Umsatz im 3. Geschäftsquartal verdoppelte sich auf 115,8 Mrd. Dollar und übertraf die Erwartungen. Die neue Plattform Vera Rubin NVL72 wird wie angekündigt ausgeliefert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.nytimes.com/live/2026/11/17/technology/nvidia-earnings-stock-price",
+          "titel": "Nvidia Earnings and Forecasts Beat Expectations (The New York Times)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "NVIDIA investiert in Forschung und in Beteiligungen; SpaceX ist inzwischen die größte Beteiligung. Zudem genehmigte der Vorstand im September weitere 150 Mrd. Dollar für Aktienrückkäufe.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/17/nvidia-sold-a-quarter-of-its-intel-shares-and-more-than-half-its-nokia-stake-spacex-is-now-its-biggest-investment/",
+          "titel": "Nvidia Sold a Quarter of Its Intel Shares and More Than Half Its Nokia Stake. SpaceX Is Now Its Biggest Investment (24/7 Wall St.)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": -2,
+      "text": "Chef Jensen Huang trat am 11. November nach Berichten über Affären zurück, eine davon mit einer mutmaßlichen chinesischen Spionin; Finanzchefin Colette Kress übernahm vorübergehend. Am 22. November setzte der Vorstand Huang wieder ein; Präsident Trump sagte laut CNBC, er habe direkt und indirekt mit dem Vorstand gesprochen. Kritiker bemängeln, dass es keinen Nachfolgeplan gab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+          "titel": "NVIDIA Form 8-K Item 5.02 (Rücktritt J. Huang, Ernennung C. Kress)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+          "titel": "NVIDIA Form 8-K Item 5.02 (Wiedereinsetzung J. Huang)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+          "titel": "Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31% (CNBC)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://fortune.com/2026/11/15/fortune-500-ceos-say-nvidia-succession-failed-most-basic-test/",
+          "titel": "Nvidia had no succession plan when Jensen Huang quit. Former Fortune 500 CEOs call it 'preposterous' (Fortune)",
+          "datum": "2026-11-15"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "NVIDIA verhandelt über einen Kauf oder größeren Anteil an Reflection AI. Anteile an Nokia und Intel wurden teilweise verkauft.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/news/nvidia-discussions-acquire-expand-stake-092142372.html",
+          "titel": "Nvidia in discussions to acquire or expand stake in Reflection AI (Yahoo Finance)",
+          "datum": "2026-10-12"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/17/nvidia-sold-a-quarter-of-its-intel-shares-and-more-than-half-its-nokia-stake-spacex-is-now-its-biggest-investment/",
+          "titel": "Nvidia Sold a Quarter of Its Intel Shares and More Than Half Its Nokia Stake. SpaceX Is Now Its Biggest Investment (24/7 Wall St.)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu größerem Stellenabbau oder großen Einstellungswellen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 2,
+      "text": "Vera Rubin ist allgemein verfügbar und wird als fertige Rack-Lösung ausgeliefert; auch bei SpaceX (SpaceXSI) wird Vera-Rubin-Technik aufgebaut. Neu ist zudem eine Referenz-Architektur für sparsamere Rechenzentren (DSX POD).",
+      "quellen": [
+        {
+          "url": "https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support/",
+          "titel": "NVIDIA CUDA 13.5 Brings NVIDIA Vera Rubin GA Support | NVIDIA Technical Blog (NVIDIA Developer)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/21/nvidia-announces-vera-rubin-racks-that-can-be-shipped-on-a-truck-.html",
+          "titel": "Nvidia announces plug and play Vera Rubin racks that can be shipped on a truck (CNBC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-launches-dsx-pod-claims-the-vera-rubin-reference-architecture-will-make-ai-data-centers-more-water-and-energy-efficient/",
+          "titel": "Nvidia launches DSX POD, claims the Vera-Rubin reference architecture will make AI data centers more water and energy efficient (Data Center Dynamics)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Die starken Quartalszahlen gingen unter im Chaos um Huangs Rücktritt und Rückkehr; nach der Wiedereinsetzung schloss die Aktie laut CNBC 31 % höher. Inzwischen laufen Aktionärsklagen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+          "titel": "Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31% (CNBC)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+          "titel": "Nvidia investor sues board for damages caused by rehiring Jensen Huang (The Guardian)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Aktionäre klagen, sie seien über die Affäre getäuscht worden, und verklagen den Vorstand wegen Huangs Wiedereinstellung. Im US-Senat gibt es kartellrechtliche Fragen.",
+      "quellen": [
+        {
+          "url": "https://www.pbs.org/newshour/world/nvidia-and-huang-face-lawsuit-alleging-investors-were-misled-about-spy-affair",
+          "titel": "Nvidia and Huang face lawsuit alleging investors were misled about spy affair (PBS)",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+          "titel": "Nvidia investor sues board for damages caused by rehiring Jensen Huang (The Guardian)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.pymnts.com/cpi-posts/nvidia-faces-senate-antitrust-scrutiny-after-huangs-reinstatement/",
+          "titel": "Nvidia Faces Senate Antitrust Scrutiny After Huang’s Reinstatement (PYMNTS.com)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Fast der ganze Umsatz kommt aus Rechenzentren, also von wenigen großen Cloud- und KI-Kunden. China ist im Ausblick gar nicht mehr eingeplant.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Gesetze sollen Chinas Zugang zu KI-Chips erschweren; der Senat stimmte laut BBC einstimmig zu, Peking droht mit Gegenmaßnahmen. Die enge Verbindung zur Regierung Trump wird kritisch gesehen.",
+      "quellen": [
+        {
+          "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
+          "titel": "China vows measures against US laws to restrict AI chip exports (BBC)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.npr.org/2026/11/24/nx-s1-6052402/unpacking-president-trumps-financial-stake-in-nvidia",
+          "titel": "Unpacking President Trump's financial stake in Nvidia (NPR)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "NVIDIA bleibt führend, aber große Cloud-Firmen bauen eigene Chips; laut Tom's Hardware könnten Spezial-Chips 2027 erstmals mehr verkauft werden als Grafikchips (Quelle der Prognose nicht genannt).",
+      "quellen": [
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+          "titel": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom (Tom's Hardware)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/20/data-center-ai-chips-could-change-the-winners-broadcom-and-marvell/",
+          "titel": "Data Center AI Chips Could Change the Winners: Broadcom and Marvell (24/7 Wall St.)",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "Für das 4. Quartal erwartet NVIDIA rund 130 Mrd. Dollar Umsatz (plus/minus 3 %), ohne Rechenzentrums-Umsatz aus China.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Nach Huangs Rückkehr stuften mehrere Analysten die Aktie hoch. Später senkten unter anderem Bank of America und Wells Fargo ihre Kursziele, empfehlen die Aktie laut Motley Fool aber weiter.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html",
+          "titel": "Wall Street analysts scramble to upgrade Nvidia’s stock after Huang’s return (CNBC)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/24/wall-street-keeps-cutting-nvidia-s-price-target-so-why-are-analysts-still-recommending-the-stock/",
+          "titel": "Wall Street Keeps Cutting Nvidia's Price Target. So Why Are Analysts Still Recommending the Stock? (The Motley Fool)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Geschäftlich ist NVIDIA außergewöhnlich stark (Umsatz verdoppelt, hoher Ausblick). Die Führungskrise, Aktionärsklagen, neue China-Exportgesetze und eigene Chips der Kunden sind aber echte Risiken. Insgesamt positiv mit erhöhter Unsicherheit.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "titel": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+          "titel": "Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31% (CNBC)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
+          "titel": "China vows measures against US laws to restrict AI chip exports (BBC)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+          "titel": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom (Tom's Hardware)",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen (115,8 Mrd. Umsatz, 130 Mrd. Ausblick, 150 Mrd. Rückkauf, 31 %) und Rücktritt/Wiedereinsetzung von Huang sind durch SEC-8-K-Meldungen und geöffnete Artikel belegt. Gesperrte Quellen (Reuters, Forbes, Seeking Alpha, Morningstar) wurden entfernt und die Texte daran angepasst.",
+    "gestrichen": [
+      "fuehrung: 'laut Reuters nach Druck von Präsident Trump' – Reuters gesperrt (401); ersetzt durch CNBC-Zitat, Trump habe direkt und indirekt mit dem Vorstand gesprochen",
+      "produkte: Seeking-Alpha-Quelle (Vera Rubin mit SpaceX) – gesperrt (403); Aussage über SpaceXSI jetzt mit NVIDIA-Pressemitteilung belegt",
+      "nachrichten_90t: 'Rekordzahlen' und Forbes-Quelle – Forbes gesperrt (403), Wort 'Rekord' nicht in der Pressemitteilung",
+      "politik: 'Ein neues US-Gesetz erschwert' – Reuters gesperrt (401); laut BBC erst vom Senat beschlossen, Abstimmung im Repräsentantenhaus ausstehend",
+      "analysten: 'Morningstar hält sie für günstig' – Morningstar gesperrt (403), nicht prüfbar",
+      "gesamturteil: Forbes- und zwei Reuters-Quellen – gesperrt, ersetzt durch Pressemitteilung, CNBC und BBC"
+    ]
+  }
+}

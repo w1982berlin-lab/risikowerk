@@ -1,0 +1,267 @@
+{
+  "ticker": "CBA.AX",
+  "name": "Commonwealth Bank",
+  "stand": "2026-12-28",
+  "kurzprofil": "Die Commonwealth Bank of Australia (CommBank) ist die größte Bank Australiens. Sie verdient vor allem mit Hauskrediten, Firmenkrediten und Einlagen von Privat- und Geschäftskunden, dazu kommt die Tochter ASB in Neuseeland.",
+  "interessen": [
+    "Schutz vor Cyberangriffen und Betrug",
+    "Modernisierung der Kartentechnik",
+    "KI im Kundenservice",
+    "Wachstum bei Haus- und Firmenkrediten",
+    "Technik-Zentrum in Indien"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "CBA nennt keine festen Zahlenziele, sondern will die 'Bank von morgen' bauen, Kunden in der Kostenkrise unterstützen und eine sehr starke Bilanz halten. Für das Geschäftsjahr 2027 hat die Bank bereits 14 Mrd. A$ langfristige Finanzierung aufgenommen.",
+      "quellen": [
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/1Q27-Trading-Update.pdf",
+          "titel": "Commonwealth Bank – 1Q27 Trading Update (ASX Announcement)",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+          "titel": "Commonwealth Bank – 2026 Full Year Results ASX Announcement",
+          "datum": "2026-08-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im Geschäftsjahr 2026 stieg der Barergebnis-Gewinn um 7 % auf rund 11 Mrd. A$, die Eigenkapitalrendite lag bei 14,0 % und die Dividende stieg um 4 % auf 5,05 A$. Im 1. Quartal des neuen Geschäftsjahres lag der Gewinn mit rund 2,8 Mrd. A$ 8 % über dem Vorjahresquartal.",
+      "quellen": [
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+          "titel": "Commonwealth Bank – 2026 Full Year Results ASX Announcement",
+          "datum": "2026-08-12"
+        },
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/1Q27-Trading-Update.pdf",
+          "titel": "Commonwealth Bank – 1Q27 Trading Update (ASX Announcement)",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Investitionen stiegen 2026 um 6 % auf 2,4 Mrd. A$, davon über 1 Mrd. A$ für den Schutz vor Betrug, Cyberangriffen und Finanzkriminalität. CEO Matt Comyn kündigte an, die Ausgaben für Cybersicherheit auf über 2 Mrd. pro Jahr zu verdoppeln.",
+      "quellen": [
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+          "titel": "Commonwealth Bank – 2026 Full Year Results ASX Announcement",
+          "datum": "2026-08-12"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/commonwealth-bank-stock-cba-to-double-cyber-spending/70686608",
+          "titel": "Commonwealth Bank stock: CBA to double cyber spending - AD HOC NEWS",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.afr.com/companies/financial-services/cba-to-double-cyber-spending-as-comyn-warns-of-relentless-attacks-20261218-p61msl",
+          "titel": "CBA to double cyber spending as Comyn warns of 'relentless' attacks - The Australian Financial Review",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Matt Comyn bleibt CEO, aber das Führungsteam wird umgebaut: Finanzchef Alan Docherty übernimmt ab 1. März 2027 das Firmenkunden- und Marktgeschäft, Pablo Roa wird neuer Finanzchef. Medien sehen darin neue Spekulationen über Comyns Nachfolge.",
+      "quellen": [
+        {
+          "url": "https://www.mpamag.com/au/news/general/cba-announces-executive-leadership-overhaul/600390",
+          "titel": "CBA announces executive leadership overhaul - Mortgage Professional Australia",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.afr.com/companies/financial-services/cba-executive-reshuffle-reignites-speculation-about-ceo-succession-20261209-p61kz8",
+          "titel": "CBA executive reshuffle reignites speculation about CEO succession - Australian Financial Review",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung über größere Übernahmen oder Verkäufe gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "CBA strich laut Bericht Hunderte Stellen eines externen Callcenters in Johannesburg, nachdem KI im Kunden-Chat eingeführt wurde. Gleichzeitig mietet die indische Tochter in Bengaluru rund 1,1 Millionen Quadratfuß Bürofläche; die Verlagerung von Bankjobs ins Ausland steht in Australien politisch in der Kritik.",
+      "quellen": [
+        {
+          "url": "https://www.hcamag.com/au/specialisation/recruitment/can-ai-bring-australian-jobs-back-onshore-this-major-bank-thinks-so/601555",
+          "titel": "Can AI bring Australian jobs back onshore? This major bank thinks so - HRD Australia",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://propnewstime.com/latestnewsstories/NDM1Mjg=/commonwealth-bank-of-australia-arm-leases-1-1-million-sq-ft-at-bengaluru-s-embassy-manyata-business-park-for-inr-1-874-crore",
+          "titel": "Commonwealth Bank of Australia arm leases 1.1 million sq ft at Bengaluru's Embassy Manyata Business Park - PropNewsTime",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "CBA hat die Konten für über 11 Millionen Debitkarten auf eine neue Kartenplattform (HPS PowerCARD) umgestellt, das sind etwa 60 % der Kartenkonten. Bei der Kundenzufriedenheit (NPS) liegt die Bank unter den großen Banken auf Platz 1.",
+      "quellen": [
+        {
+          "url": "https://africa.businessinsider.com/local/markets/australias-biggest-bank-moves-over-11-million-debit-cards-onto-african-technology/xh23shm",
+          "titel": "Australia's biggest bank moves over 11 million debit cards onto African technology platform - Business Insider Africa",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/1Q27-Trading-Update.pdf",
+          "titel": "Commonwealth Bank – 1Q27 Trading Update (ASX Announcement)",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am 2. Dezember gewann CBA vor dem High Court gegen Sammelklagen von Aktionären. Am 17. Dezember fiel die Aktie um 4,5 %, als die Warnung von Westpac vor mehr Kreditstress alle Banken traf; der Bankenindex lag 17,1 % unter seinem Februar-Hoch.",
+      "quellen": [
+        {
+          "url": "https://www.afr.com/companies/professional-services/cba-defeats-shareholder-action-in-major-high-court-win-for-boards-20261202-p61j5u",
+          "titel": "CBA defeats shareholder action in major High Court win for boards - Australian Financial Review",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.news.com.au/finance/markets/cba-westpac-anz-nab-suffer-1369-billion-share-price-hammering/news-story/64e9933c94c3922b9eaafd034709c68b",
+          "titel": "CBA, Westpac, ANZ, NAB suffer $136.9 billion share price hammering - news.com.au",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.jdsupra.com/legalnews/no-cherry-picking-high-court-clarifies-9615093/",
+          "titel": "No cherry picking. High Court clarifies continuous disclosure obligations in Zonia. - Kennedys via JD Supra",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 1,
+      "text": "Der High Court entschied einstimmig: CBA musste den Markt nicht früher über die Geldwäsche-Probleme bei ihren Einzahlungsautomaten informieren. Damit sind die Sammelklagen der Aktionäre abgewiesen.",
+      "quellen": [
+        {
+          "url": "https://www.afr.com/companies/professional-services/cba-defeats-shareholder-action-in-major-high-court-win-for-boards-20261202-p61j5u",
+          "titel": "CBA defeats shareholder action in major High Court win for boards - Australian Financial Review",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.jdsupra.com/legalnews/no-cherry-picking-high-court-clarifies-9615093/",
+          "titel": "No cherry picking. High Court clarifies continuous disclosure obligations in Zonia. - Kennedys via JD Supra",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "CBA hängt fast ganz an Australien: Sie ist Hauptbank für jeden dritten Australier und jedes vierte Unternehmen. Höhere Zinsen und Inflation belasten die Kunden, die Rückstände bei Hauskrediten stiegen im Quartal um 7 Basispunkte.",
+      "quellen": [
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+          "titel": "Commonwealth Bank – 2026 Full Year Results ASX Announcement",
+          "datum": "2026-08-12"
+        },
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/1Q27-Trading-Update.pdf",
+          "titel": "Commonwealth Bank – 1Q27 Trading Update (ASX Announcement)",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Australien hatte 2026 fünf Zinserhöhungen, dazu erschweren Haushalts-Änderungen Kredite für Investoren. Im Parlament kritisierten Abgeordnete die Verlagerung von Bankjobs ins Ausland; CEO Comyn wirbt öffentlich für eine höhere Mehrwertsteuer im Tausch gegen niedrigere Einkommensteuern.",
+      "quellen": [
+        {
+          "url": "https://www.news.com.au/finance/markets/cba-westpac-anz-nab-suffer-1369-billion-share-price-hammering/news-story/64e9933c94c3922b9eaafd034709c68b",
+          "titel": "CBA, Westpac, ANZ, NAB suffer $136.9 billion share price hammering - news.com.au",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.hcamag.com/au/specialisation/recruitment/can-ai-bring-australian-jobs-back-onshore-this-major-bank-thinks-so/601555",
+          "titel": "Can AI bring Australian jobs back onshore? This major bank thinks so - HRD Australia",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.news.com.au/finance/economy/australian-economy/commonwealth-bank-ceo-matt-comyn-renews-push-to-hike-gst-to-fund-tax-cuts/news-story/2589bf8279d35b11cf66f9120ab7df22",
+          "titel": "Commonwealth Bank CEO Matt Comyn renews push to hike GST to fund tax cuts - news.com.au",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Der Wettbewerb um Kredite drückt laut CBA auf die Zinserträge. Kriminelle nutzen immer bessere KI für Angriffe auf Banken, deshalb investiert CBA stark in Abwehr; im Kundenservice setzt die Bank selbst KI ein.",
+      "quellen": [
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/1Q27-Trading-Update.pdf",
+          "titel": "Commonwealth Bank – 1Q27 Trading Update (ASX Announcement)",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.hcamag.com/au/specialisation/recruitment/can-ai-bring-australian-jobs-back-onshore-this-major-bank-thinks-so/601555",
+          "titel": "Can AI bring Australian jobs back onshore? This major bank thinks so - HRD Australia",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.afr.com/companies/financial-services/cba-to-double-cyber-spending-as-comyn-warns-of-relentless-attacks-20261218-p61msl",
+          "titel": "CBA to double cyber spending as Comyn warns of 'relentless' attacks - The Australian Financial Review",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "CBA gibt keine Gewinnprognose. Die Bank erwartet eine robuste, aber langsamer wachsende Wirtschaft, in der höhere Zinsen und Inflation Haushalte und Firmen ungleich belasten.",
+      "quellen": [
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+          "titel": "Commonwealth Bank – 2026 Full Year Results ASX Announcement",
+          "datum": "2026-08-12"
+        },
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/1Q27-Trading-Update.pdf",
+          "titel": "Commonwealth Bank – 1Q27 Trading Update (ASX Announcement)",
+          "datum": "2026-11-11"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine öffentlich zitierbare Analystenmeinung speziell zu CBA gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "CBA ist sehr profitabel, wächst stabil und hat einen wichtigen Rechtsstreit gewonnen. Dem stehen eine schwächere australische Wirtschaft mit steigenden Zinsen, mehr Kreditrückstände, fallende Bankaktien und hohe Kosten für Cyberabwehr gegenüber.",
+      "quellen": [
+        {
+          "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/1Q27-Trading-Update.pdf",
+          "titel": "Commonwealth Bank – 1Q27 Trading Update (ASX Announcement)",
+          "datum": "2026-11-11"
+        },
+        {
+          "url": "https://www.news.com.au/finance/markets/cba-westpac-anz-nab-suffer-1369-billion-share-price-hammering/news-story/64e9933c94c3922b9eaafd034709c68b",
+          "titel": "CBA, Westpac, ANZ, NAB suffer $136.9 billion share price hammering - news.com.au",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.afr.com/companies/professional-services/cba-defeats-shareholder-action-in-major-high-court-win-for-boards-20261202-p61j5u",
+          "titel": "CBA defeats shareholder action in major High Court win for boards - Australian Financial Review",
+          "datum": "2026-12-02"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen mit dem Jahresergebnis 2026 und dem Q1-Update von CBA (Primärquellen) sowie news.com.au, MPA, HRD, Business Insider Africa und PropNewsTime abgeglichen; alle bestätigt. Die ad-hoc-news-Belege wurden durch Originalquellen ergänzt oder ersetzt (AFR-Vorspann zu 2 Mrd. A$ Cyber-Ausgaben, Kennedys/JD Supra zum High-Court-Urteil); die unbelegte Verknüpfung 'Bengaluru-Miete nährt Kritik' wurde umformuliert.",
+    "gestrichen": [
+      "Klagen: Namen der Sammelklagen 'Zonia und Baron' – 'Baron' nur in ad-hoc-news belegt; ad-hoc-news-Quelle durch Kennedys/JD Supra ersetzt",
+      "Stellen: 'Bengaluru-Miete nährt Kritik an der Verlagerung' – Quelle zur Miete nennt keine Kritik; umformuliert auf die allgemein belegte politische Kritik an Verlagerung"
+    ]
+  }
+}

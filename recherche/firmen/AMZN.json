@@ -1,0 +1,308 @@
+{
+  "ticker": "AMZN",
+  "name": "Amazon",
+  "stand": "2026-12-28",
+  "kurzprofil": "Amazon betreibt den größten Online-Handel der westlichen Welt, verkauft Werbung und Abos (Prime) und ist mit AWS der größte Cloud-Anbieter. Den meisten Gewinn macht AWS.",
+  "interessen": [
+    "AWS-Cloud und KI-Rechenzentren",
+    "Eigene KI-Chips (Trainium)",
+    "Satelliten-Internet (Amazon Leo)",
+    "Werbung",
+    "KI-Geräte und Alexa"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Amazon nennt keine festen Mittelfristziele. Laut Pressemitteilung zahlen sich die AWS-Investitionen aus; Chef Andy Jassy sieht AWS auf dem Weg zu einem Billionen-Dollar-Geschäft, und die Investitionen 2026 bleiben auf hohem Niveau.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+          "titel": "Amazon.com Announces Third Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.bloomberg.com/opinion/articles/2026-10-30/amazon-earnings-jassy-has-a-trillion-dollar-aws-in-his-sights",
+          "titel": "Amazon’s Jassy Has a Trillion-Dollar AWS in His Sights (Bloomberg.com)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html",
+          "titel": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged (CNBC)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Betriebsgewinn auf 28,1 Mrd. Dollar (Vorjahr 17,4 Mrd.), AWS wuchs um 39 % so schnell wie seit fast fünf Jahren nicht. Der Umsatz im Handel wuchs nur einstellig, und Umsatz wie Gewinn lagen unter den Erwartungen der Börse.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+          "titel": "Amazon.com Announces Third Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html",
+          "titel": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged (CNBC)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": -1,
+      "text": "Amazon investiert extrem viel, vor allem in KI: Die Ausgaben für Anlagen stiegen in zwölf Monaten um 94,8 Mrd. Dollar. Der freie Mittelzufluss drehte dadurch auf minus 42,4 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+          "titel": "Amazon.com Announces Third Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html",
+          "titel": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged (CNBC)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/amazon-is-on-a-course-to-spend-half-a-trillion-dollars-in-a-single-year-jpmorgan-163113505.html",
+          "titel": "Amazon is on a course to spend half a trillion dollars in a single year: JPMorgan (Yahoo Finance)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Andy Jassy bleibt Chef; keine Wechsel an der Spitze in den letzten 90 Tagen gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.bloomberg.com/opinion/articles/2026-10-30/amazon-earnings-jassy-has-a-trillion-dollar-aws-in-his-sights",
+          "titel": "Amazon’s Jassy Has a Trillion-Dollar AWS in His Sights (Bloomberg.com)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Die US-Behörde FCC hat Amazons Kauf des Satelliten-Betreibers Globalstar für 11,5 Mrd. Dollar genehmigt. Zudem übernimmt Amazon für berichtet 7,5 Mrd. Dollar wichtige Teile des KI-Start-ups Decart (Chip-Software).",
+      "quellen": [
+        {
+          "url": "https://docs.fcc.gov/public/attachments/DOC-426214A1.pdf",
+          "titel": "FCC Approves Amazon Leo's Acquisition of Globalstar (FCC)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html",
+          "titel": "Amazon to acquire AI startup Decart's chip software, hire founders (CNBC)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://siliconangle.com/2026/11/23/amazon-acquires-key-assets-of-ai-startup-decart-for-reported-7-5b/",
+          "titel": "Amazon acquires key assets of AI startup Decart for reported $7.5B (SiliconANGLE)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Amazon streicht weiter Bürojobs, zuletzt einige Hundert in Personal und Handel, nach Tausenden Stellen zuvor.",
+      "quellen": [
+        {
+          "url": "https://www.geekwire.com/2026/amazon-cuts-hundreds-more-corporate-jobs-in-hr-and-retail/",
+          "titel": "Amazon cuts hundreds more corporate jobs in HR and retail (GeekWire)",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://komonews.com/news/local/amazon-confirms-another-few-hundred-corporate-layoffs-amid-restructuring-ai-push-economy-hiring-jobs-hr-tech-online-shopping-washington-bezos-warn-spending-support-market-artificial-intelligence",
+          "titel": "Amazon confirms another 'few hundred' corporate layoffs amid restructuring, AI push (KOMO)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.inc.com/chloe-rosenberg/amazon-is-cutting-jobs-again-the-size-of-the-layoffs-isnt-the-most-alarming-part/91430970",
+          "titel": "Amazon Is Cutting Jobs Again. The Size of the Layoffs Isn’t the Most Alarming Part (Inc.com)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Neue Echo-Geräte und ein Alexa-Bilderrahmen kamen auf den Markt, für 2027 sind tragbare KI-Geräte geplant. Rückschlag: Beim Fehlstart einer Vulcan-Rakete gingen 40 Leo-Satelliten verloren.",
+      "quellen": [
+        {
+          "url": "https://www.gadgetreview.com/amazon-launches-alexa-photo-frame-and-four-new-echo-devices",
+          "titel": "Amazon Launches Alexa Photo Frame and Four New Echo Devices (Gadget Review)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html",
+          "titel": "Amazon plans to launch portable AI gadgets in 2027 (Yahoo Finance)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.geekwire.com/2026/amazon-loses-40-leo-satellites-as-ula-vulcan-launch-failure-deals-setback-to-tech-giants-starlink-rival/",
+          "titel": "Amazon loses 40 Leo satellites in ULA Vulcan launch failure — a new setback for its Starlink rival (GeekWire)",
+          "datum": "2026-11-15"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Trotz schnellstem AWS-Wachstum seit fast fünf Jahren fiel die Aktie nach den Zahlen, weil Umsatz und Prognose enttäuschten und hohe KI-Ausgaben den Mittelzufluss belasteten. Dazu kamen der Satelliten-Verlust und neue Stellenstreichungen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html",
+          "titel": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged (CNBC)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.bloomberg.com/opinion/articles/2026-10-30/amazon-earnings-jassy-has-a-trillion-dollar-aws-in-his-sights",
+          "titel": "Amazon’s Jassy Has a Trillion-Dollar AWS in His Sights (Bloomberg.com)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.geekwire.com/2026/amazon-loses-40-leo-satellites-as-ula-vulcan-launch-failure-deals-setback-to-tech-giants-starlink-rival/",
+          "titel": "Amazon loses 40 Leo satellites in ULA Vulcan launch failure — a new setback for its Starlink rival (GeekWire)",
+          "datum": "2026-11-15"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Der große Kartellprozess der US-Behörde FTC soll am 29. März 2027 beginnen; Amazons Antrag, ihn bis Juni 2027 zu verschieben, lehnte das Gericht ab. Die FTC will Amazons zentrales Verteidigungsargument vorab ausschließen lassen.",
+      "quellen": [
+        {
+          "url": "https://www.geekwire.com/2026/ftc-asks-judge-to-throw-out-amazons-customer-trust-defense-before-antitrust-trial/",
+          "titel": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial (GeekWire)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.mlex.com/mlex/articles/2535094/amazon-seeks-to-push-us-ftc-antitrust-trial-date-to-june-2027",
+          "titel": "Amazon seeks to push US FTC antitrust trial date to June 2027 (MLex)",
+          "datum": "2026-10-07"
+        },
+        {
+          "url": "https://www.pymnts.com/cpi-posts/amazon-loses-bid-to-delay-ftc-antitrust-trial-as-california-case-looms/",
+          "titel": "CPI | Amazon Loses Bid to Delay FTC Antitrust Trial as California Case Looms (PYMNTS.com)",
+          "datum": "2026-10-11"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Amazon ist breit aufgestellt (Handel, Werbung, Cloud), der Gewinn hängt aber stark an AWS: 17,8 von 28,1 Mrd. Dollar Betriebsgewinn im Quartal.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+          "titel": "Amazon.com Announces Third Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Zölle treffen den Handel mit Waren aus Asien; ein US-Senator fordert Rückzahlungen von Zöllen an Kunden. Das FTC-Verfahren kann zu Auflagen führen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/senate-democrat-calls-amazon-walmart-133828136.html",
+          "titel": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers (Yahoo Finance)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://ritzherald.com/how-tariffs-affect-amazon-and-alibaba-same-rules-unequal-risks/",
+          "titel": "How Tariffs Affect Amazon and Alibaba: Same Rules, Unequal Risks (The Ritz Herald)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.pymnts.com/cpi-posts/amazon-loses-bid-to-delay-ftc-antitrust-trial-as-california-case-looms/",
+          "titel": "CPI | Amazon Loses Bid to Delay FTC Antitrust Trial as California Case Looms (PYMNTS.com)",
+          "datum": "2026-10-11"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "AWS setzt auf eigene Trainium-Chips und kauft Software zu (Decart), um den Abstand zu NVIDIA zu verringern.",
+      "quellen": [
+        {
+          "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+          "titel": "Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia (TechCrunch)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/machine-learning/deploy-frontier-ai-models-on-aws-trainium-with-sglang-neuron/",
+          "titel": "Deploy frontier AI models on AWS Trainium with SGLang-Neuron (Amazon Web Services)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für das 4. Quartal erwartet Amazon 240 bis 247 Mrd. Dollar Umsatz, also 12 bis 16 % Wachstum. Die Börse hatte sich eine stärkere Prognose erhofft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+          "titel": "Amazon.com Announces Third Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.bloomberg.com/opinion/articles/2026-10-30/amazon-earnings-jassy-has-a-trillion-dollar-aws-in-his-sights",
+          "titel": "Amazon’s Jassy Has a Trillion-Dollar AWS in His Sights (Bloomberg.com)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 2,
+      "text": "Laut einem Yahoo-Finance-Artikel raten 59 von 61 Analysten zum Kauf. TD Cowen und Stifel nennen Amazon einen Top-Favoriten für 2027.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/59-analysts-rate-amazon-buy-160346072.html",
+          "titel": "59 Analysts Rate Amazon a Buy. Here’s Where the Stock Could Go (Yahoo Finance)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/amazon-stock-top-pick-2027-td-cowen/",
+          "titel": "Why Amazon Was Named Top Pick For 2027 Amid AI Debate (Investor's Business Daily)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "AWS wächst wieder stark und der Gewinn steigt, Analysten sind sehr positiv. Hohe Investitionen mit negativem Mittelzufluss, Stellenabbau und der FTC-Prozess bremsen. Insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+          "titel": "Amazon.com Announces Third Quarter Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html",
+          "titel": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged (CNBC)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.geekwire.com/2026/ftc-asks-judge-to-throw-out-amazons-customer-trust-defense-before-antitrust-trial/",
+          "titel": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial (GeekWire)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/59-analysts-rate-amazon-buy-160346072.html",
+          "titel": "59 Analysts Rate Amazon a Buy. Here’s Where the Stock Could Go (Yahoo Finance)",
+          "datum": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen wurden in den geöffneten Quellen gefunden (v. a. Amazon-Quartalsbericht bei der SEC). Nicht öffnbare Bezahlquellen (Reuters, WSJ, Seeking Alpha, Nasdaq, Top Class Actions) wurden ersetzt oder die Aussagen gestrichen. Gesamturteil bleibt leicht positiv.",
+    "gestrichen": [
+      "Werbepreise von der FTC als verdreifacht kritisiert – nur WSJ-Quelle, nicht öffnbar (Bezahlschranke)",
+      "Sammelklagen wegen Zoll-Aufschlägen – Quelle Top Class Actions nicht öffnbar (403)",
+      "Harte Cloud-Konkurrenz mit Microsoft und Google – steht in keiner der angegebenen Quellen",
+      "'mehrere Häuser' Top-Favorit – präzisiert auf TD Cowen und Stifel; Nasdaq-Quelle nicht öffnbar",
+      "Reuters-Quelle zur Globalstar-Genehmigung – nicht öffnbar, ersetzt durch FCC-Mitteilung",
+      "Reuters/Seeking-Alpha-Quellen zu Kursreaktion und Prognose – nicht öffnbar, ersetzt durch CNBC und Bloomberg"
+    ]
+  }
+}

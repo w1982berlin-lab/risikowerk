@@ -1,0 +1,223 @@
+{
+  "ticker": "TTE.PA",
+  "name": "TotalEnergies",
+  "stand": "2026-12-28",
+  "kurzprofil": "TotalEnergies ist ein französischer Energiekonzern, der Öl und Gas fördert, Flüssiggas (LNG) handelt, Raffinerien und Tankstellen betreibt und Strom aus Erneuerbaren erzeugt. Geld verdient die Firma vor allem mit Öl, Gas und Raffinerie-Produkten.",
+  "interessen": [
+    "Flüssiggas (LNG)",
+    "Wachstum der Öl- und Gasförderung",
+    "Strom und Erneuerbare (Integrated Power)",
+    "Aktienrückkäufe und Dividende",
+    "KI mit Mistral"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "TotalEnergies will die Öl- und Gasförderung bis 2030 um mehr als 3 % pro Jahr steigern und gleichzeitig das Strom-Geschäft ausbauen. 40 % des Cashflows sollen an die Aktionäre gehen.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 stieg der bereinigte Gewinn auf 9,1 Mrd. $ und der Cashflow auf 12,3 Mrd. $. Laut Firma sind nun alle Projekte für das Förder-Wachstumsziel bis 2030 im Bau; die Verschuldungsquote sank auf 9,1 %.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://totalenergies.com/newsroom/resultats-du-troisieme-trimestre-2026-totalenergies-tire-une-nouvelle-fois-parti-de-son-modele-integre-et-de-sa-diversification-geographique-pour-afficher-un-resultat-net-ajuste-de-91-g-et-un-cash-fl/",
+          "titel": "Résultats du troisième trimestre 2026 (TotalEnergies Newsroom)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Netto-Investitionen sollen 2026 rund 15 Mrd. $ betragen. Im Dezember fiel die Investitionsentscheidung für das Flüssiggas-Projekt Papua LNG; dazu kommen Aktienrückkäufe über 2,5 Mrd. $ für das 4. Quartal 2026 und 1. Quartal 2027.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/",
+          "titel": "Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG (TotalEnergies)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Patrick Pouyanné führt TotalEnergies weiter als Verwaltungsratschef und Vorstandschef. Ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "TotalEnergies kauft aus der Insolvenz von Enerparc 2 GW laufende Solaranlagen in Deutschland plus 5 GW Projekte. Beim US-Flüssiggas-Standort Rio Grande soll die Firma 25 % an drei neuen Anlagen übernehmen.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/allemagne-totalenergies-renforce-son-business-electricite-avec-lacquisition-des-actifs-solaires-denerparc/",
+          "titel": "Allemagne : TotalEnergies renforce son business électricité avec l'acquisition des actifs solaires d'Enerparc (TotalEnergies)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://totalenergies.com/newsroom/liquefied-natural-gas-totalenergies-and-nextdecade-sign-a-strategic-agreement-to-jointly-develop-3-new-6-mtpa-trains-in-rio-grande-lng/",
+          "titel": "United States: TotalEnergies and NextDecade Sign a Strategic Agreement to Jointly Develop 3 New Trains in Rio Grande LNG (TotalEnergies)",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu großem Stellenabbau oder Einstellungsplänen in den letzten drei Monaten gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Papua LNG soll im Schnitt 5,6 Mio. Tonnen Flüssiggas pro Jahr liefern, erstes Gas ist für Ende 2031 geplant. Mit Sembcorp baut TotalEnergies die Betankung von Schiffen mit Flüssiggas in Singapur auf.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/",
+          "titel": "Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG (TotalEnergies)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://totalenergies.com/newsroom/totalenergies-and-sembcorp-partner-to-develop-lng-bunkering-in-singapore/?lang=eng",
+          "titel": "TotalEnergies and Sembcorp Partner to Develop LNG Bunkering in Singapore (TotalEnergies)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Im Dezember gab TotalEnergies grünes Licht für Papua LNG und vereinbarte drei weitere Flüssiggas-Anlagen mit NextDecade in Texas. Gleichzeitig droht Chef Pouyanné Deutschland mit einer Klage wegen der Reform des Offshore-Wind-Gesetzes.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/",
+          "titel": "Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG (TotalEnergies)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://totalenergies.com/newsroom/liquefied-natural-gas-totalenergies-and-nextdecade-sign-a-strategic-agreement-to-jointly-develop-3-new-6-mtpa-trains-in-rio-grande-lng/",
+          "titel": "United States: TotalEnergies and NextDecade Sign a Strategic Agreement to Jointly Develop 3 New Trains in Rio Grande LNG (TotalEnergies)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/totalenergies-threatens-sue-germany-over-113000172.html",
+          "titel": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform - Yahoo Finance (Oilprice.com)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 1,
+      "text": "Ein französisches Berufungsgericht in Versailles wies die Berufung von Umweltgruppen gegen die Öl-Projekte in Uganda und Tansania ab. Das senkt ein Rechtsrisiko, der Streit um das Projekt bleibt aber politisch heikel.",
+      "quellen": [
+        {
+          "url": "https://tanzaniatimes.net/versailles-court-throws-out-appeal-case-against-the-tanzania-uganda-oil-project/",
+          "titel": "Versailles court throws out appeal case against the Tanzania-Uganda oil project - Tanzania Times",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Krieg im Nahen Osten bremst einen Teil der Förderung: im 3. Quartal waren rund 5 % der Produktion betroffen, vor allem wegen eingeschränkter Flüssiggas-Exporte durch die Straße von Hormus. Die Gewinne hängen stark an hohen Öl-, Gas- und Raffinerie-Preisen.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Pouyanné droht Deutschland mit rechtlichen Schritten, weil geplante Gesetzesänderungen die ohne Förderung gekauften Offshore-Wind-Lizenzen benachteiligen würden. Für diese Lizenzen hatte TotalEnergies 800 Mio. € bezahlt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/totalenergies-threatens-sue-germany-over-113000172.html",
+          "titel": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform - Yahoo Finance (Oilprice.com)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "TotalEnergies arbeitet drei Jahre lang mit Mistral an KI-Modellen für Erkundung und Lagerstätten-Technik. Bei den Förderkosten sieht sich die Firma mit 4,7 $ je Barrel als Kostenführer.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 4. Quartal 2026 erwartet TotalEnergies ohne den Nahost-Effekt mehr als 3 % höhere Förderung als vor einem Jahr und einen Flüssiggas-Preis über 14 $/Mbtu. Die Netto-Investitionen für 2026 bestätigt die Firma bei rund 15 Mrd. $.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "RBC stufte die Aktie von 'Outperform' auf 'Sector Perform' ab (Kursziel 90 €). JPMorgan bleibt bei 'Neutral', senkte das Ziel auf 81 € und erwartet 2027 ein Überangebot mit fallenden Öl- und Gaspreisen.",
+      "quellen": [
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70318994-analyse-flash-rbc-senkt-totalenergies-auf-sector-perform-ziel-90-euro-016.htm",
+          "titel": "ANALYSE-FLASH: RBC senkt Totalenergies auf 'Sector Perform' - Ziel 90 Euro (dpa-AFX via finanznachrichten.de)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70322047-jpmorgan-stuft-totalenergies-auf-neutral-322.htm",
+          "titel": "JPMORGAN stuft Totalenergies auf 'Neutral' (dpa-AFX via finanznachrichten.de)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Sehr starke Zahlen, niedrige Schulden und neue Großprojekte im Flüssiggas (Bereiche 10, 11, 15). Risiken: Abhängigkeit von hohen Energiepreisen, Nahost-Konflikt und Streit mit Deutschland; Analysten zurückhaltender (18, 19, 22). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+          "titel": "Communiqué de presse: Résultats du troisième trimestre 2026 (TotalEnergies SE, PDF)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70322047-jpmorgan-stuft-totalenergies-auf-neutral-322.htm",
+          "titel": "JPMORGAN stuft Totalenergies auf 'Neutral' (dpa-AFX via finanznachrichten.de)",
+          "datum": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in der Q3-Mitteilung (PDF), den TotalEnergies-Pressemitteilungen bzw. den geöffneten Artikeln. Korrigiert wurden nur das Datum der Sembcorp-Mitteilung und die Formulierung 'als unzulässig', die so nicht in der Quelle steht.",
+    "gestrichen": [
+      "klagen: Klage 'als unzulässig' abgewiesen – Quelle sagt nur 'Berufung abgewiesen'; umformuliert",
+      "produkte: Datum Sembcorp-Mitteilung 15.12. – laut TotalEnergies-Newsroom 16.12.2026; korrigiert"
+    ]
+  }
+}

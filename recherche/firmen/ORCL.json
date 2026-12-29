@@ -1,0 +1,345 @@
+{
+  "ticker": "ORCL",
+  "name": "Oracle",
+  "stand": "2026-12-28",
+  "kurzprofil": "Oracle verkauft Datenbanken, Unternehmenssoftware (z. B. Fusion, NetSuite) und zunehmend Cloud-Rechenleistung (OCI) für KI. Geld kommt aus Software-Lizenzen und -Wartung sowie aus schnell wachsenden Cloud-Verträgen.",
+  "interessen": [
+    "KI-Rechenzentren und Cloud (OCI)",
+    "Großvertrag mit OpenAI (ca. 300 Mrd. US-Dollar)",
+    "KI-Agenten in Unternehmenssoftware",
+    "Gesundheits-IT (VA-Patientenakte)",
+    "Kostensenkung durch Stellenabbau"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Oracle setzt stark auf KI-Rechenzentren, vor allem für OpenAI, und will im Geschäftsjahr 2030 mindestens 225 Mrd. US-Dollar Umsatz erreichen. Der Ausbau bis 2030 ist laut Oracle durchfinanziert; positiven freien Geldfluss erwartet die Firma erst ab der 2. Hälfte des Geschäftsjahres 2028.",
+      "quellen": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.reuters.com/business/oracle-says-openai-infrastructure-deal-is-fully-funded-after-final-capital-raise-2026-11-20/",
+          "titel": "Oracle says OpenAI infrastructure deal is fully funded after final capital raise - Reuters",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.fastcompany.com/91660131/oracles-300-billion-openai-deal-is-at-the-heart-of-its-risky-ai-bet",
+          "titel": "Oracle’s $300 billion OpenAI deal is at the heart of its risky AI bet - Fast Company",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 2. Geschäftsquartal stieg der Umsatz um 38 % auf 22,1 Mrd. US-Dollar, fast 1 Mrd. über der eigenen Prognose; der Cloud-Umsatz wuchs um 80 %. Der Auftragsbestand (RPO) liegt mit 638 Mrd. US-Dollar 115 Mrd. über dem Vorjahr, ist gegenüber dem Vorquartal (664 Mrd.) aber gesunken.",
+      "quellen": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "titel": "Oracle beats on earnings and guidance as cloud revenue jumps 80% - CNBC",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
+          "titel": "Oracle's contracted backlog falls despite $42 billion in new deals - Reuters",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/",
+          "titel": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": -1,
+      "text": "Oracle plant im Geschäftsjahr 2027 Investitionen von 90–95 Mrd. US-Dollar, vor allem in KI-Rechenzentren; im 2. Quartal lag der freie Geldfluss bei minus 24,4 Mrd. US-Dollar. Anleger handeln Oracle-Anleihen inzwischen fast wie Ramschanleihen.",
+      "quellen": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/12/15/oracle-surges-on-earnings-despite-rising-capex-and-cash-burn.html",
+          "titel": "Oracle surges on earnings despite rising capex and cash burn - CNBC",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/15/oracle-ai-cash-cloud",
+          "titel": "Oracle's free cash flow sinks, as cloud sales rise - Axios",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/oracles-ai-spending-spree-has-wall-street-pricing-its-debt-like-junk-chart-of-the-day-110000046.html",
+          "titel": "Oracle's AI spending spree has Wall Street pricing its debt like junk: Chart of the Day - Yahoo Finance",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Oracle wird von den Co-CEOs Clay Magouyrk und Mike Sicilia geführt; Gründer Larry Ellison hält rund 38 %. Ein Vergütungspaket von 884 Mio. US-Dollar für die Führung wurde beschlossen.",
+      "quellen": [
+        {
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/oracle-ceo-clay-magouyrk-confirms-that-the-company-has-a-long-history-of-working-together-with-microsoft-but-it-is-true-that-they-did-not-/articleshow/136747858.cms",
+          "titel": "Oracle CEO Clay Magouyrk confirms that the company has a long history of working together with Microsoft, - The Times of India",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/fuxje2rc6",
+          "titel": "Oracle approves $884 million executive pay package, with Larry Ellison’s 38% stake tipping the balance - CTech",
+          "datum": "2026-11-29"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine größeren Übernahmen oder Verkäufe in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Laut Berichten erwägt Oracle, über 41.000 Stellen zu streichen und unter 100.000 Mitarbeiter zu fallen; Abfindungen treiben die Umbaukosten auf 2,5 Mrd. US-Dollar. Co-CEO Sicilia will zuerst umschulen und für KI weiter einstellen.",
+      "quellen": [
+        {
+          "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html",
+          "titel": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report - Livemint",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.calcalistech.com/ctechnews/article/07e4w6bc6",
+          "titel": "Severance drives Oracle's $2.5 billion restructuring bill as AI accelerates its overhaul - CTech",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.moneycontrol.com/technology/oracle-looks-at-retraining-before-job-cuts-says-co-ceo-amid-reports-of-40-000-layoffs-article-14111695.html",
+          "titel": "Oracle looks at retraining before job cuts, says co-CEO amid reports of 40,000 layoffs - Moneycontrol.com",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Oracle bringt KI-Agenten für klinische Studien. GPU-Kapazität, die Microsoft zurückgab, hat Oracle laut Co-CEO Magouyrk sofort weiterverkauft – mit 12 % Aufschlag.",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:c969df0e7aa0d:0-oracle-corporation-orcl-launches-ai-agents-for-clinical-trial-operations/",
+          "titel": "Oracle Corporation (ORCL) Launches AI Agents for Clinical Trial Operations - TradingView",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+          "titel": "Oracle said it immediately sold Microsoft’s abandoned GPUs - TechCrunch",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Die Aktie fiel 2026 um fast die Hälfte, auf ein Tief seit 2023, wegen Sorgen um OpenAI und die hohen Schulden. Nach starken Quartalszahlen stieg sie um 10 %.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/14/oracles-a-white-knuckle-sort-of-moment-says-dan-ives-oracle-stock-has-plunged-49-this-year-on-fears-over-its-huge-openai-bet/",
+          "titel": "'Oracle's a White Knuckle Sort of Moment,' Says Dan Ives. Oracle Stock Has Plunged 49% This Year on Fears Over Its Huge OpenAI Bet - 24/7 Wall St.",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.fxleaders.com/news/2026/12/07/orcl-drops-to-2023-low-as-openai-revenue-and-bondholder-lawsuit-concerns-drag-oracle-stock/",
+          "titel": "ORCL Drops to 2023 Low as OpenAI Revenue and Bondholder Lawsuit Concerns Drag Oracle Stock - FXLeaders",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+          "titel": "Oracle pops 10% as analysts applaud earnings momentum - CNBC",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Anleihe-Gläubiger klagen, Oracle habe das OpenAI-Risiko verschwiegen; ein Richter ließ die Klage zu. Eine Aktionärsklage über 2 Mrd. US-Dollar richtet sich gegen Ellison, Catz und den Vorstand.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/",
+          "titel": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://pluang.com/en/news-feed/oracle-hadapi-gugatan-pemegang-obligasi-soal-risiko-openai",
+          "titel": "A New York judge lets Oracle bondholders’ lawsu... - Pluang",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/esg/ellison-oracle-leaders-hit-with-2-billion-data-center-lawsuit",
+          "titel": "Ellison, Oracle Leaders Hit With $2 Billion Data Center Lawsuit - Bloomberg Law News",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -2,
+      "text": "Ein großer Teil des Auftragsbestands hängt an OpenAI; Berichte, dass OpenAI seine Ziele verfehlt, ließen die Aktie stark fallen. Analysten warnen vor der Kunden-Konzentration.",
+      "quellen": [
+        {
+          "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+          "titel": "Is Oracle betting the house on OpenAI? - The Economist",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.nasdaq.com/articles/openai-missing-its-growth-target-could-be-terrible-news-oracle-stock",
+          "titel": "OpenAI Is Missing Its Growth Target. That Could Be Terrible News for Oracle Stock. - Nasdaq",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/oracle-price-target-cut-120-143000577.html",
+          "titel": "Oracle price target cut to $120 as Yorkville Ives flags AI customer concentration - Yahoo Finance",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Der US-Kongress kritisiert, dass Oracle für die Patientenakte der Veteranenbehörde VA 17 Mrd. US-Dollar mehr braucht. Bürger-Widerstand gegen Rechenzentren bremst den Ausbau.",
+      "quellen": [
+        {
+          "url": "https://www.spokesman.com/stories/2026/nov/19/oracle-executives-tell-congress-company-needs-extr/",
+          "titel": "Oracle executives tell Congress company needs extra $17 billion to finish launching troubled computer system first tested at Spokane VA hospital - The Spokesman-Review",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+          "titel": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike - The Register",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://fortune.com/2026/11/16/oracle-ceo-mike-sicilia-tech-classic-mistake-local-support-data-centers-trane-dave-regnery-hearts-and-minds/",
+          "titel": "Oracle CEO admits tech sector made a 'classic mistake' not engaging communities on data centers - Fortune",
+          "datum": "2026-11-16"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI bringt starkes Cloud-Wachstum (Cloud-Infrastruktur +146 %), aber Oracle tritt gegen viel finanzstärkere Rivalen an. Microsoft fährt einen Vertrag mit Oracle zurück.",
+      "quellen": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/",
+          "titel": "Stock Market Today, Dec. 14: Oracle's AI Revenue Surges 146%, but Massive Spending Raises Questions - The Motley Fool",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.fastcompany.com/91638597/microsoft-is-winding-down-its-oracle-deal-it-could-be-a-sign-of-whats-to-come",
+          "titel": "Microsoft is winding down its Oracle deal. It could be a sign of what’s to come - Fast Company",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 3. Geschäftsquartal erwartet Oracle 36–40 % Umsatzwachstum (in US-Dollar) und 75–81 % beim Cloud-Umsatz, für das ganze Geschäftsjahr über 90 Mrd. US-Dollar Umsatz; die Prognose lag über den Erwartungen. Für die 2. Jahreshälfte rechnet Oracle noch mit rund minus 5 Mrd. US-Dollar freiem Geldfluss.",
+      "quellen": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/oracle-forecasts-strong-third-quarter-revenue-growth-as-ai-cloud-demand-holds-up/articleshow/136740175.cms",
+          "titel": "Oracle forecasts strong third quarter revenue growth as AI cloud demand holds up - The Economic Times",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.tradingview.com/news/seekingalpha:856a2be67094b:0-oracle-pops-as-q2-results-guidance-top-estimates/",
+          "titel": "Oracle pops as Q2 results, guidance top estimates - TradingView",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Viele Analysten senkten die Kursziele stark (z. B. BMO 135, Stifel 160, Piper Sandler 175 US-Dollar), RBC nur 100 US-Dollar. Citi sieht dagegen Potenzial für eine Kursverdopplung.",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:ae3be5b41602a:0-bmo-capital-maintains-oracle-at-outperform-lowers-price-target-to-135-from-195/",
+          "titel": "BMO Capital maintains Oracle at Outperform, lowers price target to $135 from $195 - TradingView",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:9daad7906a868:0-stifel-maintains-oracle-at-buy-lowers-price-target-to-160-from-200/",
+          "titel": "Stifel maintains Oracle at Buy, lowers price target to $160 from $200 - TradingView",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.tradingview.com/news/tradingview:1ad7ffce52cee:0-piper-sandler-maintains-oracle-at-overweight-lowers-price-target-to-175-from-225/",
+          "titel": "Piper Sandler maintains Oracle at Overweight, lowers price target to $175 from $225 - TradingView",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://uk.investing.com/news/stock-market-news/rbc-capital-lowers-oracle-stock-price-target-to-100-on-peer-multiple-compression-93CH-5024175",
+          "titel": "RBC Capital lowers Oracle stock price target to $100 on peer multiple compression - Investing.com UK",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.tradingview.com/news/stocktwits:a90a5dc4b094b:0-orcl-stock-could-more-than-double-citi-says-citing-oracle-s-execution-differentiation-in-a-difficult-backdrop-after-q2-beat/",
+          "titel": "ORCL Stock Could More Than Double, Citi Says Citing Oracle's 'Execution Differentiation In A Difficult Backdrop' After Q2 Beat - TradingView",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": -1,
+      "text": "Starkes Cloud-Wachstum, aber eine riskante Wette: hohe Schulden, negativer Geldfluss, große Abhängigkeit von OpenAI, Klagen und möglicher Massen-Stellenabbau. Gelingt der Ausbau, ist viel drin, das Risiko ist aber hoch.",
+      "quellen": [
+        {
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+          "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "titel": "Oracle beats on earnings and guidance as cloud revenue jumps 80% - CNBC",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/oracles-ai-spending-spree-has-wall-street-pricing-its-debt-like-junk-chart-of-the-day-110000046.html",
+          "titel": "Oracle's AI spending spree has Wall Street pricing its debt like junk: Chart of the Day - Yahoo Finance",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+          "titel": "Is Oracle betting the house on OpenAI? - The Economist",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/",
+          "titel": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk - 24/7 Wall St.",
+          "datum": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Google-Links ersetzt, Quellen geprüft und mit der Oracle-Quartalsmitteilung abgeglichen. Korrigiert: Investitionen (90–95 Mrd. Jahresplan, FCF −24,4 Mrd.), Auftragsbestand (+115 Mrd. zum Vorjahr, nur zum Vorquartal gesunken), '146 %' betrifft Cloud-Infrastruktur, nicht 'KI-Umsatz'; positiver Geldfluss erst ab 2. Hälfte GJ 2028.",
+    "gestrichen": [
+      "konkurrenz_ki: 'KI-Umsatz +146 %' – laut Oracle ist es der Cloud-Infrastruktur-Umsatz (Motley-Fool-Titel ungenau)",
+      "ziele/ausblick: 'erwartet wieder positiven Geldfluss' ohne Zeitangabe – laut Oracle erst ab 2. Hälfte GJ 2028, 2. Hälfte GJ 2027 ca. −5 Mrd.",
+      "ziele_erreicht: 'Auftragsbestand gesunken' ohne Bezug – nur gegenüber Vorquartal, gegenüber Vorjahr +115 Mrd.",
+      "produkte: 'KI-Agenten in Fusion' – in der Quelle nicht gefunden"
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "ticker": "9984.T",
+  "name": "SoftBank Group Corp.",
+  "stand": "2026-12-28",
+  "kurzprofil": "SoftBank Group ist eine japanische Investment-Holding von Masayoshi Son. Sie hält große Beteiligungen wie den Chip-Designer Arm, OpenAI und SoftBank Corp. und verdient vor allem an Wertsteigerungen dieser Beteiligungen.",
+  "interessen": [
+    "OpenAI",
+    "Chip-Designer Arm",
+    "KI-Rechenzentren in den USA (SB Energy, Ohio)",
+    "Robotik (ABB-Roboter-Sparte)",
+    "Digitale Infrastruktur (DigitalBridge)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "SoftBank setzt fast alles auf KI: die Beteiligung an OpenAI, den Chip-Designer Arm und eigene KI-Rechenzentren in den USA, etwa in Ohio. Masayoshi Son erwartet, dass die KI-Branche bis 2040 um das 50-Fache wächst.",
+      "quellen": [
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/softbank-ceo-masayoshi-son-sees-131043058.html",
+          "titel": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips - Yahoo Finance",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": -1,
+      "text": "Die zugesagten 30 Mrd. US-Dollar Nachinvestition in OpenAI wurden im Oktober 2026 abgeschlossen. Im Halbjahr gab es aber einen Nettoverlust von 768,0 Mrd. Yen, unter anderem wegen eines Verlusts von 597,2 Mrd. Yen bei der Beschaffung von Kraftwerkstechnik für US-Rechenzentren.",
+      "quellen": [
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Earnings Presentation Q2 FY2026 (PDF)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": -1,
+      "text": "Bis Ende September hatte SoftBank insgesamt 54,6 Mrd. US-Dollar in OpenAI gesteckt. Bezahlt wird das mit neuen Anleihen und Krediten, darunter ein Kredit über 10,0 Mrd. US-Dollar, der mit OpenAI-Aktien besichert ist.",
+      "quellen": [
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Gründer Masayoshi Son führt den Konzern weiter und bestimmt die KI-Strategie.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/softbank-ceo-masayoshi-son-sees-131043058.html",
+          "titel": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips - Yahoo Finance",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/softbanks-masayoshi-son-urges-g20-to-regulate-open-ai-models-warning-they-could-be-very-dangerous/articleshow/136990975.cms",
+          "titel": "SoftBank's Masayoshi Son urges G20 to regulate open AI models, warning they could be very dangerous - The Economic Times",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "SoftBank hat den Infrastruktur-Investor DigitalBridge für 3,1 Mrd. US-Dollar übernommen. Der Kauf der Roboter-Sparte von ABB wartet noch auf Genehmigungen; China hat im November 2026 den Kauf des China-Teils untersagt, beide Firmen verhandeln weiter. Für den Kauf wurden 1,75 Mrd. US-Dollar Kredit bereitgestellt.",
+      "quellen": [
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Über die Tochter SB Energy baut SoftBank große KI-Rechenzentren in den USA, darunter ein 500-Mrd.-Projekt in Ohio. Eigene Produkte kommen vor allem von Beteiligungen wie Arm und OpenAI.",
+      "quellen": [
+        {
+          "url": "https://news.bloomberglaw.com/insurance/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "titel": "SoftBank’s $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg Law (Bloomberg News)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Ein Bericht über schwächere OpenAI-Umsätze belastete die Aktie, die Kosten für Kreditausfall-Versicherungen stiegen auf den höchsten Stand seit 2009. Laut Bloomberg wurde der Börsengang von SB Energy auf Eis gelegt; im Dezember stieg die Aktie zeitweise über 8 % mit der Erholung von Tech-Werten.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bull-case-changed-softbank-group-121644336.html",
+          "titel": "Has The Bull Case Changed For SoftBank Group (TSE:9984) After OpenAI Revenue Miss? - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://cryptobriefing.com/softbank-default-insurance-2009-high/",
+          "titel": "SoftBank’s OpenAI bet pushes its default insurance to a 2009 high, but bankruptcy isn’t priced in - Crypto Briefing",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/insurance/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "titel": "SoftBank’s $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg Law (Bloomberg News)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://cryptobriefing.com/softbank-sb-energy-ipo-indefinite-hold/",
+          "titel": "SoftBank’s SB Energy reportedly puts IPO on indefinite hold - Crypto Briefing",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://invezz.com/news/2026/12/21/why-is-softbank-stock-soaring-over-8-on-monday/",
+          "titel": "Why is SoftBank stock soaring over 8% on Monday? - Invezz",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu wichtigen Klagen oder Strafen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -2,
+      "text": "Der Wert von SoftBank hängt stark an wenigen Beteiligungen, vor allem Arm und OpenAI. Schwächeln diese, leiden Vermögen und Kreditwürdigkeit zugleich.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bull-case-changed-softbank-group-121644336.html",
+          "titel": "Has The Bull Case Changed For SoftBank Group (TSE:9984) After OpenAI Revenue Miss? - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://invezz.com/news/2026/12/21/why-is-softbank-stock-soaring-over-8-on-monday/",
+          "titel": "Why is SoftBank stock soaring over 8% on Monday? - Invezz",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Das Rechenzentrum in Ohio ist ein Vorzeigeprojekt der US-Regierung, was politische Abhängigkeit schafft. China untersagte im November 2026 die Übernahme des China-Geschäfts der ABB-Roboter-Sparte durch SoftBank. Son fordert von der G20 Regeln für offene KI-Modelle.",
+      "quellen": [
+        {
+          "url": "https://news.bloomberglaw.com/insurance/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "titel": "SoftBank’s $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg Law (Bloomberg News)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/softbanks-masayoshi-son-urges-g20-to-regulate-open-ai-models-warning-they-could-be-very-dangerous/articleshow/136990975.cms",
+          "titel": "SoftBank's Masayoshi Son urges G20 to regulate open AI models, warning they could be very dangerous - The Economic Times",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "SoftBank ist eine reine Wette auf KI. Berichte, dass OpenAI seine Umsatzziele verfehlt hat, und strengere Kreditbedingungen für OpenAI zeigen, wie hart der Wettbewerb unter den KI-Firmen ist.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bull-case-changed-softbank-group-121644336.html",
+          "titel": "Has The Bull Case Changed For SoftBank Group (TSE:9984) After OpenAI Revenue Miss? - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://invezz.com/news/2026/12/21/why-is-softbank-stock-soaring-over-8-on-monday/",
+          "titel": "Why is SoftBank stock soaring over 8% on Monday? - Invezz",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "SoftBank gibt als Investment-Holding keine Gewinnprognose. Für das Geschäftsjahr bis März 2027 ist eine Dividende von 11,00 Yen je Aktie geplant.",
+      "quellen": [
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare, öffentlich zitierte Analystenmeinung mit Quelle in den letzten Wochen gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": -1,
+      "text": "SoftBank ist eine sehr riskante, hoch verschuldete Wette auf KI mit großen Beteiligungen an OpenAI und Arm. Verluste bei US-Rechenzentren, der gestoppte SB-Energy-Börsengang und teure Kreditabsicherung zeigen die Finanzierungsrisiken.",
+      "quellen": [
+        {
+          "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf",
+          "titel": "SoftBank Group Corp. – Consolidated Financial Report for the Six-Month Period Ended September 30, 2026 (IFRS)",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/insurance/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause",
+          "titel": "SoftBank’s $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg Law (Bloomberg News)",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://cryptobriefing.com/softbank-default-insurance-2009-high/",
+          "titel": "SoftBank’s OpenAI bet pushes its default insurance to a 2009 high, but bankruptcy isn’t priced in - Crypto Briefing",
+          "datum": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; Zahlen zu OpenAI, Verlusten, Krediten und Dividende stimmen mit dem Finanzbericht vom 10.11.2026 überein. SB-Energy-Börsenstopp ist im frei lesbaren Bloomberg-Anfang belegt (plus Crypto Briefing), der CDS-Höchststand seit 2009 in zwei Quellen (Crypto Briefing, Invezz mit LSEG-Daten); das Minus stützt sich vor allem auf die Primärzahlen. Ergänzt: China hat laut Finanzbericht den Kauf des China-Teils der ABB-Roboter-Sparte untersagt, deshalb Politik −1.",
+    "gestrichen": [
+      "Übernahmen: 'ABB-Kauf wartet nur noch auf Genehmigungen' – unvollständig, laut Finanzbericht hat China den China-Teil am 04.11.2026 untersagt; ergänzt"
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "ticker": "NESN.SW",
+  "name": "Nestlé",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Organisches Wachstum 2026 von 3 bis 4 %, mit stärkerem Mengenwachstum (RIG) als 2025",
+      "kategorie": "wachstum",
+      "kennzahl": "organisches Wachstum",
+      "zielwert": "3-4 %",
+      "zahl": 3,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "9 Monate 2026: 3,7 %",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten lag das organische Wachstum bei 3,7 %, Nestlé hat die Prognose am 22.10.2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026",
+        "titel": "Third-quarter and nine-month 2026 sales (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Operative Marge (UTOP) 2026 besser als 2025",
+      "kategorie": "marge",
+      "kennzahl": "UTOP-Marge",
+      "zielwert": "höher als 2025",
+      "zahl": null,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "1. Halbjahr 2026: 16,4 % (2. Halbjahr 2025: 15,7 %)",
+      "status": "auf_kurs",
+      "status_grund": "Im Juli 2026 erwartet Nestlé eine bessere Marge als 2025; die 2. Jahreshälfte soll etwa so gut sein wie die erste.",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/half-year-results-2026",
+        "titel": "Half-year results 2026 (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-07-23"
+      }
+    },
+    {
+      "was": "Freier Geldfluss 2026 über 9 Mrd. Franken",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "> 9 Mrd. CHF",
+      "zahl": 9000000000,
+      "einheit": "CHF",
+      "zieljahr": 2026,
+      "ausgang": "1. Halbjahr 2026: 3,4 Mrd. CHF",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Halbjahr 2026 stieg der freie Geldfluss auf 3,4 Mrd. Franken (Vorjahr 2,3 Mrd.).",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/half-year-results-2026",
+        "titel": "Half-year results 2026 (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-07-23"
+      }
+    },
+    {
+      "was": "Sparprogramm 'Fuel for Growth': 3,0 Mrd. Franken Einsparungen bis Ende 2027",
+      "kategorie": "marge",
+      "kennzahl": "kumulierte Einsparungen",
+      "zielwert": "3,0 Mrd. CHF",
+      "zahl": 3000000000,
+      "einheit": "CHF",
+      "zieljahr": 2027,
+      "ausgang": "bis 1. Halbjahr 2026: 1,7 Mrd. CHF",
+      "status": "auf_kurs",
+      "status_grund": "Bis Mitte 2026 wurden 1,7 Mrd. Franken gespart, leicht vor dem Plan.",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/half-year-results-2026",
+        "titel": "Half-year results 2026 (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-07-23"
+      }
+    },
+    {
+      "was": "Zwischenziel 2026: 2,0 Mrd. Franken kumulierte Einsparungen",
+      "kategorie": "marge",
+      "kennzahl": "kumulierte Einsparungen",
+      "zielwert": "2,0 Mrd. CHF",
+      "zahl": 2000000000,
+      "einheit": "CHF",
+      "zieljahr": 2026,
+      "ausgang": "bis 1. Halbjahr 2026: 1,7 Mrd. CHF",
+      "status": "auf_kurs",
+      "status_grund": "Nestlé meldet im Juli 2026, man sei auf Kurs für das Zwischenziel.",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/half-year-results-2026",
+        "titel": "Half-year results 2026 (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-07-23"
+      }
+    },
+    {
+      "was": "Jährliche Einsparungen von 1,0 Mrd. Franken durch effizientere Abläufe bis Ende 2027",
+      "kategorie": "marge",
+      "kennzahl": "jährliche Effizienz-Einsparungen",
+      "zielwert": "1,0 Mrd. CHF",
+      "zahl": 1000000000,
+      "einheit": "CHF",
+      "zieljahr": 2027,
+      "ausgang": "Februar 2026: 20 % erreicht",
+      "status": "auf_kurs",
+      "status_grund": "Im Februar 2026 waren schon 20 % der Einsparungen erreicht, schneller als geplant.",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025",
+        "titel": "Full-year results 2025 and strategic update (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-02-19"
+      }
+    },
+    {
+      "was": "Rund 16.000 Stellen weltweit bis Ende 2027 abbauen, davon etwa 12.000 im Büro",
+      "kategorie": "sonstiges",
+      "kennzahl": "Stellenabbau",
+      "zielwert": "ca. 16.000",
+      "zahl": 16000,
+      "einheit": "Stellen",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "In der Mitteilung vom Februar 2026 nennt Nestlé keinen Zwischenstand zur Zahl der abgebauten Stellen.",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025",
+        "titel": "Full-year results 2025 and strategic update (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-02-19"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-02-18",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026 und Geschäftsbericht 2026",
+      "quelle": {
+        "url": "https://www.nestle.com/media/mediaeventscalendar",
+        "titel": "Nestlé Events calendar (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt), Stand 24.08.2026",
+        "datum": "2026-08-24"
+      }
+    },
+    {
+      "datum": "2027-04-15",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "160. Generalversammlung",
+      "quelle": {
+        "url": "https://www.nestle.com/media/mediaeventscalendar",
+        "titel": "Nestlé Events calendar (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt), Stand 24.08.2026",
+        "datum": "2026-08-24"
+      }
+    },
+    {
+      "datum": "2027-04-22",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Umsatz 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.nestle.com/media/mediaeventscalendar",
+        "titel": "Nestlé Events calendar (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt), Stand 24.08.2026",
+        "datum": "2026-08-24"
+      }
+    },
+    {
+      "datum": "2027-07-28",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen 2027",
+      "quelle": {
+        "url": "https://www.nestle.com/media/mediaeventscalendar",
+        "titel": "Nestlé Events calendar (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt), Stand 24.08.2026",
+        "datum": "2026-08-24"
+      }
+    },
+    {
+      "datum": "2027-10-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Umsatz 9 Monate 2027",
+      "quelle": {
+        "url": "https://www.nestle.com/media/mediaeventscalendar",
+        "titel": "Nestlé Events calendar (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt), Stand 24.08.2026",
+        "datum": "2026-08-24"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Gemeinschaftsfirma Peranel für Wasser und Premium-Getränke (50:50 mit Platinum Equity) soll im 1. Halbjahr 2027 starten, rund 2,8 Mrd. Franken Erlös",
+      "quelle": {
+        "url": "https://www.nestle.com/media/pressreleases/allpressreleases/half-year-results-2026",
+        "titel": "Half-year results 2026 (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt)",
+        "datum": "2026-07-23"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Neue Golden-Morn-Produktion im Werk Flowergate (Nigeria) soll im Januar 2027 starten",
+      "quelle": {
+        "url": "https://www.just-food.com/news/nestle-funds-south-africa-nigeria/",
+        "titel": "Nestlé ploughs funds into South Africa, Nigeria plants (Just Food)",
+        "datum": "2026-12-07"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "TH",
+      "ort": "Araya Industrial Estate, Samut Prakan",
+      "art": "werk",
+      "betrag": 23000000000,
+      "waehrung": "THB",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Neue Kaffeefabrik 'House of NESCAFÉ' mit Verteilzentrum und Kaffee-Innovationszentrum, über 500 Jobs; Baustart Oktober 2026, Betrieb ab Ende 2028.",
+      "quelle": {
+        "url": "https://www.thaipr.net/en/business_en/3771221",
+        "titel": "Nestlé Breaks Ground on New THB 23 Billion Coffee Manufacturing Facility in Thailand (Pressemitteilung via ThaiPR.NET)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Ituiutaba, Minas Gerais",
+      "art": "werk",
+      "betrag": 94000000,
+      "waehrung": "CHF",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Neue Fabrik für Säuglingsnahrung mit rund 100 Jobs, Start im 2. Quartal 2028 geplant (Teil von 310 Mio. Franken für Brasilien).",
+      "quelle": {
+        "url": "https://www.just-food.com/news/nestle-brazil-infant-formula-factory/",
+        "titel": "Nestlé to add new infant formula factory in Brazil (Just Food)",
+        "datum": "2026-09-03"
+      }
+    },
+    {
+      "land": "NG",
+      "ort": "Flowergate, Ogun",
+      "art": "werk",
+      "betrag": 153000000000,
+      "waehrung": "NGN",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Werk wird zur Mehrprodukt-Fabrik ausgebaut: zwei neue Anlagen für Golden Morn und Milo, Golden Morn ab Januar.",
+      "quelle": {
+        "url": "https://www.just-food.com/news/nestle-funds-south-africa-nigeria/",
+        "titel": "Nestlé ploughs funds into South Africa, Nigeria plants (Just Food)",
+        "datum": "2026-12-07"
+      }
+    },
+    {
+      "land": "IT",
+      "ort": "Mantova",
+      "art": "werk",
+      "betrag": 520000000,
+      "waehrung": "CHF",
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Neue Purina-Fabrik für Nassfutter (Hunde und Katzen) für Italien und andere europäische Märkte, Start 2029 geplant.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/small-business/articles/nestl-build-pet-food-plant-135746959.html",
+        "titel": "Nestlé to build pet-food plant in Italy (Just Food via Yahoo Finance)",
+        "datum": "2026-07-20"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

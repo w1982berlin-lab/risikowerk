@@ -1,0 +1,275 @@
+{
+  "ticker": "AMAT",
+  "name": "Applied Materials",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigte Bruttomarge bis 2030 auf etwa 54 % steigern",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP-Bruttomarge",
+      "zielwert": "ca. 54 %",
+      "zahl": 54,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "GJ2026: 50,1 %",
+      "status": "auf_kurs",
+      "status_grund": "Laut Jahreszahlen vom 12.11.2026 lag im 4. Quartal GJ2026 die bereinigte Bruttomarge bei 50,6 %, 2,5 Punkte mehr als ein Jahr zuvor.",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "Bereinigte operative Marge bis 2030 auf etwa 40 % steigern",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP-operative Marge",
+      "zielwert": "ca. 40 %",
+      "zahl": 40,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "GJ2026: 33,1 %",
+      "status": "auf_kurs",
+      "status_grund": "Laut Jahreszahlen vom 12.11.2026 erreichte im 4. Quartal GJ2026 die bereinigte operative Marge 35,3 % (Vorjahr 28,6 %).",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "Marktanteil bei Chip-Fertigungsanlagen (WFE) von 2025 bis 2030 um mehr als 2 Prozentpunkte steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "WFE-Marktanteil",
+      "zielwert": "> +2 Prozentpunkte",
+      "zahl": 2,
+      "einheit": "Prozentpunkte",
+      "zieljahr": 2030,
+      "ausgang": "Basis Kalenderjahr 2025",
+      "status": "unklar",
+      "status_grund": "Applied nennt noch keine Marktanteils-Zahl für 2026, das Ziel ist neu (Oktober 2026).",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "Service-Umsatz bis 2030 auf über 12 Mrd. USD steigern (Wachstum im mittleren Zehnerbereich pro Jahr)",
+      "kategorie": "umsatz",
+      "kennzahl": "Service-Umsatz",
+      "zielwert": "> 12 Mrd. USD",
+      "zahl": 12000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "GJ2026 Applied Global Services: 6,90 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Laut Jahreszahlen vom 12.11.2026 wuchs der Service-Bereich (AGS) im GJ2026 auf 6,90 Mrd. USD Umsatz nach 5,74 Mrd. USD im Vorjahr.",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "Service-Umsatz im Kalenderjahr 2026 um mehr als 20 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Service-Umsatz",
+      "zielwert": "> 20 %",
+      "zahl": 20,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Kalenderjahr 2025",
+      "status": "auf_kurs",
+      "status_grund": "Laut Jahreszahlen vom 12.11.2026 stieg im GJ2026 der AGS-Umsatz auf 6,90 Mrd. USD nach 5,74 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "eBeam-Messgeräte sollen im Kalenderjahr 2026 rund 2 Mrd. USD Umsatz bringen",
+      "kategorie": "umsatz",
+      "kennzahl": "eBeam-Umsatz",
+      "zielwert": "2 Mrd. USD",
+      "zahl": 2000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "keine Angabe",
+      "status": "unklar",
+      "status_grund": "Applied hat noch keine eBeam-Zahl für das ganze Jahr 2026 veröffentlicht.",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "Geschäft mit Chip-Anlagen (Semiconductor Systems) im Kalenderjahr 2026 um mehr als 40 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Semiconductor Systems",
+      "zielwert": "> 40 %",
+      "zahl": 40,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Kalenderjahr 2025",
+      "status": "auf_kurs",
+      "status_grund": "Am 12.11.2026 sagte der Chef, Applied sei auf Kurs für mehr als 40 % Wachstum in diesem Bereich.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+        "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Umsatz im 1. Quartal GJ2027 rund 11,1 Mrd. USD (plus/minus 0,5 Mrd.)",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q1 GJ2027",
+      "zielwert": "11,1 Mrd. USD +/- 0,5 Mrd.",
+      "zahl": 11100000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 10,41 Mrd. USD (Rekord)",
+      "status": "unklar",
+      "status_grund": "Das Quartal läuft noch, Zahlen kommen erst 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+        "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im 1. Quartal GJ2027 rund 4,35 USD (plus/minus 0,20 USD)",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP-EPS Q1 GJ2027",
+      "zielwert": "4,35 USD +/- 0,20",
+      "zahl": 4.35,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 4,16 USD",
+      "status": "unklar",
+      "status_grund": "Das Quartal läuft noch, Zahlen kommen erst 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
+        "titel": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Langfristig 80 bis 100 % des freien Cashflows an die Aktionäre ausschütten (Plan bis 2030)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttung in % des freien Cashflows",
+      "zielwert": "80-100 %",
+      "zahl": 80,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "GJ2026: 4,75 Mrd. USD Ausschüttung",
+      "status": "unklar",
+      "status_grund": "Laut Jahreszahlen vom 12.11.2026 gingen im GJ2026 4,75 Mrd. USD an die Aktionäre bei 6,20 Mrd. USD freiem Cashflow; das Ziel gilt nur 'über die Zeit'.",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    },
+    {
+      "was": "Forschungs-Labor- und Fertigungskapazität bis 2030 mehr als verdoppeln",
+      "kategorie": "produktion",
+      "kennzahl": "Labor- und Fertigungskapazität",
+      "zielwert": "mehr als das Doppelte",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Kapazität Oktober 2026",
+      "status": "auf_kurs",
+      "status_grund": "Das EPIC-Forschungszentrum ist eröffnet, und Werke in Austin, Singapur und Treviso wurden erweitert.",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6457510",
+        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-13"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 10800000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "noch verfügbar am 25.10.2026, ohne Enddatum",
+      "text": "Für Aktienrückkäufe sind noch rund 10,8 Mrd. USD genehmigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+        "titel": "Applied Materials Form 10-K, Geschäftsjahr bis 25.10.2026",
+        "datum": "2026-12-11"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-03-18",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,53 USD je Aktie (Stichtag 25.02.2027)",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-announces-cash-dividend-123000935.html",
+        "titel": "Applied Materials Announces Cash Dividend (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-12-11"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Sunnyvale, Kalifornien",
+      "art": "forschung",
+      "betrag": 5000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "EPIC-Zentrum eröffnet: weltgrößtes Gemeinschafts-Labor für Chip-Forschung, 600.000 Quadratfuß mit fast vier Acres Reinraum.",
+      "quelle": {
+        "url": "https://www.taiwannews.com.tw/news/6456766",
+        "titel": "Applied Materials Unveils $5 Billion EPIC Center in Silicon Valley to Accelerate Semiconductor Innovation for the AI Era (GlobeNewswire-Pressemitteilung)",
+        "datum": "2026-10-12"
+      }
+    },
+    {
+      "land": "SG",
+      "ort": "Tampines, Singapur",
+      "art": "werk",
+      "betrag": 500000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neuer Tampines-Campus für Fertigung und Forschung; mehr als doppelt so viel Reinraum in Singapur.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
+        "titel": "Applied Materials Announces Third Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-08-13"
+      }
+    },
+    {
+      "land": "IN",
+      "ort": "Indien",
+      "art": "sonstiges",
+      "betrag": 5000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Applied kündigte auf der SEMICON India an, im nächsten Jahrzehnt 5 Mrd. USD in Indien zu investieren.",
+      "quelle": {
+        "url": "https://www.livemint.com/companies/news/semicon-india-2026-india-s-chip-ambitions-draw-12-billion-which-companies-are-investing-11789724927418.html",
+        "titel": "SEMICON India 2026: India's chip ambitions draw $12 billion | Which companies are investing? (Mint)",
+        "datum": "2026-09-18"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

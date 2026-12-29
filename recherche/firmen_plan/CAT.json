@@ -1,0 +1,141 @@
+{
+  "ticker": "CAT",
+  "name": "Caterpillar",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 soll im mittleren bis hohen zehn-Prozent-Bereich wachsen",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum 2026 zum Vorjahr",
+      "zielwert": "mittlerer bis hoher 10-%-Bereich",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: Umsatz 20,7 Mrd. USD (+17 %)",
+      "status": "auf_kurs",
+      "status_grund": "Laut Caterpillar ist die Firma nach neun starken Monaten gut aufgestellt, die Jahresprognose zu erfüllen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm", "titel": "Caterpillar Form 10-Q Q3 2026", "datum": "2026-11-04"}
+    },
+    {
+      "was": "Umsatz soll von 2024 bis 2030 um 5 bis 7 % pro Jahr wachsen (neues Ziel vom Investor Day 2025)",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum pro Jahr (CAGR 2024–2030)",
+      "zielwert": "5–7 % pro Jahr",
+      "zahl": 7,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2019–2024: 4 % pro Jahr",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 erwartet Caterpillar ein Plus im mittleren bis hohen zehn-Prozent-Bereich – klar über dem Ziel.",
+      "quelle": {"url": "https://s25.q4cdn.com/358376879/files/doc_events/2025/11-4-25-Investor-Day-Transcript.pdf", "titel": "Caterpillar 2025 Investor Day – Transcript (Caterpillar IR)", "datum": "2025-11-04"}
+    },
+    {
+      "was": "Freier Geldfluss im Maschinen-, Energie- und Antriebsgeschäft (MP&E) soll künftig 6 bis 15 Mrd. USD pro Jahr erreichen",
+      "kategorie": "gewinn",
+      "kennzahl": "MP&E Free Cashflow pro Jahr (Zielspanne)",
+      "zielwert": "6–15 Mrd. USD",
+      "zahl": 15,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2030,
+      "ausgang": "bisherige Zielspanne 5–10 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "2025 lag der MP&E-Geldfluss bei 9,5 Mrd. USD und damit innerhalb der neuen Spanne.",
+      "quelle": {"url": "https://s25.q4cdn.com/358376879/files/doc_events/2025/11-4-25-Investor-Day-Transcript.pdf", "titel": "Caterpillar 2025 Investor Day – Transcript (Caterpillar IR)", "datum": "2025-11-04"}
+    },
+    {
+      "was": "Bis 2030 jedes Jahr Dividende um einen hohen einstelligen Prozentsatz erhöhen und fast den ganzen MP&E-Geldfluss an Aktionäre geben",
+      "kategorie": "rueckgabe",
+      "kennzahl": "jährliche Dividendenerhöhung",
+      "zielwert": "hoher einstelliger Prozentsatz",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Dividende seit 32 Jahren in Folge erhöht",
+      "status": "auf_kurs",
+      "status_grund": "Im Juni 2026 stieg die Quartalsdividende um 8 % auf 1,63 USD.",
+      "quelle": {"url": "https://s25.q4cdn.com/358376879/files/doc_events/2025/11-4-25-Investor-Day-Transcript.pdf", "titel": "Caterpillar 2025 Investor Day – Transcript (Caterpillar IR)", "datum": "2025-11-04"}
+    },
+    {
+      "was": "Investitionen (Capex) im MP&E-Geschäft 2025–2030 doppelt so hoch wie 2019–2024; Kapazität für Solar-Gasturbinen auf das 2,5-fache von 2024",
+      "kategorie": "produktion",
+      "kennzahl": "Capex 2025–2030 im Vergleich zu 2019–2024",
+      "zielwert": "2-fach",
+      "zahl": 2,
+      "einheit": "Faktor",
+      "zieljahr": 2030,
+      "ausgang": "Schwerpunkt der Ausgaben 2025 und 2026",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 plant Caterpillar rund 3,3 Mrd. USD Capex; der Kapazitätsausbau läuft laut Firma nach Plan.",
+      "quelle": {"url": "https://s25.q4cdn.com/358376879/files/doc_events/2025/11-4-25-Investor-Day-Transcript.pdf", "titel": "Caterpillar 2025 Investor Day – Transcript (Caterpillar IR)", "datum": "2025-11-04"}
+    },
+    {
+      "was": "Service-Umsatz soll bis 2030 auf 30 Mrd. USD steigen",
+      "kategorie": "umsatz",
+      "kennzahl": "Service-Umsatz (MP&E)",
+      "zielwert": "30 Mrd. USD",
+      "zahl": 30,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2030,
+      "ausgang": "2025: 24 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Laut Caterpillar bringen Digital-Initiativen und wachsender Maschinenbestand die Firma auf den Weg zum Ziel; mehr als 1,6 Mio. vernetzte Maschinen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm", "titel": "Caterpillar Proxy Statement 2026 (DEF 14A)", "datum": "2026-04-30"}
+    },
+    {
+      "was": "Quartalsdividende auf 1,63 USD je Aktie erhöht (+8 %); fast der ganze freie Geldfluss aus dem Maschinengeschäft soll an Aktionäre gehen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie und Quartal",
+      "zielwert": "1,63 USD",
+      "zahl": 1.63,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Erhöhung um 12 Cent je Quartal",
+      "status": "erreicht",
+      "status_grund": "Erhöhung im Juni 2026 beschlossen; 32 Jahre in Folge höhere Dividende.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926072929/tm2617177d1_ex99-1.htm", "titel": "Caterpillar Inc. Increases Dividend (SEC 8-K, Exhibit 99.1)", "datum": "2026-06-10"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 3300000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Caterpillar erwartet 2026 Investitionen (Capex) im Maschinen-, Energie- und Antriebsgeschäft von etwa 3,3 Mrd. USD; bis September waren es 2,009 Mrd.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm", "titel": "Caterpillar Form 10-Q Q3 2026", "datum": "2026-11-04"}
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 7192000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Rest des Programms von 2024 (20 Mrd. USD, ohne Ablaufdatum)",
+      "text": "Ende September 2026 waren vom 20-Mrd.-Rückkaufprogramm noch 7,192 Mrd. USD frei; 2026 flossen bis dahin 7,745 Mrd. in Rückkäufe.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm", "titel": "Caterpillar Form 10-Q Q3 2026", "datum": "2026-11-04"}
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Denise Johnson (Chefin Bergbau-Sparte Resource Industries) geht in Ruhestand; Nachfolger Derrick York ist seit 1.11.2026 im Amt",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926116198/tm2627668d1_ex99-1.htm", "titel": "Caterpillar Announces Leadership Transition in Resource Industries (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-15"}
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Sanford, North Carolina",
+      "art": "werk",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Rund 1 Mrd. USD für mehr Kompaktmaschinen-Produktion in North Carolina, darunter ein neues Werk in Sanford für Kettenlader und Teleskoplader.",
+      "quelle": {"url": "https://finance.yahoo.com/technology/articles/caterpillar-plans-1-billion-expansion-080543037.html", "titel": "Caterpillar plans $1 billion expansion in North Carolina (Reuters/Journal Star via Yahoo Finance)", "datum": "2026-10-01"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

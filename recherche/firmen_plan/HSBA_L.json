@@ -1,0 +1,239 @@
+{
+  "ticker": "HSBA.L",
+  "name": "HSBC",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Rendite auf das materielle Eigenkapital (RoTE, ohne Sondereffekte) 2026 von 17 % oder mehr",
+      "kategorie": "rendite",
+      "kennzahl": "RoTE ohne Sondereffekte",
+      "zielwert": "mindestens 17 %",
+      "zahl": 17,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Ziel vom Februar 2026",
+      "status": "auf_kurs",
+      "status_grund": "In den ersten 9 Monaten 2026 lag die RoTE ohne Sondereffekte bei 18,8 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Rendite auf das materielle Eigenkapital (RoTE, ohne Sondereffekte) 2027 von 17 % oder mehr",
+      "kategorie": "rendite",
+      "kennzahl": "RoTE ohne Sondereffekte",
+      "zielwert": "mindestens 17 %",
+      "zahl": 17,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "9 Monate 2026: 18,8 %",
+      "status": "auf_kurs",
+      "status_grund": "HSBC ist laut Bericht zum 3. Quartal 2026 zuversichtlich, die Ziele vom Februar 2026 zu erreichen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Rendite auf das materielle Eigenkapital (RoTE, ohne Sondereffekte) 2028 von 17 % oder mehr",
+      "kategorie": "rendite",
+      "kennzahl": "RoTE ohne Sondereffekte",
+      "zielwert": "mindestens 17 %",
+      "zahl": 17,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "9 Monate 2026: 18,8 %",
+      "status": "auf_kurs",
+      "status_grund": "HSBC ist laut Bericht zum 3. Quartal 2026 zuversichtlich, die Ziele vom Februar 2026 zu erreichen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Umsatz soll von 2026 bis 2028 jedes Jahr wachsen, 2028 um 5 % gegenüber 2027",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum zum Vorjahr",
+      "zielwert": "+5 % im Jahr 2028",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "Ziel vom Februar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 hält HSBC am Wachstumsziel fest.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Zinsergebnis im Bankgeschäft (Banking NII) 2026 von mindestens 46 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Banking NII 2026",
+      "zielwert": "mindestens 46 Mrd. USD",
+      "zahl": 46000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Prognose",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 erwartet HSBC weiterhin mindestens 46 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Betriebskosten 2026 nur um etwa 1 % steigen lassen (auf Zielbasis)",
+      "kategorie": "marge",
+      "kennzahl": "Kostenwachstum 2026",
+      "zielwert": "ca. +1 %",
+      "zahl": 1,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Ziel vom Februar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Laut Bericht zum 3. Quartal 2026 ist HSBC dafür auf Kurs.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Vereinfachung: bis Ende 2026 jährliche Einsparungen von rund 2 Mrd. USD umsetzen",
+      "kategorie": "marge",
+      "kennzahl": "jährliche Einsparungen",
+      "zielwert": "ca. 2 Mrd. USD pro Jahr",
+      "zahl": 2000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "seit Anfang 2025",
+      "status": "auf_kurs",
+      "status_grund": "Bis zum 3. Quartal 2026 sind Einsparungen von etwa 1,9 Mrd. USD pro Jahr umgesetzt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Harte Kernkapitalquote (CET1) mittelfristig zwischen 14 % und 14,5 % halten (kein Zieljahr, Stand 2026)",
+      "kategorie": "sonstiges",
+      "kennzahl": "CET1-Quote",
+      "zielwert": "14-14,5 %",
+      "zahl": 14,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Zielspanne mittelfristig",
+      "status": "hinten",
+      "status_grund": "Am 30.09.2026 lag die CET1-Quote bei 13,9 % und damit knapp unter der Spanne.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Etwa die Hälfte des Gewinns als Dividende ausschütten (Ausschüttungsquote 50 % für 2026, 2027 und 2028)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividenden-Ausschüttungsquote",
+      "zielwert": "50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "gilt für 2026 bis 2028",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigt HSBC die Quote von 50 % für 2026, 2027 und 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Kreditausfälle (ECL) 2026 bei etwa 0,45 % der Kundenkredite",
+      "kategorie": "sonstiges",
+      "kennzahl": "ECL-Quote 2026",
+      "zielwert": "ca. 45 Basispunkte",
+      "zahl": 0.45,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Prognose",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 erwartet HSBC weiterhin etwa 45 Basispunkte für 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "bis zur Vorlage der Jahreszahlen 2026 (Februar 2027)",
+      "text": "HSBC startet einen weiteren Aktienrückkauf über bis zu 1 Mrd. USD, der bis zu den Jahreszahlen 2026 fertig sein soll.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
+        "datum": "2026-10-27"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-23",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026 (HSBC Holdings plc Annual Results 2026)",
+      "quelle": {
+        "url": "https://www.hsbc.com/investors/investing-in-hsbc/financial-calendar",
+        "titel": "HSBC Financial calendar",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-03-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Eröffnung der neuen Konzernzentrale in London (Panorama St Paul's), geplant für März oder April 2027",
+      "quelle": {
+        "url": "https://live.euronext.com/en/financial-news/hsbc-open-new-london-hq-march-or-april-2027",
+        "titel": "HSBC to open new London HQ in March or April 2027 (Reuters)",
+        "datum": "2026-11-11"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "GB",
+      "ort": "London, Panorama St Paul's",
+      "art": "buero",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Neue Konzernzentrale neben der St Paul's Cathedral für 7.000 der 11.000 Londoner Mitarbeiter (4.600 Schreibtische), Umzug aus Canary Wharf im März oder April 2027.",
+      "quelle": {
+        "url": "https://live.euronext.com/en/financial-news/hsbc-open-new-london-hq-march-or-april-2027",
+        "titel": "HSBC to open new London HQ in March or April 2027 (Reuters)",
+        "datum": "2026-11-11"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

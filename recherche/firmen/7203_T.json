@@ -1,0 +1,248 @@
+{
+  "ticker": "7203.T",
+  "name": "Toyota",
+  "stand": "2026-12-28",
+  "kurzprofil": "Toyota ist der größte Autobauer der Welt (Marken Toyota, Lexus, Daihatsu) und führend bei Hybridautos. Geld verdient Toyota mit dem Verkauf von rund 10 Millionen Fahrzeugen im Jahr sowie mit Finanzierung, Ersatzteilen und Service.",
+  "interessen": [
+    "Hybridautos (HEV) und mehr Elektroautos",
+    "Robotik als neues Geschäftsfeld (Toyota Robotics ab Januar 2027)",
+    "Service- und Wertschöpfungsketten-Geschäft (Finanzierung, Teile, Gebrauchtwagen)",
+    "Neue Modelle für China, Asien und den Globalen Süden",
+    "Aktienrückkäufe und höhere Kapitaleffizienz"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Toyota will vom Autobauer zur \"Mobilitätsfirma\" werden: mehr Gewinn aus Service, Finanzierung und Teilen (für das laufende Geschäftsjahr plant Toyota hier plus 150 Mrd. Yen) und Robotik als neues Kerngeschäft. Dazu soll die Kapitalrendite (ROE) steigen, mit stabil wachsender Dividende und flexiblen Aktienrückkäufen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im ersten Halbjahr (April–September 2026) stieg der operative Gewinn um rund 0,2 Bio. auf 2,2 Bio. Yen. Die Jahresprognose wurde von 3,4 auf 3,9 Bio. Yen angehoben, die Verkaufsprognose für Toyota und Lexus aber von 10,5 auf 10,3 Mio. Fahrzeuge gesenkt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Toyota hat 510 Mrd. Yen für Beteiligungen an Zukunftstechnik zugesagt (u. a. KI, Robotik, Halbleiter, Raumfahrt). Das Stammwerk Motomachi wird von 2029 bis 2033 grundlegend umgebaut.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://tribune.net.ph/2026/12/27/toyota-to-overhaul-motomachi-plant",
+          "titel": "Toyota to overhaul Motomachi plant (Daily Tribune)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kenta Kon ist Präsident und Chef, Koji Sato wurde Vize-Chairman. Zum 1. Januar 2027 bekommen Nordamerika (Mark Templin), China und Asien neue Regionalchefs; Chairman Akio Toyoda leitet eine neue Gruppe für Ausbildung und Firmenphilosophie.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex991.htm",
+          "titel": "TMC Announces Changes to Organizational Structure and Executive Positions (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Toyota kaufte per öffentlichem Angebot eigene Aktien zu 2.725 Yen zurück (abgeschlossen am 7. Dezember) und erhöhte den Rückkaufrahmen auf 1,3 Bio. Yen. Mit Nissan laufen laut Reuters Gespräche über Motoren und Hybridtechnik; eine Kapitalbeteiligung plant Toyota laut Sprecher nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526490197/d182016dex991.htm",
+          "titel": "Notice Concerning Results of Tender Offer for Own Shares (Unternehmensmitteilung, SEC 6-K)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html",
+          "titel": "Toyota and Nissan reportedly in talks on engine cooperation (CNBC/Reuters)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Kein Stellenabbau gefunden. Für den Umbau des Werks Motomachi werden rund 1.200 Beschäftigte in andere japanische Werke versetzt.",
+      "quellen": [
+        {
+          "url": "https://tribune.net.ph/2026/12/27/toyota-to-overhaul-motomachi-plant",
+          "titel": "Toyota to overhaul Motomachi plant (Daily Tribune)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Im ersten Halbjahr verkaufte Toyota 231.000 reine Elektroautos (Vorjahr 101.000) und 2,45 Mio. Hybride (plus 8 %). In China sollen weitere dort entwickelte Elektro-Modelle folgen, ab Januar 2027 startet die Einheit Toyota Robotics.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex991.htm",
+          "titel": "TMC Announces Changes to Organizational Structure and Executive Positions (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Anfang November hob Toyota die Gewinnprognose an. Im Dezember folgten Rückrufe von rund 122.000 Tundra- und Sequoia-Fahrzeugen in den USA wegen möglicher Motorschäden sowie Berichte über Motoren-Gespräche mit Nissan.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/toyota-recalls-122-000-vehicles-204700886.html",
+          "titel": "Toyota recalls 122,000 vehicles as owners await an engine fix (Yahoo Finance)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html",
+          "titel": "Toyota and Nissan reportedly in talks on engine cooperation (CNBC/Reuters)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Keine großen neuen Klagen gefunden, aber Qualitätsprobleme: In den USA ruft Toyota rund 122.000 Fahrzeuge wegen Fertigungsresten im Motor und etwa 25.000 wegen fehlerhafter Nockenwellen zurück; für das erste Problem gibt es noch keine Lösung.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/toyota-recalls-122-000-vehicles-204700886.html",
+          "titel": "Toyota recalls 122,000 vehicles as owners await an engine fix (Yahoo Finance)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "In China fielen die Verkäufe von Toyota und Lexus im ersten Halbjahr auf 685.000 Fahrzeuge (Vorjahr 914.000), ein Minus von rund 25 %. In Nordamerika belasten Zölle das Ergebnis.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Toyota nennt zollbedingte Verluste in Nordamerika; die Zollkosten fallen inzwischen aber geringer aus als zuvor angenommen. Die Lage im Nahen Osten belastete das Halbjahresergebnis zusätzlich, unter anderem über teurere Rohstoffe.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Chinesische Elektroauto-Hersteller wie BYD nehmen japanischen Autobauern Marktanteile in Südostasien, Europa und anderswo ab. Toyota antwortet mit schnellerer Entwicklung in China, einer gemeinsamen Plattform für alle Antriebe und mehr Automatisierung.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html",
+          "titel": "Toyota and Nissan reportedly in talks on engine cooperation (CNBC/Reuters)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das Geschäftsjahr bis März 2027 erwartet Toyota 53,5 Bio. Yen Umsatz und 3,9 Bio. Yen operativen Gewinn (Vorjahr 3,77 Bio.). Die Dividende soll auf 100 Yen je Aktie steigen (plus 5 Yen).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Morningstar stufte Toyota Anfang Dezember auf Kaufen hoch (Meldung vom 2. Dezember); ein Kursziel wurde dazu nicht genannt.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/toyota-motor-stock-morningstar-upgrades-rating-to-buy/70576174",
+          "titel": "Toyota Motor stock: Morningstar upgrades rating to Buy (ad-hoc-news)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Toyota verdient trotz Zöllen mehr als geplant, gibt viel Geld an Aktionäre zurück und investiert in Robotik und Elektroautos. Dem stehen der starke Absatzeinbruch in China, chinesische Elektroauto-Konkurrenz, Zölle in Nordamerika und Rückrufe gegenüber – Chancen und Risiken halten sich etwa die Waage, daher neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
+          "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (Unternehmensmitteilung, SEC 6-K Exhibit 99.3)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/toyota-recalls-122-000-vehicles-204700886.html",
+          "titel": "Toyota recalls 122,000 vehicles as owners await an engine fix (Yahoo Finance)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html",
+          "titel": "Toyota and Nissan reportedly in talks on engine cooperation (CNBC/Reuters)",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet; die Kernzahlen stehen in der Halbjahrespräsentation (SEC 6-K) und den übrigen Quellen. Drei Zahlen waren nur errechnet oder einem Teilposten zugeordnet und wurden umgeschrieben; das Gesamturteil wurde auf neutral gesenkt, weil China-Einbruch, Konkurrenz, Zölle und Rückrufe die positiven Punkte aufwiegen.",
+    "gestrichen": [
+      {
+        "aussage": "Operativer Gewinn im Halbjahr um 185 Mrd. auf 2,19 Bio. Yen gestiegen",
+        "grund": "185 Mrd. nur selbst errechnet; Quelle nennt 2,2 Bio. Yen (+0,2 Bio.) – umgeschrieben"
+      },
+      {
+        "aussage": "Service-Gewinn plus rund 150 Mrd. Yen pro Jahr",
+        "grund": "Quelle nennt +150 Mrd. Yen nur als Posten der Prognose für das laufende Jahr, nicht als jährliches Ziel – umgeschrieben"
+      },
+      {
+        "aussage": "Nahost-Lage kostete im Halbjahr rund 85 Mrd. Yen",
+        "grund": "85 Mrd. ist nur ein Teilposten; weitere Nahost-Belastungen stecken in den Rohstoffkosten – Zahl gestrichen"
+      },
+      {
+        "aussage": "Gesamturteil +1",
+        "grund": "Mittel der geprüften Bereiche nur knapp über 0; Risiken wiegen die Stärken auf – auf 0 gesetzt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "ticker": "QCOM",
+  "name": "QUALCOMM",
+  "stand": "2026-12-28",
+  "kurzprofil": "Qualcomm entwickelt Chips (Snapdragon) vor allem für Smartphones, aber zunehmend auch für Autos, PCs, Geräte im Internet der Dinge und KI-Rechenzentren. Zusätzlich verdient die Firma viel Geld mit Lizenzgebühren für ihre Mobilfunk-Patente.",
+  "interessen": [
+    "KI-Rechenzentren (Zusammenarbeit mit Amazon)",
+    "Auto-Chips und autonomes Fahren (Snapdragon Ride, aiMotive)",
+    "Internet der Dinge",
+    "PC-Chips (Snapdragon X2)",
+    "Patent-Lizenzen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Qualcomm will weniger von Handys abhängen: Der Umsatz außerhalb von Handys soll im Geschäftsjahr 2027 um mehr als 60 % wachsen. Das Ziel von 5 Mrd. US-Dollar Umsatz mit Rechenzentren im Geschäftsjahr 2027 wurde bestätigt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+          "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results - Qualcomm (Pressemitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im Geschäftsjahr 2026 sank der Umsatz um 3 % auf 43,1 Mrd. US-Dollar, der bereinigte Gewinn je Aktie um 12 % auf 10,54 US-Dollar. Das 4. Quartal lag am oberen Ende der Prognose, und Auto-Chips erreichten erstmals 2 Mrd. US-Dollar in einem Quartal (+89 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+          "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results - Qualcomm (Pressemitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen im Geschäftsjahr 2026 auf rund 10,2 Mrd. US-Dollar (24 % vom Umsatz, Vorjahr 9,0 Mrd.). Der Anstieg kam vor allem von der Entwicklung neuer Verbindungs- und Chip-Technik.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "titel": "QUALCOMM Incorporated Form 10-K for the fiscal year ended September 27, 2026 - Qualcomm (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Cristiano Amon bleibt Chef. Er und Finanzchef Akash Palkhiwala erhalten Sonderprämien in Aktien (Zielwert 50 bzw. 15 Mio. US-Dollar), die nur bei außergewöhnlich starker Wertsteigerung für die Aktionäre etwas wert sind.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/qcom-20261120.htm",
+          "titel": "Qualcomm Form 8-K Item 5.02: Value Creation Awards for CEO Cristiano Amon and CFO Akash Palkhiwala - Qualcomm (Börsenmitteilung)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Im Dezember 2026 schloss Qualcomm den Kauf von aiMotive (Software für autonomes Fahren) von Stellantis ab. Der Kauf von Alphawave (Rechenzentrums-Technik) für rund 2,3 Mrd. US-Dollar war im Dezember 2025 abgeschlossen worden.",
+      "quellen": [
+        {
+          "url": "https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon",
+          "titel": "Qualcomm Completes aiMotive Acquisition, Building on Snapdragon Ride's Comprehensive ADAS and Automated Driving Portfolio - Qualcomm (Pressemitteilung)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis",
+          "titel": "Qualcomm buys aiMotive as Stellantis hands off its self-driving tech - The Next Web",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "titel": "QUALCOMM Incorporated Form 10-K for the fiscal year ended September 27, 2026 - Qualcomm (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Qualcomm baut weltweit Stellen ab, weil weniger Smartphone-Chips verkauft werden; in Kalifornien fallen laut The Register mehr als 500 Stellen weg. Bei der übernommenen Alphawave sollen rund 5 % der Mitarbeiter gehen, obwohl zuvor keine großen Kürzungen geplant waren.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/articles/qualcomm-announces-5-job-cuts-213328454.html",
+          "titel": "Qualcomm announces 5% job cuts due to fall in smartphone chip sales - Yahoo Finance (dpa)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+          "titel": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover - The Register",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Qualcomm vereinbarte eine Zusammenarbeit über mehrere Chip-Generationen mit Amazon für KI-Rechenzentren. Die Lizenzverträge mit Apple, Huawei und Transsion wurden langfristig verlängert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+          "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results - Qualcomm (Pressemitteilung)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Mitte Dezember schloss die Aktie so tief wie seit Juli nicht mehr und lag 40,9 % unter ihrem Rekord; Analysten senken die Gewinnschätzungen. Dazu kamen Stellenabbau-Meldungen und am 15. Dezember der Abschluss des aiMotive-Kaufs.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/",
+          "titel": "Qualcomm Stock Hits Its Lowest Since July - 24/7 Wall St.",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/qualcomm-announces-5-job-cuts-213328454.html",
+          "titel": "Qualcomm announces 5% job cuts due to fall in smartphone chip sales - Yahoo Finance (dpa)",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon",
+          "titel": "Qualcomm Completes aiMotive Acquisition, Building on Snapdragon Ride's Comprehensive ADAS and Automated Driving Portfolio - Qualcomm (Pressemitteilung)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Der lange Lizenzstreit mit Arm läuft weiter; im Oktober 2026 entschied eine Jury, dass Arm Pflichten aus dem Lizenzvertrag mit Qualcomm verletzt hat. Qualcomm hat für laufende Verfahren keine Rückstellungen gebildet, weil Verluste nicht wahrscheinlich seien.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "titel": "QUALCOMM Incorporated Form 10-K for the fiscal year ended September 27, 2026 - Qualcomm (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China (mit Hongkong) brachte im Geschäftsjahr 2026 42 % des Umsatzes. Apple und Samsung lieferten jeweils mindestens 10 % des Umsatzes, und Apple setzt zunehmend eigene Modems ein.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "titel": "QUALCOMM Incorporated Form 10-K for the fiscal year ended September 27, 2026 - Qualcomm (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Handelsstreit und Exportregeln zwischen den USA und China sind ein großes Risiko, weil chinesische Kunden auf eigene Chips umsteigen könnten. Die USA verschärfen gerade erneut die Exportregeln für Chips nach China.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "titel": "QUALCOMM Incorporated Form 10-K for the fiscal year ended September 27, 2026 - Qualcomm (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+          "titel": "How new US chip export controls would impact China and the world - AP News",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": -1,
+      "text": "Apple ersetzt Qualcomm-Modems durch eigene Chips, und Arm ist selbst zum Chip-Anbieter und damit Konkurrenten geworden. KI-Rechenzentren und Autos sind neue Chancen, müssen den Rückgang bei Handys aber erst ausgleichen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "titel": "QUALCOMM Incorporated Form 10-K for the fiscal year ended September 27, 2026 - Qualcomm (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/",
+          "titel": "Qualcomm Stock Hits Its Lowest Since July - 24/7 Wall St.",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": -1,
+      "text": "Für das 1. Quartal des Geschäftsjahres 2027 erwartet Qualcomm 10,4–11,2 Mrd. US-Dollar Umsatz und einen bereinigten Gewinn je Aktie von 2,15–2,35 US-Dollar. Steigende Kosten für Speicher und Fertigung belasten; Preiserhöhungen sollen erst im 2. Halbjahr voll wirken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+          "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results - Qualcomm (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/",
+          "titel": "Qualcomm Stock Hits Its Lowest Since July - 24/7 Wall St.",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Das mittlere Kursziel der Analysten liegt laut 24/7 Wall St. bei 185,43 US-Dollar. Die Gewinnschätzungen sinken: In den letzten 30 Tagen wurden 23 Schätzungen gesenkt und nur 6 erhöht.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/",
+          "titel": "Qualcomm Stock Hits Its Lowest Since July - 24/7 Wall St.",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Qualcomm schüttet viel Geld aus (11,7 Mrd. US-Dollar im Geschäftsjahr 2026) und hat neue Wachstumsfelder bei Autos und Rechenzentren. Dagegen stehen das schrumpfende Handy-Geschäft, hohe Abhängigkeit von China, Apples Abschied und Stellenabbau; Chancen und Risiken halten sich die Waage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+          "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results - Qualcomm (Pressemitteilung)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+          "titel": "QUALCOMM Incorporated Form 10-K for the fiscal year ended September 27, 2026 - Qualcomm (Geschäftsbericht)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/15/qualcomm-stock-hits-its-lowest-since-july/",
+          "titel": "Qualcomm Stock Hits Its Lowest Since July - 24/7 Wall St.",
+          "datum": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle übrigen Zahlen stehen in den geöffneten Quellen (Quartalsmitteilung, SEC 10-K und 8-K, Qualcomm-Pressemitteilung, dpa, The Register, 24/7 Wall St., AP). Der aiMotive-Abschluss ist jetzt mit der Qualcomm-Pressemitteilung vom 15.12.2026 belegt; Aussagen nur aus AD HOC NEWS, TipRanks und TIKR wurden gestrichen. Gesamturteil 0 bleibt (Mittel der Bereiche etwa −0,1).",
+    "gestrichen": [
+      {
+        "aussage": "Quelle AD HOC NEWS zum aiMotive-Abschluss",
+        "grund": "schwache Quelle; ersetzt durch Qualcomm-Pressemitteilung und The Next Web (beide 15.12.2026)"
+      },
+      {
+        "aussage": "Der Abschluss des aiMotive-Kaufs brachte kurz Erholung (Kursplus 8,86 % laut AD HOC NEWS)",
+        "grund": "Kursreaktion nur bei AD HOC NEWS belegt; Satz ohne Kursaussage umgeschrieben"
+      },
+      {
+        "aussage": "Tigress Financial bleibt bei 'Kaufen' und hebt Kursziel von 280 auf 285 US-Dollar; Analysten-Mehrheit laut TipRanks nur 'Halten'",
+        "grund": "nur TipRanks, TIKR und AD HOC NEWS; Benzinga-Seite gesperrt (403); ersetzt durch Kursziel-Mittel und Schätzungs-Änderungen aus 24/7 Wall St."
+      },
+      {
+        "aussage": "Quelle TIKR via Yahoo Finance ('Handset Revenue Fell 26%', 08.12.2026) in fünf Bereichen",
+        "grund": "schwache Quelle (TIKR); die Aussagen sind bereits durch Quartalsmitteilung und 10-K belegt"
+      }
+    ]
+  }
+}

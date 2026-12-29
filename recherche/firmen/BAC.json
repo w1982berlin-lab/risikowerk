@@ -1,0 +1,350 @@
+{
+  "ticker": "BAC",
+  "name": "Bank of America",
+  "stand": "2026-12-28",
+  "kurzprofil": "Bank of America ist die zweitgrößte Bank der USA. Geld verdient sie mit Zinsen aus Krediten und Einlagen von Privat- und Firmenkunden, mit Vermögensverwaltung (Merrill) sowie mit Investmentbanking und Handel.",
+  "interessen": [
+    "Finanzierung von Rechenzentren und Stromversorgung (Ziel 250 Mrd. US-Dollar)",
+    "KI im Bankbetrieb (Erica) und Cybersicherheit",
+    "Vermögensverwaltung für mehr Kunden",
+    "Beteiligung an Jio Credit in Indien",
+    "Effizienz mit weniger Mitarbeitern"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "CEO Brian Moynihan will bis Juli 2027 rund 250 Mrd. US-Dollar Finanzierung für Strom, Rechenzentren und Netze erreichen und 5 Millionen Bestandskunden zu Vermögensverwaltungs-Kunden machen. Dabei setzt die Bank breit auf KI.",
+      "quellen": [
+        {
+          "url": "https://www.tikr.com/blog/bank-of-americas-ceo-targets-250-billion-of-data-center-and-power-financing-its-growth-now-rides-on-ai",
+          "titel": "Bank of America’s CEO Targets “$250 Billion” of Data Center and Power Financing. Its Growth Now Rides on AI - TIKR.com",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://app.dealroom.co/news/note/bank-of-america-touts-250b-fund-to-finance-ai-infrastructure",
+          "titel": "Bank of America touts $250B fund to finance AI infrastructure - Dealroom",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://observer.com/2026/11/brian-moynihan-bank-of-america-wealth-ai-growth/",
+          "titel": "Brian Moynihan’s Next Growth Play: Turning 5 Million Bank of America Customers Into Wealth Clients - Observer",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/806/10611/earnings_release/The+Press+Release_3Q26_ADA.pdf",
+          "titel": "Bank of America Reports 3Q26 Net Income of $6.9 Billion; EPS of $0.91 - Bank of America (Pressemitteilung)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": -1,
+      "text": "Im 3. Quartal fiel der Gewinn um 17 % auf 6,9 Mrd. US-Dollar, auch wegen einer Strafe von 1,2 Mrd. US-Dollar; Umsatz (30,0 Mrd., +3 %) und Gewinn lagen unter den Erwartungen. Rivalen wie Goldman Sachs schnitten besser ab.",
+      "quellen": [
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/806/10611/earnings_release/The+Press+Release_3Q26_ADA.pdf",
+          "titel": "Bank of America Reports 3Q26 Net Income of $6.9 Billion; EPS of $0.91 - Bank of America (Pressemitteilung)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.ft.com/content/a82b4275-6519-4142-b1df-e74c66ead877?syn-25a6b1a6=1",
+          "titel": "Bank of America profits drop 17% after $1.2bn money laundering fine - Financial Times",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.reuters.com/business/finance/bank-america-profit-hurt-by-12-billion-fine-over-anti-money-laundering-2026-10-14/",
+          "titel": "BofA misses profit estimates on trading weakness, books $1.2 billion charge - Reuters",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://fortune.com/2026/10/15/what-jpmorgan-and-bofas-earnings-miss-and-goldmans-tk-blowout-quarter-say-about-the-state-of-the-economy/",
+          "titel": "Wall Street’s earnings split: Goldman’s $18.7 billion blowout quarter—and why JPMorgan and BofA fell short - Fortune",
+          "datum": "2026-10-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Die Bank gibt mehr für KI und Cybersicherheit aus; laut Bank nutzen über 200.000 Mitarbeiter KI-Werkzeuge. Moynihan sagt, KI bringt Nutzen, die Abwehr gegen KI-Angriffe koste aber viel.",
+      "quellen": [
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/806/10611/earnings_release/The+Press+Release_3Q26_ADA.pdf",
+          "titel": "Bank of America Reports 3Q26 Net Income of $6.9 Billion; EPS of $0.91 - Bank of America (Pressemitteilung)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/why-bank-america-bac-spending-042147947.html",
+          "titel": "Why Is Bank Of America (BAC) Spending More On AI And Cybersecurity? - Yahoo Finance",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+          "titel": "BofA’s Moynihan: AI delivers, but defending against it costs - Banking Dive",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.forbes.com/sites/randybean/2026/12/09/bank-of-america-is-using-ai-to-enhance-client-experience-and-workforce-efficiency/",
+          "titel": "How Bank Of America Is Putting AI To Work Across Its $191 Billion Business - Forbes",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": -1,
+      "text": "Laut Wall Street Journal fragen einige Investoren und Manager, ob CEO Moynihan (seit 17 Jahren im Amt) gehen sollte, weil die Bank langsamer wächst als Rivalen. Ein Nachfolger ist nicht benannt.",
+      "quellen": [
+        {
+          "url": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5",
+          "titel": "Exclusive | Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go - WSJ",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508",
+          "titel": "Bank of America CEO Brian Moynihan Faces Investor Pressure Over Lagging Stock Returns - Barron's",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.wfae.org/business/2026-12-10/is-it-time-for-brian-moynihan-to-go-some-bofa-executives-and-investors-wonder-aloud",
+          "titel": "Is it time for Brian Moynihan to go? Some BofA executives and investors wonder — aloud - WFAE",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Die indische Wettbewerbsbehörde genehmigte den Kauf von bis zu 49,9 % an Jio Credit (bis zu 18.268 Crore Rupien, rund 1,9 Mrd. US-Dollar).",
+      "quellen": [
+        {
+          "url": "https://m.economictimes.com/industry/banking/finance/banking/competition-regulator-approves-bank-of-america-acquisition-of-jio-financial-stake/articleshow/136766373.cms",
+          "titel": "Competition regulator approves Bank of America acquisition of Jio Financial stake - The Economic Times",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.nasdaq.com/articles/bank-america-gets-nod-19b-jio-credit-deal-whats-next",
+          "titel": "Bank of America Gets Nod for $1.9B Jio Credit Deal: What's Next? - Nasdaq",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Die Bank beendet 2026 mit rund 3.000 Mitarbeitern weniger und erwartet wegen KI weitere Kürzungen. Für die Kosten gut, für Beschäftigte schlecht.",
+      "quellen": [
+        {
+          "url": "https://www.bizjournals.com/charlotte/news/2026/12/10/bank-of-america-employee-attrition-ai-jobs-banking.html",
+          "titel": "Bank of America to end 2026 with 3,000 fewer employees - The Business Journals",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.charlotteobserver.com/news/business/article318396969.html",
+          "titel": "Wells Fargo, Bank of America CEOs expect more job cuts: ‘We believe in AI out to the wazoo’ - Charlotte Observer",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Bank of America erhöht 2027 einige Gebühren und hält ein Patent, das das XRP Ledger zur Identitätsprüfung nutzt. Neue Großprodukte wurden nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.freep.com/story/money/personal-finance/susan-tompor/2026/12/03/bank-of-america-customers-to-see-big-hike-in-overdraft-fees-in-2027/93016196007/",
+          "titel": "Bank of America raises key fees in 2027. How to avoid paying them - Detroit Free Press",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.biggo.com/news/97ff412d-cd2d-4de9-9b39-64015f3a420b",
+          "titel": "Bank of America Secures Patent Naming XRP Ledger as Identity Check in AI Resource System - BigGo Finance",
+          "datum": "2026-12-06"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Strafe wegen Geldwäsche-Mängeln, schwaches Quartal, Druck auf den CEO und Verkäufe durch Berkshire Hathaway. Positiv: Die Fed verlangt kein zusätzliches Kapital von 9,1 Mrd. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/bank-of-america-stock-sinks-as-12-billion-fine-weighs-on-q3-earnings-200618341.html",
+          "titel": "Bank of America stock sinks as $1.2 billion fine weighs on Q3 earnings - Yahoo Finance",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.reuters.com/legal/legalindustry/berkshire-lowers-bank-america-capital-one-stakes-2026-11-16/",
+          "titel": "Berkshire lowers Bank of America, Capital One stakes, adds to Delta - Reuters",
+          "datum": "2026-11-16"
+        },
+        {
+          "url": "https://www.bizjournals.com/charlotte/news/2026/12/22/bank-of-america-jpmorgan-capital-surcharges-fed.html",
+          "titel": "Bank of America avoids $9.1B capital increase after Fed decision - The Business Journals",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -2,
+      "text": "Die US-Behörde FinCEN verhängte 1,2 Mrd. US-Dollar Strafe wegen Geldwäsche-Mängeln; Senatorin Warren fordert Strafermittlungen, Anleger klagen. Dazu zahlen die Bank und andere Banken zusammen 408 Mio. US-Dollar im Kommunalanleihen-Fall, und es gibt einen Vergleich wegen ungewollt eröffneter Konten.",
+      "quellen": [
+        {
+          "url": "https://www.americanbanker.com/news/what-banks-can-learn-from-fincens-penalty-against-bofa",
+          "titel": "What banks can learn from Fincen’s penalty against BofA - American Banker",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/10/29/warren-bank-of-america-criminal-probe.html",
+          "titel": "Warren urges DOJ criminal probe of Bank of America over anti-money-laundering violations - CNBC",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.cutoday.info/site/Fresh-Today/Bank-Of-America-Hit-With-Two-Class-Actions-Following-1.2-Billion-Money-Laundering-Penalty",
+          "titel": "Bank Of America Hit With Two Class Actions Following $1.2 Billion Money Laundering Penalty - CU Today",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.reuters.com/business/finance/bank-america-others-pay-408-million-us-cities-municipal-bonds-case-2026-12-15/",
+          "titel": "Bank of America, others to pay $408 million to US cities in municipal bonds case - Reuters",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.bankingdive.com/news/bofa-bank-of-america-to-settle-fake-accounts-lawsuit-2023/874495/",
+          "titel": "BofA to settle fake-accounts lawsuit - Banking Dive",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/806/10611/earnings_release/The+Press+Release_3Q26_ADA.pdf",
+          "titel": "Bank of America Reports 3Q26 Net Income of $6.9 Billion; EPS of $0.91 - Bank of America (Pressemitteilung)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Die Bank hängt vor allem von der US-Wirtschaft und den Zinsen ab; Moynihan sagt, manche Deals verschieben sich ins Jahr 2027. Großaktionär Berkshire verkauft weiter Aktien.",
+      "quellen": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-16/bofa-s-moynihan-says-some-deals-are-getting-pushed-into-2027",
+          "titel": "BofA’s Moynihan Says Some Deals Are Getting Pushed Into 2027 - Bloomberg.com",
+          "datum": "2026-11-16"
+        },
+        {
+          "url": "https://www.tradingview.com/news/gurufocus:b0cd8721c094b:0-bank-of-america-stocks-move-lower-as-berkshire-cuts-stake-another-5-7/",
+          "titel": "Bank of America Stocks Move Lower as Berkshire Cuts Stake Another 5.7% - TradingView",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Trump-Regierung wirft der Bank politisches 'Debanking' vor. Positiv: Die Kapitalanforderungen bleiben vor einer neuen Regel unverändert.",
+      "quellen": [
+        {
+          "url": "https://www.charlotteobserver.com/news/business/article318683477.html",
+          "titel": "Trump administration accuses Bank of America and Wells Fargo of political ‘debanking’ - Charlotte Observer",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f",
+          "titel": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule - WSJ",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Konkurrenten wie JPMorgan und Goldman Sachs haben zuletzt besser abgeschnitten. KI nutzt die Bank breit, sie erhöht aber auch die Kosten für Cybersicherheit.",
+      "quellen": [
+        {
+          "url": "https://fortune.com/2026/10/15/what-jpmorgan-and-bofas-earnings-miss-and-goldmans-tk-blowout-quarter-say-about-the-state-of-the-economy/",
+          "titel": "Wall Street’s earnings split: Goldman’s $18.7 billion blowout quarter—and why JPMorgan and BofA fell short - Fortune",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+          "titel": "BofA’s Moynihan: AI delivers, but defending against it costs - Banking Dive",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Eine Gesamt-Prognose für Umsatz und Gewinn gibt die Bank nicht; in der Q3-Präsentation erwartet sie eine robuste US-Wirtschaft. Für das 4. Quartal rechnet sie laut Bericht mit rund 10 % weniger Investmentbanking-Gebühren, manche Deals verschieben sich ins Jahr 2027.",
+      "quellen": [
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/806/10611/presentation/The+Presentation+Materials_3Q26_ADA.pdf",
+          "titel": "Bank of America 3Q26 Presentation Materials - Bank of America",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.nasdaq.com/articles/bank-america-projects-q4-ib-fees-decline-10-whats-next",
+          "titel": "Bank of America Projects Q4 IB Fees to Decline 10%: What's Next? - Nasdaq",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-16/bofa-s-moynihan-says-some-deals-are-getting-pushed-into-2027",
+          "titel": "BofA’s Moynihan Says Some Deals Are Getting Pushed Into 2027 - Bloomberg.com",
+          "datum": "2026-11-16"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Nach Q3 senkten Analysten ihre Schätzungen; Morgan Stanley passte das Kursziel an. Morningstar hält die Reaktion auf die Strafe für übertrieben und sieht einen Einstiegspunkt.",
+      "quellen": [
+        {
+          "url": "https://www.benzinga.com/news/26/10/62393957/bank-of-america-analysts-slash-their-forecasts-following-weak-q3-results",
+          "titel": "Bank of America Analysts Slash Their Forecasts Following Weak Q3 Results - Benzinga",
+          "datum": "2026-10-15"
+        },
+        {
+          "url": "https://www.thestreet.com/investing/morgan-stanley-resets-bank-of-america-stock-price-target",
+          "titel": "Morgan Stanley resets Bank of America stock price target - TheStreet",
+          "datum": "2026-12-06"
+        },
+        {
+          "url": "https://www.morningstar.com/stocks/bank-america-earnings-market-overreaction-regulatory-fine-provides-solid-entry-point",
+          "titel": "Bank of America Earnings: Market Overreaction to Regulatory Fine Provides a Solid Entry Point - Morningstar",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": -1,
+      "text": "Große, solide Bank, aber zurzeit mit Problemen: Geldwäsche-Strafe und Klagen, schwächeres Quartal als Rivalen, Druck auf den CEO und Aktienverkäufe durch Berkshire. Positiv sind unveränderte Kapitalregeln und der Wachstumsplan bei Rechenzentren.",
+      "quellen": [
+        {
+          "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/806/10611/earnings_release/The+Press+Release_3Q26_ADA.pdf",
+          "titel": "Bank of America Reports 3Q26 Net Income of $6.9 Billion; EPS of $0.91 - Bank of America (Pressemitteilung)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.ft.com/content/a82b4275-6519-4142-b1df-e74c66ead877?syn-25a6b1a6=1",
+          "titel": "Bank of America profits drop 17% after $1.2bn money laundering fine - Financial Times",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5",
+          "titel": "Exclusive | Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go - WSJ",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://www.tradingview.com/news/gurufocus:b0cd8721c094b:0-bank-of-america-stocks-move-lower-as-berkshire-cuts-stake-another-5-7/",
+          "titel": "Bank of America Stocks Move Lower as Berkshire Cuts Stake Another 5.7% - TradingView",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://www.bizjournals.com/charlotte/news/2026/12/22/bank-of-america-jpmorgan-capital-surcharges-fed.html",
+          "titel": "Bank of America avoids $9.1B capital increase after Fed decision - The Business Journals",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "41 Google-Links durch Original-URLs ersetzt; Q3-Zahlen und die 1,2-Mrd.-Strafe mit der Bank-of-America-Pressemitteilung bestätigt, Primärquellen (Pressemitteilung, Präsentation) ergänzt. CEO-Druck über WFAE (zitiert WSJ) bestätigt; Ziele und Klagen präzisiert.",
+    "gestrichen": [
+      "ziele: 'Millionen Kunden' präzisiert auf 5 Millionen (laut Observer)",
+      "klagen: 408 Mio. US-Dollar sind ein gemeinsamer Vergleich mehrerer Banken, nicht der Bank allein",
+      "klagen: 'US-Finanzministerium (FinCEN)' präzisiert auf FinCEN als Behörde"
+    ]
+  }
+}

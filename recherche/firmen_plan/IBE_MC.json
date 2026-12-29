@@ -1,0 +1,236 @@
+{
+  "ticker": "IBE.MC",
+  "name": "Iberdrola",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "EBITDA von rund 18 Mrd. Euro im Jahr 2028",
+      "kategorie": "gewinn",
+      "kennzahl": "EBITDA",
+      "zielwert": "~18 Mrd. EUR",
+      "zahl": 18000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "2024: 15,1 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten 2026 stieg das bereinigte EBITDA um 7 % auf 11,9 Mrd. Euro, und Iberdrola hat die Prognose für 2026 verbessert.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "was": "Regulierte Netz-Vermögensbasis (RAB) von 70 Mrd. Euro bis 2028",
+      "kategorie": "wachstum",
+      "kennzahl": "Regulated Asset Base (RAB)",
+      "zielwert": "70 Mrd. EUR",
+      "zahl": 70000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "2024: ~49 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Ende September 2026 lag die RAB bei 56 Mrd. Euro (+14 %), bis Jahresende sollen es 58 Mrd. Euro sein.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "was": "Netz-Vermögensbasis (RAB) über 90 Mrd. Euro bis 2030",
+      "kategorie": "wachstum",
+      "kennzahl": "Regulated Asset Base (RAB)",
+      "zielwert": ">90 Mrd. EUR",
+      "zahl": 90000000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "9M 2026: ~56 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Die RAB wuchs zuletzt um 14 % in einem Jahr; rund 65 % der RAB 2030 sollen in den USA und Großbritannien liegen.",
+      "quelle": {"url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf", "titel": "Iberdrola Results presentation Nine months 2026", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Mehr als 60 GW installierte Leistung bis 2028, davon 90 % ohne Emissionen",
+      "kategorie": "produktion",
+      "kennzahl": "Installierte Leistung",
+      "zielwert": ">60 GW",
+      "zahl": 60,
+      "einheit": "GW",
+      "zieljahr": 2028,
+      "ausgang": "Plan: bis zu 9,5 GW Zubau bis 2028",
+      "status": "auf_kurs",
+      "status_grund": "In den ersten 9 Monaten 2026 kamen über 2.300 MW neu dazu, im 4. Quartal sollen weitere 1.500 MW folgen.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "was": "Mehr als 15 GW neue Kraftwerks-Leistung von 2025 bis 2030",
+      "kategorie": "produktion",
+      "kennzahl": "Neue Leistung 2025-2030",
+      "zielwert": ">15 GW",
+      "zahl": 15,
+      "einheit": "GW",
+      "zieljahr": 2030,
+      "ausgang": "2025 bis 9M 2026: 5,0 GW installiert",
+      "status": "auf_kurs",
+      "status_grund": "5,0 GW sind schon gebaut und 3,8 GW sind im Bau, also rund 60 % des Ziels.",
+      "quelle": {"url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf", "titel": "Iberdrola Results presentation Nine months 2026", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Nettogewinn 2026 soll um mehr als 10 % wachsen",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum Nettogewinn 2026",
+      "zielwert": ">10 %",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "9M 2026: bereinigter Nettogewinn 5.141 Mio. EUR (+9 %)",
+      "status": "auf_kurs",
+      "status_grund": "Der berichtete Nettogewinn stieg nach 9 Monaten um 10 % auf 5.816 Mio. Euro, ohne Währungseffekte wuchs der bereinigte Gewinn um 13 %.",
+      "quelle": {"url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf", "titel": "Iberdrola Results presentation Nine months 2026", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Bereinigter Nettogewinn soll in den nächsten 5 Jahren im Schnitt um 10 % pro Jahr wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Ø Wachstum bereinigter Nettogewinn",
+      "zielwert": "Ø 10 % pro Jahr",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2031,
+      "ausgang": "9M 2026: bereinigter Nettogewinn +9 %",
+      "status": "unklar",
+      "status_grund": "Neues Ziel aus Oktober 2026; Details sollen erst am Kapitalmarkttag im März 2027 kommen.",
+      "quelle": {"url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf", "titel": "Iberdrola Results presentation Nine months 2026", "datum": "2026-10-21"}
+    },
+    {
+      "was": "65 bis 75 % des Gewinns an Aktionäre, Mindestdividende 0,64 Euro je Aktie, fast 20 Mrd. Euro Dividenden 2025-2028",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote / Mindestdividende",
+      "zielwert": "65-75 %, mind. 0,64 EUR/Aktie",
+      "zahl": 0.64,
+      "einheit": "EUR je Aktie",
+      "zieljahr": 2028,
+      "ausgang": "Zwischendividende 2025: 0,253 EUR",
+      "status": "auf_kurs",
+      "status_grund": "Die Zwischendividende für 2026 stieg um 8,7 % auf 0,275 Euro je Aktie.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "was": "CO2-neutral bei den eigenen Emissionen (Scope 1) bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "CO2eq-Emissionen Scope 1",
+      "zielwert": "neutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Plan: über 60 GW Leistung, 90 % emissionsfrei bis 2028",
+      "status": "unklar",
+      "status_grund": "Im 9-Monats-Bericht 2026 bestätigt Iberdrola das Ziel für 2030, nennt aber keinen Zwischenstand der Emissionen.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "was": "Kreditrating BBB+ halten",
+      "kategorie": "schulden",
+      "kennzahl": "Rating",
+      "zielwert": "BBB+",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "9M 2025: Nettoschulden 3,3x EBITDA",
+      "status": "auf_kurs",
+      "status_grund": "Iberdrola nennt für 2026 ein solides BBB+-Rating; die Nettoschulden lagen bei 3,4x EBITDA.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "was": "Rendite auf das Eigenkapital bei neuen Netz-Investitionen im Schnitt 9,5 %",
+      "kategorie": "rendite",
+      "kennzahl": "Erwarteter ROE Netze",
+      "zielwert": "9,5 %",
+      "zahl": 9.5,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "Plan 2025-2028",
+      "status": "unklar",
+      "status_grund": "Iberdrola meldet keinen laufenden Wert für diese Netz-Rendite.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "was": "15.000 neue Arbeitsplätze in vier Jahren",
+      "kategorie": "sonstiges",
+      "kennzahl": "Neue Stellen",
+      "zielwert": "15.000",
+      "zahl": 15000,
+      "einheit": "Stellen",
+      "zieljahr": 2028,
+      "ausgang": "Plan 2025-2028",
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand im 9-Monats-Bericht 2026 genannt.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 58000000000,
+      "waehrung": "EUR",
+      "jahr": 2028,
+      "zeitraum": "2025-2028",
+      "text": "Rund 58 Mrd. Euro Brutto-Investitionen in Netze (37 Mrd.) sowie Ökostrom und Kunden (21 Mrd.), vor allem in Großbritannien und den USA.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "art": "forschung",
+      "betrag": 1600000000,
+      "waehrung": "EUR",
+      "jahr": 2028,
+      "zeitraum": "2025-2028",
+      "text": "Iberdrola will in der Planperiode 1,6 Mrd. Euro in Forschung und Entwicklung stecken.",
+      "quelle": {"url": "https://www.iberdrola.com/about-us/iberdrola-strategic-plan", "titel": "Iberdrola Strategic Plan 2025-2028", "datum": "2025-09-24"}
+    },
+    {
+      "art": "dividende",
+      "betrag": 1800000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Zwischendividende für 2026, Zahlung 1. Februar 2027",
+      "text": "Zwischendividende von 0,275 Euro je Aktie, insgesamt höchstens 1,8 Mrd. Euro (Vorjahr 1,7 Mrd.).",
+      "quelle": {"url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-ratifies-payment-total-interim-dividend-0-point-275-per-share-2026", "titel": "Iberdrola ratifies the payment of a total interim dividend of €0.275 per share for 2026", "datum": "2026-12-15"}
+    }
+  ],
+  "termine": [
+    {"datum": "2027-02-01", "genau": true, "art": "sonstiges", "was": "Auszahlung Zwischendividende 0,275 Euro je Aktie (Iberdrola Retribución Flexible)", "quelle": {"url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-ratifies-payment-total-interim-dividend-0-point-275-per-share-2026", "titel": "Iberdrola ratifies the payment of a total interim dividend of €0.275 per share for 2026", "datum": "2026-12-15"}},
+    {"datum": "2027-02-24", "genau": true, "art": "zahlen", "was": "Jahreszahlen 2026", "quelle": {"url": "https://www.iberdrola.com/shareholders-investors/shareholders/shareholders-investors-calendar", "titel": "Iberdrola Shareholders and investors calendar", "datum": "2026-12-29"}},
+    {"datum": "2027-03-01", "genau": false, "art": "kapitalmarkttag", "was": "Kapitalmarkttag mit neuem Strategieplan (März 2027, genauer Tag folgt)", "quelle": {"url": "https://www.iberdrola.com/shareholders-investors/investors/capital-markets-day", "titel": "Iberdrola Capital Markets Day", "datum": "2026-12-29"}},
+    {"datum": "2027-04-28", "genau": true, "art": "zahlen", "was": "Zahlen 1. Quartal 2027", "quelle": {"url": "https://www.iberdrola.com/shareholders-investors/shareholders/shareholders-investors-calendar", "titel": "Iberdrola Shareholders and investors calendar", "datum": "2026-12-29"}},
+    {"datum": "2027-07-21", "genau": true, "art": "zahlen", "was": "Halbjahreszahlen 2027", "quelle": {"url": "https://www.iberdrola.com/shareholders-investors/shareholders/shareholders-investors-calendar", "titel": "Iberdrola Shareholders and investors calendar", "datum": "2026-12-29"}},
+    {"datum": "2027-10-27", "genau": true, "art": "zahlen", "was": "Zahlen 9 Monate 2027", "quelle": {"url": "https://www.iberdrola.com/shareholders-investors/shareholders/shareholders-investors-calendar", "titel": "Iberdrola Shareholders and investors calendar", "datum": "2026-12-29"}}
+  ],
+  "standorte": [
+    {
+      "land": "GB",
+      "ort": "East Anglia THREE (Offshore-Windpark)",
+      "art": "energie",
+      "betrag": 4800000000,
+      "waehrung": "EUR",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Offshore-Windpark mit 1,4 GW zusammen mit Masdar; erster Strom fließt, 85 von 95 Turbinen stehen.",
+      "quelle": {"url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-begins-supplying-power-british-grid-east-anglia-three-offshore-wind-farm", "titel": "Iberdrola begins supplying power to the British grid from East Anglia THREE offshore wind farm", "datum": "2026-12-15"}
+    },
+    {
+      "land": "GR",
+      "ort": "Panachaiko III (Windpark)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Teil eines Kaufs von 403 MW Wind in Griechenland; der 43-MW-Park ist im Bau und soll 2028 in Betrieb gehen.",
+      "quelle": {"url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-doubles-capacity-in-greece-to-847-mw-with-acquisition-of-403-mw-onshore-wind", "titel": "Iberdrola doubles its capacity in Greece to 847 MW with the acquisition of 403 MW of onshore wind", "datum": "2026-12-18"}
+    },
+    {
+      "land": "ES",
+      "ort": "Torrejón-Valdecañas (Pumpspeicher)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Iberdrola treibt das Pumpspeicher-Projekt voran, es soll 15 GWh Speicher liefern.",
+      "quelle": {"url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf", "titel": "Iberdrola Results presentation Nine months 2026", "datum": "2026-10-21"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

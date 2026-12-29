@@ -1,0 +1,159 @@
+{
+  "ticker": "TXN",
+  "name": "Texas Instruments",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 4. Quartal 2026 zwischen 5,80 und 6,30 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q4 2026",
+      "zielwert": "5,80–6,30 Mrd. USD",
+      "zahl": null,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 6,06 Mrd. USD (+28 % zum Vorjahr)",
+      "status": "auf_kurs",
+      "status_grund": "Q3 wuchs breit in Industrie, Auto und Rechenzentren; die Q4-Spanne liegt um das Q3-Niveau.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm", "titel": "TI reports third quarter 2026 financial results and shareholder returns (SEC 8-K, Exhibit 99)", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Gewinn je Aktie im 4. Quartal 2026 zwischen 2,45 und 2,79 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn je Aktie Q4 2026",
+      "zielwert": "2,45–2,79 USD",
+      "zahl": null,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 2,62 USD je Aktie",
+      "status": "auf_kurs",
+      "status_grund": "Q3-Gewinn je Aktie stieg um 77 %; Prognose für Q4 bestätigt das Niveau.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000165/q32026txnex99-eredgar.htm", "titel": "TI reports third quarter 2026 financial results and shareholder returns (SEC 8-K, Exhibit 99)", "datum": "2026-10-21"}
+    },
+    {
+      "was": "Quartalsdividende auf 1,52 USD je Aktie erhöht (6,08 USD pro Jahr, 23. Erhöhung in Folge)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie und Quartal",
+      "zielwert": "1,52 USD",
+      "zahl": 1.52,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "vorher 1,42 USD je Quartal",
+      "status": "erreicht",
+      "status_grund": "Erhöhung um 7 %, erstmals am 10. November 2026 ausgezahlt.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/97476/000095010326014118/dp253473_ex99.htm", "titel": "TI increases dividend 7% to $1.52 per share (SEC 8-K, Exhibit 99)", "datum": "2026-09-17"}
+    },
+    {
+      "was": "Silicon-Labs-Kauf: ca. 450 Mio. USD Einsparungen pro Jahr innerhalb von drei Jahren nach Abschluss (Abschluss 1. Halbjahr 2027, also etwa 2030)",
+      "kategorie": "marge",
+      "kennzahl": "Synergien pro Jahr",
+      "zielwert": "ca. 450 Mio. USD",
+      "zahl": 450,
+      "einheit": "Mio. USD",
+      "zieljahr": 2030,
+      "ausgang": "Kauf noch nicht abgeschlossen",
+      "status": "unklar",
+      "status_grund": "Abschluss wird weiter für das 1. Halbjahr 2027 erwartet; Behörden müssen noch zustimmen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/97476/000119312526036727/d100130dex991.htm", "titel": "Texas Instruments to acquire Silicon Labs (SEC 8-K, Exhibit 99.1)", "datum": "2026-02-04"}
+    },
+    {
+      "was": "Neue Chipfabrik SM1 in Sherman (Texas) startet 2025 die Produktion",
+      "kategorie": "produktion",
+      "kennzahl": "Produktionsstart SM1",
+      "zielwert": "Start 2025",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2025,
+      "ausgang": "Bau begann drei Jahre vorher",
+      "status": "erreicht",
+      "status_grund": "Am 17. Dezember 2025 meldete TI den Produktionsstart in Sherman (SM1).",
+      "quelle": {"url": "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html", "titel": "Texas Instruments plans to invest more than $60 billion to manufacture billions of foundational semiconductors in the U.S.", "datum": "2025-06-18"}
+    },
+    {
+      "was": "90 % der Montage und Prüfung von Chips sollen bis 2030 in eigenen TI-Werken laufen",
+      "kategorie": "produktion",
+      "kennzahl": "Anteil eigene Montage/Prüfung",
+      "zielwert": "90 %",
+      "zahl": 90,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "zweites Montage-/Prüfwerk in Melaka seit November 2025 in Produktion",
+      "status": "unklar",
+      "status_grund": "Das neue Werk in Melaka bringt TI dem Ziel näher; einen Zwischenstand nennt TI nicht.",
+      "quelle": {"url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2025/texas-instruments-opens-its-second-assembly-and-test-factory-in-melaka-malaysia", "titel": "Texas Instruments opens its second assembly and test factory in Melaka, Malaysia", "datum": "2025-11-06"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 60000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "zeitraum": "mehrjährig, sieben Fabriken in Texas und Utah",
+      "text": "TI plant über 60 Mrd. USD für sieben neue Chipfabriken in den USA (Sherman, Richardson, Lehi), mit über 60.000 Arbeitsplätzen.",
+      "quelle": {"url": "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html", "titel": "Texas Instruments plans to invest more than $60 billion to manufacture billions of foundational semiconductors in the U.S.", "datum": "2025-06-18"}
+    },
+    {
+      "art": "investitionen",
+      "betrag": 2000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "TI erwartet 2026 Investitionen (Capex) von 2 bis 3 Mrd. USD; danach je nach Umsatz und Wachstum. Bis Ende September waren es 1,65 Mrd.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm", "titel": "Texas Instruments Form 10-Q Q3 2026", "datum": "2026-10-23"}
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 18560000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "ohne Ablaufdatum (Programme von 2018 und 2022)",
+      "text": "Ende September 2026 durfte TI noch Aktien für rund 18,56 Mrd. USD zurückkaufen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm", "titel": "Texas Instruments Form 10-Q Q3 2026", "datum": "2026-10-23"}
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Geplanter Abschluss der Übernahme von Silicon Labs (ca. 7,5 Mrd. USD) im 1. Halbjahr 2027",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm", "titel": "Texas Instruments Form 10-Q Q3 2026", "datum": "2026-10-23"}
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Sherman, Texas",
+      "art": "werk",
+      "betrag": 40000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Größter TI-Standort: bis zu 40 Mrd. USD für vier 300-mm-Chipfabriken (SM1, SM2 laufen bzw. im Bau; SM3 und SM4 geplant).",
+      "quelle": {"url": "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html", "titel": "Texas Instruments plans to invest more than $60 billion to manufacture billions of foundational semiconductors in the U.S.", "datum": "2025-06-18"}
+    },
+    {
+      "land": "US",
+      "ort": "Lehi, Utah",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Zweite Chipfabrik LFAB2 im Bau, wird mit LFAB1 verbunden.",
+      "quelle": {"url": "https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html", "titel": "Texas Instruments plans to invest more than $60 billion to manufacture billions of foundational semiconductors in the U.S.", "datum": "2025-06-18"}
+    },
+    {
+      "land": "MY",
+      "ort": "Melaka",
+      "art": "werk",
+      "betrag": 5000000000,
+      "waehrung": "MYR",
+      "jahr": 2025,
+      "status": "eroeffnet",
+      "text": "Zweites Montage- und Prüfwerk eröffnet (in Produktion); mögliche Investition bis 5 Mrd. Ringgit, bis zu 500 Arbeitsplätze.",
+      "quelle": {"url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2025/texas-instruments-opens-its-second-assembly-and-test-factory-in-melaka-malaysia", "titel": "Texas Instruments opens its second assembly and test factory in Melaka, Malaysia", "datum": "2025-11-06"}
+    }
+  ],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

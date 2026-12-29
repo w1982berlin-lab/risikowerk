@@ -1,0 +1,271 @@
+{
+  "ticker": "BLK",
+  "name": "BlackRock",
+  "stand": "2026-12-28",
+  "kurzprofil": "BlackRock ist der größte Vermögensverwalter der Welt (15,5 Billionen Dollar verwaltetes Vermögen Ende September 2026) mit den iShares-ETFs, aktiven Fonds und Privatmarkt-Fonds. Geld verdient die Firma vor allem mit Gebühren auf das verwaltete Vermögen und zusätzlich mit ihrer Software-Plattform Aladdin, die Banken, Versicherer und Fonds zur Risiko- und Portfolio-Steuerung mieten.",
+  "interessen": [
+    "Privatmärkte und Privatkredite (HPS, GIP)",
+    "Aladdin-Technik und Daten (Preqin, eFront)",
+    "Neue ETF-Formen für Privatmarkt-Anlagen (ETIF)",
+    "KI-Infrastruktur (Rechenzentren über AI Infrastructure Partnership)",
+    "Krypto- und Token-Produkte (iShares Bitcoin, tokenisierte Fonds)",
+    "Wachstum in Schwellenländern (Kauf von SulAmérica in Brasilien)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Bis 2030 will BlackRock den bereinigten Betriebsgewinn (2024: 8 Mrd. Dollar) und den Börsenwert etwa verdoppeln und den Umsatz auf über 35 Mrd. Dollar steigern; Privatmärkte und Technik (Aladdin) sollen dann über 30 % des Umsatzes bringen. Über einen Marktzyklus gelten als Ziel 5 % organisches Gebührenwachstum und 45 % bereinigte Marge; bei Privatmärkten sollen 2025–2030 insgesamt 400 Mrd. Dollar eingesammelt werden.",
+      "quellen": [
+        {
+          "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+          "titel": "BlackRock 2025 Investor Day Präsentation (Unternehmensunterlage)",
+          "datum": "2025-06-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 lag das organische Gebührenwachstum bei 11 % (Jahresrate) und die bereinigte Marge bei 47,8 % – beide über den Zielen von 5 % und 45 %. In zwölf Monaten flossen 869 Mrd. Dollar neu zu, im Privatmarkt wurden 68 Mrd. Dollar eingesammelt; der Finanzchef nannte im Dezember neun Quartale in Folge über dem Wachstumsziel.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-sees-growth-holding-2027-061207213.html",
+          "titel": "BlackRock Sees Growth Holding Into 2027 as ETF Flows Hit Record Pace (MarketBeat via Yahoo Finance)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "BlackRock hat 2025 den Privatmarkt-Datenanbieter Preqin für rund 3,2 Mrd. Dollar und den Kreditspezialisten HPS gekauft, um Aladdin und das Privatmarkt-Geschäft auszubauen. Die AI Infrastructure Partnership (mit GIP, Microsoft, MGX) hat im 3. Quartal ihre erste Investition getätigt; zusätzlich kaufte BlackRock im Quartal eigene Aktien für 550 Mio. Dollar zurück.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+          "titel": "BlackRock Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Laurence Fink bleibt Chef und Vorsitzender, Robert Kapito Präsident, Martin Small Finanzchef. Im Januar 2026 kam Gregg Lemkau (BDT & MSD) als unabhängiges Mitglied in den Verwaltungsrat (jetzt 19 Mitglieder); einen Chefwechsel gab es nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://ir.blackrock.com/news-and-events/press-releases/press-releases-details/2026/BlackRock-Elects-Gregg-Lemkau-to-Board-of-Directors/default.aspx",
+          "titel": "BlackRock Elects Gregg Lemkau to Board of Directors (Unternehmensmitteilung)",
+          "datum": "2026-01-27"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Am 18. November 2026 kündigte BlackRock den Kauf von SulAmérica Investimentos an, einem brasilianischen Vermögensverwalter mit rund 17 Mrd. Dollar verwaltetem Vermögen; Abschluss ist für 2027 geplant. Die großen Zukäufe HPS und Preqin wurden 2025 abgeschlossen.",
+      "quellen": [
+        {
+          "url": "https://ir.blackrock.com/news-and-events/press-releases/press-releases-details/2026/BlackRock-to-Acquire-SulAmrica-Investimentos-Expanding-Investment-Capabilities-in-Brazil-2026-szoK36ComM/default.aspx",
+          "titel": "BlackRock to Acquire SulAmérica Investimentos, Expanding Investment Capabilities in Brazil (Unternehmensmitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+          "titel": "BlackRock Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Anfang Dezember beantragte BlackRock bei der US-Börsenaufsicht drei Fonds in einer neuen Form (börsengehandelter Intervallfonds, ETIF), die mehr als 15 % in nicht börsennotierte Anlagen stecken darf. Intern läuft seit 2026 die KI-Plattform RockExtract im Aladdin-Datenbereich, die Dokumente in Daten umwandelt; bis 2027 sollen über 80 % der Dokumente durch sie laufen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+          "titel": "BlackRock unveils hybrid ETFs to expand access to private markets (CNBC)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.waterstechnology.com/data-management/7953420/blackrock-builds-ai-platform-to-turn-documents-into-data",
+          "titel": "BlackRock builds AI platform to turn documents into data (WatersTechnology)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Mitte Oktober meldete BlackRock ein Rekord-Vermögen von 15,5 Billionen Dollar und ein Gewinnplus je Aktie (bereinigt) von 38 %. Im November folgte der Brasilien-Zukauf, im Dezember sagte der Finanzchef, die iShares-ETFs hätten bis Ende November Rekord-Zuflüsse von 555 Mrd. Dollar erhalten; gleichzeitig schloss ein Asien-Privatkreditfonds seine Verlängerung ohne neues Geschäft ab.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://ir.blackrock.com/news-and-events/press-releases/press-releases-details/2026/BlackRock-to-Acquire-SulAmrica-Investimentos-Expanding-Investment-Capabilities-in-Brazil-2026-szoK36ComM/default.aspx",
+          "titel": "BlackRock to Acquire SulAmérica Investimentos, Expanding Investment Capabilities in Brazil (Unternehmensmitteilung)",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-sees-growth-holding-2027-061207213.html",
+          "titel": "BlackRock Sees Growth Holding Into 2027 as ETF Flows Hit Record Pace (MarketBeat via Yahoo Finance)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/blackrock-stock-faces-asia-private-credit-setback-as-fund-closes-no-deals/70682245",
+          "titel": "BlackRock stock faces Asia private-credit setback as fund closes no deals (ad-hoc-news)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "BlackRock wehrt sich gegen eine Kartellklage von 13 US-Bundesstaaten (mit State Street und Vanguard), die eine Absprache zur Drosselung der Kohleförderung vorwirft; das Gericht hat die Klage 2025 weitgehend zugelassen. Außerdem klagt BlackRock gegen eine Steuerforderung des Bundesstaats Maine von knapp 28 Mio. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+          "titel": "BlackRock Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+          "titel": "Blackrock doesn't want to pay Maine $28M in taxes (The Maine Monitor)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Rund 6,0 der 7,75 Mrd. Dollar Quartalsumsatz sind Gebühren auf das verwaltete Vermögen; fallende Börsen treffen BlackRock daher direkt. Von den langfristigen Zuflüssen im 3. Quartal (175 Mrd. Dollar) kamen 125 Mrd. Dollar aus Amerika.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Großbritannien hat im November BlackRock Financial Management (Aladdin) als „kritischen Drittanbieter“ für den Finanzsektor eingestuft – damit überwachen Bank of England, PRA und FCA die Plattform direkt. Dazu kommen der Kohle-Kartellstreit mit US-Bundesstaaten und Risiken aus Zöllen und Handelskonflikten, die BlackRock selbst nennt.",
+      "quellen": [
+        {
+          "url": "https://www.jdsupra.com/legalnews/uk-designates-five-further-ctps-3335128/",
+          "titel": "UK Designates Five Further CTPs (A&O Shearman via JD Supra)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+          "titel": "BlackRock Quartalsbericht Q3 2026 (SEC Form 10-Q)",
+          "datum": "2026-11-04"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Mit Aladdin, Preqin und eFront ist BlackRock auch ein Technik-Anbieter; die Technik-Umsätze stiegen im 3. Quartal um 14 % auf 588 Mio. Dollar, der Wert der Neuverträge (ACV) um 12 %. KI setzt die Firma selbst ein (RockExtract); bei Privatmärkten konkurriert sie mit spezialisierten Häusern, die laut BofA für 2027 bevorzugt werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://www.waterstechnology.com/data-management/7953420/blackrock-builds-ai-platform-to-turn-documents-into-data",
+          "titel": "BlackRock builds AI platform to turn documents into data (WatersTechnology)",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-stock-sees-modest-141139220.html",
+          "titel": "BlackRock (BLK) Stock Sees Modest Fair Value Lift After Split Q3 Analyst Revisions (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "BlackRock geht nach eigenen Worten mit wachsendem Schwung und breiter Auftragspipeline in das saisonal stärkste 4. Quartal. Der Finanzchef erwartet, dass das organische Wachstum auch 2027 stabil bleibt; Ziel bleibt mehr als 5 % Gebührenwachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-sees-growth-holding-2027-061207213.html",
+          "titel": "BlackRock Sees Growth Holding Into 2027 as ETF Flows Hit Record Pace (MarketBeat via Yahoo Finance)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Nach den Q3-Zahlen haben u. a. Morgan Stanley, JPMorgan, BofA, UBS und TD Cowen ihre Kursziele erhöht. Barclays, KBW, Wells Fargo und Evercore ISI senkten zeitweise die Ziele; BofA bevorzugt für 2027 Anbieter alternativer Anlagen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-stock-sees-modest-141139220.html",
+          "titel": "BlackRock (BLK) Stock Sees Modest Fair Value Lift After Split Q3 Analyst Revisions (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rekord-Zuflüsse, Margen und Wachstum über den eigenen Zielen sowie die wachsende Aladdin-Technik sprechen klar für BlackRock. Dagegen stehen die starke Abhängigkeit von Börsenkursen, Risiken bei Privatkrediten und KI-Rechenzentren sowie Klagen und neue Aufsicht in Großbritannien – insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+          "titel": "BlackRock Reports Third Quarter 2026 Diluted EPS of $10.57, or $15.93 as adjusted (Unternehmensmitteilung, SEC 8-K Ex. 99.1)",
+          "datum": "2026-10-14"
+        },
+        {
+          "url": "https://s24.q4cdn.com/856567660/files/doc_presentations/2025/BLK-Investor-Day-2025-WEB.pdf",
+          "titel": "BlackRock 2025 Investor Day Präsentation (Unternehmensunterlage)",
+          "datum": "2025-06-12"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/blackrock-stock-faces-asia-private-credit-setback-as-fund-closes-no-deals/70682245",
+          "titel": "BlackRock stock faces Asia private-credit setback as fund closes no deals (ad-hoc-news)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html",
+          "titel": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore (Simply Wall St via Yahoo Finance)",
+          "datum": "2026-12-19"
+        },
+        {
+          "url": "https://www.jdsupra.com/legalnews/uk-designates-five-further-ctps-3335128/",
+          "titel": "UK Designates Five Further CTPs (A&O Shearman via JD Supra)",
+          "datum": "2026-11-30"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (Investor-Day-Präsentation 2025, SEC 8-K und 10-Q, Firmenmitteilungen); der Finanzchef bestätigt im Dezember 2026 das Wachstumsziel von mehr als 5 %. Die Maine-Quelle (Seacoastonline, Bezahlschranke) wurde durch den Originalartikel der Maine Monitor ersetzt; die Analysten-Namen stehen wörtlich in der Zusammenfassung. Gesamturteil +1 bleibt (Mittel der Bereiche etwa 0,6).",
+    "gestrichen": [
+      {
+        "aussage": "Quelle Seacoastonline (19.12.2026) zur Maine-Steuerklage",
+        "grund": "Bezahlschranke, nicht zu öffnen; ersetzt durch den Originalartikel der Maine Monitor vom 11.12.2026 mit derselben Zahl"
+      }
+    ]
+  }
+}

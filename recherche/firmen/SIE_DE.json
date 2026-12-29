@@ -1,0 +1,232 @@
+{
+  "ticker": "SIE.DE",
+  "name": "Siemens",
+  "stand": "2026-12-28",
+  "kurzprofil": "Siemens baut Technik für Fabriken (Automatisierung, Industrie-Software), Gebäude und Stromnetze sowie Züge. Geld verdient die Firma mit Geräten, Software und Service für Industrie, Infrastruktur und Bahn.",
+  "interessen": [
+    "Industrielle KI",
+    "Industrie-Software / Digitaler Zwilling",
+    "Elektrifizierung und Rechenzentren",
+    "Abspaltung Healthineers",
+    "Bahntechnik"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Siemens will als 'ONE Tech Company' mit industrieller KI schneller wachsen. Die mittelfristigen Ziele wurden erhöht: vergleichbares Umsatzwachstum von 7 bis 11 % (vorher 6 bis 9 %) und ein zweistelliges Wachstum beim Gewinn je Aktie (EPS pre PPA).",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im Geschäftsjahr 2026 stiegen die Aufträge um 25 % auf den Rekord von 108,2 Mrd. €, der Umsatz wuchs vergleichbar um 8 % auf 83,4 Mrd. €. Die Marge im Industriegeschäft erreichte mit 16,3 % einen Höchstwert, der Gewinn je Aktie (11,76 €) lag über der zuvor angehobenen Prognose.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Siemens baut das Digital- und Softwaregeschäft aus: Der Software-Umsatz von Digital Industries stieg auf 7,2 Mrd. €. In Deutschland investierte Siemens zuletzt unter anderem 500 Mio. € in Erlangen und 200 Mio. € in Amberg.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.stock-world.de/siemens-aktie-busch-ruettelt-am-eu-data-act/",
+          "titel": "Siemens Aktie: Busch rüttelt am EU Data Act! - Stock-World",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Roland Busch bleibt Vorstandschef, sein Vertrag läuft laut Bloomberg bis 2030. Ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://de.finance.yahoo.com/nachrichten/siemens-macht-tempo-beim-tech-113547580.html",
+          "titel": "Siemens macht Tempo beim Tech-Umbau: Fünf Themen des Tages - Bloomberg (Yahoo Finanzen)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Siemens gibt 34,1 % an Siemens Healthineers direkt an die eigenen Aktionäre ab (eine Healthineers-Aktie je zwei Siemens-Aktien). Die Abspaltung soll am 30. April 2027 wirksam werden; die Hauptversammlungen stimmen im Februar 2027 ab.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:8698ddff-309c-47c0-8d2e-c389a3fb6a52/261210-press-release-en.pdf",
+          "titel": "Siemens Press Release: Siemens and Siemens Healthineers conclude spin-off agreement",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/siemens-analysts-trim-price-targets-as-1bn-rail-order-and-healthineers-spin-off-shape-the-outlook/70689135",
+          "titel": "Siemens Analysts Trim Price Targets as €1bn Rail Order and Healthineers Spin-Off Shape the Outlook - ad-hoc-news.de (boerse-global.de)",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Siemens beschäftigte Ende September 2026 rund 319.000 Menschen. Bei der Tochter Siemens Healthineers soll ein Umbau im Zuge der Abspaltung der Diagnostik auch Stellen kosten, unter anderem in Marburg.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.mittelhessen.de/lokales/kreis-marburg-biedenkopf/marburg/siemens-healthineers-baut-personal-in-marburg-ab-7469592",
+          "titel": "Umbau bei Siemens Healthineers: Personalabbau am Standort Marburg geplant - Mittelhessen",
+          "datum": "2026-12-20"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Siemens bringt KI-Assistenten für die Industrie auf den Markt: Der Eigen Engineering Agent für Automatisierungs-Technik startete in Indien nach Tests mit mehr als 16 Kunden. Ein Eigen Operations Agent soll bei der Fehlersuche in Fabriken helfen.",
+      "quellen": [
+        {
+          "url": "https://www.livemint.com/focus/siemens-launches-eigen-engineering-agent-in-india-showcases-40-innovations-to-take-industrial-ai-beyond-pilots-11797862835448.html",
+          "titel": "Siemens launches Eigen Engineering Agent in India, showcases 40+ innovations to take industrial AI beyond pilots - Mint",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.stock-world.de/siemens-aktie-busch-ruettelt-am-eu-data-act/",
+          "titel": "Siemens Aktie: Busch rüttelt am EU Data Act! - Stock-World",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Siemens und Healthineers unterschrieben am 10. Dezember den Abspaltungsvertrag. DB Regio rief 105 Züge für mehr als 1 Mrd. € ab; mehrere Banken senkten dennoch ihre Kursziele leicht.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:8698ddff-309c-47c0-8d2e-c389a3fb6a52/261210-press-release-en.pdf",
+          "titel": "Siemens Press Release: Siemens and Siemens Healthineers conclude spin-off agreement",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/siemens-analysts-trim-price-targets-as-1bn-rail-order-and-healthineers-spin-off-shape-the-outlook/70689135",
+          "titel": "Siemens Analysts Trim Price Targets as €1bn Rail Order and Healthineers Spin-Off Shape the Outlook - ad-hoc-news.de (boerse-global.de)",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu größeren Klagen, Strafen oder Skandalen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Siemens ist breit über Regionen und Kunden verteilt; der stark wachsende Markt für Rechenzentren treibt derzeit viele Aufträge. In China wuchs das Automatisierungs-Angebot zuletzt um rund 25 %, Healthineers erwartet dort aber leicht sinkenden Umsatz.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.briefs.co/news/china-s-slowdown-is-biting-more-of-corporate-europe-not-just/",
+          "titel": "China's Slowdown Is Biting More of Corporate Europe, Not Just Luxury and Autos - Briefs",
+          "datum": "2026-11-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Chef Busch fordert schnelle Reformen in Deutschland und Änderungen am EU Data Act, der aus seiner Sicht die Datennutzung für KI erschwert. Die Prognose klammert Belastungen aus Rechts- und Regulierungsfragen ausdrücklich aus.",
+      "quellen": [
+        {
+          "url": "https://www.stock-world.de/siemens-aktie-busch-ruettelt-am-eu-data-act/",
+          "titel": "Siemens Aktie: Busch rüttelt am EU Data Act! - Stock-World",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI ist für Siemens vor allem Chance: Das Digitalgeschäft wuchs um 16 % auf 10,9 Mrd. €. Bloomberg sieht den Umbau zum Software-Konzern als Buschs Vermächtnis, nennt aber das Risiko einer platzenden KI-Blase.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://de.finance.yahoo.com/nachrichten/siemens-macht-tempo-beim-tech-113547580.html",
+          "titel": "Siemens macht Tempo beim Tech-Umbau: Fünf Themen des Tages - Bloomberg (Yahoo Finanzen)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das Geschäftsjahr 2027 erwartet Siemens vergleichbar 9 bis 11 % mehr Umsatz und einen Gewinn je Aktie (EPS pre PPA) von 10,20 bis 10,80 € (vergleichbar 2026: 9,27 €). Die Dividende soll auf 5,50 € steigen.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "UBS senkte das Kursziel auf 325 € und bleibt bei 'Kaufen', Jefferies senkte auf 269 € und bleibt bei 'Halten'. Die Aktie schloss zuvor bei 255,70 €.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/siemens-analysts-trim-price-targets-as-1bn-rail-order-and-healthineers-spin-off-shape-the-outlook/70689135",
+          "titel": "Siemens Analysts Trim Price Targets as €1bn Rail Order and Healthineers Spin-Off Shape the Outlook - ad-hoc-news.de (boerse-global.de)",
+          "datum": "2026-12-19"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Rekordjahr mit hohen Aufträgen, besserer Marge und angehobenen Zielen (Bereiche 9, 10, 21) sowie klarer KI- und Software-Strategie (15, 20). Risiken: Abhängigkeit vom Rechenzentrums-Boom, Schwäche in China und leicht gesenkte Kursziele (18, 22). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+          "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth (Q4 FY2026)",
+          "datum": "2026-11-12"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/siemens-analysts-trim-price-targets-as-1bn-rail-order-and-healthineers-spin-off-shape-the-outlook/70689135",
+          "titel": "Siemens Analysts Trim Price Targets as €1bn Rail Order and Healthineers Spin-Off Shape the Outlook - ad-hoc-news.de (boerse-global.de)",
+          "datum": "2026-12-19"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den Siemens-Pressemitteilungen bzw. den geöffneten Artikeln, Daten stimmen. Nur eine kleine Präzisierung: 'Rechenzentren in den USA und Europa' steht so nicht in der Quelle, daher allgemein formuliert.",
+    "gestrichen": [
+      "abhaengigkeit: Rechenzentren 'in den USA und Europa' – Regionen nicht in der Quelle genannt; allgemein formuliert"
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "ticker": "KO",
+  "name": "Coca-Cola",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Organisches Umsatzwachstum von mindestens 5 % im Jahr 2026",
+      "kategorie": "umsatz",
+      "kennzahl": "Organischer Umsatz (non-GAAP)",
+      "zielwert": "mindestens +5 %",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "vorher rund +5 % erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal wuchs der organische Umsatz um 7 %, daher hob Coca-Cola die Prognose an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
+        "titel": "Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Vergleichbarer Gewinn je Aktie mindestens 11 % höher im Jahr 2026",
+      "kategorie": "gewinn",
+      "kennzahl": "Comparable EPS (non-GAAP)",
+      "zielwert": "mindestens +11 %",
+      "zahl": 11,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "vorher 9 bis 10 % erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal stieg der vergleichbare Gewinn je Aktie um 11 % auf 0,91 US-Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
+        "titel": "Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Freier Cashflow von mindestens 13,0 Mrd. US-Dollar im Jahr 2026",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cashflow (non-GAAP)",
+      "zielwert": "mindestens 13,0 Mrd. USD",
+      "zahl": 13000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "vorher rund 12,4 Mrd. USD erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten lag der freie Cashflow schon bei 11,4 Mrd. US-Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
+        "titel": "Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Emissionen bis 2035 im Einklang mit dem 1,5-Grad-Pfad senken (Basis 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen",
+      "zielwert": "1,5-Grad-Pfad",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2035,
+      "ausgang": "Basisjahr 2019",
+      "status": "unklar",
+      "status_grund": "Coca-Cola nennt auf der Seite keinen Zwischenstand; der Anteil erneuerbaren Stroms lag 2025 erst bei 33 %.",
+      "quelle": {
+        "url": "https://www.coca-colacompany.com/about-us/environment/emissions",
+        "titel": "Emissions - The Coca-Cola Company",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "35 bis 40 % recyceltes Material in Flaschen und Dosen bis 2035",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Recyclingmaterial Verpackung",
+      "zielwert": "35–40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Auf der Firmenseite steht kein aktueller Wert für den Recycling-Anteil.",
+      "quelle": {
+        "url": "https://www.coca-colacompany.com/about-us/environment/packaging",
+        "titel": "Packaging - The Coca-Cola Company",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "70 bis 75 % der verkauften Flaschen und Dosen einsammeln bis 2035",
+      "kategorie": "klima",
+      "kennzahl": "Sammelquote Verpackungen",
+      "zielwert": "70–75 %",
+      "zahl": 75,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "67 % im Jahr 2025",
+      "status": "auf_kurs",
+      "status_grund": "2025 wurden 67 % eingesammelt nach 65 % im Jahr 2024, also nahe am Ziel.",
+      "quelle": {
+        "url": "https://www.coca-colacompany.com/about-us/environment",
+        "titel": "Environment - The Coca-Cola Company (Our impact by the numbers)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "100 % des Wassers an jedem der über 200 Risiko-Standorte zurückgeben bis 2035",
+      "kategorie": "klima",
+      "kennzahl": "Wasser-Rückgabe an Risiko-Standorten",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "34 % der Standorte erfüllt im Jahr 2025",
+      "status": "hinten",
+      "status_grund": "2025 erreichten erst 34 % der Risiko-Standorte 100 % Wasser-Rückgabe.",
+      "quelle": {
+        "url": "https://www.coca-colacompany.com/about-us/environment",
+        "titel": "Environment - The Coca-Cola Company (Our impact by the numbers)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 2200000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Coca-Cola plant 2026 rund 2,2 Mrd. US-Dollar Investitionen (Sachanlagen).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
+        "titel": "Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-27"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-04-02",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "David Elkins wird neuer Finanzchef (CFO) von Coca-Cola",
+      "quelle": {
+        "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer",
+        "titel": "The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer",
+        "datum": "2026-11-23"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

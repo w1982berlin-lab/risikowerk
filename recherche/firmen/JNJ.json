@@ -1,0 +1,198 @@
+{
+  "ticker": "JNJ",
+  "name": "Johnson & Johnson",
+  "stand": "2026-12-28",
+  "kurzprofil": "Johnson & Johnson (USA) verkauft verschreibungspflichtige Medikamente (z. B. gegen Krebs und Immunkrankheiten) und Medizintechnik wie OP-Roboter und Herz-Geräte.",
+  "interessen": [
+    "Krebsmedikamente (Blutkrebs, Lungenkrebs)",
+    "Immunologie",
+    "Medizintechnik und OP-Robotik",
+    "Zukäufe von Biotech-Firmen",
+    "KI in der Medikamentenforschung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "J&J will bis 2032 über 100 Mrd. $ Pharma-Umsatz erreichen. Im Jahr 2029 soll der Umsatz zweistellig wachsen und der freie Cashflow rund 30 Mrd. $ betragen.",
+      "quellen": [
+        {
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnsons-2026-enterprise-business-review-ceo-and-cfo-opening-remarks",
+          "titel": "Johnson & Johnson's 2026 Enterprise Business Review: CEO and CFO opening remarks",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/johnson-johnson-sets-bold-100b-pharma-sales-target-2032-growth-accelerates",
+          "titel": "Johnson & Johnson sets bold $100B pharma sales target by 2032 as growth accelerates - Fierce Pharma",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 stieg der Umsatz um 5,9 % auf 25,4 Mrd. $; J&J hob die Prognose für 2026 an (rund 101,2 Mrd. $ Umsatz).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+          "titel": "Johnson & Johnson reports Q3 2026 results, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "J&J kauft Forschung zu: Übernahme von Firefly Bio, Partnerschaft mit Sail Biomedicines und ein Deal mit Veraxa über bis zu 1,1 Mrd. $ für neue Krebs-Antikörper.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+          "titel": "Johnson & Johnson reports Q3 2026 results, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/biotech/jj-taps-antibody-biotech-veraxa-11b-deal-develop-differentiated-tces",
+          "titel": "J&J taps antibody biotech Veraxa in $1.1B deal to develop differentiated TCEs - Fierce Biotech",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Tim Schmid, Chef der Medizintechnik-Sparte, geht in den Ruhestand; die Sparte wird umgebaut. An der Konzernspitze gab es keinen Wechsel.",
+      "quellen": [
+        {
+          "url": "https://www.fiercebiotech.com/medtech/big-changes-johnson-johnson-medtech-chair-tim-schmid-exits",
+          "titel": "Big changes at Johnson & Johnson MedTech as chair Tim Schmid exits - Fierce Biotech",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "J&J übernahm Firefly Bio und schloss weitere Biotech-Deals, z. B. mit Veraxa über bis zu 1,1 Mrd. $.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+          "titel": "Johnson & Johnson reports Q3 2026 results, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/biotech/jj-taps-antibody-biotech-veraxa-11b-deal-develop-differentiated-tces",
+          "titel": "J&J taps antibody biotech Veraxa in $1.1B deal to develop differentiated TCEs - Fierce Biotech",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden zu Stellenabbau oder großen Einstellungsplänen in den letzten 90 Tagen.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung gefunden (nur schwache Kurzberichte).",
+      "quellen": []
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "J&J hob das langfristige Umsatzziel an (7–9 % Wachstum pro Jahr), aber die Gewinnprognose für 2027 lag laut Proactive unter den Erwartungen.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-lifts-long-term-145500824.html",
+          "titel": "Johnson & Johnson lifts long-term sales growth target but profit guidance falls short of expectations - Yahoo Finance",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die Talkum-Klagen belasten weiter: J&J buchte eine Sonderbelastung für einen geplanten Vergleich. Ein Richter strich 1,5 Mrd. $ Strafschadenersatz; in Großbritannien läuft eine Sammelklage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+          "titel": "Johnson & Johnson reports Q3 2026 results, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.law.com/2026/12/10/judge-tosses-15b-punitive-damages-from-johnson--johnson-talc-verdict/",
+          "titel": "Judge Tosses $1.5B Punitive Damages from Johnson & Johnson Talc Verdict - Law.com",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://solicitornews.co.uk/johnson-johnson-talc-group-litigation-high-court-ruling-2026/",
+          "titel": "High Court Issues New Directions in Johnson & Johnson Talc Group Litigation - Solicitor News",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": null,
+      "text": "Nichts Belastbares mit Quelle aus den letzten 90 Tagen zur Abhängigkeit von einzelnen Ländern oder Kunden gefunden.",
+      "quellen": []
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "Nichts Belastbares mit Quelle aus den letzten 90 Tagen zu Zöllen oder Preisregeln speziell für J&J gefunden.",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": null,
+      "text": "Keine belastbare, frei prüfbare Meldung gefunden.",
+      "quellen": []
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 erwartet J&J 5–6 % Umsatzwachstum und einen bereinigten Gewinn je Aktie von 10,90–11,10 $ (Mitte: +7,8 %). Laut Proactive lag das unter den Erwartungen.",
+      "quellen": [
+        {
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnsons-2026-enterprise-business-review-ceo-and-cfo-opening-remarks",
+          "titel": "Johnson & Johnson's 2026 Enterprise Business Review: CEO and CFO opening remarks",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-lifts-long-term-145500824.html",
+          "titel": "Johnson & Johnson lifts long-term sales growth target but profit guidance falls short of expectations - Yahoo Finance",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare, frei prüfbare Meldung gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Solides Wachstum, angehobene Ziele und viele Zukäufe für die Forschung (Bereiche 9–11, 21). Die Talkum-Klagen bremsen (17). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit991.htm",
+          "titel": "Johnson & Johnson reports Q3 2026 results, raises 2026 guidance (8-K, Exhibit 99.1)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnsons-2026-enterprise-business-review-ceo-and-cfo-opening-remarks",
+          "titel": "Johnson & Johnson's 2026 Enterprise Business Review: CEO and CFO opening remarks",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.law.com/2026/12/10/judge-tosses-15b-punitive-damages-from-johnson--johnson-talc-verdict/",
+          "titel": "Judge Tosses $1.5B Punitive Damages from Johnson & Johnson Talc Verdict - Law.com",
+          "datum": "2026-12-10"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Ziele, Quartalszahlen, Ausblick 2027 und Klagen sind mit Firmen- bzw. lesbaren Quellen bestätigt. Produkte, KI/Konkurrenz und Analysten hatten nur schwache oder gesperrte Quellen und stehen jetzt ohne Wertung; der Ausblick wurde korrigiert (+7,8 % Gewinn je Aktie).",
+    "gestrichen": [
+      "fuehrung: MedTech-Dive-Quelle entfernt – nicht lesbar (403)",
+      "uebernahmen: Stifel senkt Kursziel wegen Verwässerung – Investing.com nicht lesbar (403)",
+      "produkte: neue Blutkrebs-Daten, Lungenkrebs/Neurodermitis, MONARCH-Robotik – nur Simply-Wall-St-artige Yahoo-Kurzberichte bzw. leere Seite (medreps)",
+      "nachrichten_90t: Aktie fiel – nur Seeking-Alpha-Schlagzeile (403)",
+      "konkurrenz_ki: KI-Krebs-Deal über 1,1 Mrd. $ und Wettbewerb mit Lilly/Novo/AbbVie – KI-Bezug nur in Yahoo-Kurzbericht, Nasdaq-Quelle nicht lesbar (Timeout)",
+      "ausblick: 'kaum Gewinnwachstum' – laut Firma +7,8 % in der Mitte (korrigiert, Wertung 0 → +1)",
+      "analysten: Wells Fargo Kaufen, Stifel Kursziel gesenkt – beide Quellen nicht lesbar (403)"
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "ticker": "EQIX",
+  "name": "Equinix",
+  "stand": "2026-12-28",
+  "kurzprofil": "Equinix ist der weltgrößte Betreiber von vernetzten Rechenzentren (als Immobilienfonds/REIT organisiert). Geld verdient die Firma mit der Vermietung von Platz, Strom und Kühlung für Server sowie mit Gebühren für direkte Verbindungen zwischen Netzen, Clouds und Firmen.",
+  "interessen": [
+    "Rechenzentren für KI-Anwendungen (Inferenz)",
+    "Vernetzung (Interconnection, Fabric One)",
+    "Flüssigkeitskühlung",
+    "Große xScale-Rechenzentren mit Partnern",
+    "Eigene Energie und Netzanschlüsse"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Equinix will bei den wichtigsten Kennzahlen zweistellig wachsen und baut schneller: 2026 sollen fast 40 % mehr Server-Schränke fertig werden als ursprünglich geplant. In Georgia zahlt die Firma über 20 Jahre alle Netzkosten ihres Rechenzentrums selbst, damit andere Stromkunden nicht belastet werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/equinix-raises-2026-guidance-on-record-bookings-capacity-expansion/135323122",
+          "titel": "Equinix raises 2026 guidance on record bookings, capacity expansion - ETDatacenters",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal stieg der Umsatz um 11 % auf 2,571 Mrd. US-Dollar, der Gewinn je Aktie um 29 %. Die jährlichen Neu-Buchungen erreichten mit 533 Mio. US-Dollar einen Rekord (+35 %), die Jahresprognose wurde zum dritten Mal in Folge erhöht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/equinix-raises-2026-guidance-on-record-bookings-capacity-expansion/135323122",
+          "titel": "Equinix raises 2026 guidance on record bookings, capacity expansion - ETDatacenters",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2026 plant Equinix Wachstumsinvestitionen von 4,71 bis 5,69 Mrd. US-Dollar (ohne xScale und Grundstückskäufe). Dazu gehören neue Rechenzentren wie ein rund 500 Mio. US-Dollar teurer Bau in Dallas sowie Tests neuer Energiequellen (Ammoniak-Strom in Singapur).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://finance.yahoo.com/real-estate/articles/equinix-doubles-down-dallas-500m-210000321.html",
+          "titel": "Equinix doubles down on Dallas with $500M-plus data center near Love Field - The Real Deal via Yahoo Finance",
+          "datum": "2026-11-16"
+        },
+        {
+          "url": "https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/",
+          "titel": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore - POWER Magazine",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel im Zeitraum gefunden: Adaire Fox-Martin führt die Firma weiter als Chefin.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Zusammen mit dem kanadischen Pensionsfonds CPP Investments hat Equinix die Übernahme von atNorth (Rechenzentren in Nordeuropa) abgeschlossen. Im xScale-Gemeinschaftsunternehmen übernimmt eine Tochter des kuwaitischen Staatsfonds den 80-%-Anteil des bisherigen Partners GIC.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.zawya.com/en/business/kuwait-investment-authority-unit-acquires-80-stake-in-hyperscale-data-centres-jv-with-equinix-2653392",
+          "titel": "Kuwait Investment Authority unit acquires 80% stake in hyperscale data centres JV with Equinix - ZAWYA",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu sind Fabric One (einfache Vernetzung von Clouds, Netzen und KI, mit AWS und Google Cloud als Partnern), die Equinix Inference Exchange mit NVIDIA und Together AI sowie Testzentren für Flüssigkeitskühlung (EPIC).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Starke Q3-Zahlen mit erhöhter Prognose, im Dezember stufte Barclays die Aktie auf 'Übergewichten' hoch. Equinix lieh sich über eine neue Anleihe 750 Mio. US-Dollar; im Loudoun County (Virginia) sind wegen eines Genehmigungsstopps drei Equinix-Projekte blockiert.",
+      "quellen": [
+        {
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/equinix-raises-2026-guidance-on-record-bookings-capacity-expansion/135323122",
+          "titel": "Equinix raises 2026 guidance on record bookings, capacity expansion - ETDatacenters",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.tipranks.com/news/article/barclays-upgrades-digital-realty-dlr-and-equinix-eqix-ahead-of-2027",
+          "titel": "Barclays Upgrades Digital Realty (DLR) and Equinix (EQIX) Ahead of 2027 - TipRanks",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm",
+          "titel": "Equinix 8-K: Issuance of $750,000,000 Senior Notes due 2034 - SEC EDGAR",
+          "datum": "2026-12-14"
+        },
+        {
+          "url": "https://www.bisnow.com/news/washington-dc/data-center/prologis-equinix-caught-in-crosshairs-of-loudoun-s-data-center-pause",
+          "titel": "The Industry Giants Caught In Crosshairs Of Loudoun's Data Center Pause - Bisnow",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Laut Quartalsbericht gibt es keine wesentlichen Rechtsstreitigkeiten ('Legal Proceedings: None'). Strafen oder Skandale wurden nicht belastbar gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000180/eqix-20260930.htm",
+          "titel": "Equinix, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 1,
+      "text": "Kaum Abhängigkeit von einzelnen Kunden: Der größte Kunde bringt nur etwa 2 % der wiederkehrenden Umsätze, die 50 größten zusammen etwa 35 %. Laut Firma nutzen rund 60 % der Fortune-500-Konzerne Equinix.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000180/eqix-20260930.htm",
+          "titel": "Equinix, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/06/equinix-us-data-center-growth-asia.html",
+          "titel": "Equinix points to smaller facilities as scrutiny of U.S. data center construction grows - CNBC",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Der Widerstand gegen Rechenzentren wächst: Loudoun County stoppt neue Anträge möglicherweise bis September, in den Niederlanden bremst das volle Stromnetz (Umsatz 2025 dort −0,6 %). Equinix sieht sich weniger betroffen, weil seine Standorte meist 30 bis 60 Megawatt groß sind; Zölle können den Bau verteuern.",
+      "quellen": [
+        {
+          "url": "https://www.bisnow.com/news/washington-dc/data-center/prologis-equinix-caught-in-crosshairs-of-loudoun-s-data-center-pause",
+          "titel": "The Industry Giants Caught In Crosshairs Of Loudoun's Data Center Pause - Bisnow",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.telecompaper.com/news/equinix-netherlands-fy-revenues-flat-as-grid-congestion-limits-growth--1592862",
+          "titel": "Equinix Netherlands FY revenues flat as grid congestion limits growth - Telecompaper",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/06/equinix-us-data-center-growth-asia.html",
+          "titel": "Equinix points to smaller facilities as scrutiny of U.S. data center construction grows - CNBC",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000180/eqix-20260930.htm",
+          "titel": "Equinix, Inc. Form 10-Q für das Quartal bis 30.09.2026 - SEC EDGAR",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI-Anwendungen erhöhen die Nachfrage nach vernetzten Rechenzentren; Equinix bietet dafür eigene Dienste mit NVIDIA an. Große Konkurrenten sind Cloud-Anbieter und Digital Realty; Equinix punktet mit Verbindungsdiensten (Interconnection-Umsatz +10 %, Fabric +24 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/",
+          "titel": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore - POWER Magazine",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Equinix 10,325 bis 10,365 Mrd. US-Dollar Umsatz (etwa +12 %) und einen AFFO je Aktie von 43,71 bis 44,11 US-Dollar. Für das 4. Quartal werden 2,684 bis 2,724 Mrd. US-Dollar Umsatz erwartet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Barclays stufte am 15. Dezember auf 'Übergewichten' hoch (Kursziel 1.164 US-Dollar), Jefferies bleibt bei 'Kaufen' mit 1.330 US-Dollar. Der Analysten-Konsens lautet laut TipRanks 'Strong Buy'.",
+      "quellen": [
+        {
+          "url": "https://www.tipranks.com/news/article/barclays-upgrades-digital-realty-dlr-and-equinix-eqix-ahead-of-2027",
+          "titel": "Barclays Upgrades Digital Realty (DLR) and Equinix (EQIX) Ahead of 2027 - TipRanks",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/EQIX/pressreleases/9305576/positive-report-for-equinix-eqix-from-barclays/",
+          "titel": "Positive Report for Equinix (EQIX) from Barclays - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/EQIX/pressreleases/9229127/equinix-eqix-gets-a-buy-from-jefferies/",
+          "titel": "Equinix (EQIX) Gets a Buy from Jefferies - The Globe and Mail (TipRanks)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Equinix wächst dank KI- und Cloud-Nachfrage stabil zweistellig, hat breit verteilte Kunden und hat die Prognose dreimal in Folge erhöht. Risiken sind der wachsende politische Widerstand gegen Rechenzentren, knappe Stromnetze und hohe, teils mit neuen Schulden finanzierte Investitionen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+          "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K, Exhibit 99.1) - SEC EDGAR",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.bisnow.com/news/washington-dc/data-center/prologis-equinix-caught-in-crosshairs-of-loudoun-s-data-center-pause",
+          "titel": "The Industry Giants Caught In Crosshairs Of Loudoun's Data Center Pause - Bisnow",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm",
+          "titel": "Equinix 8-K: Issuance of $750,000,000 Senior Notes due 2034 - SEC EDGAR",
+          "datum": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen selbst geöffnet (TipRanks per Abruf-Werkzeug, da direkt gesperrt): 8-K Exhibit 99.1 und 10-Q bestätigen Ziele, Ergebnisse, Ausblick, Kunden und Rechtslage; Analysten-Kursziele (Barclays 1.164, Jefferies 1.330) stehen wörtlich in TipRanks/Globe and Mail. Die selbst zusammengerechnete Investitionssumme wurde durch die Originalspanne ersetzt, zwei unbelegte Details gestrichen; alle Daten im 90-Tage-Fenster.",
+    "gestrichen": [
+      "Investitionen: 'Investitionen von 5 bis 6 Mrd. US-Dollar' – so nicht im 8-K, nur selbst addiert; ersetzt durch Originalspanne 4,71–5,69 Mrd. (Non-recurring CapEx)",
+      "Übernahmen: 'europäischen' xScale-Gemeinschaftsunternehmen – Region in der geöffneten Zawya-Meldung nicht genannt",
+      "Gesamturteil: 'steigende Zinsen' – in keiner geöffneten Quelle belegt"
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "ticker": "BHP.AX",
+  "name": "BHP Group",
+  "stand": "2026-12-28",
+  "kurzprofil": "BHP ist einer der größten Bergbaukonzerne der Welt aus Australien. Geld verdient die Firma vor allem mit Eisenerz, Kupfer und Kohle für die Stahlherstellung, bald auch mit Kali-Dünger.",
+  "interessen": [
+    "Kupfer-Wachstum",
+    "Kali-Mine Jansen",
+    "Eisenerz",
+    "Kupferprojekt Vicuña",
+    "Weniger Emissionen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "BHP will vor allem bei Kupfer und Kali wachsen. Kupfer aus Südaustralien soll bis 2035 auf etwa 500 kt pro Jahr steigen und bis 2040 auf bis zu 650 kt; die Kali-Mine Jansen soll Mitte 2027 starten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im Geschäftsjahr 2026 stieg der Umsatz um 15 % auf 58,8 Mrd. $, die Netto-Schulden sanken auf 8,7 Mrd. $. Im 1. Quartal des neuen Jahres fiel die Kupfer-Produktion aber um 19 %; die Jahresprognose blieb unverändert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+          "titel": "BHP Annual Report 2026 (6-K)",
+          "datum": "2026-08-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "BHP plant für das Geschäftsjahr 2027 Investitionen von etwa 11 Mrd. $. Für das Kupferprojekt Vicuña in Argentinien gab BHP seinen Anteil von 4,3 Mrd. $ frei; die Kosten der ersten Stufe liegen laut Bericht 22 % über der früheren Schätzung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+          "titel": "BHP Annual Report 2026 (6-K)",
+          "datum": "2026-08-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526485855/d191362d6k.htm",
+          "titel": "BHP approves Vicuña Stage 1 copper project and investment (6-K)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/commodities/articles/bhp-lundin-mining-approve-8-035541927.html",
+          "titel": "BHP, Lundin Mining approve $8.7 bln first stage of Vicuña copper project (Investing.com) - Yahoo Finance",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Mike Henry ist als Chef in Rente gegangen, Brandon Craig führt jetzt BHP. Neuer Finanzchef wird ab 17. Februar 2027 Adrian Wood, er folgt auf Vandita Pant.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526428328/d156336d6k.htm",
+          "titel": "BHP Annual General Meeting 2026 addresses (6-K)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526456620/d62587d6k.htm",
+          "titel": "BHP Chief Financial Officer (6-K)",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "BHP gab die alte Mine San Manuel an Faraday ab und hält nun 32 % an diesem US-Kupferentwickler. Mit KGHM wurde eine Zusammenarbeit in Chile vereinbart (Absichtserklärung).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungsplänen in den letzten drei Monaten gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "BHP und Lundin Mining starten die erste Stufe des Kupfer-Gold-Projekts Vicuña (gesamt 8,7 Mrd. $). Die Kali-Mine Jansen ist zu 87 % fertig.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526485855/d191362d6k.htm",
+          "titel": "BHP approves Vicuña Stage 1 copper project and investment (6-K)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Im Dezember gab BHP die erste Stufe des Großprojekts Vicuña frei. Außerdem steht nach dem Londoner Urteil zur strengen Haftung für den Dammbruch in Brasilien jetzt das Verfahren um den Schadensersatz an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526485855/d191362d6k.htm",
+          "titel": "BHP approves Vicuña Stage 1 copper project and investment (6-K)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-bhp-group-asx-bhp-070728948.html",
+          "titel": "What Does BHP Group (ASX:BHP) Strict Liability Ruling Mean For Investors? - Yahoo Finance",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Ein Londoner Gericht hält BHP für den Dammbruch von Mariana (2015) streng haftbar; jetzt folgt das Verfahren um den Schadensersatz. Die Kläger fordern rund 36 Mrd. £, BHP will den Prozess-Start verschieben.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-bhp-group-asx-bhp-070728948.html",
+          "titel": "What Does BHP Group (ASX:BHP) Strict Liability Ruling Mean For Investors? - Yahoo Finance",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.cityam.com/bhp-calls-for-delay-to-36bn-brazilian-dam-damages-trial/",
+          "titel": "BHP calls for delay to £36bn Brazilian dam damages trial - City AM",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China bleibt laut BHP ein riesiger Absatzmarkt, vor allem für Eisenerz. Schwächere Nachfrage oder Preisdruck aus China würde BHP stark treffen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526428328/d156336d6k.htm",
+          "titel": "BHP Annual General Meeting 2026 addresses (6-K)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "BHP nennt geopolitische Spannungen, unsichere Handelsregeln sowie hohe Energie- und Frachtkosten als Gegenwind für die ganze Branche. Der Vorstand fordert von Australien investitionsfreundlichere Steuerregeln.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526428328/d156336d6k.htm",
+          "titel": "BHP Annual General Meeting 2026 addresses (6-K)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Rechenzentren für KI und neue Stromnetze erhöhen den Bedarf an Kupfer; der Kupferpreis lag im Quartal rund 50 % über dem Vorjahr. Davon profitiert BHP mit einem der größten Kupfer-Portfolios der Welt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "BHP bestätigte die Produktionsprognose für das Geschäftsjahr 2027, bei Kupfer 1.650–1.800 kt. Die Nachfrage nach Rohstoffen bleibt laut BHP robust, die Märkte aber schwankend.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gemischt: Von 19 Analysten raten laut Bericht 12 zu 'Halten', 5 zu 'Kaufen' und 2 zu 'Verkaufen'. Das mittlere Kursziel liegt bei 60,85 A$, rund 5 % über dem Kurs von 57,80 A$.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com.au/2026/12/10/bhp-shares-buy-hold-or-sell-heres-the-verdict-from-19-experts/",
+          "titel": "BHP shares: Buy, hold or sell? Here's the verdict from 19 experts - The Motley Fool Australia",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Starke Finanzen, gesunkene Schulden und klares Kupfer-Wachstum (Bereiche 10, 11, 20). Risiken sind die Haftung für den Dammbruch in Brasilien, die Abhängigkeit von China und die schwächere Kupfer-Produktion zuletzt (17, 18). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+          "titel": "BHP Annual Report 2026 (6-K)",
+          "datum": "2026-08-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+          "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-bhp-group-asx-bhp-070728948.html",
+          "titel": "What Does BHP Group (ASX:BHP) Strict Liability Ruling Mean For Investors? - Yahoo Finance",
+          "datum": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Firmenzahlen stehen in den BHP-6-K-Unterlagen, Vicuña- und Dammbruch-Angaben in den geöffneten Artikeln. Die beiden Globe-and-Mail/TipRanks-Seiten zu Analysten ließen sich nicht öffnen; der Bereich Analysten stützt sich jetzt auf einen lesbaren Überblick (Motley Fool Australia).",
+    "gestrichen": [
+      "analysten: Jefferies 'Kaufen' mit Kursziel 65 A$, Macquarie 'Halten' mit 54 A$, Morgan Stanley 'Kaufen', J.P. Morgan 'Halten' – Globe-and-Mail-Seiten nicht abrufbar (403), Morgan Stanley/J.P. Morgan ohne Quelle; ersetzt durch Analysten-Überblick",
+      "nachrichten_90t: 'Jefferies stufte die Aktie hoch' – Quelle nicht abrufbar; gestrichen",
+      "nachrichten_90t: Londoner Gericht 'bestätigte gleichzeitig' (im Dezember) die Haftung – Quelle nennt kein Datum des Urteils; umformuliert",
+      "investitionen: '11,0 Mrd. $' – Jahresbericht nennt ~11 Mrd. $; gerundet"
+    ]
+  }
+}

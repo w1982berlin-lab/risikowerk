@@ -1,0 +1,252 @@
+{
+  "ticker": "ABI.BR",
+  "name": "Anheuser-Busch Inbev",
+  "stand": "2026-12-28",
+  "kurzprofil": "AB InBev ist die größte Brauerei der Welt (z. B. Budweiser, Corona, Stella Artois, Michelob Ultra). Geld verdient die Firma mit dem Verkauf von Bier, alkoholfreiem Bier und anderen Getränken in fast allen Ländern.",
+  "interessen": [
+    "Premium-Marken (Megabrands)",
+    "Alkoholfreies Bier",
+    "Beyond Beer (Mixgetränke)",
+    "Händler-Plattform BEES",
+    "Aktienrückkauf und Dividende"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "AB InBev will den operativen Gewinn (EBITDA) mittelfristig um 4–8 % pro Jahr steigern. Die Dividende soll über die Zeit steigen, dazu läuft ein Aktienrückkauf über 6 Mrd. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 stieg der Umsatz aus eigener Kraft um 4,9 % und das EBITDA um 3,9 %; nach neun Monaten lag das EBITDA-Plus bei 5,0 % und damit im Zielkorridor. Der bereinigte Gewinn je Aktie stieg um 22,4 % auf 1,21 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ab-inbev-q3-earnings-beat-150000068.html",
+          "titel": "AB InBev Q3 Earnings Beat Estimates on Revenue Growth & Premiumization - Yahoo Finance",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2026 plant AB InBev Netto-Investitionen von 3,5 bis 4,0 Mrd. US-Dollar. In den USA fließen zum Beispiel 12 Mio. US-Dollar in die Brauerei Houston, um mehr Michelob Ultra zu brauen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.foodbev.com/news/anheuser-busch-invests-12m-in-houston-brewery",
+          "titel": "Anheuser-Busch invests $12m in Houston brewery - FoodBev Media",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Konzernchef Michel Doukeris bleibt. Der US-Chef Brendan Whitworth verließ die Firma Ende November 2026 (er wird Chef von Equinox); Doukeris führt das US-Geschäft vorübergehend selbst.",
+      "quellen": [
+        {
+          "url": "https://www.ab-inbev.com/news-media/news-stories/ab-in-bev-announces-change-to-senior-leadership-team",
+          "titel": "AB InBev announces change to Senior Leadership Team - AB InBev (Pressemitteilung)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.thedrinksbusiness.com/2026/11/anheuser-busch-ceo-departs-as-beer-volumes-slide/",
+          "titel": "Anheuser-Busch CEO departs as beer volumes slide - The Drinks Business",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Die Vertriebs-Tochter von Anheuser-Busch kauft den Getränke-Großhändler Straub in Südkalifornien. Ein möglicher Verkauf des rund 8-%-Anteils von Altria an AB InBev belastete die Aktie Ende November leicht.",
+      "quellen": [
+        {
+          "url": "https://www.bevnet.com/news/2026/anheuser-busch-distribution-arm-acquires-straub-in-socal/",
+          "titel": "Anheuser-Busch Distribution Arm Acquires Straub in SoCal - BevNET.com",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.ocbj.com/manufacturing/anheuser-busch-acquires-anaheim-based-straub-distributing/",
+          "titel": "Anheuser-Busch Acquires Anaheim-based Straub Distributing - Orange County Business Journal",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.briefs.co/news/altria-eyes-imperial-brands-and-ab-inbev-may-feel-the-knock/",
+          "titel": "Altria Eyes Imperial Brands, and AB InBev May Feel the Knock-on - Briefs Finance",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung über größeren Stellenabbau oder Einstellungen gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Premium-Marken wachsen: Corona, Stella Artois und Michelob Ultra steigerten ihren Umsatz außerhalb ihrer Heimatmärkte um 20 %, 19 % und 50 %. Alkoholfreies Bier wuchs beim Umsatz um 35 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.thedrinksbusiness.com/2026/10/carlsberg-and-ab-inbev-see-alcohol-free-sales-surge/",
+          "titel": "Carlsberg and AB InBev see alcohol-free sales surge - The Drinks Business",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Ende Oktober meldete AB InBev solide Quartalszahlen, aber schwache Mengen in China und Nordamerika. Danach folgten der Abgang des US-Chefs, die Straub-Übernahme und Ende November Unruhe um den Altria-Anteil.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ab-inbev-q3-earnings-beat-150000068.html",
+          "titel": "AB InBev Q3 Earnings Beat Estimates on Revenue Growth & Premiumization - Yahoo Finance",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.ab-inbev.com/news-media/news-stories/ab-in-bev-announces-change-to-senior-leadership-team",
+          "titel": "AB InBev announces change to Senior Leadership Team - AB InBev (Pressemitteilung)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.briefs.co/news/altria-eyes-imperial-brands-and-ab-inbev-may-feel-the-knock/",
+          "titel": "Altria Eyes Imperial Brands, and AB InBev May Feel the Knock-on - Briefs Finance",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Laut Moscow Times meldete das russische Gemeinschaftsunternehmen von AB InBev und Anadolu Efes eine Spende von 1 Mrd. Rubel; der Bericht zählt sie zu den Spenden beschlagnahmter West-Firmen für Russlands Krieg, was dem Ruf schadet. Große neue Klagen oder Strafen gegen AB InBev wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.themoscowtimes.com/2026/11/13/seized-western-businesses-donate-86m-to-russian-war-effort-a94252",
+          "titel": "Seized Western Businesses Donate $86M to Russian War Effort - The Moscow Times",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Geschäft ist auf viele Regionen verteilt, keine hängt allein. Schwach sind aber die USA (Mengen im 3. Quartal −2,5 % in Nordamerika) und China (Mengen und Umsatz −16,8 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ab-inbev-q3-earnings-beat-150000068.html",
+          "titel": "AB InBev Q3 Earnings Beat Estimates on Revenue Growth & Premiumization - Yahoo Finance",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "In den USA trat am 11. Dezember ein Verbot vieler Hanf-Getränke in Kraft; eine Gruppe bat das US-Justizministerium deshalb, AB und Molson Coors kartellrechtlich zu prüfen. Das ist keine Klage und keine eröffnete Untersuchung.",
+      "quellen": [
+        {
+          "url": "https://www.mmjdaily.com/article/9905461/save-our-relief-asks-doj-to-probe-anheuser-busch-and-molson-coors-over-hemp-drink-competition/",
+          "titel": "Save Our Relief asks DOJ to probe Anheuser-Busch and Molson Coors over hemp drink competition - MMJDaily",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Bier selbst wächst kaum (Biermenge −0,1 % im 3. Quartal), weil weniger Alkohol getrunken wird. AB InBev setzt dagegen auf alkoholfreies Bier, Mixgetränke und die digitale Händler-Plattform BEES, deren Fremdumsatz um 45 % auf 1,4 Mrd. US-Dollar stieg.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://www.thedrinksbusiness.com/2026/10/carlsberg-and-ab-inbev-see-alcohol-free-sales-surge/",
+          "titel": "Carlsberg and AB InBev see alcohol-free sales surge - The Drinks Business",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet AB InBev ein EBITDA-Wachstum im mittelfristigen Rahmen von 4–8 %. Die Steuerquote soll bei 26–28 % liegen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": -1,
+      "text": "Citi stufte AB InBev am 4. Dezember auf 'neutral' herunter, mit Kursziel 80 Euro. Gründe: Druck auf die US-Marge, schwächere Mengen in China und Währungsgegenwind.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/citi-names-carlsberg-diageo-and-bat-as-top-beverage-stocks-for-2027-5066631",
+          "titel": "Citi names Carlsberg, Diageo and BAT as top beverage stocks for 2027 - Investing.com",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Die Zahlen sind solide (Gewinn je Aktie +22 %, höhere Zwischendividende von 0,40 Euro, Aktienrückkauf). Dem stehen schwache Biermengen in den USA und China, der Abgang des US-Chefs und eine Analysten-Herabstufung gegenüber; deshalb insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+          "titel": "AB InBev Reports Third Quarter 2026 Results - AB InBev über SEC EDGAR (Pressemitteilung)",
+          "datum": "2026-10-29"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ab-inbev-q3-earnings-beat-150000068.html",
+          "titel": "AB InBev Q3 Earnings Beat Estimates on Revenue Growth & Premiumization - Yahoo Finance",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.ab-inbev.com/news-media/news-stories/ab-in-bev-announces-change-to-senior-leadership-team",
+          "titel": "AB InBev announces change to Senior Leadership Team - AB InBev (Pressemitteilung)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/citi-names-carlsberg-diageo-and-bat-as-top-beverage-stocks-for-2027-5066631",
+          "titel": "Citi names Carlsberg, Diageo and BAT as top beverage stocks for 2027 - Investing.com",
+          "datum": "2026-12-04"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen, vor allem in der Q3-Mitteilung (SEC 6-K) und der AB-InBev-Pressemitteilung. Die per WebFetch geöffneten Seiten (Investing.com zu Citi, Moscow Times) bestätigen Datum, Kursziel 80 Euro und die Spende von 1 Mrd. Rubel; die Russland-Aussage wurde vorsichtiger formuliert.",
+    "gestrichen": [
+      "„spendete 1 Mrd. Rubel für Russlands Kriegsanstrengungen“ – die Moscow Times nennt für diese Spende keinen Zweck, nur den Rahmen (Spenden beschlagnahmter West-Firmen); Text abgeschwächt."
+    ]
+  }
+}

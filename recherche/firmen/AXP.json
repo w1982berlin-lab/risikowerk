@@ -1,0 +1,298 @@
+{
+  "ticker": "AXP",
+  "name": "American Express",
+  "stand": "2026-12-28",
+  "kurzprofil": "American Express gibt Kredit- und Charge-Karten vor allem an zahlungskräftige Privat- und Firmenkunden aus und betreibt ein eigenes Kartennetz. Geld verdient die Firma mit Gebühren von Händlern, Jahresgebühren der Karten und Zinsen auf Kartenkredite.",
+  "interessen": [
+    "Premium-Karten (Platinum)",
+    "junge Kunden (Millennials, Gen Z)",
+    "KI-Einkaufshilfen (Amex Offers in ChatGPT)",
+    "Kleinunternehmen (Partnerschaft mit Fiserv/Clover)",
+    "Effizienz und Stellenabbau",
+    "Risiko- und Geldwäsche-Kontrollen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für 2026 plante American Express 9 bis 10 % Umsatzwachstum und einen Gewinn je Aktie von 17,30 bis 17,90 US-Dollar, dazu rund 16 % mehr Quartalsdividende. Im Oktober hob die Firma das Gewinnziel an und sieht sich auf Kurs für erneut 10 % Umsatzwachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000037/q425exhibit991.htm",
+          "titel": "American Express FY & Q4 2025 Results: Company expects FY 2026 revenue growth of 9% to 10% and EPS of $17.30 to $17.90 - American Express (Pressemitteilung)",
+          "datum": "2026-01-30"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+          "titel": "American Express Q3 2026 Results: American Express Raises FY 2026 Earnings per Share Guidance - American Express (Pressemitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 erreichte der Umsatz mit 20,1 Mrd. US-Dollar einen Rekord für ein 3. Quartal (+9 %), der bereinigte Gewinn je Aktie stieg um 13 % auf 4,68 US-Dollar. Die Firma hob die Jahresprognose für den Gewinn je Aktie auf 18,30 bis 18,60 US-Dollar an und sieht sich auf Kurs für erneut 10 % Umsatzwachstum.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+          "titel": "American Express Q3 2026 Results: American Express Raises FY 2026 Earnings per Share Guidance - American Express (Pressemitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+          "titel": "American Express Form 10-Q for the quarter ended September 30, 2026 - American Express (Börsenmitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Marketingausgaben stiegen im 3. Quartal um 11 %, um zahlungskräftige Kunden zu gewinnen. Mit einem Teil des Gewinns aus dem GBTG-Verkauf finanzierte die Firma Effizienz-Projekte (Umbaukosten 336 Mio. US-Dollar) und investiert weiter stark in Risiko- und Kontrollsysteme.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+          "titel": "American Express Form 10-Q for the quarter ended September 30, 2026 - American Express (Börsenmitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+          "titel": "American Express Q3 2026 Results: American Express Raises FY 2026 Earnings per Share Guidance - American Express (Pressemitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": -1,
+      "text": "Ein Leibwächter verklagt CEO Stephen Squeri wegen angeblich rassistischer, antisemitischer und sexistischer Äußerungen; American Express nennt die Vorwürfe falsch und will sich wehren. Im Aufsichtsrat ging Michael Angelakis, neu kam Kathryn Mikells.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-ceo-steve-squeri-233000361.html",
+          "titel": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks - Yahoo Finance",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/axp-20261125.htm",
+          "titel": "Form 8-K: Michael J. Angelakis resigns from the Board of Directors - American Express (Börsenmitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/axp-20261202.htm",
+          "titel": "Form 8-K: Board elects Kathryn A. Mikells as director - American Express (Börsenmitteilung)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "American Express verkaufte seine Beteiligung an Global Business Travel Group (GBTG) mit einem Gewinn von 982 Mio. US-Dollar vor Steuern. Größere Übernahmen gab es nicht; stattdessen baute die Firma die Partnerschaft mit Fiserv aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+          "titel": "American Express Q3 2026 Results: American Express Raises FY 2026 Earnings per Share Guidance - American Express (Pressemitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+          "titel": "American Express Form 10-Q for the quarter ended September 30, 2026 - American Express (Börsenmitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.americanexpress.com/en-us/newsroom/company-financial-news/fiserv-expanded-strategic-partnership/",
+          "titel": "American Express and Fiserv Expand Global Strategic Partnership to Bring Increased Value and Payments Capabilities to Businesses - American Express (Pressemitteilung)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "American Express streicht laut Motley Fool rund 5 % der weltweiten Stellen im Rahmen eines Umbaus für 336 Mio. US-Dollar. Das senkt Kosten, ist aber für Beschäftigte schlecht.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/08/american-express-calls-its-credit-quality-excellent-its-stock-is-down-18-in-2026-anyway/",
+          "titel": "American Express Calls Its Credit Quality \"Excellent.\" Its Stock Is Down 18% in 2026 Anyway. - The Motley Fool",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+          "titel": "American Express Form 10-Q for the quarter ended September 30, 2026 - American Express (Börsenmitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Kunden können Amex Offers jetzt direkt in ChatGPT finden und aktivieren. Mit Fiserv plant die Firma für 2027 eine Clover-Kreditkarte für US-Kleinunternehmen. Die teurere Platinum-Karte behielt laut CEO 99 % der Karten im Monat der Gebührenerhöhung.",
+      "quellen": [
+        {
+          "url": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-offers-chatgpt-integration/",
+          "titel": "American Express Launches Amex Offers Plugin in ChatGPT - American Express (Pressemitteilung)",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.americanexpress.com/en-us/newsroom/company-financial-news/fiserv-expanded-strategic-partnership/",
+          "titel": "American Express and Fiserv Expand Global Strategic Partnership to Bring Increased Value and Payments Capabilities to Businesses - American Express (Pressemitteilung)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.paymentsdive.com/news/amex-gleans-card-reset-lessons/885919/",
+          "titel": "Amex gleans card reset lessons - Payments Dive",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Im Oktober verhängte die Aufsicht OCC 350 Mio. US-Dollar Strafe wegen Geldwäsche-Mängeln (dazu Auflagen von OCC und Fed), im Dezember folgten ein Vergleich mit Händlern über 180 Mio. US-Dollar und die Klage gegen den CEO. Die Aktie lag Anfang Dezember trotz Rekordumsatz fast 18 % unter dem Jahresanfang.",
+      "quellen": [
+        {
+          "url": "https://www.pymnts.com/legal/aml/2026/occ-and-fed-fine-american-express-350-million-over-aml-deficiencies/",
+          "titel": "OCC and Fed Fine American Express $350 Million Over AML Deficiencies - PYMNTS",
+          "datum": "2026-10-08"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/antitrust/american-express-agrees-to-180-million-merchant-antitrust-deal",
+          "titel": "American Express Agrees to $180 Million Merchant Antitrust Deal - Bloomberg Law",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-ceo-steve-squeri-233000361.html",
+          "titel": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks - Yahoo Finance",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/08/american-express-calls-its-credit-quality-excellent-its-stock-is-down-18-in-2026-anyway/",
+          "titel": "American Express Calls Its Credit Quality \"Excellent.\" Its Stock Is Down 18% in 2026 Anyway. - The Motley Fool",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die Bankenaufsicht OCC verhängte 350 Mio. US-Dollar Strafe wegen mangelhafter Geldwäsche-Kontrollen, OCC und Federal Reserve ordneten zudem Auflagen an. Zwei Händler-Kartellklagen will die Firma mit 180 Mio. US-Dollar beilegen (Gericht muss zustimmen), dazu kommt die Klage eines Leibwächters gegen den CEO.",
+      "quellen": [
+        {
+          "url": "https://www.pymnts.com/legal/aml/2026/occ-and-fed-fine-american-express-350-million-over-aml-deficiencies/",
+          "titel": "OCC and Fed Fine American Express $350 Million Over AML Deficiencies - PYMNTS",
+          "datum": "2026-10-08"
+        },
+        {
+          "url": "https://news.bloomberglaw.com/antitrust/american-express-agrees-to-180-million-merchant-antitrust-deal",
+          "titel": "American Express Agrees to $180 Million Merchant Antitrust Deal - Bloomberg Law",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-ceo-steve-squeri-233000361.html",
+          "titel": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks - Yahoo Finance",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Geschäft hängt stark vom Konsum und der Kreditqualität in den USA ab; das US-Privatkundengeschäft wuchs im 3. Quartal um 9 %. Das internationale Kartengeschäft wächst mit 11 % am schnellsten und verteilt das Risiko etwas.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+          "titel": "American Express Form 10-Q for the quarter ended September 30, 2026 - American Express (Börsenmitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "In den USA wird eine Obergrenze von 10 % für Kreditkartenzinsen diskutiert, die Präsident Trump unterstützt; Squeri nennt das einen großen wirtschaftlichen Fehler. Dazu kommen die neuen Geldwäsche-Auflagen der Aufsicht.",
+      "quellen": [
+        {
+          "url": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
+          "titel": "Amex weighs in on rate cap - Payments Dive",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.pymnts.com/legal/aml/2026/occ-and-fed-fine-american-express-350-million-over-aml-deficiencies/",
+          "titel": "OCC and Fed Fine American Express $350 Million Over AML Deficiencies - PYMNTS",
+          "datum": "2026-10-08"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Der Kampf um Premium-Kunden ist laut Squeri sehr hart und dürfte es bleiben; höhere Prämien und Marketing kosten Geld. Bei KI ist American Express früh dabei, etwa mit Angeboten direkt in ChatGPT.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/16/2-reasons-to-buy-american-express-stock-for-2027/",
+          "titel": "2 Reasons to Buy American Express Stock for 2027 - The Motley Fool",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-offers-chatgpt-integration/",
+          "titel": "American Express Launches Amex Offers Plugin in ChatGPT - American Express (Pressemitteilung)",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Die Firma erhöhte im Oktober ihre Prognose für 2026 auf 18,30 bis 18,60 US-Dollar Gewinn je Aktie (bereinigt 17,60 bis 17,90) und erwartet erneut 10 % Umsatzwachstum. Eine offizielle Prognose für 2027 hat American Express noch nicht veröffentlicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+          "titel": "American Express Q3 2026 Results: American Express Raises FY 2026 Earnings per Share Guidance - American Express (Pressemitteilung)",
+          "datum": "2026-10-23"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung gefunden: Die Analystenurteile (BMO, Truist, Barclays) standen nur bei automatischen Zusammenfassungen.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Das Kerngeschäft läuft gut: Rekordumsatz und höhere Gewinnprognose für 2026. Dagegen stehen die Geldwäsche-Strafe, Klagen inklusive Vorwürfen gegen den CEO, harter Wettbewerb um Premium-Kunden und eine mögliche Zinsobergrenze – Chancen und Risiken halten sich etwa die Waage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+          "titel": "American Express Q3 2026 Results: American Express Raises FY 2026 Earnings per Share Guidance - American Express (Pressemitteilung)",
+          "datum": "2026-10-23"
+        },
+        {
+          "url": "https://www.pymnts.com/legal/aml/2026/occ-and-fed-fine-american-express-350-million-over-aml-deficiencies/",
+          "titel": "OCC and Fed Fine American Express $350 Million Over AML Deficiencies - PYMNTS",
+          "datum": "2026-10-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-ceo-steve-squeri-233000361.html",
+          "titel": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks - Yahoo Finance",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
+          "titel": "Amex weighs in on rate cap - Payments Dive",
+          "datum": "2026-12-10"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Prognosen, Quartalszahlen, GBTG-Verkauf, Umbaukosten und Aufsichtsratswechsel stehen in den geöffneten SEC-Unterlagen und Pressemitteilungen; Strafe, Vergleich und CEO-Klage sind durch PYMNTS, Bloomberg Law und Yahoo Finance belegt. Das Ziel 'Gewinnwachstum im mittleren Zehnerbereich 2027' stand nur in einer MarketBeat-Zusammenfassung (keine Firmenquelle gefunden) und wurde gestrichen, ebenso die nur bei ad-hoc-news/TipRanks stehenden Analystenurteile. Gesamturteil 0 bleibt (Mittel der Bereiche etwa 0,1).",
+    "gestrichen": [
+      {
+        "aussage": "Für 2027 nennt CEO Squeri ein Gewinnwachstum je Aktie im mittleren Zehnerbereich bei 8 bis 10 % Umsatzplus; genaue Prognose folgt im Januar",
+        "grund": "nur MarketBeat-Zusammenfassung auf Yahoo Finance; keine Firmenquelle (Transkript, 8-K, IR-Seite) und kein seriöser Pressebericht mit dieser Aussage gefunden"
+      },
+      {
+        "aussage": "BMO erhöhte das Kursziel von 380 auf 392 US-Dollar, Truist bestätigte 'Kaufen' mit Kursziel 357 US-Dollar, Barclays bleibt bei 'Halten'",
+        "grund": "nur ad-hoc-news.de und TipRanks (Globe and Mail); Reuters-Originalmeldung nicht auffindbar"
+      },
+      {
+        "aussage": "Quelle Yahoo Finance (Simply Wall St) zu Amex Offers in ChatGPT",
+        "grund": "automatische Zusammenfassung; Aussage durch die Firmen-Pressemitteilung belegt"
+      },
+      {
+        "aussage": "Quelle ad-hoc-news.de zum 180-Mio.-Vergleich",
+        "grund": "schwache Quelle; Aussage durch Bloomberg Law belegt"
+      }
+    ]
+  }
+}

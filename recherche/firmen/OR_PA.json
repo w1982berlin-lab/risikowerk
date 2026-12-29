@@ -1,0 +1,239 @@
+{
+  "ticker": "OR.PA",
+  "name": "L'Oréal",
+  "stand": "2026-12-28",
+  "kurzprofil": "L'Oréal ist der weltgrößte Kosmetikkonzern mit Marken wie L'Oréal Paris, Lancôme, Yves Saint Laurent, CeraVe und La Roche-Posay. Geld verdient er mit dem Verkauf von Haut- und Haarpflege, Make-up und Düften in Handel, Apotheken, Friseursalons und online.",
+  "interessen": [
+    "KI in Forschung und Marketing",
+    "Luxus-Düfte (Armani, Kering Beauté, Gucci)",
+    "Dermokosmetik (CeraVe, La Roche-Posay)",
+    "Online-Handel",
+    "Schwellenländer (Indien, Golfstaaten)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "L'Oréal will weiter deutlich schneller wachsen als der weltweite Schönheitsmarkt und 2026 erneut Umsatz und Gewinn steigern. Schwerpunkte sind Hautpflege, Düfte, Haarpflege und der Online-Handel.",
+      "quellen": [
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten 9 Monaten 2026 stieg der Umsatz auf 35,33 Mrd. Euro, vergleichbar um 6,9 % – deutlich stärker als der Markt. Alle Sparten und Regionen wuchsen, der Online-Umsatz um etwa 17 %.",
+      "quellen": [
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "L'Oréal investierte 2025 rund 1,5 Mrd. Euro in Technik (3,4 % vom Umsatz) und setzt stark auf KI: damit lassen sich jährlich etwa 10.000 statt früher rund 3.000 Wirkstoffe testen. Dazu kam die Mehrheitsbeteiligung an der indischen Online-Marke Innovist.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-upgrades-l-oreal-buy-083539502.html",
+          "titel": "Jefferies upgrades L'Oreal to Buy, raises price target 44% on AI outlook (Investing.com / Yahoo Finance)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "L'Oréal kauft 10 % am Modehaus Giorgio Armani, dessen Kosmetik-Lizenz es schon hält; EssilorLuxottica erhält 2 %. Die übernommenen Kering-Beauté-Marken (z. B. Creed) entwickeln sich gut, erste Gucci-Kosmetik soll Ende 2027 kommen.",
+      "quellen": [
+        {
+          "url": "https://www.vogue.com/article/armani-sells-stake-to-loreal",
+          "titel": "Armani Sells Stake to L'Oréal (Vogue)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://ouispeakfashion.com/loreal-capital-markets-day-gucci-beauty-2027/",
+          "titel": "L'Oréal Targets End of 2027 for First Gucci Beauty Launches (OUI Speak Fashion)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Laut Bloomberg prüft L'Oréal gezielten Stellenabbau bei den schwächeren US-Marken Urban Decay, IT Cosmetics und Youth to the People (Sparte Luxe).",
+      "quellen": [
+        {
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/l-oreal-reportedly-considers-job-cuts-at-urban-decay-and-it-cosmetics/31153.html",
+          "titel": "L'Oréal reportedly considers job cuts at Urban Decay and IT Cosmetics (Idéal Investisseur, nach Bloomberg)",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neue Düfte wie Armani „I Will“ und Valentino „Vendetta“ starteten stark, CeraVe brachte Sonnenschutz heraus. Die ersten Gucci-Beauty-Produkte unter L'Oréal sind für Ende 2027 geplant.",
+      "quellen": [
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://ouispeakfashion.com/loreal-capital-markets-day-gucci-beauty-2027/",
+          "titel": "L'Oréal Targets End of 2027 for First Gucci Beauty Launches (OUI Speak Fashion)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Im Oktober meldete L'Oréal ein beschleunigtes Wachstum im 3. Quartal (+7,7 % bereinigt). Ende November/Anfang Dezember stellte die Firma auf einem Investorentag ihre KI-Strategie vor, Mitte Dezember folgte der Einstieg bei Armani.",
+      "quellen": [
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-upgrades-l-oreal-buy-083539502.html",
+          "titel": "Jefferies upgrades L'Oreal to Buy, raises price target 44% on AI outlook (Investing.com / Yahoo Finance)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.vogue.com/article/armani-sells-stake-to-loreal",
+          "titel": "Armani Sells Stake to L'Oréal (Vogue)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "In den USA laufen fast 13.000 Klagen wegen Haarglättungsmitteln (Krebsverdacht) gegen mehrere Hersteller, darunter L'Oréal; nach Arizona hat auch der Bundesstaat Minnesota L'Oréal verklagt. Zudem prüft L'Oréal, Altlasten aus Talkum-Klagen abzugeben.",
+      "quellen": [
+        {
+          "url": "https://www.drugwatch.com/news/2026/12/22/hair-relaxer-lawsuit-2027-outlook/",
+          "titel": "Hair Relaxer Lawsuits: The Women's Health Mass Tort to Watch in 2027 (Drugwatch)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.drugwatch.com/news/2026/10/26/loreal-faces-new-lawsuit-from-minnesota/",
+          "titel": "L'Oréal Faces New Lawsuit from Minnesota Over Hair Relaxer Cancer Concerns (Drugwatch)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.drugwatch.com/news/2026/10/21/sidestepping-texas-two-step-loreal-explores-selling-talc-lawsuits/",
+          "titel": "Sidestepping the Texas Two-Step: L'Oréal Explores Selling Its Talc Lawsuits (Drugwatch)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "L'Oréal ist breit aufgestellt: Europa (12,2 Mrd. Euro), Nordamerika (9,2 Mrd.) und Nordasien (7,7 Mrd.) in den ersten 9 Monaten. In Nordamerika wuchs der Umsatz im 3. Quartal nur um 2,2 % (vergleichbar), China zog dagegen an.",
+      "quellen": [
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Jefferies erwartet, dass L'Oréals frühe KI-Investitionen der Firma für mehrere Jahre einen Vorsprung vor der Konkurrenz sichern. L'Oréal wächst inzwischen auch in der wichtigen Hautpflege schneller als der Markt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-upgrades-l-oreal-buy-083539502.html",
+          "titel": "Jefferies upgrades L'Oreal to Buy, raises price target 44% on AI outlook (Investing.com / Yahoo Finance)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Die Firmenchefs erwarten für 2026 ein weiteres Jahr mit Wachstum bei Umsatz und Gewinn und eine Stärkung der Weltmarktführerschaft.",
+      "quellen": [
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Jefferies stufte L'Oréal von Halten auf Kaufen hoch und hob das Kursziel von 361 auf 520 Euro. Die Deutsche Bank hob ihr Urteil von Verkaufen auf Halten (Kursziel 415 Euro).",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-upgrades-l-oreal-buy-083539502.html",
+          "titel": "Jefferies upgrades L'Oreal to Buy, raises price target 44% on AI outlook (Investing.com / Yahoo Finance)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-nestle-l-082405722.html",
+          "titel": "Deutsche Bank upgrades Nestle, L'Oreal and cuts Danone in EU Staples rejig (Investing.com / Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "L'Oréal wächst klar schneller als der Markt, investiert früh in KI und stärkt sich mit Armani und Gucci-Kosmetik. Klagen in den USA und schwache US-Marken dämpfen – insgesamt positiv.",
+      "quellen": [
+        {
+          "url": "https://www.loreal.com/en/press-release/finance/sales-at-30-september-2026/",
+          "titel": "Sales at 30 September 2026 (Unternehmensmitteilung L'Oréal)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-upgrades-l-oreal-buy-083539502.html",
+          "titel": "Jefferies upgrades L'Oreal to Buy, raises price target 44% on AI outlook (Investing.com / Yahoo Finance)",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.drugwatch.com/news/2026/12/22/hair-relaxer-lawsuit-2027-outlook/",
+          "titel": "Hair Relaxer Lawsuits: The Women's Health Mass Tort to Watch in 2027 (Drugwatch)",
+          "datum": "2026-12-22"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (L'Oréal-Mitteilung vom 22.10.2026, Jefferies-/Deutsche-Bank-Artikel, Vogue, Drugwatch); Ziele und Ausblick sind durch die Firmenmitteilung belegt, die Analysten-Kursziele (Jefferies 520, Deutsche Bank 415 Euro) stehen im Text. Nur die Konkurrenz-Aussage wurde näher an die Quelle gerückt. Gesamturteil +1 bleibt (Mittel der Bereiche etwa 0,6; Haarglättungs-Klagen und schwache US-Marken sind echte, aber begrenzte Risiken).",
+    "gestrichen": [
+      {
+        "aussage": "„Jefferies sieht L'Oréal den Konkurrenten um Jahre voraus, etwa bei Produktentwicklung und Marketing“",
+        "grund": "Quelle sagt: mehrjährige Überlegenheit durch KI erwartet; Beispiele Produktentwicklung/Marketing nicht so belegt – umformuliert"
+      }
+    ]
+  }
+}

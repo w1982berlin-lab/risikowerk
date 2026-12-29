@@ -1,0 +1,250 @@
+{
+  "ticker": "NEE",
+  "name": "Nextera Energy",
+  "stand": "2026-12-28",
+  "kurzprofil": "NextEra Energy ist einer der größten Stromversorger der USA: Die Tochter FPL beliefert Florida, NextEra Energy Resources baut Wind-, Solar- und Batteriespeicher-Anlagen. Geld verdient die Firma mit regulierten Stromtarifen und langfristigen Stromverträgen.",
+  "interessen": [
+    "Fusion mit Dominion Energy",
+    "Strom für KI-Rechenzentren",
+    "Batteriespeicher und Solar",
+    "Neustart des Atomkraftwerks Duane Arnold",
+    "Stromnetz in Florida"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "NextEra will den bereinigten Gewinn je Aktie bis 2032 jedes Jahr um 8 % plus steigern und peilt dasselbe bis 2035 an (Basis 2025: 3,71 US-Dollar). Die Dividende soll bis 2026 um rund 10 % pro Jahr und danach bis 2028 um 6 % pro Jahr wachsen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der bereinigte Gewinn je Aktie um 9,7 % auf 1,24 US-Dollar (Vorjahr 1,13). NextEra bestätigte die Jahresprognose von 3,92 bis 4,02 US-Dollar und peilt das obere Ende an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "FPL investiert 2026 rund 12 Mrd. US-Dollar ins Netz und in Kraftwerke. Der Auftragsbestand an neuen Wind-, Solar- und Speicherprojekten liegt bei etwa 36,7 Gigawatt, und das Atomkraftwerk Duane Arnold (615 MW) soll bis Anfang 2029 wieder ans Netz.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-back-focus-090810769.html",
+          "titel": "NextEra Energy (NEE) Is Back In Focus On Nuclear Restart And Valuation Debate - Simply Wall St via Yahoo Finance",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: John Ketchum ist Vorsitzender und CEO. Nach der Fusion soll der Verwaltungsrat 14 Mitglieder haben, darunter der heutige Dominion-Chef.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926063001/tm2614888d1_8k.htm",
+          "titel": "NextEra Energy Form 8-K – Agreement and Plan of Merger mit Dominion Energy (SEC)",
+          "datum": "2026-05-18"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "NextEra will Dominion Energy übernehmen (Deal laut Medien rund 67 Mrd. US-Dollar); Dominion-Aktionäre bekommen 0,8138 NextEra-Aktien je Aktie, der Abschluss wird für die zweite Hälfte 2027 erwartet. Die Tochter XPLR Infrastructure geht mehrheitlich an Ares, NextEra behält rund 30 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926063001/tm2614888d1_8k.htm",
+          "titel": "NextEra Energy Form 8-K – Agreement and Plan of Merger mit Dominion Energy (SEC)",
+          "datum": "2026-05-18"
+        },
+        {
+          "url": "https://www.southcarolinapublicradio.org/sc-news/2026-12-09/dominion-and-nextera-to-end-vc-summer-charge-in-revised-merger-deal-community-orgs-still-weary",
+          "titel": "Dominion and NextEra to end VC Summer charge in revised merger deal, community orgs still weary - South Carolina Public Radio",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/16/nextera-energy-sits-more-than-10-below-its-april-high-and-1000-from-five-years-ago-is-worth-less-than-1000/",
+          "titel": "NextEra Energy Sits More Than 10% Below Its April High - 24/7 Wall St.",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+          "titel": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - PR Newswire (Pressemitteilung XPLR/Ares)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Keine Meldung über Stellenabbau gefunden. Im Fusions-Vergleich für South Carolina versprechen NextEra und Dominion einen Ausbildungsfonds von 22 Mio. US-Dollar; Lieferanten haben 600 neue Jobs in Aussicht gestellt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-dominion-energy-reach-144600506.html",
+          "titel": "NextEra Energy and Dominion Energy reach South Carolina Agreement and Stipulation of Settlement - PR Newswire (Pressemitteilung) via Yahoo Finance",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal kamen 3,7 Gigawatt neue Projekte dazu, davon 2,4 Gigawatt Batteriespeicher. Für einen Rechenzentrums-Campus in Kentucky will NextEra eigene Kraftwerke bauen (bis 2 GW Gas und bis 2,6 GW Speicher).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Für die Dominion-Fusion bieten die Firmen in South Carolina 499 Mio. US-Dollar Kunden-Vorteile an, Virginias Generalstaatsanwalt fordert dagegen die Ablehnung. Ares kauft die Mehrheit an XPLR für 11 US-Dollar je Anteil; die NextEra-Aktie lag Mitte Dezember 12,84 % unter ihrem April-Kurs.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-dominion-energy-reach-144600506.html",
+          "titel": "NextEra Energy and Dominion Energy reach South Carolina Agreement and Stipulation of Settlement - PR Newswire (Pressemitteilung) via Yahoo Finance",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.wtvr.com/news/local-news/dominion-nextera-merger-enters-final-stage-as-briefs-are-filed",
+          "titel": "Dominion-NextEra merger enters final stage as briefs are filed - WTVR CBS 6",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+          "titel": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - PR Newswire (Pressemitteilung XPLR/Ares)",
+          "datum": "2026-12-24"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/16/nextera-energy-sits-more-than-10-below-its-april-high-and-1000-from-five-years-ago-is-worth-less-than-1000/",
+          "titel": "NextEra Energy Sits More Than 10% Below Its April High - 24/7 Wall St.",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung über neue Klagen, Strafen oder Skandale gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Der größte Teil des Gewinns kommt von FPL in Florida (im 3. Quartal 0,77 US-Dollar je Aktie). Florida ist stark Hurrikan-gefährdet: Nach Hurrikan Isaias stellte FPL mit rund 17.000 Helfern den Strom wieder her.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Fusion braucht die Zustimmung von Virginia, North und South Carolina sowie der Bundesbehörden; Politiker achten stark auf bezahlbare Strompreise. In Virginia haben die Firmen 50 von 57 Auflagen akzeptiert, streiten aber noch über unabhängige Aufsichtsräte; das US-Justizministerium hat seine Prüfung im November eingestellt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/energy/articles/dominion-nextera-final-pitch-merger-163721940.html",
+          "titel": "Dominion and NextEra make final pitch on merger to Virginia regulators - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-30"
+        },
+        {
+          "url": "https://www.rtoinsider.com/153400-nextera-dominion-merger-raises-consolidation-concerns-new-england/",
+          "titel": "NextEra-Dominion Merger Raises Consolidation Concerns in New England - RTO Insider",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.wtvr.com/news/local-news/dominion-nextera-merger-enters-final-stage-as-briefs-are-filed",
+          "titel": "Dominion-NextEra merger enters final stage as briefs are filed - WTVR CBS 6",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Der Strombedarf von KI-Rechenzentren ist für NextEra eine Chance: Die Firma plant eigene Kraftwerke für große Rechenzentren. Durch die Fusion entstünde der größte regulierte Versorger der Welt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/energy/articles/dominion-nextera-final-pitch-merger-163721940.html",
+          "titel": "Dominion and NextEra make final pitch on merger to Virginia regulators - Utility Dive via Yahoo Finance",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet NextEra einen bereinigten Gewinn je Aktie von 3,92 bis 4,02 US-Dollar und zielt auf das obere Ende. Die langfristigen Ziele (8 % plus pro Jahr) bleiben unverändert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen gehen weit auseinander: Morgan Stanley empfiehlt Kaufen mit Kursziel 115 US-Dollar, Seaport Global bleibt bei Verkaufen mit Kursziel 57 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NEE-N/pressreleases/9309420/morgan-stanley-sticks-to-their-buy-rating-for-nextera-energy-nee/",
+          "titel": "Morgan Stanley Sticks to Their Buy Rating for NextEra Energy (NEE) - TipRanks via The Globe and Mail",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NEE/pressreleases/9274206/seaport-global-sticks-to-their-sell-rating-for-nextera-energy-nee/",
+          "titel": "Seaport Global Sticks to Their Sell Rating for NextEra Energy (NEE) - TipRanks via The Globe and Mail",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "NextEra wächst verlässlich, hat einen großen Projektbestand und profitiert vom Strombedarf der Rechenzentren. Risiken sind die schwierige Genehmigung der Dominion-Fusion, politischer Druck auf Strompreise, hohe Zinsen und Hurrikane in Florida.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+          "titel": "NextEra Energy reports third-quarter 2026 financial results (Exhibit 99 zu Form 8-K, SEC)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.wtvr.com/news/local-news/dominion-nextera-merger-enters-final-stage-as-briefs-are-filed",
+          "titel": "Dominion-NextEra merger enters final stage as briefs are filed - WTVR CBS 6",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/16/nextera-energy-sits-more-than-10-below-its-april-high-and-1000-from-five-years-ago-is-worth-less-than-1000/",
+          "titel": "NextEra Energy Sits More Than 10% Below Its April High - 24/7 Wall St.",
+          "datum": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen mit der Q3-Mitteilung (SEC 8-K, Primärquelle), dem Fusions-8-K und den Artikeln (Yahoo/Firmenmitteilung, WTVR, RTO Insider, PR Newswire, 24/7 Wall St., TipRanks) abgeglichen; Daten und 90-Tage-Fenster stimmen. Nichts gestrichen; Gesamturteil +1 bleibt knapp (Mittel der Bereiche rund +0,4), weil Ziele, Ergebnisse und Ausblick klar positiv sind und nur die Politik/Fusions-Genehmigung negativ ist.",
+    "gestrichen": []
+  }
+}

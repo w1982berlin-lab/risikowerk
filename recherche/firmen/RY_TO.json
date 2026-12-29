@@ -1,0 +1,270 @@
+{
+  "ticker": "RY.TO",
+  "name": "Royal Bank of Canada",
+  "stand": "2026-12-28",
+  "kurzprofil": "Royal Bank of Canada (RBC) ist Kanadas größte Bank mit über 104.000 Beschäftigten und Kunden in 29 Ländern. Geld verdient sie mit Privat- und Firmenkundengeschäft, Vermögensverwaltung, Investmentbanking und Versicherungen.",
+  "interessen": [
+    "Wachstum in den USA (City National Bank, US-Vermögensverwaltung)",
+    "Vermögensverwaltung und Fonds (Kauf von Yarra in Australien)",
+    "KI für Effizienz und Kundenservice",
+    "Gebührenfreier Online-Aktienhandel (GoSmart)",
+    "Beteiligungen an kanadischen Tech-Firmen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Mittelfristig (3–5 Jahre) will RBC den Gewinn je Aktie um mindestens 7 % pro Jahr steigern, eine Eigenkapitalrendite von mindestens 17 % erreichen und 40 bis 50 % des Gewinns als Dividende zahlen. Aus KI sollen bis 2027 zusätzlich 0,7 bis 1 Mrd. kanad. Dollar Firmenwert entstehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "2026 stieg der Gewinn um 13 % auf 23,1 Mrd. kanad. Dollar, der Gewinn je Aktie um 15 % auf 16,18 Dollar; die Eigenkapitalrendite lag mit 17,4 % über dem Ziel. Im Drei-Jahres-Schnitt lag sie mit 16,0 % noch knapp darunter.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+          "titel": "Royal Bank of Canada reports fourth quarter and 2026 results (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "RBC investiert weiter in Technik und Mitarbeiter mit Kundenkontakt. 2026 kündigte die Bank 1,4 Mrd. kanad. Dollar (1 Mrd. US-Dollar) für Beteiligungen an wachstumsstarken kanadischen Tech-Firmen an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+          "titel": "Royal Bank of Canada reports fourth quarter and 2026 results (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel gefunden: Dave McKay bleibt Präsident und Chef, Katherine Gibson ist Finanzchefin.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+          "titel": "Royal Bank of Canada reports fourth quarter and 2026 results (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Am 15. Dezember schloss RBC die Übernahme des australischen Vermögensverwalters Yarra Capital Management ab; er läuft nun als RBC Yarra und soll das Wachstum in Asien-Pazifik stärken.",
+      "quellen": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html",
+          "titel": "Royal Bank of Canada completes acquisition of Yarra Capital Management (Unternehmensmitteilung, PR Newswire)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Im vierten Quartal kosteten Abfindungen laut Scotiabank-Analyst etwa 100 Mio. kanad. Dollar. Die Finanzchefin sagt, die Abfindungen lägen auf dem Niveau früherer Jahre und blieben 2027 ähnlich.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "RBC Direct Investing streicht auf der Plattform GoSmart die Handelsgebühren für kanadische und US-Aktien und ETFs und öffnet sie auch für Nicht-Kunden. Damit reagiert RBC auf Konkurrenz durch Wealthsimple und Questrade.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/business/article-rbc-joins-bmo-in-removing-some-trading-fees/",
+          "titel": "RBC joins BMO in removing some trading fees (The Globe and Mail)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am 3. Dezember meldete RBC 4,13 kanad. Dollar bereinigten Gewinn je Aktie im vierten Quartal, knapp unter den erwarteten 4,14 Dollar, weil das Kapitalmarktgeschäft schwächer lief. Die Dividende steigt um 7 % auf 1,89 Dollar pro Quartal; im Dezember wurde der Yarra-Kauf abgeschlossen.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+          "titel": "Royal Bank of Canada reports fourth quarter and 2026 results (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html",
+          "titel": "Royal Bank of Canada completes acquisition of Yarra Capital Management (Unternehmensmitteilung, PR Newswire)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die Tochter RBC Bahamas wurde in Frankreich wegen Beihilfe zu Erbschaftsteuer-Betrug rechtskräftig verurteilt; RBC braucht deshalb in den USA Ausnahmegenehmigungen (QPAM), die derzeit bis März 2030 gelten. Dazu kommt eine Sammelklage in Kanada wegen Urlaubsgeld für Anlageberater.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Kanada ist der Kernmarkt; RBC nennt einen schwächeren kanadischen Immobilienmarkt (fallende Hauspreise, höhere Kreditausfälle) als Risiko. Kredite an KI-Rechenzentren und Chip-Firmen machen weniger als 1,5 % aller Kredite aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+          "titel": "Royal Bank of Canada reports fourth quarter and 2026 results (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "US-Zölle und kanadische Gegenzölle belasten einzelne Branchen. Weil die meisten Exporte über das Abkommen CUSMA zollfrei bleiben, erwartet RBC aber keine große Änderung des kanadischen Wachstums.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "RBC setzt stark auf KI: 2026 brachte sie laut Bank zusätzlich 330 Mio. kanad. Dollar Firmenwert. Im Firmenkundengeschäft spürt RBC stärkeren Wettbewerb, im Online-Aktienhandel Druck durch digitale Anbieter wie Wealthsimple.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+          "titel": "Royal Bank of Canada reports fourth quarter and 2026 results (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-rbc-joins-bmo-in-removing-some-trading-fees/",
+          "titel": "RBC joins BMO in removing some trading fees (The Globe and Mail)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 peilt RBC eine höhere Eigenkapitalrendite als die 17,4 % von 2026 an (laut Jefferies 18 %). Den wirtschaftlichen Ausblick für 2027 nennt die Bank vorsichtig, das Wachstum in Kanada langsam, aber positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/news/rbc-earnings-rise-despite-quarterly-181400912.html",
+          "titel": "RBC earnings rise despite quarterly miss as bank lifts 2027 ROE target (Proactive via Yahoo Finance)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Scotiabank bleibt bei \"Sector Outperform\" (Kursziel 312 statt 313 kanad. Dollar) und sieht RBC weiter positiv. Jefferies senkte das Kursziel um 4 auf 265 kanad. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/DOL-T/pressreleases/9172813/canadian-analyst-updates-december-7th-2026/",
+          "titel": "Canadian Analyst Updates: December 7th, 2026 (The Globe and Mail)",
+          "datum": "2026-12-07"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/news/rbc-earnings-rise-despite-quarterly-181400912.html",
+          "titel": "RBC earnings rise despite quarterly miss as bank lifts 2027 ROE target (Proactive via Yahoo Finance)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "RBC hat 2026 seine Gewinnziele übertroffen, erhöht die Dividende und wächst in den USA und in der Vermögensverwaltung. Schwächeres Kapitalmarktgeschäft, vorsichtiger Wirtschaftsausblick und Rechtsfälle dämpfen, wiegen die Stärken aber nicht auf – insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+          "titel": "Royal Bank of Canada reports fourth quarter and 2026 results (Unternehmensmitteilung, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485886/d103290dex991.pdf",
+          "titel": "Royal Bank of Canada Annual Report 2026 (Geschäftsbericht, SEC 6-K Exhibit 99.1)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-royal-bank-of-canada-results-earnings-q4-december-2026/",
+          "titel": "RBC misses quarterly profit estimates on capital markets pullback (The Globe and Mail)",
+          "datum": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet, auch der Geschäftsbericht (PDF, Text ausgelesen); Ziele, KI-Ziel, QPAM-Frist, CUSMA und Ausblick stehen dort wörtlich. Nur die nicht belegte Aussage zur Haushaltsverschuldung wurde ersetzt und die Konkurrenz-Aussage präzisiert; das Gesamturteil +1 ist durch die geprüften Bereiche gedeckt.",
+    "gestrichen": [
+      {
+        "aussage": "RBC nennt die Verschuldung der Haushalte als Risiko",
+        "grund": "In den geöffneten Quellen nicht gefunden; durch das im Geschäftsbericht genannte Immobilienmarkt-Risiko ersetzt (Quelle ergänzt)"
+      },
+      {
+        "aussage": "Wachsender Wettbewerb im Firmenkunden- und Online-Handel durch digitale Anbieter",
+        "grund": "Digitale Anbieter nur für Online-Handel belegt; Firmenkunden-Wettbewerb laut RBC allgemein – präzisiert"
+      }
+    ]
+  }
+}

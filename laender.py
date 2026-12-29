@@ -1123,21 +1123,21 @@ def _sterne(n, gesamt=5):
 
 def _tacho(v):
     """Halbkreis-Tacho von −2 bis +2 (KI-Gesamt)."""
-    farben = ["#ff4fd8", "#c46ab6", "#6b7690", "#86b844", "#a3e635"]
+    farben = ["#d70015", "#e8838c", "#c7c7cc", "#7fbf8f", "#1d8a3a"]
     teile = []
     for i, f in enumerate(farben):
         a0, a1 = math.pi * (1 - i / 5), math.pi * (1 - (i + 1) / 5)
         x0, y0 = 80 + 62 * math.cos(a0), 80 - 62 * math.sin(a0)
         x1, y1 = 80 + 62 * math.cos(a1), 80 - 62 * math.sin(a1)
         teile.append(f'<path d="M{x0:.1f} {y0:.1f}A62 62 0 0 1 {x1:.1f} {y1:.1f}" stroke="{f}" '
-                     f'stroke-width="12" fill="none" opacity=".9"/>')
+                     f'stroke-width="12" fill="none"/>')
     if v is None:
         nadel = '<text x="80" y="74" class="tw" text-anchor="middle">?</text>'
     else:
         a = math.pi * (1 - (v + 2) / 4)
         nx, ny = 80 + 50 * math.cos(a), 80 - 50 * math.sin(a)
-        nadel = (f'<line x1="80" y1="80" x2="{nx:.1f}" y2="{ny:.1f}" stroke="#fff" stroke-width="3" '
-                 f'stroke-linecap="round"/><circle cx="80" cy="80" r="6" fill="#fff"/>')
+        nadel = (f'<line x1="80" y1="80" x2="{nx:.1f}" y2="{ny:.1f}" stroke="#1d1d1f" stroke-width="3" '
+                 f'stroke-linecap="round"/><circle cx="80" cy="80" r="6" fill="#1d1d1f"/>')
     return (f'<svg class="tacho" viewBox="0 0 160 98" role="img" aria-label="KI-Gesamt {e(v)}">{"".join(teile)}'
             f'{nadel}<text x="18" y="96" class="tx" text-anchor="middle">−2</text><text x="142" y="96" class="tx" '
             f'text-anchor="middle">+2</text></svg>')
@@ -1160,10 +1160,10 @@ def _vergleich_balken(statistik, iso):
             zeilen.append(f'<div class="vb"><span class="vl">{e(kz["name"])}</span><span class="vbar"></span>'
                           f'<span class="vw leer" data-tip="{e(_quelle_tip(w, kz["name"]))}">–</span></div>')
             continue
-        farbe = "var(--cyan)"
+        farbe = "var(--blau)"
         if euw is not None and kz["richtung"] != "neutral" and v != euw:
             besser = (v > euw) == (kz["richtung"] == "hoch_gut")
-            farbe = "var(--lime)" if besser else "var(--magenta)"
+            farbe = "var(--gruen)" if besser else "var(--rot)"
         tick = f'<s style="left:{abs(euw) / m * 100:.1f}%"></s>' if euw is not None else ""
         eu_text = f'<small>EU {e(fmt(euw, kz["stellen"]))}</small>' if euw is not None else ""
         einheit = "" if kz["einheit"] == "EU=100" else kz["einheit"]
@@ -1236,8 +1236,8 @@ def _detail(statistik, recherche, iso):
             + ('' if r["zaehlt"] else '<p class="warnz">⚠ Noch nicht vom Skeptiker geprüft – zählt nicht für die '
                                       'Karten-Farben.</p>') + '</div>')
     h.append('<div class="box"><h4>📊 Im Vergleich zur EU'
-             + _q("Balken = Wert des Landes, weißer Strich = EU-Durchschnitt. Grün = besser als die EU, "
-                  "Pink = schlechter, Türkis = weder gut noch schlecht (Preise). Schraffierter Balken = negativer Wert.")
+             + _q("Balken = Wert des Landes, schwarzer Strich = EU-Durchschnitt. Grün = besser als die EU, "
+                  "Rot = schlechter, Blau = weder gut noch schlecht (Preise). Schraffierter Balken = negativer Wert.")
              + '</h4>' + _vergleich_balken(statistik, iso) + '</div>')
     if r:
         if r["themen"]:
@@ -1394,222 +1394,241 @@ def _karte_svg(karte):
             texte.append(f'<text x="{mx}" y="{my + 20}" class="kl" text-anchor="middle">{iso}</text>')
     return (f'<svg id="karte" viewBox="{e(vb)}" role="img" aria-label="Karte Europas mit 30 Ländern">'
             '<defs><pattern id="schraffur" width="7" height="7" patternUnits="userSpaceOnUse" '
-            'patternTransform="rotate(45)"><rect width="7" height="7" fill="#141c2c"></rect>'
-            '<line x1="0" y1="0" x2="0" y2="7" stroke="#fbbf24" stroke-width="2" opacity=".55"></line></pattern>'
-            '<radialGradient id="meer" cx="45%" cy="40%" r="75%"><stop offset="0" stop-color="#0c1a30"></stop>'
-            '<stop offset="1" stop-color="#060b16"></stop></radialGradient></defs>'
-            f'<rect width="{b}" height="{h}" fill="url(#meer)"></rect>'
+            'patternTransform="rotate(45)"><rect width="7" height="7" fill="#fbeee3"></rect>'
+            '<line x1="0" y1="0" x2="0" y2="7" stroke="#b25000" stroke-width="2" opacity=".6"></line></pattern>'
+            '<pattern id="leer" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<rect width="6" height="6" fill="#e8e8ed"></rect>'
+            '<line x1="0" y1="0" x2="0" y2="6" stroke="#aeaeb2" stroke-width="1.2"></line></pattern></defs>'
+            f'<rect class="meer" width="{b}" height="{h}"></rect>'
             f'<path class="kontext" d="{e(karte.get("kontext", ""))}"></path>'
             f'<g id="laender">{"".join(pfade)}{"".join(kreise)}</g>'
             f'<g class="labels" aria-hidden="true">{"".join(texte)}</g>'
-            f'<rect width="{b}" height="{h}" fill="none" stroke="#1c2a44"></rect></svg>')
+            "</svg>")
 
 
 CSS = r"""
-:root{--bg:#05080f;--panel:#0a1120;--panel2:#0e182b;--line:#1c2a44;--text:#e8f1ff;--text2:#a9bbd6;--muted:#8193b3;
---cyan:#22d3ee;--magenta:#ff4fd8;--lime:#a3e635;--amber:#fbbf24;--red:#ff5d6c;--green:#34d399;
---mono:Consolas,"Cascadia Mono","Courier New",monospace;--sans:"Segoe UI","Segoe UI Variable",Tahoma,Arial,sans-serif}
+:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#0071e3;--blau-hover:#0077ed;
+--gruen:#1d8a3a;--rot:#d70015;--orange:#b25000;--zart:#f0f0f2;
+--gruen-text:#17762f;--link-grau:#0066cc;
+--schatten:0 2px 12px rgba(0,0,0,.06);
+--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+--sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
-html{background:var(--bg);scroll-behavior:smooth}
-body{margin:0;color:var(--text);font:15px/1.5 var(--sans);min-height:100vh;
-background:radial-gradient(1200px 600px at 15% -10%,rgba(34,211,238,.12),transparent 60%),
-radial-gradient(900px 500px at 100% 0%,rgba(255,79,216,.10),transparent 60%),
-linear-gradient(rgba(34,211,238,.045) 1px,transparent 1px) 0 0/32px 32px,
-linear-gradient(90deg,rgba(34,211,238,.045) 1px,transparent 1px) 0 0/32px 32px,var(--bg)}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
-background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px)}
-.wrap{max-width:1440px;margin:0 auto;padding:22px 22px 60px}
-h2{font:700 15px/1.2 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);margin:40px 0 14px;
-text-shadow:0 0 10px rgba(34,211,238,.6);display:flex;align-items:center;gap:12px}
-h2::before{content:"";width:10px;height:10px;background:var(--cyan);box-shadow:0 0 10px var(--cyan);transform:rotate(45deg);flex:none}
-h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(34,211,238,.6),transparent)}
-h2 small{font:400 13px var(--sans);letter-spacing:0;text-transform:none;color:var(--text2);text-shadow:none}
-.cut{--c:14px;clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c))}
-.frame{padding:1px;background:linear-gradient(135deg,var(--k,var(--cyan)),rgba(120,150,200,.18) 30%,rgba(120,150,200,.18) 70%,var(--k,var(--cyan)))}
-.frame>.inner{background:linear-gradient(180deg,var(--panel2),var(--panel));padding:16px 18px;height:100%}
-.top{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:end;margin-bottom:14px}
-.logo{font:800 38px/1.08 var(--mono);letter-spacing:.12em;color:#fff;margin:0;
-text-shadow:0 0 6px rgba(34,211,238,.9),0 0 22px rgba(34,211,238,.55),0 0 44px rgba(255,79,216,.35)}
-.logo span{color:var(--cyan)}
-.mission{font:600 13.5px var(--mono);letter-spacing:.22em;color:var(--magenta);text-transform:uppercase;margin-top:10px;text-shadow:0 0 8px rgba(255,79,216,.6)}
-.nav{text-align:right}
-.nav a{display:inline-block;margin:0 0 6px 8px;color:var(--cyan);text-decoration:none;font:700 12px var(--mono);letter-spacing:.14em;
-text-transform:uppercase;border:1px solid rgba(34,211,238,.5);padding:3px 9px}
-.nav a.m{color:var(--magenta);border-color:rgba(255,79,216,.5)}
-.nav a:hover{background:rgba(34,211,238,.12);text-shadow:0 0 8px var(--cyan)}
-.status{font:13px var(--mono);color:var(--text2);letter-spacing:.04em;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;
-border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0}
-.status b{color:var(--text)}
-.status .on{color:var(--green);text-shadow:0 0 8px var(--green);font-weight:700}
-.status .off{color:var(--amber);font-weight:700}
-.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
-.drei .inner{display:flex;gap:12px;align-items:flex-start}
-.drei .big{font-size:30px;line-height:1}
-.drei p{margin:2px 0 0;font-size:14px;color:var(--text2)}
-.drei b{color:var(--text)}
-.ebenen{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
-.ebenen button{background:rgba(255,255,255,.03);border:1px solid var(--line);color:var(--text2);font:700 13px var(--sans);
-padding:7px 14px;cursor:pointer;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);transition:all .15s}
-.ebenen button:hover{color:var(--text);border-color:var(--cyan);background:rgba(34,211,238,.08)}
-.ebenen button.an{background:var(--cyan);color:#05080f;border-color:var(--cyan);box-shadow:0 0 14px rgba(34,211,238,.6)}
-.kartenbereich{display:grid;grid-template-columns:minmax(0,1fr) 450px;gap:20px;align-items:start}
-.kartespalte>.inner{padding:12px}
-#karte{width:100%;height:auto;display:block}
-#karte .kontext{fill:#232d42;stroke:#34405a;stroke-width:.6}
-#karte .land{stroke:#05080f;stroke-width:.8;stroke-linejoin:round;cursor:pointer;transition:fill .35s}
-#karte .land:hover{stroke:var(--cyan);stroke-width:2}
-#karte .land.sel{stroke:#fff;stroke-width:2.4}
-#karte .klein{stroke:#e8f1ff;stroke-width:1.2}
-#karte .kl{font:700 10.5px var(--mono);fill:#fff;paint-order:stroke;stroke:#05080f;stroke-width:3px;stroke-linejoin:round;pointer-events:none;letter-spacing:.04em}
-.legende{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;margin:22px 2px 2px;font:12.5px var(--mono);color:var(--text2)}
-.legende .skala{position:relative;flex:1;min-width:260px;max-width:480px}
-.legende .verlauf{height:12px;clip-path:polygon(0 0,100% 0,calc(100% - 6px) 100%,0 100%)}
-.legende .zahlen{display:flex;justify-content:space-between;margin-top:3px}
-.legende .eu{position:absolute;top:-4px;width:2px;height:20px;background:#fff;box-shadow:0 0 6px #fff}
-.legende .eu b{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;color:#fff;white-space:nowrap}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color:var(--text);background:var(--bg);font:17px/1.47 var(--sans);min-height:100vh;
+-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+a{color:var(--blau)}
+.kopfleiste{position:sticky;top:0;z-index:60;height:52px;background:rgba(251,251,253,.8);
+-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+.kopfleiste .in{max-width:1100px;height:100%;margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:20px}
+.marke{font-weight:600;font-size:19px;color:var(--text);text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+.nav{margin-left:auto;display:flex;gap:22px;min-width:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:13px;color:var(--text);text-decoration:none;opacity:.8;transition:opacity .2s,color .2s}
+.nav a:hover{opacity:1;color:var(--blau)}
+.nav a[aria-current]{opacity:1;font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px 96px}
+.top{padding:72px 0 28px;text-align:center}
+.logo{font-size:56px;line-height:1.07;font-weight:700;letter-spacing:-.02em;margin:0;color:var(--text)}
+.logo span{display:block;font-size:21px;line-height:1.3;font-weight:600;letter-spacing:-.01em;color:var(--text2);margin-bottom:8px}
+.mission{font-size:21px;line-height:1.38;color:var(--text2);margin:14px auto 0;max-width:720px}
+.status{font-size:14px;color:var(--text2);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px;align-items:center;
+padding:0 0 8px;font-variant-numeric:tabular-nums}
+.status b{color:var(--text);font-weight:600}
+.status .on{color:var(--gruen-text);font-weight:600}
+.status .off{color:var(--orange);font-weight:600}
+.card{background:var(--flaeche);border-radius:18px;box-shadow:var(--schatten)}
+.card>.inner{padding:28px}
+h2{font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:104px 0 28px;color:var(--text)}
+h2 small{display:block;font-size:17px;line-height:1.47;font-weight:400;letter-spacing:-.01em;color:var(--text2);margin-top:10px;max-width:720px}
+.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.drei .inner{display:flex;flex-direction:column;gap:12px;padding:28px}
+.drei .big{font-size:32px;line-height:1}
+.drei b{display:block;font-size:19px;font-weight:600;color:var(--text);letter-spacing:-.01em}
+.drei p{margin:6px 0 0;font-size:15px;line-height:1.47;color:var(--text2)}
+.ebenen{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.ebenen button{background:var(--flaeche);border:1px solid var(--linie);color:var(--text);font:400 14px/1.2 var(--sans);
+padding:8px 16px;border-radius:980px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.ebenen button:hover{border-color:var(--blau);color:var(--blau)}
+.ebenen button:focus-visible{outline:2px solid var(--blau);outline-offset:2px}
+.ebenen button.an{background:var(--blau);color:#fff;border-color:var(--blau)}
+.kartenbereich{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:20px;align-items:start}
+.kartespalte>.inner{padding:20px}
+#karte{width:100%;height:auto;display:block;border-radius:12px}
+#karte .meer{fill:#eaf1f8}
+#karte .kontext{fill:#e8e8ed;stroke:#fff;stroke-width:.8}
+#karte .land{stroke:#fff;stroke-width:.8;stroke-linejoin:round;cursor:pointer;transition:fill .2s}
+#karte .land:hover{stroke:var(--text);stroke-width:1.4}
+#karte .land.sel{stroke:var(--text);stroke-width:2.2}
+#karte .klein{stroke:#fff;stroke-width:1.5}
+#karte .kl{font:600 16px var(--sans);fill:var(--text);paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:3.5px;
+stroke-linejoin:round;pointer-events:none}
+.legende{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;margin:28px 0 0;font-size:13px;color:var(--text2);font-variant-numeric:tabular-nums}
+.legende>b{font-size:15px;font-weight:600;color:var(--text)}
+.legende .skala{position:relative;flex:1;min-width:260px;max-width:460px}
+.legende .verlauf{height:10px;border-radius:5px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.legende .zahlen{display:flex;justify-content:space-between;margin-top:5px}
+.legende .eu{position:absolute;top:-4px;width:2px;height:18px;background:var(--text);border-radius:1px}
+.legende .eu b{position:absolute;top:-19px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:600;color:var(--text);white-space:nowrap}
 .legende .kasten{display:inline-flex;align-items:center;gap:6px}
-.legende .kasten i{display:inline-block;width:16px;height:12px;border:1px solid #2a3650}
-.ebene-erkl{margin:8px 2px 0;font-size:13.5px;color:var(--text2)}
-.ebene-erkl b{color:var(--text)}
-.detail{position:sticky;top:12px;max-height:min(calc(100vh - 24px),1240px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#2a3a5c transparent}
-.detail>.inner{padding:16px 18px}
-.land-detail h3{margin:0;font:800 22px/1.2 var(--sans)}
-.dk{display:flex;gap:12px;align-items:center;margin-bottom:10px}
-.dk .fl{font-size:40px;line-height:1}
-.iso{font:700 12px var(--mono);color:var(--muted);letter-spacing:.14em;margin-right:4px}
-.tag{display:inline-block;padding:1px 7px;font:700 11px var(--mono);letter-spacing:.06em;border:1px solid currentColor;margin-top:3px}
-.tag.ok{color:var(--green)}.tag.warnb{color:var(--amber)}.tag.dim{color:var(--muted)}
-.mini-tag{font:700 9.5px var(--mono);color:var(--amber);border:1px solid rgba(251,191,36,.6);padding:0 4px;margin-left:4px;letter-spacing:.04em;vertical-align:1px}
-.lqbox{display:flex;gap:14px;align-items:center;padding:10px 12px;margin-bottom:10px;background:rgba(163,230,53,.06);border-left:3px solid var(--lime)}
-.lqz{font:800 40px/1 var(--mono);color:var(--lime);text-shadow:0 0 14px rgba(163,230,53,.5);white-space:nowrap}
-.lqz small{font-size:14px;color:var(--text2);text-shadow:none}
-.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
-.chip{font:11.5px var(--mono);color:var(--text2);border:1px solid var(--line);padding:1px 6px}
-.chip b{color:var(--text)}
-.box{background:rgba(255,255,255,.03);border-left:3px solid var(--k,var(--cyan));padding:9px 12px;margin:10px 0}
-.box h4{margin:0 0 6px;font:700 11.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--text2);display:flex;align-items:center}
-.box p{margin:5px 0;font-size:13.5px}
-.box.schaden{--k:var(--red)}.box.gut{--k:var(--lime)}.box.ki{--k:var(--magenta)}
-.wahl b{color:var(--amber);font-family:var(--mono)}
-.warnz{color:var(--amber);font-size:12.5px!important}
-.lage{font-size:14px;color:var(--text);margin:8px 0;padding-left:12px;border-left:1px dashed #33476e}
-.notiz{font-size:12.5px;color:var(--muted)}
-.kigrid{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center}
-.tacho{width:150px;height:auto;display:block}
-.tacho .tx{fill:var(--text2);font:11px var(--mono)}
-.tacho .tw{fill:var(--text2);font:700 22px var(--mono)}
-.kiwort{text-align:center;font:700 12.5px var(--mono);color:var(--text);margin-top:2px}
-.kiwerte{display:grid;gap:6px;font-size:13px;color:var(--text2)}
+.legende .kasten i{display:inline-block;width:16px;height:12px;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.ebene-erkl{margin:14px 0 0;font-size:14px;line-height:1.5;color:var(--text2)}
+.ebene-erkl b{color:var(--text);font-weight:600}
+.rangkopf{font-size:21px;font-weight:600;letter-spacing:-.01em;margin:32px 0 12px;color:var(--text)}
+.detail{position:sticky;top:68px;max-height:min(calc(100vh - 84px),1240px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c7c7cc transparent}
+.detail>.inner{padding:26px 24px}
+.land-detail h3{margin:0;font-size:28px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+.dk{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.dk .fl{font-size:44px;line-height:1}
+.iso{font-size:12px;font-weight:600;color:var(--text2);margin-right:4px}
+.tag{display:inline-block;padding:2px 10px;font-size:12px;font-weight:600;border-radius:980px;margin-top:6px;line-height:1.5}
+.tag.ok{color:var(--gruen-text);background:rgba(29,138,58,.1)}.tag.warnb{color:var(--orange);background:rgba(178,80,0,.1)}
+.tag.dim{color:var(--text2);background:var(--bg)}
+.mini-tag{font-size:11px;font-weight:600;color:var(--orange);background:rgba(178,80,0,.1);padding:1px 7px;border-radius:980px;margin-left:6px;vertical-align:1px;font-style:normal}
+.lqbox{display:flex;gap:18px;align-items:center;padding:16px 18px;margin-bottom:6px;background:var(--bg);border-radius:14px}
+.lqz{font-size:48px;line-height:1;font-weight:600;letter-spacing:-.02em;color:var(--text);white-space:nowrap;font-variant-numeric:tabular-nums}
+.lqz small{font-size:15px;font-weight:400;color:var(--text2);letter-spacing:0}
+.lqbox b{font-weight:600;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{font-size:12px;color:var(--text2);background:var(--flaeche);padding:2px 9px;border-radius:980px;font-variant-numeric:tabular-nums}
+.chip b{color:var(--text);font-weight:600}
+.box{border-top:1px solid var(--linie);padding:16px 0 4px;margin:14px 0 0}
+.box h4{margin:0 0 8px;font-size:17px;font-weight:600;letter-spacing:-.01em;color:var(--text);display:flex;align-items:center}
+.box p{margin:6px 0;font-size:14px;line-height:1.5}
+.box.schaden h4{color:var(--rot)}.box.gut h4{color:var(--gruen-text)}
+.wahl b{color:var(--text);font-weight:600}
+.warnz{color:var(--orange);font-size:13px!important}
+.lage{font-size:15px;line-height:1.5;color:var(--text);margin:14px 0 0}
+.notiz{font-size:13px;color:var(--text2)}
+.kigrid{display:grid;grid-template-columns:1fr;gap:12px;align-items:center}
+.tacho{width:160px;height:auto;display:block;margin:0 auto}
+.tacho .tx{fill:var(--text2);font:12px var(--sans)}
+.tacho .tw{fill:var(--text2);font:600 22px var(--sans)}
+.kiwort{text-align:center;font-size:13px;font-weight:600;color:var(--text);margin-top:4px}
+.kiwerte{display:grid;gap:8px;font-size:14px;color:var(--text2);background:var(--bg);border-radius:12px;padding:12px 14px}
 .kiwerte>div{display:flex;justify-content:space-between;gap:8px;align-items:center}
 .kiwerte>div>span:first-child{display:inline-flex;align-items:center}
-.sterne{color:var(--lime);letter-spacing:2px;font-size:14px;text-shadow:0 0 6px rgba(163,230,53,.5);white-space:nowrap}
-.sterne i{font-style:normal;color:#3a4766;text-shadow:none}
-.pf1,.pf2{color:var(--lime)}.pf-1,.pf-2{color:var(--magenta)}.pf0{color:var(--muted)}
-.vb{display:grid;grid-template-columns:148px 1fr 86px;gap:8px;align-items:center;font-size:12.5px;padding:2px 0}
+.sterne{color:var(--text);letter-spacing:1px;font-size:15px;white-space:nowrap}
+.sterne i{font-style:normal;color:#c7c7cc}
+.pf1,.pf2{color:var(--gruen)}.pf-1,.pf-2{color:var(--rot)}.pf0{color:var(--text2)}
+.vb{display:grid;grid-template-columns:140px 1fr 86px;gap:10px;align-items:center;font-size:13px;padding:3px 0}
 .vl{color:var(--text2)}
-.vbar{position:relative;height:10px;background:#141e33}
-.vbar i{position:absolute;left:0;top:0;bottom:0;opacity:.9}
-.vbar i.neg{background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.5) 0 3px,transparent 3px 6px)!important}
-.vbar s{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 5px #fff;text-decoration:none}
-.vw{font:700 12.5px var(--mono);text-align:right;color:var(--text);cursor:help;line-height:1.15}
-.vw em{font-style:normal;font-weight:400;color:var(--muted);font-size:10.5px;margin-left:2px}
-.vw small{display:block;font-weight:400;color:var(--muted);font-size:10.5px}
-.themen{list-style:none;margin:0;padding:0;font-size:13px}
-.themen li{padding:4px 0 4px 20px;position:relative;border-bottom:1px dashed rgba(51,71,110,.6)}
+.vbar{position:relative;height:8px;background:var(--zart);border-radius:4px}
+.vbar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+.vbar i.neg{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.6) 0 3px,transparent 3px 6px)!important}
+.vbar s{position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:var(--text);border-radius:1px;text-decoration:none}
+.vw{font-size:13px;font-weight:600;text-align:right;color:var(--text);cursor:help;line-height:1.2;font-variant-numeric:tabular-nums}
+.vw em{font-style:normal;font-weight:400;color:var(--text2);font-size:12px;margin-left:2px}
+.vw small{display:block;font-weight:400;color:var(--text2);font-size:12px}
+.themen{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.45}
+.themen li{padding:7px 0 7px 22px;position:relative;border-bottom:1px solid var(--zart)}
 .themen li:last-child{border-bottom:0}
-.themen li::before{position:absolute;left:2px;top:6px;font-size:11px}
-.themen li.w1::before{content:"▲";color:var(--lime)}.themen li.w-1::before{content:"▼";color:var(--magenta)}
-.themen li.w0::before{content:"●";color:var(--muted)}
-.zwei{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.zwei .box{margin:0}
-.liste{margin:0;padding:0;list-style:none;font-size:13px}
-.liste li{padding:3px 0 3px 18px;position:relative}
-.liste.plus li::before{content:"▲";position:absolute;left:1px;color:var(--lime);font-size:10px;top:6px}
-.liste.minus li::before{content:"▼";position:absolute;left:1px;color:var(--red);font-size:10px;top:6px}
-.liste.punkte li::before{content:"◆";position:absolute;left:1px;color:var(--cyan);font-size:10px;top:6px}
-.liste a,.quellen a,.notiz a{color:var(--cyan);text-decoration:none}
-.liste a:hover,.quellen a:hover{text-decoration:underline}
+.themen li::before{position:absolute;left:2px;top:10px;font-size:11px}
+.themen li.w1::before{content:"▲";color:var(--gruen)}.themen li.w-1::before{content:"▼";color:var(--rot)}
+.themen li.w0::before{content:"●";color:var(--text2)}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.zwei .box{margin-top:14px}
+.liste{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.45}
+.liste li{padding:4px 0 4px 18px;position:relative}
+.liste.plus li::before{content:"▲";position:absolute;left:1px;color:var(--gruen);font-size:10px;top:8px}
+.liste.minus li::before{content:"▼";position:absolute;left:1px;color:var(--rot);font-size:10px;top:8px}
+.liste.punkte li::before{content:"•";position:absolute;left:3px;color:var(--text2);top:3px}
+.liste a,.quellen a,.notiz a{color:var(--blau);text-decoration:none}
+.liste a:hover,.quellen a:hover,.notiz a:hover{text-decoration:underline}
 .steuern{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.steuern span{font-size:12px;color:var(--text2);background:rgba(255,255,255,.03);padding:6px 8px}
-.steuern b{display:block;font:700 18px var(--mono);color:var(--text)}
-.quellen{margin-top:10px;font-size:12.5px}
-.quellen summary{cursor:pointer;color:var(--cyan);font:700 12px var(--mono);letter-spacing:.06em}
-.quellen ol{padding-left:26px;margin:6px 0}
-.quellen li{margin:3px 0;word-break:break-word}
-.quellen li small{color:var(--muted)}
-.rangliste{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;gap:1px 26px;margin-top:6px}
-.rr{display:grid;grid-template-columns:22px 178px 1fr 62px;gap:8px;align-items:center;font-size:12.5px;padding:2px 4px;cursor:pointer}
-.rr:hover,.rr.sel{background:rgba(34,211,238,.10)}
-.rr.sel{outline:1px solid rgba(34,211,238,.5)}
-.rr .rn{font:700 11px var(--mono);color:var(--muted);text-align:right}
+.steuern span{font-size:12px;color:var(--text2);background:var(--bg);padding:10px 12px;border-radius:12px}
+.steuern b{display:block;font-size:21px;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;margin-top:2px}
+.quellen{margin-top:18px;padding-top:14px;border-top:1px solid var(--linie);font-size:13px}
+.quellen summary{cursor:pointer;color:var(--blau);font-size:14px}
+.quellen ol{padding-left:26px;margin:8px 0}
+.quellen li{margin:4px 0;word-break:break-word}
+.quellen li small{color:var(--text2)}
+.rangliste{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-flow:row;gap:2px;margin-top:6px}
+.rr{display:grid;grid-template-columns:24px minmax(0,210px) minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:13px;padding:4px 8px;cursor:pointer;
+border-radius:8px;transition:background .2s;font-variant-numeric:tabular-nums}
+.rr:hover{background:var(--bg)}
+.rr.sel{background:rgba(0,113,227,.07)}
+.rr .rn{font-size:12px;color:var(--text2);text-align:right}
 .rr .rl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rr .rb{height:10px;background:#111a2c;position:relative}
-.rr .rb i{position:absolute;left:0;top:0;bottom:0}
-.rr .rv{font:700 12.5px var(--mono);text-align:right}
-.rr.eu{color:#fff;cursor:default;font-weight:700}
-.rr.eu .rb i{background:repeating-linear-gradient(90deg,#fff 0 4px,transparent 4px 7px)}
-.rr.u .rl,.rr.u .rv{color:var(--amber)}
-.rr.leer .rv,.rr.leer .rl{color:var(--muted)}
-.tabwrap{max-height:80vh;overflow:auto;border:1px solid var(--line);background:rgba(10,17,32,.85)}
-table.laender{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;white-space:nowrap}
-table.laender th{position:sticky;top:0;z-index:2;background:#0f1b30;color:var(--cyan);font:700 11px var(--mono);letter-spacing:.05em;
-text-transform:uppercase;text-align:right;padding:9px 8px;border-bottom:1px solid var(--cyan);cursor:pointer;user-select:none;white-space:normal;vertical-align:bottom;line-height:1.3}
+.rr .rb{height:8px;background:var(--zart);position:relative;border-radius:4px}
+.rr .rb i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.rr .rv{font-weight:600;text-align:right}
+.rr.eu{color:var(--text);cursor:default;font-weight:600}
+.rr.eu:hover{background:none}
+.rr.eu .rb i{box-shadow:none;background:repeating-linear-gradient(90deg,#6e6e73 0 3px,transparent 3px 6px)}
+.rr.u .rl,.rr.u .rv{color:var(--orange)}
+.rr.leer .rv,.rr.leer .rl{color:var(--text2)}
+.tabwrap{max-height:80vh;overflow:auto;background:var(--flaeche);border-radius:18px;box-shadow:var(--schatten)}
+table.laender{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.laender th{position:sticky;top:0;z-index:2;background:rgba(255,255,255,.96);color:var(--text2);font-size:12px;font-weight:600;
+text-align:right;padding:14px 12px 10px;border-bottom:1px solid var(--linie);cursor:pointer;user-select:none;white-space:normal;
+vertical-align:bottom;line-height:1.3;transition:color .2s}
 table.laender th.tl,table.laender td.tl{text-align:left}
-table.laender th:hover{color:#fff}
-table.laender th.auf::after{content:" ▲";color:var(--lime)}
-table.laender th.ab::after{content:" ▼";color:var(--lime)}
-table.laender td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--mono);vertical-align:top}
-table.laender td small{display:block;font-size:10px;color:var(--muted);line-height:1.15}
-table.laender td small.in{display:inline;font-size:11px}
-table.laender td sup{color:var(--amber);font-size:9px;margin-left:1px}
-table.laender td sup.i{color:var(--cyan);font-size:10px}
-table.laender td.tl{font-family:var(--sans)}
-table.laender td.leer{color:var(--muted)}
-table.laender td.ungeprueft{color:var(--amber);font-style:italic}
-table.laender tbody tr:hover td{background:rgba(34,211,238,.07)}
-table.laender tr.eu td{background:#131f36;color:#fff;font-weight:700}
-table.laender tr.sel td{background:rgba(163,230,53,.10)}
+table.laender th:first-child,table.laender td:first-child{padding-left:20px}
+table.laender th:last-child,table.laender td:last-child{padding-right:20px}
+table.laender th:hover{color:var(--text)}
+table.laender th.auf::after{content:" ▲";color:var(--blau)}
+table.laender th.ab::after{content:" ▼";color:var(--blau)}
+table.laender td{padding:9px 12px;border-bottom:1px solid var(--zart);text-align:right;vertical-align:top}
+table.laender tbody tr:last-child td{border-bottom:0}
+table.laender td small{display:block;font-size:12px;color:var(--text2);line-height:1.2}
+table.laender td small.in{display:inline;font-size:12px}
+table.laender td sup{color:var(--orange);font-size:10px;margin-left:1px}
+table.laender td sup.i{color:var(--blau);font-size:10px}
+table.laender td.leer{color:var(--text2)}
+table.laender td.ungeprueft{color:var(--orange);font-style:italic}
+table.laender tbody tr:hover td{background:#fafafc}
+table.laender tr.eu td{background:var(--bg);color:var(--text);font-weight:600}
+table.laender tr.sel td{background:rgba(0,113,227,.07)}
 .landlink{color:var(--text);text-decoration:none}
-.landlink:hover{color:var(--cyan)}
-.fussnote{font-size:12.5px;color:var(--muted);margin:8px 2px 0;line-height:1.55}
-.fussnote b{color:var(--text2)}
-.formel{font:14px/1.7 var(--sans);color:var(--text)}
-.formel code{color:var(--lime);font-family:var(--mono)}
-.formel table{border-collapse:collapse;margin:8px 0;font:13px var(--mono)}
-.formel td,.formel th{border:1px solid var(--line);padding:4px 12px;text-align:left}
-.formel th{color:var(--cyan)}
+.landlink:hover{color:var(--blau)}
+.fussnote{font-size:13px;color:var(--text2);margin:16px 4px 0;line-height:1.6;max-width:900px}
+.fussnote b{color:var(--text);font-weight:600}
+.formel{font-size:17px;line-height:1.65;color:var(--text)}
+.formel code{color:var(--text);font:15px var(--mono);background:var(--bg);padding:2px 7px;border-radius:6px}
+.formel table{border-collapse:collapse;margin:18px 0;font-size:15px;font-variant-numeric:tabular-nums}
+.formel td,.formel th{border-bottom:1px solid var(--linie);padding:8px 20px 8px 0;text-align:left}
+.formel th{color:var(--text2);font-size:13px;font-weight:600}
 .formtab{overflow-x:auto;max-width:100%}
-@media (max-width:600px){.formel td,.formel th{padding:4px 7px;white-space:normal}}
-.ehrlich{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.ehrlich .inner{border-left:4px solid var(--amber);background:repeating-linear-gradient(135deg,rgba(251,191,36,.05) 0 12px,transparent 12px 24px),var(--panel)}
-.ehrlich h3{margin:0 0 6px;font:700 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
-.ehrlich p{margin:0;font-size:14px;color:var(--text2)}
-.ehrlich b{color:var(--text)}
-.qliste{font-size:12.5px;color:var(--text2);columns:2;column-gap:28px;padding-left:18px}
-.qliste li{break-inside:avoid;margin-bottom:7px}
-.qliste a{color:var(--cyan);word-break:break-all;text-decoration:none}
-.qliste .w{color:var(--amber)}
-.disclaimer{margin-top:34px;padding:14px 18px;border:1px solid rgba(251,191,36,.5);color:var(--amber);font:700 13.5px var(--mono);letter-spacing:.08em;text-align:center}
-.leer{color:var(--muted)}
-.q{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;border:1px solid var(--cyan);color:var(--cyan);
-font:700 10.5px/1 var(--mono);cursor:help;margin-left:5px;vertical-align:1px;letter-spacing:0;text-transform:none;text-shadow:none;flex:none}
-.q:hover,.q:focus{background:var(--cyan);color:#05080f;outline:none;box-shadow:0 0 10px var(--cyan)}
-#tip{position:fixed;z-index:100;pointer-events:none;opacity:0;white-space:pre-line;background:rgba(5,8,15,.96);left:0;top:0;
-border:1px solid var(--cyan);box-shadow:0 0 14px rgba(34,211,238,.45);color:var(--text);font:12.5px/1.45 var(--mono);padding:8px 10px;max-width:340px}
-@media (max-width:640px){.logo{font-size:24px}.mission{letter-spacing:.08em;font-size:12px}.wrap{padding:14px 10px 40px}
-.rr{grid-template-columns:22px minmax(0,1fr) 60px 52px}.vb{grid-template-columns:104px minmax(0,1fr) 78px}
-.kigrid{grid-template-columns:1fr}.tacho{margin:0 auto}.zwei,.steuern{grid-template-columns:1fr}.legende .skala{min-width:0;flex-basis:100%}}
-@media (max-width:1150px){.kartenbereich{grid-template-columns:minmax(0,1fr)}.drei>*,.ehrlich>*{min-width:0}.detail{position:static;max-height:none}
-.rangliste{grid-template-columns:1fr;grid-auto-flow:row}.drei,.ehrlich{grid-template-columns:1fr}.qliste{columns:1}
-.top{grid-template-columns:1fr}.nav{text-align:left}.nav a{margin:0 8px 6px 0}}
+@media (max-width:600px){.formel td,.formel th{padding:6px 12px 6px 0;white-space:normal}}
+.ehrlich{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.ehrlich h3{margin:0 0 8px;font-size:21px;font-weight:600;letter-spacing:-.01em;color:var(--text)}
+.ehrlich h3::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-right:10px;vertical-align:3px}
+.ehrlich p{margin:0;font-size:15px;line-height:1.5;color:var(--text2)}
+.ehrlich b{color:var(--text);font-weight:600}
+.qliste{font-size:13px;color:var(--text2);columns:2;column-gap:32px;padding-left:18px;margin:0}
+.qliste li{break-inside:avoid;margin-bottom:10px}
+.qliste b{color:var(--text);font-weight:600}
+.qliste a{color:var(--link-grau);word-break:break-all;text-decoration:none}
+.qliste a:hover{text-decoration:underline}
+.qliste .w{color:var(--orange)}
+.disclaimer{margin-top:72px;padding:18px 24px;background:var(--flaeche);border-radius:18px;box-shadow:var(--schatten);
+color:var(--text);font-size:15px;font-weight:600;text-align:center}
+.leer{color:var(--text2)}
+.q{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;border:1px solid currentColor;color:var(--blau);
+font:600 11px/1 var(--sans);cursor:help;margin-left:6px;vertical-align:1px;letter-spacing:0;flex:none;transition:background .2s,color .2s}
+.q:hover,.q:focus{background:var(--blau);border-color:var(--blau);color:#fff;outline:none}
+#tip{position:fixed;z-index:100;pointer-events:none;opacity:0;white-space:pre-line;left:0;top:0;background:rgba(255,255,255,.97);
+border-radius:12px;box-shadow:0 4px 24px rgba(0,0,0,.14);color:var(--text);font:13px/1.45 var(--sans);padding:10px 12px;max-width:340px;transition:opacity .15s}
+@media (max-width:1000px){.kartenbereich{grid-template-columns:minmax(0,1fr)}.drei>*,.ehrlich>*{min-width:0}.detail{position:static;max-height:none}
+.drei,.ehrlich{grid-template-columns:1fr}.qliste{columns:1}}
+@media (max-width:640px){body{font-size:16px}.kopfleiste .in{padding:0 14px;gap:14px}.marke{font-size:17px}.nav{gap:16px}.nav a{font-size:12px}
+.wrap{padding:0 14px 56px}.top{padding:44px 0 20px}.logo{font-size:34px}.logo span{font-size:17px}.mission{font-size:17px}
+.status{font-size:13px;gap:4px 16px}h2{font-size:28px;margin:56px 0 20px}h2 small{font-size:15px}.drei{margin-top:32px;gap:14px}
+.drei .inner,.card>.inner{padding:22px}.kartespalte>.inner{padding:12px}.detail>.inner{padding:22px 18px}
+.rr{grid-template-columns:22px minmax(0,1fr) 64px 52px;padding:4px 4px}.vb{grid-template-columns:minmax(0,1fr) 84px;gap:2px 10px;padding:4px 0}.vb .vl{grid-column:1/-1}
+.zwei,.steuern{grid-template-columns:1fr}.legende .skala{min-width:0;flex-basis:100%}
+.lqz{font-size:40px}.formel{font-size:16px}.disclaimer{margin-top:48px}}
 """
 
 JS = r"""
 (function(){
 const D=JSON.parse(document.getElementById('daten').textContent);
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
-const tip=$('#tip'), LEER='#141c2c';
-const DIV=['#ff4fd8','#6b7690','#a3e635'], SEQ=['#0d3442','#1a8ca6','#8cf0ff'];
+const tip=$('#tip'), LEER='url(#leer)';
+const LEER_K='repeating-linear-gradient(45deg,#e8e8ed 0 3px,#aeaeb2 3px 4px)', UNGEPR_K='repeating-linear-gradient(45deg,#fbeee3 0 3px,#d9a37a 3px 5px)';
+// Mitte/Anfang etwas dunkler als #e8e8ed (Länder ohne Abdeckung), damit jedes erfasste Land erkennbar bleibt
+const DIV=['#d70015','#d2d2d7','#1d8a3a'], SEQ=['#d3dfee','#0071e3'];
 function hex(c){return [1,3,5].map(i=>parseInt(c.substr(i,2),16));}
 function mix(a,b,t){const x=hex(a),y=hex(b);return '#'+x.map((v,i)=>Math.round(v+(y[i]-v)*t).toString(16).padStart(2,'0')).join('');}
 function skala(st,t){t=Math.max(0,Math.min(1,t));const n=st.length-1,i=Math.min(n-1,Math.floor(t*n));return mix(st[i],st[i+1],t*n-i);}
@@ -1638,11 +1657,11 @@ function faerben(){
   const neutral=ebene.richtung==='neutral', tief=ebene.richtung==='niedrig_gut';
   const links=neutral?ebene.woerter[0]:(tief?'besser':'schlechter'), rechts=neutral?ebene.woerter[1]:(tief?'schlechter':'besser');
   const ki=ebene.quelle!=='statistik';
-  $('#legende').innerHTML=`<b style="color:var(--text)">${ebene.emoji} ${esc(ebene.titel)}</b>`+
+  $('#legende').innerHTML=`<b>${ebene.emoji} ${esc(ebene.titel)}</b>`+
     `<div class="skala">${eu}<div class="verlauf" style="background:linear-gradient(90deg,${stops.join(',')})"></div>`+
     `<div class="zahlen"><span>${esc(fmt(ebene.dom[0],ebene))} · ${links}</span><span>${rechts} · ${esc(fmt(ebene.dom[1],ebene))}</span></div></div>`+
-    `<span class="kasten"><i style="background:${LEER}"></i>keine Daten</span>`+
-    (ki?`<span class="kasten"><i style="background:repeating-linear-gradient(45deg,#141c2c 0 3px,#9a7420 3px 5px)"></i>ungeprüft</span>`:'');
+    `<span class="kasten"><i style="background:${LEER_K}"></i>keine Daten</span>`+
+    (ki?`<span class="kasten"><i style="background:${UNGEPR_K}"></i>ungeprüft</span>`:'');
   const anzahl=Object.values(ebene.werte).filter(w=>!w.u).length, ungeprueft=Object.values(ebene.werte).filter(w=>w.u).length;
   $('#ebene-erkl').innerHTML=`<b>${esc(ebene.titel)} (${esc(ebene.einheit)}):</b> ${esc(ebene.hilfe)} <span class="notiz">– ${anzahl} von 30 Ländern mit Farbe${ungeprueft?`, ${ungeprueft} noch ungeprüft`:''}.</span>`;
   rangliste(r);
@@ -1677,8 +1696,8 @@ karte.addEventListener('mousemove',ev=>{const p=ev.target.closest('.land');if(!p
   let t=`<b>${D.namen[i]}</b>\n${ebene.emoji} ${esc(ebene.titel)}: `;
   if(!w)t+='keine Daten';else{t+=`<b>${esc(w.t)}</b> ${esc(ebene.einheit)}`;
     if(w.u)t+='\n⚠ ungeprüft – zählt noch nicht';else if(r[i])t+=`\nPlatz ${r[i]} von ${n}`;
-    if(ebene.eu)t+=` · EU ${esc(ebene.eu.t)}`;t+=`\n<span style="color:#8193b3">${esc(w.q)}${w.p?' · '+esc(w.p):''}</span>`;}
-  zeigeTip(t+'\n<span style="color:#22d3ee">Klick = Steckbrief</span>',ev);});
+    if(ebene.eu)t+=` · EU ${esc(ebene.eu.t)}`;t+=`\n<span style="color:#6e6e73">${esc(w.q)}${w.p?' · '+esc(w.p):''}</span>`;}
+  zeigeTip(t+'\n<span style="color:#0071e3">Klick = Steckbrief</span>',ev);});
 karte.addEventListener('mouseleave',versteckeTip);
 karte.addEventListener('click',ev=>{const p=ev.target.closest('.land');if(p)waehle(p.dataset.iso,false);});
 $('#rangliste').addEventListener('click',ev=>{const r=ev.target.closest('.rr[data-iso]');if(r)waehle(r.dataset.iso,false);});
@@ -1728,8 +1747,8 @@ def baue_seite(statistik, recherche, karte, warnungen=None, heute=None):
         stand_text = dt.date.fromisoformat(stand).strftime("%d.%m.%Y")
     except (TypeError, ValueError):
         stand_text = "unbekannt"
-    netz = ('<span class="off">● OFFLINE – gespeicherte Zahlen</span>' if statistik.get("offline")
-            else '<span class="on">● ONLINE</span>')
+    netz = ('<span class="off">● Offline – gespeicherte Zahlen</span>' if statistik.get("offline")
+            else '<span class="on">● Online</span>')
     daten_js = {"ebenen": _ebenen_daten(statistik, recherche), "start": "DE", "iso": ISO2,
                 "namen": {i: f"{flagge(i)} {NAME[i]}" for i in ISO2}}
     # jedes "<" als \u003c: gültiges JSON, und weder "</script" noch "<!--" können den Script-Block beenden
@@ -1757,39 +1776,42 @@ def baue_seite(statistik, recherche, karte, warnungen=None, heute=None):
 <style>{CSS}</style>
 </head>
 <body>
+<header class="kopfleiste"><div class="in">
+ <a class="marke" href="start.html">RisikoWerk</a>
+ <nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html" aria-current="page">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="../agenten/zentrale.html">Agenten-Zentrale</a><a href="../erklaerung.html">So funktioniert's</a></nav>
+</div></header>
 <div class="wrap">
-<header class="top">
- <div><h1 class="logo">RISIKO<span>WERK</span> · LÄNDER-RADAR EUROPA</h1>
- <div class="mission">30 Länder · Lage · Lebensqualität · Kosten · Steuern · KI-Einschätzung</div></div>
- <nav class="nav"><a href="bericht.html">◀ Dashboard</a><a class="m" href="../agenten/zentrale.html">Agenten-Zentrale</a><a href="../erklaerung.html">Erklärung</a></nav>
-</header>
-<div class="status">{netz}<span>LÄNDER <b>30</b></span><span>MIT KI-RECHERCHE <b>{n_r}</b> (davon <b>{n_g}</b> Skeptiker-geprüft)</span>
-<span>AMTLICHE ZAHLEN <b>{werte_da}/{len(ISO2) * len(KZ)}</b></span><span>DATENSTAND <b>{e(stand_text)}</b></span><span>SEITE GEBAUT <b>{e(heute.strftime("%d.%m.%Y"))}</b></span></div>
+<div class="top">
+ <h1 class="logo"><span>RisikoWerk</span>Länder-Radar Europa</h1>
+ <p class="mission">30 Länder · Lage · Lebensqualität · Kosten · Steuern · KI-Einschätzung</p>
+</div>
+<div class="status">{netz}<span>Länder <b>30</b></span><span>Mit KI-Recherche <b>{n_r}</b> (davon <b>{n_g}</b> Skeptiker-geprüft)</span>
+<span>Amtliche Zahlen <b>{werte_da}/{len(ISO2) * len(KZ)}</b></span><span>Datenstand <b>{e(stand_text)}</b></span><span>Seite gebaut <b>{e(heute.strftime("%d.%m.%Y"))}</b></span></div>
 
 <div class="drei">
- <div class="frame cut"><div class="inner"><span class="big">🗺️</span><div><b>Ebene wählen</b><p>Die Knöpfe über der Karte färben Europa nach einem Thema: Lebensqualität, KI-Einschätzung, Preise, Steuern …</p></div></div></div>
- <div class="frame cut" style="--k:var(--magenta)"><div class="inner"><span class="big">👆</span><div><b>Land anklicken</b><p>Rechts erscheint der Steckbrief: Regierung, nächste Wahl, Vergleich mit der EU, Themen, Risiken und Chancen – mit Quellen.</p></div></div></div>
- <div class="frame cut" style="--k:var(--lime)"><div class="inner"><span class="big">📊</span><div><b>Tabellen unten</b><p>Alle Zahlen zum Vergleichen. Klick auf eine Spalten-Überschrift sortiert. Kleine Schrift = Jahr bzw. Monat der Zahl.</p></div></div></div>
+ <div class="card"><div class="inner"><span class="big">🗺️</span><div><b>Ebene wählen</b><p>Die Knöpfe über der Karte färben Europa nach einem Thema: Lebensqualität, KI-Einschätzung, Preise, Steuern …</p></div></div></div>
+ <div class="card"><div class="inner"><span class="big">👆</span><div><b>Land anklicken</b><p>Rechts erscheint der Steckbrief: Regierung, nächste Wahl, Vergleich mit der EU, Themen, Risiken und Chancen – mit Quellen.</p></div></div></div>
+ <div class="card"><div class="inner"><span class="big">📊</span><div><b>Tabellen unten</b><p>Alle Zahlen zum Vergleichen. Klick auf eine Spalten-Überschrift sortiert. Kleine Schrift = Jahr bzw. Monat der Zahl.</p></div></div></div>
 </div>
 
-<h2 id="karte-start">Karte <small>Farbe = gewählte Ebene · Klick = Steckbrief · Grün = besser, Pink = schlechter, Türkis = günstig↔teuer</small></h2>
+<h2 id="karte-start">Karte <small>Farbe = gewählte Ebene · Klick = Steckbrief · Grün = besser, Rot = schlechter, Blau = günstig↔teuer</small></h2>
 <div class="ebenen" role="toolbar" aria-label="Karten-Ebene">{knoepfe}</div>
 <div class="kartenbereich">
- <div class="kartespalte frame cut"><div class="inner">
+ <div class="kartespalte card"><div class="inner">
   {_karte_svg(karte)}
   <div class="legende" id="legende"></div>
   <p class="ebene-erkl" id="ebene-erkl"></p>
-  <h2 style="margin:20px 0 8px"><span id="rang-titel">Rangliste</span></h2>
+  <h3 class="rangkopf"><span id="rang-titel">Rangliste</span></h3>
   <div class="rangliste" id="rangliste"></div>
  </div></div>
- <aside class="detail frame cut" style="--k:var(--magenta)" aria-label="Steckbrief"><div class="inner">{details}</div></aside>
+ <aside class="detail card" aria-label="Steckbrief"><div class="inner">{details}</div></aside>
 </div>
 
 <h2 id="kosten">Kosten &amp; Steuern <small>Preisniveau: 100 = EU-Durchschnitt, 120 = etwa 20 % teurer</small></h2>
 {t_kosten}
 <p class="fussnote">Preisniveau = Eurostat <b>prc_ppp_ind_1</b> (Kaufkraftparitäten, COICOP 2018; „gesamt“ = Konsum der Haushalte).
 Das sind <b>Verhältniszahlen, keine Euro-Preise</b>. Wohnen = Wohnung, Wasser, Strom, Gas (mit Mieten). Steuersätze stammen aus
-der KI-Recherche (Quelle im Steckbrief); <span style="color:var(--amber)">gelb kursiv</span> = noch nicht Skeptiker-geprüft.
+der KI-Recherche (Quelle im Steckbrief); <span style="color:var(--orange);font-style:italic">orange kursiv</span> = noch nicht Skeptiker-geprüft.
 Zahl mit der Maus berühren = Quelle und Zeitraum. {steuer_fuss}</p>
 
 <h2 id="lage">Lage &amp; Lebensqualität <small>neueste verfügbare Zahl je Land</small></h2>
@@ -1800,7 +1822,7 @@ und UNDP (HDI). Hochgestellter Buchstabe = andere amtliche Quelle, nur eingeschr
 Kleine Schrift = Zeitraum der Zahl – die Länder melden unterschiedlich schnell.</p>
 
 <h2 id="formel">So entsteht der Lebensqualitäts-Index</h2>
-<div class="frame cut" style="--k:var(--lime)"><div class="inner formel">
+<div class="card"><div class="inner formel">
  Jeder Teil wird in <b>0 bis 100 Punkte</b> umgerechnet: <code>Punkte = (Wert − Untergrenze) ÷ (Obergrenze − Untergrenze) × 100</code>
  (unter der Untergrenze 0, über der Obergrenze 100). Der Index ist der <b>Durchschnitt der Teile</b> – alle zählen gleich viel.
  <div class="formtab"><table><tr><th>Teil</th><th>Untergrenze = 0 Punkte</th><th>Obergrenze = 100 Punkte</th></tr>{lq_zeilen}</table></div>
@@ -1811,17 +1833,17 @@ Kleine Schrift = Zeitraum der Zahl – die Länder melden unterschiedlich schnel
 
 <h2 id="ehrlich">Ehrlich gesagt</h2>
 <div class="ehrlich">
- <div class="frame cut" style="--k:var(--amber)"><div class="inner"><h3>Preise sind Verhältnisse</h3><p>Der Preisniveau-Index sagt, wie teuer ein Land <b>im Vergleich zum EU-Durchschnitt</b> ist (100). Er ist kein Euro-Betrag und sagt nichts über Löhne – ein teures Land kann trotzdem gut bezahlte Arbeit haben (siehe BIP pro Kopf).</p></div></div>
- <div class="frame cut" style="--k:var(--amber)"><div class="inner"><h3>Mieten in Euro</h3><p>Amtliche Miet-Zahlen in Euro sind zwischen den Ländern nicht vergleichbar (andere Erhebungen, Städte, Wohnungsgrößen). Darum zeigen wir den Preisniveau-Index „Wohnen“ von Eurostat. Miet-Nachrichten aus dem Land stehen im Steckbrief unter „Kosten aus den Nachrichten“.</p></div></div>
- <div class="frame cut" style="--k:var(--amber)"><div class="inner"><h3>KI-Einschätzung</h3><p>Die KI-Einschätzung ist eine <b>Analyse von Nachrichten</b> über Politik, Wirtschaft und Gesellschaft – <b>keine Prognose</b>. Sie zählt erst für die Karte, wenn ein Skeptiker-Agent jede Aussage und Quelle geprüft hat. Ungeprüfte Länder sind schraffiert.</p></div></div>
- <div class="frame cut" style="--k:var(--amber)"><div class="inner"><h3>Verschiedene Zeitpunkte</h3><p>Inflation und Arbeitslosigkeit sind Monatswerte, der Rest Jahreswerte; manche Länder melden später. Die kleine Schrift unter jeder Zahl zeigt den Zeitraum. Für Großbritannien, die Schweiz und Norwegen fehlen einige EU-Statistiken – dort springen andere amtliche Quellen ein (markiert).</p></div></div>
+ <div class="card"><div class="inner"><h3>Preise sind Verhältnisse</h3><p>Der Preisniveau-Index sagt, wie teuer ein Land <b>im Vergleich zum EU-Durchschnitt</b> ist (100). Er ist kein Euro-Betrag und sagt nichts über Löhne – ein teures Land kann trotzdem gut bezahlte Arbeit haben (siehe BIP pro Kopf).</p></div></div>
+ <div class="card"><div class="inner"><h3>Mieten in Euro</h3><p>Amtliche Miet-Zahlen in Euro sind zwischen den Ländern nicht vergleichbar (andere Erhebungen, Städte, Wohnungsgrößen). Darum zeigen wir den Preisniveau-Index „Wohnen“ von Eurostat. Miet-Nachrichten aus dem Land stehen im Steckbrief unter „Kosten aus den Nachrichten“.</p></div></div>
+ <div class="card"><div class="inner"><h3>KI-Einschätzung</h3><p>Die KI-Einschätzung ist eine <b>Analyse von Nachrichten</b> über Politik, Wirtschaft und Gesellschaft – <b>keine Prognose</b>. Sie zählt erst für die Karte, wenn ein Skeptiker-Agent jede Aussage und Quelle geprüft hat. Ungeprüfte Länder sind schraffiert.</p></div></div>
+ <div class="card"><div class="inner"><h3>Verschiedene Zeitpunkte</h3><p>Inflation und Arbeitslosigkeit sind Monatswerte, der Rest Jahreswerte; manche Länder melden später. Die kleine Schrift unter jeder Zahl zeigt den Zeitraum. Für Großbritannien, die Schweiz und Norwegen fehlen einige EU-Statistiken – dort springen andere amtliche Quellen ein (markiert).</p></div></div>
 </div>
 {warn_html}
 
 <h2 id="quellen">Quellen der amtlichen Zahlen</h2>
 {_quellen_liste(statistik, karte_info)}
 
-<div class="disclaimer">ANALYSE, KEINE ANLAGEBERATUNG · KEINE GARANTIE · KEINE PROGNOSE</div>
+<div class="disclaimer">Analyse, keine Anlageberatung · keine Garantie · keine Prognose</div>
 </div>
 <div id="tip" role="tooltip"></div>
 <script type="application/json" id="daten">{json_text}</script>

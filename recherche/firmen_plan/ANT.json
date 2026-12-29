@@ -1,0 +1,344 @@
+{
+ "ticker": "ANT",
+ "name": "Anthropic",
+ "stand": "2026-12-29",
+ "ziele": [
+  {
+   "was": "10.000 Ingenieure von Kunden und Partnern in der Claude Frontier Academy ausbilden",
+   "kategorie": "kunden",
+   "kennzahl": "ausgebildete Ingenieure",
+   "zielwert": "10.000",
+   "zahl": 10000,
+   "einheit": "Personen",
+   "zieljahr": 2027,
+   "ausgang": "Start Oktober 2026 mit 100 Mio. Dollar",
+   "status": "unklar",
+   "status_grund": "Die Akademie startete erst im Oktober 2026, Zahlen gibt es noch nicht.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "was": "Fast 1 Gigawatt Trainium2- und Trainium3-Rechenleistung bei Amazon bis Ende 2026 in Betrieb",
+   "kategorie": "ki",
+   "kennzahl": "Rechenleistung Trainium",
+   "zielwert": "fast 1 GW",
+   "zahl": 1,
+   "einheit": "GW",
+   "zieljahr": 2026,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Kein offizieller Zwischenstand veröffentlicht.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/anthropic-amazon-compute",
+    "titel": "Anthropic and Amazon expand collaboration for up to 5 gigawatts of new compute",
+    "datum": "2026-04-20"
+   }
+  },
+  {
+   "was": "Mehr als 1 Gigawatt Google-TPU-Rechenleistung 2026 in Betrieb nehmen",
+   "kategorie": "ki",
+   "kennzahl": "Rechenleistung Google TPU",
+   "zielwert": "über 1 GW",
+   "zahl": 1,
+   "einheit": "GW",
+   "zieljahr": 2026,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Kein offizieller Zwischenstand veröffentlicht.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+    "titel": "Expanding our use of Google Cloud TPUs and Services",
+    "datum": "2025-10-23"
+   }
+  },
+  {
+   "was": "Mehrere Gigawatt neue TPU-Rechenleistung von Google und Broadcom ab 2027",
+   "kategorie": "ki",
+   "kennzahl": "Rechenleistung neue TPU-Generation",
+   "zielwert": "mehrere GW",
+   "zahl": null,
+   "einheit": "GW",
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Im April 2026 angekündigt; die Kapazität soll ab 2027 online gehen.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+    "titel": "Anthropic expands partnership with Google and Broadcom for multiple gigawatts of next-generation compute",
+    "datum": "2026-04-06"
+   }
+  },
+  {
+   "was": "Erste Liefer- und Aufbau-Meilensteine der AMD-Grafikchips erreichen",
+   "kategorie": "ki",
+   "kennzahl": "AMD-GPU-Meilensteine",
+   "zielwert": "erster Meilenstein",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Laut Prospekt wird der erste Meilenstein 2027 erwartet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-11-19"
+   }
+  }
+ ],
+ "geld": [
+  {
+   "art": "investitionen",
+   "betrag": 70700000000,
+   "waehrung": "USD",
+   "jahr": 2027,
+   "zeitraum": "12 Monate ab 30.09.2026",
+   "text": "Rund 70,7 Mrd. Dollar Abnahme- und Mietverpflichtungen (fast alles Rechenleistung) sind in den 12 Monaten nach dem 30.9.2026 fällig.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "art": "investitionen",
+   "betrag": 451600000000,
+   "waehrung": "USD",
+   "jahr": 2030,
+   "zeitraum": "bis 31.12.2030",
+   "text": "Von insgesamt rund 900,9 Mrd. Dollar Verpflichtungen fallen etwa 451,6 Mrd. bis Ende 2030 an, fast alles für Rechenleistung.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "art": "investitionen",
+   "betrag": 100000000000,
+   "waehrung": "USD",
+   "jahr": 2036,
+   "zeitraum": "10 Jahre ab April 2026",
+   "text": "Anthropic verpflichtet sich, über zehn Jahre mehr als 100 Mrd. Dollar für AWS-Technik auszugeben (bis zu 5 GW Rechenleistung).",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/anthropic-amazon-compute",
+    "titel": "Anthropic and Amazon expand collaboration for up to 5 gigawatts of new compute",
+    "datum": "2026-04-20"
+   }
+  },
+  {
+   "art": "investitionen",
+   "betrag": 50000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "zeitraum": "ab 2026",
+   "text": "50 Mrd. Dollar für eigene Rechenzentren in den USA mit Fluidstack (Texas und New York).",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure",
+    "titel": "Anthropic invests $50 billion in American AI infrastructure",
+    "datum": "2025-11-12"
+   }
+  },
+  {
+   "art": "investitionen",
+   "betrag": 30000000000,
+   "waehrung": "USD",
+   "jahr": null,
+   "zeitraum": "mehrjährig",
+   "text": "Zusage, Azure-Rechenleistung von Microsoft für 30 Mrd. Dollar zu kaufen.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships",
+    "titel": "Microsoft, NVIDIA and Anthropic announce strategic partnerships",
+    "datum": "2025-11-18"
+   }
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-05",
+   "genau": true,
+   "art": "sonstiges",
+   "was": "Ende einer Haltefrist: bis zu 303 Mio. Aktien aus der Zeit vor dem Börsengang werden handelbar",
+   "quelle": {
+    "url": "https://ceoworld.biz/2026/12/16/can-anthropics-market-absorb-1-7-billion-shares-after-its-first-earnings-report/",
+    "titel": "Can Anthropic's market absorb 1.7 billion shares after its first earnings report? (CEOWORLD)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "datum": "2027-01-19",
+   "genau": true,
+   "art": "sonstiges",
+   "was": "Ende einer Haltefrist: bis zu 353 Mio. Aktien werden handelbar",
+   "quelle": {
+    "url": "https://ceoworld.biz/2026/12/16/can-anthropics-market-absorb-1-7-billion-shares-after-its-first-earnings-report/",
+    "titel": "Can Anthropic's market absorb 1.7 billion shares after its first earnings report? (CEOWORLD)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "datum": "2027-02-02",
+   "genau": true,
+   "art": "sonstiges",
+   "was": "Ende einer Haltefrist: bis zu 353 Mio. Aktien werden handelbar",
+   "quelle": {
+    "url": "https://ceoworld.biz/2026/12/16/can-anthropics-market-absorb-1-7-billion-shares-after-its-first-earnings-report/",
+    "titel": "Can Anthropic's market absorb 1.7 billion shares after its first earnings report? (CEOWORLD)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "datum": "2027-03-01",
+   "genau": false,
+   "art": "zahlen",
+   "was": "Erster Jahresbericht (10-K) für 2026 muss bis Ende März 2027 kommen; Termin der ersten Quartalszahlen noch nicht angekündigt",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-earnings-date-ant-reports-000000120.html",
+    "titel": "Anthropic Earnings Date: When ANT Reports for the First Time (Yahoo Finance)",
+    "datum": "2026-11-21"
+   }
+  },
+  {
+   "datum": "2027-06-01",
+   "genau": false,
+   "art": "werk",
+   "was": "Erste Ausbaustufe des gemieteten Rechenzentrums IC3 SuperWest in Sydney: Abrechnung soll im Juni 2027 beginnen",
+   "quelle": {
+    "url": "https://www.mingtiandi.com/real-estate/data-centres/anthropic-set-to-lease-space-at-airtrunks-2-4b-nsw-data-centre/",
+    "titel": "Anthropic Set to Lease Space at AirTrunk's $2.4B NSW Data Centre (Mingtiandi)",
+    "datum": "2026-12-24"
+   }
+  }
+ ],
+ "standorte": [
+  {
+   "land": "US",
+   "ort": "Texas und New York (mit Fluidstack)",
+   "art": "rechenzentrum",
+   "betrag": 50000000000,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "status": "geplant",
+   "text": "Eigene Rechenzentren für 50 Mrd. Dollar, Standorte sollen im Lauf von 2026 in Betrieb gehen; rund 800 feste Stellen.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure",
+    "titel": "Anthropic invests $50 billion in American AI infrastructure",
+    "datum": "2025-11-12"
+   }
+  },
+  {
+   "land": "AU",
+   "ort": "Sydney, Macquarie Park (IC3 SuperWest)",
+   "art": "rechenzentrum",
+   "betrag": 3000000000,
+   "waehrung": "AUD",
+   "jahr": 2027,
+   "status": "im_bau",
+   "text": "15-Jahres-Miete für das ganze 55-MW-Rechenzentrum, über 3 Mrd. Austral-Dollar; Ausbau in drei Stufen bis Geschäftsjahr 2028.",
+   "quelle": {
+    "url": "https://lapaasvoice.com/anthropic-commits-1-9-billion-to-15-year-sydney-data-centre-lease/",
+    "titel": "Anthropic Commits $1.9 Billion to 15-Year Sydney Data Centre Lease (Lapaas Voice)",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "land": "AU",
+   "ort": "Kurri Kurri, New South Wales (AirTrunk)",
+   "art": "rechenzentrum",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "geplant",
+   "text": "Anthropic will Fläche im geplanten AirTrunk-Rechenzentrum mieten; das Projekt wird noch von den Behörden geprüft.",
+   "quelle": {
+    "url": "https://www.mingtiandi.com/real-estate/data-centres/anthropic-set-to-lease-space-at-airtrunks-2-4b-nsw-data-centre/",
+    "titel": "Anthropic Set to Lease Space at AirTrunk's $2.4B NSW Data Centre (Mingtiandi)",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "land": "AU",
+   "ort": "Western Downs, Queensland (Zerra DC)",
+   "art": "rechenzentrum",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": null,
+   "status": "geplant",
+   "text": "Anthropic übernimmt die erste Stufe des geplanten 1,44-GW-Rechenzentrums-Campus.",
+   "quelle": {
+    "url": "https://www.mingtiandi.com/real-estate/data-centres/anthropic-set-to-lease-space-at-airtrunks-2-4b-nsw-data-centre/",
+    "titel": "Anthropic Set to Lease Space at AirTrunk's $2.4B NSW Data Centre (Mingtiandi)",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "land": "SG",
+   "ort": "Singapur",
+   "art": "buero",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "eroeffnet",
+   "text": "Neues Büro in Singapur ist eröffnet, dazu eine Absichtserklärung mit der Regierung.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/singapore-office-opening",
+    "titel": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+    "datum": "2026-10-14"
+   }
+  },
+  {
+   "land": "IT",
+   "ort": "Mailand",
+   "art": "buero",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "geplant",
+   "text": "Neues Büro in Mailand, das sechste in Europa.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/milan-office-opening",
+    "titel": "Anthropic opens Milan office to support Italian enterprise, research, and developers",
+    "datum": "2026-05-27"
+   }
+  },
+  {
+   "land": "AU",
+   "ort": "Sydney",
+   "art": "buero",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "geplant",
+   "text": "Viertes Büro im Raum Asien-Pazifik, Eröffnung in den Wochen nach März 2026 angekündigt.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+    "titel": "Sydney will become Anthropic's fourth office in Asia-Pacific",
+    "datum": "2026-03-10"
+   }
+  },
+  {
+   "land": "IN",
+   "ort": "Bengaluru",
+   "art": "buero",
+   "betrag": null,
+   "waehrung": null,
+   "jahr": 2026,
+   "status": "eroeffnet",
+   "text": "Büro in Bengaluru offiziell eröffnet, das zweite in Asien nach Tokio.",
+   "quelle": {
+    "url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+    "titel": "Anthropic opens Bengaluru office and announces new partnerships across India",
+    "datum": "2026-02-16"
+   }
+  }
+ ],
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

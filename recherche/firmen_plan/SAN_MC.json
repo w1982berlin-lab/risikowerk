@@ -1,0 +1,170 @@
+{
+  "ticker": "SAN.MC",
+  "name": "Banco Santander",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Eigenkapitalrendite (RoTE) über 20 % im Jahr 2028",
+      "kategorie": "rendite",
+      "kennzahl": "Return on Tangible Equity (RoTE)",
+      "zielwert": ">20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "9M 2026: 16,0 % (bereinigt)",
+      "status": "auf_kurs",
+      "status_grund": "Santander bestätigte im Oktober 2026 den Drei-Jahres-Plan; die RoTE stieg nach 9 Monaten um 1,1 Prozentpunkte auf 16,0 %.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Gewinn über 20 Mrd. Euro im Jahr 2028",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn",
+      "zielwert": ">20 Mrd. EUR",
+      "zahl": 20000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "2025: 14,1 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten 2026 stieg der bereinigte Gewinn um 16 % auf 11,2 Mrd. Euro, ein Rekord.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Mehr als 210 Millionen Kunden bis 2028",
+      "kategorie": "kunden",
+      "kennzahl": "Kunden",
+      "zielwert": ">210 Mio.",
+      "zahl": 210000000,
+      "einheit": "Kunden",
+      "zieljahr": 2028,
+      "ausgang": "Sept. 2026: 189 Mio. Kunden",
+      "status": "auf_kurs",
+      "status_grund": "In 12 Monaten kamen 17 Mio. Kunden dazu, davon 8 Mio. durch die Käufe von TSB und Webster.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Gewinn 2026 über den 14,1 Mrd. Euro von 2025 (ohne Zukäufe)",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigter Gewinn 2026",
+      "zielwert": ">14,1 Mrd. EUR",
+      "zahl": 14100000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2025: 14,1 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Im Dezember 2026 erwartet Santander über 15 Mrd. Euro bereinigten Gewinn, ohne Zukäufe rund 14,5 Mrd. Euro (+10 %).",
+      "quelle": {"url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting", "titel": "Santander Extraordinary General Meeting 2026", "datum": "2026-12-15"}
+    },
+    {
+      "was": "Harte Kernkapitalquote (CET1) Ende 2026 zwischen 12,8 % und 13 %",
+      "kategorie": "sonstiges",
+      "kennzahl": "CET1-Quote",
+      "zielwert": "12,8-13 %",
+      "zahl": 13,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Sept. 2026: 12,7 %",
+      "status": "auf_kurs",
+      "status_grund": "Die Quote lag nach dem Webster-Kauf (−147 Basispunkte) bei 12,7 %; Santander sieht sich auf Kurs zum Jahresziel.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Umsatz 2026 im mittleren einstelligen Prozentbereich steigern (konstante Euro)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum 2026",
+      "zielwert": "mittlerer einstelliger %-Bereich",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "9M 2026: Umsatz 46,8 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Der Umsatz stieg nach 9 Monaten um 8 % auf 46,8 Mrd. Euro.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Kosten 2026 senken (konstante Euro, ohne Zukäufe)",
+      "kategorie": "marge",
+      "kennzahl": "Kosten / Effizienzquote",
+      "zielwert": "Kosten sinken",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "9M 2026: Effizienzquote 42,6 % (2,8 Prozentpunkte besser als 9M 2025)",
+      "status": "auf_kurs",
+      "status_grund": "Die Kosten ohne TSB und Webster fielen um 1 %, die Effizienzquote verbesserte sich auf 42,6 %.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Mindestens 10 Mrd. Euro Aktienrückkäufe auf die Ergebnisse 2025 und 2026",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkäufe",
+      "zielwert": ">=10 Mrd. EUR",
+      "zahl": 10000000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "rund 9 Mrd. EUR nach 9M 2026",
+      "status": "auf_kurs",
+      "status_grund": "Mit dem laufenden Programm über rund 1,8 Mrd. Euro sind etwa 9 Mrd. Euro erreicht; der Rückkauf auf das 2. Halbjahr 2026 soll das Ziel übertreffen.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Rund 50 % des bereinigten Gewinns 2026-2028 an Aktionäre, dazu Überschusskapital am Ende der Periode",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote",
+      "zielwert": "~50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "H1 2026: rund 3.660 Mio. EUR Ausschüttung",
+      "status": "auf_kurs",
+      "status_grund": "Die Ausschüttung auf das 1. Halbjahr 2026 entspricht etwa 50 % des Gewinns und ist 8 % höher als ein Jahr zuvor.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Ab den Ergebnissen 2027: rund 35 % des Gewinns als Bardividende und rund 15 % als Aktienrückkauf",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aufteilung Ausschüttung",
+      "zielwert": "~35 % Dividende + ~15 % Rückkauf",
+      "zahl": 35,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "2026: je etwa die Hälfte Dividende und Rückkauf",
+      "status": "unklar",
+      "status_grund": "Die neue Aufteilung gilt erst für die Ergebnisse 2027.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    },
+    {
+      "was": "Bardividende je Aktie von 2026 bis 2028 verdoppeln",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Bardividende je Aktie",
+      "zielwert": "x2",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Zwischendividende 2026: 12,70 Cent je Aktie",
+      "status": "unklar",
+      "status_grund": "Die Zwischendividende 2026 war 10 % höher als 2025; für 2027 gibt es noch keine Zahl.",
+      "quelle": {"url": "https://www.santander.com/en/press-room/press-releases/2026/12/2026-santander-extraordinary-general-meeting", "titel": "Santander Extraordinary General Meeting 2026", "datum": "2026-12-15"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 1800000000,
+      "waehrung": "EUR",
+      "jahr": 2026,
+      "zeitraum": "Programm auf das Ergebnis 1. Halbjahr 2026 (läuft)",
+      "text": "Im August 2026 startete ein Aktienrückkauf von bis zu rund 1,8 Mrd. Euro.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/891478/000089147826000091/q32026pr.htm", "titel": "Banco Santander Form 6-K: January-September 2026 Results", "datum": "2026-10-28"}
+    }
+  ],
+  "termine": [
+    {"datum": "2027-01-28", "genau": true, "art": "sonstiges", "was": "Ende der ersten Annahmefrist für das Aktien-Tauschangebot an die Minderheitsaktionäre von Santander Brasil", "quelle": {"url": "https://news.europawire.eu/santander-puts-up-to-e1-7-billion-in-shares-behind-brazilian-minority-buyout/2026/12/28/12/51/04/197665/", "titel": "Santander puts up to €1.7 billion in shares behind Brazilian minority buyout", "datum": "2026-12-28"}},
+    {"datum": "2027-02-03", "genau": true, "art": "zahlen", "was": "Zahlen 4. Quartal und Gesamtjahr 2026", "quelle": {"url": "https://www.santander.com/en/shareholders-and-investors/corporate-events/agenda", "titel": "Santander Shareholders and Investors Agenda", "datum": "2026-12-29"}},
+    {"datum": "2027-04-28", "genau": true, "art": "zahlen", "was": "Zahlen 1. Quartal 2027", "quelle": {"url": "https://www.santander.com/en/shareholders-and-investors/corporate-events/agenda", "titel": "Santander Shareholders and Investors Agenda", "datum": "2026-12-29"}},
+    {"datum": "2027-07-21", "genau": true, "art": "zahlen", "was": "Halbjahreszahlen 2027", "quelle": {"url": "https://www.santander.com/en/shareholders-and-investors/corporate-events/agenda", "titel": "Santander Shareholders and Investors Agenda", "datum": "2026-12-29"}},
+    {"datum": "2027-10-27", "genau": true, "art": "zahlen", "was": "Zahlen 9 Monate 2027", "quelle": {"url": "https://www.santander.com/en/shareholders-and-investors/corporate-events/agenda", "titel": "Santander Shareholders and Investors Agenda", "datum": "2026-12-29"}}
+  ],
+  "standorte": [],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

@@ -1,0 +1,89 @@
+{
+  "ticker": "1398.HK",
+  "name": "ICBC (Industrial and Commercial Bank of China)",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Von 2026 bis 2028 jedes Jahr mindestens 10 % des Gewinns bar an die Aktionäre ausschütten",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Bar-Ausschüttung in % des Konzerngewinns",
+      "zielwert": "mind. 10 % pro Jahr",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2025 tatsächlich 30,0 % ausgeschüttet",
+      "status": "auf_kurs",
+      "status_grund": "Für das erste Halbjahr 2026 zahlte ICBC 31,0 % des Gewinns (538,53 亿 Yuan), weit über der Mindestgrenze.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-09-07/1225550272.PDF", "titel": "中国工商银行股份有限公司未来三年（2026年-2028年）股东回报规划", "datum": "2026-09-06"}
+    },
+    {
+      "was": "Kernkapital stärken: 100 Mrd. Yuan über neue A-Aktien einsammeln (70 Mrd. vom Finanzministerium)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Kapitalerhöhung brutto",
+      "zielwert": "100 Mrd. Yuan",
+      "zahl": 100,
+      "einheit": "Mrd. CNY",
+      "zieljahr": 2026,
+      "ausgang": "Kernkapitalquote (CET1) 13,07 % Ende September 2026",
+      "status": "erreicht",
+      "status_grund": "Im Dezember 2026 abgeschlossen: 100.000.000.000 Yuan brutto zu 9,48 Yuan je Aktie.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-12-25/1225744189.PDF", "titel": "中国工商银行股份有限公司向特定对象发行A股股票发行情况报告书", "datum": "2026-12-24"}
+    },
+    {
+      "was": "Anleihen-Plan 2027: höchstens 3.500 亿 Yuan (350 Mrd.) neue Bank-Anleihen",
+      "kategorie": "schulden",
+      "kennzahl": "Emissionsrahmen Finanzanleihen 2027",
+      "zielwert": "max. 350 Mrd. Yuan",
+      "zahl": 350,
+      "einheit": "Mrd. CNY",
+      "zieljahr": 2027,
+      "ausgang": "gilt vom 1.1. bis 31.12.2027",
+      "status": "unklar",
+      "status_grund": "Die Hauptversammlung hat den Plan am 27.11.2026 beschlossen; umgesetzt wird er erst 2027.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-11-10/1225663579.PDF", "titel": "工商银行2026年第三次临时股东会会议资料 (2027年度集团金融债券发行计划)", "datum": "2026-11-09"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 13500000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Budget für neue Anlage-Investitionen 2026: 135 亿 Yuan, davon 61 亿 für Finanz-Technik (IT), 43 亿 für Filialen und Kanäle.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-04-08/1225082839.PDF", "titel": "工商银行2026年第一次临时股东会会议资料 (2026年度固定资产投资预算)", "datum": "2026-04-07"}
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10000000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Beschluss 18.12.2026",
+      "text": "ICBC steckt 100 亿 Yuan eigenes Geld in den staatlichen China Internet Investment Fund (KI, Cloud, Netz-Sicherheit).",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-12-19/1225734825.PDF", "titel": "工商银行关于对外投资的公告", "datum": "2026-12-18"}
+    },
+    {
+      "art": "dividende",
+      "betrag": 53853000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Zwischendividende 2026",
+      "text": "0,1511 Yuan je Aktie, zusammen rund 538,53 亿 Yuan für das erste Halbjahr 2026.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-10-15/1225604972.PDF", "titel": "工商银行A股2026年半年度分红派息实施公告", "datum": "2026-10-14"}
+    },
+    {
+      "art": "dividende",
+      "betrag": 60197000000,
+      "waehrung": "CNY",
+      "jahr": 2025,
+      "zeitraum": "Schlussdividende 2025 (gezahlt 2026)",
+      "text": "Schlussdividende 2025: 601,97 亿 Yuan; für das ganze Jahr 2025 waren es 1.105,93 亿 Yuan (30,0 % des Gewinns).",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-03-28/1225047530.PDF", "titel": "工商银行2025年度利润分配方案公告", "datum": "2026-03-27"}
+    }
+  ],
+  "termine": [
+    {"datum": "2027-03-31", "genau": true, "art": "zahlen", "was": "Jahresbericht 2026 (geplanter Termin laut Börsen-Kalender)", "quelle": {"url": "http://www.cninfo.com.cn/new/commonUrl?url=data/yypl", "titel": "巨潮资讯网 定期报告预约披露 2026年年报 (工商银行)", "datum": "2026-12-29"}}
+  ],
+  "standorte": [],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

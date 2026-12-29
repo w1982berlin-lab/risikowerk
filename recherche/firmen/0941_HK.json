@@ -1,0 +1,207 @@
+{
+  "ticker": "0941.HK",
+  "name": "China Mobile",
+  "stand": "2026-12-28",
+  "kurzprofil": "China Mobile ist der größte Mobilfunk-Anbieter Chinas und gehört mehrheitlich dem Staat. Geld kommt aus Mobilfunk, Breitband, Cloud- und Rechenzentrums-Diensten.",
+  "interessen": [
+    "KI-Rechenleistung",
+    "Cloud (China Mobile Cloud)",
+    "KI-Dienste und Token",
+    "Heimische KI-Chips",
+    "Rechenzentren"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "China Mobile will vom Telefon-Anbieter zu einem führenden Technik-Dienstleister werden und Kommunikation, Rechenleistung und KI-Dienste eng verbinden. Dabei soll die Rolle bei KI und im Rechenzentrums-Markt wachsen.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000963.pdf",
+          "titel": "China Mobile: Results for the First Three Quarters of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": -1,
+      "text": "In den ersten drei Quartalen 2026 sank der Umsatz um 1,8 % auf 780,3 Mrd. RMB und der Gewinn um 7,9 % auf 106,2 Mrd. RMB. Wachstum gab es vor allem bei Rechen- und KI-Diensten.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000963.pdf",
+          "titel": "China Mobile: Results for the First Three Quarters of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+          "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+          "datum": "2026-08-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die KI-Rechenleistung erreichte bis Mitte 2026 rund 112.700 PFLOPS. Im Dezember bestellte China Mobile laut Berichten rund 52.000 KI-Chips aus dem Huawei-Ascend-Umfeld für etwa 3,9 Mrd. $.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+          "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+          "datum": "2026-08-13"
+        },
+        {
+          "url": "https://technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem/",
+          "titel": "China Mobile places $3.9 billion order for 52,000 AI chips, all from Huawei’s Ascend ecosystem - TechNode",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.caixinglobal.com/2026-12-16/china-mobile-shortlists-huawei-partners-for-4-billion-ai-hardware-order-102516144.html",
+          "titel": "China Mobile Shortlists Huawei Partners for $4 Billion AI Hardware Order - Caixin Global",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Am 21. Dezember 2026 wurde Mu Xiangjun, Direktor der staatlichen Muttergesellschaft, zum geschäftsführenden Direktor ernannt. Ein Wechsel an der Spitze wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122100629.pdf",
+          "titel": "China Mobile: Appointment of Executive Director (HKEX-Mitteilung)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu größeren Übernahmen oder Verkäufen gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder großen Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Umsatz mit KI-Rechendiensten stieg im ersten Halbjahr um 130,1 % auf 5,3 Mrd. RMB; dazu kommen die Modell-Plattform MoMA und eine 'Token-Fabrik' für KI-Dienste. Gleichzeitig schaltet China Mobile das alte 2G-Netz Region für Region ab.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+          "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+          "datum": "2026-08-13"
+        },
+        {
+          "url": "https://eletric-vehicles.com/nio/nio-says-some-older-cars-lose-sos-voice-calls-as-china-shuts-2g-networks/",
+          "titel": "Nio Says Some Older Cars Lose SOS Voice Calls as China Shuts 2G Networks - Electric Vehicles",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "China Mobile verlängerte im November die Abschreibungsdauer für Gebäude und Stromtechnik, was die Kosten senkt. Die Aktie lag Anfang Dezember 7,7 % unter dem Jahresanfang.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112000011.pdf",
+          "titel": "China Mobile: Change in Accounting Estimates (HKEX-Mitteilung)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/china-mobile-sehk-941-below-131020015.html",
+          "titel": "Is China Mobile (SEHK:941) Below Fair Value After Its Recent Share Price Slide? - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-12-06"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu großen Klagen, Strafen oder Skandalen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "China Mobile verdient fast alles in China, wo der Markt mit 1.014 Mio. Mobilfunk-Kunden weitgehend gesättigt ist. Der Umsatz im Kerngeschäft sank um 3,7 %.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000963.pdf",
+          "titel": "China Mobile: Results for the First Three Quarters of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die Firma wird vom Staat kontrolliert; die Staatsaufsicht SASAC drängt zentrale Staatsfirmen zu Zusammenlegungen und weniger Konkurrenz untereinander. Bei KI-Chips setzt China Mobile ganz auf heimische Huawei-Technik.",
+      "quellen": [
+        {
+          "url": "https://global.chinadaily.com.cn/a/202612/03/WS6b10c408e4b03ebf851a0010.html",
+          "titel": "China targets overlap at central SOEs - China Daily",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem/",
+          "titel": "China Mobile places $3.9 billion order for 52,000 AI chips, all from Huawei’s Ascend ecosystem - TechNode",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "KI ist für China Mobile vor allem eine Chance: Rechen- und KI-Dienste wachsen, während das klassische Telefon- und Datengeschäft schrumpft. Die neue Technik muss aber mit viel Geld aufgebaut werden.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000963.pdf",
+          "titel": "China Mobile: Results for the First Three Quarters of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+          "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+          "datum": "2026-08-13"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "China Mobile nennt keine Zahlen-Prognose, will aber den Umbau zum Technik-Dienstleister beschleunigen. Die Ausschüttungsquote für 2026 soll stabil bis steigend sein; die Zwischendividende beträgt 2,51 RMB je Aktie.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000963.pdf",
+          "titel": "China Mobile: Results for the First Three Quarters of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+          "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+          "datum": "2026-08-13"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "Keine öffentlich zitierbare Analysten-Meinung aus den letzten Wochen gefunden.",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Starkes Wachstum bei KI- und Rechendiensten und eine verlässliche Dividende stehen sinkendem Umsatz und Gewinn im gesättigten Heimatmarkt gegenüber. Dazu kommen hohe Investitionen und starker Staatseinfluss. Darum 0.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000963.pdf",
+          "titel": "China Mobile: Results for the First Three Quarters of 2026 (HKEX-Mitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
+          "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
+          "datum": "2026-08-13"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den HKEX-Mitteilungen bzw. den geöffneten Artikeln (TechNode, Caixin, China Daily, Simply Wall St); Daten und Quellen stimmen. Die Chip-Bestellung ist nur über Medienberichte belegt und im Text als 'laut Berichten' gekennzeichnet.",
+    "gestrichen": []
+  }
+}

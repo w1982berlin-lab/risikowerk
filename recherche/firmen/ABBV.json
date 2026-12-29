@@ -1,0 +1,219 @@
+{
+  "ticker": "ABBV",
+  "name": "AbbVie",
+  "stand": "2026-12-28",
+  "kurzprofil": "AbbVie (USA) ist ein Pharmakonzern. Das meiste Geld kommt von Immun-Medikamenten wie Skyrizi und Rinvoq, dazu Mittel gegen Nerven- und Krebserkrankungen sowie Botox.",
+  "interessen": [
+    "Immunologie (Skyrizi, Rinvoq)",
+    "Abnehm-Medikamente (Lizenz von Raynovent)",
+    "Neurowissenschaften",
+    "KI in der Wirkstoffsuche",
+    "Zukäufe von Biotech-Firmen"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "AbbVie will mit Skyrizi und Rinvoq weiter wachsen, den Wegfall von Humira ausgleichen und neu in den Markt für Abnehm-Medikamente einsteigen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline",
+          "titel": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline - Dec 21, 2026 - AbbVie News Center",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im 3. Quartal 2026 stieg der Umsatz um 10,3 % auf 17,4 Mrd. $. AbbVie hob die Gewinnprognose für 2026 erneut an und erhöhte die Dividende.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "AbbVie investiert viel in Forschung und Partnerschaften, u. a. KI-Wirkstoffdesign mit Iambic sowie eine Kooperation mit Halozyme.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline",
+          "titel": "AbbVie turns to Halozyme to Enhanze the Big Pharma’s immunology pipeline - Fierce Biotech",
+          "datum": "2026-12-07"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Robert A. Michael bleibt Vorsitzender und Chef. Kein Wechsel an der Spitze gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "AbbVie schloss die Übernahme von Apogee Therapeutics ab und sicherte sich für bis zu 2,2 Mrd. $ die Rechte an einem Abnehm-Mittel der chinesischen Firma Raynovent (150 Mio. $ sofort).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline",
+          "titel": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline - Dec 21, 2026 - AbbVie News Center",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.biospace.com/deals/obesity-latecomer-abbvie-snags-phase-3-glp-1-gip-asset-with-up-to-2b-china-deal",
+          "titel": "Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal - BioSpace",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Am Standort Irvine fallen wegen eines Umbaus 74 Stellen weg. Ein großer Stellenabbau wurde nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.ocregister.com/2026/12/24/74-laid-off-at-abbvie-at-irvine-campus-due-to-restructuring/",
+          "titel": "74 laid off at AbbVie at Irvine Campus due to ‘restructuring’ - Orange County Register",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Rinvoq war in einer Phase-3-Studie bei der Hautkrankheit HS erfolgreich. Bei Epkinly (mit Genmab) bremste das Mittel das Fortschreiten der Krankheit, zeigte aber keinen Überlebensvorteil.",
+      "quellen": [
+        {
+          "url": "https://www.fiercepharma.com/pharma/abbvies-rinvoq-scores-phase-3-win-heating-competition-hs-race",
+          "titel": "AbbVie's Rinvoq scores in phase 3, cranking up pressure in growing HS market - Fierce Pharma",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.fiercepharma.com/pharma/ash-lack-survival-edge-dampens-abbvie-genmab-60-progression-win-epkinly-second-line-dlbcl",
+          "titel": "ASH: Lack of survival edge dampens AbbVie, Genmab’s 60% progression win for Epkinly in second-line DLBCL - Fierce Pharma",
+          "datum": "2026-12-12"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Die Aktie stieg 2026 um rund 28 %. Der Raynovent-Deal war die wichtigste Nachricht im Dezember.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/27/abbvie-is-up-28-in-2026-with-24-buys-and-1-sell/",
+          "titel": "AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here’s Where The Stock is Headed. - 24/7 Wall St.",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline",
+          "titel": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline - Dec 21, 2026 - AbbVie News Center",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu großen Klagen, Strafen oder Skandalen in den letzten 90 Tagen gefunden.",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Mehr als die Hälfte des Umsatzes kommt aus der Immunologie (9,2 von 17,4 Mrd. $ im Quartal), allein Skyrizi brachte 5,8 Mrd. $. Humira verliert weiter stark (−31 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "Nichts Belastbares mit Quelle aus den letzten 90 Tagen zu Preisregeln oder Zöllen speziell für AbbVie gefunden.",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Im Abnehm-Markt ist AbbVie Nachzügler gegen Lilly und Novo. KI wird für die Wirkstoffsuche genutzt.",
+      "quellen": [
+        {
+          "url": "https://www.biospace.com/deals/obesity-latecomer-abbvie-snags-phase-3-glp-1-gip-asset-with-up-to-2b-china-deal",
+          "titel": "Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal - BioSpace",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "AbbVie hob die Prognose für den bereinigten Gewinn je Aktie 2026 auf 13,95–13,99 $ an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Laut einem Bericht haben 24 Analysten 'Kaufen' und einer 'Verkaufen' empfohlen.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/12/27/abbvie-is-up-28-in-2026-with-24-buys-and-1-sell/",
+          "titel": "AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here’s Where The Stock is Headed. - 24/7 Wall St.",
+          "datum": "2026-12-27"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Starkes Wachstum mit Skyrizi und Rinvoq, angehobene Prognose und gezielte Zukäufe (Bereiche 10, 13, 21). Risiken: hohe Abhängigkeit von wenigen Medikamenten und späte Ankunft im Abnehm-Markt (18, 20). Darum +1.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20260930xexhibit991.htm",
+          "titel": "AbbVie Reports Third-Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline",
+          "titel": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline - Dec 21, 2026 - AbbVie News Center",
+          "datum": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen aus der Quartalsmitteilung (SEC 8-K) und der Raynovent-Mitteilung bestätigt. Gesperrte Quellen (Reuters, WSJ, Nasdaq) und schwache Yahoo-Listen ersetzt; die TrenibotE-Aussage gestrichen.",
+    "gestrichen": [
+      "produkte: \"Zulassungsantrag für TrenibotE wurde neu eingereicht\" – einzige Quelle (Nasdaq) nicht abrufbar",
+      "uebernahmen/gesamturteil: Reuters-Quelle (gesperrt) entfernt, Zahlen über AbbVie-Mitteilung und BioSpace belegt",
+      "nachrichten_90t: WSJ-Quelle (gesperrt) entfernt, durch AbbVie-Mitteilung ersetzt",
+      "abhaengigkeit/konkurrenz_ki: Yahoo-Zusammenfassungen (Insider-Monkey-Listen) entfernt, Aussagen über SEC-Mitteilung belegt"
+    ]
+  }
+}

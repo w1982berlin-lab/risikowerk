@@ -1,0 +1,258 @@
+{
+  "ticker": "8316.T",
+  "name": "Sumitomo Mitsui Financial Group",
+  "stand": "2026-12-28",
+  "kurzprofil": "Sumitomo Mitsui Financial Group (SMBC Group) ist eine der großen Bankengruppen Japans mit der Sumitomo Mitsui Banking Corporation als Kern. Geld verdient sie mit Krediten und Einlagen, Gebühren aus Wertpapier-, Karten- und Leasinggeschäft sowie zunehmend in Asien und im globalen Firmenkundengeschäft.",
+  "interessen": [
+    "Höhere Zinsen in Japan",
+    "Wachstum in Indien (YES BANK)",
+    "KI und IT-Umbau",
+    "Vermögensverwaltung und Digitalbank Olive",
+    "Aktienrückkäufe und steigende Dividende"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Der neue Mittelfristplan (bis März 2029) sieht 2 Billionen Yen Nettogewinn und 13 % Rendite auf das materielle Eigenkapital (ROTE) vor, als Zwischenschritt zu 15 %. Dazu kommen 40 % Ausschüttungsquote mit jährlich steigender Dividende; im November kündigte die Bank an, die 15 % früher als geplant erreichen und die Planziele mit den Jahreszahlen 2026/27 anheben zu wollen.",
+      "quellen": [
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2026_3/2026_fy_e_pre.pdf",
+          "titel": "Investors Meeting FY3/2026 - New Medium-Term Management Plan (FY3/27-FY3/29) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-05-18"
+        },
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 2,
+      "text": "Im ersten Halbjahr bis September 2026 stieg der Nettogewinn um 7,5 % auf 1.003 Mrd. Yen und lag damit erstmals über 1 Billion Yen. Treiber waren das Inlandsgeschäft und ein starkes Kapitalmarktgeschäft (Global Markets).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459157/d120588d6k.htm",
+          "titel": "Consolidated Financial Results for the six months ended September 30, 2026 - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Gruppe will über drei Jahre 1 Billion Yen in IT investieren. Für KI hat sie das Budget von 50 auf 100 Mrd. Yen verdoppelt, rund 300 KI-Projekte laufen und an Mitarbeiter wurden etwa 70.000 Microsoft-365-Copilot-Zugänge verteilt.",
+      "quellen": [
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000040.000074664.html",
+          "titel": "【SMBCグループ】AIトランスフォーメーションのキーメッセージ「『やりたい』を『できる』に。Achieve Your Aspiration.」を策定 - 三井住友フィナンシャルグループ (Pressemitteilung)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Toru Nakashima führt die Gruppe weiter als Präsident und Group CEO. Ein Wechsel an der Spitze ist nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459176/d410667d6k.htm",
+          "titel": "Notice regarding Repurchase and Cancellation of Own Shares - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459157/d120588d6k.htm",
+          "titel": "Consolidated Financial Results for the six months ended September 30, 2026 - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Medien (u. a. Nikkei, ET Now) berichten, SMFG wolle die Mehrheit an der indischen YES BANK übernehmen, an der die Gruppe bisher 24,99 % hält. SMFG bestätigt nur, einen Zukauf weiterer Aktien zu prüfen; Preis und Umfang sind offiziell nicht bekannt, die indische Zentralbank müsste zustimmen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526509120/d20248d6k.htm",
+          "titel": "Regarding Certain Media Reports Since Yesterday (YES BANK) - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/",
+          "titel": "SMFG plans $8.1bn acquisition of Yes Bank - report - Retail Banker International",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.etnownews.com/companies/japans-smbc-bank-eyes-over-51-of-yes-bank-in-major-control-bid-article-156725007",
+          "titel": "Japan's SMBC bank eyes over 51% of Yes Bank in major control bid - ET Now",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Gruppe baut ihre Digitalbank-Plattform Olive aus; ein KI-Kontaktcenter beantwortet rund 70 % der Olive-Anfragen. Mit SBI prüft die Gruppe den Einsatz eines Yen-Stablecoins.",
+      "quellen": [
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Rekord-Halbjahr, höhere Gewinnprognose, höhere Dividende und ein Aktienrückkauf von bis zu 220 Mrd. Yen. Dazu Berichte über eine Mehrheitsübernahme der YES BANK in Indien; außerdem musste die Bank Zahlen des Vorjahres wegen eines Bewertungsfehlers korrigieren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459157/d120588d6k.htm",
+          "titel": "Consolidated Financial Results for the six months ended September 30, 2026 - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459176/d410667d6k.htm",
+          "titel": "Notice regarding Repurchase and Cancellation of Own Shares - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526509120/d20248d6k.htm",
+          "titel": "Regarding Certain Media Reports Since Yesterday (YES BANK) - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459178/d190462d6k.htm",
+          "titel": "Notice regarding the Filing of an Amendment Report for the Annual Securities Report and Corrections of Financial Results for Previous Fiscal Periods - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Große Strafen oder Klagen wurden nicht gefunden. Im November 2026 korrigierte SMFG den Abschluss für 2025/26 wegen eines Fehlers bei der Bewertung gekaufter Forderungen; das Eigenkapital sank dadurch um 68 Mrd. Yen (0,43 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459178/d190462d6k.htm",
+          "titel": "Notice regarding the Filing of an Amendment Report for the Annual Securities Report and Corrections of Financial Results for Previous Fiscal Periods - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Der Gewinn hängt stark vom Inland und von den japanischen Zinsen ab; die Planung geht von einem Leitzins von 1,25 % aus. Gleichzeitig baut die Gruppe Asien aus (Indien, Indonesien, Vietnam, Philippinen) und arbeitet im Ausland mit Jefferies zusammen.",
+      "quellen": [
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 1,
+      "text": "Steigende Leitzinsen der japanischen Notenbank helfen dem Zinsgeschäft. Risiken sieht die Bank in Nahost-Konflikten und der Politik großer Volkswirtschaften; der YES-BANK-Zukauf bräuchte Genehmigungen in Indien.",
+      "quellen": [
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.etnownews.com/companies/japans-smbc-bank-eyes-over-51-of-yes-bank-in-major-control-bid-article-156725007",
+          "titel": "Japan's SMBC bank eyes over 51% of Yes Bank in major control bid - ET Now",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Die Bank nennt stärkeren Wettbewerb im In- und Ausland, etwa um Einlagen, und den schnellen KI-Fortschritt als Herausforderungen. Sie reagiert mit einem großen KI-Programm für alle Mitarbeiter.",
+      "quellen": [
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000040.000074664.html",
+          "titel": "【SMBCグループ】AIトランスフォーメーションのキーメッセージ「『やりたい』を『できる』に。Achieve Your Aspiration.」を策定 - 三井住友フィナンシャルグループ (Pressemitteilung)",
+          "datum": "2026-11-24"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 2,
+      "text": "SMFG hob die Gewinnprognose für das Geschäftsjahr bis März 2027 um 200 Mrd. auf 1,9 Billionen Yen an (+20 %). Die Dividende steigt auf 100 Yen je Aktie (nach Aktiensplit), die Aktienrückkäufe im Gesamtjahr sollen ein Rekordniveau erreichen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459157/d120588d6k.htm",
+          "titel": "Consolidated Financial Results for the six months ended September 30, 2026 - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459176/d410667d6k.htm",
+          "titel": "Notice regarding Repurchase and Cancellation of Own Shares - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "SMFG verdient dank steigender Zinsen so viel wie nie, hebt die Prognose an und schüttet mehr aus. Risiken sind ein möglicher großer Zukauf in Indien, eine Bilanzkorrektur und stärkerer Wettbewerb.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459157/d120588d6k.htm",
+          "titel": "Consolidated Financial Results for the six months ended September 30, 2026 - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        },
+        {
+          "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+          "titel": "FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation) - Sumitomo Mitsui Financial Group (Geschäftsbericht)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526509120/d20248d6k.htm",
+          "titel": "Regarding Certain Media Reports Since Yesterday (YES BANK) - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526459178/d190462d6k.htm",
+          "titel": "Notice regarding the Filing of an Amendment Report for the Annual Securities Report and Corrections of Financial Results for Previous Fiscal Periods - Sumitomo Mitsui Financial Group (Börsenmitteilung, 6-K)",
+          "datum": "2026-11-13"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Zahlen stehen in den geöffneten SMFG-Unterlagen (SEC-6-K, Präsentationen, Pressemitteilung). Die Kaufsumme für YES BANK stammt nur aus einem Nikkei-Bericht und wurde gestrichen; SMFG bestätigt nur eine Prüfung.",
+    "gestrichen": [
+      "uebernahmen: Gesamtwert über 1,3 Billionen Yen (rund 8,1 Mrd. US-Dollar) für YES BANK – nur ein Medienbericht (Nikkei, weitergegeben von Retail Banker International), keine Firmenquelle; SMFG nennt keine Zahl",
+      "investitionen: '70.000 Mitarbeiter haben Copilot' – Quelle nennt rund 70.000 verteilte Zugänge (Accounts), umformuliert",
+      "ziele: 'Renditeziel vorzeitig erreichen' präzisiert – laut Präsentation geht es um 15 % ROTE, Planziele werden mit den Jahreszahlen 2026/27 angehoben"
+    ]
+  }
+}

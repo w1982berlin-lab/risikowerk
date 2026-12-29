@@ -1,0 +1,349 @@
+{
+  "ticker": "NEM",
+  "name": "Newmont",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Goldproduktion 2026 von rund 5,26 Mio. Unzen (eigener Anteil)",
+      "kategorie": "produktion",
+      "kennzahl": "Gold-Produktion (attributable)",
+      "zielwert": "5.260.000 Unzen (±5 %)",
+      "zahl": 5260000,
+      "einheit": "Unzen",
+      "zieljahr": 2026,
+      "ausgang": "2025: 5,89 Mio. Unzen",
+      "status": "auf_kurs",
+      "status_grund": "Newmont ist laut Q3-Bericht auf Kurs; das 4. Quartal soll mit 1,365 Mio. Unzen das stärkste des Jahres werden.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Gesamtkosten je Unze Gold (AISC) 2026 von 1.520 US-Dollar",
+      "kategorie": "marge",
+      "kennzahl": "All-In Sustaining Costs je Unze",
+      "zielwert": "1.520 USD je Unze",
+      "zahl": 1520,
+      "einheit": "USD je Unze",
+      "zieljahr": 2026,
+      "ausgang": "im 3. Quartal 1.454 USD je Unze",
+      "status": "auf_kurs",
+      "status_grund": "Newmont hat die Kostenprognose im 3. Quartal verbessert, weil die Kosten niedriger lagen als geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Kupferproduktion 2026 von 102.000 Tonnen",
+      "kategorie": "produktion",
+      "kennzahl": "Kupfer-Produktion",
+      "zielwert": "102.000 t",
+      "zahl": 102000,
+      "einheit": "t",
+      "zieljahr": 2026,
+      "ausgang": "im 3. Quartal 23.000 t",
+      "status": "auf_kurs",
+      "status_grund": "Newmont bestätigt die Jahresprognose; Cadia hat sich nach dem Erdbeben im 2. Quartal erholt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Goldproduktion 2027 wieder steigern (niedriger bis mittlerer einstelliger Prozentbereich)",
+      "kategorie": "wachstum",
+      "kennzahl": "Gold-Produktion gegenüber 2026",
+      "zielwert": "plus niedriger bis mittlerer einstelliger %-Bereich",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "2026: rund 5,26 Mio. Unzen",
+      "status": "unklar",
+      "status_grund": "Ziel gilt für 2027; Grundlage sind höhere Erzgehalte bei Lihir und Boddington und der Start von Tanami Expansion 2.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Feste Dividende von 1,1 Mrd. US-Dollar pro Jahr, je Aktie steigend durch Rückkäufe",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Bar-Dividende pro Jahr",
+      "zielwert": "1,1 Mrd. USD pro Jahr",
+      "zahl": 1100000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: 0,26 USD je Aktie",
+      "status": "auf_kurs",
+      "status_grund": "Newmont zahlt die Dividende weiter und hat seit Februar 2024 rund 10 % der Aktien zurückgekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Netto-Cash von rund 1 Mrd. US-Dollar (Spielraum ±2 Mrd.) und mindestens 5 Mrd. US-Dollar Kasse",
+      "kategorie": "schulden",
+      "kennzahl": "Netto-Cash-Bestand",
+      "zielwert": "1 Mrd. USD (±2 Mrd.)",
+      "zahl": 1000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Ende Q3 2026: 3,2 Mrd. USD Netto-Cash, 8,8 Mrd. USD Kasse",
+      "status": "erreicht",
+      "status_grund": "Ende September lagen Netto-Cash (3,2 Mrd.) und Kasse (8,8 Mrd.) im bzw. über dem Zielrahmen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Tanami Expansion 2 (Australien) soll bis Ende des 1. Halbjahrs 2027 kommerziell produzieren",
+      "kategorie": "produktion",
+      "kennzahl": "Start kommerzielle Produktion",
+      "zielwert": "Ende 1. Halbjahr 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Schacht Ende Q3 2026 fertig",
+      "status": "auf_kurs",
+      "status_grund": "Das Projekt liegt leicht vor dem Zeitplan; der Schachtbau wurde Ende des 3. Quartals abgeschlossen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Cadia PC2-3 (Australien) bis Ende 2026 fertigstellen",
+      "kategorie": "produktion",
+      "kennzahl": "Fertigstellung Blockbau-Projekt",
+      "zielwert": "Ende 2026",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "letzter Abbau-Trichter im September gesprengt",
+      "status": "auf_kurs",
+      "status_grund": "Das Projekt geht an den Betrieb über; die Ausgaben sollen im 4. Quartal 2026 enden.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Red Chris Block Cave (Kanada): kommerzielle Produktion ab 2033, später 275.000–325.000 Unzen Gold pro Jahr",
+      "kategorie": "produktion",
+      "kennzahl": "Gold-Produktion Red Chris (100 %)",
+      "zielwert": "275.000–325.000 Unzen pro Jahr (2035–2040)",
+      "zahl": 325000,
+      "einheit": "Unzen",
+      "zieljahr": 2033,
+      "ausgang": "Investitionsentscheid Anfang 2027 erwartet",
+      "status": "unklar",
+      "status_grund": "Die Machbarkeitsstudie ist fast fertig; der Bau ist erst nach dem Entscheid Anfang 2027 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 1950000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Newmont plant 2026 rund 1,95 Mrd. US-Dollar Erhaltungs-Investitionen, z. B. für Absetzbecken.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 1400000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Für Entwicklungsprojekte plant Newmont 2026 rund 1,4 Mrd. US-Dollar; 2027 sollen es rund 500 Mio. mehr werden.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 6000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "ohne Frist",
+      "text": "Aktienrückkauf-Programm über 6,0 Mrd. US-Dollar, davon sind noch 2,8 Mrd. offen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": 1100000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "pro Jahr",
+      "text": "Newmont will dauerhaft 1,1 Mrd. US-Dollar Bar-Dividende pro Jahr zahlen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 4200000000,
+      "waehrung": "USD",
+      "jahr": 2033,
+      "zeitraum": "Bau ab 2027 bis Produktionsstart 2033",
+      "text": "Red Chris Block Cave kostet geschätzt 4,2 bis 4,8 Mrd. US-Dollar (100 %, nach 500 Mio. CAD Staatszuschuss).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Investitionsentscheid für das Red-Chris-Block-Cave-Projekt (Kanada) Anfang 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "datum": "2027-04-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Tanami Expansion 2 (Australien) soll gegen Ende des 1. Halbjahrs 2027 kommerziell produzieren",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "CA",
+      "ort": "Red Chris, British Columbia",
+      "art": "mine",
+      "betrag": 4200000000,
+      "waehrung": "USD",
+      "jahr": 2033,
+      "status": "geplant",
+      "text": "Untertage-Blockbau unter der bestehenden Mine, 4,2–4,8 Mrd. US-Dollar; Bau ab 2027 nach Entscheid, Produktion ab 2033.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "AU",
+      "ort": "Tanami, Northern Territory",
+      "art": "mine",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Erweiterung Tanami Expansion 2 mit neuem Schacht; kommerzielle Produktion zur Mitte 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "AU",
+      "ort": "Cadia, New South Wales",
+      "art": "mine",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Neue Blockbau-Felder PC2-3 (fertig Ende 2026) und PC1-2 (im Bau).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "PG",
+      "ort": "Lihir",
+      "art": "mine",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Bau der Küsten-Barriere (Nearshore Barrier) zur Verlängerung der Minenlaufzeit; Ausgaben steigen 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "DO",
+      "ort": "Pueblo Viejo",
+      "art": "mine",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Erweiterungsprojekt der Goldmine (Beteiligung); im 3. Quartal 24 Mio. US-Dollar Kapitalbeitrag.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "GH",
+      "ort": "Ahafo North",
+      "art": "mine",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2025,
+      "status": "eroeffnet",
+      "text": "Neue Goldmine, offiziell eröffnet am 30. Oktober 2025.",
+      "quelle": {
+        "url": "https://www.newmont.com/sustainability/climate-change/default.aspx",
+        "titel": "Sustainability - Newmont Corporation",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

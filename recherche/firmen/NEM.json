@@ -1,0 +1,262 @@
+{
+  "ticker": "NEM",
+  "name": "Newmont",
+  "stand": "2026-12-28",
+  "kurzprofil": "Newmont ist der größte Goldproduzent der Welt mit großen Minen in Australien, Amerika, Afrika und Papua-Neuguinea. Geld verdient die Firma mit dem Verkauf von Gold sowie Kupfer und Silber als Nebenprodukte.",
+  "interessen": [
+    "Große, langlebige Minen (Tier 1)",
+    "Aktienrückkäufe und Dividende",
+    "Kupfer als zweites Standbein",
+    "Red-Chris- und Tanami-Ausbau",
+    "Kostendisziplin"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Newmont will dauerhaft 1,1 Mrd. US-Dollar Dividende pro Jahr zahlen und durch Rückkäufe die Aktienzahl weiter senken (seit Februar 2024 um etwa 10 %). Ab 2027 soll die Goldproduktion wieder wachsen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal erzielte Newmont den höchsten bereinigten Gewinn, den es je in einem dritten Quartal gab (2,20 US-Dollar je Aktie), und 1,9 Mrd. US-Dollar freien Cashflow; die Kostenprognose wurde verbessert. Die Produktion von 5,3 Mio. Unzen 2026 liegt aber unter den 5,89 Mio. Unzen von 2025.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-down-23-august-high-153132025.html",
+          "titel": "Newmont Is Down 23% From Its August High. Is Gold's Slump 'The Opportunity of a Generation'? - Yahoo Finance",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "2026 fließen 1,95 Mrd. US-Dollar in den Erhalt der Minen, z. B. Absetzbecken. 2027 sollen die Ausgaben für Entwicklung um rund 500 Mio. US-Dollar steigen, vor allem für Lihir und das Red-Chris-Projekt in Kanada.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Natascha Viljoen ist CEO; im Zeitraum gab es keinen Chefwechsel. Sie verkaufte Aktien für rund 2,9 Mio. US-Dollar, meist zur Begleichung von Steuern nach einem festen Plan.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/newmont-stock-in-focus-after-ceo-discloses-2-9-million-us-dollar-sale/70481375",
+          "titel": "Newmont stock in focus after CEO discloses 2.9 million US dollar sale - Ad Hoc News",
+          "datum": "2026-11-09"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Newmont und Barrick haben ihren Streit um das Gemeinschaftsunternehmen Nevada Gold Mines beigelegt: Weitere Vorkommen (u. a. Fourmile) kommen hinein, Newmont zahlt dafür 1,95 Mrd. US-Dollar. Kleinere Minen wurden zuvor verkauft.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926095968/tm2623048d1_ex99-1.htm",
+          "titel": "Newmont and Barrick Reach Agreement Regarding Nevada Gold Mines Joint Venture - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-08-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://kalkinemedia.com/us/stocks/gold/newmont-nysenem-rides-strong-gold-prices-as-rising-costs-and-nevada-talks-set-the-tone",
+          "titel": "Newmont (NYSE:NEM) Rides Strong Gold Prices as Rising Costs and Nevada Talks Set the Tone - Kalkine Media",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die Erweiterung Tanami Expansion 2 liegt vor dem Zeitplan und soll im ersten Halbjahr 2027 in Produktion gehen. Für den Red-Chris-Untertagebau ist die Investitionsentscheidung Anfang 2027 geplant.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Trotz guter Quartalszahlen fiel die Aktie bis Mitte Dezember um 23 % vom Hoch im August, weil der Goldpreis nach Zinserhöhungen der US-Notenbank unter 3.800 US-Dollar sank. Analysten senkten ihre Kursziele.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-down-23-august-high-153132025.html",
+          "titel": "Newmont Is Down 23% From Its August High. Is Gold's Slump 'The Opportunity of a Generation'? - Yahoo Finance",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-sinks-6-gold-slides-201801189.html",
+          "titel": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed's Rate-Hike Signal - Yahoo Finance",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/newmont-stock-ubs-cuts-price-target-to-usd-140-keeps-buy/70657359",
+          "titel": "Newmont stock: UBS cuts price target to USD 140, keeps Buy - Ad Hoc News",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/newmont-stock-jefferies-cuts-price-target-to-149-us-dollars/70526757",
+          "titel": "Newmont stock: Jefferies cuts price target to 149 US dollars - Ad Hoc News",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Keine neuen großen Klagen oder Strafen gefunden. Der Streit mit Barrick um Nevada wurde im August per Vereinbarung beendet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926095968/tm2623048d1_ex99-1.htm",
+          "titel": "Newmont and Barrick Reach Agreement Regarding Nevada Gold Mines Joint Venture - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-08-10"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Der Gewinn hängt stark vom Goldpreis ab: Steigt oder fällt er, schwankt der Gewinn noch stärker, weil die Kosten bleiben. Bei Nevada Gold Mines ist Newmont nur Minderheitspartner von Barrick.",
+      "quellen": [
+        {
+          "url": "https://kalkinemedia.com/us/stocks/gold/newmont-nysenem-rides-strong-gold-prices-as-rising-costs-and-nevada-talks-set-the-tone",
+          "titel": "Newmont (NYSE:NEM) Rides Strong Gold Prices as Rising Costs and Nevada Talks Set the Tone - Kalkine Media",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-sinks-6-gold-slides-201801189.html",
+          "titel": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed's Rate-Hike Signal - Yahoo Finance",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Bei hohem Goldpreis verlangen Staaten höhere Abgaben (Royalties), manche haben ihre Regeln schon geändert. Zinserhöhungen der US-Notenbank drücken den Goldpreis.",
+      "quellen": [
+        {
+          "url": "https://kalkinemedia.com/us/stocks/gold/newmont-nysenem-rides-strong-gold-prices-as-rising-costs-and-nevada-talks-set-the-tone",
+          "titel": "Newmont (NYSE:NEM) Rides Strong Gold Prices as Rising Costs and Nevada Talks Set the Tone - Kalkine Media",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-sinks-6-gold-slides-201801189.html",
+          "titel": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed's Rate-Hike Signal - Yahoo Finance",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Newmont konkurriert mit Agnico Eagle und Barrick, deren Aktien ähnlich fielen. KI bedroht das Geschäft kaum; Kupfer profitiert eher von Stromnetzen und Rechenzentren.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-down-23-august-high-153132025.html",
+          "titel": "Newmont Is Down 23% From Its August High. Is Gold's Slump 'The Opportunity of a Generation'? - Yahoo Finance",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://kalkinemedia.com/us/stocks/gold/newmont-nysenem-rides-strong-gold-prices-as-rising-costs-and-nevada-talks-set-the-tone",
+          "titel": "Newmont (NYSE:NEM) Rides Strong Gold Prices as Rising Costs and Nevada Talks Set the Tone - Kalkine Media",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Newmont ist auf Kurs für 5,3 Mio. Unzen Gold 2026 und erwartet 2027 ein Produktionsplus im niedrigen bis mittleren einstelligen Prozentbereich. Die Kosten je Unze sollen 2027 aber steigen (Inflation, Diesel, australischer Dollar).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "UBS senkte das Kursziel von 150 auf 140 US-Dollar, bleibt aber bei 'Kaufen'; Jefferies senkte das Ziel von 155 auf 149 US-Dollar. Beide Ziele liegen deutlich über dem aktuellen Kurs.",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/newmont-stock-ubs-cuts-price-target-to-usd-140-keeps-buy/70657359",
+          "titel": "Newmont stock: UBS cuts price target to USD 140, keeps Buy - Ad Hoc News",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/newmont-stock-jefferies-cuts-price-target-to-149-us-dollars/70526757",
+          "titel": "Newmont stock: Jefferies cuts price target to 149 US dollars - Ad Hoc News",
+          "datum": "2026-11-17"
+        },
+        {
+          "url": "https://kalkinemedia.com/us/stocks/gold/newmont-nysenem-rides-strong-gold-prices-as-rising-costs-and-nevada-talks-set-the-tone",
+          "titel": "Newmont (NYSE:NEM) Rides Strong Gold Prices as Rising Costs and Nevada Talks Set the Tone - Kalkine Media",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Newmont verdient viel Geld, hat Netto-Barmittel von 3,2 Mrd. US-Dollar und kauft eigene Aktien zurück. Dagegen stehen der fallende Goldpreis bei steigenden Zinsen, sinkende Produktion 2026 und steigende Kosten 2027.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
+          "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income - Newmont, SEC 8-K Exhibit 99.1 (Pressemitteilung)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-down-23-august-high-153132025.html",
+          "titel": "Newmont Is Down 23% From Its August High. Is Gold's Slump 'The Opportunity of a Generation'? - Yahoo Finance",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-sinks-6-gold-slides-201801189.html",
+          "titel": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed's Rate-Hike Signal - Yahoo Finance",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://kalkinemedia.com/us/stocks/gold/newmont-nysenem-rides-strong-gold-prices-as-rising-costs-and-nevada-talks-set-the-tone",
+          "titel": "Newmont (NYSE:NEM) Rides Strong Gold Prices as Rising Costs and Nevada Talks Set the Tone - Kalkine Media",
+          "datum": "2026-12-23"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in der Q3-Mitteilung (SEC 8-K), der Barrick-Vereinbarung und den geöffneten Artikeln. Die Analysten-Ziele von UBS und Jefferies nennen Bank, Datum, altes und neues Ziel und bleiben; 'Rekord-Quartalsgewinn' wurde auf 'Rekord für ein drittes Quartal' korrigiert. Gesamturteil 0 bleibt.",
+    "gestrichen": [
+      "ziele_erreicht: 'Rekord-Quartalsgewinn' – Firma meldet nur einen Rekord für ein drittes Quartal"
+    ]
+  }
+}

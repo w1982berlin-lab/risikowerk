@@ -1,0 +1,127 @@
+{
+  "ticker": "NFLX",
+  "name": "Netflix",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 von 51,1 Mrd. USD (+13 % zum Vorjahr)",
+      "kategorie": "umsatz",
+      "kennzahl": "Jahresumsatz",
+      "zielwert": "51,1 Mrd. USD",
+      "zahl": 51.1,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: Umsatz 12,9 Mrd. USD (+12 %)",
+      "status": "auf_kurs",
+      "status_grund": "Q3 lag im Plan; Netflix erwartet, die Jahresprognose zu erfüllen (nur 0,2 % unter der Mitte der früheren Spanne).",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    },
+    {
+      "was": "Operative Marge 2026 von 31,5 %",
+      "kategorie": "marge",
+      "kennzahl": "Operative Marge",
+      "zielwert": "31,5 %",
+      "zahl": 31.5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: 29,5 %",
+      "status": "auf_kurs",
+      "status_grund": "Q3-Marge 34,6 %; trotz Kosten für Stellenabbau im 4. Quartal bleibt das Jahresziel 31,5 %.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    },
+    {
+      "was": "Operativer Gewinn soll 2026 um mehr als 20 % steigen",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum operativer Gewinn",
+      "zielwert": "über 20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: operativer Gewinn 4,5 Mrd. USD (+37 %)",
+      "status": "auf_kurs",
+      "status_grund": "Die Prognose im Oktober bestätigt über 20 % Gewinnwachstum für das Jahr.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    },
+    {
+      "was": "Werbe-Umsatz 2026 sollte sich auf etwa 3 Mrd. USD verdoppeln – jetzt nur ca. 2,7 Mrd. erwartet",
+      "kategorie": "wachstum",
+      "kennzahl": "Werbe-Umsatz",
+      "zielwert": "ca. 3 Mrd. USD",
+      "zahl": 3,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "neue Erwartung: ca. 2,7 Mrd. USD",
+      "status": "hinten",
+      "status_grund": "Einige Werbe-Funktionen kommen langsamer als geplant, daher nur ca. 2,7 Mrd. statt ca. 3 Mrd. USD.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    },
+    {
+      "was": "Freier Geldfluss 2026 von etwa 12,0 Mrd. USD",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "ca. 12,0 Mrd. USD",
+      "zahl": 12.0,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 2,9 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Leicht gesenkt (vorher 12,5 Mrd.), weil ein Immobilien-Geschäft im 4. Quartal abgeschlossen werden soll.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    },
+    {
+      "was": "Abo mit Werbung in 15 neuen Ländern im Jahr 2027",
+      "kategorie": "kunden",
+      "kennzahl": "neue Länder mit Werbe-Abo",
+      "zielwert": "15 Länder",
+      "zahl": 15,
+      "einheit": "Länder",
+      "zieljahr": 2027,
+      "ausgang": "erste Gruppe: 12 Länder im März 2027",
+      "status": "auf_kurs",
+      "status_grund": "Netflix hat den Start der ersten Länder für März 2027 festgelegt.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    },
+    {
+      "was": "Ausgaben für Inhalte etwa 1,1-mal so hoch wie die Abschreibung auf Inhalte",
+      "kategorie": "sonstiges",
+      "kennzahl": "Verhältnis Content-Ausgaben zu Content-Abschreibung",
+      "zielwert": "ca. 1,1",
+      "zahl": 1.1,
+      "einheit": "Faktor",
+      "zieljahr": 2026,
+      "ausgang": "Plan seit Januar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Netflix bestätigt im Oktober weiter ein Verhältnis von etwa 1,1.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 25000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "ohne Ablaufdatum (beschlossen April 2026)",
+      "text": "Der Verwaltungsrat genehmigte im April 2026 weitere 25 Mrd. USD für Aktienrückkäufe.",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm", "titel": "Netflix Form 10-Q Q3 2026", "datum": "2026-10-21"}
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026 (Earnings Interview, 13:45 Uhr Pazifikzeit)",
+      "quelle": {"url": "https://ir.netflix.net/investor-news-and-events/investor-events/event-details/2027/Netflix-Fourth-Quarter-2026-Earnings-Interview-2027-7S4MqOLGf3/default.aspx", "titel": "Netflix Fourth Quarter 2026 Earnings Interview (Netflix IR)", "datum": "2026-12-29"}
+    },
+    {
+      "datum": "2027-03-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Start des Werbe-Abos in 12 neuen Ländern (9 in EMEA, Kolumbien, Peru, Neuseeland)",
+      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm", "titel": "Netflix Q3 2026 Shareholder Letter (SEC 8-K, Exhibit 99.1)", "datum": "2026-10-20"}
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

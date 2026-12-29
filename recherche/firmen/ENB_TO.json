@@ -1,0 +1,250 @@
+{
+  "ticker": "ENB.TO",
+  "name": "Enbridge",
+  "stand": "2026-12-28",
+  "kurzprofil": "Enbridge aus Calgary ist einer der größten Pipeline- und Energie-Infrastrukturbetreiber Nordamerikas. Die Firma verdient Geld mit Öl- und Gaspipelines, Gasversorgern (Ontario, Ohio, Utah, North Carolina) und Wind- und Solarparks, meist mit langen Verträgen oder regulierten Tarifen.",
+  "interessen": [
+    "Erdgas für Rechenzentren und LNG",
+    "Pipeline-Ausbau und Zukäufe in den USA",
+    "stabile Dividende",
+    "regulierte Gasversorger",
+    "Wind- und Solarstrom"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Enbridge will Gewinn (EBITDA), Gewinn je Aktie und ausschüttbaren Cashflow je Aktie mittelfristig um etwa 5 % pro Jahr steigern. Bis 2027 sollen neue Projekte für 10–20 Mrd. CAD angekündigt werden; der gesicherte Projektbestand liegt bei rund 38 Mrd. CAD.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Enbridge bestätigte die Ziele für 2026 und erwartet, die Mitte der Spanne zu erreichen – zum 21. Mal in Folge würden die Jahresziele erfüllt. In den ersten neun Monaten stieg das bereinigte EBITDA auf 15,0 Mrd. CAD (Vorjahr 14,7 Mrd.), der bereinigte Gewinn je Aktie sank aber leicht auf 2,10 CAD (2,14 CAD).",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Für 2027 plant Enbridge rund 11 Mrd. CAD Wachstumsinvestitionen, finanziert vor allem über neue Schulden und Partner wie KKR und Apollo. Die Verschuldung lag Ende September mit dem 5,1-Fachen des EBITDA etwas über dem Zielbereich von 4,5–5,0.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Geordneter Chefwechsel: Michele Harradence (bisher Chefin des Gasversorger-Geschäfts) folgt am 1. Januar 2027 auf Greg Ebel, der in den Ruhestand geht. Gleichzeitig bekommen mehrere Sparten neue Leiter, der Chef der Öl-Pipelines geht in Rente.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123899",
+          "titel": "Enbridge Announces Leadership Team Changes Effective January 1, 2027 - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Enbridge kauft das Rohöl-Geschäft von Tallgrass für 2,55 Mrd. US-Dollar und hat das Ölsammel-Geschäft von Salt Creek Midstream übernommen; dazu kommen Gasfelder von Laramie Energy für Enbridge Gas Utah. Wegen Nachfragen der US-Kartellbehörde FTC soll Tallgrass erst Ende Q1 oder Anfang Q2 2027 abgeschlossen werden.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Im dritten Quartal gingen Gasprojekte für über 3 Mrd. CAD in Betrieb (Aspen Point in British Columbia, Tennessee Ridgeline). Neu beschlossen wurde die Long Lake Expansion für Ölsand-Kunden; im Bau sind u. a. die Sunrise-Erweiterung (4 Mrd. CAD) und mehr als 2 GW neue Ökostrom-Anlagen.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Am 6. November meldete Enbridge solide Quartalszahlen, am 2. Dezember die 32. Dividendenerhöhung in Folge (+3,1 % auf 4,00 CAD pro Jahr) und die Prognose für 2027. Gegenwind gibt es bei Line 5: Michigans Gouverneurin stoppte die Genehmigungen für den Tunnel, Wisconsin übergab Umweltverstöße an die Justiz.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.michiganpublic.org/environment-climate-change/2026-11-24/whitmer-freezes-permits-on-proposed-line-5-tunnel-under-straits-of-mackinac",
+          "titel": "Whitmer freezes permits on proposed Line 5 tunnel under Straits of Mackinac - Michigan Public",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/line-5-violations-head-doj-110650028.html",
+          "titel": "Line 5 violations head to DOJ, putting Enbridge at risk of fines - Milwaukee Journal Sentinel via Yahoo News",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Um die Line-5-Pipeline unter den Großen Seen laufen weiter Klagen des Staates Michigan, die Enbridge vor einem US-Berufungsgericht abwehren will; drei Stämme klagen gegen die Tunnel-Genehmigung. In Wisconsin droht wegen Umweltverstößen beim Bau der Line-5-Umleitung eine Strafe.",
+      "quellen": [
+        {
+          "url": "https://www.mlive.com/environment/2026/12/enbridge-seeks-fatal-blow-to-both-michigan-line-5-shutdown-lawsuits.html",
+          "titel": "Enbridge seeks fatal blow to both Michigan Line 5 shutdown lawsuits - MLive.com",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/line-5-violations-head-doj-110650028.html",
+          "titel": "Line 5 violations head to DOJ, putting Enbridge at risk of fines - Milwaukee Journal Sentinel via Yahoo News",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das Geschäft ist breit verteilt: Für 2027 erwartet Enbridge etwa 9,8 Mrd. CAD EBITDA aus Öl-Pipelines, 6,0 Mrd. aus Gas-Pipelines, 4,7 Mrd. aus Gasversorgern und 0,9 Mrd. aus Ökostrom. Größte Sparte bleiben die Öl-Pipelines wie die Mainline von Kanada in die USA.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Politik ist ein echtes Risiko: Michigans Gouverneurin Whitmer will Line 5 aus dem Wasser holen und hat die Tunnel-Genehmigungen eingefroren. Enbridge nennt zudem Zölle und Handelspolitik als Unsicherheit für das Geschäft.",
+      "quellen": [
+        {
+          "url": "https://www.michiganpublic.org/environment-climate-change/2026-11-24/whitmer-freezes-permits-on-proposed-line-5-tunnel-under-straits-of-mackinac",
+          "titel": "Whitmer freezes permits on proposed Line 5 tunnel under Straits of Mackinac - Michigan Public",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.mlive.com/environment/2026/12/enbridge-seeks-fatal-blow-to-both-michigan-line-5-shutdown-lawsuits.html",
+          "titel": "Enbridge seeks fatal blow to both Michigan Line 5 shutdown lawsuits - MLive.com",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Der KI-Boom hilft: Laut Enbridge treiben KI-Rechenzentren, Industrie und LNG-Exporte die Nachfrage nach Erdgas und Pipelines. Bei Öl sanken dagegen die Mengen auf einigen Export-Routen (Market Access) und es gab niedrigere Tarife auf Line 9.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 erwartet Enbridge ein bereinigtes EBITDA von 21,2–22,0 Mrd. CAD (rund 5,5 % mehr) und 5,90–6,30 CAD ausschüttbaren Cashflow je Aktie. Rund 18 Mrd. CAD an Projekten sollen 2027 in Betrieb gehen.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Die Analysten bleiben positiv: BMO Capital Markets (Outperform, Kursziel 79 CAD), TD Securities (Buy, 81 CAD) und Scotiabank (Sector Outperform, 84 CAD) bestätigten nach der Prognose ihre Kaufempfehlungen.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENB-T/pressreleases/9133875/canadian-analyst-ratings-updates-december-3rd-2026/",
+          "titel": "Canadian Analyst Ratings Updates: December 3rd, 2026 - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Enbridge ist ein stabiler Wachstumswert: verlässliche Ziele, großer Projektbestand, Zukäufe und steigende Dividende, dazu Rückenwind durch Gasnachfrage für Rechenzentren. Risiken sind die hohe Verschuldung, der Streit um Line 5 in Michigan und Wisconsin und der Chefwechsel.",
+      "quellen": [
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123897",
+          "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+          "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance - Enbridge (Pressemitteilung)",
+          "datum": "2026-11-06"
+        },
+        {
+          "url": "https://www.mlive.com/environment/2026/12/enbridge-seeks-fatal-blow-to-both-michigan-line-5-shutdown-lawsuits.html",
+          "titel": "Enbridge seeks fatal blow to both Michigan Line 5 shutdown lawsuits - MLive.com",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ENB-T/pressreleases/9133875/canadian-analyst-ratings-updates-december-3rd-2026/",
+          "titel": "Canadian Analyst Ratings Updates: December 3rd, 2026 - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Enbridge-Mitteilungen (Q3, Prognose 2027, Führungswechsel) und in den Artikeln von MLive, Michigan Public, Journal Sentinel und Globe and Mail. Das angebliche Berufungsurteil vom 26.12. zu Line 5 auf Stammesland ist nur eine Wiederveröffentlichung des Urteils vom Juli 2026 (älter als 90 Tage) und wurde nicht aufgenommen. Gesamturteil +1 bleibt.",
+    "gestrichen": []
+  }
+}

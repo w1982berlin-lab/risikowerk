@@ -1,0 +1,194 @@
+{
+  "ticker": "600519.SS",
+  "name": "Kweichow Moutai",
+  "stand": "2026-12-28",
+  "kurzprofil": "Kweichow Moutai ist Chinas bekanntester Hersteller von Baijiu (Hirseschnaps), vor allem der teuren Marke Feitian Moutai. Fast der ganze Umsatz kommt aus China, mehrheitlich über eigene Direktvertriebs-Kanäle wie die App i Moutai.",
+  "interessen": [
+    "Direktvertrieb über die App i Moutai",
+    "Umbau des Händlernetzes (Kommissionsmodell 2027)",
+    "Gereifte Premium-Sorten (Moutai 15/30/50)",
+    "Daten-Analyse der echten Verkäufe"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Moutai nennt keine Zahlenziele für 2027. Händler sollen zu Marken-Betreibern werden, mit leistungsabhängigen Provisionen, und die App i Moutai soll zur Steuerzentrale werden; über sie liefen in den ersten 9 Monaten schon 58,6 Mrd. Yuan Umsatz.",
+      "quellen": [
+        {
+          "url": "https://www.vinetur.com/en/20261227114152/moutai-unveils-a-2027-plan-to-overhaul-how-it-distributes-baijiu.html",
+          "titel": "Moutai Unveils a 2027 Plan to Overhaul How It Distributes Baijiu (Vinetur)",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+          "titel": "贵州茅台2026年第三季度报告 (Quartalsbericht Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Nach einer Schwächephase wuchs Moutai im 3. Quartal wieder: Umsatz plus 3,08 % auf 40,3 Mrd. Yuan, Gewinn plus 3,78 %. Über 9 Monate stieg der Umsatz nur um 1,96 %, der Gewinn sank leicht um 0,25 %.",
+      "quellen": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+          "titel": "贵州茅台2026年第三季度报告 (Quartalsbericht Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 0,
+      "text": "Moutai investiert wenig: Für Anlagen gab die Firma in 9 Monaten 1,45 Mrd. Yuan aus (Vorjahr 2,28 Mrd.), für Forschung 148 Mio. Yuan. Das meiste Geld fließt an die Aktionäre: 37,4 Mrd. Yuan wurden in 9 Monaten für Dividenden und Zinsen gezahlt.",
+      "quellen": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+          "titel": "贵州茅台2026年第三季度报告 (Quartalsbericht Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Chen Hua (Vorsitzender) und Wang Li (amtierender Generaldirektor) führen die Firma und stellten im Dezember den Vertriebsplan 2027 vor. Kein Wechsel an der Spitze in den letzten 90 Tagen gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.vinetur.com/en/20261227114152/moutai-unveils-a-2027-plan-to-overhaul-how-it-distributes-baijiu.html",
+          "titel": "Moutai Unveils a 2027 Plan to Overhaul How It Distributes Baijiu (Vinetur)",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+          "titel": "贵州茅台2026年第三季度报告 (Quartalsbericht Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Ab 2027 verkauft Moutai gereifte Sorten (Moutai 15, 30, 50), Boutique-Moutai und die Ziegen-Jahresedition über ein Kommissionsmodell: Partner kaufen keine Ware vorab und erhalten 5 bis 8 % Provision nach tatsächlichem Verkauf.",
+      "quellen": [
+        {
+          "url": "https://www.vinetur.com/en/20261226114124/kweichow-moutai-will-pay-up-to-8-in-consignment-commissions-in-2027.html",
+          "titel": "Kweichow Moutai Will Pay Up to 8% in Consignment Commissions in 2027 (Vinetur)",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Im Oktober berichtete Nikkei, die Aktie liege weit unter ihrem früheren Höchststand. Im Dezember kündigte Moutai den Umbau des Vertriebs für 2027 an; zuletzt kam die Firma auf gut die Hälfte des Umsatzes aller 19 börsennotierten Baijiu-Hersteller.",
+      "quellen": [
+        {
+          "url": "https://asia.nikkei.com/business/food-beverage/once-china-s-most-valuable-stock-liquor-maker-kweichow-moutai-down-43-from-peak",
+          "titel": "Once China's most valuable stock, liquor maker Kweichow Moutai down 43% from peak (Nikkei Asia)",
+          "datum": "2026-10-10"
+        },
+        {
+          "url": "https://www.vinetur.com/en/20261227114152/moutai-unveils-a-2027-plan-to-overhaul-how-it-distributes-baijiu.html",
+          "titel": "Moutai Unveils a 2027 Plan to Overhaul How It Distributes Baijiu (Vinetur)",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://www.vinetur.com/en/20261226114120/kweichow-moutai-accounts-for-more-than-half-of-combined-revenue-at-19-listed-chinese-baijiu-producers.html",
+          "titel": "Kweichow Moutai Accounts for More Than Half of Combined Revenue at 19 Listed Chinese Baijiu Producers (Vinetur)",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "abhaengigkeit": {
+      "bewertung": -2,
+      "text": "Fast alles hängt am chinesischen Markt: In 9 Monaten kamen 129,3 Mrd. Yuan Umsatz aus China und nur 1,6 Mrd. aus dem Ausland. Zudem macht die Hauptmarke Moutai-Schnaps 112,9 Mrd. Yuan aus.",
+      "quellen": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649906.PDF",
+          "titel": "贵州茅台2026年第三季度主要经营数据公告 (Wichtige Geschäftszahlen Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Moutai wird im schrumpfenden Markt stärker: Anteil am Umsatz der 19 börsennotierten Baijiu-Firmen 50,2 % (2025: 48 %), am Gewinn 66 %. Die Baijiu-Produktion in China sank aber von Januar bis November um 4,4 %.",
+      "quellen": [
+        {
+          "url": "https://www.vinetur.com/en/20261226114120/kweichow-moutai-accounts-for-more-than-half-of-combined-revenue-at-19-listed-chinese-baijiu-producers.html",
+          "titel": "Kweichow Moutai Accounts for More Than Half of Combined Revenue at 19 Listed Chinese Baijiu Producers (Vinetur)",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Moutai gibt keine Zahlen-Prognose für 2027. Die Firma setzt auf Vertriebsumbau und Digitales statt auf Mengenziele; Vorauszahlungen von Händlern (Vertragsverbindlichkeiten) sanken von 8,0 auf 2,1 Mrd. Yuan.",
+      "quellen": [
+        {
+          "url": "https://www.vinetur.com/en/20261227114152/moutai-unveils-a-2027-plan-to-overhaul-how-it-distributes-baijiu.html",
+          "titel": "Moutai Unveils a 2027 Plan to Overhaul How It Distributes Baijiu (Vinetur)",
+          "datum": "2026-12-27"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+          "titel": "贵州茅台2026年第三季度报告 (Quartalsbericht Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Extrem profitabel und im Markt immer stärker, aber der Baijiu-Markt in China schrumpft und das Wachstum ist fast zum Stillstand gekommen. Hohe Abhängigkeit von China – insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649896.PDF",
+          "titel": "贵州茅台2026年第三季度报告 (Quartalsbericht Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        },
+        {
+          "url": "https://www.vinetur.com/en/20261226114120/kweichow-moutai-accounts-for-more-than-half-of-combined-revenue-at-19-listed-chinese-baijiu-producers.html",
+          "titel": "Kweichow Moutai Accounts for More Than Half of Combined Revenue at 19 Listed Chinese Baijiu Producers (Vinetur)",
+          "datum": "2026-12-26"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-31/1225649906.PDF",
+          "titel": "贵州茅台2026年第三季度主要经营数据公告 (Wichtige Geschäftszahlen Q3 2026, Börsenmitteilung)",
+          "datum": "2026-10-31"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Quartalszahlen wurden direkt in den Börsen-Mitteilungen (cninfo, chinesisch) nachgerechnet und stimmen. Die Zahl '43 % unter Höchststand' stand nur in der Schlagzeile eines Bezahl-Artikels (Nikkei) und wurde gestrichen; zwei Formulierungen wurden genauer gefasst.",
+    "gestrichen": [
+      "nachrichten_90t: '43 % unter Höchststand' – nur in Schlagzeile, Artikel hinter Bezahlschranke; Zahl gestrichen",
+      "investitionen: 37,4 Mrd. Yuan sind laut Bericht Dividenden, Gewinnausschüttungen und Zinsen zusammen – präzisiert",
+      "fuehrung: Wang Li ist laut Quelle nur amtierender Generaldirektor – präzisiert"
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "ticker": "AMT",
+  "name": "American Tower",
+  "stand": "2026-12-28",
+  "kurzprofil": "American Tower ist einer der größten Funkturm-Vermieter der Welt (über 147.000 Standorte) und betreibt über CoreSite Rechenzentren in den USA. Geld verdient die Firma mit langfristigen Mietverträgen, vor allem mit Mobilfunk-Anbietern.",
+  "interessen": [
+    "Funktürme und 5G-Verdichtung",
+    "Rechenzentren (CoreSite)",
+    "KI-Datenverkehr",
+    "SpaceX als möglicher neuer Mobilfunk-Kunde",
+    "Aktienrückkäufe und Schuldenabbau"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "American Tower erwartet nach 2026 wieder schnelleres Wachstum bei Umsatz und AFFO je Aktie. Langfristig plant die Firma in den USA mit Wachstum im mittleren einstelligen Prozentbereich; Geld aus dem DISH-Vergleich soll in Schuldenabbau, Aktienrückkäufe und mögliche Zukäufe gehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/exhibit991november2026.htm",
+          "titel": "American Tower Announces Proposed Settlement of DISH/EchoStar Litigation - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-ceo-expects-faster-growth-in-2027-eyes-opportunities-from-spacex-and-ai/ar-AA2j9Joc",
+          "titel": "American Tower CEO expects faster growth in 2027, eyes opportunities from SpaceX and AI - Seeking Alpha (via MSN)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://insidetowers.com/american-tower-sees-growth-rebound-as-dish-drag-fades/",
+          "titel": "American Tower Sees Growth Rebound as DISH Drag Fades - Inside Towers",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal stieg der Umsatz um 2,5 % auf 2.785 Mio. US-Dollar und das AFFO je Aktie um 3,2 % auf 2,87 US-Dollar. Die Jahresprognose wurde angehoben; das organische Mietwachstum lag wegen DISH aber nur bei 1,1 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+          "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock/ar-AA2jtnl0",
+          "titel": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock. - Barchart (via MSN)",
+          "datum": "2026-12-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal investierte American Tower rund 407 Mio. US-Dollar; für 2026 sind 1.035 bis 1.065 Mio. US-Dollar für eigene Projekte geplant. Die Rechenzentrums-Pipeline von CoreSite könnte die Kapazität laut Bericht verdreifachen. Zusätzlich gab der Vorstand weitere 2,0 Mrd. US-Dollar für Aktienrückkäufe frei.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+          "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock/ar-AA2jtnl0",
+          "titel": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock. - Barchart (via MSN)",
+          "datum": "2026-12-13"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Steve Vondran bleibt Chef. Aufsichtsrats-Vorsitzende Pamela Reeve tritt 2027 nicht wieder an; Kenneth R. Frank ist seit 3. Dezember 2026 neuer Vorsitzender – laut Firma ohne Streit.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/amt-20261203.htm",
+          "titel": "American Tower Corporation Form 8-K: Board Leadership Transition and Quarterly Distribution (SEC)",
+          "datum": "2026-12-04"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/exhibit991november2026.htm",
+          "titel": "American Tower Announces Proposed Settlement of DISH/EchoStar Litigation - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-11-23"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "American Tower verkauft die Töchter in Kanada für rund 288 Mio. kanadische Dollar (etwa 202 Mio. US-Dollar); der Abschluss war für das 4. Quartal 2026 geplant. Größere Zukäufe wurden nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+          "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Keine belastbare Meldung zu Stellenabbau oder Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Das Rechenzentrums-Geschäft wächst deutlich schneller als die Türme: Umsatz plus 17,4 % auf 313 Mio. US-Dollar im 3. Quartal. Am Standort Raleigh ist laut Management auch das zweite Megawatt voll vermietet.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock/ar-AA2jtnl0",
+          "titel": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock. - Barchart (via MSN)",
+          "datum": "2026-12-13"
+        },
+        {
+          "url": "https://finance.yahoo.com/real-estate/articles/american-tower-sees-growth-rebounding-141225182.html",
+          "titel": "American Tower Sees Growth Rebounding in 2027 as DISH Churn Fades - MarketBeat via Yahoo Finance",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 1,
+      "text": "Ein Frequenz-Kauf von SpaceX ließ die Aktie am 9. Oktober um 8,6 % steigen, weil ein neues Funknetz Türme brauchen würde. Im November einigte sich American Tower mit DISH/EchoStar auf 525 Mio. US-Dollar. Ende Dezember stieg die Aktie 10 Tage in Folge und lag 2026 um 19,96 % im Plus.",
+      "quellen": [
+        {
+          "url": "https://www.fool.com/investing/2026/10/09/why-american-tower-stock-jumped-8-6-today/",
+          "titel": "Why American Tower Stock Jumped 8.6% Today - The Motley Fool",
+          "datum": "2026-10-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/exhibit991november2026.htm",
+          "titel": "American Tower Announces Proposed Settlement of DISH/EchoStar Litigation - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/american-tower-stock-is-up-10-days-in-a-row-tying-its-longest-streak-ever/",
+          "titel": "American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Der Streit mit DISH/EchoStar wird mit 525 Mio. US-Dollar beigelegt – laut Bericht nur etwa 19 Cent je Dollar der Forderung von 2,7 Mrd. US-Dollar. Mit AT&T Mexiko läuft ein Schiedsverfahren um Mieten (rund 300 Mio. US-Dollar Mietumsatz 2025); ein Urteil wird 2027 erwartet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/exhibit991november2026.htm",
+          "titel": "American Tower Announces Proposed Settlement of DISH/EchoStar Litigation - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/25/american-tower-stock-is-up-10-days-in-a-row-tying-its-longest-streak-ever/",
+          "titel": "American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever - 24/7 Wall St.",
+          "datum": "2026-12-25"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000157/amt-20260930.htm",
+          "titel": "American Tower Corporation Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Die Firma hängt an wenigen großen Mobilfunk-Kunden: Der Wegfall von DISH ließ die Kündigungsquote in den ersten 9 Monaten auf etwa 5 % der Mieteinnahmen steigen. Der Umsatz in USA und Kanada soll 2026 um 3 % sinken, während Afrika und Asien-Pazifik um 16,2 % wachsen. Die Nettoschulden liegen bei 35,71 Mrd. US-Dollar (4,9-fach).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000157/amt-20260930.htm",
+          "titel": "American Tower Corporation Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.msn.com/en-za/news/other/american-tower-ceo-steve-vondran-targets-17-billion-africa-asia-revenue-as-us-and-canada-business-shrinks/ar-AA2gaRKj",
+          "titel": "American Tower CEO Steve Vondran targets $1.7 billion Africa-Asia revenue as US and Canada business shrinks - Business Insider Africa (via MSN)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Kommende Frequenz-Auktionen in den USA könnten laut CEO zusätzliche Antennen auf die Türme bringen. Die DISH-Zahlung kommt aus einem Treuhandfonds, den die US-Behörde FCC verlangt hatte; Wechselkurse in Schwellenländern bleiben ein Risiko für die Prognose.",
+      "quellen": [
+        {
+          "url": "https://www.rcrwireless.com/20261209/network-infrastructure/towers/american-tower",
+          "titel": "American Tower sees multiple drivers for wireless tower growth - RCR Wireless",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/exhibit991november2026.htm",
+          "titel": "American Tower Announces Proposed Settlement of DISH/EchoStar Litigation - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+          "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI-Anwendungen schicken laut CEO 25 bis 50 % ihrer Daten nach oben, was langfristig mehr Technik auf Türmen erfordern dürfte. Große US-Mobilfunknetze haben 80.000 bis 100.000 Standorte; wie groß ein mögliches SpaceX-Netz würde, ließ der CEO offen. Diese Chancen sind noch nicht in der Prognose enthalten.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-ceo-expects-faster-growth-in-2027-eyes-opportunities-from-spacex-and-ai/ar-AA2j9Joc",
+          "titel": "American Tower CEO expects faster growth in 2027, eyes opportunities from SpaceX and AI - Seeking Alpha (via MSN)",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock/ar-AA2jtnl0",
+          "titel": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock. - Barchart (via MSN)",
+          "datum": "2026-12-13"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet American Tower Mietumsätze von 10.785 bis 10.865 Mio. US-Dollar und ein AFFO je Aktie von 11,04 bis 11,16 US-Dollar (plus 3,2 % in der Mitte). Der CEO nennt 2026 ein 'Tiefpunkt-Jahr'; eine Prognose für 2027 gibt es noch nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+          "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://insidetowers.com/american-tower-sees-growth-rebound-as-dish-drag-fades/",
+          "titel": "American Tower Sees Growth Rebound as DISH Drag Fades - Inside Towers",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Laut Barchart haben 25 Analysten im Schnitt die Einstufung 'Strong Buy' mit einem mittleren Kursziel von 216,88 US-Dollar. Argus Research bestätigte am 4. November 'Buy' mit Kursziel 210 US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock/ar-AA2jtnl0",
+          "titel": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock. - Barchart (via MSN)",
+          "datum": "2026-12-13"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Solider Turm-Vermieter mit steigender Prognose, wachsendem Rechenzentrums-Geschäft und einem Vergleich über 525 Mio. US-Dollar. Risiken sind die hohen Schulden, die Abhängigkeit von wenigen Mobilfunk-Kunden und der Streit mit AT&T Mexiko; 2027 soll das Wachstum wieder anziehen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+          "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/exhibit991november2026.htm",
+          "titel": "American Tower Announces Proposed Settlement of DISH/EchoStar Litigation - Pressemitteilung (SEC 8-K, Exhibit 99.1)",
+          "datum": "2026-11-23"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/american-tower-believes-spacex-and-ai-will-create-opportunities-for-its-business-what-this-means-for-amt-stock/ar-AA2jtnl0",
+          "titel": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock. - Barchart (via MSN)",
+          "datum": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Quellen geöffnet (SEC-Pressemitteilungen, 10-Q, 8-K; MSN-Nachdrucke über den MSN-Artikeltext lesbar) und Zahlen sowie Datumsangaben abgeglichen. Zwei Aussagen korrigiert, die übrigen Zahlen stehen wörtlich in den Quellen.",
+    "gestrichen": [
+      "Ziele erreicht: 'Prognose zum dritten Mal in diesem Jahr angehoben' – 'drittes Mal' in keiner geöffneten Quelle gefunden",
+      "Konkurrenz/KI: 'Ein SpaceX-Mobilfunknetz bräuchte 80.000 bis 100.000 Standorte' – laut Quelle Größe bestehender US-Netze; zu SpaceX wollte der CEO keine Zahl nennen (umformuliert)"
+    ]
+  }
+}

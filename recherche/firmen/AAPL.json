@@ -1,0 +1,315 @@
+{
+  "ticker": "AAPL",
+  "name": "Apple",
+  "stand": "2026-12-28",
+  "kurzprofil": "Apple baut iPhones, Macs, iPads, Uhren und Kopfhörer und verdient zusätzlich immer mehr mit Diensten wie App Store, iCloud und Apple Music. Das iPhone bringt den größten Teil des Umsatzes.",
+  "interessen": [
+    "Faltbares iPhone (iPhone Duo)",
+    "Siri AI / Apple Intelligence",
+    "Fertigung in den USA (600-Mrd.-Dollar-Plan)",
+    "Dienste (Services)",
+    "Smart Home"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Apple nennt keine mittelfristigen Umsatz- oder Gewinnziele. Erklärtes Ziel ist eine US-Zusage von 600 Mrd. US-Dollar; in Texas plant Apple von 2025 bis 2028 über 60 Mrd. Dollar Investitionen.",
+      "quellen": [
+        {
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+          "titel": "Apple begins Mac mini final assembly in Houston (Apple Newsroom)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/articles/apple-plans-over-60b-texas-130531797.html",
+          "titel": "Apple Plans Over $60B In Texas Investments Through 2028 As Houston Manufacturing Expands (Yahoo Finance)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Das Geschäftsjahr 2026 brachte einen Rekordumsatz von 479 Mrd. Dollar und zweistelliges Gewinnwachstum je Aktie. Die angekündigte Mac-mini-Montage in Houston ist im Dezember gestartet.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+          "titel": "Apple reports fourth quarter results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+          "titel": "Apple begins Mac mini final assembly in Houston (Apple Newsroom)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Apple investiert stark in US-Fertigung und Zulieferer. Mit Micron vereinbarte Apple Abnahmen von rund 8,5 Mrd. Dollar für Speicher aus dem Werk in Manassas (Virginia); Micron nennt dafür über 3.100 unterstützte Arbeitsplätze.",
+      "quellen": [
+        {
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "titel": "Micron and Apple expand partnership with American-made memory (Apple Newsroom)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+          "titel": "Apple begins Mac mini final assembly in Houston (Apple Newsroom)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.supplychaindive.com/news/apple-expands-us-supplier-network-for-iphone-materials-components/833496/",
+          "titel": "Apple expands US supplier network for iPhone materials, components (Supply Chain Dive)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "John Ternus hat Tim Cook als Chef abgelöst; Cook erklärte, warum er vor dem Start des iPhone Duo zurückgetreten ist. Erste Bewertungen sind gemischt: Ein Bloomberg-Kommentar urteilte, Ternus habe bei seiner ersten Zahlenvorlage nicht begeistert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+          "titel": "Apple reports fourth quarter results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.macrumors.com/2026/10/08/tim-cook-interview-about-john-ternus/",
+          "titel": "Tim Cook Explains Why He Stepped Down as Apple CEO Before iPhone Duo Launch (MacRumors)",
+          "datum": "2026-10-08"
+        },
+        {
+          "url": "https://observer.com/2026/09/new-apple-ceo-john-ternus-moves-to-overhaul-the-company/",
+          "titel": "Apple CEO John Ternus Wants a Faster, Bolder $5 Trillion Empire (Observer)",
+          "datum": "2026-09-29"
+        },
+        {
+          "url": "https://www.bloomberg.com/opinion/articles/2026-11-03/apple-earnings-tight-lipped-ceo-john-ternus-fails-to-inspire",
+          "titel": "Apple’s Tight-Lipped CEO John Ternus Fails to Inspire (Bloomberg.com)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Nur kleine Zukäufe: das KI-Audio-Start-up Samplab (für Logic Pro) und das Daten-Start-up Ascend.io. Keine großen Übernahmen.",
+      "quellen": [
+        {
+          "url": "https://appleinsider.com/articles/26/10/19/ai-audio-firm-samplab-acquired-by-apple-to-boost-logic-pro",
+          "titel": "AI audio firm Samplab acquired by Apple to boost Logic Pro (AppleInsider)",
+          "datum": "2026-10-19"
+        },
+        {
+          "url": "https://www.macrumors.com/2026/10/30/apple-acquires-ascend-io/",
+          "titel": "Apple Acquires Ascend.io (MacRumors)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Berichten zufolge baut der neue Chef Ternus um und streicht Stellen. Gleichzeitig unterstützen neue US-Projekte wie das mit Micron Tausende Arbeitsplätze.",
+      "quellen": [
+        {
+          "url": "https://gulfnews.com/technology/apple-cuts-400-jobs-directors-sacked-as-new-ceo-john-ternus-swings-the-axe-report-1.500723621",
+          "titel": "Apple cuts 400+ jobs, directors sacked as new CEO John Ternus swings the axe: report (Gulf News)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/article/new-apple-ceo-john-ternus-is-reportedly-planning-layoffs-as-he-looks-to-reshape-the-iphone-maker-194734002.html",
+          "titel": "New Apple CEO John Ternus is reportedly planning layoffs as he looks to reshape the iPhone maker (Yahoo Finance)",
+          "datum": "2026-09-30"
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "titel": "Micron and Apple expand partnership with American-made memory (Apple Newsroom)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Neu sind das faltbare iPhone Duo, iPhone 18 Pro, Macs mit Touchscreen und das neue Siri AI. Apple Intelligence ist im Dezember auch in China gestartet (mit Modellen von Alibaba).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+          "titel": "Apple reports fourth quarter results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+          "titel": "Apple Intelligence Finally Launches in China With iOS 27.3 (MacRumors)",
+          "datum": "2026-12-14"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Apple hat im Septemberquartal die Erwartungen übertroffen (Umsatz +12 %, Rekord in China). Die Aktie fiel trotzdem, weil steigende Speicherchip-Preise die Gewinnmarge im Weihnachtsquartal drücken sollen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+          "titel": "Apple reports fourth quarter results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/03/apple-earnings-john-ternus-faces-first-test-amid-high-memory-costs.html",
+          "titel": "Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test (CNBC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-03/apple-sets-new-sales-highs-in-china-even-as-increased-costs-bite",
+          "titel": "Apple’s China Sales Miss Hits Asian Hardware Suppliers (Bloomberg.com)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Apple wehrt sich vor Gericht gegen eine EU-Kartellstrafe; auch Chiles Wettbewerbsbehörde fordert eine Strafe. Dazu kommt ein Vergleich über 250 Mio. Dollar wegen Siri-KI-Versprechen.",
+      "quellen": [
+        {
+          "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/",
+          "titel": "Apple Fights $2 Billion EU Antitrust Fine Over Spotify Complaint (MacRumors)",
+          "datum": "2026-12-09"
+        },
+        {
+          "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
+          "titel": "Apple faces potential $80 million fine and App Store overhaul in Chile (9to5Mac)",
+          "datum": "2026-11-27"
+        },
+        {
+          "url": "https://www.cnet.com/tech/mobile/apple-iphone-ai-settlement-deadline-dec-21/",
+          "titel": "Final Day to Grab Part of Apple’s $250 Million AI Settlement. File a Claim in a Few Minutes (CNET)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Das iPhone ist das wichtigste Produkt; fast alle Geräte werden von Partnern vor allem in China, Indien, Japan, Südkorea, Taiwan und Vietnam gebaut. China ist zugleich ein großer Absatzmarkt, der Umsatz dort ist 2026 gestiegen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "titel": "Apple Form 10-K Geschäftsjahr 2026 (SEC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://appleinsider.com/articles/26/11/25/new-trump-tariffs-hit-apples-main-iphone-manufacturing-countries",
+          "titel": "New Trump tariffs hit Apple's main iPhone manufacturing countries (AppleInsider)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Neue US-Zölle treffen die wichtigsten iPhone-Fertigungsländer. In der EU zwingt das Gesetz über digitale Märkte (DMA) Apple zu Änderungen; manche Funktionen kommen deshalb nicht in die EU.",
+      "quellen": [
+        {
+          "url": "https://appleinsider.com/articles/26/11/25/new-trump-tariffs-hit-apples-main-iphone-manufacturing-countries",
+          "titel": "New Trump tariffs hit Apple's main iPhone manufacturing countries (AppleInsider)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://appleinsider.com/articles/26/10/13/europes-clashing-with-apple-means-no-homeview-for-the-eu",
+          "titel": "Europe's clashing with Apple means no HomeView for the EU (AppleInsider)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.ashurstperkinscoie.com/en/insights/apple-updates-app-store-developer-terms-in-the-eu/",
+          "titel": "Apple updates App Store developer terms in the EU (Ashurst Perkins Coie)",
+          "datum": "2026-10-01"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Für das neue Siri nutzt Apple Google Gemini; Apple testet Tageslimits für komplexe Siri-Anfragen. Ternus sagt, Apple wolle keine KI nur um der KI willen.",
+      "quellen": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:ab5c900008e42:0-key-facts-apple-beats-q4-gemini-for-siri-record-china-sales/",
+          "titel": "Key facts: Apple Beats Q4; Gemini for Siri; Record China Sales (TradingView)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
+          "titel": "Apple is testing daily usage limits for more complex Siri AI interactions (The Verge)",
+          "datum": "2026-11-16"
+        },
+        {
+          "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
+          "titel": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’ (TechCrunch)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Apple erwartet für das Weihnachtsquartal eine sinkende Gewinnmarge wegen hoher Speicherchip-Kosten. Im Jahresbericht schreibt Apple, dass sich Engpässe und Preisanstiege bei Speicher noch verstärken dürften.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "titel": "Apple Form 10-K Geschäftsjahr 2026 (SEC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/03/apple-earnings-john-ternus-faces-first-test-amid-high-memory-costs.html",
+          "titel": "Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test (CNBC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://www.macrumors.com/2026/11/02/apple-memory-costs-increase-december/",
+          "titel": "Apple Dodges Question on More Price Hikes as Memory Costs Climb (MacRumors)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Mehrere Analysten (z. B. UBS) erhöhten nach den Zahlen ihre Kursziele. UBS warnte zugleich vor Druck auf die Gewinnmarge, langsamerem Wachstum bei Diensten und Kosten für Siri.",
+      "quellen": [
+        {
+          "url": "https://247wallst.com/investing/2026/11/03/apples-hardware-strength-fuels-analyst-optimism-multiple-analysts-raise-price-targets/",
+          "titel": "Apple’s Hardware Strength Fuels Analyst Optimism, Multiple Analysts Raise Price Targets (24/7 Wall St.)",
+          "datum": "2026-11-03"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 1,
+      "text": "Apple steht geschäftlich stark da (Rekordjahr, neue Produkte, Rekord in China). Dagegen stehen steigende Speicherchip-Kosten, Zölle, EU-Regulierung und Rechtsstreitigkeiten. Insgesamt leicht positiv.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+          "titel": "Apple reports fourth quarter results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/03/apple-earnings-john-ternus-faces-first-test-amid-high-memory-costs.html",
+          "titel": "Apple stock sinks as global memory crisis hurts profits, giving Ternus his first big test (CNBC)",
+          "datum": "2026-11-03"
+        },
+        {
+          "url": "https://appleinsider.com/articles/26/11/25/new-trump-tariffs-hit-apples-main-iphone-manufacturing-countries",
+          "titel": "New Trump tariffs hit Apple's main iPhone manufacturing countries (AppleInsider)",
+          "datum": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen im Text der geöffneten Quellen, Pflichtbereiche haben Apple-Pressemitteilungen bzw. SEC-Unterlagen als Primärquelle. Gesperrte Quellen (Reuters, WSJ, Benzinga, Morningstar) wurden ersetzt oder gestrichen, einige Formulierungen wurden genauer an die Quellen angepasst.",
+    "gestrichen": [
+      "Morningstar hält die Aktie für teuer – Quelle (Bezahlschranke, 403) nicht öffenbar, keine zweite Quelle",
+      "Analysten warnen vor sehr hoher Bewertung (Benzinga) – Quelle nicht öffenbar (403); ersetzt durch UBS-Warnung aus 24/7 Wall St.",
+      "'hohe Bewertung' im Gesamturteil – stützte sich auf nicht öffenbare Benzinga-Quelle",
+      "Reuters als Quelle (nachrichten_90t, ausblick, gesamturteil) – nicht öffenbar (401); ersetzt durch Apple-8-K bzw. CNBC",
+      "WSJ (EU-Strafe) und Reuters (Chile) – nicht öffenbar; ersetzt durch MacRumors und 9to5Mac, die dasselbe berichten",
+      "'komplexe Siri-Anfragen werden mit Tageslimits gedeckelt' – laut The Verge nur ein Test; umformuliert",
+      "'dort sollen über 3.100 Arbeitsplätze entstehen' – Quelle spricht von über 3.100 unterstützten Arbeitsplätzen; umformuliert",
+      "'gebaut vor allem in China, Indien und Vietnam' – 10-K nennt zusätzlich Japan, Südkorea und Taiwan; ergänzt"
+    ]
+  }
+}

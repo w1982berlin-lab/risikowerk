@@ -1,0 +1,308 @@
+{
+  "ticker": "C",
+  "name": "Citigroup",
+  "stand": "2026-12-28",
+  "kurzprofil": "Citigroup ist eine der größten US-Banken mit einem weltweiten Netz in über 90 Ländern. Geld verdient sie vor allem mit Zahlungs- und Kontodiensten für Großfirmen (Services), Handel und Investmentbanking, Vermögensverwaltung und US-Kreditkarten.",
+  "interessen": [
+    "Firmenkunden-Dienste (Services)",
+    "Konzernumbau und Behebung der Aufsichtsmängel",
+    "Börsengang von Banamex in Mexiko",
+    "Wachstum in Indien",
+    "KI-Agenten im Bankbetrieb",
+    "US-Kreditkarten"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "CEO Jane Fraser will das Jahresziel für die Eigenkapitalrendite übertreffen und strebt als nächsten Schritt 11 bis 13 % an, langfristig 14 bis 15 %. Banamex soll Anfang 2027 entkonsolidiert und danach an die Börse gebracht werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-ex99d1.htm",
+          "titel": "Citigroup Third Quarter 2026 Results and Key Metrics - Citigroup (Pressemitteilung)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm",
+          "titel": "Citigroup Form 10-Q for the quarter ended September 30, 2026 - Citigroup (Börsenmitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.riotimesonline.com/banamex-says-citi-sale-size-comes-in-january/",
+          "titel": "Banamex Says Citi Decides in January How Much of 51% to Sell - The Rio Times",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 stieg der Umsatz um 8 % auf 23,8 Mrd. US-Dollar, der Gewinn auf 5,2 Mrd. US-Dollar (2,85 US-Dollar je Aktie, +53 %). Es war laut Fraser der beste Umsatz in einem dritten Quartal seit zehn Jahren; die Bank gab 4,1 Mrd. US-Dollar an die Aktionäre zurück.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-ex99d1.htm",
+          "titel": "Citigroup Third Quarter 2026 Results and Key Metrics - Citigroup (Pressemitteilung)",
+          "datum": "2026-10-13"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Citi zieht Investitionen vor, um für eine 'KI-getriebene Zukunft' gerüstet zu sein, und steckt weiter Geld in den Konzernumbau und die Behebung der Aufsichtsmängel. Laut Bloomberg hat Citi zudem ein Rekord-Kapital von 2,4 Mrd. US-Dollar in das Indien-Geschäft gegeben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-ex99d1.htm",
+          "titel": "Citigroup Third Quarter 2026 Results and Key Metrics - Citigroup (Pressemitteilung)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm",
+          "titel": "Citigroup Form 10-Q for the quarter ended September 30, 2026 - Citigroup (Börsenmitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/citigroup-injects-record-2-4-billion-to-expand-india-business",
+          "titel": "Citigroup Injects Record $2.4 Billion to Expand India Business - Bloomberg",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": -1,
+      "text": "Laut einem Reuters-Exklusivbericht hatte Citi die Risiko-Aktiva in seiner britischen Wertpapier-Tochter um rund 35 Mrd. US-Dollar zu niedrig angesetzt und musste dort Kapital nachschießen – ein Rückschlag beim Aufräumen der Kontrollen. Compliance-Chef Tom Anderson geht 2027 in Ruhestand; neu in den Verwaltungsrat kommt ab Februar 2027 Charles Kaye (Warburg Pincus).",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-forced-inject-capital-underestimating-165207683.html",
+          "titel": "Citi Forced To Inject Capital After Underestimating Risky Assets By $35 Billion - Yahoo Finance (International Business Times, nach Reuters-Exklusivbericht)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-compliance-chief-leaving-next-172455613.html",
+          "titel": "Citi’s compliance chief is leaving next year - Yahoo Finance (Banking Dive)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/c-20261209x8k.htm",
+          "titel": "Form 8-K: Board elects Charles Kaye as director - Citigroup (Börsenmitteilung)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Citi hat Anteile an der mexikanischen Banamex verkauft und hält noch 51 %; ab Januar entscheidet Citi, wie viel davon beim Börsengang 2027 verkauft wird. Der Verkauf der russischen Tochter AO Citibank wurde im Februar 2026 abgeschlossen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm",
+          "titel": "Citigroup Form 10-Q for the quarter ended September 30, 2026 - Citigroup (Börsenmitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://www.riotimesonline.com/banamex-says-citi-sale-size-comes-in-january/",
+          "titel": "Banamex Says Citi Decides in January How Much of 51% to Sell - The Rio Times",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Citi hat Gespräche mit Arbeitnehmervertretern über Stellenabbau in Polen begonnen; laut Bloomberg könnten bis zu 600 Stellen in Warschau und Olsztyn wegfallen. Der Abbau ist Teil des Konzernumbaus.",
+      "quellen": [
+        {
+          "url": "https://www.retailbankerinternational.com/news/citi-consultations-polish-service-hub-job-cuts/",
+          "titel": "Citi begins consultations over Polish service-hub job cuts - Retail Banker International",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Citi erhielt 2026 33 US-Patente zur Kontrolle von KI-Agenten, ein Zeichen für den Ausbau von KI im Bankbetrieb. Große neue Kundenprodukte wurden zuletzt nicht gemeldet.",
+      "quellen": [
+        {
+          "url": "https://www.waterstechnology.com/emerging-technologies/7953382/citi-wins-string-of-patents-to-police-ai-agents",
+          "titel": "Citi wins string of patents to police AI agents - WatersTechnology",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Die Aufsicht hebt die Auflagen von 2020 noch nicht auf, dazu kamen der 35-Mrd.-Buchungsfehler in Großbritannien (laut Reuters) und Vorwürfe zu einem Kunden mit Russland-Sanktionsbezug. Die Aktie fiel binnen eines Monats um 13 %; positiv sind die Dividendenerhöhung um 12 % und die Expansion in Indien.",
+      "quellen": [
+        {
+          "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-keep-citi-under-consent-orders-due-to-data-reporting-issues/",
+          "titel": "US Regulators Keep Citi Under Consent Orders Due to Data Reporting Issues - PYMNTS",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-forced-inject-capital-underestimating-165207683.html",
+          "titel": "Citi Forced To Inject Capital After Underestimating Risky Assets By $35 Billion - Yahoo Finance (International Business Times, nach Reuters-Exklusivbericht)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://tradersunion.com/news/institutions/show/4780250-citi-sanctioned-ownership-steelmaker-financing/",
+          "titel": "Citi staff concealed sanctioned ownership to secure steelmaker financing, U.S. alleges - Traders Union",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/13/citigroup-raised-its-dividend-12-this-year-but-its-stock-has-fallen-13-in-a-month/",
+          "titel": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month - 24/7 Wall St.",
+          "datum": "2026-12-13"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/citigroup-injects-record-2-4-billion-to-expand-india-business",
+          "titel": "Citigroup Injects Record $2.4 Billion to Expand India Business - Bloomberg",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "US-Staatsanwälte werfen zwei Mitarbeitern der tschechischen Citi-Niederlassung vor, die Verbindung eines Stahlkunden zur sanktionierten russischen Bank VEB verschleiert zu haben; Citi sagt, andere hätten dies verborgen. Die Aufsichtsauflagen von Fed und OCC aus 2020 bleiben bestehen.",
+      "quellen": [
+        {
+          "url": "https://tradersunion.com/news/institutions/show/4780250-citi-sanctioned-ownership-steelmaker-financing/",
+          "titel": "Citi staff concealed sanctioned ownership to secure steelmaker financing, U.S. alleges - Traders Union",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa",
+          "titel": "Citi duped by staff to take on client owned by sanctioned bank, US alleges - Financial Times",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-keep-citi-under-consent-orders-due-to-data-reporting-issues/",
+          "titel": "US Regulators Keep Citi Under Consent Orders Due to Data Reporting Issues - PYMNTS",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Citi ist mit einem Netz in über 90 Ländern breit gestreut und nicht von einem Kunden abhängig. Ein Sonderrisiko ist Mexiko: Bei der Entkonsolidierung von Banamex Anfang 2027 werden rund 9 Mrd. US-Dollar Währungsverluste in der Erfolgsrechnung erfasst.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm",
+          "titel": "Citigroup Form 10-Q for the quarter ended September 30, 2026 - Citigroup (Börsenmitteilung)",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Die US-Aufsicht verlangt weitere Fortschritte bei Daten und Kontrollen, bevor sie die Auflagen von 2020 aufhebt.",
+      "quellen": [
+        {
+          "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-keep-citi-under-consent-orders-due-to-data-reporting-issues/",
+          "titel": "US Regulators Keep Citi Under Consent Orders Due to Data Reporting Issues - PYMNTS",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Citi wird an der Börse niedriger bewertet als die großen Konkurrenten (laut Baird beim Kurs-Buchwert deutlich darunter). Bei KI baut die Bank eigene Kontrollen für KI-Agenten auf.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
+          "titel": "Citigroup has tumbled over the past three months. Baird says it's time to buy - CNBC",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.waterstechnology.com/emerging-technologies/7953382/citi-wins-string-of-patents-to-police-ai-agents",
+          "titel": "Citi wins string of patents to police AI agents - WatersTechnology",
+          "datum": "2026-12-02"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 will Citi das eigene Renditeziel übertreffen; das Zinsergebnis (ohne Markets) soll laut Zacks im mittleren bis oberen 6-%-Bereich wachsen. Im 4. Quartal dürften die Investmentbanking-Erträge aber um etwa 10 % fallen, und Anfang 2027 belastet die Banamex-Entkonsolidierung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-ex99d1.htm",
+          "titel": "Citigroup Third Quarter 2026 Results and Key Metrics - Citigroup (Pressemitteilung)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm",
+          "titel": "Citigroup Form 10-Q for the quarter ended September 30, 2026 - Citigroup (Börsenmitteilung)",
+          "datum": "2026-11-05"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citigroups-nii-growth-outlook-improves-144300481.html",
+          "titel": "Citigroup's NII Growth Outlook Improves: Can Momentum Last in 2027? - Yahoo Finance (Zacks)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.americanbanker.com/news/bofa-citi-forecast-a-10-drop-in-investment-banking-fees",
+          "titel": "BofA, Citi forecast a 10% drop in investment-banking fees - American Banker",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Baird startete mit 'Outperform' und Kursziel 145 US-Dollar; laut LSEG raten 20 von 24 Analysten zum Kauf.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
+          "titel": "Citigroup has tumbled over the past three months. Baird says it's time to buy - CNBC",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Das Geschäft wird profitabler (starkes 3. Quartal, höhere Renditeziele, Banamex-Börsengang), und Analysten sind überwiegend positiv. Dagegen stehen fortdauernde Aufsichtsauflagen, der 35-Mrd.-Buchungsfehler, Sanktionsvorwürfe und ein schwächeres 4. Quartal – Chancen und Risiken halten sich die Waage.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-ex99d1.htm",
+          "titel": "Citigroup Third Quarter 2026 Results and Key Metrics - Citigroup (Pressemitteilung)",
+          "datum": "2026-10-13"
+        },
+        {
+          "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-keep-citi-under-consent-orders-due-to-data-reporting-issues/",
+          "titel": "US Regulators Keep Citi Under Consent Orders Due to Data Reporting Issues - PYMNTS",
+          "datum": "2026-12-08"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-forced-inject-capital-underestimating-165207683.html",
+          "titel": "Citi Forced To Inject Capital After Underestimating Risky Assets By $35 Billion - Yahoo Finance (International Business Times, nach Reuters-Exklusivbericht)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
+          "titel": "Citigroup has tumbled over the past three months. Baird says it's time to buy - CNBC",
+          "datum": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Zahlen stehen in den geöffneten Quellen (Q3-Mitteilung, 10-Q und 8-K auf SEC, CNBC, Bloomberg, American Banker, Banking Dive, Rio Times u. a.). Der 35-Mrd.-Fehler ist über den Reuters-Exklusivbericht vom 19.11.2026 bestätigt (Reuters selbst gesperrt, geöffnet über den IBT-Bericht auf Yahoo Finance vom 20.11.2026, der ihn zitiert); Tekedia und alle nur auf TIKR gestützten Aussagen wurden ersetzt oder gestrichen. Gesamturteil 0 bleibt (Mittel der Bereiche etwa 0,1).",
+    "gestrichen": [
+      {
+        "aussage": "Quelle Tekedia (21.11.2026) zum 35-Mrd.-Buchungsfehler",
+        "grund": "nur Zweitverwertung ohne Link; ersetzt durch den IBT-Bericht (Yahoo Finance, 20.11.2026), der den Reuters-Exklusivbericht vom 19.11.2026 mit derselben Zahl wiedergibt"
+      },
+      {
+        "aussage": "Jefferies bleibt bei 'Kaufen', senkte das Kursziel von 140 auf 130 US-Dollar",
+        "grund": "nur durch TIKR (Yahoo-Nachdruck) belegt, keine starke Quelle"
+      },
+      {
+        "aussage": "Senats-Demokraten drängen auf eine Obergrenze von 10 % für Kreditkartenzinsen",
+        "grund": "nur durch TIKR belegt, keine starke Quelle"
+      },
+      {
+        "aussage": "Citi verdient deutlich weniger auf das Eigenkapital als JPMorgan",
+        "grund": "nur durch TIKR belegt; ersetzt durch die Bewertungsaussage von Baird laut CNBC"
+      },
+      {
+        "aussage": "Für 2026 erwartet Citi eine Eigenkapitalrendite über 11 %",
+        "grund": "Zahl nur bei TIKR; die Firmenquelle sagt nur, dass das Jahresziel übertroffen werden soll"
+      }
+    ]
+  }
+}

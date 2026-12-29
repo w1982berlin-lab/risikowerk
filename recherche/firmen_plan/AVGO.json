@@ -1,0 +1,196 @@
+{
+ "ticker": "AVGO",
+ "name": "Broadcom",
+ "stand": "2026-12-29",
+ "ziele": [
+  {
+   "was": "KI-Chip-Umsatz im Geschäftsjahr 2027 von 125 Mrd. Dollar (vorher 115 Mrd.)",
+   "kategorie": "ki",
+   "kennzahl": "KI-Halbleiter-Umsatz",
+   "zielwert": "125 Mrd. USD",
+   "zahl": 125000000000,
+   "einheit": "USD",
+   "zieljahr": 2027,
+   "ausgang": "GJ 2026: 58 Mrd. USD",
+   "status": "auf_kurs",
+   "status_grund": "Im 4. Quartal lag der KI-Chip-Umsatz mit 22,3 Mrd. Dollar über der eigenen Prognose; für das 1. Quartal werden 26 Mrd. erwartet.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-011307424.html",
+    "titel": "Broadcom Q4 Earnings Call Highlights (Yahoo Finance/MarketBeat)",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "was": "KI-Umsatz im Geschäftsjahr 2028 rund 230 Mrd. Dollar (Aussage vom September 2026)",
+   "kategorie": "ki",
+   "kennzahl": "KI-Umsatz",
+   "zielwert": "rund 230 Mrd. USD",
+   "zahl": 230000000000,
+   "einheit": "USD",
+   "zieljahr": 2028,
+   "ausgang": "GJ 2026: 58 Mrd. USD",
+   "status": "unklar",
+   "status_grund": "Chef Hock Tan wollte das Ziel für 2028 im Dezember nicht direkt bestätigen, sagte nur, es sehe gut aus.",
+   "quelle": {
+    "url": "https://thenextweb.com/news/broadcom-ai-chip-target-125bn-lease-guarantees-50bn",
+    "titel": "Broadcom raises its 2027 AI chip target to $125bn from $115bn (TNW)",
+    "datum": "2026-12-11"
+   }
+  },
+  {
+   "was": "Umsatz im 1. Quartal GJ 2027 rund 38,7 Mrd. Dollar (+100 %)",
+   "kategorie": "umsatz",
+   "kennzahl": "Quartalsumsatz",
+   "zielwert": "38,7 Mrd. USD",
+   "zahl": 38700000000,
+   "einheit": "USD",
+   "zieljahr": 2027,
+   "ausgang": "Q1 GJ2026: halb so viel",
+   "status": "auf_kurs",
+   "status_grund": "Im 4. Quartal stieg der Umsatz um 97 % auf 35,4 Mrd. Dollar.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "titel": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "was": "KI-Chip-Umsatz im 1. Quartal GJ 2027 von 26 Mrd. Dollar",
+   "kategorie": "ki",
+   "kennzahl": "KI-Halbleiter-Umsatz im Quartal",
+   "zielwert": "26 Mrd. USD",
+   "zahl": 26000000000,
+   "einheit": "USD",
+   "zieljahr": 2027,
+   "ausgang": "Q4 GJ2026: 22,3 Mrd. USD",
+   "status": "auf_kurs",
+   "status_grund": "Der KI-Chip-Umsatz wuchs im 4. Quartal um 245 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "titel": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "was": "Bereinigte operative Marge im 1. Quartal GJ 2027 bei rund 66 % halten",
+   "kategorie": "marge",
+   "kennzahl": "Non-GAAP operative Marge",
+   "zielwert": "66 %",
+   "zahl": 66,
+   "einheit": "%",
+   "zieljahr": 2027,
+   "ausgang": "Q4 GJ2026: 23,6 von 35,4 Mrd. USD",
+   "status": "auf_kurs",
+   "status_grund": "Die Finanzchefin will die Marge trotz mehr Speicher in den Chips bei 66 % halten.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "titel": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "was": "Vier verschiedene KI-Spezialchips (XPUs) in großer Stückzahl an vier Kunden liefern",
+   "kategorie": "produktion",
+   "kennzahl": "XPU-Kunden in Serienfertigung",
+   "zielwert": "4",
+   "zahl": 4,
+   "einheit": "Kunden",
+   "zieljahr": 2027,
+   "ausgang": "GJ 2026: 3 XPUs an 3 Kunden",
+   "status": "auf_kurs",
+   "status_grund": "2026 wurden drei XPUs an drei Kunden in Serie geliefert.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-011307424.html",
+    "titel": "Broadcom Q4 Earnings Call Highlights (Yahoo Finance/MarketBeat)",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "was": "Mindestens fünf neue XPUs für vier Kunden hochfahren",
+   "kategorie": "produktion",
+   "kennzahl": "XPUs nächste Generation",
+   "zielwert": "mindestens 5",
+   "zahl": 5,
+   "einheit": "XPUs",
+   "zieljahr": 2028,
+   "ausgang": "GJ 2026: 3 XPUs",
+   "status": "unklar",
+   "status_grund": "Aussage aus der Telefonkonferenz, noch keine Zwischenstände.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-011307424.html",
+    "titel": "Broadcom Q4 Earnings Call Highlights (Yahoo Finance/MarketBeat)",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "was": "Neuer Netzwerk-Switch Tomahawk 7 kommt auf den Markt",
+   "kategorie": "produktion",
+   "kennzahl": "Produktstart",
+   "zielwert": "Tomahawk 7",
+   "zahl": null,
+   "einheit": null,
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Angekündigt für 2027, genauer Termin offen.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-011307424.html",
+    "titel": "Broadcom Q4 Earnings Call Highlights (Yahoo Finance/MarketBeat)",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "was": "Rund 34 Mrd. Dollar an Aktionäre zurückgeben (Dividende und Rückkauf)",
+   "kategorie": "rueckgabe",
+   "kennzahl": "Ausschüttung an Aktionäre",
+   "zielwert": "rund 34 Mrd. USD",
+   "zahl": 34000000000,
+   "einheit": "USD",
+   "zieljahr": 2027,
+   "ausgang": null,
+   "status": "unklar",
+   "status_grund": "Plan für das Geschäftsjahr 2027, gerade begonnen.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-011307424.html",
+    "titel": "Broadcom Q4 Earnings Call Highlights (Yahoo Finance/MarketBeat)",
+    "datum": "2026-12-10"
+   }
+  }
+ ],
+ "geld": [
+  {
+   "art": "rueckkauf",
+   "betrag": 20000000000,
+   "waehrung": "USD",
+   "jahr": 2027,
+   "zeitraum": "bis 31.12.2027",
+   "text": "Der Vorstand erlaubt Aktienrückkäufe von bis zu 20 Mrd. Dollar bis Ende 2027.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "titel": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend (SEC 8-K Exhibit 99.1)",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "art": "dividende",
+   "betrag": 14000000000,
+   "waehrung": "USD",
+   "jahr": 2027,
+   "zeitraum": "Geschäftsjahr 2027",
+   "text": "Broadcom erwartet rund 14 Mrd. Dollar Dividenden im Geschäftsjahr 2027; die Quartalsdividende stieg um 11 % auf 0,72 Dollar je Aktie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-011307424.html",
+    "titel": "Broadcom Q4 Earnings Call Highlights (Yahoo Finance/MarketBeat)",
+    "datum": "2026-12-10"
+   }
+  }
+ ],
+ "termine": [],
+ "standorte": [],
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

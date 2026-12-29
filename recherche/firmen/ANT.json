@@ -1,0 +1,340 @@
+{
+  "ticker": "ANT",
+  "name": "Anthropic",
+  "stand": "2026-12-28",
+  "kurzprofil": "Anthropic entwickelt die KI-Modelle Claude und verkauft den Zugang an Firmen, Entwickler und Privatkunden (Abos und Programmierschnittstelle). Die Firma ist seit November 2026 an der Börse und schreibt noch Verluste.",
+  "interessen": [
+    "Claude-Modelle (Opus, Sonnet)",
+    "KI-Agenten für Programmieren und Büroarbeit",
+    "Riesige Rechenkapazität und eigene Rechenzentren",
+    "KI in Biologie und Medikamenten-Entwicklung",
+    "KI-Sicherheit"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Laut Börsenprospekt will Anthropic weiter in großem Umfang in Rechenleistung investieren; rund 451,6 Mrd. Dollar der Verpflichtungen fallen bis Ende 2030 an. Mitgründer Jack Clark sagt, 2027 werde sich in der KI wie das Zehnfache dieses Jahres anfühlen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/2027-feel-10-times-says-104028158.html",
+          "titel": "2027 Will “Feel Like 10 Times This Year,” Says Anthropic Co-Founder Jack Clark. Here’s What Its Revenue Forecasts Assume (Yahoo Finance)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Der Börsengang zu 83 Dollar je Aktie wurde abgeschlossen; laut CNBC war es die größte Aktienplatzierung aller Zeiten. Der Umsatz lag im 3. Quartal bei 17 Mrd. Dollar, die Verluste gehen aber weiter.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.anthropic.com/news/ipo-close",
+          "titel": "Anthropic announces closing of initial public offering (Anthropic)",
+          "datum": "2026-11-20"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
+          "titel": "Anthropic closes below $83 IPO price, but analysts are still largely positive (CNBC)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/02/anthropic-posts-17b-quarterly-revenue-but-losses-continue-in-fresh-ipo-filing",
+          "titel": "Anthropic posts $17B quarterly revenue but losses continue in fresh IPO filing (über ny1.com)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.businessinsider.com/anthropic-q3-revenue-amended-s-1-compute-commitments-2026-11",
+          "titel": "Anthropic's amended IPO paperwork reveals soaring Q3 revenue and a stunning compute bill (Business Insider)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": -1,
+      "text": "Anthropic hat Abnahme- und Mietverpflichtungen von rund 900,9 Mrd. Dollar, fast alles für Rechenleistung; etwa 70,7 Mrd. davon sind in den nächsten zwölf Monaten fällig. Laut Prospekt muss dafür auch bei geringer Nutzung gezahlt werden.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.ksl.com/article/51629885/anthropics-518-billion-ai-buildout-hinges-largely-on-deals-that-cannot-be-canceled-filing-shows",
+          "titel": "Anthropic's $518 billion AI buildout hinges largely on deals that cannot be canceled, filing shows (über ksl.com)",
+          "datum": "2026-09-29"
+        },
+        {
+          "url": "https://gizmodo.com/anthropic-is-betting-nearly-900-billion-that-the-ai-boom-wont-bust-2000833885",
+          "titel": "Anthropic Is Betting Nearly $900 Billion That the AI Boom Won't Bust (Gizmodo)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Dario Amodei bleibt Chef; Time kürte ihn zur Person des Jahres 2026. In Interviews warnt er offen vor den Risiken der KI.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/news/other/time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the-year/ar-AA2jhkEU",
+          "titel": "Time names Anthropic CEO Dario Amodei its 2026 person of the year (über msn.com)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/",
+          "titel": "Dario Amodei's '60 Minutes' interview: What he said about dangerous AI, China race (Indian Express)",
+          "datum": "2026-12-15"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Nur kleine Zukäufe: das Ein-Personen-Biotech Mithril Medicine und laut The Information eine Lizenz- und Übernahme-Vereinbarung mit einem KI-Sicherheits-Start-up.",
+      "quellen": [
+        {
+          "url": "https://thenextweb.com/news/anthropic-mithril-acquisition-claude-drug-development",
+          "titel": "Anthropic buys a one-person biotech and starts its own drug programmes (The Next Web)",
+          "datum": "2026-10-28"
+        },
+        {
+          "url": "https://www.theinformation.com/briefings/anthropic-strikes-licensing-acqui-hire-deal-ai-security-startup",
+          "titel": "Anthropic Strikes Licensing, Acqui-Hire Deal With AI Security Startup (The Information)",
+          "datum": "2026-10-14"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Anthropic stellt weiter ein, aber weniger Berufseinsteiger; laut Firma ist die Belegschaft weniger junior geworden. Mitarbeiter steuern zunehmend KI-Agenten statt selbst zu programmieren.",
+      "quellen": [
+        {
+          "url": "https://techcrunch.com/2026/10/17/anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in-meetings/",
+          "titel": "Anthropic says its workforce has become less junior and is spending more time in meetings (TechCrunch)",
+          "datum": "2026-10-17"
+        },
+        {
+          "url": "https://www.businessinsider.com/anthropic-chart-shows-junior-hiring-down-company-ai-2026-10",
+          "titel": "This chart shows how junior-level hiring is down at Anthropic due to AI (Business Insider)",
+          "datum": "2026-10-19"
+        },
+        {
+          "url": "https://www.fastcompany.com/91626124/anthropic-employees-on-how-their-jobs-changed-in-the-past-year-claude-ai",
+          "titel": "'From actually doing work' to 'babysitting Claudes': Anthropic employees on how their jobs changed (Fast Company)",
+          "datum": "2026-10-19"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Anthropic brachte in kurzer Folge neue Modelle heraus, zuletzt Opus 5.6 und Sonnet 5.6 mit strengeren Schutzregeln. Für US-Behörden gibt es über einen neuen GSA-Vertrag 40 % Rabatt; er ersetzt ein bisheriges 1-Dollar-Angebot.",
+      "quellen": [
+        {
+          "url": "https://www.talkandroid.com/543294-claude-opus-5-6-sonnet-5-6-released/",
+          "titel": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at the Same Price, With Tighter Safeguards (über talkandroid.com)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+          "titel": "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography (The Next Web)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.trtworld.com/article/dbebe7e5fcb6",
+          "titel": "Anthropic launches powerful Fable 5.2 and Mythos 5.2 AI models ahead of Wall Street debut (über trtworld.com)",
+          "datum": "2026-11-09"
+        },
+        {
+          "url": "https://thenextweb.com/news/anthropic-gsa-onegov-40-percent-claude-discount",
+          "titel": "Anthropic gives US governments 40% off Claude in new GSA deal (The Next Web)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Der Börsengang zu 83 Dollar je Aktie fiel zunächst unter den Ausgabepreis, im Dezember erreichte die Aktie Rekordhochs. Vier US-Bundesstaaten verklagten mehrere KI-Firmen, darunter Anthropic.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html",
+          "titel": "Anthropic closes below $83 IPO price, but analysts are still largely positive (CNBC)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/anthropic-stock-jumps-to-record-intraday-high-as-more-analysts-set-lofty-targets/ar-AA2jCqgC",
+          "titel": "Anthropic stock jumps to record intraday high as more analysts set lofty targets (über msn.com)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "titel": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns (CNBC)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Die Rechteinhaber von Elvis-Presley-Songs klagen wegen Urheberrechtsverletzung; vier US-Bundesstaaten verklagen mehrere KI-Firmen, darunter Anthropic, wegen Sicherheitsbedenken. Beim Vergleich über 1,5 Mrd. Dollar mit Buchautoren streiten Anwaltskanzleien um ihre Gebühren.",
+      "quellen": [
+        {
+          "url": "https://variety.com/2026/music/news/elvis-presley-music-sue-anthropic-copyright-infringement-1236931149/",
+          "titel": "Elvis Presley's Music Owners Sue Anthropic for Copyright Infringement (Variety)",
+          "datum": "2026-10-26"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "titel": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns (CNBC)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://cryptobriefing.com/law-firm-disputes-anthropic-settlement-fees/",
+          "titel": "Law firm seeks share of $101 million fee award in Anthropic's $1.5 billion copyright settlement (Crypto Briefing, nach Reuters)",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Anthropic braucht riesige Rechenleistung von wenigen Partnern, etwa Amazon, Google, NVIDIA und SpaceX; an SpaceX zahlt es laut Bericht bis zu 3,1 Mrd. Dollar im Monat. Google und NVIDIA kauften beim Börsengang zusätzlich Aktien für je rund 10 Mrd. Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.geekwire.com/2026/whos-getting-anthropics-compute-spending-ipo-filing-shows-where-the-tech-giants-really-stand/",
+          "titel": "Who’s getting Anthropic’s compute spending? IPO filing shows where the tech giants really stand (GeekWire)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pay-spacex-much-3-103516903.html",
+          "titel": "Anthropic Will Pay SpaceX 'as Much as $3.1 Billion a Month.' That Makes It SpaceX's Biggest Customer (Yahoo Finance)",
+          "datum": "2026-12-08"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Ein US-Berufungsgericht bestätigte im September die Einstufung von Anthropic als Lieferketten-Risiko durch das Verteidigungsministerium; in einem anderen Verfahren bekam Anthropic weitgehend recht. Laut Prospekt kann der Streit Verkäufe an Behörden belasten. Zugleich bietet Anthropic anderen Behörden über einen neuen GSA-Vertrag Rabatt an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the-year/ar-AA2jhkEU",
+          "titel": "Time names Anthropic CEO Dario Amodei its 2026 person of the year (über msn.com)",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://thenextweb.com/news/anthropic-gsa-onegov-40-percent-claude-discount",
+          "titel": "Anthropic gives US governments 40% off Claude in new GSA deal (The Next Web)",
+          "datum": "2026-10-28"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Der Wettbewerb mit OpenAI, Google und anderen ist sehr eng; OpenAI stellte fast zeitgleich mit Anthropic neue Modelle vor. Microsoft wirbt mit günstigeren eigenen Modellen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+          "titel": "Anthropic and OpenAI announce new models as safety debate intensifies (CNBC)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.geekwire.com/2026/microsoft-jabs-at-openai-and-anthropic-touting-cheaper-customizable-ai-models-of-its-own/",
+          "titel": "Microsoft jabs at OpenAI and Anthropic, touting cheaper, customizable AI models of its own (GeekWire)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": null,
+      "text": "Nichts Belastbares gefunden: Eine offizielle Zahlen-Prognose der Firma wurde nicht gefunden; die ersten Quartalszahlen als Börsenfirma stehen noch aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-earnings-date-ant-reports-000000120.html",
+          "titel": "Anthropic Earnings Date: When ANT Reports for the First Time (Yahoo Finance)",
+          "datum": "2026-11-20"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Viele Analysten sind positiv; nach einer Welle von Analysten-Berichten erreichte die Aktie im Dezember Rekordwerte. Goldman Sachs, selbst führende Bank beim Börsengang, hält bis 2030 rund 685 Mrd. Dollar Umsatz für möglich; einzelne Stimmen erwarten 2027 eine schwächere Aktie als den Gesamtmarkt, weil viele Insider-Aktien frei werden.",
+      "quellen": [
+        {
+          "url": "https://www.msn.com/en-us/news/other/anthropic-stock-jumps-to-record-intraday-high-as-more-analysts-set-lofty-targets/ar-AA2jCqgC",
+          "titel": "Anthropic stock jumps to record intraday high as more analysts set lofty targets (über msn.com)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://thenextweb.com/news/goldman-anthropic-revenue-685b-2030-ipo",
+          "titel": "Goldman, a lead bank on Anthropic's IPO, sees $685B in revenue by 2030 (The Next Web)",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://www.msn.com/en-us/money/top-stocks/prediction-anthropic-stock-will-underperform-the-s-p-500-in-2027-here-s-why/ar-AA2kosWR",
+          "titel": "Prediction: Anthropic stock will underperform the S&P 500 in 2027 (The Motley Fool, über msn.com)",
+          "datum": "2026-12-26"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Sehr schnelles Wachstum und starke neue Modelle stehen gegen anhaltende Verluste, riesige feste Ausgaben-Verpflichtungen, Klagen und den Streit mit dem Pentagon. Insgesamt neutral. Hinweis: Diese Einschätzung wurde von einem Claude-Modell (Anthropic) erstellt und auch von einem Claude-Modell geprüft – ein Interessenkonflikt; bitte mit Vorsicht lesen.",
+      "quellen": [
+        {
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/02/anthropic-posts-17b-quarterly-revenue-but-losses-continue-in-fresh-ipo-filing",
+          "titel": "Anthropic posts $17B quarterly revenue but losses continue in fresh IPO filing (über ny1.com)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "titel": "Anthropic, PBC Börsenprospekt (Form 424B4, SEC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/anthropic-stock-jumps-to-record-intraday-high-as-more-analysts-set-lofty-targets/ar-AA2jCqgC",
+          "titel": "Anthropic stock jumps to record intraday high as more analysts set lofty targets (über msn.com)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://gizmodo.com/anthropic-is-betting-nearly-900-billion-that-the-ai-boom-wont-bust-2000833885",
+          "titel": "Anthropic Is Betting Nearly $900 Billion That the AI Boom Won't Bust (Gizmodo)",
+          "datum": "2026-11-02"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen im Börsenprospekt (SEC 424B4), in der IPO-Mitteilung oder in geöffneten Artikeln; Börsengang, Pentagon-Streit und Klagen sind belegt. Wegen des Interessenkonflikts (Prüfer ist ebenfalls ein Claude-Modell) wurden Positives nüchterner formuliert (Produkte +2 → +1, GSA-Vertrag, Goldman als IPO-Bank) und Negatives nicht abgeschwächt.",
+    "gestrichen": [
+      "ziele_erreicht: Marketplace-Quelle ('größter Börsengang') – Seite ohne lesbaren Text; Aussage jetzt mit CNBC ('largest offering of all time') belegt",
+      "uebernahmen: Name 'Opaque Systems' – steht nicht im frei lesbaren Text (The Information, Bezahlschranke); Nature-Quelle nicht erreichbar (503)",
+      "produkte: 'US-Behörden bekommen Claude günstiger' – irreführend, der neue 40-%-Rabatt ersetzt ein 1-Dollar-Angebot; Bewertung 2 → 1 (Konkurrenz brachte zeitgleich Modelle)",
+      "klagen: Reuters-Quelle (Anwaltsgebühren) – gesperrt (401); ersetzt durch Crypto Briefing (nach Reuters)",
+      "abhaengigkeit: 'stark abhängig von Google, Amazon, Microsoft' – so nicht in den Quellen (GeekWire: Tech-Riesen nicht an der Spitze); umformuliert nach Prospekt",
+      "politik: 'Verteidigungsministerium stoppte die Nutzung' – Quelle HSToday gesperrt (403); umformuliert nach Prospekt und Time-Bericht (Gericht bestätigte Einstufung)",
+      "politik: 'Geschäft mit anderen Behörden wächst' – Wachstum nicht belegt",
+      "analysten: Investopedia-Quelle – gesperrt (403); ersetzt durch msn-Kopie zum Rekordhoch; Hinweis ergänzt, dass Goldman führende IPO-Bank ist"
+    ]
+  }
+}

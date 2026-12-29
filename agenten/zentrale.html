@@ -3,137 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RISIKOWERK · Agenten-Zentrale</title>
+<title>RisikoWerk · Agenten-Zentrale</title>
 <style>
   :root {
-    --bg: #05070f; --panel: #0b1022; --panel2: #10172e; --line: #1e2a4d;
-    --cyan: #22e6ff; --mag: #ff2bd6; --lime: #9dff3a; --amber: #ffb02e; --red: #ff4d6d;
-    --text: #e6ecff; --dim: #8a96bd;
+    --bg: #f5f5f7; --flaeche: #ffffff; --text: #1d1d1f; --text2: #6e6e73; --linie: #d2d2d7;
+    --blau: #0071e3; --gruen: #1d8a3a; --rot: #d70015; --orange: #b25000;
+    --schatten: 0 2px 12px rgba(0,0,0,.06);
+    --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
   }
   * { box-sizing: border-box; }
   body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font-family: "Segoe UI", system-ui, sans-serif;
-    background-image:
-      linear-gradient(rgba(34,230,255,.04) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(34,230,255,.04) 1px, transparent 1px);
-    background-size: 32px 32px;
-    min-height: 100vh;
+    margin: 0; background: var(--bg); color: var(--text); font-family: var(--schrift);
+    font-size: 17px; line-height: 1.47; min-height: 100vh;
+    -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
   }
-  body::after { /* Scanlines */
-    content: ""; position: fixed; inset: 0; pointer-events: none;
-    background: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px);
+  .mono { font-variant-numeric: tabular-nums; }   /* früher Monospace – jetzt nur gleich breite Ziffern */
+
+  /* ---------- Kopfleiste ---------- */
+  .kopfleiste {
+    position: sticky; top: 0; z-index: 20; background: rgba(251,251,253,.8);
+    -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,.08);
   }
-  .mono { font-family: Consolas, "Cascadia Mono", monospace; }
-  header {
-    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-    padding: 18px 28px; border-bottom: 1px solid var(--line);
-    background: linear-gradient(90deg, rgba(34,230,255,.10), rgba(255,43,214,.08));
-  }
-  .logo { font-size: 28px; font-weight: 800; letter-spacing: 6px; color: var(--cyan);
-          text-shadow: 0 0 12px rgba(34,230,255,.8); }
-  .logo span { color: var(--mag); text-shadow: 0 0 12px rgba(255,43,214,.8); }
-  .sub { color: var(--dim); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
-  .hud { display: flex; gap: 22px; flex-wrap: wrap; }
-  .hud div { text-align: right; }
-  .hud b { display: block; font-size: 22px; color: var(--lime); text-shadow: 0 0 8px rgba(157,255,58,.6); }
-  .hud small { color: var(--dim); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
-  a.btn { color: var(--bg); background: var(--cyan); padding: 8px 14px; font-weight: 700; text-decoration: none;
-          clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); letter-spacing: 1px; }
-  main { padding: 22px 28px; display: grid; grid-template-columns: minmax(320px, 1fr) minmax(360px, 1.3fr); gap: 22px; }
+  .kopfleiste-in { max-width: 1100px; margin: 0 auto; padding: 0 22px; min-height: 52px;
+                   display: flex; align-items: center; justify-content: space-between; gap: 4px 24px; flex-wrap: wrap; }
+  .marke { font-size: 19px; font-weight: 600; letter-spacing: -.01em; color: var(--text); text-decoration: none; }
+  .seitenlinks { display: flex; gap: 4px 24px; flex-wrap: wrap; }
+  .seitenlinks a { font-size: 13px; color: var(--text); text-decoration: none; opacity: .8; transition: opacity .2s, color .2s; white-space: nowrap; }
+  .seitenlinks a:hover, .seitenlinks a:focus-visible { color: var(--blau); opacity: 1; }
+  .seitenlinks a[aria-current="page"] { opacity: 1; font-weight: 600; }
+
+  /* ---------- Titel + Zähler ---------- */
+  header.titel { max-width: 1100px; margin: 0 auto; padding: 72px 22px 8px; text-align: center; }
+  h1 { margin: 0; font-size: 56px; font-weight: 700; letter-spacing: -.02em; line-height: 1.07; }
+  .sub { margin: 8px 0 0; color: var(--text2); font-size: 21px; }
+  .hud { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin: 40px 0 0; }
+  .hud div { background: var(--flaeche); border-radius: 18px; box-shadow: var(--schatten); padding: 20px 16px; text-align: center; min-width: 0; }
+  .hud b { display: block; font-size: 40px; font-weight: 600; line-height: 1.1; letter-spacing: -.01em; color: var(--text); }
+  .hud small { display: block; margin-top: 4px; color: var(--text2); font-size: 13px; overflow-wrap: anywhere; }
+
+  /* ---------- Inhalt ---------- */
+  main { max-width: 1100px; margin: 0 auto; padding: 56px 22px 0; display: grid;
+         grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 0 32px; align-items: start; }
   main > section { min-width: 0; }
-  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
-  h2 { margin: 0 0 12px; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: var(--cyan); }
-  .cards { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 901px) { main > section:last-child { position: sticky; top: 76px; } }   /* Protokoll bleibt beim Scrollen sichtbar */
+  @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } }
+  h2 { margin: 48px 0 16px; font-size: 32px; font-weight: 700; letter-spacing: -.015em; line-height: 1.15; color: var(--text); }
+  main > section > h2:first-child, .feedhead h2 { margin-top: 0; }
+  h2::first-letter { color: var(--text2); font-size: .6em; }   /* „▸“ als leiser Marker */
+  @media (max-width: 900px) { main > section + section { margin-top: 48px; } }
+
+  .mission { margin-bottom: 0; padding: 24px; background: var(--flaeche); border-radius: 18px; box-shadow: var(--schatten); font-size: 15px; }
+  .bar { height: 6px; background: #e8e8ed; border-radius: 3px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--c); border-radius: 3px; transition: width .5s; }
+  .leer { color: var(--text2); padding: 30px; text-align: center; font-size: 15px; }
+
+  /* Agenten-Karten */
+  .cards { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
   .card {
-    position: relative; padding: 14px 16px 14px 20px; background: linear-gradient(135deg, var(--panel2), var(--panel));
-    clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
-    border-left: 3px solid var(--c, var(--cyan)); cursor: pointer; transition: transform .15s;
+    position: relative; padding: 20px 24px; background: var(--flaeche); border-radius: 18px; box-shadow: var(--schatten);
+    cursor: pointer; transition: box-shadow .2s, transform .2s;
   }
-  .card:hover { transform: translateX(3px); }
-  .card.sel { outline: 1px solid var(--c); box-shadow: 0 0 18px var(--c); }
-  .card .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-  .card .name { font-weight: 700; font-size: 16px; }
-  .card .rolle { color: var(--dim); font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
-  .badge { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; padding: 3px 8px; color: var(--bg); background: var(--c); white-space: nowrap; flex: none; }
-  .aktiv .badge { animation: puls 1.4s ease-in-out infinite; }
-  @keyframes puls { 50% { box-shadow: 0 0 14px var(--c); opacity: .75; } }
-  .stats { display: flex; gap: 16px; margin: 10px 0 8px; font-size: 12px; color: var(--dim); }
-  .stats b { color: var(--text); font-size: 15px; }
-  .bar { height: 6px; background: #1a2340; overflow: hidden; }
-  .bar i { display: block; height: 100%; background: var(--c); box-shadow: 0 0 10px var(--c); transition: width .5s; }
-  .last { margin-top: 8px; font-size: 13px; color: #c8d2f5; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow-wrap: anywhere; }
+  .card:hover { box-shadow: 0 4px 20px rgba(0,0,0,.10); transform: translateY(-1px); }
+  .card.sel { box-shadow: 0 0 0 2px var(--c), var(--schatten); }
+  .card .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .card .name { font-weight: 600; font-size: 19px; line-height: 1.25; overflow-wrap: anywhere; }
+  .card .name::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--c);
+                        margin-right: 8px; vertical-align: 2px; }
+  .card .rolle { color: var(--text2); font-size: 14px; margin-top: 2px; }
+  .badge { font-size: 11px; font-weight: 600; letter-spacing: .03em; padding: 4px 10px; border-radius: 980px; white-space: nowrap; flex: none;
+           color: color-mix(in srgb, var(--c) 78%, #000); background: color-mix(in srgb, var(--c) 12%, #fff); }
+  .stats { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 14px 0 10px; font-size: 13px; color: var(--text2); }
+  .stats b { color: var(--text); font-size: 17px; font-weight: 600; }
+  .last { margin-top: 10px; font-size: 14px; color: var(--text2); overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow-wrap: anywhere; }
+
+  /* Live-Protokoll */
+  .feedhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 16px; }
+  .feedhead h2 { margin-bottom: 0; }
+  .feedhead button { flex: none; background: none; border: 0; color: var(--blau); font: inherit; font-size: 15px; padding: 4px 0; cursor: pointer; }
+  .feedhead button:hover { text-decoration: underline; }
   .feed {
-    background: rgba(5,8,18,.85); border: 1px solid var(--line); padding: 12px 14px; height: calc(100vh - 170px);
-    min-height: 420px; overflow-y: auto; font-size: 13px; line-height: 1.55;
+    background: var(--flaeche); border-radius: 18px; box-shadow: var(--schatten); padding: 6px 24px;
+    height: calc(100vh - 160px); min-height: 420px; overflow-y: auto; font-size: 14px; line-height: 1.5;
   }
-  .row { display: grid; grid-template-columns: 70px 130px 1fr; gap: 10px; padding: 3px 0; border-bottom: 1px dashed rgba(30,42,77,.6);
-         animation: rein .4s ease-out; }
-  @keyframes rein { from { opacity: 0; transform: translateY(-4px); } }
-  .row .t { color: var(--dim); }
-  .row .a { color: var(--c); font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .row a { color: var(--cyan); word-break: break-all; }
-  .st { display: inline-block; min-width: 74px; font-size: 10px; font-weight: 800; letter-spacing: 1px; margin-right: 6px; }
-  .st.start { color: var(--cyan); } .st.schritt { color: var(--text); } .st.quelle { color: var(--lime); }
-  .st.pruefung { color: var(--mag); } .st.warnung { color: var(--amber); } .st.fehler { color: var(--red); }
-  .st.fertig { color: var(--lime); }
-  .feedhead { display: flex; justify-content: space-between; align-items: baseline; }
-  .feedhead button { background: none; border: 1px solid var(--line); color: var(--dim); padding: 4px 10px; cursor: pointer; }
-  .leer { color: var(--dim); padding: 30px; text-align: center; }
-  .notice { margin: 0 28px 22px; padding: 10px 14px; border: 1px solid rgba(255,176,46,.4); color: var(--amber); font-size: 12px; }
-  .mission { margin-bottom: 22px; padding: 14px 16px; background: linear-gradient(135deg, var(--panel2), var(--panel));
-             clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px); }
-  .ph { display: grid; grid-template-columns: 26px 1fr 64px; gap: 10px; align-items: center; padding: 5px 0; font-size: 13px; }
-  .ph .nr { font-weight: 800; color: var(--bg); background: var(--pc); text-align: center; font-size: 12px; padding: 2px 0; }
+  .row { display: grid; grid-template-columns: 70px 130px minmax(0, 1fr); gap: 10px; padding: 10px 0; border-bottom: 1px solid #e8e8ed;
+         animation: rein .3s ease-out; }
+  .row:last-child { border-bottom: 0; }
+  @keyframes rein { from { opacity: 0; } }
+  .row .t { color: var(--text2); }
+  .row .a { color: color-mix(in srgb, var(--c) 78%, #000); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row a { color: var(--blau); word-break: break-all; text-decoration: none; }
+  .row a:hover { text-decoration: underline; }
+  .st { display: block; font-size: 11px; font-weight: 600; letter-spacing: .03em; line-height: 1.6; }
+  .st.start { color: #0066cc; } .st.schritt { color: var(--text2); } .st.quelle { color: #187a33; }
+  .st.pruefung { color: #5e5ce6; } .st.warnung { color: var(--orange); } .st.fehler { color: var(--rot); }
+  .st.fertig { color: #187a33; }
+
+  .notice { max-width: 1100px; margin: 64px auto 0; padding: 20px 22px 48px; border-top: 1px solid var(--linie);
+            color: var(--text2); font-size: 12px; text-align: center; }
+
+  /* Mission (24-Stunden-Plan) */
+  .gesamt { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 12px; font-size: 13px; color: var(--text2); }
+  .gesamt b { color: var(--text); font-size: 24px; font-weight: 600; }
+  .ph { display: grid; grid-template-columns: 26px minmax(0, 1fr) 56px; gap: 6px 12px; align-items: center; padding: 6px 0; font-size: 14px; }
+  .ph .nr { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: 12px;
+            color: color-mix(in srgb, var(--pc) 78%, #000); background: color-mix(in srgb, var(--pc) 12%, #fff); }
   .ph .ti { overflow-wrap: anywhere; line-height: 1.35; }
-  .ph .pz { text-align: right; color: var(--pc); font-weight: 700; }
+  .ph .pz { text-align: right; color: color-mix(in srgb, var(--pc) 78%, #000); font-weight: 600; }
   .ph .bar { grid-column: 2 / 4; margin-top: -2px; }
-  .ph.laeuft .nr { animation: puls 1.4s ease-in-out infinite; }
-  .gesamt { display: flex; justify-content: space-between; margin: 0 0 8px; font-size: 12px; color: var(--dim); }
-  .gesamt b { color: var(--lime); font-size: 18px; }
+
   /* Programmlauf (start.py) – Segment-Balken pro Schritt */
-  .lauf { --g: #5b6788; }
-  .lkopf { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 10px; font-size: 12px; color: var(--dim); }
-  .lkopf .badge { background: var(--c); }
-  .lkopf .badge.aktiv { animation: puls 1.4s ease-in-out infinite; }
-  .lkopf .chip { border: 1px solid var(--line); padding: 2px 7px; letter-spacing: 1px; color: var(--text); font-size: 11px; }
-  .lkopf .rechts { margin-left: auto; text-align: right; }
-  .lkopf .rechts b { color: var(--text); }
-  .seg { display: flex; gap: 3px; margin-bottom: 10px; }
-  .seg i { flex: 1; height: 14px; background: var(--sc); opacity: .9;
-           clip-path: polygon(4px 0, 100% 0, calc(100% - 4px) 100%, 0 100%); }
-  .seg i.laeuft, .ls.laeuft .nr { animation: lpuls 1s ease-in-out infinite; }
-  .seg i.fertig, .seg i.laeuft { box-shadow: 0 0 8px var(--sc); }
-  @keyframes lpuls { 50% { opacity: .35; } }
-  .ls { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto 58px; gap: 8px; align-items: center; padding: 3px 0; font-size: 13px; }
-  .ls .nr { font-weight: 800; color: var(--bg); background: var(--sc); text-align: center; font-size: 11px; padding: 1px 0; }
+  .lkopf { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 14px; font-size: 13px; color: var(--text2); }
+  .lkopf .chip { border: 1px solid var(--linie); border-radius: 980px; padding: 2px 10px; color: var(--text2); font-size: 11px; font-weight: 600; letter-spacing: .03em; }
+  .lkopf .rechts { margin-left: auto; text-align: right; line-height: 1.45; }
+  .lkopf .rechts b { color: var(--text); font-weight: 600; }
+  .seg { display: flex; gap: 4px; margin-bottom: 14px; }
+  .seg i { flex: 1; height: 8px; border-radius: 4px; background: var(--sc); }
+  .seg i.wartet { background: #e8e8ed; }
+  /* ruhige „läuft“-Anzeige: langsames Ein- und Ausblenden, kein Leuchten */
+  .seg i.laeuft, .lkopf .badge.aktiv { animation: ruhig 2.4s ease-in-out infinite; }
+  @keyframes ruhig { 50% { opacity: .7; } }
+  .ls { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto 64px; gap: 8px 10px; align-items: center; padding: 5px 0; font-size: 14px; }
+  .ls .nr { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: 11px;
+            color: color-mix(in srgb, var(--sc) 78%, #000); background: color-mix(in srgb, var(--sc) 12%, #fff); }
   .ls .na { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .ls.wartet .na { color: var(--dim); }
-  .ls .stt { font-size: 10px; font-weight: 800; letter-spacing: 1px; color: var(--sc); }
-  .ls .du { text-align: right; color: var(--text); }
-  .ls .hw { grid-column: 2 / -1; font-size: 11px; color: var(--sc); overflow-wrap: anywhere; margin-top: -2px; }
-  .lwarn { margin-top: 8px; padding: 6px 8px; border: 1px solid rgba(255,176,46,.4); color: var(--amber); font-size: 12px; }
-  .lleer { color: var(--dim); padding: 14px 6px; text-align: center; line-height: 1.6; }
-  .lleer b { color: var(--cyan); }
-  /* Handy: Protokoll-Text in eigene Zeile statt schmaler Spalte, kleinere Ränder */
+  .ls.wartet .na { color: var(--text2); }
+  .ls .stt { font-size: 11px; font-weight: 600; letter-spacing: .03em; color: color-mix(in srgb, var(--sc) 78%, #000); }
+  .ls .du { text-align: right; color: var(--text2); }
+  .ls .hw { grid-column: 2 / -1; font-size: 12px; color: color-mix(in srgb, var(--sc) 78%, #000); overflow-wrap: anywhere; margin-top: -4px; }
+  .lwarn { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: rgba(178,80,0,.08); color: var(--orange); font-size: 13px; }
+  .lleer { color: var(--text2); padding: 14px 6px; text-align: center; line-height: 1.6; }
+  .lleer b { color: var(--text); font-weight: 600; }
+
+  /* Handy */
   @media (max-width: 600px) {
-    header { padding: 14px 16px; } main { padding: 16px 12px; } .notice { margin: 0 12px 16px; }
-    .logo { font-size: 24px; letter-spacing: 4px; }
+    .kopfleiste-in { padding: 8px 16px; }
+    .seitenlinks { gap: 2px 16px; }
+    header.titel { padding: 48px 16px 0; }
+    h1 { font-size: 34px; } .sub { font-size: 17px; }
+    .hud { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+    .hud div { padding: 14px 10px; } .hud div:last-child { grid-column: 1 / -1; }
+    .hud b { font-size: 32px; }
+    main { padding: 48px 16px 0; }
+    h2 { font-size: 26px; margin-top: 40px; }
+    .mission, .card { padding: 20px; }
+    .feed { padding: 4px 18px; height: 70vh; min-height: 360px; }
     .row { grid-template-columns: 62px minmax(0, 1fr); gap: 2px 8px; }
     .row > span:last-child { grid-column: 1 / -1; overflow-wrap: anywhere; }
-    .stats { gap: 4px 9px; flex-wrap: wrap; font-size: 11px; } .stats b { font-size: 14px; }
-    .feed { height: 70vh; min-height: 360px; }
+    .stats { gap: 4px 12px; font-size: 12px; } .stats b { font-size: 15px; }
     .lkopf .rechts { margin-left: 0; text-align: left; width: 100%; }
+    .notice { margin-top: 48px; padding: 20px 16px 40px; }
   }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
-<header>
-  <div>
-    <div class="logo">RISIKO<span>WERK</span></div>
-    <div class="sub">Agenten-Zentrale · Live-Überwachung</div>
+<nav class="kopfleiste" aria-label="Seiten">
+  <div class="kopfleiste-in">
+    <a class="marke" href="../ausgabe/start.html">RisikoWerk</a>
+    <div class="seitenlinks">
+      <a href="../ausgabe/start.html">Ergebnisse</a>
+      <a href="../ausgabe/bericht.html">Dashboard</a>
+      <a href="../ausgabe/laender.html">Länder-Radar</a>
+      <a href="../ausgabe/firmen.html">Firmen-Radar</a>
+      <a href="zentrale.html" aria-current="page">Agenten-Zentrale</a>
+      <a href="../erklaerung.html">So funktioniert's</a>
+    </div>
   </div>
+</nav>
+
+<header class="titel">
+  <h1>Agenten-Zentrale</h1>
+  <p class="sub">Live-Überwachung</p>
   <div class="hud mono">
     <div><b id="hAktiv">0</b><small>Agenten aktiv</small></div>
     <div><b id="hFertig">0</b><small>Fertig</small></div>
@@ -141,8 +182,6 @@
     <div><b id="hSchritte">0</b><small>Schritte</small></div>
     <div><b id="hUhr">--:--</b><small id="hSync">Verbinde…</small></div>
   </div>
-  <a class="btn" href="../ausgabe/laender.html">LÄNDER-RADAR ▶</a>
-  <a class="btn" href="../ausgabe/bericht.html">ZUM DASHBOARD ▶</a>
 </header>
 
 <main>
@@ -165,7 +204,7 @@
 <div class="notice mono">SYSTEMHINWEIS · Die Agenten erstellen Analysen, keine Anlageberatung. Keine Garantie für zukünftige Entwicklungen.</div>
 
 <script>
-const FARBEN = ["#22e6ff", "#ff2bd6", "#9dff3a", "#ffb02e", "#a78bfa", "#38bdf8", "#f472b6", "#facc15"];
+const FARBEN = ["#0071e3", "#5e5ce6", "#1d8a3a", "#b25000", "#a3307d", "#007a8a", "#8944ab", "#6e6e73"];
 let filter = null, letzteAnzahl = -1, daten = [];
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -195,7 +234,7 @@ function render() {
   document.getElementById("hSchritte").textContent = daten.length;
 
   document.getElementById("cards").innerHTML = liste.length ? liste.map(a => {
-    const c = a.status === "fehler" ? "#ff4d6d" : farbeVon(a.name);
+    const c = a.status === "fehler" ? "#d70015" : farbeVon(a.name);
     const label = { aktiv: "● AKTIV", fertig: "✔ FERTIG", fehler: "✖ FEHLER" }[a.status];
     return `<div class="card ${a.status} ${filter === a.name ? "sel" : ""}" style="--c:${c}" data-agent="${esc(a.name)}">
       <div class="top"><div><div class="name">${esc(a.name)}</div><div class="rolle">${esc(a.rolle)}</div></div>
@@ -254,7 +293,7 @@ async function plan() {
       `<div class="gesamt"><span>Gesamt-Fortschritt</span><span><b>${Math.round(fertig / Math.max(1, alle) * 100)} %</b> · ${fertig}/${alle} Aufgaben</span></div>` +
       phasen.map(p => {
         const pz = Math.round(p.x / Math.max(1, p.n) * 100);
-        const c = pz === 100 ? "#9dff3a" : p.l ? "#22e6ff" : "#5b6788";
+        const c = pz === 100 ? "#1d8a3a" : p.l ? "#0071e3" : "#6e6e73";
         return `<div class="ph ${p.l ? "laeuft" : ""}" style="--pc:${c};--c:${c}"><span class="nr">${esc(p.nr)}</span>
           <span class="ti" title="${esc(p.titel)}">${pz === 100 ? "✔ " : p.l ? "● " : ""}${esc(p.titel)}</span><span class="pz">${pz} %</span>
           <div class="bar"><i style="width:${pz}%"></i></div></div>`;
@@ -265,11 +304,11 @@ plan(); setInterval(plan, 10000);
 
 // ---------- Programmlauf: ausgabe/fortschritt.json (schreibt start.py während des Laufs) ----------
 const LSTATUS = {
-  wartet:        { c: "#5b6788", t: "WARTET",       i: "○" },
-  laeuft:        { c: "#22e6ff", t: "LÄUFT",        i: "●" },
-  fertig:        { c: "#9dff3a", t: "FERTIG",       i: "✔" },
-  uebersprungen: { c: "#ffb02e", t: "ÜBERSPRUNGEN", i: "»" },
-  fehler:        { c: "#ff4d6d", t: "FEHLER",       i: "✖" },
+  wartet:        { c: "#6e6e73", t: "WARTET",       i: "○" },
+  laeuft:        { c: "#0071e3", t: "LÄUFT",        i: "●" },
+  fertig:        { c: "#1d8a3a", t: "FERTIG",       i: "✔" },
+  uebersprungen: { c: "#b25000", t: "ÜBERSPRUNGEN", i: "»" },
+  fehler:        { c: "#d70015", t: "FEHLER",       i: "✖" },
 };
 let laufText = null;
 
@@ -291,7 +330,7 @@ const uhr = iso => { const d = new Date(iso); return isNaN(d) ? "" :
   d.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit" }) + " " + d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }); };
 const seit = iso => (Date.now() - new Date(iso)) / 1000;
 
-function laufTick() {   // laufende Zeiten weiterzählen, ohne neu zu zeichnen (Puls-Animation bleibt ruhig)
+function laufTick() {   // laufende Zeiten weiterzählen, ohne neu zu zeichnen (ruhige Läuft-Anzeige bleibt ungestört)
   document.querySelectorAll("#lauf [data-seit]").forEach(el => el.textContent = sek(seit(el.dataset.seit)));
   document.querySelectorAll("#lauf [data-vor]").forEach(el => el.textContent = vor(el.dataset.vor));
 }
@@ -300,7 +339,7 @@ function laufRender(fs) {
   const sch = Array.isArray(fs.schritte) ? fs.schritte : [];
   const fertig = !!fs.fertig, ok = fs.ergebnis === "ok";
   const haengt = !fertig && seit(fs.aktualisiert || fs.start) > 2 * 3600;
-  const kopf = fertig ? (ok ? ["#9dff3a", "✔ FERTIG"] : ["#ff4d6d", "✖ ABBRUCH"]) : haengt ? ["#ffb02e", "? UNTERBROCHEN"] : ["#22e6ff", "● LÄUFT"];
+  const kopf = fertig ? (ok ? ["#1d8a3a", "✔ FERTIG"] : ["#d70015", "✖ ABBRUCH"]) : haengt ? ["#b25000", "? UNTERBROCHEN"] : ["#0071e3", "● LÄUFT"];
   const nFertig = sch.filter(s => s.status === "fertig" || s.status === "uebersprungen").length;
   const zeitInfo = fertig
     ? `Letzter Lauf <b data-vor="${esc(fs.ende || fs.start)}">${esc(vor(fs.ende || fs.start))}</b> · ${esc(uhr(fs.ende || fs.start))}<br>Gesamtdauer <b>${esc(sek(fs.gesamt_s))}</b>`

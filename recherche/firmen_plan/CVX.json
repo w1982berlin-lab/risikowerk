@@ -1,0 +1,347 @@
+{
+  "ticker": "CVX",
+  "name": "Chevron",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "US-Förderung 2027 im zweiten Jahr in Folge über 2 Mio. Barrel Öläquivalent pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "US-Förderung",
+      "zielwert": "über 2 Mio. boe/Tag",
+      "zahl": 2000000,
+      "einheit": "Barrel Öläquivalent pro Tag",
+      "zieljahr": 2027,
+      "ausgang": "2,043 Mio. boe/Tag im 3. Quartal 2026",
+      "status": "auf_kurs",
+      "status_grund": "Die US-Förderung lag im 3. Quartal 2026 das fünfte Quartal in Folge über 2 Mio. boe pro Tag.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/chevron-announces-2027-capex-budget-230000187.html",
+        "titel": "Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion (Business Wire Pressemitteilung, via Yahoo Finance)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Förderung in Venezuela in den nächsten fünf Jahren mehr als verdoppeln",
+      "kategorie": "produktion",
+      "kennzahl": "Förderung Venezuela",
+      "zielwert": "mehr als doppelt so viel",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2031,
+      "ausgang": "Stand Oktober 2026",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst im Oktober 2026 mit besseren Vertragsbedingungen genannt, Fortschritt noch nicht messbar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm",
+        "titel": "Chevron Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Guyana: bis 2030 acht Förderschiffe (FPSO) mit zusammen rund 1,7 Mio. Barrel pro Tag (brutto)",
+      "kategorie": "produktion",
+      "kennzahl": "Förderkapazität Guyana (brutto)",
+      "zielwert": "1,7 Mio. Barrel/Tag",
+      "zahl": 1700000,
+      "einheit": "Barrel pro Tag",
+      "zieljahr": 2030,
+      "ausgang": "4 Förderschiffe in Betrieb (2025)",
+      "status": "auf_kurs",
+      "status_grund": "2025 ging das vierte Förderschiff in Betrieb, weitere Projekte sind beschlossen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "was": "3 bis 4 Mrd. US-Dollar Kosten dauerhaft einsparen bis Ende 2026",
+      "kategorie": "gewinn",
+      "kennzahl": "Strukturelle Kostensenkung",
+      "zielwert": "3–4 Mrd. USD",
+      "zahl": 4000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "In den Quartalsberichten 2026 nennt Chevron keinen Zwischenstand der Einsparungen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "was": "10 bis 15 Mrd. US-Dollar aus Verkäufen von Firmenteilen im Zeitraum bis 2028",
+      "kategorie": "sonstiges",
+      "kennzahl": "Erlöse aus Anlageverkäufen",
+      "zielwert": "10–15 Mrd. USD",
+      "zahl": 15000000000,
+      "einheit": "USD",
+      "zieljahr": 2028,
+      "ausgang": "rund 9 Mrd. USD von 2024 bis Januar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Bis Januar 2026 kamen schon rund 9 Mrd. US-Dollar zusammen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "was": "Danach jedes Jahr 1 bis 2 Mrd. US-Dollar aus Anlageverkäufen bis 2030",
+      "kategorie": "sonstiges",
+      "kennzahl": "Erlöse aus Anlageverkäufen pro Jahr",
+      "zielwert": "1–2 Mrd. USD pro Jahr",
+      "zahl": 2000000000,
+      "einheit": "USD pro Jahr",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Im 2. Quartal 2026 vereinbarte Chevron den Verkauf seines 50-%-Anteils an der Singapore Refining Company.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm",
+        "titel": "Chevron Form 10-Q for quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "CO2-Intensität des Portfolios auf 71 g CO2e pro Megajoule senken bis 2028",
+      "kategorie": "klima",
+      "kennzahl": "Portfolio Carbon Intensity",
+      "zielwert": "71 g CO2e/MJ",
+      "zahl": 71,
+      "einheit": "g CO2e/MJ",
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Jahresbericht steht kein aktueller Stand zu diesem Ziel.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "was": "Methan-Intensität 2 kg und Abfackel-Intensität 3 kg CO2e pro Barrel bis 2028",
+      "kategorie": "klima",
+      "kennzahl": "Methan-/Abfackel-Intensität Förderung",
+      "zielwert": "2 kg bzw. 3 kg CO2e/boe",
+      "zahl": 2,
+      "einheit": "kg CO2e/boe",
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Chevron nennt im Jahresbericht die Ziele, aber keinen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "was": "Kein routinemäßiges Abfackeln von Gas mehr bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "Routine-Abfackeln",
+      "zielwert": "null",
+      "zahl": 0,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Kein Fortschrittswert im Jahresbericht genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "was": "Netto-Null bei Förder-Emissionen (Scope 1 und 2) – früher bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Netto-Null Förderung",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "hinten",
+      "status_grund": "Chevron schreibt, es sei nicht auf Kurs und nenne 2050 nicht mehr als Zieljahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 19500000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Chevron plant 2027 Investitionen von 18,5 bis 19,5 Mrd. US-Dollar, davon rund 17 Mrd. im Fördergeschäft.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/chevron-announces-2027-capex-budget-230000187.html",
+        "titel": "Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion (Business Wire Pressemitteilung, via Yahoo Finance)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 2800000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Zusätzlich sind 2,4 bis 2,8 Mrd. US-Dollar Investitionen in Beteiligungen geplant (z. B. Venezuela, Chevron Phillips Chemical).",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/chevron-announces-2027-capex-budget-230000187.html",
+        "titel": "Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion (Business Wire Pressemitteilung, via Yahoo Finance)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Mehr als 1 Mrd. US-Dollar im Budget 2027 gehen in weniger CO2 und neue Energien.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/chevron-announces-2027-capex-budget-230000187.html",
+        "titel": "Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion (Business Wire Pressemitteilung, via Yahoo Finance)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 7000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "nächste fünf Jahre ab Oktober 2026",
+      "text": "Die Gemeinschaftsfirmen in Venezuela wollen in fünf Jahren 7 Mrd. US-Dollar investieren.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm",
+        "titel": "Chevron Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 3000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "4. Quartal 2026",
+      "text": "Chevron erwartet im 4. Quartal 2026 Aktienrückkäufe von 2,5 bis 3,0 Mrd. US-Dollar; vom 75-Mrd.-Programm sind 46,5 Mrd. genutzt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm",
+        "titel": "Chevron Form 10-Q for quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Jeff Gustavson wird neuer Finanzchef (CFO), Eimear Bonner übernimmt Öl, Produkte und Gas",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000188/cvx-20260930.htm",
+        "titel": "Chevron Form 8-K Item 5.02 - Officer elections (SEC)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "datum": "2027-01-07",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "CEO Mike Wirth beim Goldman Sachs Energie-Kongress (Webcast 9:20 Uhr US-Ostküste)",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/advisory-chevron-participate-keynote-fireside-133000691.html",
+        "titel": "Advisory: Chevron to Participate in Keynote Fireside at the Goldman Sachs Energy, CleanTech & Utilities Conference 2027 (Business Wire, via Yahoo Finance)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Start der zwei neuen Chemie-Großanlagen von Chevron Phillips Chemical (Texas und Katar) im 1. Halbjahr 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Orange, Texas (Golden Triangle Polymers)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Chemie-Großanlage von Chevron Phillips Chemical (51 %), Start im 1. Halbjahr 2027 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "land": "QA",
+      "ort": "Ras Laffan (Ras Laffan Petrochemical)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Petrochemie-Projekt mit 30 % Anteil von Chevron Phillips Chemical, Start im 1. Halbjahr 2027 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Permian Basin, West-Texas (Project Kilby)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "2,7-Gigawatt-Gaskraftwerk für ein Microsoft-Rechenzentrum; Genehmigung im Dezember 2026, erster Strom 2028 geplant.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/texas-clears-chevron-2-7-143004011.html",
+        "titel": "Texas Clears Chevron's 2.7-Gigawatt Gas Plant to Power Microsoft for 20 Years - Yahoo Finance",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "land": "IL",
+      "ort": "Nitzana-Gaspipeline (Israel nach Ägypten)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Pipeline für Gas aus Leviathan und Tamar nach Ägypten, Fertigstellung für 2028 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+        "titel": "Chevron Form 10-K for fiscal year 2025 (SEC)",
+        "datum": "2026-02-24"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

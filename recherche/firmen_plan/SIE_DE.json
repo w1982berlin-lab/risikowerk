@@ -1,0 +1,347 @@
+{
+  "ticker": "SIE.DE",
+  "name": "Siemens",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Vergleichbares Umsatzwachstum im Geschäftsjahr 2027 von 9 bis 11 % (ohne Healthineers)",
+      "kategorie": "wachstum",
+      "kennzahl": "vergleichbares Umsatzwachstum",
+      "zielwert": "9-11 %",
+      "zahl": 9,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: +8 %",
+      "status": "unklar",
+      "status_grund": "Ziel für GJ 2027 (Okt. 2026 bis Sept. 2027), erste Quartalszahlen kommen am 11.2.2027.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+        "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie (EPS pre PPA) im Geschäftsjahr 2027 von 10,20 bis 10,80 Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "EPS pre PPA",
+      "zielwert": "10,20-10,80 EUR",
+      "zahl": 10.2,
+      "einheit": "EUR je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026 vergleichbar ohne Healthineers: 9,27 EUR",
+      "status": "unklar",
+      "status_grund": "Ziel für GJ 2027 (Okt. 2026 bis Sept. 2027), erste Quartalszahlen kommen am 11.2.2027.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:48c339b7-26ef-48df-a351-e84896876d27/2026-q4-press-release-en.pdf",
+        "titel": "Siemens Press Release: Outstanding fiscal 2026 performance - Industrial AI to drive future growth",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Mehr Aufträge als Umsatz im Geschäftsjahr 2027 (Book-to-Bill über 1)",
+      "kategorie": "kunden",
+      "kennzahl": "Book-to-Bill",
+      "zielwert": "> 1",
+      "zahl": 1,
+      "einheit": "Verhältnis",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 1,30",
+      "status": "auf_kurs",
+      "status_grund": "Der Auftragsbestand ohne Healthineers lag Ende Sept. 2026 bei 103 Mrd. Euro.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "Gewinnmarge Digital Industries im Geschäftsjahr 2027 von 20 bis 22 %",
+      "kategorie": "marge",
+      "kennzahl": "Marge Digital Industries",
+      "zielwert": "20-22 %",
+      "zahl": 20,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ 2026: 20,9 %",
+      "status": "unklar",
+      "status_grund": "Ziel für GJ 2027 (Okt. 2026 bis Sept. 2027), erste Quartalszahlen kommen am 11.2.2027.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:64b5e0a6-c95f-4336-ad18-74aa6a4553ab/2026-q4-presentation-en.pdf",
+        "titel": "Siemens Q4 FY26 Presentation (Investor Relations)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Gewinnmarge Smart Infrastructure im Geschäftsjahr 2027 von 19,5 bis 20,5 %",
+      "kategorie": "marge",
+      "kennzahl": "Marge Smart Infrastructure",
+      "zielwert": "19,5-20,5 %",
+      "zahl": 19.5,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ 2026: 20,3 %",
+      "status": "unklar",
+      "status_grund": "Ziel für GJ 2027 (Okt. 2026 bis Sept. 2027), erste Quartalszahlen kommen am 11.2.2027.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:64b5e0a6-c95f-4336-ad18-74aa6a4553ab/2026-q4-presentation-en.pdf",
+        "titel": "Siemens Q4 FY26 Presentation (Investor Relations)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Gewinnmarge Mobility im Geschäftsjahr 2027 von 8 bis 10 %",
+      "kategorie": "marge",
+      "kennzahl": "Marge Mobility",
+      "zielwert": "8-10 %",
+      "zahl": 8,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ 2026: 9,5 %",
+      "status": "unklar",
+      "status_grund": "Ziel für GJ 2027 (Okt. 2026 bis Sept. 2027), erste Quartalszahlen kommen am 11.2.2027.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:64b5e0a6-c95f-4336-ad18-74aa6a4553ab/2026-q4-presentation-en.pdf",
+        "titel": "Siemens Q4 FY26 Presentation (Investor Relations)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Kapitalrendite (ROCE) im Geschäftsjahr 2027 im Zielband von 15 bis 20 %",
+      "kategorie": "rendite",
+      "kennzahl": "ROCE",
+      "zielwert": "15-20 %",
+      "zahl": 15,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026 ohne Healthineers und Siemens Energy: 17,6 %",
+      "status": "auf_kurs",
+      "status_grund": "Vergleichbar lag der ROCE im GJ 2026 schon bei 17,6 %, also im Zielband.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "Verschuldung (Industrial net debt / EBITDA) im Geschäftsjahr 2027 deutlich unter 1,5",
+      "kategorie": "schulden",
+      "kennzahl": "Industrial net debt / EBITDA",
+      "zielwert": "< 1,5",
+      "zahl": 1.5,
+      "einheit": "Verhältnis",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ 2026: 0,3x",
+      "status": "auf_kurs",
+      "status_grund": "Nach dem Healthineers-Spin-off soll Healthineers rund 12 Mrd. Euro Schulden an Siemens zurückzahlen.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß Scope 1 und 2 bis 2030 um 90 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Scope 1+2 vs. 2019",
+      "zielwert": "-90 %",
+      "zahl": 90,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026: -69 %",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 lag der Rückgang schon bei 69 % gegenüber 2019.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "Strom bis 2030 zu 100 % aus erneuerbaren Quellen",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Ökostrom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026: 87 %",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 kamen schon 87 % des Stroms aus erneuerbaren Quellen.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß Scope 3 bis 2030 um 30 % senken",
+      "kategorie": "klima",
+      "kennzahl": "Scope-3-Emissionen",
+      "zielwert": "-30 %",
+      "zahl": 30,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026: -1 %",
+      "status": "hinten",
+      "status_grund": "Im GJ 2026 lag der Rückgang erst bei 1 %.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Netto-Null",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Langfristziel; die Zwischenziele bis 2030 sind teils weit (Scope 1+2), teils hinten (Scope 3).",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "Aktienrückkauf von bis zu 6 Mrd. Euro bis spätestens 31.7.2031",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Rückkaufvolumen",
+      "zielwert": "bis zu 6 Mrd. EUR",
+      "zahl": 6000000000,
+      "einheit": "EUR",
+      "zieljahr": 2031,
+      "ausgang": "Start 1.7.2026",
+      "status": "auf_kurs",
+      "status_grund": "Seit dem Start im Juli 2026 wurden bis zum 30.9.2026 schon 1,7 Mrd. Euro zurückgekauft.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:64b5e0a6-c95f-4336-ad18-74aa6a4553ab/2026-q4-presentation-en.pdf",
+        "titel": "Siemens Q4 FY26 Presentation (Investor Relations)",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 6000000000,
+      "waehrung": "EUR",
+      "jahr": 2031,
+      "zeitraum": "1.7.2026 bis spätestens 31.7.2031",
+      "text": "Neues Aktienrückkaufprogramm von bis zu 6 Mrd. Euro, Start am 1. Juli 2026, Ende spätestens am 31. Juli 2031.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": 4200000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "für GJ 2026, Zahlung nach HV am 11.2.2027",
+      "text": "Vorgeschlagene Dividende von 5,50 Euro je Aktie, insgesamt rund 4,2 Mrd. Euro Ausschüttung.",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
+        "datum": "2026-11-30"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
+        "titel": "Financial Calendar of Siemens AG (Investor Relations)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-02-11",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung in der Olympiahalle München (u. a. Abstimmung über Healthineers-Spin-off)",
+      "quelle": {
+        "url": "https://www.siemens.com/en-us/company/investor-relations/annual-shareholder-meeting/",
+        "titel": "Annual Shareholders' Meeting of Siemens AG 2027",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-30",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Abspaltung von 34,1 % an Siemens Healthineers soll wirksam werden (1 Healthineers-Aktie je 2 Siemens-Aktien)",
+      "quelle": {
+        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:8698ddff-309c-47c0-8d2e-c389a3fb6a52/261210-press-release-en.pdf",
+        "titel": "Siemens and Siemens Healthineers conclude spin-off agreement",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "datum": "2027-05-13",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
+        "titel": "Financial Calendar of Siemens AG (Investor Relations)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-08-05",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
+        "titel": "Financial Calendar of Siemens AG (Investor Relations)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-11-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2027",
+      "quelle": {
+        "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
+        "titel": "Financial Calendar of Siemens AG (Investor Relations)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Pendergrass, Jackson County (Georgia)",
+      "art": "werk",
+      "betrag": 185000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Neues Werk für elektrische Komponenten mit 1.400 Arbeitsplätzen; die endgültigen Genehmigungen stehen noch aus.",
+      "quelle": {
+        "url": "https://www.ajc.com/business/2026/08/electrical-component-maker-siemens-announces-new-georgia-facility/",
+        "titel": "$185M power equipment facility with 1,400 jobs announced for Georgia (Atlanta Journal-Constitution)",
+        "datum": "2026-08-07"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "ticker": "601988.SS",
+  "name": "Bank of China",
+  "stand": "2026-12-28",
+  "kurzprofil": "Die Bank of China ist eine der vier großen Staatsbanken Chinas und die internationalste davon (viele Auslandsfilialen, Devisen- und Handelsfinanzierung). Geld verdient sie vor allem mit Zinsen aus Krediten und mit Gebühren im Auslands- und Devisengeschäft.",
+  "interessen": [
+    "Auslandsgeschäft und Yuan-Internationalisierung",
+    "Finanzierung für chinesische Firmen im Ausland",
+    "Klimafinanzierung",
+    "Kreditkarten für bessere Kunden",
+    "verlustabsorbierende Anleihen (TLAC)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 0,
+      "text": "Keine festen Zahlenziele gefunden. Die Bank will chinesische Firmen im Ausland begleiten und den Yuan international stärken, z. B. 120 Mrd. Yuan Finanzierung für Malaysia über fünf Jahre.",
+      "quellen": [
+        {
+          "url": "https://www.boc.cn/aboutboc/bi1/202612/t20261223_25714514.html",
+          "titel": "圆满收官！中国银行2026年全球人民币国际使用系列路演覆盖五大洲 (Bank of China: weltweite Roadshow zur Nutzung des Yuan)",
+          "datum": "2026-12-23"
+        },
+        {
+          "url": "https://www.boc.cn/aboutboc/bi1/202612/t20261222_25714515.html",
+          "titel": "接续奋斗“十五五”｜科技赋能 阳光护航 中国银行助力企业稳健出海 (Bank of China: Unterstützung chinesischer Firmen im Ausland)",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://news.cgtn.com/news/2026-11-18/VHJhbnNjcmlwdDkzMzY2/index.html",
+          "titel": "Shared Future for Asia Pacific: Bank of China hosts Go-Global Alliance conference to support Chinese enterprises - CGTN",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://theedgemalaysia.com/node/828990",
+          "titel": "Bank of China Group to provide 120 bil yuan financing support to Malaysia over five years - The Edge Malaysia",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten 2026 stiegen die Erträge um 7,1 % auf 526,8 Mrd. Yuan und der Gewinn für die Aktionäre um 5,5 % auf 187,5 Mrd. Yuan. Chinas große Banken profitierten von stabileren Zinsmargen, die Gebühren blieben schwach.",
+      "quellen": [
+        {
+          "url": "https://www.boc.cn/investor/ir3/202610/t20261030_25701539.html",
+          "titel": "中国银行 2026年第三季度报告（H股）(Bank of China Q3-Bericht 2026)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-10-30/china-s-mega-banks-report-profit-jumps-as-margins-recover",
+          "titel": "China’s Mega Banks Report Profit Jumps as Margins Recover - Bloomberg.com",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://asianbankingandfinance.net/retail-banking/in-focus/china-big-4-banks-grow-profit-interest-income-despite-weak-fees",
+          "titel": "China Big 4 banks grow profit on interest income despite weak fees - Asian Banking & Finance",
+          "datum": "2026-11-05"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu großen eigenen Investitionsprogrammen gefunden.",
+      "quellen": []
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein aktueller Chefwechsel gefunden. Der frühere Vizepräsident Lin Jingzhen wurde wegen Bestechung zu 13 Jahren Haft verurteilt.",
+      "quellen": [
+        {
+          "url": "https://global.chinadaily.com.cn/a/202611/18/WS6afd78cfe4b03ebf8519d3b4.html",
+          "titel": "Ex-Bank of China vice-president sentenced to 13 years for bribery - China Daily Global Edition",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.zaobao.com.sg/en/news/china/former-bank-china-vice-president-lin-jingzhen-jailed-13-years-bribery",
+          "titel": "Former Bank of China vice-president Lin Jingzhen jailed for 13 years for bribery - 联合早报",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "Keine Übernahmen oder Verkäufe gefunden.",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "Nichts Belastbares zu Stellenabbau oder Einstellungen gefunden.",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Die Bank listete Anleihen in Luxemburg (u. a. 300 Mio. Euro grün) und in Dubai (2 Mrd. Offshore-Yuan), eröffnete in Sri Lanka die erste Yuan-Clearingbank und baut Premium-Kreditkarten aus.",
+      "quellen": [
+        {
+          "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1bf62ce4b03ebf851a1baa.html",
+          "titel": "Bank of China lists dual-currency bonds on LuxSE, marking new milestone in four-decade partnership - China Daily",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.wam.ae/en/article/c31xc1b-nasdaq-dubai-welcomes-bank-china-dubai-branch%E2%80%99s",
+          "titel": "Nasdaq Dubai welcomes Bank of China Dubai Branch’s CNH2 billion Yulan Bond listing - www.wam.ae",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.ft.lk/top-story/Bank-of-China-Colombo-branch-launches-as-Sri-Lanka-s-first-RMB-clearing-bank/26-798850",
+          "titel": "Bank of China Colombo branch launches as Sri Lanka’s first RMB clearing bank - Daily FT",
+          "datum": "2026-10-19"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1008348753/what-signal-is-this-bank-of-china-and-postal-savings",
+          "titel": "What signal is this? Bank of China and Postal Savings Bank of China are ramping up their premium credit card businesses, following a collective reduction in credit limits by major banks' credit card divisions. - Moomoo",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Die Bank zahlte eine Zwischendividende von 0,119 Yuan je Aktie (zusammen 38,3 Mrd. Yuan) und gab TLAC-Anleihen über 36 Mrd. Yuan aus. Die Pariser Filiale ist die größte Nicht-EU-Bank in Frankreich.",
+      "quellen": [
+        {
+          "url": "https://pic.bankofchina.com/bocappd/report/202612/P020261205754547080023.pdf",
+          "titel": "中国银行 2026年半年度A股分红派息实施公告 (Bank of China: Zwischendividende)",
+          "datum": "2026-12-05"
+        },
+        {
+          "url": "https://finance.biggo.com/news/4c4bcec5-8f7c-4dfa-8240-6fcb91ce6745",
+          "titel": "Bank of China and Bank of Communications Announce Interim Dividends on Same Day, Combined Payouts Near 53.2 Billion Yuan - BigGo Finance",
+          "datum": "2026-12-06"
+        },
+        {
+          "url": "https://www.yicaiglobal.com/news/bank-of-china-paris-branch-becomes-largest-non-eu-bank-in-france",
+          "titel": "Bank of China Paris Branch Becomes Largest Non-EU Bank in France - Yicai Global",
+          "datum": "2026-11-18"
+        },
+        {
+          "url": "https://www.boc.cn/investor/ir5/202611/t20261126_25707767.html",
+          "titel": "中国银行 关于2026年总损失吸收能力非资本债券（第三期）发行完毕的公告 (Bank of China: TLAC-Anleihe Serie 3)",
+          "datum": "2026-11-26"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Ein Ex-Vizepräsident wurde wegen Bestechung zu 13 Jahren Haft verurteilt. Strafen gegen die Bank selbst wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://global.chinadaily.com.cn/a/202611/18/WS6afd78cfe4b03ebf8519d3b4.html",
+          "titel": "Ex-Bank of China vice-president sentenced to 13 years for bribery - China Daily Global Edition",
+          "datum": "2026-11-18"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Die Bank hängt stark von Chinas Wirtschaft und dem Staat als Eigentümer ab. Analysten fragen, ob versteckte faule Kredite im System später die Kosten erhöhen.",
+      "quellen": [
+        {
+          "url": "https://simplywall.st/stocks/hk/banks/hkg-3988/bank-of-china-shares/news/bank-of-china-sehk3988-stock-can-q3-earnings-ease-loan-strai",
+          "titel": "Bank of China (SEHK:3988) Stock Can Q3 Earnings Ease Loan Strain - Simply Wall St",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": 0,
+      "text": "Die Ratingagentur Fitch bestätigte das Rating 'A' der Bank. Weitere politische Ereignisse speziell für die Bank wurden nicht gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.moomoo.com/news/post/1002589092/fitch-affirms-bank-of-china-s-long-term-idr-at",
+          "titel": "Fitch Affirms Bank of China's Long-Term IDR at 'A' - Moomoo",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Regionale Banken wie die Bank of Jiangsu senken die Einlagenzinsen; die großen Staatsbanken haben ihre Sätze noch nicht geändert. Zu KI bei der Bank wurde nichts Belastbares gefunden.",
+      "quellen": [
+        {
+          "url": "https://finance.biggo.com/news/1f0cc029-5ae0-469b-8d07-752646f3d20d",
+          "titel": "China's Bank of Jiangsu Leads Wave of Deposit Rate Cuts by Regional Small and Mid-Sized Lenders, Three-Year Rate Falls to 1.6% - BigGo Finance",
+          "datum": "2026-12-04"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": null,
+      "text": "Die Bank veröffentlicht keine Prognose; nichts Belastbares gefunden.",
+      "quellen": []
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "JPMorgan hob das Kursziel auf 7 HKD ('Overweight'), HSBC passte es auf 7,10 HKD an.",
+      "quellen": [
+        {
+          "url": "https://www.moomoo.com/news/post/1001826285/jpmorgan-raises-target-price-for-bank-of-china-03988-to",
+          "titel": "JPMorgan: Raises target price for Bank of China (03988) to HK$7, maintains \"Overweight\" rating - Moomoo",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1003946601/hsbc-adjusts-bank-of-china-s-price-target-to-hk",
+          "titel": "HSBC Adjusts Bank of China's Price Target to HK$7.10 - Moomoo",
+          "datum": "2026-11-08"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Stabile Staatsbank mit gutem Rating, starkem Auslandsnetz und leicht steigendem Gewinn (+5,5 % in neun Monaten). Dagegen stehen die Abhängigkeit von Chinas Wirtschaft und mögliche versteckte Kreditrisiken.",
+      "quellen": [
+        {
+          "url": "https://www.boc.cn/investor/ir3/202610/t20261030_25701539.html",
+          "titel": "中国银行 2026年第三季度报告（H股）(Bank of China Q3-Bericht 2026)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1002589092/fitch-affirms-bank-of-china-s-long-term-idr-at",
+          "titel": "Fitch Affirms Bank of China's Long-Term IDR at 'A' - Moomoo",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://simplywall.st/stocks/hk/banks/hkg-3988/bank-of-china-shares/news/bank-of-china-sehk3988-stock-can-q3-earnings-ease-loan-strai",
+          "titel": "Bank of China (SEHK:3988) Stock Can Q3 Earnings Ease Loan Strain - Simply Wall St",
+          "datum": "2026-10-31"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "26 Google-Links durch Original-URLs ersetzt; Q3-Bericht 2026 und Pflichtmitteilungen (Dividende, TLAC) der Bank als Primärquellen ergänzt und Zahlen eingesetzt. Fremdquellen zu ICBC/ABC und nicht belegte Aussagen entfernt.",
+    "gestrichen": [
+      "ziele_erreicht: 'Bank-spezifische Zahlen nur indirekt' – ersetzt durch Zahlen aus dem Q3-Bericht; Reuters-Link (ICBC-Artikel, nicht abrufbar) entfernt",
+      "abhaengigkeit: China-Daily-Artikel vom 25.12. betrifft ICBC und Agricultural Bank, nicht Bank of China",
+      "politik: 'Zentralbank warnt vor Risiken am Anleihemarkt; Zinssenkungen drücken die Marge' – Quelle (NDTV Profit) nicht abrufbar und nicht bankspezifisch",
+      "konkurrenz_ki: 'Wettbewerb um Kunden bleibt hart' – so nicht in der Quelle; dort: große Staatsbanken haben Zinsen nicht geändert",
+      "gesamturteil: 'mögliche Zinssenkungen' – nicht belegt"
+    ]
+  }
+}

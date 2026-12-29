@@ -1,0 +1,89 @@
+{
+  "ticker": "COST",
+  "name": "Costco",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Im Rest des Geschäftsjahres 2027 noch 21 neue Lagerhallen eröffnen (davon 2 Umzüge)",
+      "kategorie": "wachstum",
+      "kennzahl": "Neue Lagerhallen",
+      "zielwert": "21 weitere",
+      "zahl": 21,
+      "einheit": "Lagerhallen",
+      "zieljahr": 2027,
+      "ausgang": "1. Quartal GJ 2027: 12 neue Lagerhallen eröffnet (davon 3 Umzüge)",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal eröffnete Costco 12 neue Lagerhallen, im Vorjahresquartal waren es nur 8.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+        "titel": "Costco Wholesale Corporation – Quarterly Report (Form 10-Q) for the quarter ended November 22, 2026",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "was": "Aktienrückkauf von bis zu 4 Mrd. US-Dollar bis November 2030",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Rückkaufvolumen",
+      "zielwert": "bis 4 Mrd. USD",
+      "zahl": 4000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Neues Programm seit 10.11.2026 (altes Programm von Januar 2023 ersetzt)",
+      "status": "auf_kurs",
+      "status_grund": "Das Programm hat gerade begonnen; am 22.11.2026 waren noch 3,98 Mrd. US-Dollar offen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+        "titel": "Costco Wholesale Corporation – Quarterly Report (Form 10-Q) for the quarter ended November 22, 2026",
+        "datum": "2026-12-16"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 7500000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (bis Ende August 2027)",
+      "text": "Costco will im Geschäftsjahr 2027 rund 7,5 Mrd. US-Dollar investieren, vor allem in neue und umgebaute Lagerhallen, Logistik und Online-Geschäft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+        "titel": "Costco Wholesale Corporation – Quarterly Report (Form 10-Q) for the quarter ended November 22, 2026",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 4000000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "zeitraum": "10.11.2026 bis November 2030",
+      "text": "Der Verwaltungsrat genehmigte ein neues Rückkaufprogramm über 4 Mrd. US-Dollar, das bis November 2030 läuft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+        "titel": "Costco Wholesale Corporation – Quarterly Report (Form 10-Q) for the quarter ended November 22, 2026",
+        "datum": "2026-12-16"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-21",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027 (online, 14:00 Uhr Pazifik-Zeit)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm",
+        "titel": "Costco Wholesale Corporation – Notice of Annual Meeting of Shareholders and Proxy Statement (DEF 14A)",
+        "datum": "2026-12-09"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

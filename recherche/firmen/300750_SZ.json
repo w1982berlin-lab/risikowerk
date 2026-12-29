@@ -1,0 +1,261 @@
+{
+  "ticker": "300750.SZ",
+  "name": "CATL",
+  "stand": "2026-12-28",
+  "kurzprofil": "CATL (Contemporary Amperex Technology) aus China ist der weltgrößte Hersteller von Batterien für Elektroautos und Energiespeicher. Geld verdient die Firma vor allem mit dem Verkauf von Akkuzellen und -systemen an Autohersteller und Stromspeicher-Projekte.",
+  "interessen": [
+    "Akkus für Elektroautos",
+    "Energiespeicher für Stromnetze",
+    "Natrium-Ionen-Batterien",
+    "Akkutausch-Stationen",
+    "Werke im Ausland (Ungarn, Indonesien)"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "CATL will eine führende 'Null-Emissions-Technologiefirma' werden und mit der Strategie 'All-Domain Growth' auch Schiffe und Flugtaxis (eVTOL) elektrifizieren sowie KI-Rechenzentren mit Speichern versorgen. Natrium-Ionen-Akkus sollen ab 2026 breiter genutzt werden; Ende 2025 waren 321 GWh neue Kapazität im Bau.",
+      "quellen": [
+        {
+          "url": "https://www.catl.com/en/news/6773.html",
+          "titel": "Zero-Carbon Technology Powers “All-Domain Growth”: CATL Releases 2025 Annual Report - CATL (Pressemitteilung)",
+          "datum": "2026-03-10"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "In den ersten neun Monaten 2026 stieg der Umsatz um 56,19 % auf 442,14 Mrd. Yuan und der Nettogewinn um 31,60 % auf 64,53 Mrd. Yuan. Im 3. Quartal wuchs der Gewinn nur um 14,54 % und lag 5,77 % unter dem Vorquartal; die Bruttomarge der neun Monate sank von 25,31 % auf 22,72 %.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102001315.pdf",
+          "titel": "2026 Third Quarterly Report - CATL via HKEXnews (Börsenmitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://cnevpost.com/2026/10/20/catl-q3-2026-earnings/",
+          "titel": "CATL Q3 net profit reaches $3.16 billion, with growth trailing revenue - CnEVPost",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Die Forschungsausgaben stiegen in neun Monaten um 22,89 % auf 18,52 Mrd. Yuan. Im Dezember eröffnete CATL mit Partnern ein Batteriewerk in Indonesien (erste Stufe 6,9 GWh); das Gesamtprojekt vom Nickelabbau bis zum Recycling soll fast 6 Mrd. US-Dollar kosten.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102001315.pdf",
+          "titel": "2026 Third Quarterly Report - CATL via HKEXnews (Börsenmitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://cnevpost.com/2026/10/20/catl-q3-2026-earnings/",
+          "titel": "CATL Q3 net profit reaches $3.16 billion, with growth trailing revenue - CnEVPost",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.catl.com/en/news/7101.html",
+          "titel": "CATL and Partners Celebrate Inauguration of Indonesia Battery Plant - CATL (Pressemitteilung)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Gründer Robin Zeng ist weiter Chairman und CEO von CATL.",
+      "quellen": [
+        {
+          "url": "https://www.catl.com/en/news/7083.html",
+          "titel": "Dr. Robin Zeng Highlights Innovation and Cooperation at 2026 APEC CEO Summit - CATL (Pressemitteilung)",
+          "datum": "2026-11-17"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "keine belastbare Meldung gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "CATL hat die ersten Natrium-Ionen-Stromspeicher in China ausgeliefert, die Systeme sind in Serienfertigung. Mit NIO vereinbarte CATL im Dezember eine engere Zusammenarbeit bei großen Rundzellen, Akkutausch und langlebigen Batterien.",
+      "quellen": [
+        {
+          "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/",
+          "titel": "CATL ships its first sodium-ion storage systems in China - ESS News",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.catl.com/en/news/7102.html",
+          "titel": "CATL and NIO Deepen Strategic Cooperation Across Multiple Areas - CATL (Pressemitteilung)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Die Aktie fiel am 25. November in Hongkong um 12 % und lag damit 42 % unter Jahresbeginn; nach Berichten über eine Produktionskürzung sank der Börsenwert unter 1 Billion Yuan. Im Dezember verklagte CATL das US-Verteidigungsministerium und eröffnete das Werk in Indonesien.",
+      "quellen": [
+        {
+          "url": "https://www.briefs.co/news/catl-shares-sink-12-in-hong-kong-as-profit-worries-and-delev/",
+          "titel": "CATL Shares Sink 12% in Hong Kong as Profit Worries and Deleveraging Bite - Briefs Finance",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.scmp.com/business/climate-and-energy/article/3375822/chinas-catl-faces-trillion-yuan-question-how-win-back-investor-confidence",
+          "titel": "China's CATL faces a trillion-yuan question: how to win back investor confidence - South China Morning Post",
+          "datum": "2026-11-26"
+        },
+        {
+          "url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/",
+          "titel": "CATL sues Pentagon to overturn military designation, calling it arbitrary and unlawful - CnEVPost",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.catl.com/en/news/7101.html",
+          "titel": "CATL and Partners Celebrate Inauguration of Indonesia Battery Plant - CATL (Pressemitteilung)",
+          "datum": "2026-12-09"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "CATL hat Mitte Dezember vor einem US-Bundesgericht in Washington Klage gegen das US-Verteidigungsministerium eingereicht, um die Einstufung als 'chinesische Militärfirma' aufzuheben. Andere chinesische Firmen wie Alibaba und WuXi AppTec erreichten mit ähnlichen Klagen vorläufige Verfügungen.",
+      "quellen": [
+        {
+          "url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/",
+          "titel": "CATL sues Pentagon to overturn military designation, calling it arbitrary and unlawful - CnEVPost",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "CATL hängt stark von chinesischen Autoherstellern ab, die zunehmend auch günstigere Batterien anderer Hersteller kaufen. Forderungen (+47,78 %) und Lagerbestände (+53,15 %) stiegen bis Ende September stark, der operative Mittelzufluss sank um 23,60 %.",
+      "quellen": [
+        {
+          "url": "https://www.briefs.co/news/catl-shares-sink-12-in-hong-kong-as-profit-worries-and-delev/",
+          "titel": "CATL Shares Sink 12% in Hong Kong as Profit Worries and Deleveraging Bite - Briefs Finance",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102001315.pdf",
+          "titel": "2026 Third Quarterly Report - CATL via HKEXnews (Börsenmitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://cnevpost.com/2026/10/20/catl-q3-2026-earnings/",
+          "titel": "CATL Q3 net profit reaches $3.16 billion, with growth trailing revenue - CnEVPost",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "In den USA steht CATL auf der Pentagon-Liste 'chinesischer Militärfirmen'. Ein vom Repräsentantenhaus beschlossenes Gesetz könnte chinesische Fahrzeugtechnik für 15 Jahre verbieten und auch die Zusammenarbeit von Ford mit CATL treffen; der Senat hat noch nicht zugestimmt.",
+      "quellen": [
+        {
+          "url": "https://carnewschina.com/2026/12/10/us-chinese-car-ban-bill-clears-house-testing-fords-catl-deal-and-waymos-zeekr-robotaxis/",
+          "titel": "US Chinese car ban bill clears House, testing Ford's CATL deal and Waymo's Zeekr robotaxis - CarNewsChina",
+          "datum": "2026-12-10"
+        },
+        {
+          "url": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/",
+          "titel": "CATL sues Pentagon to overturn military designation, calling it arbitrary and unlawful - CnEVPost",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "CATL ist Weltmarktführer mit 39,4 % Anteil an Autobatterien (Januar bis August, laut SNE Research), vor BYD mit 15,1 %. Der Markt fürchtet aber, dass kleinere chinesische Hersteller Anteile abnehmen und die Gewinne drücken.",
+      "quellen": [
+        {
+          "url": "https://cnevpost.com/2026/10/20/catl-q3-2026-earnings/",
+          "titel": "CATL Q3 net profit reaches $3.16 billion, with growth trailing revenue - CnEVPost",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.briefs.co/news/catl-shares-sink-12-in-hong-kong-as-profit-worries-and-delev/",
+          "titel": "CATL Shares Sink 12% in Hong Kong as Profit Worries and Deleveraging Bite - Briefs Finance",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Eine Zahlen-Prognose veröffentlicht CATL nicht; die Firma setzt auf mehr Kapazität, Energiespeicher und Natrium-Ionen-Akkus. Laut Bloomberg Intelligence sorgt sich der Markt um schwächere Gewinne der Batteriebranche bis 2027.",
+      "quellen": [
+        {
+          "url": "https://www.catl.com/en/news/6773.html",
+          "titel": "Zero-Carbon Technology Powers “All-Domain Growth”: CATL Releases 2025 Annual Report - CATL (Pressemitteilung)",
+          "datum": "2026-03-10"
+        },
+        {
+          "url": "https://www.briefs.co/news/catl-shares-sink-12-in-hong-kong-as-profit-worries-and-delev/",
+          "titel": "CATL Shares Sink 12% in Hong Kong as Profit Worries and Deleveraging Bite - Briefs Finance",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 1,
+      "text": "Pacific Securities bestätigte nach den Q3-Zahlen 'Kaufen'; laut Zheng Quan Zhi Xing gaben in 90 Tagen 24 von 29 Instituten 'Kaufen'. J.P. Morgan bleibt bei 'Halten' mit Kursziel 420 HK-Dollar.",
+      "quellen": [
+        {
+          "url": "https://wap.stockstar.com/detail/RB2026112500008832",
+          "titel": "太平洋：给予宁德时代买入评级 - 证券之星",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/CTATF/pressreleases/8722089/jp-morgan-sticks-to-their-hold-rating-for-contemporary-amperex-technology-co-limited-class-h-3750/",
+          "titel": "J.P. Morgan Sticks to Their Hold Rating for Contemporary Amperex Technology Co., Limited Class H (3750) - The Globe and Mail (TipRanks)",
+          "datum": "2026-11-07"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "CATL wächst stark, bleibt klarer Weltmarktführer und investiert viel in neue Technik und Werke. Dagegen stehen sinkende Margen, ein Kursrutsch von über 40 % in diesem Jahr, wachsende Konkurrenz und politische Risiken in den USA.",
+      "quellen": [
+        {
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102001315.pdf",
+          "titel": "2026 Third Quarterly Report - CATL via HKEXnews (Börsenmitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://cnevpost.com/2026/10/20/catl-q3-2026-earnings/",
+          "titel": "CATL Q3 net profit reaches $3.16 billion, with growth trailing revenue - CnEVPost",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.briefs.co/news/catl-shares-sink-12-in-hong-kong-as-profit-worries-and-delev/",
+          "titel": "CATL Shares Sink 12% in Hong Kong as Profit Worries and Deleveraging Bite - Briefs Finance",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://carnewschina.com/2026/12/10/us-chinese-car-ban-bill-clears-house-testing-fords-catl-deal-and-waymos-zeekr-robotaxis/",
+          "titel": "US Chinese car ban bill clears House, testing Ford's CATL deal and Waymo's Zeekr robotaxis - CarNewsChina",
+          "datum": "2026-12-10"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Zahlen mit dem HKEX-Quartalsbericht, CATL-Mitteilungen und Artikeln abgeglichen (Yuan-Werte aus RMB-Tausend umgerechnet). Nicht abrufbare Energy-Storage.News-Quellen ersetzt; Klage-Details an CnEVPost angepasst.",
+    "gestrichen": [
+      "Energy-Storage.News (Indonesien-Werk, Pentagon-Klage) – nicht abrufbar (403); ersetzt durch CATL-Mitteilung bzw. CnEVPost",
+      "'Klage am 18. Dezember' – laut CnEVPost am Donnerstag (Ortszeit Washington) eingereicht; Datum entschärft",
+      "'Ähnliche Klagen hatten gemischten Erfolg' – Quelle nennt nur Erfolge (Alibaba, WuXi AppTec), umformuliert",
+      "'Fords Batteriewerk nutzt CATL-Technik in Lizenz' – Detail nicht in der Quelle, entschärft",
+      "'18,5 Mrd. Yuan' Forschung, '442,1'/'64,5' – auf Quellwerte 18,52/442,14/64,53 präzisiert",
+      "Indonesien-Mitteilung als Quelle für 'ziele' – stützt die Aussage nicht, entfernt"
+    ]
+  }
+}

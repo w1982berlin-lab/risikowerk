@@ -1,0 +1,263 @@
+{
+  "ticker": "SCCO",
+  "name": "Southern Copper",
+  "stand": "2026-12-28",
+  "kurzprofil": "Southern Copper ist einer der größten Kupferproduzenten der Welt mit Minen, Hütten und Raffinerien in Mexiko und Peru. Die Firma gehört zu rund 89 % der Grupo México und verdient vor allem mit Kupfer, dazu mit Molybdän, Zink und Silber.",
+  "interessen": [
+    "Kupfer-Wachstum auf 1,6 Mio. Tonnen",
+    "Tía María (Peru)",
+    "El Pilar (Mexiko)",
+    "niedrige Förderkosten",
+    "hohe Dividenden"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Southern Copper will die Kupferproduktion langfristig auf 1,6 Mio. Tonnen im Jahr steigern. Mit Tía María und El Pilar soll die Marke von 1 Mio. Tonnen überschritten werden; in Peru allein sind laut Firma bis 2030/31 rund 900.000 Tonnen möglich.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.riotimesonline.com/southern-copper-peru-900000-tonnes-copper-plan/",
+          "titel": "Southern Copper Eyes 900,000 Tonnes in Peru - The Rio Times",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal 2026 gab es Rekorde: Umsatz 4,7 Mrd. US-Dollar (+39,1 %) und Gewinn 1,8 Mrd. US-Dollar (+62,7 %), vor allem dank höherer Metallpreise. Die Kupfermenge lag nach neun Monaten aber 2,9 % unter Vorjahr; für 2026 erwartet die Firma 918.000 Tonnen, 0,7 % über Plan.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Das Investitionsprogramm für dieses Jahrzehnt liegt bei über 15 Mrd. US-Dollar, davon bis zu 10,3 Mrd. für Projekte in Peru. In neun Monaten 2026 wurden 1,38 Mrd. US-Dollar investiert (+52,9 %); Tía María war Ende September zu 49,6 % fertig.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/commodities/articles/southern-coppers-investment-plan-drive-130600396.html",
+          "titel": "Will Southern Copper's Investment Plan Drive Production Growth? - Yahoo Finance (Zacks)",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "CEO Oscar González Rocha starb im April 2026 überraschend. Inzwischen führt Leonardo Contreras Lerdo de Tejada die Firma als CEO; Chairman bleibt Germán Larrea (Grupo México).",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-southern-copper-scco-down-130425671.html",
+          "titel": "Why Southern Copper (SCCO) Is Down 5.1% After Sudden CEO Death And Leadership Uncertainty - Yahoo Finance (Simply Wall St)",
+          "datum": "2026-04-22"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Keine großen Übernahmen oder Verkäufe gemeldet. Die Firma wächst aus eigenen Projekten und erkundet z. B. in Argentinien das Gold-Silber-Projekt La Esperanza.",
+      "quellen": [
+        {
+          "url": "https://www.rionegro.com.ar/energia/mineria-en-rio-negro-southern-copper-avanza-con-el-proyecto-de-oro-y-plata-la-esperanza-4841133/",
+          "titel": "Minería en Río Negro: Southern Copper avanza con el proyecto de oro y plata La Esperanza - Diario Río Negro",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 1,
+      "text": "Für den Bau von Tía María wurden bis Ende September 6.817 neue Stellen geschaffen; insgesamt sollen es in der Bauphase rund 7.000 sein. Von einem Stellenabbau ist nichts bekannt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Tía María (120.000 Tonnen Kupfer pro Jahr) soll im 1. Halbjahr 2028 starten. Beim neuen Projekt El Pilar in Mexiko (36.000 Tonnen Kupfer pro Jahr, 551 Mio. US-Dollar) begannen im September die Arbeiten, die Produktion soll 2029 starten.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Trotz Rekordquartal fiel die Aktie stark: seit dem 12. November rund 19 % im Minus, Mitte Dezember nahe dem tiefsten Stand seit einem Jahr und mehr als ein Drittel unter dem Hoch vom August. Grund ist vor allem der schwächere Kupfermarkt.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-southern-copper-stock-falling-113706097.html",
+          "titel": "Why Is Southern Copper Stock Falling? - Yahoo Finance (Trefis)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Gegen das Projekt Tía María laufen sieben Klagen in Peru, die unter anderem die Umweltgenehmigung und den Bau stoppen wollen. Dazu kommen alte Arbeits- und Umweltverfahren in Peru und Mexiko.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Kupfer machte im 3. Quartal 74 % des Umsatzes aus – Gewinn und Dividende hängen direkt am Kupferpreis. Die Firma ist zu 88,9 % im Besitz der Grupo México und arbeitet nur in Mexiko und Peru.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-southern-copper-stock-falling-113706097.html",
+          "titel": "Why Is Southern Copper Stock Falling? - Yahoo Finance (Trefis)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Mexiko hat das Bergbaugesetz verschärft: Konzessionen laufen nur noch 30 statt 50 Jahre, dazu kommen Auflagen bei Wasser und Abgaben an indigene Gemeinden. In Peru bedrohen illegale Bergleute das Projekt Los Chancas.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Southern Copper gehört zu den günstigsten Produzenten: Die Kosten je Pfund Kupfer lagen nach Abzug der Nebenprodukte im 3. Quartal bei nur 0,09 US-Dollar. Ein KI-Risiko gibt es für das Geschäft kaum; Kupfer profitiert eher von Stromnetzen und Rechenzentren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2026 erwartet die Firma 918.000 Tonnen Kupfer, 29.000 Tonnen Molybdän und 24 Mio. Unzen Silber. Größeres Mengenwachstum kommt erst mit Tía María ab 2028; eine Zahl für 2027 gibt es noch nicht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://www.riotimesonline.com/southern-copper-peru-900000-tonnes-copper-plan/",
+          "titel": "Southern Copper Eyes 900,000 Tonnes in Peru - The Rio Times",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "JPMorgan hob die Aktie im Dezember von 'Untergewichten' auf 'Neutral' (Kursziel 151 US-Dollar). UBS stufte im November von 'Verkaufen' auf 'Neutral' hoch (Kursziel damals 180 US-Dollar).",
+      "quellen": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/southern-copper-stock-jpmorgan-upgrades-rating-to-neutral/70686839",
+          "titel": "Southern Copper stock: JPMorgan upgrades rating to Neutral - AD HOC NEWS",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/southern-copper-stock-ubs-turns-neutral-after-sharp-selloff/70498417",
+          "titel": "Southern Copper stock: UBS turns Neutral after sharp selloff - AD HOC NEWS",
+          "datum": "2026-11-12"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Sehr profitable Firma mit niedrigen Kosten, Rekordgewinnen und klarer Wachstumsplanung. Dagegen stehen die starke Abhängigkeit vom Kupferpreis, politische und rechtliche Risiken in Peru und Mexiko und eine hohe Bewertung; Analysten sind neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+          "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1) - Southern Copper / SEC (Pressemitteilung)",
+          "datum": "2026-10-20"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+          "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 - SEC (Börsenmitteilung)",
+          "datum": "2026-10-30"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-southern-copper-stock-falling-113706097.html",
+          "titel": "Why Is Southern Copper Stock Falling? - Yahoo Finance (Trefis)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/southern-copper-stock-jpmorgan-upgrades-rating-to-neutral/70686839",
+          "titel": "Southern Copper stock: JPMorgan upgrades rating to Neutral - AD HOC NEWS",
+          "datum": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Zahlen stehen in der Quartalsmitteilung, im 10-Q und in den geöffneten Artikeln. Die Angaben zu El Pilar (Umweltgenehmigung, Baustart 1. Quartal 2027, Produktion 2. Halbjahr 2029) standen nicht in den Quellen und wurden durch die Firmenangaben ersetzt. Gesamturteil 0 bleibt.",
+    "gestrichen": [
+      "produkte: El Pilar 'hat die Umweltgenehmigung, Bau ab 1. Quartal 2027, Produktion ab 2. Halbjahr 2029' – nicht in den Quellen; Firma nennt Arbeitsbeginn im September und Produktion ab 2029"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "ticker": "601988.SS",
+  "name": "Bank of China",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Zwischendividende 2026: 31,0 % des Halbjahresgewinns an die Aktionäre",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote Halbjahr 2026",
+      "zielwert": "31,0 % des Gewinns (0,1190 Yuan je Aktie)",
+      "zahl": 31.0,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: rund 30,0 % des Jahresgewinns",
+      "status": "erreicht",
+      "status_grund": "Die A-Aktien-Dividende wurde am 11.12.2026 gezahlt; H-Aktien folgen am 22.01.2027. Der Gewinn stieg in 9 Monaten 2026 um 5,09 %.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-11-10/1225663604.PDF", "titel": "中国银行2026年第二次临时股东会会议资料 (2026年中期利润分配方案)", "datum": "2026-11-09"}
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 19500000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Budget für Anlage-Investitionen 2026: 195 亿 Yuan, vor allem für Digitalisierung und Sicherheit; neue Gebäude nur sehr sparsam.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-06-06/1225355164.PDF", "titel": "中国银行2025年年度股东会会议资料 (2026年度固定资产投资预算)", "datum": "2026-06-05"}
+    },
+    {
+      "art": "dividende",
+      "betrag": 38343000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Zwischendividende 2026",
+      "text": "383,43 亿 Yuan (0,1190 Yuan je Aktie) Zwischendividende für das erste Halbjahr 2026.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-11-10/1225663604.PDF", "titel": "中国银行2026年第二次临时股东会会议资料 (2026年中期利润分配方案)", "datum": "2026-11-09"}
+    },
+    {
+      "art": "dividende",
+      "betrag": 37667000000,
+      "waehrung": "CNY",
+      "jahr": 2025,
+      "zeitraum": "Schlussdividende 2025 (gezahlt 2026)",
+      "text": "Schlussdividende für 2025: 376,67 亿 Yuan; für das ganze Jahr 2025 zahlte die Bank 729,17 亿 Yuan, rund 30 % des Gewinns.",
+      "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-03-31/1225058479.PDF", "titel": "中国银行股份有限公司2025年度利润分配方案公告", "datum": "2026-03-30"}
+    }
+  ],
+  "termine": [
+    {"datum": "2027-01-22", "genau": true, "art": "sonstiges", "was": "Auszahlung der Zwischendividende 2026 an H-Aktionäre (Hongkong)", "quelle": {"url": "http://static.cninfo.com.cn/finalpage/2026-11-10/1225663604.PDF", "titel": "中国银行2026年第二次临时股东会会议资料 (2026年中期利润分配方案)", "datum": "2026-11-09"}},
+    {"datum": "2027-03-31", "genau": true, "art": "zahlen", "was": "Jahresbericht 2026 (geplanter Termin laut Börsen-Kalender)", "quelle": {"url": "http://www.cninfo.com.cn/new/commonUrl?url=data/yypl", "titel": "巨潮资讯网 定期报告预约披露 2026年年报 (中国银行)", "datum": "2026-12-29"}}
+  ],
+  "standorte": [],
+  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+}

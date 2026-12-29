@@ -1,0 +1,268 @@
+{
+  "ticker": "8306.T",
+  "name": "Mitsubishi UFJ Financial",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Reingewinn im Geschäftsjahr bis März 2027 von 2,8 Billionen Yen (Ziel um 100 Mrd. Yen erhöht)",
+      "kategorie": "gewinn",
+      "kennzahl": "Reingewinn GJ 2026 (bis 31.03.2027)",
+      "zielwert": "2,8 Bio. Yen",
+      "zahl": 2800000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2025; Ziel = +15 % zum Vorjahr",
+      "status": "auf_kurs",
+      "status_grund": "Im ersten Halbjahr verdiente MUFG schon 1,6 Billionen Yen, deshalb wurde das Ziel im November 2026 angehoben.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Eigenkapitalrendite (ROE) von 12 % bis März 2027",
+      "kategorie": "rendite",
+      "kennzahl": "ROE (JPX-Basis)",
+      "zielwert": "12 %",
+      "zahl": 12,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "März 2026: 11,3 %",
+      "status": "auf_kurs",
+      "status_grund": "Im ersten Halbjahr lag die ROE bei 14,5 %, also über dem Ziel.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Dividende von 100 Yen je Aktie für das Geschäftsjahr bis März 2027",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie",
+      "zielwert": "100 Yen",
+      "zahl": 100,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "Vorjahr: 86 Yen",
+      "status": "auf_kurs",
+      "status_grund": "MUFG hat die Prognose im November 2026 um 4 Yen auf 100 Yen erhöht.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Ausschüttungsquote der Dividende bei etwa 40 % halten",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividenden-Ausschüttungsquote",
+      "zielwert": "ca. 40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2025: 40,3 %",
+      "status": "auf_kurs",
+      "status_grund": "Die Quote lag zuletzt bei rund 40 % und MUFG bestätigt die Politik unverändert.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Aktienrückkäufe von insgesamt 300 Mrd. Yen im Geschäftsjahr bis März 2027",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf GJ 2026",
+      "zielwert": "300 Mrd. Yen",
+      "zahl": 300000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2025: 500 Mrd. Yen Rückkauf",
+      "status": "auf_kurs",
+      "status_grund": "Im November 2026 wurden weitere Rückkäufe von bis zu 200 Mrd. Yen beschlossen.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Harte Kernkapitalquote (CET1) im Zielband von 9,5 bis 10,5 %",
+      "kategorie": "schulden",
+      "kennzahl": "CET1-Quote (Basel III final)",
+      "zielwert": "9,5–10,5 %",
+      "zahl": 9.5,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Ende Sep. 2026: 9,6 %",
+      "status": "auf_kurs",
+      "status_grund": "Mit 9,6 % Ende September 2026 liegt die Quote im Zielband, aber nahe der Untergrenze.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Aktienbestände an anderen Firmen auf unter 20 % des Eigenkapitals senken (bis März 2027)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Aktienbestand / Konzern-Eigenkapital",
+      "zielwert": "unter 20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "März 2021: 32,9 %",
+      "status": "erreicht",
+      "status_grund": "Ende September 2026 lag der Anteil bei 18,0 %.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Aktienbestände im laufenden Mittelfristplan um 700 Mrd. Yen abbauen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Abbau Aktienbestand (kumuliert)",
+      "zielwert": "700 Mrd. Yen",
+      "zahl": 700000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "bisher 488 Mrd. Yen verkauft",
+      "status": "unklar",
+      "status_grund": "Bis September 2026 wurden 488 Mrd. Yen verkauft; das letzte Halbjahr des Plans läuft noch.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "Nachhaltige Finanzierungen von 100 Billionen Yen bis 2030 (seit 2019 zusammengezählt)",
+      "kategorie": "klima",
+      "kennzahl": "Nachhaltige Finanzierung kumuliert",
+      "zielwert": "100 Bio. Yen",
+      "zahl": 100000000000000,
+      "einheit": "JPY",
+      "zieljahr": 2030,
+      "ausgang": "kumuliert seit GJ 2019",
+      "status": "auf_kurs",
+      "status_grund": "Bis zum ersten Halbjahr 2026 kamen laut Folie 62,1 Billionen Yen zusammen.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 200000000000,
+      "waehrung": "JPY",
+      "jahr": 2027,
+      "zeitraum": "2. Halbjahr GJ 2026 (bis 31.03.2027)",
+      "text": "MUFG kauft zusätzlich eigene Aktien für bis zu 200 Mrd. Yen zurück; im ganzen Geschäftsjahr sind es 300 Mrd. Yen.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 300000000000,
+      "waehrung": "JPY",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr bis 31.03.2027",
+      "text": "Gesamter Aktienrückkauf im Geschäftsjahr bis März 2027: 300 Mrd. Yen.",
+      "quelle": {
+        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
+        "titel": "MUFG FY2026H1 IR Presentation",
+        "datum": "2026-11-17"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal (Geschäftsjahr bis März 2027), Februar 2027",
+      "quelle": {
+        "url": "https://www.mufg.jp/english/ir/index.html",
+        "titel": "MUFG Investor Relations – IR Calendar",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-05-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Jahreszahlen und Investoren-Präsentation, Mai 2027",
+      "quelle": {
+        "url": "https://www.mufg.jp/english/ir/index.html",
+        "titel": "MUFG Investor Relations – IR Calendar",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-06-01",
+      "genau": false,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung, Ende Juni 2027",
+      "quelle": {
+        "url": "https://www.mufg.jp/english/ir/index.html",
+        "titel": "MUFG Investor Relations – IR Calendar",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-08-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal, August 2027",
+      "quelle": {
+        "url": "https://www.mufg.jp/english/ir/index.html",
+        "titel": "MUFG Investor Relations – IR Calendar",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-11-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen und Investoren-Präsentation, November 2027",
+      "quelle": {
+        "url": "https://www.mufg.jp/english/ir/index.html",
+        "titel": "MUFG Investor Relations – IR Calendar",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IN",
+      "ort": "Pune, Wakad",
+      "art": "buero",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neues Büro für über 1000 Mitarbeiter von MUFG Pension & Market Services und MUFG Global Service; dritter Standort in Indien.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/technology/articles/mufg-expands-presence-pune-office-032800127.html",
+        "titel": "MUFG expands its presence in Pune with new office in Wakad (PR Newswire)",
+        "datum": "2026-12-10"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

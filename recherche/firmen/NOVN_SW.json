@@ -1,0 +1,231 @@
+{
+  "ticker": "NOVN.SW",
+  "name": "Novartis",
+  "stand": "2026-12-28",
+  "kurzprofil": "Novartis ist ein Schweizer Pharmakonzern, der sich nur noch auf neue, patentgeschützte Medikamente konzentriert. Geld verdient er vor allem mit Mitteln gegen Krebs (z. B. Kisqali), Herz-Kreislauf-, Immun- und Nervenkrankheiten.",
+  "interessen": [
+    "Brustkrebs-Mittel Kisqali",
+    "Neue Mittel wie Rhapsido, Kesimpta, Scemblix, Leqvio",
+    "Radioligand-, Gen- und Zelltherapie",
+    "KI in Forschung und Produktion",
+    "Ersatz für auslaufende Patente"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Novartis will den Umsatz von 2026 bis 2031 um etwa 5 % pro Jahr (in konstanten Währungen) steigern und die Kern-Marge bis 2029 wieder auf über 40 % bringen. Vorher waren 5 bis 6 % pro Jahr bis 2030 angepeilt, das Ziel wurde also leicht gesenkt.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+          "titel": "Novartis projects +5% cc sales CAGR through 2031 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/19/novartis-stock-cmd-2026-ceo.html",
+          "titel": "Novartis raises blockbuster drug forecasts to $18 billion as it seeks to prove growth can last (CNBC)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "Im 3. Quartal wuchs der Umsatz um 4 % und der Kern-Betriebsgewinn um 10 %; die Gewinnprognose für 2026 wurde angehoben. Wachstumsträger waren Kisqali (+37 %), Kesimpta (+22 %), Scemblix (+67 %) und Leqvio (+63 %).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+          "titel": "Novartis delivered sales growth and core margin expansion in Q3; raised FY core operating income guidance (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Novartis investiert gezielt in neue Technik-Plattformen (Gen- und Zelltherapie, Radioligand-Therapie, xRNA) und deren Produktion und setzt KI in Forschung, Entwicklung und Fertigung ein. Bis 2031 erwartet die Firma über 35 mögliche Zulassungs-Studienergebnisse.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+          "titel": "Novartis delivered sales growth and core margin expansion in Q3; raised FY core operating income guidance (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+          "titel": "Novartis projects +5% cc sales CAGR through 2031 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Vas Narasimhan bleibt Chef. In der Krebs-Entwicklung übernimmt Andrea Myers die Leitung von Mark Rutstein; die Krebs-Strategie bleibt laut Novartis unverändert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+          "titel": "Novartis projects +5% cc sales CAGR through 2031 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
+          "titel": "Novartis reshuffles top cancer team (Fierce Biotech)",
+          "datum": "2026-12-01"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "stellen": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "produkte": {
+      "bewertung": 0,
+      "text": "Positiv: US-Zulassung für Khondaya als erste gezielte Behandlung der Sjögren-Krankheit. Negativ: Khondaya verfehlte das Hauptziel in einer Studie zur Blutkrankheit ITP, und Rhapsido traf bei der Hautkrankheit HS nur in einer von zwei Studien das Ziel.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm",
+          "titel": "Novartis receives FDA approval for Khondaya (ianalumab) for Sjögren's disease (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008183/f6k_122126.htm",
+          "titel": "Novartis provides update on Phase III VAYHIT1 study of ianalumab in ITP (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-12-21"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
+          "titel": "Novartis reports topline results from Phase III trials of Rhapsido in HS (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am Investorentag (19. November) erhöhte Novartis die Spitzenumsatz-Prognosen für drei Medikamente auf zusammen 18 Mrd. Dollar, senkte aber das Wachstumsziel leicht; die Aktie fiel um 2,4 %. Im Dezember folgten eine Zulassung und ein Studien-Rückschlag.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/19/novartis-stock-cmd-2026-ceo.html",
+          "titel": "Novartis raises blockbuster drug forecasts to $18 billion as it seeks to prove growth can last (CNBC)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm",
+          "titel": "Novartis receives FDA approval for Khondaya (ianalumab) for Sjögren's disease (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-12-15"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008183/f6k_122126.htm",
+          "titel": "Novartis provides update on Phase III VAYHIT1 study of ianalumab in ITP (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-12-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": 0,
+      "text": "Die italienische Wettbewerbsbehörde befand Novartis, Genentech, Biogen und Samsung Bioepis schuldig, den Marktstart eines Lucentis-Nachahmers verzögert zu haben. Die Strafe ist mit zusammen 100.000 Euro sehr klein; die Firmen bestreiten den Vorwurf.",
+      "quellen": [
+        {
+          "url": "https://www.fiercepharma.com/pharma/italian-antitrust-regulator-finds-genentech-novartis-and-2-other-pharmas-guilty-pay-delay",
+          "titel": "Italian antitrust regulator finds Genentech, Novartis and 2 other pharmas guilty of pay-for-delay scheme (Fierce Pharma)",
+          "datum": "2026-12-23"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "2026 verkraftet Novartis den größten Patentablauf seiner Geschichte. Ab der zweiten Hälfte 2031 drohen in den USA Nachahmer für den wichtigsten Wachstumsträger Kisqali.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+          "titel": "Novartis projects +5% cc sales CAGR through 2031 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/19/novartis-stock-cmd-2026-ceo.html",
+          "titel": "Novartis raises blockbuster drug forecasts to $18 billion as it seeks to prove growth can last (CNBC)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": null,
+      "text": "nichts Belastbares gefunden",
+      "quellen": []
+    },
+    "konkurrenz_ki": {
+      "bewertung": 0,
+      "text": "Neue Mittel müssen auslaufende Patente ersetzen; nicht jede Studie gelingt (z. B. Rhapsido bei HS). Novartis setzt KI in Forschung, Entwicklung, Produktion und Vertrieb ein.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+          "titel": "Novartis projects +5% cc sales CAGR through 2031 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
+          "titel": "Novartis reports topline results from Phase III trials of Rhapsido in HS (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-30"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2026 erwartet Novartis ein leichtes Umsatzwachstum (niedriger einstelliger Prozentbereich) und einen ebenso leicht steigenden Kern-Betriebsgewinn. Danach etwa 5 % Umsatzwachstum pro Jahr bis 2031.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+          "titel": "Novartis delivered sales growth and core margin expansion in Q3; raised FY core operating income guidance (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+          "titel": "Novartis projects +5% cc sales CAGR through 2031 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Citi-Analysten sehen die Umsatzprognose für 2031 etwa 3 % über den Markterwartungen, bleiben aber skeptisch beim Wachstum nach 2031, bis mehr Studiendaten vorliegen.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/19/novartis-stock-cmd-2026-ceo.html",
+          "titel": "Novartis raises blockbuster drug forecasts to $18 billion as it seeks to prove growth can last (CNBC)",
+          "datum": "2026-11-19"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Solides Geschäft mit steigender Marge und starken neuen Medikamenten, aber leicht gesenktem Wachstumsziel, Studien-Rückschlägen und großen Patentabläufen. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+          "titel": "Novartis delivered sales growth and core margin expansion in Q3; raised FY core operating income guidance (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-10-27"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+          "titel": "Novartis projects +5% cc sales CAGR through 2031 (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-11-19"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008183/f6k_122126.htm",
+          "titel": "Novartis provides update on Phase III VAYHIT1 study of ianalumab in ITP (Pressemitteilung, SEC 6-K)",
+          "datum": "2026-12-21"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Die Novartis-Webseite sperrt automatische Abrufe; die gleichen Pressemitteilungen wurden als SEC-6-K geöffnet und die Links ersetzt. Alle Zahlen stehen dort bzw. bei CNBC und Fierce. Nur eine Zeitangabe zu Kisqali-Nachahmern wurde genauer gefasst.",
+    "gestrichen": [
+      "abhaengigkeit: 'Ab Ende 2031' – Quelle sagt 'zweite Hälfte 2031', korrigiert",
+      "Quellen: 5 Links auf novartis.com nicht abrufbar (403) – durch dieselben Pressemitteilungen bei der SEC (6-K) ersetzt"
+    ]
+  }
+}

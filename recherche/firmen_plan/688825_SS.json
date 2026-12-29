@@ -1,0 +1,200 @@
+{
+  "ticker": "688825.SS",
+  "name": "CXMT (ChangXin Memory Technologies)",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Eigene Aktien für 2,5 bis 5 Mrd. Yuan zurückkaufen (9.12.2026 bis 8.12.2027)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Rückkaufvolumen",
+      "zielwert": "2,5–5 Mrd. CNY",
+      "zahl": 2500000000,
+      "einheit": "CNY",
+      "zieljahr": 2027,
+      "ausgang": "Erster Rückkauf am 25.12.2026: 13.520.360 Aktien für rund 500 Mio. Yuan",
+      "status": "auf_kurs",
+      "status_grund": "Schon am ersten Handelstag wurden rund 500 Mio. Yuan eingesetzt.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-12-26/1225747233.PDF",
+        "titel": "长鑫科技 关于以集中竞价交易方式首次回购公司股份的公告 (erster Aktienrückkauf)",
+        "datum": "2026-12-26"
+      }
+    },
+    {
+      "was": "Teil-Rückkauf zum Schutz des Aktienwerts von 1,5 bis 3 Mrd. Yuan innerhalb von 3 Monaten nach dem Beschluss vom 9.12.2026 (Aktien werden eingezogen)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Rückkaufvolumen Wertschutz-Teil",
+      "zielwert": "1,5–3 Mrd. CNY",
+      "zahl": 1500000000,
+      "einheit": "CNY",
+      "zieljahr": 2027,
+      "ausgang": "Beschluss der Hauptversammlung am 9.12.2026",
+      "status": "auf_kurs",
+      "status_grund": "Der Rückkauf hat am 25.12.2026 begonnen; die Frist läuft bis Anfang März 2027.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-12-16/1225729052.PDF",
+        "titel": "长鑫科技 关于以集中竞价交易方式回购公司股份的回购报告书 (Rückkaufbericht)",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "was": "Neues Forschungsprojekt in Hefei mit 24,1 Mrd. Yuan in 30 Monaten Bauzeit umsetzen",
+      "kategorie": "produktion",
+      "kennzahl": "Bauzeit Forschungsprojekt",
+      "zielwert": "30 Monate",
+      "zahl": 30,
+      "einheit": "Monate",
+      "zieljahr": 2029,
+      "ausgang": "Beschluss des Verwaltungsrats am 28.9.2026",
+      "status": "unklar",
+      "status_grund": "Die Hauptversammlung hat im Oktober 2026 zugestimmt; ein Baufortschritt wurde noch nicht gemeldet.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF",
+        "titel": "长鑫科技 关于使用部分超募资金投资建设新项目的公告 (neue Projekte aus überzeichneten IPO-Mitteln)",
+        "datum": "2026-09-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 5000000000,
+      "waehrung": "CNY",
+      "jahr": 2027,
+      "zeitraum": "9.12.2026 bis 8.12.2027",
+      "text": "Rückkaufprogramm von mindestens 2,5 und höchstens 5 Mrd. Yuan (Obergrenze eingetragen), Höchstpreis 63,78 Yuan je Aktie.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-12-26/1225747233.PDF",
+        "titel": "长鑫科技 关于以集中竞价交易方式首次回购公司股份的公告 (erster Aktienrückkauf)",
+        "datum": "2026-12-26"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 24100000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "30 Monate Bauzeit ab Beschluss 2026",
+      "text": "Neues Technik-Forschungsprojekt mit 24,1 Mrd. Yuan Gesamtinvestition, davon 13 Mrd. aus überzeichneten Börsengeldern.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF",
+        "titel": "长鑫科技 关于使用部分超募资金投资建设新项目的公告 (neue Projekte aus überzeichneten IPO-Mitteln)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10800000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "37 Monate Bauzeit",
+      "text": "Zweite Phase der Testfabrik in Hefei-Feixi für 10,8 Mrd. Yuan, davon 5 Mrd. aus Börsengeldern.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF",
+        "titel": "长鑫科技 关于使用部分超募资金投资建设新项目的公告 (neue Projekte aus überzeichneten IPO-Mitteln)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 18000000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Börsengang-Projekt (laufend)",
+      "text": "DRAM-Technik-Upgrade mit 18 Mrd. Yuan Gesamtinvestition, davon 13 Mrd. aus dem Börsengang.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586347.PDF",
+        "titel": "长鑫科技 关于部分募集资金投资项目新增实施主体及调整内部投资结构的公告 (IPO-Investitionsprojekte)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 7500000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Börsengang-Projekt (laufend)",
+      "text": "Technische Aufrüstung der Wafer-Massenproduktionslinie für 7,5 Mrd. Yuan.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586347.PDF",
+        "titel": "长鑫科技 关于部分募集资金投资项目新增实施主体及调整内部投资结构的公告 (IPO-Investitionsprojekte)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 9000000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "zeitraum": "Börsengang-Projekt (laufend)",
+      "text": "Forschung an DRAM-Zukunftstechnik für 9 Mrd. Yuan.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586347.PDF",
+        "titel": "长鑫科技 关于部分募集资金投资项目新增实施主体及调整内部投资结构的公告 (IPO-Investitionsprojekte)",
+        "datum": "2026-09-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-03-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Frist (3 Monate ab 9.12.2026) für den Rückkauf-Teil zum Schutz des Aktienwerts läuft ab",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-12-16/1225729052.PDF",
+        "titel": "长鑫科技 关于以集中竞价交易方式回购公司股份的回购报告书 (Rückkaufbericht)",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "datum": "2027-12-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Ende des Zeitraums für das gesamte Aktienrückkaufprogramm",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-12-26/1225747233.PDF",
+        "titel": "长鑫科技 关于以集中竞价交易方式首次回购公司股份的公告 (erster Aktienrückkauf)",
+        "datum": "2026-12-26"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "CN",
+      "ort": "Hefei, Xinqiao-Innovationszone (12-Zoll-Waferbasis von CXMT)",
+      "art": "forschung",
+      "betrag": 24100000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Neues Technik-Forschungsprojekt auf dem eigenen Werksgelände, 30 Monate Bauzeit.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF",
+        "titel": "长鑫科技 关于使用部分超募资金投资建设新项目的公告 (neue Projekte aus überzeichneten IPO-Mitteln)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Hefei, Kreis Feixi",
+      "art": "werk",
+      "betrag": 10800000000,
+      "waehrung": "CNY",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Testfabrik Phase 2 für Test und Modulbau von DRAM-Chips, 37 Monate Bauzeit.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF",
+        "titel": "长鑫科技 关于使用部分超募资金投资建设新项目的公告 (neue Projekte aus überzeichneten IPO-Mitteln)",
+        "datum": "2026-09-29"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

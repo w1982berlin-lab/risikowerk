@@ -1,0 +1,364 @@
+{
+  "ticker": "SCCO",
+  "name": "Southern Copper",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Kupferproduktion 2026 von 918.000 Tonnen",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion",
+      "zielwert": "918.000 t",
+      "zahl": 918000,
+      "einheit": "t",
+      "zieljahr": 2026,
+      "ausgang": "Plan war 911.400 t",
+      "status": "auf_kurs",
+      "status_grund": "Die Firma erwartet 0,7 % mehr als geplant, obwohl die Menge nach neun Monaten 2,9 % unter Vorjahr lag.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Molybdän-Produktion 2026 von 29.000 Tonnen",
+      "kategorie": "produktion",
+      "kennzahl": "Molybdänproduktion",
+      "zielwert": "29.000 t",
+      "zahl": 29000,
+      "einheit": "t",
+      "zieljahr": 2026,
+      "ausgang": "11,7 % über dem ersten Plan",
+      "status": "auf_kurs",
+      "status_grund": "Die Firma erwartet 11,7 % mehr Molybdän als ursprünglich geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Silberproduktion 2026 von 24 Mio. Unzen",
+      "kategorie": "produktion",
+      "kennzahl": "Silberproduktion",
+      "zielwert": "24 Mio. Unzen",
+      "zahl": 24000000,
+      "einheit": "Unzen",
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Die Firma erwartet, den Silber-Plan einzuhalten.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Zinkproduktion 2026 von 163.400 Tonnen",
+      "kategorie": "produktion",
+      "kennzahl": "Zinkproduktion",
+      "zielwert": "163.400 t",
+      "zahl": 163400,
+      "einheit": "t",
+      "zieljahr": 2026,
+      "ausgang": "1,0 % unter dem ersten Plan",
+      "status": "hinten",
+      "status_grund": "Die Firma erwartet 1,0 % weniger Zink als geplant, weil die Erzgehalte niedriger sind.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Neue Mine Tía María (Peru) soll im 1. Halbjahr 2028 starten und 120.000 Tonnen Kupfer pro Jahr liefern",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferkathoden Tía María",
+      "zielwert": "120.000 t pro Jahr",
+      "zahl": 120000,
+      "einheit": "t",
+      "zieljahr": 2028,
+      "ausgang": "Ende September 2026 zu 49,6 % fertig",
+      "status": "auf_kurs",
+      "status_grund": "Das Projekt war Ende September zur Hälfte fertig und läuft laut Firma nach Zeitplan.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Neue Mine El Pilar (Mexiko) soll im 2. Halbjahr 2029 starten und 36.000 Tonnen Kupfer pro Jahr liefern",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferkathoden El Pilar",
+      "zielwert": "36.000 t pro Jahr",
+      "zahl": 36000,
+      "einheit": "t",
+      "zieljahr": 2029,
+      "ausgang": "Umweltgenehmigungen liegen vor, Bau ab 1. Quartal 2027",
+      "status": "auf_kurs",
+      "status_grund": "Die Genehmigungen liegen vor und die Vorarbeiten am Standort laufen seit September 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "was": "Mit Tía María und El Pilar über 1 Mio. Tonnen Kupfer pro Jahr (85 % raffiniert)",
+      "kategorie": "produktion",
+      "kennzahl": "Jahres-Kupferproduktion",
+      "zielwert": "über 1 Mio. t",
+      "zahl": 1000000,
+      "einheit": "t",
+      "zieljahr": 2029,
+      "ausgang": "2026 erwartet: 918.000 t",
+      "status": "unklar",
+      "status_grund": "Hängt am Start beider neuer Minen; El Pilar soll erst im 2. Halbjahr 2029 Kupfer liefern.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Projekt Los Chancas (Peru): 130.000 Tonnen Kupfer und 7.500 Tonnen Molybdän pro Jahr ab 2031",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion Los Chancas",
+      "zielwert": "130.000 t pro Jahr",
+      "zahl": 130000,
+      "einheit": "t",
+      "zieljahr": 2031,
+      "ausgang": null,
+      "status": "hinten",
+      "status_grund": "Illegale Bergleute besetzen das Gelände; die Firma muss erst wieder die Kontrolle bekommen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Projekt Michiquillay (Peru): 225.000 Tonnen Kupfer pro Jahr, Start bis 2032",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion Michiquillay",
+      "zielwert": "225.000 t pro Jahr",
+      "zahl": 225000,
+      "einheit": "t",
+      "zieljahr": 2032,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Es laufen erst Studien, z. B. zum Standort für die Abraumlager.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Kupferproduktion in Peru auf rund 900.000 Tonnen pro Jahr steigern (rund 500.000 t mehr) bis 2030/2031",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion Peru",
+      "zielwert": "rund 900.000 t",
+      "zahl": 900000,
+      "einheit": "t",
+      "zieljahr": 2031,
+      "ausgang": "rund 500.000 t weniger als das Ziel",
+      "status": "unklar",
+      "status_grund": "Laut Finanzchef ein vorsichtiges Szenario; alle vier Projekte brauchen noch Bau, Genehmigungen oder Vorstands-Beschluss.",
+      "quelle": {
+        "url": "https://www.riotimesonline.com/southern-copper-peru-900000-tonnes-copper-plan/",
+        "titel": "Southern Copper Eyes 900,000 Tonnes in Peru - The Rio Times",
+        "datum": "2026-12-21"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 15000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "dieses Jahrzehnt",
+      "text": "Das Investitionsprogramm für dieses Jahrzehnt liegt bei über 15 Mrd. US-Dollar für Projekte in Peru und Mexiko.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10300000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "nächstes Jahrzehnt",
+      "text": "Die Investitionen in Projekte in Peru könnten im nächsten Jahrzehnt über 10,3 Mrd. US-Dollar liegen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10200000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "ohne Jahresangabe",
+      "text": "Southern Copper verhandelt mit der Regierung in Mexiko über Investitionen von 10,2 Mrd. US-Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 1800000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "bis Start 1. Halbjahr 2028",
+      "text": "Für die Mine Tía María plant Southern Copper rund 1,8 Mrd. US-Dollar; bis Ende September 2026 waren 884,3 Mio. investiert.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/commodities/articles/southern-coppers-investment-plan-drive-130600396.html",
+        "titel": "Will Southern Copper's Investment Plan Drive Production Growth? - Yahoo Finance (Zacks)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Baubeginn der Kupfermine El Pilar in Sonora (Mexiko) im 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "datum": "2027-05-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Neuer Stromvertrag mit Orygen startet (zuerst 120 MW für die Minen in Peru)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "datum": "2027-06-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Vorstand soll etwa Mitte 2027 über den Ausbau der Mine Cuajone (rund 55.000 t Kupfer mehr pro Jahr) entscheiden",
+      "quelle": {
+        "url": "https://www.riotimesonline.com/southern-copper-peru-900000-tonnes-copper-plan/",
+        "titel": "Southern Copper Eyes 900,000 Tonnes in Peru - The Rio Times",
+        "datum": "2026-12-21"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "PE",
+      "ort": "Tía María, Arequipa",
+      "art": "mine",
+      "betrag": 1800000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Neue Kupfermine mit 120.000 t pro Jahr; Ende September 2026 zu 49,6 % fertig, Start im 1. Halbjahr 2028.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/commodities/articles/southern-coppers-investment-plan-drive-130600396.html",
+        "titel": "Will Southern Copper's Investment Plan Drive Production Growth? - Yahoo Finance (Zacks)",
+        "datum": "2026-12-28"
+      }
+    },
+    {
+      "land": "MX",
+      "ort": "El Pilar, Sonora",
+      "art": "mine",
+      "betrag": 551000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Neue Kupfermine mit 36.000 t pro Jahr; Vorarbeiten seit September 2026, Bau ab 1. Quartal 2027, Produktion ab 2. Halbjahr 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+        "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "land": "PE",
+      "ort": "Los Chancas, Apurímac",
+      "art": "mine",
+      "betrag": 2600000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "status": "geplant",
+      "text": "Geplante Kupfer- und Molybdänmine mit 130.000 t Kupfer pro Jahr, Start 2031 geplant; Gelände von illegalen Bergleuten besetzt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "land": "PE",
+      "ort": "Michiquillay, Cajamarca",
+      "art": "mine",
+      "betrag": 2500000000,
+      "waehrung": "USD",
+      "jahr": 2032,
+      "status": "geplant",
+      "text": "Geplante Kupfermine mit 225.000 t pro Jahr und über 25 Jahren Laufzeit, Start bis 2032.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "land": "PE",
+      "ort": "Cuajone, Moquegua",
+      "art": "mine",
+      "betrag": 680000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Ausbau der Mühle von 90.000 auf 120.000 t pro Tag wird geprüft; bringt im Schnitt 55.000 t Kupfer pro Jahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "land": "MX",
+      "ort": "El Arco, Baja California",
+      "art": "mine",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Großes Kupferprojekt; der Start hängt davon ab, dass der Staat (CFE) die Halbinsel ans Stromnetz anschließt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
+        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-20"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

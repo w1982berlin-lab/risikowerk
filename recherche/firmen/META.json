@@ -1,0 +1,292 @@
+{
+  "ticker": "META",
+  "name": "Meta Platforms (Facebook)",
+  "stand": "2026-12-28",
+  "kurzprofil": "Meta betreibt Facebook, Instagram, WhatsApp und Threads und verdient fast das ganze Geld mit Werbung. Dazu kommen KI-Modelle (Muse) und die Sparte Reality Labs mit Brillen und VR, die hohe Verluste macht.",
+  "interessen": [
+    "Persönliche Superintelligenz / KI-Modelle Muse",
+    "KI-Rechenzentren",
+    "Smarte Brillen",
+    "KI-Programmier-Werkzeuge (Conductor)",
+    "KI-gestützte Werbung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Zuckerberg nennt 'persönliche Superintelligenz' den 'Nordstern' von Meta. Für 2026 plant Meta Investitionen von 135 bis 145 Mrd. Dollar; die Verluste von Reality Labs sollen auf 18 bis 19 Mrd. Dollar sinken.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+          "titel": "Meta Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-north-star-mark-zuckerberg-003009701.html",
+          "titel": "Meta Has a New ‘North Star’ — Mark Zuckerberg Explains Why He’s Betting Big on Personal Superintelligence, AI Models and Smart Glasses (Yahoo Finance)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Der Umsatz stieg im 3. Quartal um 26 % auf 64,6 Mrd. Dollar. Wegen einer Rechtskosten-Belastung von 9,89 Mrd. Dollar fiel der Betriebsgewinn aber um 37 %.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+          "titel": "Meta Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://fortune.com/2026/10/21/meta-q3-earnings-mark-zuckerberg-capex-muse/",
+          "titel": "Meta’s revenue surges to $64.6 billion, but settlements and AI spending turn screws on profit (Fortune)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": -1,
+      "text": "Meta gab im Quartal 34,9 Mrd. Dollar für Anlagen aus; der freie Mittelzufluss war mit 2,1 Mrd. Dollar negativ. Die KI-Ausgaben verunsichern Anleger.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+          "titel": "Meta Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/meta-earnings-meta-stock-q3-2026-ai-fears/",
+          "titel": "Meta, AI Stocks Tumble As AI Spending Fears Reignite (Investor's Business Daily)",
+          "datum": "2026-10-22"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Mark Zuckerberg bleibt Chef. Alexandr Wang leitet als KI-Chef alle KI-Bemühungen; Finanzchefin Susan Li warnte ihn laut Fortune vor den Folgen, falls die teure KI-Wette scheitert.",
+      "quellen": [
+        {
+          "url": "https://fortune.com/2026/10/17/alexandr-wang-mark-zuckerberg-meta-superintelligence-labs-muse-wonder-ai-bet/",
+          "titel": "A 44-minute call and a memo: How Alexandr Wang won Mark Zuckerberg’s trust—and a $100 billion-plus AI bet (Fortune)",
+          "datum": "2026-10-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-north-star-mark-zuckerberg-003009701.html",
+          "titel": "Meta Has a New ‘North Star’ — Mark Zuckerberg Explains Why He’s Betting Big on Personal Superintelligence, AI Models and Smart Glasses (Yahoo Finance)",
+          "datum": "2026-10-26"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Meta kaufte das KI-Programmier-Start-up Conductor. Die Übernahme von Manus hatte China schon im April blockiert; Manus sammelt inzwischen eigenständig Geld ein.",
+      "quellen": [
+        {
+          "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
+          "titel": "Meta acquires AI coding startup Conductor (TechCrunch)",
+          "datum": "2026-11-04"
+        },
+        {
+          "url": "https://www.pymnts.com/news/investment-tracker/2026/manus-raises-500-million-after-china-blocks-metas-acquisition/",
+          "titel": "Manus Raises $500 Million After China Blocks Meta’s Acquisition (PYMNTS)",
+          "datum": "2026-10-08"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": -1,
+      "text": "Meta hat 8.000 Stellen gestrichen und 6.000 geplante Einstellungen abgesagt. Die Belegschaft war Ende September 15 % kleiner als ein Jahr zuvor.",
+      "quellen": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-cut-8-000-jobs-131300711.html",
+          "titel": "Meta cut 8,000 jobs and canceled 6,000 planned hires while budgeting up to $135 billion for AI (Yahoo Finance)",
+          "datum": "2026-11-09"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+          "titel": "Meta Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Meta brachte mit Muse Wonder sein erstes Spitzen-KI-Modell heraus; laut Meta liegt es auf dem Niveau von OpenAI und Anthropic. Nur die schwächere Version ist über die Programmierschnittstelle erhältlich.",
+      "quellen": [
+        {
+          "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
+          "titel": "Meta releases its first frontier model, Muse Wonder (TechCrunch)",
+          "datum": "2026-10-12"
+        },
+        {
+          "url": "https://techxplore.com/news/2026-10-meta-ai-par-openai-anthropic.html",
+          "titel": "Meta says its new AI models on par with OpenAI, Anthropic (Tech Xplore)",
+          "datum": "2026-10-12"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": -1,
+      "text": "Ein Gericht in New Mexico verurteilte Meta zu einer Rekordstrafe von 25 Mrd. Dollar wegen Täuschung über Datenschutz; Meta will Berufung einlegen. Anfang November legte Meta außerdem eine Klage zur Social-Media-Sucht per Vergleich bei.",
+      "quellen": [
+        {
+          "url": "https://www.pbs.org/newshour/nation/meta-must-pay-new-mexico-25-billion-its-biggest-fine-ever-for-deceiving-users-about-facebook-privacy",
+          "titel": "Meta must pay New Mexico $25 billion, its biggest fine ever, for deceiving users about Facebook privacy (PBS)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/meta-settles-social-media-addiction-lawsuit-snapchat/",
+          "titel": "Meta settles lawsuit alleging that social media is addictive, averting November trial (CBS News)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://fortune.com/2026/10/21/meta-q3-earnings-mark-zuckerberg-capex-muse/",
+          "titel": "Meta’s revenue surges to $64.6 billion, but settlements and AI spending turn screws on profit (Fortune)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -2,
+      "text": "Neben der Strafe in New Mexico zahlt Meta laut Pressemitteilung bis zu rund 18,6 Mrd. Dollar an 52 Generalstaatsanwälte wegen der psychischen Gesundheit von Jugendlichen. Im November folgte ein weiterer Vergleich in einer Klage zur Social-Media-Sucht.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+          "titel": "Meta Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/meta-must-pay-new-mexico-25-billion-its-biggest-fine-ever-for-deceiving-users-about-facebook-privacy",
+          "titel": "Meta must pay New Mexico $25 billion, its biggest fine ever, for deceiving users about Facebook privacy (PBS)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/meta-settles-social-media-addiction-lawsuit-snapchat/",
+          "titel": "Meta settles lawsuit alleging that social media is addictive, averting November trial (CBS News)",
+          "datum": "2026-11-02"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Meta hängt fast vollständig von Werbeeinnahmen ab. KI-Werbung stärkt das Geschäft derzeit, die Abhängigkeit bleibt aber hoch.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/01/ai-meta-ads-google-search.html",
+          "titel": "Why AI is boosting Meta's ad business while hurting Google search (CNBC)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+          "titel": "Meta Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "In der EU verlangt die Kommission nach dem Digital Markets Act eine zusätzliche Wahl statt nur 'Zustimmen oder Bezahlen'. In den USA baut Meta laut Axios vor den Zwischenwahlen ein überparteiliches Einfluss-Team auf.",
+      "quellen": [
+        {
+          "url": "https://www.promarket.org/2026/11/10/the-eu-commissions-meta-decision-on-consent-or-pay-foregoes-competition-for-data-privacy-law/",
+          "titel": "The EU Commission's Meta Decision on \"Consent or Pay\" Foregoes Competition for Data Privacy Law (ProMarket)",
+          "datum": "2026-11-10"
+        },
+        {
+          "url": "https://www.axios.com/2026/10/31/meta-bipartisan-influence-team-midterms",
+          "titel": "Meta builds bipartisan influence team ahead of midterms (Axios)",
+          "datum": "2026-10-31"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "KI hilft Metas Werbegeschäft laut CNBC, während sie Googles Suche belastet. Bei den Spitzenmodellen konkurriert Meta mit OpenAI und Anthropic.",
+      "quellen": [
+        {
+          "url": "https://www.cnbc.com/2026/11/01/ai-meta-ads-google-search.html",
+          "titel": "Why AI is boosting Meta's ad business while hurting Google search (CNBC)",
+          "datum": "2026-11-01"
+        },
+        {
+          "url": "https://techxplore.com/news/2026-10-meta-ai-par-openai-anthropic.html",
+          "titel": "Meta says its new AI models on par with OpenAI, Anthropic (Tech Xplore)",
+          "datum": "2026-10-12"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für das 4. Quartal erwartet Meta 73 bis 76 Mrd. Dollar Umsatz. Ohne die Rechtskosten soll der Betriebsgewinn 2026 über dem von 2025 liegen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+          "titel": "Meta Reports Third Quarter 2026 Results (Pressemitteilung, SEC 8-K Exhibit 99.1)",
+          "datum": "2026-10-21"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Nach den Zahlen passten Analysten ihre Kursziele gemischt an. JPMorgan senkte im November sein Kursziel, sieht aber eine attraktive Kaufgelegenheit; ein KeyBanc-Analyst hält steigende Muse-Kosten sogar für ein gutes Zeichen.",
+      "quellen": [
+        {
+          "url": "https://finbold.com/analysts-update-meta-stock-price-targets/",
+          "titel": "Analysts update Meta stock price targets (Finbold)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-down-24-peak-120852628.html",
+          "titel": "META Stock Is Down 24% From Peak: JPMorgan Sees ‘Attractive Buying Opportunity’ (Yahoo Finance)",
+          "datum": "2026-11-24"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/meta-stock-winning-streak-ai-muse/",
+          "titel": "Meta Stock Rides Winning Streak. Why Analyst Says Rising Muse Costs Could Be Good Thing. (Investor's Business Daily)",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Das Werbegeschäft wächst kräftig, und Meta hat ein eigenes Spitzen-KI-Modell. Dagegen stehen eine Rekordstrafe und teure Vergleiche, negativer freier Mittelzufluss durch KI-Ausgaben und Stellenabbau. Insgesamt neutral.",
+      "quellen": [
+        {
+          "url": "https://fortune.com/2026/10/21/meta-q3-earnings-mark-zuckerberg-capex-muse/",
+          "titel": "Meta’s revenue surges to $64.6 billion, but settlements and AI spending turn screws on profit (Fortune)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/meta-must-pay-new-mexico-25-billion-its-biggest-fine-ever-for-deceiving-users-about-facebook-privacy",
+          "titel": "Meta must pay New Mexico $25 billion, its biggest fine ever, for deceiving users about Facebook privacy (PBS)",
+          "datum": "2026-10-21"
+        },
+        {
+          "url": "https://www.investors.com/news/technology/meta-earnings-meta-stock-q3-2026-ai-fears/",
+          "titel": "Meta, AI Stocks Tumble As AI Spending Fears Reignite (Investor's Business Daily)",
+          "datum": "2026-10-22"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-cut-8-000-jobs-131300711.html",
+          "titel": "Meta cut 8,000 jobs and canceled 6,000 planned hires while budgeting up to $135 billion for AI (Yahoo Finance)",
+          "datum": "2026-11-09"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen, vor allem in der Q3-Pressemitteilung (SEC 8-K). Die Rekordstrafe von 25 Mrd. Dollar ist durch PBS/AP und Fortune bestätigt, das Muse-Wonder-Modell durch TechCrunch und Tech Xplore/AFP. Falsch datierte, gesperrte und veraltete Quellen wurden entfernt und die Analysten-Aussage korrigiert.",
+    "gestrichen": [
+      "'Weitere Vergleiche folgten im Dezember' – DW-Artikel ist vom 26.08.2026 (nicht 26.12.), außerhalb 90 Tage; ersetzt durch CBS-Vergleich vom November",
+      "DW-Quelle in nachrichten_90t und klagen – falsches Datum, älter als 90 Tage",
+      "'In der EU ab Januar zwei Wahlmöglichkeiten' – shattered.io beschreibt Januar 2026 (bereits vorbei), schwache Quelle; umgeschrieben mit ProMarket",
+      "'In den USA bauen Bundesstaaten Druck über Klagen auf' (politik) – nicht in Axios; umgeschrieben",
+      "'Analysten erhöhten ihre Kursziele' – TheStreet gesperrt (403); Finbold/Yahoo zeigen gemischte Anpassungen (Wells Fargo und JPMorgan senkten), bewertung 1→0",
+      "WSJ-Aussage zur Finanzseite – WSJ gesperrt (401); ersetzt durch Fortune (Susan Li)",
+      "Reuters-Quelle zu Manus – gesperrt (401); ersetzt durch PYMNTS, Blockade durch China war bereits im April",
+      "VentureBeat-Quelle – nicht abrufbar (429); TechCrunch bestätigt die API-Aussage",
+      "'persönliche Superintelligenz für alle' – 'für alle' nicht in der Quelle; umformuliert",
+      "Google als Modell-Konkurrent (konkurrenz_ki) – nicht in den Quellen"
+    ]
+  }
+}

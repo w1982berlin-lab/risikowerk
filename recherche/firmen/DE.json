@@ -1,0 +1,340 @@
+{
+  "ticker": "DE",
+  "name": "Deere & Company (John Deere)",
+  "stand": "2026-12-28",
+  "kurzprofil": "Deere & Company (John Deere) ist der weltgrößte Hersteller von Landmaschinen wie Traktoren, Mähdreschern und Spritzen und baut auch Bau- und Forstmaschinen. Geld verdient die Firma mit dem Verkauf dieser Maschinen über Händler, mit Ersatzteilen, Software und mit Krediten für ihre Kunden.",
+  "interessen": [
+    "Präzisionslandwirtschaft und Software",
+    "Autonome Maschinen und KI (z. B. Orchard AI)",
+    "Bau- und Forstmaschinen",
+    "Ersatzteile und Service über den ganzen Maschinen-Lebenszyklus",
+    "Erholung der Großlandwirtschaft in Nordamerika"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Mit dem 'Smart Industrial'-Modell und den 'Leap Ambitions' setzt Deere auf Automatisierung, Autonomie, Digitalisierung, Lösungen über den ganzen Maschinen-Lebenszyklus und 'Solutions as a Service'. Die Firma will über den Konjunkturzyklus hinweg strukturell bessere Ergebnisse erzielen und hat ein Programm für Aktienrückkäufe von bis zu 18 Mrd. US-Dollar.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+          "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 0,
+      "text": "Im Geschäftsjahr 2026 stieg der Umsatz um 4 % auf 47,7 Mrd. US-Dollar, der Gewinn sank aber um 3 % auf 4,86 Mrd. (17,95 US-Dollar je Aktie). Im vierten Quartal fiel der Umsatz der großen Landmaschinen um 15 %, und der Gewinn je Aktie verfehlte mit 3,89 US-Dollar die Erwartung von 4,03.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+          "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/deere-earnings-analysis-questions-answered-and-next-catalysts-93CH-5051402",
+          "titel": "Deere earnings analysis: questions answered and next catalysts - Investing.com",
+          "datum": "2026-11-25"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "Deere gab 2026 rund 2,36 Mrd. US-Dollar für Forschung aus (2 % mehr als im Vorjahr) und investierte etwa 1,14 Mrd. in Anlagen. Dazu kamen Technik-Zukäufe wie Tenna (439 Mio.) und Orchard AI (251 Mio.).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+          "titel": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows - AgFunderNews",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: John May bleibt Vorsitzender und Chef. Die frühere EY-USA-Chefin Julie Boland kam im November 2026 in den Verwaltungsrat (jetzt 11 Mitglieder); Dmitri Stockton tritt 2027 nicht wieder an.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+          "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926120813/de-ex99d1.htm",
+          "titel": "Former EY U.S. CEO Julie Boland joins Deere & Company's Board of Directors - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926068930/de-20260526x8k.htm",
+          "titel": "Deere & Company Form 8-K Item 5.02 (Director not standing for re-election) - SEC (Börsenmitteilung)",
+          "datum": "2026-06-01"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 1,
+      "text": "Am 19. November 2026 kaufte Deere das KI-Startup Orchard Robotics (Orchard AI) für rund 251 Mio. US-Dollar; es liefert Pflanzen-Daten für Obst- und Sonderkulturen. Schon im Februar wurde Tenna (Flotten-Software für Baumaschinen) für 439 Mio. übernommen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+          "titel": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows - AgFunderNews",
+          "datum": "2026-12-18"
+        },
+        {
+          "url": "https://uk.finance.yahoo.com/news/vs-agco-farm-equipment-stock-154900784.html",
+          "titel": "DE vs. AGCO: Which Farm Equipment Stock Is the Better Bet Now? - Yahoo Finance UK (Zacks)",
+          "datum": "2026-12-16"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Am 1. November 2026 hatte Deere rund 75.000 Beschäftigte, davon etwa 35.500 in der Produktion und 27.400 in den USA. Der Tarifvertrag mit der Gewerkschaft UAW für rund 8.000 US-Arbeiter läuft am 1. November 2027 aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Deere setzt auf autonome Spritzen, Präzisions-Nachrüstungen und Software. Mit Orchard AI kommen Daten auf Ebene einzelner Pflanzen dazu, die mit Deeres Maschinen-Technik verbunden werden sollen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://uk.finance.yahoo.com/news/vs-agco-farm-equipment-stock-154900784.html",
+          "titel": "DE vs. AGCO: Which Farm Equipment Stock Is the Better Bet Now? - Yahoo Finance UK (Zacks)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+          "titel": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows - AgFunderNews",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am 25. November verfehlte Deere die Gewinnerwartung und gab eine vorsichtige Prognose, trotzdem stieg die Aktie um mehr als 4 %. Die Dividende wurde auf 1,70 US-Dollar je Quartal erhöht; Ende Dezember sorgte eine unbelegte Aussage von Trump zu einem geplatzten China-Agrarauftrag für Unsicherheit.",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/stock-market-news/deere-earnings-analysis-questions-answered-and-next-catalysts-93CH-5051402",
+          "titel": "Deere earnings analysis: questions answered and next catalysts - Investing.com",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-reiterates-deere-stock-overweight-after-q4-miss-fy27-guidance-93CH-5057896",
+          "titel": "Morgan Stanley reiterates Deere stock Overweight after Q4 miss, FY27 guidance - Investing.com",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm",
+          "titel": "Deere & Company Announces Quarterly Dividend - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/28/deere-stock-is-up-38-in-2026-trump-just-said-chinas-record-farm-order-is-off/",
+          "titel": "Deere Stock Is Up 38% in 2026. Trump Just Said China's Record Farm Order Is Off - 24/7 Wall St.",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Im Juli 2026 einigte sich Deere mit der US-Kartellbehörde FTC und fünf Bundesstaaten im Reparatur-Streit ('Right to Repair'); das Gericht muss noch zustimmen. Eine Sammelklage soll mit 99 Mio. US-Dollar beigelegt werden (ebenfalls noch ohne endgültige Zustimmung des Richters), und FTC und Agrarministerium untersuchen die Händler-Praktiken der Branche.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://finance.yahoo.com/small-business/articles/john-deeres-99-million-repair-150000830.html",
+          "titel": "John Deere's $99 Million Repair Settlement Deadline Is Thursday: How to Claim Your Share - Yahoo Finance",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/10/deere-agco-cnh-defend-dealership",
+          "titel": "Deere, AGCO and CNH Defend Dealership Practices Amid Federal Investigation - DTN Progressive Farmer",
+          "datum": "2026-12-10"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": -1,
+      "text": "Deere hängt stark vom Einkommen der Landwirte ab, vor allem in Nordamerika; die großen Landmaschinen bringen 38 % des Maschinen-Umsatzes. Der Tarifvertrag mit der Gewerkschaft UAW für rund 8.000 US-Arbeiter läuft am 1. November 2027 aus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/28/deere-stock-is-up-38-in-2026-trump-just-said-chinas-record-farm-order-is-off/",
+          "titel": "Deere Stock Is Up 38% in 2026. Trump Just Said China's Record Farm Order Is Off - 24/7 Wall St.",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "Zölle kosteten Deere 2026 direkt rund 750 Mio. US-Dollar (nach Rückerstattungen). Positiv: Das neue mehrjährige Agrargesetz (Farm Bill) bringt mehr Planungssicherheit für Landwirte, der Handel mit China bleibt aber unsicher.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+          "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/tractor-makers-await-farm-bill-164800633.html",
+          "titel": "Trump signs first multiyear farm bill since 2018 - Yahoo Finance (Manufacturing Dive)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/28/deere-stock-is-up-38-in-2026-trump-just-said-chinas-record-farm-order-is-off/",
+          "titel": "Deere Stock Is Up 38% in 2026. Trump Just Said China's Record Farm Order Is Off - 24/7 Wall St.",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "Deere ist bei Präzisionstechnik und Autonomie stark aufgestellt und kauft KI-Firmen dazu. Konkurrenten wie AGCO (mit PTx Trimble) bieten aber ebenfalls Autonomie-Nachrüstungen an.",
+      "quellen": [
+        {
+          "url": "https://uk.finance.yahoo.com/news/vs-agco-farm-equipment-stock-154900784.html",
+          "titel": "DE vs. AGCO: Which Farm Equipment Stock Is the Better Bet Now? - Yahoo Finance UK (Zacks)",
+          "datum": "2026-12-16"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+          "titel": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows - AgFunderNews",
+          "datum": "2026-12-18"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 0,
+      "text": "Für 2027 erwartet Deere 4,50 bis 5,25 Mrd. US-Dollar Gewinn, darin eine einmalige Pensions-Belastung von 0,25 bis 0,40 Mrd. Der Markt für große Landmaschinen in den USA und Kanada soll um 5–15 % wachsen; die Gewinnprognose lag aber etwa 20 % unter den Erwartungen der Analysten (15 % ohne die Pensions-Belastung).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+          "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-raises-deere-stock-price-target-to-640-on-fy27-recovery-outlook-93CH-5053505",
+          "titel": "Bernstein SocGen raises Deere stock price target to $640 on FY27 recovery outlook - Investing.com",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Morgan Stanley bestätigte nach den Zahlen 'Overweight' (Kaufen) mit Kursziel 720 US-Dollar. Bernstein hob das Kursziel von 580 auf 640 US-Dollar, blieb aber bei 'Market Perform' (neutral).",
+      "quellen": [
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-reiterates-deere-stock-overweight-after-q4-miss-fy27-guidance-93CH-5057896",
+          "titel": "Morgan Stanley reiterates Deere stock Overweight after Q4 miss, FY27 guidance - Investing.com",
+          "datum": "2026-12-01"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-raises-deere-stock-price-target-to-640-on-fy27-recovery-outlook-93CH-5053505",
+          "titel": "Bernstein SocGen raises Deere stock price target to $640 on FY27 recovery outlook - Investing.com",
+          "datum": "2026-11-27"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "Deere verdient auch im Tief der Landmaschinen-Konjunktur gut und investiert weiter in Technik, erste Zeichen einer Erholung sind da. Dagegen stehen eine flache Gewinnprognose, Zollkosten, Kartell-Verfahren und eine hohe Bewertung nach dem Kursanstieg.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+          "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year - Deere & Company / SEC 8-K Ex. 99.1 (Pressemitteilung)",
+          "datum": "2026-11-25"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+          "titel": "Deere & Company Form 10-K for fiscal year ended November 1, 2026 - SEC (Geschäftsbericht)",
+          "datum": "2026-12-17"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/28/deere-stock-is-up-38-in-2026-trump-just-said-chinas-record-farm-order-is-off/",
+          "titel": "Deere Stock Is Up 38% in 2026. Trump Just Said China's Record Farm Order Is Off - 24/7 Wall St.",
+          "datum": "2026-12-28"
+        },
+        {
+          "url": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-raises-deere-stock-price-target-to-640-on-fy27-recovery-outlook-93CH-5053505",
+          "titel": "Bernstein SocGen raises Deere stock price target to $640 on FY27 recovery outlook - Investing.com",
+          "datum": "2026-11-27"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen stehen in den geöffneten Quellen (Pressemitteilung, 10-K und 8-Ks bei der SEC, AgFunderNews, DTN, Manufacturing Dive, 24/7 Wall St., Investing.com). MarketBeat-, TipRanks-, AD-HOC-NEWS-, Quiver- und IJR-Belege wurden ersetzt oder gestrichen; das Truist-Kursziel (891) ließ sich nicht mit einer starken Quelle belegen und fiel weg, Morgan Stanley steht laut Investing.com bei 720 statt 730. Gesamturteil bleibt 0 (Mittel der Bereiche etwa 0,1).",
+    "gestrichen": [
+      {
+        "aussage": "'Leap Ambitions bis 2030' und 'will auch im Abschwung stabile Gewinne erzielen'",
+        "grund": "Jahr 2030 steht nicht im 10-K; umformuliert nach Pressemitteilung ('structurally improved results cycle over cycle') und 10-K (Rückkaufprogramm 18 Mrd.)"
+      },
+      {
+        "aussage": "Quelle MarketBeat (Yahoo) in ziele_erreicht und nachrichten_90t",
+        "grund": "Schwache Quelle; Gewinnverfehlung (3,89 statt 4,03) und Kursplus von 4,4 % durch Investing.com belegt"
+      },
+      {
+        "aussage": "Rückholung von rund 100 Arbeitern in Des Moines (insgesamt 1.200 seit 2024) und über 400 geplante Neueinstellungen (IJR)",
+        "grund": "IJR ist eine automatische Zusammenfassung; Originalberichte ließen sich nicht öffnen"
+      },
+      {
+        "aussage": "'Eine Sammelklage wurde mit 99 Mio. beigelegt'",
+        "grund": "Laut Quelle steht die endgültige Zustimmung des Richters noch aus; Text präzisiert"
+      },
+      {
+        "aussage": "'die Prognose lag laut JPMorgan 15 % unter den Erwartungen' sowie Quellen AD HOC NEWS und Business Insider (TipRanks)",
+        "grund": "Nur schwache Quellen; ersetzt durch Investing.com (Prognose etwa 20 % unter den Erwartungen, ohne Pensions-Belastung 15 %)"
+      },
+      {
+        "aussage": "'Truist hob das Kursziel auf 891' (Quiver Quant)",
+        "grund": "Nur Quiver/TradingView/Moomoo; Investing.com-Meldung hinter Bezahlschranke, MarketScreener nicht abrufbar - keine starke Quelle"
+      },
+      {
+        "aussage": "'Morgan Stanley Kursziel 730' (TipRanks) und 'JPMorgan Neutral mit 640' (TipRanks via Business Insider)",
+        "grund": "Schwache Quellen; Investing.com nennt für Morgan Stanley 720, JPMorgan nur als Schlagzeile hinter Bezahlschranke"
+      }
+    ]
+  }
+}

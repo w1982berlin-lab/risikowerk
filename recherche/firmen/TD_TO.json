@@ -1,0 +1,289 @@
+{
+  "ticker": "TD.TO",
+  "name": "Toronto Dominion Bank",
+  "stand": "2026-12-28",
+  "kurzprofil": "Die Toronto-Dominion Bank (TD) ist eine der größten Banken Kanadas und hat auch ein großes Filialnetz an der US-Ostküste. Sie verdient Geld mit Krediten, Konten, Vermögensverwaltung, Versicherungen und Investmentbanking (TD Securities).",
+  "interessen": [
+    "Kostensenkung und höhere Rendite",
+    "KI in Kreditprüfung und Kundenservice",
+    "Aktienrückkäufe",
+    "Aufräumen der US-Geldwäsche-Kontrollen",
+    "Ausbau Investmentbanking und Vermögensberatung"
+  ],
+  "bereiche": {
+    "ziele": {
+      "bewertung": 1,
+      "text": "Für das Geschäftsjahr 2027 will TD eine bereinigte Eigenkapitalrendite von 15 % plus und 8–10 % mehr Gewinn je Aktie erreichen. Die Ziele bis 2029 wurden angehoben: Eigenkapitalrendite rund 17 % und Gewinn je Aktie jedes Jahr 8 % plus.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ziele_erreicht": {
+      "bewertung": 1,
+      "text": "TD hat die Ziele für 2026 klar übertroffen: Die bereinigte Eigenkapitalrendite lag bei 14,6 % statt rund 13 %, der bereinigte Gewinn je Aktie stieg auf 10,03 CAD nach 8,37 CAD. Das letzte Quartal lag mit 2,44 CAD je Aktie aber unter den Erwartungen der Analysten (2,49 CAD).",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/td-bank-beat-2026-targets-131000990.html",
+          "titel": "TD Bank Beat Its 2026 Targets and Raised Its Dividend—So Why Is the Stock Falling? - MarketBeat via Yahoo Finance",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "investitionen": {
+      "bewertung": 1,
+      "text": "TD investiert stark in KI, die 2026 laut Bank einen Nutzen von 334 Mio. CAD brachte (Ziel: 200 Mio.). Für die US-Geldwäsche-Sanierung plant TD 2027 noch 350 bis 400 Mio. US-Dollar ein, außerdem sollen über 30 neue US-Filialen eröffnen.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.pymnts.com/earnings/2026/td-bank-delivers-234-million-dollars-ai-value-during-fiscal-2026/",
+          "titel": "TD Bank Estimates AI Added $234 Million in Revenue and Cost Benefits - PYMNTS",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/toronto-dominion-bank-td-said-181349851.html",
+          "titel": "What Toronto Dominion Bank (TD) Said on Its Q4 Earnings Call - Yahoo Finance",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "fuehrung": {
+      "bewertung": 0,
+      "text": "Kein Chefwechsel: Raymond Chun ist weiter CEO. Neu ist ein KI-Chef: Jason Cowles kommt von Google und beginnt am 4. Januar 2027.",
+      "quellen": [
+        {
+          "url": "https://www.rttnews.com/3719888/td-bank-group-names-jason-cowles-chief-ai-officer.aspx",
+          "titel": "TD Bank Group Names Jason Cowles Chief AI Officer - RTTNews",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "uebernahmen": {
+      "bewertung": 0,
+      "text": "Im Geschäftsjahr 2026 gab es keine großen Übernahmen. Im Jahr davor hatte TD seine Beteiligung an Charles Schwab verkauft; die gekaufte Investmentbank Cowen ist inzwischen voll eingegliedert.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "stellen": {
+      "bewertung": 0,
+      "text": "Der Umbau kostete 2026 noch 200 Mio. CAD Restrukturierungskosten (Vorjahr 686 Mio.). Gleichzeitig stellt TD in der Vermögensberatung ein: über 70 Finanzberater und mehr als 50 Premier-Berater seit dem Investorentag 2025.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "produkte": {
+      "bewertung": 1,
+      "text": "Die neu gestaltete Börsen-App TD Easy Trade brachte 40 % mehr neue Konten. TD hat über 14 Millionen aktive Handy-Nutzer in Kanada und den USA und setzt KI in Callcentern und bei Kreditanträgen ein.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.pymnts.com/earnings/2026/td-bank-delivers-234-million-dollars-ai-value-during-fiscal-2026/",
+          "titel": "TD Bank Estimates AI Added $234 Million in Revenue and Cost Benefits - PYMNTS",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "nachrichten_90t": {
+      "bewertung": 0,
+      "text": "Am 3. Dezember meldete TD 28 % mehr Quartalsgewinn (4,2 Mrd. CAD) und erhöhte die Dividende auf 1,16 CAD, verfehlte aber die Erwartungen; die Aktie fiel um 3,9 %. Laut Bloomberg verweigerte die kanadische Aufsicht TD eine Kapitalentlastung für ein Paket von Rechenzentrums-Krediten.",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/td-faces-regulatory-block-on-capital-relief-for-data-center-srt",
+          "titel": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT - Bloomberg",
+          "datum": "2026-12-22"
+        },
+        {
+          "url": "https://www.americanbanker.com/external-article/regulators-block-td-from-capital-relief-on-data-center-loans",
+          "titel": "Regulators block TD from capital relief on data-center loans - American Banker (Bloomberg)",
+          "datum": "2026-12-24"
+        }
+      ]
+    },
+    "klagen": {
+      "bewertung": -1,
+      "text": "Nach Strafen von über 3 Mrd. US-Dollar (2024) wegen schwacher Geldwäsche-Kontrollen steht TD in den USA unter Aufsicht eines Monitors; die Sanierung läuft bis mindestens 2027. Zusätzlich meldete TD eine Datenpanne bei einem früheren Dienstleister, bei der Sozialversicherungsnummern betroffen waren.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/td-bank-beat-2026-targets-131000990.html",
+          "titel": "TD Bank Beat Its 2026 Targets and Raised Its Dividend—So Why Is the Stock Falling? - MarketBeat via Yahoo Finance",
+          "datum": "2026-12-11"
+        },
+        {
+          "url": "https://www.claimdepot.com/data-breach/td-bank-2026-12",
+          "titel": "TD Bank Data Breach Exposes Social Security Numbers - Claim Depot",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    "abhaengigkeit": {
+      "bewertung": 0,
+      "text": "Das kanadische Privat- und Firmenkundengeschäft bringt etwa die Hälfte des Gewinns (2.030 von 4.203 Mio. CAD im 4. Quartal). Die USA sind das zweite Standbein (1.060 Mio. CAD), das Investmentbanking liefert inzwischen 14 % des Gewinns.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "politik": {
+      "bewertung": -1,
+      "text": "TD nennt Zölle und Handelspolitik als Risiko. In den USA braucht die Bank für viele Schritte der Geldwäsche-Sanierung die Zustimmung der Aufseher und des Justizministeriums; in Kanada blockierte die Aufsicht laut Bloomberg eine Kapitalentlastung.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/td-faces-regulatory-block-on-capital-relief-for-data-center-srt",
+          "titel": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT - Bloomberg",
+          "datum": "2026-12-22"
+        }
+      ]
+    },
+    "konkurrenz_ki": {
+      "bewertung": 1,
+      "text": "TD sieht sich bei KI vorne: Der KI-Nutzen lag 2026 deutlich über dem eigenen Ziel, ein KI-Chef von Google kommt dazu. Das Risiko aus Krediten an KI-Rechenzentren liegt laut Risikochef bei etwa 1 % aller Kredite.",
+      "quellen": [
+        {
+          "url": "https://www.pymnts.com/earnings/2026/td-bank-delivers-234-million-dollars-ai-value-during-fiscal-2026/",
+          "titel": "TD Bank Estimates AI Added $234 Million in Revenue and Cost Benefits - PYMNTS",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.rttnews.com/3719888/td-bank-group-names-jason-cowles-chief-ai-officer.aspx",
+          "titel": "TD Bank Group Names Jason Cowles Chief AI Officer - RTTNews",
+          "datum": "2026-12-02"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "ausblick": {
+      "bewertung": 1,
+      "text": "Für 2027 erwartet TD 8–10 % mehr bereinigten Gewinn je Aktie und eine Eigenkapitalrendite von 15 % plus. Geplant sind Aktienrückkäufe von über 10 Mrd. CAD; die Kreditausfall-Vorsorge soll im normalen Bereich von 40–50 Basispunkten bleiben.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/toronto-dominion-bank-td-said-181349851.html",
+          "titel": "What Toronto Dominion Bank (TD) Said on Its Q4 Earnings Call - Yahoo Finance",
+          "datum": "2026-12-03"
+        }
+      ]
+    },
+    "analysten": {
+      "bewertung": 0,
+      "text": "Die Meinungen sind gemischt-positiv: Raymond James lobt die höheren Ziele. Laut MarketBeat gibt es 4 Kauf- und 2 Halten-Empfehlungen (Konsens 'Moderate Buy').",
+      "quellen": [
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/td-bank-beat-2026-targets-131000990.html",
+          "titel": "TD Bank Beat Its 2026 Targets and Raised Its Dividend—So Why Is the Stock Falling? - MarketBeat via Yahoo Finance",
+          "datum": "2026-12-11"
+        }
+      ]
+    },
+    "gesamturteil": {
+      "bewertung": 0,
+      "text": "TD hat die Ziele für 2026 übertroffen, die Ziele bis 2029 angehoben und plant große Aktienrückkäufe. Dagegen stehen die noch laufende US-Geldwäsche-Sanierung, ein schwächeres letztes Quartal und strengere Aufsicht; im Mittel der Bereiche ergibt das ein neutrales bis leicht positives Bild.",
+      "quellen": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+          "titel": "TD Bank Group – Q4 2026 Earnings News Release (Exhibit 99.2 zu Form 6-K, SEC)",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-td-results-earnings-q4-december-2026/",
+          "titel": "TD raises targets, dividend payout after quarterly earnings miss - The Globe and Mail",
+          "datum": "2026-12-03"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/td-bank-beat-2026-targets-131000990.html",
+          "titel": "TD Bank Beat Its 2026 Targets and Raised Its Dividend—So Why Is the Stock Falling? - MarketBeat via Yahoo Finance",
+          "datum": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-28",
+    "befund": "Alle Zahlen mit der Q4-Mitteilung (SEC 6-K, Primärquelle), Globe and Mail, MarketBeat/Yahoo, PYMNTS und RTTNews abgeglichen; die KI-Zahl 334 Mio. CAD ist richtig (234 Mio. sind US-Dollar). Gestrichen wurden die Kursziele, die nur als Schlagzeilen-Links unter einem TipRanks-Artikel standen; Gesamturteil an das Mittel der geprüften Bereiche (rund +0,3) angepasst.",
+    "gestrichen": [
+      "Analysten: 'CIBC senkt auf 180 CAD, Keefe Bruyette auf 185 CAD, Barclays erhöht auf 180 CAD' – Zahlen stehen nur in Schlagzeilen-Links unter einem TipRanks-Artikel, nicht im Artikeltext; Quelle entfernt",
+      "Gesamturteil: Bewertung +1 auf 0 gesenkt – Mittel der geprüften Bereiche nur rund +0,3, Geldwäsche-Sanierung und Aufsicht belasten"
+    ]
+  }
+}
