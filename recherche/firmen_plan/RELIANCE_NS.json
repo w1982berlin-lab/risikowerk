@@ -1,0 +1,171 @@
+{
+  "ticker": "RELIANCE.NS",
+  "name": "Reliance Industries",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Konsumgüter-Tochter RCPL soll bis zum Geschäftsjahr 2030 (bis März 2030) 1 Lakh Crore Rupien Umsatz erreichen",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz Reliance Consumer Products",
+      "zielwert": "1 Lakh Crore INR",
+      "zahl": 1000000000000,
+      "einheit": "INR",
+      "zieljahr": 2030,
+      "ausgang": "Ziel von der Hauptversammlung Juni 2026",
+      "status": "unklar",
+      "status_grund": "Ziel wurde im Juni 2026 genannt; einen Zwischenstand dazu hat Reliance nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://www.timesnownews.com/business-economy/companies/reliance-agm-2026-highlights-major-announcements-by-mukesh-ambani-investors-cant-ignore-article-154685386",
+        "titel": "Reliance AGM 2026 Highlights: Major Announcements By Mukesh Ambani Investors Can't Ignore (Times Now)",
+        "datum": "2026-06-19"
+      }
+    },
+    {
+      "was": "Erste Ausbaustufe (120 MW) des KI-Rechenzentrums-Hubs in Jamnagar bis Ende 2026 in Betrieb nehmen",
+      "kategorie": "ki",
+      "kennzahl": "KI-Rechenleistung Jamnagar (Phase 1)",
+      "zielwert": "120 MW",
+      "zahl": 120,
+      "einheit": "MW",
+      "zieljahr": 2026,
+      "ausgang": "Ankündigung Juni 2026",
+      "status": "unklar",
+      "status_grund": "Eine Meldung zur Inbetriebnahme bis Ende Dezember 2026 wurde nicht gefunden.",
+      "quelle": {
+        "url": "https://www.timesnownews.com/business-economy/companies/reliance-agm-2026-highlights-major-announcements-by-mukesh-ambani-investors-cant-ignore-article-154685386",
+        "titel": "Reliance AGM 2026 Highlights: Major Announcements By Mukesh Ambani Investors Can't Ignore (Times Now)",
+        "datum": "2026-06-19"
+      }
+    },
+    {
+      "was": "Rechenzentrum für Meta in Jamnagar mit 168 MW innerhalb von zwei Jahren liefern (also bis etwa Mitte 2028)",
+      "kategorie": "ki",
+      "kennzahl": "Rechenzentrums-Kapazität für Meta",
+      "zielwert": "168 MW",
+      "zahl": 168,
+      "einheit": "MW",
+      "zieljahr": 2028,
+      "ausgang": "Vertrag Juni 2026",
+      "status": "unklar",
+      "status_grund": "Vertrag im Juni 2026 geschlossen; ein Baustand wurde nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-06/10062026_MR_Reliance_and_Meta_to_Develop_AI-Enabled_Data_Centre_in_Jamnagar_Gujarat.pdf",
+        "titel": "Reliance and Meta to Develop AI-Enabled Data Centre in Jamnagar, Gujarat (RIL Media Release)",
+        "datum": "2026-06-10"
+      }
+    },
+    {
+      "was": "Gemeinsame KI-Firma von Jio und Accenture soll Mitte bis Ende 2027 starten",
+      "kategorie": "ki",
+      "kennzahl": "Start der KI-Firma (USA/Europa)",
+      "zielwert": "Betrieb Mitte–Ende 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Vereinbarung Dezember 2026",
+      "status": "unklar",
+      "status_grund": "Vereinbarung erst im Dezember 2026 geschlossen; erster Schwerpunkt sind Kunden in den USA und Europa.",
+      "quelle": {
+        "url": "https://www.cnbctv18.com/market/jio-accenture-ai-venture-rs4460-crore-investment-autonomous-enterprise-operations-artificial-intelligence-us-europe-company-share-price-20046596.htm",
+        "titel": "Jio, Accenture join hands for ₹4,460 crore global AI venture (CNBC TV18)",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 22300000000,
+      "waehrung": "INR",
+      "jahr": 2027,
+      "zeitraum": "Start-Kapital, Betrieb ab Mitte–Ende 2027",
+      "text": "Jio Platforms bringt rund 2.230 Crore Rupien (240 Mio. $) in die neue KI-Firma mit Accenture ein; zusammen rund 4.460 Crore Rupien.",
+      "quelle": {
+        "url": "https://www.cnbctv18.com/market/jio-accenture-ai-venture-rs4460-crore-investment-autonomous-enterprise-operations-artificial-intelligence-us-europe-company-share-price-20046596.htm",
+        "titel": "Jio, Accenture join hands for ₹4,460 crore global AI venture (CNBC TV18)",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-04-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Zweite Rate der Einigung im KG-D6-Gasstreit an die indische Regierung (insgesamt 16.371 Crore Rupien in zwei gleichen Raten, Dezember 2026 und April 2027)",
+      "quelle": {
+        "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+        "titel": "Gas Migration Dispute Settlement Agreement with RIL (RIL Media Release)",
+        "datum": "2026-12-11"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IN",
+      "ort": "Jamnagar, Gujarat",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "KI-Rechenzentrum mit 168 MW für Meta, innerhalb von zwei Jahren; Strom aus erneuerbaren Quellen, Kühlung mit entsalztem Meerwasser.",
+      "quelle": {
+        "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-06/10062026_MR_Reliance_and_Meta_to_Develop_AI-Enabled_Data_Centre_in_Jamnagar_Gujarat.pdf",
+        "titel": "Reliance and Meta to Develop AI-Enabled Data Centre in Jamnagar, Gujarat (RIL Media Release)",
+        "datum": "2026-06-10"
+      }
+    },
+    {
+      "land": "IN",
+      "ort": "Jamnagar, Gujarat",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "KI-Infrastruktur-Hub von Reliance Intelligence, nur mit eigenem Ökostrom; erste Stufe mit 120 MW sollte Ende 2026 laufen.",
+      "quelle": {
+        "url": "https://www.timesnownews.com/business-economy/companies/reliance-agm-2026-highlights-major-announcements-by-mukesh-ambani-investors-cant-ignore-article-154685386",
+        "titel": "Reliance AGM 2026 Highlights: Major Announcements By Mukesh Ambani Investors Can't Ignore (Times Now)",
+        "datum": "2026-06-19"
+      }
+    },
+    {
+      "land": "IN",
+      "ort": "Andhra Pradesh",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Reliance Jio Defence plant einen rund 400 Acre großen Komplex für Bau und Tests von Kampfjet-Triebwerken (mit Rolls-Royce); Betrag und Zeitplan noch offen.",
+      "quelle": {
+        "url": "https://www.cnbctv18.com/business/aviation/reliance-jio-defence-plans-400-acre-complex-to-make-engines-for-indias-next-fighter-jet-20061396.htm",
+        "titel": "Reliance Jio Defence plans 400-acre complex to make engines for India's next fighter jet (CNBC TV18)",
+        "datum": "2026-12-28"
+      }
+    },
+    {
+      "land": "VE",
+      "ort": "Carabobo 1 Centro Norte, Orinoco-Ölgürtel",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Ölfeld mit ONGC Videsh und Repsol (je ein Drittel): Förderung soll schrittweise von rund 7.000 auf 210.000 Barrel pro Tag steigen.",
+      "quelle": {
+        "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/16122026_MEDIA_RELEASE.pdf",
+        "titel": "Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project (RIL Media Release)",
+        "datum": "2026-12-16"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Drei Firmenmitteilungen, Times Now und zwei CNBC-TV18-Artikel geöffnet; alle Zahlen stehen im Text. Umsatzziel RCPL, 120-MW-Stufe, Accenture-Firma und Andhra Pradesh beruhen nur auf Medien. „Bis Mitte 2028“ folgt aus „innerhalb von zwei Jahren“ (Juni 2026). Eine Meldung zum Start der 120-MW-Stufe war nicht zu finden (Suche nur eingeschränkt möglich).",
+    "gestrichen": []
+  }
+}

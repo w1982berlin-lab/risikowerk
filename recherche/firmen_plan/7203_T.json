@@ -106,7 +106,7 @@
       }
     },
     {
-      "was": "Gewinn aus Service, Finanzierung und Teilen (Wertschöpfungskette) jedes Jahr um 150 Mrd. Yen steigern, bis Geschäftsjahr 2031",
+      "was": "Gewinn aus Service, Finanzierung und Teilen (Wertschöpfungskette) stabil um 150 Mrd. Yen pro Jahr steigern, bis Geschäftsjahr 2031",
       "kategorie": "gewinn",
       "kennzahl": "Zuwachs Gewinn Wertschöpfungskette pro Jahr",
       "zielwert": "+150 Mrd. Yen pro Jahr",
@@ -114,8 +114,8 @@
       "einheit": "JPY",
       "zieljahr": 2031,
       "ausgang": "Basis GJ 2026 (bis März 2026)",
-      "status": "auf_kurs",
-      "status_grund": "Für das laufende Geschäftsjahr rechnet Toyota beim Gewinn aus der Wertschöpfungskette mit plus 150 Mrd. Yen.",
+      "status": "unklar",
+      "status_grund": "Die Halbjahres-Präsentation zeigt in der Gewinn-Überleitung ein Plus von 70 Mrd. Yen aus der Wertschöpfungskette, aber keinen direkten Vergleich mit dem Jahresziel.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex993.htm",
         "titel": "Toyota FY2027 Second Quarter Financial Results – Präsentation (SEC 6-K Exhibit 99.3)",
@@ -190,7 +190,7 @@
       "waehrung": "JPY",
       "jahr": 2027,
       "zeitraum": "5.8.2026 bis 4.8.2027 (Höchstbetrag)",
-      "text": "Toyota darf bis 4.8.2027 eigene Aktien für bis zu 1.300 Mrd. Yen zurückkaufen (vorher 1.000 Mrd. Yen).",
+      "text": "Toyota darf vom 5.8.2026 bis 4.8.2027 eigene Aktien für höchstens 1.300 Mrd. Yen zurückkaufen (vorher 1.000 Mrd. Yen); ein Teil davon ist schon gekauft.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526448368/d87505dex994.htm",
         "titel": "Toyota: Notice Concerning Partial Amendment to the Matters Relating to the Repurchase of Shares (SEC 6-K Exhibit 99.4)",
@@ -270,9 +270,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Prognosen, Investitionen, Rückkauf-Rahmen, Robotik-Ziel und Termine stehen so in den 6-K-Unterlagen vom 05.11.2026 und in Toyota-Pressemitteilungen; der nicht belegte Status beim Wertschöpfungsketten-Ziel wurde auf „unklar“ gesetzt.",
     "gestrichen": []
   }
 }

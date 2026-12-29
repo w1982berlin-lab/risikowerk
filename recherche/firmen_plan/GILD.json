@@ -1,0 +1,321 @@
+{
+  "ticker": "GILD",
+  "name": "Gilead Sciences",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Produktumsatz 2026 von 31,0 bis 31,3 Mrd. US-Dollar",
+      "kategorie": "umsatz",
+      "kennzahl": "Product sales (Produktumsatz)",
+      "zielwert": "31,0–31,3 Mrd. USD",
+      "zahl": 31000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "vorher 30,1 bis 30,4 Mrd. USD erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Gilead hat die Umsatz-Prognose im 3. Quartal erneut angehoben, weil das HIV-Geschäft um 18 % wuchs.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+        "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Bereinigter Verlust je Aktie 2026 zwischen 1,20 und 0,85 US-Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP diluted EPS",
+      "zielwert": "-1,20 bis -0,85 USD je Aktie",
+      "zahl": -1.2,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "im Februar 2026 noch Gewinn von 8,45 bis 8,85 USD je Aktie erwartet",
+      "status": "hinten",
+      "status_grund": "Kosten von 12,4 Mrd. US-Dollar für Firmenkäufe (Arcellx, Tubulis, Ouro, PepStar) machen 2026 zu einem Verlustjahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+        "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Bereinigte Produkt-Bruttomarge 2026 von rund 87 %",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP product gross margin",
+      "zielwert": "~87 %",
+      "zahl": 87,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "seit Februar 2026 unverändert ~87 %",
+      "status": "auf_kurs",
+      "status_grund": "Gilead hat das Margen-Ziel bei jeder Prognose im Jahr 2026 unverändert bei rund 87 % gelassen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+        "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Phase-3-Studie mit dem Darm-Medikament Emvistegrast (Colitis ulcerosa) im Jahr 2027 starten",
+      "kategorie": "wachstum",
+      "kennzahl": "Start Phase-3-Studie",
+      "zielwert": "Studienstart",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Phase-2-Studie SWIFT hat ihr Hauptziel erreicht",
+      "status": "auf_kurs",
+      "status_grund": "Die Phase-2-Daten waren positiv und stützen laut Gilead den Plan für den Studienstart 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm",
+        "titel": "Gilead Sciences Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Mehr als 800 neue direkte Arbeitsplätze in den USA bis 2030 (plus 2.200 indirekte)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Direkte neue Jobs in den USA",
+      "zielwert": "800+",
+      "zahl": 800,
+      "einheit": "Jobs",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Gilead nennt keinen Zwischenstand, wie viele dieser Jobs schon entstanden sind.",
+      "quelle": {
+        "url": "https://www.gilead.com/company/investing-in-the-us",
+        "titel": "Investing in the U.S. - Gilead Sciences",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "HIV-Vorbeugung Lenacapavir ohne Gewinn für bis zu 3 Millionen Menschen bis 2028 liefern",
+      "kategorie": "kunden",
+      "kennzahl": "Erreichte Menschen (No-Profit-Programm)",
+      "zielwert": "bis zu 3 Mio. Menschen",
+      "zahl": 3000000,
+      "einheit": "Menschen",
+      "zieljahr": 2028,
+      "ausgang": "vorher 2 Mio. Menschen geplant",
+      "status": "unklar",
+      "status_grund": "Lenacapavir ist in 10 Ländern Afrikas erhältlich, eine Zahl der erreichten Menschen nennt Gilead nicht.",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/gilead-accelerates-global-access-planning-for-investigational-once-yearly-lenacapavir-for-hiv-prevention",
+        "titel": "Gilead Accelerates Global Access Planning for Investigational Once-Yearly Lenacapavir for HIV Prevention",
+        "datum": "2026-09-16"
+      }
+    },
+    {
+      "was": "Eigene Emissionen (Scope 1 und 2) bis 2030 um 46 % senken",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1- und -2-Emissionen",
+      "zielwert": "-46 %",
+      "zahl": 46,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "92 % des Wegs geschafft (Stand 2025)",
+      "status": "auf_kurs",
+      "status_grund": "Gilead meldet für 2025 schon 92 % Fortschritt beim Ziel für Scope 1 und 2.",
+      "quelle": {
+        "url": "https://www.gilead.com/responsibility/sustainability/overview",
+        "titel": "Sustainability Overview - Gilead Sciences",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Emissionen der Lieferkette (Scope 3) bis 2030 um 15 % senken und Betrieb CO2-netto-null",
+      "kategorie": "klima",
+      "kennzahl": "Scope-3-Emissionen / Netto-Null Betrieb",
+      "zielwert": "-15 % Scope 3, Netto-Null Betrieb",
+      "zahl": 15,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Auf der Seite steht kein Zwischenstand für Scope 3 oder Netto-Null.",
+      "quelle": {
+        "url": "https://www.gilead.com/responsibility/sustainability/overview",
+        "titel": "Sustainability Overview - Gilead Sciences",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "100 % Ökostrom im Betrieb bis 2025",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbarer Strom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2025,
+      "ausgang": null,
+      "status": "erreicht",
+      "status_grund": "Gilead meldet für 2025 100 % Ökostrom-Einkauf für den Betrieb.",
+      "quelle": {
+        "url": "https://www.gilead.com/responsibility/sustainability/overview",
+        "titel": "Sustainability Overview - Gilead Sciences",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Alle eigenen Standorte bis 2030 ohne Müll auf der Deponie (Zero Waste to Landfill)",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Standorte mit Zero-Waste-Status",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "29 % der eigenen Standorte (2025)",
+      "status": "hinten",
+      "status_grund": "2025 hatten erst 29 % der eigenen Standorte den Zero-Waste-Status.",
+      "quelle": {
+        "url": "https://www.gilead.com/responsibility/sustainability/overview",
+        "titel": "Sustainability Overview - Gilead Sciences",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Trinkwasser-Verbrauch an eigenen Standorten bis 2030 um 30 % senken (Basis 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Trinkwasser-Verbrauch",
+      "zielwert": "-30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "9 % des Wegs geschafft (2025)",
+      "status": "hinten",
+      "status_grund": "2025 war erst 9 % des Weges zum Wasser-Ziel geschafft.",
+      "quelle": {
+        "url": "https://www.gilead.com/responsibility/sustainability/overview",
+        "titel": "Sustainability Overview - Gilead Sciences",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 32000000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "zeitraum": "bis 2030",
+      "text": "Gilead plant 32 Mrd. US-Dollar Investitionen in den USA (Forschung, Entwicklung, Fertigung) bis 2030.",
+      "quelle": {
+        "url": "https://www.gilead.com/company/investing-in-the-us",
+        "titel": "Investing in the U.S. - Gilead Sciences",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 5659000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "verbleibend, Stand 30.09.2026, ohne Enddatum",
+      "text": "Vom neuen Aktienrückkauf-Programm über 6,0 Mrd. US-Dollar sind noch 5,659 Mrd. US-Dollar übrig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm",
+        "titel": "Gilead Sciences Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-11",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Gilead-Chefs sprechen auf der J.P. Morgan Healthcare Konferenz 2027",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-present-at-upcoming-j-p--morgan-2027-healthcare-conference",
+        "titel": "Gilead Sciences to Present at Upcoming J.P. Morgan 2027 Healthcare Conference",
+        "datum": "2026-12-22"
+      }
+    },
+    {
+      "datum": "2027-02-02",
+      "genau": true,
+      "art": "zulassung",
+      "was": "FDA-Entscheidung: Yeztugo als Tablette einmal pro Woche zur HIV-Vorbeugung",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
+        "titel": "U.S. FDA Accepts Gilead's Application for Investigational Once-Weekly Oral Yeztugo",
+        "datum": "2026-06-15"
+      }
+    },
+    {
+      "datum": "2027-03-25",
+      "genau": true,
+      "art": "zulassung",
+      "was": "FDA-Entscheidung: Biktarvy für Babys und Kinder mit HIV (zwei Anträge)",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation",
+        "titel": "U.S. FDA Grants Priority Review to Gilead's Biktarvy Applications for Infants and Children Living With HIV",
+        "datum": "2026-12-01"
+      }
+    },
+    {
+      "datum": "2027-07-25",
+      "genau": true,
+      "art": "zulassung",
+      "was": "FDA-Entscheidung: HIV-Tablette einmal pro Woche Islatravir/Lenacapavir (mit Merck)",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen",
+        "titel": "U.S. FDA Accepts and EMA Validates Applications for Islatravir/Lenacapavir, a Gilead and Merck Once-Weekly Oral Single-Tablet HIV Treatment Regimen",
+        "datum": "2026-12-14"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Foster City, Kalifornien",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neues Forschungszentrum mit 182.000 Quadratfuß für Krebs, Entzündung und Daten-Forschung, eröffnet im September 2026.",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/gilead-opens-state-of-the-art-research-center-to-advance-the-next-generation-of-medicines",
+        "titel": "Gilead Opens State-of-the-Art Research Center to Advance the Next Generation of Medicines",
+        "datum": "2026-09-08"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Foster City, Kalifornien",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Technisches Entwicklungszentrum (NTDC) für Forschung und Entwicklung, Eröffnung 2027 geplant.",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/gilead-opens-state-of-the-art-research-center-to-advance-the-next-generation-of-medicines",
+        "titel": "Gilead Opens State-of-the-Art Research Center to Advance the Next Generation of Medicines",
+        "datum": "2026-09-08"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Foster City, Kalifornien",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Neues Werk für Biologika, Baustart im August 2026, Eröffnung 2029 geplant.",
+      "quelle": {
+        "url": "https://www.gilead.com/news/news-details/2026/gilead-opens-state-of-the-art-research-center-to-advance-the-next-generation-of-medicines",
+        "titel": "Gilead Opens State-of-the-Art Research Center to Advance the Next Generation of Medicines",
+        "datum": "2026-09-08"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle zehn Quellen geöffnet, Zahlen und Termine bestätigt. Korrigiert: unteres Ende der Spannen bei Umsatz und Ergebnis je Aktie, Rückkauf auf den verbleibenden Betrag (10-Q), Startjahr 2025 der US-Investitionen entfernt (nicht in der Quelle).",
+    "gestrichen": []
+  }
+}

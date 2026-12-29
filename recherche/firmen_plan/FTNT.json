@@ -193,24 +193,11 @@
   ],
   "geld": [
     {
-      "art": "investitionen",
-      "betrag": 390000000,
-      "waehrung": "USD",
-      "jahr": 2026,
-      "zeitraum": "Schätzung Gesamtjahr 2026 (390–420 Mio. USD)",
-      "text": "Fortinet schätzt die Investitionen 2026 auf etwa 390 bis 420 Mio. USD, vor allem für Rechenzentren, PoPs, Büros und Lager.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
-        "titel": "Fortinet Form 10-Q, Quartal bis 30.09.2026",
-        "datum": "2026-10-30"
-      }
-    },
-    {
       "art": "rueckkauf",
       "betrag": 2000000000,
       "waehrung": "USD",
-      "jahr": 2027,
-      "zeitraum": "noch verfügbar am 29.10.2026, bis 28.02.2028",
+      "jahr": 2028,
+      "zeitraum": "verbleibend, Stand 29.10.2026, bis 28.02.2028",
       "text": "Für Aktienrückkäufe sind noch etwa 2,0 Mrd. USD frei; das Programm wurde im Oktober 2026 um 1,23 Mrd. USD erhöht und bis 28.02.2028 verlängert.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
@@ -227,7 +214,7 @@
       "art": "rechenzentrum",
       "betrag": null,
       "waehrung": "USD",
-      "jahr": 2026,
+      "jahr": null,
       "status": "geplant",
       "text": "2026 Grundstücke/Gebäude in den USA und Brasilien gekauft (zusammen 95,8 Mio. USD), um später Rechenzentren und Büros auszubauen.",
       "quelle": {
@@ -242,7 +229,7 @@
       "art": "rechenzentrum",
       "betrag": null,
       "waehrung": "USD",
-      "jahr": 2026,
+      "jahr": null,
       "status": "geplant",
       "text": "2026 Grundstücke/Gebäude in den USA und Brasilien gekauft (zusammen 95,8 Mio. USD), um später Rechenzentren und Büros auszubauen.",
       "quelle": {
@@ -250,72 +237,18 @@
         "titel": "Fortinet Form 10-Q, Quartal bis 30.09.2026",
         "datum": "2026-10-30"
       }
-    },
-    {
-      "land": "CA",
-      "ort": "Burnaby",
-      "art": "sonstiges",
-      "betrag": null,
-      "waehrung": "USD",
-      "jahr": 2025,
-      "status": "geplant",
-      "text": "2025 Immobilie gekauft (Teil von zusammen 255,8 Mio. USD für 5 Standorte); Nutzung und Eröffnung nicht genannt.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm",
-        "titel": "Fortinet Form 10-K, Geschäftsjahr 2025",
-        "datum": "2026-02-25"
-      }
-    },
-    {
-      "land": "DE",
-      "ort": "Frankfurt",
-      "art": "sonstiges",
-      "betrag": null,
-      "waehrung": "USD",
-      "jahr": 2025,
-      "status": "geplant",
-      "text": "2025 Immobilie gekauft (Teil von zusammen 255,8 Mio. USD für 5 Standorte); Nutzung und Eröffnung nicht genannt.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm",
-        "titel": "Fortinet Form 10-K, Geschäftsjahr 2025",
-        "datum": "2026-02-25"
-      }
-    },
-    {
-      "land": "NL",
-      "ort": "Almere",
-      "art": "sonstiges",
-      "betrag": null,
-      "waehrung": "USD",
-      "jahr": 2025,
-      "status": "geplant",
-      "text": "2025 Immobilie gekauft (Teil von zusammen 255,8 Mio. USD für 5 Standorte); Nutzung und Eröffnung nicht genannt.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm",
-        "titel": "Fortinet Form 10-K, Geschäftsjahr 2025",
-        "datum": "2026-02-25"
-      }
-    },
-    {
-      "land": "GB",
-      "ort": "London",
-      "art": "sonstiges",
-      "betrag": null,
-      "waehrung": "USD",
-      "jahr": 2025,
-      "status": "geplant",
-      "text": "2025 Immobilie gekauft (Teil von zusammen 255,8 Mio. USD für 5 Standorte); Nutzung und Eröffnung nicht genannt.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm",
-        "titel": "Fortinet Form 10-K, Geschäftsjahr 2025",
-        "datum": "2026-02-25"
-      }
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle drei Quellen geöffnet, Zahlen bestätigt. Korrigiert: Jahr bei den Grundstücken in USA und Brasilien entfernt (nur Kaufjahr, keine Eröffnung genannt), Rückkauf läuft bis 2028.",
+    "gestrichen": [
+      "Geld-Plan: Investitionen 2026 von 390 bis 420 Mio. USD – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt",
+      "Standort: Burnaby – nur der Kauf einer Immobilie 2025 belegt, keine Planung für Nutzung oder Eröffnung genannt",
+      "Standort: Frankfurt – nur der Kauf einer Immobilie 2025 belegt, keine Planung für Nutzung oder Eröffnung genannt",
+      "Standort: Almere – nur der Kauf einer Immobilie 2025 belegt, keine Planung für Nutzung oder Eröffnung genannt",
+      "Standort: London – nur der Kauf einer Immobilie 2025 belegt, keine Planung für Nutzung oder Eröffnung genannt"
+    ]
   }
 }

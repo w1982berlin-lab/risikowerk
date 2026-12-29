@@ -1,0 +1,180 @@
+{
+  "ticker": "PEP",
+  "name": "PepsiCo",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Organisches Umsatzwachstum 2026 von rund 3 %",
+      "kategorie": "umsatz",
+      "kennzahl": "Organischer Umsatz (non-GAAP)",
+      "zielwert": "rund +3 %",
+      "zahl": 3,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "vorher +2 bis +4 %",
+      "status": "auf_kurs",
+      "status_grund": "PepsiCo legte sich im Oktober auf die Mitte der früheren Spanne fest.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
+        "titel": "PepsiCo Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Umsatz 2026 wächst um rund 6 %",
+      "kategorie": "umsatz",
+      "kennzahl": "Nettoumsatz",
+      "zielwert": "rund +6 %",
+      "zahl": 6,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "vorher +4 bis +6 %",
+      "status": "auf_kurs",
+      "status_grund": "Wechselkurse und Zukäufe helfen; PepsiCo hob das Ziel auf das obere Ende an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
+        "titel": "PepsiCo Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Kern-Gewinn je Aktie 2026 währungsbereinigt nur +1 bis +2 %",
+      "kategorie": "gewinn",
+      "kennzahl": "Core Constant Currency EPS",
+      "zielwert": "+1 bis +2 %",
+      "zahl": 1,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "vorher unteres Ende von +4 bis +6 %",
+      "status": "hinten",
+      "status_grund": "PepsiCo senkte im Oktober das Gewinnziel deutlich.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
+        "titel": "PepsiCo Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Investitionen 2026 unter 5 % des Umsatzes",
+      "kategorie": "sonstiges",
+      "kennzahl": "Capital Spending / Nettoumsatz",
+      "zielwert": "unter 5 %",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Ziel unverändert",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel wurde im Oktober bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
+        "titel": "PepsiCo Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Mindestens 80 % des Kerngewinns als freier Mittelzufluss (2026)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free-Cash-Flow-Umwandlung",
+      "zielwert": "mindestens 80 %",
+      "zahl": 80,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Ziel unverändert",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel wurde im Oktober bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
+        "titel": "PepsiCo Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "8,9 Mrd. Dollar an Aktionäre zurückgeben (2026)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividenden + Aktienrückkauf",
+      "zielwert": "8,9 Mrd. USD",
+      "zahl": 8.9,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "7,9 Mrd. Dividenden + 1,0 Mrd. Rückkauf",
+      "status": "auf_kurs",
+      "status_grund": "Der Betrag wurde im Oktober bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
+        "titel": "PepsiCo Reports Third Quarter 2026 Results (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "In Indien bis 2030 insgesamt 5.700 Crore Rupien investieren (Ausbau der Kapazität)",
+      "kategorie": "produktion",
+      "kennzahl": "Investition Indien",
+      "zielwert": "5.700 Crore INR",
+      "zahl": 5700,
+      "einheit": "Crore INR",
+      "zieljahr": 2030,
+      "ausgang": "neues Werk in Tamil Nadu angekündigt",
+      "status": "auf_kurs",
+      "status_grund": "Im November kündigte PepsiCo India dafür ein neues Werk für 868 Crore Rupien an.",
+      "quelle": {
+        "url": "https://www.deccanchronicle.com/business/in-other-news/pepsico-india-unveils-its-corporate-campaign-celebrating-shared-growth-and-progress-2018129",
+        "titel": "PepsiCo India unveils its corporate campaign (Deccan Chronicle)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-02-10",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2026 (mit Jahresbericht 10-K)",
+      "quelle": {
+        "url": "https://uk.finance.yahoo.com/news/pepsico-announces-timing-availability-fourth-130000345.html",
+        "titel": "PepsiCo Announces Timing and Availability of Fourth-Quarter and Full-Year 2026 Financial Results (PR Newswire via Yahoo Finance)",
+        "datum": "2026-12-07"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IN",
+      "ort": "Manapparai, Tamil Nadu",
+      "art": "werk",
+      "betrag": 8680000000,
+      "waehrung": "INR",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Neues Snack-Werk (Lay's, Kurkure) auf 28 Acres für 868 Crore Rupien, rund 650 Arbeitsplätze; Grundsteinlegung im November 2026.",
+      "quelle": {
+        "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/pepsico-india-to-invest-868-crore-for-food-manufacturing-unit-at-manapparai-near-tiruchi/article71742177.ece",
+        "titel": "PepsiCo India to invest ₹868 crore for food manufacturing unit at Manapparai (The Hindu)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Provinz Shandong",
+      "art": "werk",
+      "betrag": 310000000,
+      "waehrung": "CNY",
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Ausbau des Snack-Werks um eine Chips-Linie, Lager und Verpackung für 310 Mio. Yuan; Betrieb ab Oktober 2027.",
+      "quelle": {
+        "url": "https://www.chinadaily.com.cn/a/202611/26/WS6b07fb47e4b03ebf8519edc2.html",
+        "titel": "PepsiCo to invest $47m in Shandong plant expansion (China Daily)",
+        "datum": "2026-11-26"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Zahlen bestätigt. Business Standard war gesperrt (403), Indien-Zeilen stattdessen in Deccan Chronicle und The Hindu geprüft. Korrigiert: Start in Shandong 2027 statt 2026, Werk in Tamil Nadu im Bau.",
+    "gestrichen": [
+      "Geld-Plan: 5.700 Crore INR in Indien bis 2030 – Gesamtsumme, ein Teil ist für schon eröffnete Werke ausgegeben, Restbetrag nicht genannt (Ziel bleibt)"
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "ticker": "AAPL",
+  "name": "Apple",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "600 Mrd. Dollar in den USA investieren (über 4 Jahre ab August 2025)",
+      "kategorie": "sonstiges",
+      "kennzahl": "US-Investitionszusage",
+      "zielwert": "600 Mrd. USD",
+      "zahl": 600000000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "Zusage August 2025",
+      "status": "unklar",
+      "status_grund": "Apple meldet Fortschritte wie die Mac-mini-Montage in Houston (Dez. 2026), nennt aber keinen Zwischenstand in Dollar.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/",
+        "titel": "Apple increases U.S. commitment to $600 billion, announces American Manufacturing Program (Apple Newsroom)",
+        "datum": "2025-08-06"
+      }
+    },
+    {
+      "was": "Mehr als 60 Mrd. Dollar in Texas investieren (2025 bis 2028)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Investition Texas",
+      "zielwert": "> 60 Mrd. USD",
+      "zahl": 60000000000,
+      "einheit": "USD",
+      "zieljahr": 2028,
+      "ausgang": "Houston: KI-Server- und Mac-mini-Fertigung laufen",
+      "status": "unklar",
+      "status_grund": "Die Houston-Werke laufen, ein Zwischenstand in Dollar wird nicht genannt.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+        "titel": "Apple begins Mac mini final assembly in Houston (Apple Newsroom)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "was": "20.000 Menschen in den USA direkt einstellen (in 4 Jahren ab August 2025)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Neueinstellungen USA",
+      "zielwert": "20.000",
+      "zahl": 20000,
+      "einheit": "Stellen",
+      "zieljahr": 2029,
+      "ausgang": "Zusage August 2025",
+      "status": "unklar",
+      "status_grund": "Die Quelle nennt keinen Zwischenstand.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/",
+        "titel": "Apple increases U.S. commitment to $600 billion, announces American Manufacturing Program (Apple Newsroom)",
+        "datum": "2025-08-06"
+      }
+    },
+    {
+      "was": "Apple 2030: klimaneutral über den ganzen Fußabdruck, Treibhausgase −75 % gegenüber 2015",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgase vs. 2015",
+      "zielwert": "−75 %, Rest ausgleichen",
+      "zahl": -75,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2015",
+      "status": "unklar",
+      "status_grund": "Apple schreibt nur, man sei dem Ziel näher als je zuvor; eine aktuelle Prozentzahl steht nicht auf der Seite.",
+      "quelle": {
+        "url": "https://www.apple.com/environment/",
+        "titel": "Environment – Apple",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Den gesamten Stromverbrauch aller Apple-Geräte weltweit mit Ökostrom ausgleichen",
+      "kategorie": "klima",
+      "kennzahl": "Ökostrom für Geräte-Nutzung",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand auf der Seite genannt.",
+      "quelle": {
+        "url": "https://www.apple.com/environment/",
+        "titel": "Environment – Apple",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Zulieferer verwenden 50 % ihres Wassers wieder",
+      "kategorie": "sonstiges",
+      "kennzahl": "Wasser-Wiederverwendung Zulieferer",
+      "zielwert": "50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Quote laut Apple jetzt 43 %; 2025: 17 Mrd. Gallonen Frischwasser gespart",
+      "status": "unklar",
+      "status_grund": "Es fehlen noch 7 Prozentpunkte; ob das Tempo reicht, sagt Apple nicht.",
+      "quelle": {
+        "url": "https://www.apple.com/environment/",
+        "titel": "Environment – Apple",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Dividende jedes Jahr erhöhen (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Quartalsdividende je Aktie",
+      "zielwert": "jährliche Erhöhung",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "0,27 USD je Aktie seit Mai 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im Mai 2026 wurde die Quartalsdividende von 0,26 auf 0,27 Dollar erhöht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+        "titel": "Apple Inc. Form 10-K Geschäftsjahr 2026 (SEC)",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 600000000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "zeitraum": "4 Jahre ab August 2025",
+      "text": "Gesamtzusage für die USA: Zulieferer, Fertigung (American Manufacturing Program), Rechenzentren, Jobs und Ausbildung.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/",
+        "titel": "Apple increases U.S. commitment to $600 billion, announces American Manufacturing Program (Apple Newsroom)",
+        "datum": "2025-08-06"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 114004000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Stand 26.09.2026, ohne Enddatum",
+      "text": "Verbleibend rund 114 Mrd. Dollar aus zwei Rückkaufprogrammen: 14 Mrd. aus dem von Mai 2025 und das neue über 100 Mrd. vom April 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+        "titel": "Apple Inc. Form 10-K Geschäftsjahr 2026 (SEC)",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Houston, Texas",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neue Mac-mini-Fabrik (angekündigt im Februar 2026) liefert seit Dezember 2026 aus und verdoppelt die Fläche des Standorts.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+        "titel": "Apple begins Mac mini final assembly in Houston (Apple Newsroom)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Houston, Texas",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "eroeffnet",
+      "text": "Fabrik für KI-Server: weniger als ein Jahr nach der Standortwahl liefert sie Server an Apple-Rechenzentren im ganzen Land.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+        "titel": "Apple begins Mac mini final assembly in Houston (Apple Newsroom)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Houston, Texas",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Advanced Manufacturing Center: im August 2026 eröffnet, schult kleine und mittlere Firmen in moderner Fertigung.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+        "titel": "Apple begins Mac mini final assembly in Houston (Apple Newsroom)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Maiden, North Carolina",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Ausbau des Rechenzentrums ist im Bau (Stand Aug. 2025); Apple hat im Landkreis bereits über 5 Mrd. Dollar investiert. Weitere Rechenzentren im Bau in Iowa, Nevada und Oregon.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/",
+        "titel": "Apple increases U.S. commitment to $600 billion, announces American Manufacturing Program (Apple Newsroom)",
+        "datum": "2025-08-06"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Kentucky (mit Corning)",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2025,
+      "status": "geplant",
+      "text": "Neues Apple-Corning-Innovationszentrum; dazu baut Corning dort die größte Glas-Linie für iPhone- und Apple-Watch-Deckglas.",
+      "quelle": {
+        "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/",
+        "titel": "Apple increases U.S. commitment to $600 billion, announces American Manufacturing Program (Apple Newsroom)",
+        "datum": "2025-08-06"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen geprüft. Apple 2030 von „auf Kurs“ auf „unklar“, weil keine Zahl belegt ist. Wasserquote 43 % ergänzt (fehlte). Rückkauf: der Jahresbericht nennt den Rest doch (114,0 Mrd. USD). Nicht belegt und entfernt: vorherige Zusage 500 Mrd., Stellenabbau-Berichte, Jahr des Serverwerks. Maiden und Kentucky haben den Stand August 2025.",
+    "gestrichen": []
+  }
+}

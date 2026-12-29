@@ -248,7 +248,7 @@
       "betrag": 4000000000,
       "waehrung": "USD",
       "jahr": 2026,
-      "zeitraum": "Geschäftsjahr 2026",
+      "zeitraum": "Geschäftsjahr 2026 (bis Ende Januar 2027)",
       "text": "Home Depot plant etwa 4 Mrd. USD Investitionen (ca. 2,5 % vom Umsatz) für neue und bestehende Filialen, Online und Profi-Kunden.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
@@ -285,9 +285,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Ziele, Investitionen, Rückkauf-Rest und der Termin am 23.02.2027 stehen so in der Q3-Meldung, dem 10-Q, der Februar-Prognose und dem Living-Our-Values-Bericht 2026; nichts gestrichen.",
     "gestrichen": []
   }
 }

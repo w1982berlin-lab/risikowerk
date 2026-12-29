@@ -1,122 +1,122 @@
 {
- "ticker": "BRK-B",
- "name": "Berkshire Hathaway",
- "stand": "2026-12-29",
- "ziele": [],
- "geld": [
-  {
-   "art": "investitionen",
-   "betrag": 4700000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "Rest von 2026 (Q4)",
-   "text": "BNSF und Berkshire Hathaway Energy planen für den Rest von 2026 rund 4,7 Mrd. USD Investitionen.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
-    "titel": "Berkshire Hathaway – Form 10-Q Q3 2026 (SEC)",
-    "datum": "2026-11-09"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 12114000000,
-   "waehrung": "USD",
-   "jahr": 2027,
-   "zeitraum": "Kalenderjahr 2027",
-   "text": "Berkshire Hathaway Energy (Strom, Gasleitungen, Netze) plant 2027 Investitionen von 12.114 Mio. USD – der höchste Wert der Planung.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
-    "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
-    "datum": "2026-03-02"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 10010000000,
-   "waehrung": "USD",
-   "jahr": 2028,
-   "zeitraum": "Kalenderjahr 2028",
-   "text": "Für 2028 plant Berkshire Hathaway Energy Investitionen von 10.010 Mio. USD.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
-    "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
-    "datum": "2026-03-02"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 1400000000,
-   "waehrung": "USD",
-   "jahr": 2027,
-   "zeitraum": "Kalenderjahr 2027",
-   "text": "Für die Stromleitung Greenlink in Nevada sind 2027 Ausgaben von 1,4 Mrd. USD geplant.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
-    "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
-    "datum": "2026-03-02"
-   }
+  "ticker": "BRK-B",
+  "name": "Berkshire Hathaway",
+  "stand": "2026-12-29",
+  "ziele": [],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 4700000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Rest von 2026 (Q4)",
+      "text": "BNSF und Berkshire Hathaway Energy planen für den Rest von 2026 rund 4,7 Mrd. USD Investitionen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+        "titel": "Berkshire Hathaway – Form 10-Q Q3 2026 (SEC)",
+        "datum": "2026-11-09"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 12114000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Kalenderjahr 2027",
+      "text": "Berkshire Hathaway Energy (Strom, Gasleitungen, Netze) plant 2027 Investitionen von 12.114 Mio. USD – der höchste Wert der Planung.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
+        "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
+        "datum": "2026-03-02"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10010000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "Kalenderjahr 2028",
+      "text": "Für 2028 plant Berkshire Hathaway Energy Investitionen von 10.010 Mio. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
+        "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
+        "datum": "2026-03-02"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 1400000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Kalenderjahr 2027",
+      "text": "Für die Stromleitung Greenlink in Nevada sind 2027 Ausgaben von 1,4 Mrd. USD geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
+        "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
+        "datum": "2026-03-02"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-05-01",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027",
+      "quelle": {
+        "url": "https://www.berkshirehathaway.com/sharehold.html",
+        "titel": "Berkshire Hathaway – Shareholder Meeting Information",
+        "datum": "2026-12-04"
+      }
+    },
+    {
+      "datum": "2027-05-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Erste Abschnitte der Stromleitung Greenlink (Nevada) sollen ab Mai 2027 in Betrieb gehen (bis Dezember 2028)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
+        "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
+        "datum": "2026-03-02"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Nevada (Greenlink West/North)",
+      "art": "energie",
+      "betrag": 4200000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "NV Energy baut das Stromleitungs-Programm Greenlink für rund 4,2 Mrd. USD; Inbetriebnahme in Stufen zwischen Mai 2027 und Dezember 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
+        "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
+        "datum": "2026-03-02"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Barstow, Kalifornien",
+      "art": "sonstiges",
+      "betrag": 4000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "BNSF plant den Güter-Umschlagbahnhof Barstow International Gateway für 4 Mrd. USD; ein Gericht hat die Genehmigung im Dezember 2026 gekippt, BNSF geht in Berufung.",
+      "quelle": {
+        "url": "https://www.yahoo.com/news/us/articles/judge-blocks-bnsfs-barstow-international-212857069.html",
+        "titel": "Judge blocks BNSF's Barstow International Gateway project (Trains)",
+        "datum": "2026-12-07"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet (10-Q, 10-K von Berkshire Hathaway Energy, Firmenseite, Yahoo/Trains.com), Beträge und Jahre bestätigt. Beim Termin der Hauptversammlung die Zusätze zu Ort und Warren Buffett entfernt, sie stehen nicht in der Quelle. Berkshire nennt keine Firmenziele.",
+    "gestrichen": []
   }
- ],
- "termine": [
-  {
-   "datum": "2027-05-01",
-   "genau": true,
-   "art": "hauptversammlung",
-   "was": "Hauptversammlung 2027 in Omaha (erste nach dem Tod von Warren Buffett)",
-   "quelle": {
-    "url": "https://www.berkshirehathaway.com/sharehold.html",
-    "titel": "Berkshire Hathaway – Shareholder Meeting Information",
-    "datum": "2026-12-04"
-   }
-  },
-  {
-   "datum": "2027-05-01",
-   "genau": false,
-   "art": "werk",
-   "was": "Erste Abschnitte der Stromleitung Greenlink (Nevada) sollen ab Mai 2027 in Betrieb gehen (bis Dezember 2028)",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
-    "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
-    "datum": "2026-03-02"
-   }
-  }
- ],
- "standorte": [
-  {
-   "land": "US",
-   "ort": "Nevada (Greenlink West/North)",
-   "art": "energie",
-   "betrag": 4200000000,
-   "waehrung": "USD",
-   "jahr": 2027,
-   "status": "im_bau",
-   "text": "NV Energy baut das Stromleitungs-Programm Greenlink für rund 4,2 Mrd. USD; Inbetriebnahme in Stufen zwischen Mai 2027 und Dezember 2028.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131626000003/bhe-20251231.htm",
-    "titel": "Berkshire Hathaway Energy – Form 10-K 2025 (SEC)",
-    "datum": "2026-03-02"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Barstow, Kalifornien",
-   "art": "sonstiges",
-   "betrag": 4000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "BNSF plant den Güter-Umschlagbahnhof Barstow International Gateway für 4 Mrd. USD; ein Gericht hat die Genehmigung im Dezember 2026 gekippt, BNSF geht in Berufung.",
-   "quelle": {
-    "url": "https://www.yahoo.com/news/us/articles/judge-blocks-bnsfs-barstow-international-212857069.html",
-    "titel": "Judge blocks BNSF's Barstow International Gateway project (Trains)",
-    "datum": "2026-12-07"
-   }
-  }
- ],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

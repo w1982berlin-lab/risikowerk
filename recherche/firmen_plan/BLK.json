@@ -127,9 +127,9 @@
   "termine": [],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle 7 Ziele stehen so in der Investor-Day-Präsentation vom Juni 2025; die Status-Begründungen stimmen mit der Quartalsmeldung Q3 2026 (8-K vom 14.10.2026) überein.",
     "gestrichen": []
   }
 }

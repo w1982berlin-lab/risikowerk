@@ -8,7 +8,7 @@
       "kategorie": "umsatz",
       "kennzahl": "Jahresumsatz",
       "zielwert": "44–60 Mrd. EUR",
-      "zahl": 60000000000,
+      "zahl": 44000000000,
       "einheit": "EUR",
       "zieljahr": 2030,
       "ausgang": "2025: 32,7 Mrd. EUR Umsatz",
@@ -25,7 +25,7 @@
       "kategorie": "marge",
       "kennzahl": "Bruttomarge",
       "zielwert": "56–60 %",
-      "zahl": 60,
+      "zahl": 56,
       "einheit": "%",
       "zieljahr": 2030,
       "ausgang": "2025: 52,8 % Bruttomarge",
@@ -42,7 +42,7 @@
       "kategorie": "umsatz",
       "kennzahl": "Jahresumsatz 2026",
       "zielwert": "44–45 Mrd. EUR",
-      "zahl": 45000000000,
+      "zahl": 44000000000,
       "einheit": "EUR",
       "zieljahr": 2026,
       "ausgang": "Q2 2026: 9,3 Mrd. EUR Quartalsumsatz",
@@ -117,9 +117,9 @@
       "status": "auf_kurs",
       "status_grund": "Allein im 3. Quartal 2026 kaufte ASML eigene Aktien für rund 4,1 Mrd. Euro zurück.",
       "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
-        "titel": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
-        "datum": "2026-10-14"
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/pressreleasefinancialresul.htm",
+        "titel": "ASML Q4/Jahr 2025 Press Release (SEC 6-K)",
+        "datum": "2026-01-28"
       }
     },
     {
@@ -176,19 +176,6 @@
   ],
   "geld": [
     {
-      "art": "rueckkauf",
-      "betrag": 12000000000,
-      "waehrung": "EUR",
-      "jahr": 2028,
-      "zeitraum": "28.01.2026 bis 31.12.2028",
-      "text": "ASML will bis Ende 2028 eigene Aktien für bis zu 12 Mrd. Euro zurückkaufen.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/pressreleasefinancialresul.htm",
-        "titel": "ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025",
-        "datum": "2026-01-28"
-      }
-    },
-    {
       "art": "forschung",
       "betrag": 1200000000,
       "waehrung": "EUR",
@@ -233,9 +220,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen bestätigt. Berichtigt: Bei drei Spannen stand das obere statt das untere Ende; das Rückkauf-Ziel verweist jetzt auf die Mitteilung, in der die 12 Mrd. Euro stehen.",
+    "gestrichen": [
+      "ASML will bis Ende 2028 eigene Aktien für bis zu 12 Mrd. Euro zurückkaufen. – allein im 3. Quartal 2026 schon rund 4,1 Mrd. Euro zurückgekauft; der verbleibende Betrag steht nicht in der Quelle (Ziel-Zeile bleibt)"
+    ]
   }
 }

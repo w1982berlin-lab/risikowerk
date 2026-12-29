@@ -1,0 +1,93 @@
+{
+  "ticker": "APP",
+  "name": "AppLovin",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 4. Quartal 2026 von 2,365 bis 2,395 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q4 2026",
+      "zielwert": "2,365–2,395 Mrd. USD",
+      "zahl": 2365000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 2,185 Mrd. USD (+55 %)",
+      "status": "unklar",
+      "status_grund": "Das Quartal endet am 31.12.2026, die Zahlen kommen erst 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+        "titel": "AppLovin Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Bereinigtes EBITDA im 4. Quartal 2026 von 1,995 bis 2,025 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Adjusted EBITDA Q4 2026",
+      "zielwert": "1,995–2,025 Mrd. USD",
+      "zahl": 1995000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 1,842 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Das Quartal endet am 31.12.2026, die Zahlen kommen erst 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+        "titel": "AppLovin Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Bereinigte EBITDA-Marge im 4. Quartal 2026 von 84 bis 85 %",
+      "kategorie": "marge",
+      "kennzahl": "Adjusted-EBITDA-Marge Q4 2026",
+      "zielwert": "84–85 %",
+      "zahl": 84,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 84 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 lag die Marge schon bei 84 %, also im Zielbereich.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+        "titel": "AppLovin Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 3600000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibende Freigabe, Stand Ende Oktober 2026",
+      "text": "Der Vorstand hat die Rückkauf-Freigabe um 3,2 Mrd. USD erhöht; insgesamt sind 3,6 Mrd. USD für Aktienrückkäufe freigegeben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm",
+        "titel": "AppLovin Announces Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Mögliche Übernahme von Criteo (ca. 1,5 Mrd. USD) soll etwa Mitte 2027 abgeschlossen werden, falls ein Vertrag zustande kommt",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm",
+        "titel": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash (8-K Exhibit 99.1)",
+        "datum": "2026-12-16"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Keine Korrekturen. Zum Kauf von Criteo liegt nur ein bindendes Angebot vor; der Termin bleibt mit diesem Vorbehalt.",
+    "gestrichen": []
+  }
+}

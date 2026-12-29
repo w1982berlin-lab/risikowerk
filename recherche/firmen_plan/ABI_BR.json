@@ -1,0 +1,52 @@
+{
+  "ticker": "ABI.BR",
+  "name": "Anheuser-Busch InBev",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Operativen Gewinn (EBITDA) 2026 um 4–8 % steigern (mittelfristiger Rahmen)",
+      "kategorie": "gewinn",
+      "kennzahl": "EBITDA-Wachstum aus eigener Kraft",
+      "zielwert": "+4 bis +8 %",
+      "zahl": 4,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "9 Monate 2026: +5,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten liegt das EBITDA-Plus mit 5,0 % im Zielkorridor; Q3: +3,9 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526437051/d159047dex991.htm",
+        "titel": "AB InBev Reports Third Quarter 2026 Results (Form 6-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Aktienrückkauf über 6 Mrd. USD innerhalb von 24 Monaten ab Oktober 2025 umsetzen (bis Oktober 2027)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf",
+      "zielwert": "6 Mrd. USD",
+      "zahl": 6000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "bis 26.10.2026: 2,6 Mrd. USD erledigt",
+      "status": "unklar",
+      "status_grund": "Bis 26.10.2026 waren 2,6 der 6 Mrd. USD umgesetzt (Bericht Q3 2026); für den Rest bleibt ein Jahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312525257622/d157448dex991.htm",
+        "titel": "AB InBev Reports Third Quarter 2025 Results (Form 6-K Exhibit 99.1)",
+        "datum": "2025-10-30"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet; beide Ziele stimmen. Der Status des Rückkaufs steht jetzt auf „unklar“, weil die Firma keinen Rückstand meldet.",
+    "gestrichen": [
+      "Geld-Plan: Rückkaufprogramm über 6 Mrd. USD, umzusetzen innerhalb von 24 Monaten ab Oktober 2025; bis 26.10.2026 waren 2,6 Mrd. USD erledigt. – nur die Gesamtsumme des Rückkaufs, der noch offene Betrag steht nicht in der Quelle (2,6 von 6 Mrd. USD erledigt)"
+    ]
+  }
+}

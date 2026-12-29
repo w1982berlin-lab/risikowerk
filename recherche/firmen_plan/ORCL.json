@@ -264,19 +264,6 @@
         "titel": "Oracle Form 10-Q for the quarter ended November 30, 2026",
         "datum": "2026-12-15"
       }
-    },
-    {
-      "art": "dividende",
-      "betrag": null,
-      "waehrung": "USD",
-      "jahr": 2027,
-      "zeitraum": "Quartalsdividende, Zahlung 25.01.2027",
-      "text": "Oracle zahlt eine Quartalsdividende von 0,50 $ je Aktie.",
-      "quelle": {
-        "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
-        "titel": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
-        "datum": "2026-12-14"
-      }
     }
   ],
   "termine": [
@@ -351,9 +338,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, alle Zahlen im Text gefunden. 70 Mrd. USD netto sind ein Teil der 90 bis 95 Mrd. USD, nicht zusätzlich.",
+    "gestrichen": [
+      "Oracle zahlt eine Quartalsdividende von 0,50 $ je Aktie. – kein Gesamtbetrag genannt; die Zahlung steht schon bei den Terminen"
+    ]
   }
 }

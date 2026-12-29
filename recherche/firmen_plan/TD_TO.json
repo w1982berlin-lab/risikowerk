@@ -1,0 +1,196 @@
+{
+  "ticker": "TD.TO",
+  "name": "Toronto Dominion Bank",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigte Eigenkapitalrendite (ROE) im Geschäftsjahr 2027 von mindestens 15 %",
+      "kategorie": "rendite",
+      "kennzahl": "Adjusted ROE GJ 2027",
+      "zielwert": "15 %+",
+      "zahl": 15,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 14,6 %",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 lag die bereinigte Eigenkapitalrendite bei 14,6 % und damit klar über dem damaligen Ziel von rund 13 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im Geschäftsjahr 2027 um 8–10 % steigern",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum Adjusted EPS GJ 2027",
+      "zielwert": "+8–10 %",
+      "zahl": 8,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: +20 %",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 wuchs der bereinigte Gewinn je Aktie um 20 %, Ziel waren 6–8 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Harte Kernkapitalquote (CET1) im Geschäftsjahr 2027 von 13 %",
+      "kategorie": "schulden",
+      "kennzahl": "CET1-Quote GJ 2027",
+      "zielwert": "13 %",
+      "zahl": 13,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Ende GJ 2026: 14,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Ende Oktober 2026 lag die CET1-Quote bei 14,0 %, also über dem Ziel.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Aktienrückkäufe im Geschäftsjahr 2027 von mehr als 10 Mrd. C$",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Rückkaufvolumen GJ 2027",
+      "zielwert": "10 Mrd. CAD+",
+      "zahl": 10000000000,
+      "einheit": "CAD",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: rund 10 Mrd. CAD (Ziel 8 Mrd.)",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 kaufte TD Aktien für rund 10 Mrd. C$ zurück, Ziel waren 8 Mrd. C$; im Dezember 2026 wurde das Rückkauf-Limit an der Börse erhöht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Bereinigte Eigenkapitalrendite (ROE) mittelfristig (GJ 2029) rund 17 %",
+      "kategorie": "rendite",
+      "kennzahl": "Adjusted ROE GJ 2029",
+      "zielwert": "rund 17 %",
+      "zahl": 17,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "GJ 2026: 14,6 %",
+      "status": "auf_kurs",
+      "status_grund": "TD hat dieses Ziel im Dezember 2026 nach einem starken Jahr angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie mittelfristig (bis GJ 2029) um mindestens 8 % pro Jahr steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Adjusted EPS",
+      "zielwert": "8 %+ pro Jahr",
+      "zahl": 8,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "GJ 2026: +20 %",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 wuchs der bereinigte Gewinn je Aktie um 20 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Ausschüttungsquote der Dividende mittelfristig (GJ 2029) 40–50 %",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividend payout ratio",
+      "zielwert": "40–50 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "Ziel vom Dezember 2026",
+      "status": "unklar",
+      "status_grund": "Ziel wurde im Dezember 2026 genannt; ein Vergleichswert steht nicht im selben Bericht-Abschnitt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 10000000000,
+      "waehrung": "CAD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (November 2026–Oktober 2027)",
+      "text": "TD plant im Geschäftsjahr 2027 Aktienrückkäufe von mehr als 10 Mrd. C$, abhängig von Markt und Genehmigungen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000094726326000102/ex992.htm",
+        "titel": "TD Bank Group Reports Fourth Quarter and Fiscal 2026 Results (6-K, Exhibit 99.2)",
+        "datum": "2026-12-03"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auftritt beim RBC Capital Markets Canadian Bank CEO Conference",
+      "quelle": {
+        "url": "https://www.td.com/ca/en/about-td/for-investors/investor-relations",
+        "titel": "TD Investor Relations – Presentations and Events (current and upcoming)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-01-15",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Bisheriges Börsen-Rückkaufprogramm (NCIB) läuft aus; TD will danach ein neues starten (braucht Zustimmung der TSX)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000127956926001121/ex991.htm",
+        "titel": "The Toronto-Dominion Bank Amends its TSX Normal Course Issuer Bid (6-K, Exhibit 99.1)",
+        "datum": "2026-12-04"
+      }
+    },
+    {
+      "datum": "2027-01-26",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "TD zahlt nachrangige Anleihen über 1,75 Mrd. C$ (3,06 %) vorzeitig zurück",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/947263/000127956926001168/ex991.htm",
+        "titel": "TD Bank to Redeem 3.06% Medium Term Notes due January 26, 2032 (6-K, Exhibit 99.1)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "datum": "2027-02-25",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen und Telefonkonferenz zum 1. Quartal GJ 2027",
+      "quelle": {
+        "url": "https://www.td.com/ca/en/about-td/for-investors/investor-relations",
+        "titel": "TD Investor Relations – Presentations and Events (current and upcoming)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsbericht, Börsen-Mitteilungen und die Seite Investor Relations geöffnet; Ziele, Beträge und Termine stimmen. Der laufende Rückkauf (Gesamtsumme, Rest nicht genannt) wurde durch das neue Ziel für das Geschäftsjahr 2027 ersetzt.",
+    "gestrichen": [
+      "Geld-Plan: Laufendes Rückkaufprogramm über bis zu 10 Mrd. C$ (Start 9. Oktober 2026); nach dem 15. Januar 2027 soll ein neues Börsen-Rückkaufprogramm (NCIB) folgen. – Gesamtsumme des seit 09.10.2026 laufenden Programms, verbleibender Betrag nicht in der Quelle; ersetzt durch das Rückkauf-Ziel für GJ 2027"
+    ]
+  }
+}

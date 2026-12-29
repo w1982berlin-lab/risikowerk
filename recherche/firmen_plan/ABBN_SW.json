@@ -1,0 +1,231 @@
+{
+  "ticker": "ABBN.SW",
+  "name": "ABB",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 vergleichbar im niedrigen zweistelligen Bereich steigern, operative EBITA-Marge um mindestens 270 Basispunkte verbessern",
+      "kategorie": "marge",
+      "kennzahl": "operative EBITA-Marge",
+      "zielwert": "+270 Basispunkte oder mehr",
+      "zahl": 270,
+      "einheit": "Basispunkte",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: Marge 20,8 % (+160 Basispunkte), Umsatz +14 %",
+      "status": "auf_kurs",
+      "status_grund": "Rekord-Aufträge (+40 %) im 3. Quartal; Prognose im Oktober 2026 bestätigt.",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Rotork-Übernahme im 1. Halbjahr 2027 abschließen",
+      "kategorie": "wachstum",
+      "kennzahl": "Abschluss Rotork-Kauf",
+      "zielwert": "Abschluss 1. Halbjahr 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Aktionäre stimmten am 03.09.2026 zu",
+      "status": "auf_kurs",
+      "status_grund": "Es fehlen nur noch die üblichen Behörden-Freigaben.",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Indien bis 2030 zum drittgrößten Markt von ABB machen",
+      "kategorie": "wachstum",
+      "kennzahl": "Rang Indien unter ABB-Märkten",
+      "zielwert": "Platz 3",
+      "zahl": 3,
+      "einheit": "Rang",
+      "zieljahr": 2030,
+      "ausgang": "heute Platz 4 (nach USA, China, Deutschland)",
+      "status": "auf_kurs",
+      "status_grund": "Laut CEO wächst die Nachfrage in Indien stark, ABB baut dort Fabriken aus.",
+      "quelle": {
+        "url": "https://economictimes.indiatimes.com/industry/energy/power/abb-sees-india-becoming-its-third-largest-market-by-2030-steps-up-investments/articleshow/136293339.cms",
+        "titel": "ABB sees India becoming its third-largest market by 2030, steps up investments – The Economic Times",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "was": "Festkörper-Transformator (Solid State Transformer) für Rechenzentren im 2. Halbjahr 2027 auf den Markt bringen",
+      "kategorie": "produktion",
+      "kennzahl": "Produktstart",
+      "zielwert": "2. Halbjahr 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Infinitus-DC-Produktreihe im Q3 2026 vorgestellt",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Bericht 2026 geplant.",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "pro Jahr, mittelfristig",
+      "text": "ABB investiert rund 1 Mrd. USD pro Jahr und erwartet mittelfristig keinen weiteren Anstieg.",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "firmenkauf",
+      "betrag": 2220000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Abschluss 2. Halbjahr 2027",
+      "text": "Kauf von Ziehl-Abegg (Ventilatoren, Künzelsau): Eigenkapitalwert 2,22 Mrd. USD, Unternehmenswert 2,65 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.abb.com/global/en/news/140614/abb-to-acquire-ziehl-abegg-expanding-offering-for-hvac-and-industrial-cooling-applications",
+        "titel": "ABB to acquire Ziehl-Abegg, expanding offering for HVAC and industrial cooling applications",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "firmenkauf",
+      "betrag": 495000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "nach Abschluss",
+      "text": "51 % an der Gemeinschaftsfirma mit Mitsubishi Electric plus Vertrieb außerhalb Japans für rund 79 Mrd. JPY (ca. 495 Mio. USD).",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 200000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "laufend",
+      "text": "Rund 200 Mio. USD für mehr Fertigung in Europa, vor allem in Frosinone (Italien).",
+      "quelle": {
+        "url": "https://manufacturingdigital.com/global-factories/articles/abb-invests-us200m-in-european-production-for-data-centres",
+        "titel": "ABB Invests US$200m to Scale EU Electrical Manufacturing – Manufacturing Digital",
+        "datum": "2026-12-16"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-28",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der Rotork-Übernahme erwartet im 1. Halbjahr 2027",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "datum": "2027-04-20",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der Ziehl-Abegg-Übernahme erwartet im 2. Halbjahr 2027",
+      "quelle": {
+        "url": "https://www.abb.com/global/en/news/140614/abb-to-acquire-ziehl-abegg-expanding-offering-for-hvac-and-industrial-cooling-applications",
+        "titel": "ABB to acquire Ziehl-Abegg, expanding offering for HVAC and industrial cooling applications",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Festkörper-Transformator für Rechenzentren soll im 2. Halbjahr 2027 verfügbar sein",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "datum": "2027-07-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal 2027",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "datum": "2027-10-19",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal 2027",
+      "quelle": {
+        "url": "https://library.e.abb.com/public/8954633d5ea54a4fb35da2ddbd1834f7/ABB-Q3-2026-press-release-English.pdf",
+        "titel": "ABB Q3 2026 results (Interim Report)",
+        "datum": "2026-10-20"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IT",
+      "ort": "Frosinone",
+      "art": "werk",
+      "jahr": null,
+      "status": "geplant",
+      "text": "110 Mio. USD der rund 200 Mio. USD für Europa fließen nach Frosinone: mehr Fertigung für Schalter, Schaltanlagen und Gleichstrom-Technik.",
+      "quelle": {
+        "url": "https://manufacturingdigital.com/global-factories/articles/abb-invests-us200m-in-european-production-for-data-centres",
+        "titel": "ABB Invests US$200m to Scale EU Electrical Manufacturing – Manufacturing Digital",
+        "datum": "2026-12-16"
+      },
+      "betrag": 110000000,
+      "waehrung": "USD"
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsbericht, Firmenmeldungen und Kalender geöffnet; Beträge, Ziele und Termine stimmen. Die Investitionen von 1 Mrd. USD sind ein Wert pro Jahr ohne festes Endjahr. Der Rang in Indien stammt aus einem Medienbericht.",
+    "gestrichen": []
+  }
+}

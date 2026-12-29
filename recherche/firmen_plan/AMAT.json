@@ -62,9 +62,9 @@
       "zahl": 12000000000,
       "einheit": "USD",
       "zieljahr": 2030,
-      "ausgang": "GJ2026 Applied Global Services: 6,90 Mrd. USD",
+      "ausgang": "GJ2026 Applied Global Services: 6,901 Mrd. USD",
       "status": "auf_kurs",
-      "status_grund": "Laut Jahreszahlen vom 12.11.2026 wuchs der Service-Bereich (AGS) im GJ2026 auf 6,90 Mrd. USD Umsatz nach 5,74 Mrd. USD im Vorjahr.",
+      "status_grund": "Laut Jahreszahlen vom 12.11.2026 stieg der Umsatz des Service-Bereichs (AGS) im GJ2026 auf 6,901 Mrd. USD nach 5,742 Mrd. USD im Vorjahr.",
       "quelle": {
         "url": "https://www.taiwannews.com.tw/news/6457510",
         "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
@@ -81,7 +81,7 @@
       "zieljahr": 2026,
       "ausgang": "Kalenderjahr 2025",
       "status": "auf_kurs",
-      "status_grund": "Laut Jahreszahlen vom 12.11.2026 stieg im GJ2026 der AGS-Umsatz auf 6,90 Mrd. USD nach 5,74 Mrd. USD.",
+      "status_grund": "Laut Jahreszahlen vom 12.11.2026 stieg im GJ2026 (Nov. 2025–Okt. 2026) der AGS-Umsatz auf 6,901 Mrd. USD nach 5,742 Mrd. USD; Zahlen fürs Kalenderjahr fehlen noch.",
       "quelle": {
         "url": "https://www.taiwannews.com.tw/news/6457510",
         "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
@@ -157,23 +157,6 @@
       }
     },
     {
-      "was": "Langfristig 80 bis 100 % des freien Cashflows an die Aktionäre ausschütten (Plan bis 2030)",
-      "kategorie": "rueckgabe",
-      "kennzahl": "Ausschüttung in % des freien Cashflows",
-      "zielwert": "80-100 %",
-      "zahl": 80,
-      "einheit": "Prozent",
-      "zieljahr": 2030,
-      "ausgang": "GJ2026: 4,75 Mrd. USD Ausschüttung",
-      "status": "unklar",
-      "status_grund": "Laut Jahreszahlen vom 12.11.2026 gingen im GJ2026 4,75 Mrd. USD an die Aktionäre bei 6,20 Mrd. USD freiem Cashflow; das Ziel gilt nur 'über die Zeit'.",
-      "quelle": {
-        "url": "https://www.taiwannews.com.tw/news/6457510",
-        "titel": "Applied Materials Set to Outperform as AI Drives Sustained Demand for Wafer Fab Equipment (GlobeNewswire-Pressemitteilung)",
-        "datum": "2026-10-13"
-      }
-    },
-    {
       "was": "Forschungs-Labor- und Fertigungskapazität bis 2030 mehr als verdoppeln",
       "kategorie": "produktion",
       "kennzahl": "Labor- und Fertigungskapazität",
@@ -198,7 +181,7 @@
       "waehrung": "USD",
       "jahr": 2027,
       "zeitraum": "noch verfügbar am 25.10.2026, ohne Enddatum",
-      "text": "Für Aktienrückkäufe sind noch rund 10,8 Mrd. USD genehmigt.",
+      "text": "Für Aktienrückkäufe sind am 25.10.2026 noch rund 10,8 Mrd. USD verbleibend genehmigt (ohne Enddatum).",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
         "titel": "Applied Materials Form 10-K, Geschäftsjahr bis 25.10.2026",
@@ -228,7 +211,7 @@
       "waehrung": "USD",
       "jahr": 2026,
       "status": "eroeffnet",
-      "text": "EPIC-Zentrum eröffnet: weltgrößtes Gemeinschafts-Labor für Chip-Forschung, 600.000 Quadratfuß mit fast vier Acres Reinraum.",
+      "text": "EPIC-Zentrum eröffnet: weltgrößtes Labor für gemeinsame Chip-Forschung, 600.000 Quadratfuß mit fast vier Acres Reinraum; die Investition soll mit der Zeit auf rund 5 Mrd. USD steigen.",
       "quelle": {
         "url": "https://www.taiwannews.com.tw/news/6456766",
         "titel": "Applied Materials Unveils $5 Billion EPIC Center in Silicon Valley to Accelerate Semiconductor Innovation for the AI Era (GlobeNewswire-Pressemitteilung)",
@@ -243,7 +226,7 @@
       "waehrung": "USD",
       "jahr": 2026,
       "status": "eroeffnet",
-      "text": "Neuer Tampines-Campus für Fertigung und Forschung; mehr als doppelt so viel Reinraum in Singapur.",
+      "text": "Neuer Tampines-Campus (500 Mio. USD) für Fertigung und Forschung; mehr als doppelt so viel Reinraum in Singapur.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/exhibit991q32026earningsre.htm",
         "titel": "Applied Materials Announces Third Quarter 2026 Results (8-K Exhibit 99.1)",
@@ -267,9 +250,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Zahlen in GlobeNewswire-Mitteilungen (Taiwan-News-Abdruck), 8-K-Zahlen Q3/Q4 GJ2026 und 10-K bestätigt. Ein Ziel ohne Zieljahr gestrichen, Service-Zahlen genauer gemacht, Rückkauf als verbleibend markiert.",
+    "gestrichen": [
+      "Ziel 80–100 % des freien Cashflows ausschütten – Firma nennt nur 'over time', kein Zieljahr (2030 war selbst abgeleitet)"
+    ]
   }
 }

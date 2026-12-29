@@ -1,0 +1,106 @@
+{
+  "ticker": "DHL.DE",
+  "name": "DHL Group (Deutsche Post)",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Betriebsgewinn (EBIT) 2026 von mehr als 7,0 Mrd. Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "EBIT Konzern",
+      "zielwert": "mehr als 7,0 Mrd. EUR",
+      "zahl": 7.0,
+      "einheit": "Mrd. EUR",
+      "zieljahr": 2026,
+      "ausgang": "vorher mehr als 6,5 Mrd. Euro",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal stieg das EBIT um 16,2 % auf 1,7 Mrd. Euro; DHL hob die Prognose zum zweiten Mal an.",
+      "quelle": {
+        "url": "https://www.ajot.com/news/dhl-group-continues-its-growth-trajectory-in-the-third-quarter-and-significantly-increases-revenue-and-earnings",
+        "titel": "DHL Group Q3 2026 (Abdruck der Pressemitteilung, AJOT)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Freier Mittelzufluss (ohne Zukäufe) 2026 von mehr als 3,2 Mrd. Euro",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cash Flow ohne M&A",
+      "zielwert": "mehr als 3,2 Mrd. EUR",
+      "zahl": 3.2,
+      "einheit": "Mrd. EUR",
+      "zieljahr": 2026,
+      "ausgang": "vorher rund 3,0 Mrd. Euro",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten lag der freie Mittelzufluss schon bei 2,7 Mrd. Euro.",
+      "quelle": {
+        "url": "https://www.ajot.com/news/dhl-group-continues-its-growth-trajectory-in-the-third-quarter-and-significantly-increases-revenue-and-earnings",
+        "titel": "DHL Group Q3 2026 (Abdruck der Pressemitteilung, AJOT)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Post & Paket Deutschland: EBIT 2026 von mehr als 900 Mio. Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "EBIT Post & Paket Deutschland",
+      "zielwert": "mehr als 900 Mio. EUR",
+      "zahl": 900,
+      "einheit": "Mio. EUR",
+      "zieljahr": 2026,
+      "ausgang": "Ziel unverändert",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel für das deutsche Post- und Paketgeschäft wurde im November bestätigt.",
+      "quelle": {
+        "url": "https://www.ajot.com/news/dhl-group-continues-its-growth-trajectory-in-the-third-quarter-and-significantly-increases-revenue-and-earnings",
+        "titel": "DHL Group Q3 2026 (Abdruck der Pressemitteilung, AJOT)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Netto-Null-Treibhausgas-Ausstoß bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "In der geöffneten Quelle steht kein aktueller Zwischenstand.",
+      "quelle": {
+        "url": "https://wwd.com/sourcing-journal/sustainability/dhl-group-sustainable-aviation-fuel-saf-envision-net-zero-2050-ghg-emissions-decarbonization-sustainability-air-freight-1238837492/",
+        "titel": "DHL Group: Net Zero 2050 (Sourcing Journal/WWD)",
+        "datum": "2024-07-22"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-03-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "DHL überprüft im März 2027 das Mittelfrist-Ziel (Betriebsgewinn über 7,0 Mrd. Euro in normalem Umfeld)",
+      "quelle": {
+        "url": "https://www.ajot.com/news/dhl-group-continues-its-growth-trajectory-in-the-third-quarter-and-significantly-increases-revenue-and-earnings",
+        "titel": "DHL Group Q3 2026 (Abdruck der Pressemitteilung, AJOT)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "group.dhl.com war mehrfach nicht erreichbar (Zeitüberschreitung), keine der fünf Original-Quellen konnte geöffnet werden. Prognose 2026 und Prüfung im März 2027 im Abdruck der Pressemitteilung (AJOT) bestätigt, Klimaziel in einem Bericht von 2024. Alles andere gestrichen, nicht widerlegt.",
+    "gestrichen": [
+      "Ziel: 40 bis 60 % des Nettogewinns ausschütten – DHL-Seite nicht erreichbar, keine andere Quelle",
+      "Geld-Plan: Investitionen 2026 von rund 3,6 Mrd. EUR – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt",
+      "Geld-Plan: mittelfristig über 3 Mrd. EUR pro Jahr – kein Jahr genannt, DHL-Seite nicht erreichbar",
+      "Termin: Zahlen 2026 am 05.03.2027 – DHL-Kalender nicht erreichbar (Zeitüberschreitung), keine andere Quelle; nach erneutem Abruf wieder eintragen",
+      "Termin: Zahlen 1. Quartal am 29.04.2027 – DHL-Kalender nicht erreichbar (Zeitüberschreitung), keine andere Quelle; nach erneutem Abruf wieder eintragen",
+      "Termin: Hauptversammlung am 12.05.2027 – DHL-Kalender nicht erreichbar (Zeitüberschreitung), keine andere Quelle; nach erneutem Abruf wieder eintragen",
+      "Termin: Dividende am 18.05.2027 – DHL-Kalender nicht erreichbar (Zeitüberschreitung), keine andere Quelle; nach erneutem Abruf wieder eintragen",
+      "Termin: Halbjahreszahlen am 04.08.2027 – DHL-Kalender nicht erreichbar (Zeitüberschreitung), keine andere Quelle; nach erneutem Abruf wieder eintragen",
+      "Termin: Neun-Monats-Zahlen am 28.10.2027 – DHL-Kalender nicht erreichbar (Zeitüberschreitung), keine andere Quelle; nach erneutem Abruf wieder eintragen"
+    ]
+  }
+}

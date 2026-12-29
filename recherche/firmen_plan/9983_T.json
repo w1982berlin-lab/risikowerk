@@ -1,0 +1,272 @@
+{
+  "ticker": "9983.T",
+  "name": "Fast Retailing",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im Geschäftsjahr 2027 (Sep. 2026 bis Aug. 2027) auf 4,45 Billionen Yen steigern (+12,3 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Konzern-Umsatz",
+      "zielwert": "4,45 Billionen JPY",
+      "zahl": 4450000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 3,9633 Billionen JPY",
+      "status": "unklar",
+      "status_grund": "Die Prognose ist vom 08.10.2026; die ersten Quartalszahlen für GJ 2027 kommen erst am 14.01.2027.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/news/2610081800.html",
+        "titel": "Results Summary for Fiscal 2026 (Year to August 31, 2026)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Geschäftsgewinn (Business Profit) im GJ 2027 auf 830 Mrd. Yen steigern (+15,5 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "Business Profit",
+      "zielwert": "830 Mrd. JPY",
+      "zahl": 830000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 718,4 Mrd. JPY",
+      "status": "unklar",
+      "status_grund": "Neue Prognose; die Firma erwartet bei UNIQLO Japan wegen des schwachen Yen eine etwas kleinere Bruttomarge.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/news/2610081800.html",
+        "titel": "Results Summary for Fiscal 2026 (Year to August 31, 2026)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Gewinn für die Aktionäre im GJ 2027 auf 560 Mrd. Yen steigern (+3,2 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn der Aktionäre der Muttergesellschaft",
+      "zielwert": "560 Mrd. JPY",
+      "zahl": 560000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 542,5 Mrd. JPY",
+      "status": "unklar",
+      "status_grund": "Die Prognose ist neu; Zahlen zum 1. Quartal kommen am 14.01.2027.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/news/2610081800.html",
+        "titel": "Results Summary for Fiscal 2026 (Year to August 31, 2026)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Dividende im GJ 2027 auf 900 Yen je Aktie erhöhen (je 450 Yen Zwischen- und Schlussdividende)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie",
+      "zielwert": "900 JPY je Aktie",
+      "zahl": 900,
+      "einheit": "JPY je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 850 JPY je Aktie",
+      "status": "auf_kurs",
+      "status_grund": "Fast Retailing hat die Erhöhung um 50 Yen mit den Jahreszahlen am 08.10.2026 angekündigt.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/news/2610081800.html",
+        "titel": "Results Summary for Fiscal 2026 (Year to August 31, 2026)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "Ladennetz bis Ende August 2027 auf 3.545 Läden ausbauen (UNIQLO International 1.752)",
+      "kategorie": "wachstum",
+      "kennzahl": "Anzahl Läden der Gruppe",
+      "zielwert": "3.545 Läden",
+      "zahl": 3545,
+      "einheit": "Läden",
+      "zieljahr": 2027,
+      "ausgang": "Prognose vom 08.10.2026 (782 UNIQLO Japan, 490 GU, 521 Global Brands)",
+      "status": "unklar",
+      "status_grund": "Die Firma will laut Prognose weiter weltweit neue Läden eröffnen; Zwischenstand kommt mit den Quartalszahlen.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/news/2610081800.html",
+        "titel": "Results Summary for Fiscal 2026 (Year to August 31, 2026)",
+        "datum": "2026-10-08"
+      }
+    },
+    {
+      "was": "CO2 aus Läden und Büros (Scope 1 und 2) bis GJ 2030 um 90 % senken (gegenüber GJ 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgase Scope 1+2",
+      "zielwert": "-90 % gegenüber GJ 2019",
+      "zahl": 90,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026 (vorläufig): -93,3 %",
+      "status": "erreicht",
+      "status_grund": "Laut Jahresbericht wurden im GJ 2026 vorläufig schon 93,3 % weniger ausgestoßen, das Ziel ist vorzeitig erreicht.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf",
+        "titel": "Fast Retailing Year-end Report 2025/26",
+        "datum": "2026-11-27"
+      }
+    },
+    {
+      "was": "Strom in eigenen Läden und Büros bis GJ 2030 zu 100 % aus erneuerbarer Energie",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Ökostrom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026 (vorläufig): 95,4 %",
+      "status": "auf_kurs",
+      "status_grund": "Der Anteil stieg von 93,5 % im GJ 2025 auf 95,4 % im GJ 2026.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf",
+        "titel": "Fast Retailing Year-end Report 2025/26",
+        "datum": "2026-11-27"
+      }
+    },
+    {
+      "was": "CO2 in der Lieferkette (Stoff, Material, Nähen; Scope 3 Kat. 1) bis GJ 2030 um 30 % senken (gegenüber GJ 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgase Lieferkette",
+      "zielwert": "-30 % gegenüber GJ 2019",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2025: -19,9 % (Vorjahr -18,6 %)",
+      "status": "hinten",
+      "status_grund": "Bis GJ 2025 waren erst 19,9 % geschafft, im Jahr davor 18,6 % – das Tempo ist für 30 % bis 2030 langsam.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf",
+        "titel": "Fast Retailing Year-end Report 2025/26",
+        "datum": "2026-11-27"
+      }
+    },
+    {
+      "was": "Anteil recycelter und CO2-armer Materialien bis GJ 2030 auf rund 50 % erhöhen",
+      "kategorie": "klima",
+      "kennzahl": "Anteil recycelte/CO2-arme Materialien",
+      "zielwert": "ca. 50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026: 30,1 % (Vorjahr 19,4 %)",
+      "status": "auf_kurs",
+      "status_grund": "Der Anteil stieg in einem Jahr von 19,4 % auf 30,1 %.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf",
+        "titel": "Fast Retailing Year-end Report 2025/26",
+        "datum": "2026-11-27"
+      }
+    },
+    {
+      "was": "Treibhausgase bis 2050 praktisch auf null senken",
+      "kategorie": "klima",
+      "kennzahl": "Netto-Null Treibhausgase",
+      "zielwert": "praktisch null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": "Zwischenziele für 2030 von SBTi bestätigt",
+      "status": "unklar",
+      "status_grund": "Langfristziel; der Weg wird über die 2030-Ziele gemessen.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf",
+        "titel": "Fast Retailing Year-end Report 2025/26",
+        "datum": "2026-11-27"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 133450000000,
+      "waehrung": "JPY",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr bis 31.08.2027",
+      "text": "Geplante Investitionen von 133.450 Mio. Yen, vor allem für rund 105 neue UNIQLO-Läden im Ausland (87.437 Mio. Yen), Läden in Japan, ein neues automatisches GU-Lager und IT.",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/library/pdf/yearendreport202608_eng.pdf",
+        "titel": "Fast Retailing Year-end Report 2025/26",
+        "datum": "2026-11-27"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-14",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal GJ 2027 (Sep.–Nov. 2026)",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/calendar/",
+        "titel": "Fast Retailing IR Calendar",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "datum": "2027-04-08",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen GJ 2027 (Sep. 2026–Feb. 2027)",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/calendar/",
+        "titel": "Fast Retailing IR Calendar",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "datum": "2027-07-08",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal GJ 2027 (bis Mai 2027)",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/calendar/",
+        "titel": "Fast Retailing IR Calendar",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "datum": "2027-10-14",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen GJ 2027",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/calendar/",
+        "titel": "Fast Retailing IR Calendar",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "datum": "2027-11-01",
+      "genau": false,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung (im November 2027, genauer Tag noch offen)",
+      "quelle": {
+        "url": "https://www.fastretailing.com/eng/ir/calendar/",
+        "titel": "Fast Retailing IR Calendar",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Atlanta, Portland, Austin, San Antonio, Glendale (Los Angeles)",
+      "art": "sonstiges",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "UNIQLO will 2027 neun neue Läden in den USA eröffnen, darunter einen großen Laden in Glendale bei Los Angeles; danach über 100 Läden in den USA.",
+      "quelle": {
+        "url": "https://fashionunited.com/news/retail/uniqlo-to-open-nine-us-stores-in-2027-as-expansion-continues/2026120276090",
+        "titel": "Uniqlo to open nine US stores in 2027 as expansion continues",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Geschäftsbericht, Prognose, Kalender und Medienbericht geöffnet; alle Zahlen und Termine stimmen. Die neuen Läden in den USA stammen aus einem Medienbericht (FashionUnited).",
+    "gestrichen": []
+  }
+}

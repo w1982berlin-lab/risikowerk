@@ -22,7 +22,11 @@ Sprache der Oberfläche und Berichte: Deutsch, einfache Worte.
                  und am Ende das Länder-Radar -> ausgabe/laender.html)
 8. bereich_investition.py / bereich_lq.py / bereich_zukunft.py   drei Säulen je 23 Bereiche
                  -> ausgabe/investition23.json, laender/lq23.json, laender/zukunft.json
-9. ergebnis.py   erste Seite „Ergebnisse“ (rechnet nichts, zeigt nur) -> ausgabe/start.html
+9. firmen.py / firmen_seite.py   Firmen-Radar: 165 Firmen -> firmen/zahlen.json, ausgabe/firmen.html
+                 firmen_signal.py = Punkte je Firma für die Ergebnis-Seite (nur Anzeige, ändert keine Gewichte)
+                 firmen_plan.py   = Bereiche 24–27 aus recherche/firmen_plan/*.json (Ziele, Geld, Termine, Standorte)
+                 Regeln: docs/firmen_radar.md
+10. ergebnis.py  erste Seite „Ergebnisse“ (rechnet nichts, zeigt nur) -> ausgabe/start.html
 ```
 `start.py --schnell` = ohne Download (gespeicherte Kurse; Länder-Radar und die drei Säulen mit `--offline`).
 Freiwillige Schritte (Lern-Abteilung, Prüf-Abteilung, Länder-Radar, Investition 23, Lebensqualität 23,

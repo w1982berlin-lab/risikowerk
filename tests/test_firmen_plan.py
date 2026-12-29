@@ -82,6 +82,32 @@ class TestZusammen(unittest.TestCase):
         self.assertEqual(j[2036], {"hinten": 1})                              # 2050 -> „später“
         self.assertEqual(self.z["ziele"]["anzahl"], 3)
 
+    def test_firmenkauf_getrennt_und_alle_gezaehlt(self):
+        kauf = [{"art": "firmenkauf", "betrag": b, "waehrung": "USD", "jahr": 2027, "quelle": Q} for b in (100, 300)]
+        inv = [{"art": "investitionen", "betrag": 100, "waehrung": "USD", "jahr": 2027, "quelle": Q}]
+        pl = {"A": fp.pruefe(plan(geld=kauf + inv), HEUTE)}
+        g = fp.zusammen([{"ticker": "A", "name": "A", "branche": "Tech"}], pl, {"USD": 2.0}, HEUTE)["geld"]
+        self.assertEqual(g["art"]["firmenkauf"], 200)
+        self.assertEqual(g["art"]["investitionen"], 50)
+        self.assertEqual(sum(w for _, w in g["branche"]), 50)
+
+    def test_zeitraum_vorbei(self):
+        faelle = {"Geschäftsjahr 2026": True, "4. Quartal 2026": True, "Rest von 2026 (Q4)": True,
+                  "Geschäftsjahr 2026 (April 2026 - März 2027)": False, "Geschäftsjahr 2027": False,
+                  "5 Jahre ab April 2025": False, None: False}
+        for zr, soll in faelle.items():
+            self.assertEqual(fp.zeitraum_vorbei({"zeitraum": zr}, HEUTE), soll, zr)
+
+    def test_altes_jahr_zaehlt_nicht(self):
+        alt = {"art": "investitionen", "betrag": 900, "waehrung": "USD", "jahr": 2026,
+               "zeitraum": "Geschäftsjahr 2026", "quelle": Q}
+        neu = {"art": "investitionen", "betrag": 100, "waehrung": "USD", "jahr": 2027, "quelle": Q}
+        pl = {"A": fp.pruefe(plan(geld=[alt, neu]), HEUTE)}
+        g = fp.zusammen([{"ticker": "A", "name": "A", "branche": "Tech"}], pl, {"USD": 2.0}, HEUTE)["geld"]
+        self.assertEqual(g["art"]["investitionen"], 50)
+        self.assertEqual([x["eur"] for x in g["vorbei"]], [450])
+        self.assertIn("Nicht mitgezählt", fp.grafik_geld(g))
+
     def test_geld_naechstes_jahr_und_eur(self):
         g = self.z["geld"]
         self.assertEqual(g["art"]["investitionen"], 50)                       # 2027: 100 USD / 2,0

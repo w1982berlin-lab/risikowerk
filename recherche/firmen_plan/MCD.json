@@ -1,0 +1,262 @@
+{
+  "ticker": "MCD",
+  "name": "McDonald's",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "50.000 Restaurants weltweit bis Ende 2028",
+      "kategorie": "wachstum",
+      "kennzahl": "Anzahl Restaurants (Systemwide)",
+      "zielwert": "50.000",
+      "zahl": 50000,
+      "einheit": "Restaurants",
+      "zieljahr": 2028,
+      "ausgang": "46.554 Restaurants am 30.09.2026",
+      "status": "auf_kurs",
+      "status_grund": "Ende September 2026 gab es 46.554 Restaurants, 1.955 mehr als ein Jahr zuvor.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+        "titel": "McDonald's Investor Release Supplement Q3 2026 (8-K Exhibit 99.2, SEC)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Rund 2.100 neue Restaurants netto im Jahr 2026 (etwa 2.500 Eröffnungen)",
+      "kategorie": "wachstum",
+      "kennzahl": "Netto-Zuwachs Restaurants",
+      "zielwert": "~2.100",
+      "zahl": 2100,
+      "einheit": "Restaurants",
+      "zieljahr": 2026,
+      "ausgang": "44.599 Restaurants am 30.09.2025",
+      "status": "auf_kurs",
+      "status_grund": "In zwölf Monaten bis September 2026 kamen 1.955 Restaurants dazu.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+        "titel": "McDonald's Investor Release Supplement Q3 2026 (8-K Exhibit 99.2, SEC)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Operative Marge 2026 im mittleren bis hohen 40-%-Bereich",
+      "kategorie": "marge",
+      "kennzahl": "Operating margin",
+      "zielwert": "mittlere bis hohe 40 %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "46,5 % im 3. Quartal 2025",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 lag die operative Marge bei 47,6 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit992-9302026.htm",
+        "titel": "McDonald's Investor Release Supplement Q3 2026 (8-K Exhibit 99.2, SEC)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Operative Marge im niedrigen bis mittleren 50-%-Bereich bis Ende 2030",
+      "kategorie": "marge",
+      "kennzahl": "Operating margin",
+      "zielwert": "niedrige bis mittlere 50 %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "47,6 % im 3. Quartal 2026",
+      "status": "unklar",
+      "status_grund": "Das Ziel ist neu (September 2026); bis 2030 fehlen noch mehrere Prozentpunkte.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+        "titel": "McDonald's Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "was": "Verwaltungskosten auf etwa 1,9 % des Systemumsatzes bis Ende 2030 senken",
+      "kategorie": "marge",
+      "kennzahl": "SG&A in % der Systemwide sales",
+      "zielwert": "~1,9 %",
+      "zahl": 1.9,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2026 rund 2,2 % erwartet",
+      "status": "unklar",
+      "status_grund": "Für 2026 rechnet McDonald's noch mit etwa 2,2 %, das Ziel gilt für 2030.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+        "titel": "McDonald's Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "was": "Freier Cashflow im mittleren bis hohen 80-%-Bereich des Gewinns bis Ende 2030",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free cash flow conversion rate",
+      "zielwert": "mittlere bis hohe 80 %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2026 niedrige bis mittlere 80 % erwartet",
+      "status": "unklar",
+      "status_grund": "Für 2026 erwartet McDonald's eine Quote im niedrigen bis mittleren 80-%-Bereich.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+        "titel": "McDonald's Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "was": "Neue Restaurants bringen 2027 fast 2,5 % Umsatzwachstum, bis 2030 etwa 2 %",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstumsbeitrag neuer Restaurants zum Systemumsatz",
+      "zielwert": "fast 2,5 %",
+      "zahl": 2.5,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "2026 rund 2,5 % erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 erwartet McDonald's denselben Beitrag von rund 2,5 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+        "titel": "McDonald's Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "was": "Je 1,5 Prozentpunkte mehr Marktanteil bei Hähnchen und Getränken bis Ende 2030",
+      "kategorie": "kunden",
+      "kennzahl": "Marktanteil Hähnchen und Getränke",
+      "zielwert": "+1,5 Prozentpunkte je Kategorie",
+      "zahl": 1.5,
+      "einheit": "Prozentpunkte",
+      "zieljahr": 2030,
+      "ausgang": "Marktanteil September 2026",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde im September 2026 gesetzt, einen Zwischenstand gibt es noch nicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+        "titel": "McDonald's Advances NEXT Strategy – New Growth and Productivity Targets (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-09-23"
+      }
+    },
+    {
+      "was": "KI-Sprachbestellung Archy am Drive-in in den meisten US-Restaurants bis Ende 2027",
+      "kategorie": "ki",
+      "kennzahl": "Anteil US-Restaurants mit KI-Sprachbestellung",
+      "zielwert": "die meisten US-Restaurants",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Tests in den USA und Australien",
+      "status": "unklar",
+      "status_grund": "Archy läuft erst in Tests; McDonald's nennt eine Genauigkeit von über 90 %, aber keine Zahl der Restaurants.",
+      "quelle": {
+        "url": "https://restauranttechnologynews.com/2026/11/mcdonalds-targets-most-u-s-restaurants-for-drive-thru-voice-ai-by-the-end-of-2027/",
+        "titel": "McDonald's Targets Most U.S. Restaurants for Drive-Thru Voice AI by the End of 2027 (Restaurant Technology News)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "was": "Eigene Emissionen (Scope 1 und 2) bis 2030 um 50,4 % senken (Basis 2018)",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1- und -2-Emissionen",
+      "zielwert": "-50,4 %",
+      "zahl": 50.4,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2018",
+      "status": "erreicht",
+      "status_grund": "McDonald's meldet schon 51,8 % weniger Scope-1- und -2-Emissionen als 2018.",
+      "quelle": {
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-purpose-and-impact/our-planet/climate-action.html",
+        "titel": "Climate Action - McDonald's Corporate",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Emissionen der Lieferkette und Franchise (Scope 3 Energie/Industrie) bis 2030 um 50,4 % senken",
+      "kategorie": "klima",
+      "kennzahl": "Scope-3-Emissionen (Energie und Industrie)",
+      "zielwert": "-50,4 %",
+      "zahl": 50.4,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2018",
+      "status": "hinten",
+      "status_grund": "McDonald's schreibt selbst, dass es das Scope-3-Ziel für 2030 nicht rechtzeitig erreichen wird.",
+      "quelle": {
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-purpose-and-impact/our-planet/climate-action.html",
+        "titel": "Climate Action - McDonald's Corporate",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Netto-Emissionen",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "McDonald's nennt das Ziel nur noch einen langfristigen Wunsch, der von vielen äußeren Faktoren abhängt.",
+      "quelle": {
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-purpose-and-impact/our-planet/climate-action.html",
+        "titel": "Climate Action - McDonald's Corporate",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 3000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "jährlich 2027 bis 2030",
+      "text": "Ab 2027 bis 2030 jedes Jahr rund 3 Mrd. US-Dollar Grund-Investitionen, dazu insgesamt 1,5 bis 2 Mrd. US-Dollar Kapitalhilfe für Restaurant-Umbauten.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+        "titel": "McDonald's Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 8500000000,
+      "waehrung": "USD",
+      "jahr": 2036,
+      "zeitraum": "bis Ende 2036 (davon ca. 5 Mrd. bis Ende 2030)",
+      "text": "Rund 8,5 Mrd. US-Dollar Unterstützung für Franchisenehmer (Mietnachlass und Kapital) für die NEXT-Strategie bis 2036.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+        "titel": "McDonald's Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 11212958001,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "verbleibend, Stand 30.09.2026, ohne Enddatum",
+      "text": "Vom Aktienrückkauf-Programm über 15,0 Mrd. US-Dollar sind noch rund 11,2 Mrd. US-Dollar übrig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+        "titel": "McDonald's Form 10-Q for the quarter ended September 30, 2026 (SEC)",
+        "datum": "2026-11-06"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle fünf Quellen geöffnet, Zahlen bestätigt. Korrigiert: Rückkauf auf den verbleibenden Betrag (10-Q). Das Ziel zur KI-Sprachbestellung steht nur in der Fachpresse.",
+    "gestrichen": [
+      "Geld-Plan: Investitionen 2026 von rund 3,7 Mrd. USD – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt"
+    ]
+  }
+}

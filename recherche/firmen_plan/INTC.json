@@ -8,12 +8,12 @@
       "kategorie": "umsatz",
       "kennzahl": "Quartalsumsatz",
       "zielwert": "15,0–16,0 Mrd. USD",
-      "zahl": 15500000000,
+      "zahl": 15000000000,
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": "Q3 2026: 16,5 Mrd. USD (+21 %)",
       "status": "unklar",
-      "status_grund": "Q3 übertraf die eigene Prognose, aber Intel erwartet schwächere PC-Nachfrage und Lieferengpässe bei Bauteilen.",
+      "status_grund": "Q3 übertraf die eigene Prognose, aber Intel erwartet eine schwache PC-Nachfrage mindestens bis Mitte 2027; die Zahlen für Q4 stehen noch aus.",
       "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm", "titel": "Intel Reports Third-Quarter 2026 Financial Results", "datum": "2026-10-29"}
     },
     {
@@ -60,7 +60,7 @@
       "kategorie": "produktion",
       "kennzahl": "Defect Density 14A",
       "zielwert": "0,1–0,2",
-      "zahl": 0.15,
+      "zahl": null,
       "einheit": "Fehlerdichte",
       "zieljahr": 2027,
       "ausgang": "0,5 Mitte 2026",
@@ -168,5 +168,5 @@
       "quelle": {"url": "https://www.techtimes.com/articles/329353/20261022/intel-begins-tool-move-fab-62-14a-customer-window-tax-credit-deadline-converge.htm", "titel": "Intel Begins Tool Move-In at Fab 62 as 14A Customer Window and Tax Credit Deadline Converge (Tech Times)", "datum": "2026-10-22"}
     }
   ],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {"geprueft": true, "datum": "2026-12-29", "befund": "Alle Zahlen und Jahre in den geöffneten Quellen (Intel-Zahlen Q3 2026, 10-Q, CNBC, Tech Times, Crypto Briefing nach Bits&Chips) bestätigt; Q4-Umsatz-Zahl auf das untere Ende der Spanne gesetzt, selbst gerechnete Mitte bei der Fehlerdichte entfernt und eine nicht belegte Begründung (Bauteil-Engpässe) ersetzt.", "gestrichen": []}
 }

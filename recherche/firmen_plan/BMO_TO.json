@@ -21,11 +21,11 @@
       }
     },
     {
-      "was": "Gewinn je Aktie jedes Jahr um 7 bis 10 % steigern (mittelfristiges Ziel, gilt auch für 2027)",
+      "was": "Gewinn je Aktie jedes Jahr um 7 bis 10 % steigern (jährlich, mittelfristiges Ziel)",
       "kategorie": "gewinn",
       "kennzahl": "Wachstum bereinigter Gewinn je Aktie",
       "zielwert": "7–10 % pro Jahr",
-      "zahl": 10,
+      "zahl": 7,
       "einheit": "%",
       "zieljahr": 2027,
       "ausgang": "+22,1 % bereinigt im Geschäftsjahr 2026",
@@ -38,7 +38,7 @@
       }
     },
     {
-      "was": "Positiver operativer Hebel von mindestens 2 % pro Jahr (mittelfristiges Ziel, gilt auch für 2027)",
+      "was": "Positiver operativer Hebel von mindestens 2 % pro Jahr (jährlich, mittelfristiges Ziel)",
       "kategorie": "marge",
       "kennzahl": "Bereinigter operativer Hebel (Umsatzwachstum minus Kostenwachstum)",
       "zielwert": "2 % oder mehr",
@@ -59,7 +59,7 @@
       "kategorie": "sonstiges",
       "kennzahl": "CET1-Quote",
       "zielwert": "12,5–13 %",
-      "zahl": 13,
+      "zahl": 12.5,
       "einheit": "%",
       "zieljahr": 2027,
       "ausgang": "13,0 % am 31.10.2026",
@@ -131,5 +131,10 @@
     }
   ],
   "standorte": [],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle drei Quellen geöffnet, Zahlen und Termine bestätigt. Korrigiert: unteres Ende der Spannen bei Gewinn je Aktie und CET1-Quote. Die Eigenkapitalrendite von 15 % Ende 2027 steht nur im Mitschnitt der Telefonkonferenz (Yahoo), nicht im Jahresbericht (MD&A).",
+    "gestrichen": []
+  }
 }

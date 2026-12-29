@@ -102,9 +102,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet. Ziele 2025-2027 stehen wörtlich in der SEC-Mitteilung vom 13.11.2024; die Status-Zahlen (13 %, 59,5 %, 22 %, 19 %) wurden in der SEC-Mitteilung zum 3. Quartal 2026 bestätigt. Keine Korrektur nötig.",
     "gestrichen": []
   }
 }

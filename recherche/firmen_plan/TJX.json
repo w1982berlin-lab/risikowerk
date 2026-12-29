@@ -1,0 +1,98 @@
+{
+  "ticker": "TJX",
+  "name": "TJX Companies",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz auf gleicher Fläche im Geschäftsjahr 2027 (bis Ende Januar 2027) um 4 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Vergleichbare Umsätze GJ2027",
+      "zielwert": "+4 %",
+      "zahl": 4,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "erste neun Monate GJ2027: +4 %",
+      "status": "auf_kurs",
+      "status_grund": "In den ersten neun Monaten lag das Plus genau bei 4 %, das 3. Quartal lag über Plan.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+        "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Vergleichbare Umsätze im 4. Quartal GJ2027 um 2 bis 3 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Vergleichbare Umsätze Q4 GJ2027",
+      "zielwert": "+2 bis +3 %",
+      "zahl": 2,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q3 GJ2027: +4 %",
+      "status": "unklar",
+      "status_grund": "Das Quartal läuft bis Ende Januar 2027; warmes Wetter in den USA und Kanada bremste laut Chef einige Bereiche.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+        "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Bereinigte Vorsteuer-Marge im GJ2027 von 12,0 bis 12,1 %",
+      "kategorie": "marge",
+      "kennzahl": "Bereinigte Vorsteuer-Marge GJ2027",
+      "zielwert": "12,0–12,1 %",
+      "zahl": 12,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q3 GJ2027: 12,5 % (bereinigt)",
+      "status": "auf_kurs",
+      "status_grund": "Die Marge im 3. Quartal lag über Plan; TJX bestätigte die Spanne am 18.11.2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+        "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-18"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im GJ2027 von 5,17 bis 5,20 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes EPS GJ2027",
+      "zielwert": "5,17–5,20 USD",
+      "zahl": 5.17,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "erste neun Monate GJ2027: 3,75 USD (+14 %)",
+      "status": "auf_kurs",
+      "status_grund": "Der Gewinn im 3. Quartal lag über Plan (bereinigt 1,34 USD, +5 %).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+        "titel": "The TJX Companies, Inc. Reports Q3 FY27 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-18"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 1700000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibend, Stand 31.10.2026",
+      "text": "Im laufenden Rückkaufprogramm sind noch etwa 1,7 Mrd. USD frei; für das GJ2027 plant TJX Rückkäufe von etwa 3 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm",
+        "titel": "TJX Companies Quarterly Report Form 10-Q for quarter ended October 31, 2026",
+        "datum": "2026-12-01"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Ergänzt: Zahl beim Gewinn je Aktie.",
+    "gestrichen": []
+  }
+}

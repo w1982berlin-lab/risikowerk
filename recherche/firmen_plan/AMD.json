@@ -1,287 +1,287 @@
 {
- "ticker": "AMD",
- "name": "AMD",
- "stand": "2026-12-29",
- "ziele": [
-  {
-   "was": "Umsatz im 4. Quartal 2026 von rund 17 Mrd. $ (plus/minus 3 %)",
-   "kategorie": "umsatz",
-   "kennzahl": "Umsatz pro Quartal",
-   "zielwert": "ca. 17 Mrd. $ ± 3 %",
-   "zahl": 17000000000,
-   "einheit": "USD",
-   "zieljahr": 2026,
-   "ausgang": "13,4 Mrd. $ im 3. Quartal 2026",
-   "status": "auf_kurs",
-   "status_grund": "Im 3. Quartal lag der Umsatz über dem oberen Ende der eigenen Prognose.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
-    "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Bereinigte Bruttomarge im 4. Quartal 2026 von rund 55 %",
-   "kategorie": "marge",
-   "kennzahl": "Bruttomarge (Non-GAAP)",
-   "zielwert": "ca. 55 %",
-   "zahl": 55,
-   "einheit": "%",
-   "zieljahr": 2026,
-   "ausgang": "56 % im 3. Quartal 2026",
-   "status": "auf_kurs",
-   "status_grund": "Im 3. Quartal lag die bereinigte Bruttomarge schon bei 56 %.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
-    "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Umsatz 2027 soll um mehr als 80 % wachsen",
-   "kategorie": "wachstum",
-   "kennzahl": "Umsatzwachstum",
-   "zielwert": "mehr als 80 %",
-   "zahl": 80,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": null,
-   "status": "auf_kurs",
-   "status_grund": "Chefin Lisa Su nannte das Ziel im November 2026; die Prognose für das 4. Quartal 2026 liegt schon bei rund 66 % Wachstum.",
-   "quelle": {
-    "url": "https://247wallst.com/investing/2026/11/04/amd-just-doubled-its-own-long-term-growth-target-for-2027/",
-    "titel": "AMD Just Doubled Its Own Long-Term Growth Target for 2027 - 24/7 Wall St.",
-    "datum": "2026-11-04"
-   }
-  },
-  {
-   "was": "Rechenzentren sollen 2027 mehr als 80 % des Umsatzes bringen",
-   "kategorie": "sonstiges",
-   "kennzahl": "Anteil Rechenzentrum am Umsatz",
-   "zielwert": "mehr als 80 %",
-   "zahl": 80,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": "64 % im 3. Quartal 2026",
-   "status": "unklar",
-   "status_grund": "Lisa Su nennt das nur als Richtwert, nicht als feste Prognose.",
-   "quelle": {
-    "url": "https://247wallst.com/investing/2026/11/04/amd-just-doubled-its-own-long-term-growth-target-for-2027/",
-    "titel": "AMD Just Doubled Its Own Long-Term Growth Target for 2027 - 24/7 Wall St.",
-    "datum": "2026-11-04"
-   }
-  },
-  {
-   "was": "Umsatz jedes Jahr im Schnitt um mehr als 35 % steigern (langfristiges Modell)",
-   "kategorie": "wachstum",
-   "kennzahl": "Umsatz-CAGR",
-   "zielwert": "mehr als 35 % pro Jahr",
-   "zahl": 35,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "Modell vom Analystentag 11.11.2025, in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "auf_kurs",
-   "status_grund": "Im 3. Quartal 2026 wuchs der Umsatz um 45 % zum Vorjahr.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "Bereinigte operative Marge über 35 % (langfristiges Modell)",
-   "kategorie": "marge",
-   "kennzahl": "Operative Marge (Non-GAAP)",
-   "zielwert": "mehr als 35 %",
-   "zahl": 35,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "unklar",
-   "status_grund": "Im 3. Quartal 2026 lag der bereinigte Betriebsgewinn bei 3,9 Mrd. $ bei 13,4 Mrd. $ Umsatz; das Ziel gilt erst in einigen Jahren.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "Bereinigter Gewinn je Aktie über 20 $ (langfristiges Modell)",
-   "kategorie": "gewinn",
-   "kennzahl": "Gewinn je Aktie (Non-GAAP)",
-   "zielwert": "mehr als 20 $",
-   "zahl": 20,
-   "einheit": "USD je Aktie",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "unklar",
-   "status_grund": "Im 3. Quartal 2026 lag der bereinigte Gewinn je Aktie bei 2,09 $ (+74 %); das Ziel gilt erst in einigen Jahren.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "Rechenzentrums-Umsatz jedes Jahr im Schnitt um mehr als 60 % steigern",
-   "kategorie": "wachstum",
-   "kennzahl": "Umsatz-CAGR Rechenzentrum",
-   "zielwert": "mehr als 60 % pro Jahr",
-   "zahl": 60,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "auf_kurs",
-   "status_grund": "Im 3. Quartal 2026 wuchs der Rechenzentrums-Umsatz um 97 % auf 8,5 Mrd. $.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "KI-Umsatz im Rechenzentrum jedes Jahr im Schnitt um mehr als 80 % steigern",
-   "kategorie": "ki",
-   "kennzahl": "Umsatz-CAGR Rechenzentrum-KI",
-   "zielwert": "mehr als 80 % pro Jahr",
-   "zahl": 80,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "unklar",
-   "status_grund": "AMD nennt den KI-Umsatz nicht einzeln; die Rechenzentrums-Sparte wuchs im 3. Quartal 2026 um 97 %.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "Embedded sowie PC und Gaming jedes Jahr im Schnitt um mehr als 10 % steigern",
-   "kategorie": "wachstum",
-   "kennzahl": "Umsatz-CAGR Embedded, Client und Gaming",
-   "zielwert": "mehr als 10 % pro Jahr",
-   "zahl": 10,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "unklar",
-   "status_grund": "Im 3. Quartal 2026 wuchs Embedded um 29 %, PC und Gaming fielen zusammen um 8 %.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "Mehr als 50 % Marktanteil beim Umsatz mit Server-Prozessoren",
-   "kategorie": "kunden",
-   "kennzahl": "Umsatz-Marktanteil Server-CPU",
-   "zielwert": "mehr als 50 %",
-   "zahl": 50,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "unklar",
-   "status_grund": "AMD meldet den Marktanteil nicht in den Quartalszahlen.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "Mehr als 40 % Marktanteil beim Umsatz mit PC-Prozessoren",
-   "kategorie": "kunden",
-   "kennzahl": "Umsatz-Marktanteil Client",
-   "zielwert": "mehr als 40 %",
-   "zahl": 40,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "unklar",
-   "status_grund": "AMD meldet den Marktanteil nicht in den Quartalszahlen.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
-  },
-  {
-   "was": "Mehr als 70 % Marktanteil beim Umsatz mit anpassbaren Chips (Adaptive Computing)",
-   "kategorie": "kunden",
-   "kennzahl": "Umsatz-Marktanteil Adaptive Computing",
-   "zielwert": "mehr als 70 %",
-   "zahl": 70,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
-   "status": "unklar",
-   "status_grund": "AMD meldet den Marktanteil nicht in den Quartalszahlen.",
-   "quelle": {
-    "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
-    "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
-    "datum": "2025-11-11"
-   }
+  "ticker": "AMD",
+  "name": "AMD",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 4. Quartal 2026 von rund 17 Mrd. $ (plus/minus 3 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz pro Quartal",
+      "zielwert": "ca. 17 Mrd. $ ± 3 %",
+      "zahl": 17000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "13,4 Mrd. $ im 3. Quartal 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal lag der Umsatz über dem oberen Ende der eigenen Prognose.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+        "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Bereinigte Bruttomarge im 4. Quartal 2026 von rund 55 %",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge (Non-GAAP)",
+      "zielwert": "ca. 55 %",
+      "zahl": 55,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "56 % im 3. Quartal 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal lag die bereinigte Bruttomarge schon bei 56 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+        "titel": "AMD Reports Third Quarter 2026 Financial Results (8-K, Exhibit 99.1)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Umsatz 2027 soll um mehr als 80 % wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum",
+      "zielwert": "mehr als 80 %",
+      "zahl": 80,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Chefin Lisa Su nannte das Ziel im November 2026; die Prognose für das 4. Quartal 2026 liegt schon bei rund 66 % Wachstum.",
+      "quelle": {
+        "url": "https://247wallst.com/investing/2026/11/04/amd-just-doubled-its-own-long-term-growth-target-for-2027/",
+        "titel": "AMD Just Doubled Its Own Long-Term Growth Target for 2027 - 24/7 Wall St.",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Rechenzentren sollen 2027 mehr als 80 % des Umsatzes bringen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Anteil Rechenzentrum am Umsatz",
+      "zielwert": "mehr als 80 %",
+      "zahl": 80,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "64 % im 3. Quartal 2026",
+      "status": "unklar",
+      "status_grund": "Lisa Su nennt das nur als Richtwert, nicht als feste Prognose.",
+      "quelle": {
+        "url": "https://247wallst.com/investing/2026/11/04/amd-just-doubled-its-own-long-term-growth-target-for-2027/",
+        "titel": "AMD Just Doubled Its Own Long-Term Growth Target for 2027 - 24/7 Wall St.",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Umsatz jedes Jahr im Schnitt um mehr als 35 % steigern (langfristiges Modell)",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-CAGR",
+      "zielwert": "mehr als 35 % pro Jahr",
+      "zahl": 35,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Modell vom Analystentag 11.11.2025, in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 wuchs der Umsatz um 45 % zum Vorjahr.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "Bereinigte operative Marge über 35 % (langfristiges Modell)",
+      "kategorie": "marge",
+      "kennzahl": "Operative Marge (Non-GAAP)",
+      "zielwert": "mehr als 35 %",
+      "zahl": 35,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal 2026 lag der bereinigte Betriebsgewinn bei 3,9 Mrd. $ bei 13,4 Mrd. $ Umsatz; das Ziel gilt erst in einigen Jahren.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie über 20 $ (langfristiges Modell)",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn je Aktie (Non-GAAP)",
+      "zielwert": "mehr als 20 $",
+      "zahl": 20,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal 2026 lag der bereinigte Gewinn je Aktie bei 2,09 $ (+74 %); das Ziel gilt erst in einigen Jahren.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "Rechenzentrums-Umsatz jedes Jahr im Schnitt um mehr als 60 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-CAGR Rechenzentrum",
+      "zielwert": "mehr als 60 % pro Jahr",
+      "zahl": 60,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 wuchs der Rechenzentrums-Umsatz um 97 % auf 8,5 Mrd. $.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "KI-Umsatz im Rechenzentrum jedes Jahr im Schnitt um mehr als 80 % steigern",
+      "kategorie": "ki",
+      "kennzahl": "Umsatz-CAGR Rechenzentrum-KI",
+      "zielwert": "mehr als 80 % pro Jahr",
+      "zahl": 80,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "unklar",
+      "status_grund": "AMD nennt den KI-Umsatz nicht einzeln; die Rechenzentrums-Sparte wuchs im 3. Quartal 2026 um 97 %.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "Embedded sowie PC und Gaming jedes Jahr im Schnitt um mehr als 10 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatz-CAGR Embedded, Client und Gaming",
+      "zielwert": "mehr als 10 % pro Jahr",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal 2026 wuchs Embedded um 29 %, PC und Gaming fielen zusammen um 8 %.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "Mehr als 50 % Marktanteil beim Umsatz mit Server-Prozessoren",
+      "kategorie": "kunden",
+      "kennzahl": "Umsatz-Marktanteil Server-CPU",
+      "zielwert": "mehr als 50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "unklar",
+      "status_grund": "AMD meldet den Marktanteil nicht in den Quartalszahlen.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "Mehr als 40 % Marktanteil beim Umsatz mit PC-Prozessoren",
+      "kategorie": "kunden",
+      "kennzahl": "Umsatz-Marktanteil Client",
+      "zielwert": "mehr als 40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "unklar",
+      "status_grund": "AMD meldet den Marktanteil nicht in den Quartalszahlen.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    },
+    {
+      "was": "Mehr als 70 % Marktanteil beim Umsatz mit anpassbaren Chips (Adaptive Computing)",
+      "kategorie": "kunden",
+      "kennzahl": "Umsatz-Marktanteil Adaptive Computing",
+      "zielwert": "mehr als 70 %",
+      "zahl": 70,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "in 3-5 Jahren ab Nov. 2025 (spätestens 2030)",
+      "status": "unklar",
+      "status_grund": "AMD meldet den Marktanteil nicht in den Quartalszahlen.",
+      "quelle": {
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+        "titel": "AMD Unveils Strategy to Lead the $1 Trillion Compute Market and Accelerate Next Phase of Growth (Financial Analyst Day)",
+        "datum": "2025-11-11"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 9200000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "verbleibender Rahmen ab 26.09.2026, ohne Ablaufdatum",
+      "text": "Vom Rückkaufprogramm über 14 Mrd. $ waren Ende September 2026 noch 9,2 Mrd. $ frei.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+        "titel": "AMD Form 10-Q für das 3. Quartal 2026 (bis 26.09.2026)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 5100000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "bis Geschäftsjahr 2028",
+      "text": "AMD hat Beteiligungen (Investitionszusagen) von bis zu 5,1 Mrd. $ zugesagt, die bis 2028 fließen sollen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+        "titel": "AMD Form 10-Q für das 3. Quartal 2026 (bis 26.09.2026)",
+        "datum": "2026-11-04"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": true,
+      "art": "produkt",
+      "was": "CES 2027 in Las Vegas: AMD stellt neue Notebook-Prozessoren auf Zen-6-Basis vor (10:00 Uhr Ortszeit)",
+      "quelle": {
+        "url": "https://www.guru3d.com/story/amd-to-unveil-zen-6-consumer-notebook-chips-at-ces-2027-on-jan-5-medusa-point/",
+        "titel": "AMD to unveil Zen 6 consumer notebook chips at CES 2027 on Jan 5 - Guru3D",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "datum": "2027-09-16",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Rechenzentrums-Manager Forrest Norrod geht in Ruhestand",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+        "titel": "AMD 8-K: Mark Papermaster wird Präsident, Forrest Norrod geht 2027 in Ruhestand",
+        "datum": "2026-12-08"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen bestätigt. Das langfristige Modell nennt „die nächsten drei bis fünf Jahre“ ab November 2025, daher Zieljahr 2030 als spätestes Jahr des genannten Zeitraums. Das 80-%-Ziel für 2027 stammt aus der Telefonkonferenz und ist nur durch einen Pressebericht (24/7 Wall St.) belegt.",
+    "gestrichen": []
   }
- ],
- "geld": [
-  {
-   "art": "rueckkauf",
-   "betrag": 9200000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "verbleibender Rahmen ab 26.09.2026, ohne Ablaufdatum",
-   "text": "Vom Rückkaufprogramm über 14 Mrd. $ waren Ende September 2026 noch 9,2 Mrd. $ frei.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
-    "titel": "AMD Form 10-Q für das 3. Quartal 2026 (bis 26.09.2026)",
-    "datum": "2026-11-04"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 5100000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "bis Geschäftsjahr 2028",
-   "text": "AMD hat Beteiligungen (Investitionszusagen) von bis zu 5,1 Mrd. $ zugesagt, die bis 2028 fließen sollen.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
-    "titel": "AMD Form 10-Q für das 3. Quartal 2026 (bis 26.09.2026)",
-    "datum": "2026-11-04"
-   }
-  }
- ],
- "termine": [
-  {
-   "datum": "2027-01-05",
-   "genau": true,
-   "art": "produkt",
-   "was": "CES 2027 in Las Vegas: AMD stellt neue Notebook-Prozessoren auf Zen-6-Basis vor (10:00 Uhr Ortszeit)",
-   "quelle": {
-    "url": "https://www.guru3d.com/story/amd-to-unveil-zen-6-consumer-notebook-chips-at-ces-2027-on-jan-5-medusa-point/",
-    "titel": "AMD to unveil Zen 6 consumer notebook chips at CES 2027 on Jan 5 - Guru3D",
-    "datum": "2026-11-18"
-   }
-  },
-  {
-   "datum": "2027-09-16",
-   "genau": true,
-   "art": "sonstiges",
-   "was": "Rechenzentrums-Manager Forrest Norrod geht in Ruhestand",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
-    "titel": "AMD 8-K: Mark Papermaster wird Präsident, Forrest Norrod geht 2027 in Ruhestand",
-    "datum": "2026-12-08"
-   }
-  }
- ],
- "standorte": [],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

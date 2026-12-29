@@ -13,8 +13,12 @@
       "zieljahr": 2027,
       "ausgang": "Q3 2026: 3,66 Mrd. USD (+58,5 %)",
       "status": "auf_kurs",
-      "status_grund": "Finanzchefin bestätigte das Ziel am 1.12.2026 und verwies auf 11 Mrd. USD Einkaufszusagen bis Ende Q3.",
-      "quelle": {"url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html", "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (MarketBeat)", "datum": "2026-12-02"}
+      "status_grund": "Im 3. Quartal 2026 wuchs der Umsatz um 58,5 % auf 3,66 Mrd. USD und lag über der eigenen Prognose.",
+      "quelle": {
+        "url": "https://convergedigest.com/arista-q3-2026-ai-networking-2027-outlook/",
+        "titel": "Arista Targets $18.5B in 2027 as AI Networking Expands (Converge Digest)",
+        "datum": "2026-11-03"
+      }
     },
     {
       "was": "Bruttomarge 2027 zwischen 62 und 64 %",
@@ -26,8 +30,12 @@
       "zieljahr": 2027,
       "ausgang": "Q3 2026: 64,0 % (non-GAAP)",
       "status": "auf_kurs",
-      "status_grund": "Q3 2026 lag mit 64,0 % am oberen Rand; mehr Verkäufe an Großkunden könnten die Marge Richtung unteres Ende drücken.",
-      "quelle": {"url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html", "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (MarketBeat)", "datum": "2026-12-02"}
+      "status_grund": "Im 3. Quartal 2026 lag die bereinigte Bruttomarge mit 64,0 % am oberen Rand der Spanne.",
+      "quelle": {
+        "url": "https://convergedigest.com/arista-q3-2026-ai-networking-2027-outlook/",
+        "titel": "Arista Targets $18.5B in 2027 as AI Networking Expands (Converge Digest)",
+        "datum": "2026-11-03"
+      }
     },
     {
       "was": "Operative Marge 2027 rund 49 %",
@@ -40,7 +48,11 @@
       "ausgang": "Q3 2026: 49,1 % (non-GAAP)",
       "status": "auf_kurs",
       "status_grund": "Im 3. Quartal 2026 lag die bereinigte operative Marge bereits bei 49,1 %.",
-      "quelle": {"url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html", "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (MarketBeat)", "datum": "2026-12-02"}
+      "quelle": {
+        "url": "https://convergedigest.com/arista-q3-2026-ai-networking-2027-outlook/",
+        "titel": "Arista Targets $18.5B in 2027 as AI Networking Expands (Converge Digest)",
+        "datum": "2026-11-03"
+      }
     },
     {
       "was": "KI-Netzwerk-Umsatz (AI Fabric) soll sich 2027 auf 7 Mrd. Dollar verdoppeln",
@@ -50,36 +62,48 @@
       "zahl": 7000000000,
       "einheit": "USD",
       "zieljahr": 2027,
-      "ausgang": "2026 erwartet: 3,5 Mrd. USD",
-      "status": "auf_kurs",
-      "status_grund": "Die Rechenzentren hinter der Prognose sind laut Firma größtenteils schon gebaut oder im Bau.",
-      "quelle": {"url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html", "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (MarketBeat)", "datum": "2026-12-02"}
+      "ausgang": "etwa doppelt so viel wie 2026",
+      "status": "unklar",
+      "status_grund": "Ziel gilt für 2027; Ist-Zahlen dazu gibt es noch nicht.",
+      "quelle": {
+        "url": "https://convergedigest.com/arista-q3-2026-ai-networking-2027-outlook/",
+        "titel": "Arista Targets $18.5B in 2027 as AI Networking Expands (Converge Digest)",
+        "datum": "2026-11-03"
+      }
     },
     {
-      "was": "Campus-Netzwerke: Umsatz 2027 rund 2 Mrd. Dollar (etwa +60 %)",
+      "was": "Campus-Netzwerke: Umsatz 2027 rund 2 Mrd. Dollar",
       "kategorie": "wachstum",
       "kennzahl": "Campus-Umsatz",
       "zielwert": "~2 Mrd. USD",
       "zahl": 2000000000,
       "einheit": "USD",
       "zieljahr": 2027,
-      "ausgang": "Marktanteil Campus rund 5 %",
+      "ausgang": "keine Angabe",
       "status": "unklar",
-      "status_grund": "Ziel für 2027, noch keine Ist-Zahlen; Arista will im Campus-Markt Anteile gewinnen.",
-      "quelle": {"url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-just-guided-18-125311286.html", "titel": "Arista Networks Just Guided to $18.5 Billion in 2027 Sales. Can Its Margins Keep Up? (TIKR)", "datum": "2026-12-08"}
+      "status_grund": "Ziel gilt für 2027; Ist-Zahlen dazu gibt es noch nicht.",
+      "quelle": {
+        "url": "https://convergedigest.com/arista-q3-2026-ai-networking-2027-outlook/",
+        "titel": "Arista Targets $18.5B in 2027 as AI Networking Expands (Converge Digest)",
+        "datum": "2026-11-03"
+      }
     },
     {
-      "was": "Chips für Scale-up-Netzwerke bereit in der 2. Jahreshälfte 2027",
+      "was": "Scale-up-Ethernet (Netz innerhalb des KI-Racks): Tests 2027, nennenswerter Umsatz möglicherweise ab 2028",
       "kategorie": "produktion",
       "kennzahl": "Chip-Bereitschaft Scale-up",
-      "zielwert": "2. Halbjahr 2027",
+      "zielwert": "Tests 2027",
       "zahl": null,
       "einheit": null,
       "zieljahr": 2027,
-      "ausgang": "Umsatz mit Scale-up 2027 laut Firma noch sehr klein",
+      "ausgang": "Für 2027 erwartet Arista keinen nennenswerten Umsatz damit",
       "status": "unklar",
-      "status_grund": "Danach sollen Tests, Pilotprojekte und Produktion starten; Updates erst Richtung 2028.",
-      "quelle": {"url": "https://finance.yahoo.com/technology/ai/articles/arista-networks-reaffirms-18-5-111218935.html", "titel": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double (MarketBeat)", "datum": "2026-12-02"}
+      "status_grund": "Produkt Etherlink SU-144 ist vorgestellt; Ergebnisse der Tests gibt es noch nicht.",
+      "quelle": {
+        "url": "https://convergedigest.com/arista-q3-2026-ai-networking-2027-outlook/",
+        "titel": "Arista Targets $18.5B in 2027 as AI Networking Expands (Converge Digest)",
+        "datum": "2026-11-03"
+      }
     },
     {
       "was": "Umsatz im 4. Quartal 2026 zwischen 3,9 und 4,0 Mrd. Dollar",
@@ -92,7 +116,11 @@
       "ausgang": "Q3 2026: 3,66 Mrd. USD",
       "status": "auf_kurs",
       "status_grund": "Q3 2026 übertraf die eigene Prognose (3,3 Mrd. USD) deutlich.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm", "titel": "Arista Networks, Inc. Reports Third Quarter 2026 Financial Results", "datum": "2026-11-03"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+        "titel": "Arista Networks, Inc. Reports Third Quarter 2026 Financial Results",
+        "datum": "2026-11-03"
+      }
     },
     {
       "was": "Bereinigte operative Marge im 4. Quartal 2026 zwischen 48 und 49 %",
@@ -105,29 +133,36 @@
       "ausgang": "Q3 2026: 49,1 %",
       "status": "auf_kurs",
       "status_grund": "Im 3. Quartal lag die Marge mit 49,1 % sogar leicht darüber.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm", "titel": "Arista Networks, Inc. Reports Third Quarter 2026 Financial Results", "datum": "2026-11-03"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/ex991q326-earningsrelease.htm",
+        "titel": "Arista Networks, Inc. Reports Third Quarter 2026 Financial Results",
+        "datum": "2026-11-03"
+      }
     }
   ],
   "geld": [
     {
       "art": "rueckkauf",
-      "betrag": 1500000000,
+      "betrag": 817900000,
       "waehrung": "USD",
-      "jahr": 2025,
-      "zeitraum": "Programm seit Mai 2025, ohne Enddatum",
-      "text": "Aktienrückkauf-Programm über 1,5 Mrd. USD; 2026 bis Ende September keine Käufe, noch 817,9 Mio. USD offen.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm", "titel": "Arista Networks 10-Q für Q3 2026", "datum": "2026-11-04"}
+      "jahr": 2026,
+      "zeitraum": "Programm seit Mai 2025, Stand 30.09.2026",
+      "text": "Vom 1,5-Mrd.-USD-Rückkaufprogramm sind am 30.09.2026 noch 817,9 Mio. USD verbleibend; in den ersten 9 Monaten 2026 gab es keine Käufe.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+        "titel": "Arista Networks 10-Q für Q3 2026",
+        "datum": "2026-11-04"
+      }
     }
   ],
-  "termine": [
-    {
-      "datum": "2027-02-01",
-      "genau": false,
-      "art": "zahlen",
-      "was": "Zahlen Q4 und Gesamtjahr 2026 (im Februar erwartet, genauer Tag noch offen)",
-      "quelle": {"url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-just-guided-18-125311286.html", "titel": "Arista Networks Just Guided to $18.5 Billion in 2027 Sales. Can Its Margins Keep Up? (TIKR)", "datum": "2026-12-08"}
-    }
-  ],
+  "termine": [],
   "standorte": [],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Die Ziele für 2027 beruhten nur auf MarketBeat-/TIKR-Texten und sind jetzt mit einem Fachartikel (Converge Digest) zur Q3-Telefonkonferenz belegt; nicht belegte Zusätze gestrichen, Rückkauf auf den verbleibenden Betrag gesetzt, Termin ohne Firmenquelle gestrichen.",
+    "gestrichen": [
+      "Termin: Zahlen Q4 2026 im Februar 2027 – nur TIKR-Text, kein bestätigtes Datum"
+    ]
+  }
 }

@@ -1,0 +1,470 @@
+{
+  "ticker": "T",
+  "name": "AT&T",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Glasfaser bis Ende 2026 an mehr als 40 Mio. Standorte (Haushalte und Firmen) bringen",
+      "kategorie": "produktion",
+      "kennzahl": "Glasfaser-Standorte",
+      "zielwert": "> 40 Mio.",
+      "zahl": 40000000,
+      "einheit": "Standorte",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: mehr als 39 Mio. Standorte",
+      "status": "auf_kurs",
+      "status_grund": "Laut Quartalszahlen vom 21.10.2026 hat AT&T mehr als 39 Mio. Standorte erreicht und ist auf Kurs für über 40 Mio. bis Ende 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Glasfaser bis Ende 2030 an mehr als 60 Mio. Standorte bringen",
+      "kategorie": "produktion",
+      "kennzahl": "Glasfaser-Standorte",
+      "zielwert": "> 60 Mio.",
+      "zahl": 60000000,
+      "einheit": "Standorte",
+      "zieljahr": 2030,
+      "ausgang": "Q3 2026: mehr als 39 Mio. Standorte",
+      "status": "auf_kurs",
+      "status_grund": "Am 21.10.2026 schreibt AT&T, man bleibe auf Kurs für mehr als 60 Mio. Glasfaser-Standorte bis Ende 2030.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 rund 2,40 USD (Prognose im Oktober angehoben)",
+      "kategorie": "gewinn",
+      "kennzahl": "Adjusted EPS 2026",
+      "zielwert": "ca. 2,40 USD",
+      "zahl": 2.4,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 0,65 USD (Vorjahr 0,54 USD)",
+      "status": "auf_kurs",
+      "status_grund": "AT&T hat am 21.10.2026 die Gewinnprognose für 2026 erhöht; im 3. Quartal stieg der bereinigte Gewinn je Aktie auf 0,65 USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie soll bis 2028 im Schnitt zweistellig pro Jahr wachsen (3-Jahres-Rate)",
+      "kategorie": "wachstum",
+      "kennzahl": "Adjusted EPS, jährliche Wachstumsrate über 3 Jahre",
+      "zielwert": "zweistellig % pro Jahr",
+      "zahl": 10,
+      "einheit": "Prozent pro Jahr (mindestens)",
+      "zieljahr": 2028,
+      "ausgang": "2026: ca. 2,40 USD erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigt; im 3. Quartal stieg der bereinigte Gewinn je Aktie von 0,54 auf 0,65 USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Freier Cashflow 2026 mehr als 18 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "> 18 Mrd. USD",
+      "zahl": 18000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 5,0 Mrd. USD (Vorjahr 4,9 Mrd.)",
+      "status": "auf_kurs",
+      "status_grund": "Am 21.10.2026 bestätigt; im 3. Quartal lag der freie Cashflow bei 5,0 Mrd. USD und damit über dem Vorjahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Freier Cashflow 2027 mehr als 19 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "> 19 Mrd. USD",
+      "zahl": 19000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2026: > 18 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Das Jahr 2027 hat noch nicht begonnen; AT&T hat das Ziel im Oktober 2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Freier Cashflow 2028 mehr als 21 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow",
+      "zielwert": "> 21 Mrd. USD",
+      "zahl": 21000000000,
+      "einheit": "USD",
+      "zieljahr": 2028,
+      "ausgang": "Ziel 2026: > 18 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Ziel liegt noch weit vorne; im Oktober 2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bereinigtes EBITDA 2026 im oberen Teil von 3 % bis 4 % Wachstum",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Adjusted EBITDA 2026",
+      "zielwert": "oberer Teil von 3–4 %",
+      "zahl": 3,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: +5,4 % auf 12,5 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 wuchs das bereinigte EBITDA um 5,4 % auf 12,5 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bereinigtes EBITDA soll 2028 um 5 % oder mehr wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Adjusted EBITDA 2028",
+      "zielwert": ">= 5 %",
+      "zahl": 5,
+      "einheit": "Prozent",
+      "zieljahr": 2028,
+      "ausgang": "2026: oberer Teil von 3–4 % erwartet",
+      "status": "unklar",
+      "status_grund": "Ziel liegt in 2028; im Oktober 2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Service-Umsatz im Kerngeschäft (Advanced Connectivity) 2026 um 5 % oder mehr steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Wachstum Advanced-Connectivity-Service-Umsatz",
+      "zielwert": ">= 5 %",
+      "zahl": 5,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: +6,1 % auf 23,9 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 stieg dieser Umsatz um 6,1 % auf 23,9 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Altes Kupfer-Geschäft (Legacy-Service-Umsatz) soll bis Ende 2029 unbedeutend sein",
+      "kategorie": "sonstiges",
+      "kennzahl": "Legacy-Service-Umsatz",
+      "zielwert": "unbedeutend (immaterial)",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2029,
+      "ausgang": "2026: Rückgang um 20 % oder mehr erwartet",
+      "status": "unklar",
+      "status_grund": "AT&T warnt selbst, dass fehlende Genehmigungen das Abschalten des Kupfernetzes über 2029 hinaus verzögern könnten.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Von 2026 bis 2028 mehr als 45 Mrd. USD an Aktionäre zurückgeben (Dividende und Aktienrückkauf)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttung an Aktionäre 2026–2028",
+      "zielwert": "> 45 Mrd. USD",
+      "zahl": 45000000000,
+      "einheit": "USD",
+      "zieljahr": 2028,
+      "ausgang": "Q3 2026: rund 4,8 Mrd. USD zurückgegeben",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 gab AT&T rund 4,8 Mrd. USD zurück, davon 2,8 Mrd. USD als Aktienrückkauf; Plan im Oktober bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Mehr als 24 Mrd. USD Aktienrückkauf von 2026 bis 2028, davon rund 10 Mrd. USD im Jahr 2026",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf 2026–2028",
+      "zielwert": "> 24 Mrd. USD",
+      "zahl": 24000000000,
+      "einheit": "USD",
+      "zieljahr": 2028,
+      "ausgang": "Q3 2026: 2,8 Mrd. USD Rückkauf im Quartal",
+      "status": "auf_kurs",
+      "status_grund": "AT&T kauft laufend zurück (2,8 Mrd. USD im 3. Quartal 2026) und hat den Plan im Oktober bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Dividende von 1,11 USD je Aktie pro Jahr beibehalten (Plan für 2026–2028)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Jahresdividende je Aktie",
+      "zielwert": "1,11 USD",
+      "zahl": 1.11,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2028,
+      "ausgang": "2026: 1,11 USD je Aktie pro Jahr",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigt; im Dezember 2026 wurde die nächste Quartalsdividende in gleicher Höhe beschlossen (siehe Termine).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Netto-Schulden im Verhältnis zum bereinigten EBITDA sollen im Jahr 2029 wieder bei etwa 2,5 liegen",
+      "kategorie": "schulden",
+      "kennzahl": "Net Debt / Adjusted EBITDA",
+      "zielwert": "ca. 2,5x",
+      "zahl": 2.5,
+      "einheit": "Faktor",
+      "zieljahr": 2029,
+      "ausgang": "Q3 2026: Netto-Schulden 149,8 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Die Netto-Schulden stiegen im 3. Quartal 2026 wegen des Frequenzkaufs von EchoStar auf 149,8 Mrd. USD; das Ziel liegt erst in 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß aus eigenem Betrieb und Strom (Scope 1+2) bis Ende 2030 um 63 % senken (Basis 2015)",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1+2-Emissionen",
+      "zielwert": "-63 % gegenüber 2015",
+      "zahl": 63,
+      "einheit": "Prozent weniger",
+      "zieljahr": 2030,
+      "ausgang": "2025: -57 % gegenüber 2015",
+      "status": "auf_kurs",
+      "status_grund": "Ende 2025 lag der Ausstoß 57 % unter 2015, das sind laut AT&T 90 % des Ziels.",
+      "quelle": {
+        "url": "https://sustainability.att.com/priority-topics/climate-change",
+        "titel": "AT&T Sustainability – Climate Change (Stand 17.07.2026)",
+        "datum": "2026-07-17"
+      }
+    },
+    {
+      "was": "Klimaneutral im eigenen Betrieb (Scope 1+2) bis Ende 2035",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1+2-Emissionen",
+      "zielwert": "klimaneutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2035,
+      "ausgang": "2025: 57 % des Weges geschafft",
+      "status": "auf_kurs",
+      "status_grund": "Bis 2025 wurden über 5,0 Mio. Tonnen CO2 gegenüber 2015 eingespart, laut AT&T 57 % des Ziels.",
+      "quelle": {
+        "url": "https://sustainability.att.com/priority-topics/climate-change",
+        "titel": "AT&T Sustainability – Climate Change (Stand 17.07.2026)",
+        "datum": "2026-07-17"
+      }
+    },
+    {
+      "was": "Ausstoß der Fahrzeugflotte bis 2035 um mindestens 76 % senken (Basis 2015)",
+      "kategorie": "klima",
+      "kennzahl": "Flotten-Emissionen",
+      "zielwert": "mindestens -76 %",
+      "zahl": 76,
+      "einheit": "Prozent weniger",
+      "zieljahr": 2035,
+      "ausgang": "2025: rund -55 % gegenüber 2015",
+      "status": "auf_kurs",
+      "status_grund": "2025 lag der Flotten-Ausstoß etwa 55 % unter 2015.",
+      "quelle": {
+        "url": "https://sustainability.att.com/priority-topics/climate-change",
+        "titel": "AT&T Sustainability – Climate Change (Stand 17.07.2026)",
+        "datum": "2026-07-17"
+      }
+    },
+    {
+      "was": "Strom-bedingten Ausstoß (Scope 2) bis 2035 um über 90 % senken (Basis 2015)",
+      "kategorie": "klima",
+      "kennzahl": "Scope-2-Emissionen",
+      "zielwert": "> -90 %",
+      "zahl": 90,
+      "einheit": "Prozent weniger",
+      "zieljahr": 2035,
+      "ausgang": "2025: fast -57 % gegenüber 2015",
+      "status": "unklar",
+      "status_grund": "Bis 2025 sank der Scope-2-Ausstoß um fast 57 %; der Rest bis 90 % ist noch ein großer Schritt.",
+      "quelle": {
+        "url": "https://sustainability.att.com/priority-topics/climate-change",
+        "titel": "AT&T Sustainability – Climate Change (Stand 17.07.2026)",
+        "datum": "2026-07-17"
+      }
+    },
+    {
+      "was": "Gigaton-Ziel: Geschäftskunden helfen, von 2018 bis Ende 2035 zusammen 1 Mrd. Tonnen CO2 einzusparen",
+      "kategorie": "klima",
+      "kennzahl": "eingesparte Kunden-Emissionen",
+      "zielwert": "1 Mrd. Tonnen CO2",
+      "zahl": 1000000000,
+      "einheit": "Tonnen CO2",
+      "zieljahr": 2035,
+      "ausgang": "2025: 327,9 Mio. Tonnen (33 % des Ziels)",
+      "status": "unklar",
+      "status_grund": "Bis 2025 waren 327,9 Mio. Tonnen erreicht, also 33 % des Ziels.",
+      "quelle": {
+        "url": "https://sustainability.att.com/priority-topics/climate-change",
+        "titel": "AT&T Sustainability – Climate Change (Stand 17.07.2026)",
+        "datum": "2026-07-17"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 22000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Kalenderjahr 2027",
+      "text": "Geplante Investitionen (Capital Investment) 2027 zwischen 22 und 23 Mrd. USD (Prognose im Oktober gesenkt); eingetragen ist der untere Wert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 22000000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "Kalenderjahr 2028",
+      "text": "Geplante Investitionen 2028 ebenfalls zwischen 22 und 23 Mrd. USD; eingetragen ist der untere Wert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000370/t-3q2026exhibit991.htm",
+        "titel": "AT&T Delivers Strong Third-Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 8496000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "verbleibend, Stand 30.09.2026, ohne Ablaufdatum",
+      "text": "Aus dem Rückkauf-Programm vom Januar 2026 waren Ende September 2026 noch 8.496 Mio. USD übrig; das Programm hat kein Ablaufdatum.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/t-20260930.htm",
+        "titel": "AT&T Form 10-Q, 3. Quartal 2026",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Jennifer Biry wird neue Finanzchefin (CFO) und folgt auf Pascal Desroches",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm",
+        "titel": "AT&T Form 8-K (Item 5.02)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Verkauf von AT&T Mexiko an Grupo Televisa und Fintech soll im 1. Quartal 2027 abgeschlossen werden (rund 2 Mrd. USD in bar)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/t-20260930.htm",
+        "titel": "AT&T Form 10-Q, 3. Quartal 2026",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Glasfaser-Gemeinschaftsfirma mit GIP (BlackRock) und CPP Investments (Forged Fiber + Gigapower) soll im 1. Halbjahr 2027 starten",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/t-20260930.htm",
+        "titel": "AT&T Form 10-Q, 3. Quartal 2026",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "datum": "2027-01-27",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026 vor Börsenstart, Telefonkonferenz um 8:30 Uhr New Yorker Zeit",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/t-release-fourth-quarter-2026-213000539.html",
+        "titel": "AT&T to Release Fourth-Quarter 2026 Earnings on Jan. 27 (PR Newswire)",
+        "datum": "2026-11-30"
+      }
+    },
+    {
+      "datum": "2027-02-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,2775 USD je Aktie (Stichtag 11.01.2027)",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/t-declares-dividends-common-preferred-213000923.html",
+        "titel": "AT&T Declares Dividends on Common and Preferred Shares (PR Newswire)",
+        "datum": "2026-12-14"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Plano, Texas",
+      "art": "buero",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Neue Konzernzentrale: 7 Gebäude auf 54 Acres mit 2,2 Mio. Quadratfuß; Baustart 12.11.2026, erste Mitarbeiter im 2. Halbjahr 2028.",
+      "quelle": {
+        "url": "https://www.newswire.ca/news-releases/at-amp-t-breaks-ground-on-new-global-headquarters-america-s-most-connected-corporate-campus-861642920.html",
+        "titel": "AT&T Breaks Ground on New Global Headquarters: America's Most Connected Corporate Campus (PR Newswire)",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Korrigiert: unteres Ende der Spanne beim EBITDA-Wachstum 2026.",
+    "gestrichen": [
+      "Geld-Plan: über 24 Mrd. USD Aktienrückkauf 2026–2028 – ein großer Teil für 2026 ist schon ausgegeben, Rest nicht genannt (Ziel bleibt)"
+    ]
+  }
+}

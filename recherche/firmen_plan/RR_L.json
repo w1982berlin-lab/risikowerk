@@ -211,11 +211,11 @@
   "geld": [
     {
       "art": "rueckkauf",
-      "betrag": 7000000000,
+      "betrag": 1500000000,
       "waehrung": "GBP",
-      "jahr": 2028,
-      "zeitraum": "2026 bis 2028",
-      "text": "Rolls-Royce will in drei Jahren 7 bis 9 Mrd. GBP eigene Aktien zurückkaufen; davon läuft eine Tranche von 1,5 Mrd. GBP bis zu den Jahreszahlen am 25.02.2027.",
+      "jahr": 2027,
+      "zeitraum": "12.11.2026 bis 25.02.2027 (laufende Tranche)",
+      "text": "Laufende Tranche von 1,5 Mrd. GBP bis zu den Jahreszahlen am 25.02.2027 (ein Teil kann schon gekauft sein); insgesamt sind 7 bis 9 Mrd. GBP für 2026 bis 2028 geplant.",
       "quelle": {
         "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx",
         "titel": "Rolls-Royce Holdings plc Trading Update",
@@ -233,19 +233,6 @@
         "url": "https://www.rolls-royce.com/media/press-releases/2026/28-09-2026-rr-invests-pound-300-million-in-uk-manufacturing-and-engineering-facilities-to-drive-aerospace-and-defence-growth.aspx",
         "titel": "Rolls-Royce invests £300 million in UK manufacturing and engineering facilities",
         "datum": "2026-09-28"
-      }
-    },
-    {
-      "art": "forschung",
-      "betrag": 2500000000,
-      "waehrung": "GBP",
-      "jahr": 2027,
-      "zeitraum": "10 Jahre",
-      "text": "Geplantes gemeinsames Forschungsprogramm mit der britischen Regierung über 2,5 Mrd. GBP für neue Triebwerke (u. a. Schmalrumpf-Flugzeuge); noch nicht endgültig vereinbart.",
-      "quelle": {
-        "url": "https://www.rolls-royce.com/media/press-releases/2026/28-10-2026-rr-to-power-economic-growth-and-boost-advanced-manufacturing-through-transformative-jet-engine-technology-programme.aspx",
-        "titel": "Rolls-Royce to power economic growth and boost advanced manufacturing through transformative jet engine technology programme",
-        "datum": "2026-10-28"
       }
     }
   ],
@@ -323,8 +310,8 @@
       "land": "GB",
       "ort": "Bristol (neues Gebäude für Kampfjet-Antriebe)",
       "art": "forschung",
-      "betrag": 100000000,
-      "waehrung": "GBP",
+      "betrag": null,
+      "waehrung": null,
       "jahr": 2026,
       "status": "geplant",
       "text": "Bauauftrag über mehr als 100 Mio. GBP für ein vom Kunden bezahltes Forschungs-, Fertigungs- und Montagegebäude; Baustart für Ende 2026 geplant.",
@@ -426,9 +413,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet; Ziele, Termine und Standorte stimmen. Rückkauf: statt der Gesamtsumme steht jetzt nur die laufende Tranche. Ein Teil davon kann schon gekauft sein.",
+    "gestrichen": [
+      "Geld-Plan: Geplantes gemeinsames Forschungsprogramm mit der britischen Regierung über 2,5 Mrd. GBP für neue Triebwerke (u. a. Schmalrumpf-Flugzeuge); noch nicht endgültig vereinbart. – gemeinsames Programm mit der britischen Regierung, eigener Anteil nicht genannt, noch nicht endgültig vereinbart; Jahr 2027 steht nicht in der Quelle"
+    ]
   }
 }

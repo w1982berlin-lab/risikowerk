@@ -47,7 +47,7 @@
       "zieljahr": 2026,
       "ausgang": "2025: 10,42 Mrd. EUR",
       "status": "auf_kurs",
-      "status_grund": "Im Januar lag die Spanne noch bei 11,9-12,3 Mrd. Euro; die neue Spanne wurde im Oktober bestätigt, im 3. Quartal stieg der Gewinn um 18 %.",
+      "status_grund": "SAP bestätigte im Oktober 2026 die Spanne von 11,8-12,2 Mrd. Euro (im Januar noch 11,9-12,3 Mrd.); im 3. Quartal stieg der operative Gewinn um 18 %.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926118617/tm2628113d1_ex99-1.htm",
         "titel": "SAP Quarterly Statement Q3 2026 (SEC 6-K Exhibit 99.1)",
@@ -164,9 +164,9 @@
       "zahl": 90,
       "einheit": "Prozent",
       "zieljahr": 2030,
-      "ausgang": null,
+      "ausgang": "2025: 3,6 Mio. t CO2 in der Wertschöpfungskette",
       "status": "unklar",
-      "status_grund": "SAP nennt für 2026 nur das Ziel, die Emissionen stetig zu senken, ohne Zwischenzahl zum 90-%-Ziel.",
+      "status_grund": "Im Quartalsbericht Q3 2026 nennt SAP für 2026 nur, die Emissionen stetig zu senken (2025: 3,6 Mio. t), ohne Zwischenstand zum 90-%-Ziel.",
       "quelle": {
         "url": "https://news.sap.com/2025/07/sap-climeworks-net-zero-partnership-long-term-business-resilience/",
         "titel": "SAP Gears Up for Long-Term Business Resilience with New Net-Zero Partnership",
@@ -175,19 +175,6 @@
     }
   ],
   "geld": [
-    {
-      "art": "rueckkauf",
-      "betrag": 10000000000,
-      "waehrung": "EUR",
-      "jahr": 2027,
-      "zeitraum": "Februar 2026 bis Ende 2027",
-      "text": "Neues Rückkaufprogramm für eigene Aktien von bis zu 10 Mrd. Euro, Abschluss bis Ende 2027 geplant.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926009465/tm264433d1_ex99-1.htm",
-        "titel": "SAP Quarterly Statement Q4 2025 (SEC 6-K Exhibit 99.1)",
-        "datum": "2026-01-29"
-      }
-    },
     {
       "art": "investitionen",
       "betrag": 20000000000,
@@ -299,9 +286,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Ziele, Termine und der Standort wurden in den SAP-Quellen (Quartalsbericht Q3 2026, IR-Kalender, SAP News) bestätigt. Die Rückkauf-Zeile im Geld-Plan wurde gestrichen, weil schon ein Teil ausgegeben ist und der Restbetrag in keiner Quelle steht; das Rückkauf-Ziel bleibt im Ziel-Fahrplan.",
+    "gestrichen": [
+      "Geld-Plan: Aktienrückkauf bis 10 Mrd. Euro – bis 30.9.2026 schon rund 4,2 Mrd. Euro ausgegeben, verbleibender Betrag nicht in der Quelle genannt (Ziel-Zeile bleibt)"
+    ]
   }
 }

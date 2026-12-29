@@ -145,7 +145,7 @@ Getrennt von der Recherche, damit Agenten sich nicht gegenseitig überschreiben.
 ```
 Feste Werte:
 - `kategorie`: umsatz, gewinn, marge, rendite (ROE/ROIC), wachstum, ki, klima, produktion, kunden, rueckgabe (Dividende/Rückkauf), schulden, sonstiges.
-- `status`: auf_kurs, hinten, erreicht, unklar. `art` (geld): investitionen, forschung, rueckkauf, dividende.
+- `status`: auf_kurs, hinten, erreicht, unklar. `art` (geld): investitionen, forschung, rueckkauf, dividende, firmenkauf (Übernahme/Anteilskauf; zählt nie als Investition).
 - `art` (termine): zahlen, kapitalmarkttag, hauptversammlung, produkt, werk, zulassung, sonstiges. `genau: false`,
   wenn nur Monat/Quartal bekannt ist (dann `datum` = erster Tag des Monats/Quartals).
 - `art` (standorte): werk, rechenzentrum, forschung, buero, mine, energie, sonstiges; `status`: geplant, im_bau, eroeffnet.
@@ -159,6 +159,9 @@ Feste Werte:
 - Ziel ohne genanntes Jahr: Hat die Firma einen Plan-Zeitraum (z. B. „Plan 2026–2028“, „mittelfristig bis 2030“),
   gilt dessen Endjahr; jährliche Dauer-Ziele („jedes Jahr 17 %+“) bekommen das nächste Geschäftsjahr und im `was`
   den Zusatz „(jährlich)“. Aus Wörtern wie „mittelfristig“ selbst ein Jahr ableiten ist NICHT erlaubt – dann weglassen.
+  Auch „X Monate nach Abschluss“ eines noch offenen Kaufs ergibt kein Zieljahr – weglassen.
+- Beträge nur für ein Jahr, das höchstens 7 Tage vor dem Ende steht („Geschäftsjahr 2026“ am 29.12.2026), bleiben in
+  der Datei, zählen aber nicht in der Grafik (`firmen_plan.zeitraum_vorbei`). Geht das Geschäftsjahr weiter, das Ende dazuschreiben.
 - Geld-Plan nur für Zukünftiges: schon gezahlte Dividenden, abgeschlossene Rückkäufe und Ist-Ausgaben gehören nicht
   hinein. Rest eines laufenden Rückkaufprogramms ist erlaubt (Text: „verbleibend“).
 - Spanne: `betrag` = unteres Ende, `text` nennt die ganze Spanne.

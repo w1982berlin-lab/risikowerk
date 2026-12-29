@@ -76,7 +76,7 @@
       "kategorie": "klima",
       "kennzahl": "Anteil Recyclingmaterial Verpackung",
       "zielwert": "35–40 %",
-      "zahl": 40,
+      "zahl": 35,
       "einheit": "%",
       "zieljahr": 2035,
       "ausgang": null,
@@ -93,7 +93,7 @@
       "kategorie": "klima",
       "kennzahl": "Sammelquote Verpackungen",
       "zielwert": "70–75 %",
-      "zahl": 75,
+      "zahl": 70,
       "einheit": "%",
       "zieljahr": 2035,
       "ausgang": "67 % im Jahr 2025",
@@ -106,7 +106,7 @@
       }
     },
     {
-      "was": "100 % des Wassers an jedem der über 200 Risiko-Standorte zurückgeben bis 2035",
+      "was": "100 % des Wassers an jedem Risiko-Standort zurückgeben bis 2035",
       "kategorie": "klima",
       "kennzahl": "Wasser-Rückgabe an Risiko-Standorten",
       "zielwert": "100 %",
@@ -153,9 +153,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, alle Zahlen im Text gefunden. Bei zwei Spannen das untere Ende eingetragen; „über 200“ Risiko-Standorte stand nicht in der Quelle und wurde entfernt.",
     "gestrichen": []
   }
 }

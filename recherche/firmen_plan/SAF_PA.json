@@ -1,0 +1,225 @@
+{
+  "ticker": "SAF.PA",
+  "name": "Safran",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2024–2028 um rund 10 % pro Jahr steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum pro Jahr",
+      "zielwert": "ca. 10 % pro Jahr",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "Ziel im Februar 2026 angehoben (vorher hoher einstelliger Wert)",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten 2026 stieg der bereinigte Umsatz um 17,5 %; die im Juli angehobene Prognose für 2026 wurde im Oktober bestätigt.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-excellent-financial-performance-2025-and-raises-its-2028-ambitions-2026-02-13",
+        "titel": "Safran reports excellent financial performance in 2025 and raises its 2028 ambitions",
+        "datum": "2026-02-13"
+      }
+    },
+    {
+      "was": "Wiederkehrendes operatives Ergebnis 2028 von 7,0–7,5 Mrd. EUR",
+      "kategorie": "gewinn",
+      "kennzahl": "wiederkehrendes operatives Ergebnis",
+      "zielwert": "7,0–7,5 Mrd. EUR",
+      "zahl": 7000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "Prognose 2026: 6,4–6,5 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 erwartet Safran schon 6,4–6,5 Mrd. EUR; Ziel 2028 im Februar 2026 angehoben.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-excellent-financial-performance-2025-and-raises-its-2028-ambitions-2026-02-13",
+        "titel": "Safran reports excellent financial performance in 2025 and raises its 2028 ambitions",
+        "datum": "2026-02-13"
+      }
+    },
+    {
+      "was": "Rund 21 Mrd. EUR freien Cashflow in den Jahren 2024–2028 zusammen",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow kumuliert",
+      "zielwert": "ca. 21 Mrd. EUR",
+      "zahl": 21000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "2025: 3,9 Mrd. EUR; Prognose 2026: 4,7–4,9 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Ziel im Februar 2026 von 15–17 auf rund 21 Mrd. EUR angehoben.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-excellent-financial-performance-2025-and-raises-its-2028-ambitions-2026-02-13",
+        "titel": "Safran reports excellent financial performance in 2025 and raises its 2028 ambitions",
+        "datum": "2026-02-13"
+      }
+    },
+    {
+      "was": "Marge im Triebwerksgeschäft (Propulsion) jedes Jahr 22–24 % (jährlich)",
+      "kategorie": "marge",
+      "kennzahl": "operative Marge Propulsion",
+      "zielwert": "22–24 % pro Jahr",
+      "zahl": 22,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "gilt ab 2025 (jährlich)",
+      "status": "auf_kurs",
+      "status_grund": "Ziel im Februar 2026 angehoben; Ersatzteil-Umsätze wachsen 2026 laut Prognose um rund ein Viertel.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-excellent-financial-performance-2025-and-raises-its-2028-ambitions-2026-02-13",
+        "titel": "Safran reports excellent financial performance in 2025 and raises its 2028 ambitions",
+        "datum": "2026-02-13"
+      }
+    },
+    {
+      "was": "Wiederkehrendes operatives Ergebnis 2026 von 6,4–6,5 Mrd. EUR, freier Cashflow 4,7–4,9 Mrd. EUR",
+      "kategorie": "gewinn",
+      "kennzahl": "wiederkehrendes operatives Ergebnis 2026",
+      "zielwert": "6,4–6,5 Mrd. EUR",
+      "zahl": 6400000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2025: Marge 16,6 %",
+      "status": "auf_kurs",
+      "status_grund": "Nach 9 Monaten 2026 stieg der bereinigte Umsatz um 17,5 %; die im Juli angehobene Prognose für 2026 wurde im Oktober bestätigt.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+        "titel": "Safran reports its third quarter 2026 revenue",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "was": "Aktienrückkaufprogramm über 5 Mrd. EUR zur Einziehung fortsetzen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf",
+      "zielwert": "5 Mrd. EUR",
+      "zahl": 5000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "2026 bis 20.10.: rund 1,25 Mrd. EUR zurückgekauft",
+      "status": "auf_kurs",
+      "status_grund": "Neue Tranche über 375 Mio. EUR im Oktober 2026 abgeschlossen. Endjahr 2028 = Ende des Plan-Zeitraums 2024–2028.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+        "titel": "Safran reports its third quarter 2026 revenue",
+        "datum": "2026-10-23"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "firmenkauf",
+      "betrag": 2590873261,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Abschluss 2. Halbjahr 2027",
+      "text": "70,1 % an THEON (Nachtsicht-Technik, Griechenland) für rund 2,59 Mrd. EUR (47 EUR je Aktie); 100 % sind mit 3,65 Mrd. EUR bewertet.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
+        "titel": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "art": "firmenkauf",
+      "betrag": 570000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Abschluss Mitte 2027",
+      "text": "Kauf von Triumph Geared Solutions (Getriebe für Triebwerke, USA) für 570 Mio. USD aus eigenen Mitteln.",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-acquire-triumph-geared-solutions-2026-12-22",
+        "titel": "Safran to acquire Triumph Geared Solutions",
+        "datum": "2026-12-22"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-09",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+        "titel": "Safran reports its third quarter 2026 revenue",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "datum": "2027-04-23",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Umsatz 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+        "titel": "Safran reports its third quarter 2026 revenue",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "datum": "2027-05-27",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+        "titel": "Safran reports its third quarter 2026 revenue",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss des Kaufs von Triumph Geared Solutions erwartet Mitte 2027",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-acquire-triumph-geared-solutions-2026-12-22",
+        "titel": "Safran to acquire Triumph Geared Solutions",
+        "datum": "2026-12-22"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss des Kaufs von 70,1 % an THEON erwartet im 2. Halbjahr 2027",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03",
+        "titel": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-07-28",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen 2027",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+        "titel": "Safran reports its third quarter 2026 revenue",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "datum": "2027-10-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Umsatz 3. Quartal 2027",
+      "quelle": {
+        "url": "https://www.safran-group.com/pressroom/safran-reports-its-third-quarter-2026-revenue-2026-10-23",
+        "titel": "Safran reports its third quarter 2026 revenue",
+        "datum": "2026-10-23"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet; Ziele und Termine stimmen. Korrigiert: Quelle des Gewinnziels 2028 und Betrag für THEON (70,1 % statt 100 %). Das Endjahr 2028 beim Rückkauf-Ziel ist das Ende des Plan-Zeitraums.",
+    "gestrichen": [
+      "Geld-Plan: Laufendes Rückkaufprogramm über 5 Mrd. EUR; 2026 wurden bis 20.10. rund 1,25 Mrd. EUR zurückgekauft. – nur die Gesamtsumme des Rückkaufs, der noch offene Betrag steht nicht in der Quelle"
+    ]
+  }
+}

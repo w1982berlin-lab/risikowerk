@@ -149,11 +149,11 @@
       "zieljahr": 2027,
       "ausgang": "197 Mrd. USD Ende Q3 2026",
       "status": "auf_kurs",
-      "status_grund": "Der Chef nannte das Ziel im Dezember 2026; Ende des 3. Quartals lag der Bestand bei 197 Mrd. USD.",
+      "status_grund": "Der Chef nannte das Ziel am 3.12.2026; Ende des 3. Quartals lag der Bestand bei 197 Mrd. USD.",
       "quelle": {
-        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-raises-gas-contract-071210228.html",
-        "titel": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027 (MarketBeat, Goldman-Sachs-Konferenz)",
-        "datum": "2026-12-04"
+        "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+        "titel": "GE Vernova – Goldman Sachs Industrials and Materials Conference 2026, Transkript",
+        "datum": "2026-12-03"
       }
     },
     {
@@ -168,9 +168,9 @@
       "status": "auf_kurs",
       "status_grund": "Für das 4. Quartal 2026 erwartet GE Vernova 15-20 GW neue Gas-Verträge statt bisher mindestens 13 GW.",
       "quelle": {
-        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-raises-gas-contract-071210228.html",
-        "titel": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027 (MarketBeat, Goldman-Sachs-Konferenz)",
-        "datum": "2026-12-04"
+        "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+        "titel": "GE Vernova – Goldman Sachs Industrials and Materials Conference 2026, Transkript",
+        "datum": "2026-12-03"
       }
     },
     {
@@ -200,11 +200,11 @@
       "zieljahr": 2030,
       "ausgang": "Plan bereits früher genannt",
       "status": "auf_kurs",
-      "status_grund": "Rund 80 % der nötigen Maschinen sollen bis Ende 2027 installiert sein.",
+      "status_grund": "Laut Chef sollen bis Ende 2027 rund 80 % der dafür nötigen Ausrüstung in den Gasturbinen-Werken installiert sein.",
       "quelle": {
-        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-raises-gas-contract-071210228.html",
-        "titel": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027 (MarketBeat, Goldman-Sachs-Konferenz)",
-        "datum": "2026-12-04"
+        "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+        "titel": "GE Vernova – Goldman Sachs Industrials and Materials Conference 2026, Transkript",
+        "datum": "2026-12-03"
       }
     },
     {
@@ -251,11 +251,11 @@
       "zieljahr": 2027,
       "ausgang": "laufende Projekte",
       "status": "auf_kurs",
-      "status_grund": "Im Dezember 2026 bestätigte der Chef das Ziel, damit die Wind-Sparte bessere Margen bekommt.",
+      "status_grund": "Am 3.12.2026 sagte der Chef, bei Offshore-Wind bleibe nur noch ein Jahr; jede Offshore-Turbine bringe Verlust.",
       "quelle": {
-        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-raises-gas-contract-071210228.html",
-        "titel": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027 (MarketBeat, Goldman-Sachs-Konferenz)",
-        "datum": "2026-12-04"
+        "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+        "titel": "GE Vernova – Goldman Sachs Industrials and Materials Conference 2026, Transkript",
+        "datum": "2026-12-03"
       }
     },
     {
@@ -268,11 +268,11 @@
       "zieljahr": 2035,
       "ausgang": "früheres Ziel",
       "status": "auf_kurs",
-      "status_grund": "Der Chef sagte im Dezember 2026, das Ziel müsse nach oben angepasst werden; Update beim Kapitalmarkttag im Frühjahr.",
+      "status_grund": "Der Chef sagte am 3.12.2026, das Ziel müsse nach oben angepasst werden; Update beim Kapitalmarkttag im Frühjahr 2027.",
       "quelle": {
-        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-raises-gas-contract-071210228.html",
-        "titel": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027 (MarketBeat, Goldman-Sachs-Konferenz)",
-        "datum": "2026-12-04"
+        "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+        "titel": "GE Vernova – Goldman Sachs Industrials and Materials Conference 2026, Transkript",
+        "datum": "2026-12-03"
       }
     }
   ],
@@ -321,7 +321,7 @@
       "betrag": 8000000000,
       "waehrung": "EUR",
       "jahr": 2027,
-      "zeitraum": "Abschluss erwartet Ende 2027",
+      "zeitraum": "Abschluss im 2. Halbjahr 2027 erwartet",
       "text": "Kauf der Trench Group (Hochspannungs-Bauteile) für rund 8,0 Mrd. Euro, Abschluss nach Genehmigungen.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm",
@@ -370,9 +370,9 @@
       "art": "kapitalmarkttag",
       "was": "Kapitalmarkttag im Frühjahr 2027 mit neuem Ziel für den Kraftwerks-Service (genaues Datum offen)",
       "quelle": {
-        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-raises-gas-contract-071210228.html",
-        "titel": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027 (MarketBeat, Goldman-Sachs-Konferenz)",
-        "datum": "2026-12-04"
+        "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+        "titel": "GE Vernova – Goldman Sachs Industrials and Materials Conference 2026, Transkript",
+        "datum": "2026-12-03"
       }
     },
     {
@@ -381,9 +381,9 @@
       "art": "sonstiges",
       "was": "Abschluss der Übernahme der Trench Group im 2. Halbjahr 2027 erwartet",
       "quelle": {
-        "url": "https://finance.yahoo.com/energy/articles/ge-vernova-raises-gas-contract-071210228.html",
-        "titel": "GE Vernova Raises Gas Contract Outlook, Sees $250 Billion Backlog by 2027 (MarketBeat, Goldman-Sachs-Konferenz)",
-        "datum": "2026-12-04"
+        "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+        "titel": "GE Vernova – Goldman Sachs Industrials and Materials Conference 2026, Transkript",
+        "datum": "2026-12-03"
       }
     }
   ],
@@ -420,9 +420,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Ziele, Geld-Pläne und Termine stehen so in GE-Vernova-Quellen (Investor-Update Dez. 2025, Q3-Meldung und 10-Q, Dividenden-Meldung, Investor-Seite); sieben Zeilen, die nur auf einem MarketBeat-Text beruhten, sind jetzt mit dem Firmen-Transkript der Goldman-Sachs-Konferenz vom 03.12.2026 belegt. Standorte durch Fachpresse belegt.",
     "gestrichen": []
   }
 }

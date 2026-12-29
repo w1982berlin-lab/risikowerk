@@ -1,0 +1,101 @@
+{
+  "ticker": "ALV.DE",
+  "name": "Allianz SE",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Operatives Ergebnis 2026 zwischen 16,4 und rund 18,6 Mrd. € (oberes Ende im November angehoben)",
+      "kategorie": "gewinn",
+      "kennzahl": "Operatives Ergebnis 2026",
+      "zielwert": "16,4 bis rund 18,6 Mrd. EUR",
+      "zahl": 16400000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2026-Ziel vom Februar: 17,4 Mrd. EUR ± 1 Mrd.",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten lag das operative Ergebnis bei 14,1 Mrd. € (Rekord), das sind 81 % der Mitte der Prognose.",
+      "quelle": {
+        "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+        "titel": "Allianz Earnings Release 3Q and 9M 2026",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Kern-Gewinn je Aktie im Strategie-Zyklus 2025–2027 um 7–9 % pro Jahr steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Core EPS pro Jahr (CAGR)",
+      "zielwert": "7–9 % pro Jahr",
+      "zahl": 7,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "2024 (Basis des Zyklus)",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten 2026 lag der Kern-Gewinn je Aktie bei 24,15 € (+12,7 %), bereinigt um Sondereffekte +8 %.",
+      "quelle": {
+        "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+        "titel": "Allianz Earnings Release 3Q and 9M 2026",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Schaden-Kosten-Quote in der Sachversicherung 2026 zwischen 92 und 93 %",
+      "kategorie": "marge",
+      "kennzahl": "Combined Ratio Schaden/Unfall",
+      "zielwert": "92–93 %",
+      "zahl": 92,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "9M 2025: 91,6 %",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten 2026 lag die Quote bei 92,2 % und damit in der Zielspanne.",
+      "quelle": {
+        "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+        "titel": "Allianz Earnings Release 3Q and 9M 2026",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": true,
+      "art": "produkt",
+      "was": "Neues Allianz-Syndikat 1891 am Versicherungsmarkt Lloyd's in London beginnt mit dem Zeichnen von Versicherungen",
+      "quelle": {
+        "url": "https://www.allianz.com/en/mediacenter/news/media-releases/261221-allianz-to-establish-syndicate-1891-at-lloyds.html",
+        "titel": "Allianz to establish Syndicate 1891 at Lloyd's",
+        "datum": "2026-12-21"
+      }
+    },
+    {
+      "datum": "2027-02-24",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2026",
+      "quelle": {
+        "url": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/press/document/results/2026-3q/3q-2026-earnings-release-allianz.pdf",
+        "titel": "Allianz Earnings Release 3Q and 9M 2026",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-05-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Vorstandswechsel: Holger Tewes-Kampelmann wird Finanzchef, Claire-Marie Coste-Lepoutre übernimmt den Bereich von Christopher Townsend",
+      "quelle": {
+        "url": "https://www.allianz.com/en/mediacenter/news/media-releases/announcements/261210-allianz-se-changes-board-of-management.html",
+        "titel": "Allianz SE changes Board of Management",
+        "datum": "2026-12-10"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsbericht geöffnet; Ziele und der Termin am 24.02.2027 stimmen. Das operative Ergebnis steht jetzt auf dem unteren Ende der Spanne. Nicht geprüft: die Termine 01.01. und 01.05.2027, weil allianz.com die zwei Meldungen sperrt (Fehler 403).",
+    "gestrichen": []
+  }
+}

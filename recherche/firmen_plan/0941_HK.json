@@ -117,9 +117,9 @@
       "status": "auf_kurs",
       "status_grund": "Im ersten Halbjahr 2026 stieg der freie Cashflow um 111,6 % auf 53,9 Mrd. RMB.",
       "quelle": {
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0813/2026081300218.pdf",
-        "titel": "China Mobile: 2026 Interim Results (HKEX-Mitteilung)",
-        "datum": "2026-08-13"
+        "url": "https://www.chinamobileltd.com/en/ir/webcasts/pre260326.pdf",
+        "titel": "China Mobile: 2025 Annual Results Presentation",
+        "datum": "2026-03-26"
       }
     },
     {
@@ -140,7 +140,7 @@
       }
     },
     {
-      "was": "Bis 2035 voll als weltweit führender Anbieter für Kommunikation, Rechenleistung und KI etabliert",
+      "was": "Bis 2035 voll als Weltklasse-Technikdienstleister etabliert sein",
       "kategorie": "sonstiges",
       "kennzahl": "Umbau zum Technikdienstleister",
       "zielwert": "Weltklasse (voll)",
@@ -234,9 +234,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Ziele, Investitionen und Status-Zahlen stehen so in den Präsentationen (März/August 2026), dem Halbjahresbericht und der Q3-Mitteilung vom 20.10.2026 (HKEX); Rechenzentren durch China-Daily- und Pandaily-Artikel belegt. Quelle beim Cashflow-Ziel auf die März-Präsentation korrigiert, Wortlaut beim Ziel 2035 an die Quelle angepasst.",
     "gestrichen": []
   }
 }

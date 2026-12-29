@@ -8,7 +8,7 @@
       "kategorie": "umsatz",
       "kennzahl": "Jahresumsatz 2026",
       "zielwert": "8,530–8,534 Mrd. USD",
-      "zahl": 8534000000,
+      "zahl": 8530000000,
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": "Q3 2026: Umsatz 2,313 Mrd. USD (+96 % zum Vorjahr)",
@@ -25,7 +25,7 @@
       "kategorie": "umsatz",
       "kennzahl": "Quartalsumsatz Q4 2026",
       "zielwert": "2,649–2,653 Mrd. USD",
-      "zahl": 2653000000,
+      "zahl": 2649000000,
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": "Q3 2026: 2,313 Mrd. USD",
@@ -59,7 +59,7 @@
       "kategorie": "gewinn",
       "kennzahl": "Bereinigtes operatives Ergebnis",
       "zielwert": "5,245–5,249 Mrd. USD",
-      "zahl": 5249000000,
+      "zahl": 5245000000,
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": "Q3 2026: 1,427 Mrd. USD (62 % Marge)",
@@ -76,7 +76,7 @@
       "kategorie": "gewinn",
       "kennzahl": "Bereinigter freier Cashflow",
       "zielwert": "4,8–5,0 Mrd. USD",
-      "zahl": 5000000000,
+      "zahl": 4800000000,
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": "Q3 2026: 1,216 Mrd. USD (53 % Marge)",
@@ -110,9 +110,9 @@
   "termine": [],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "SEC-Mitteilung zum 3. Quartal 2026 geöffnet, alle Zahlen bestätigt. Berichtigt: Bei vier Spannen stand das obere statt das untere Ende.",
     "gestrichen": []
   }
 }

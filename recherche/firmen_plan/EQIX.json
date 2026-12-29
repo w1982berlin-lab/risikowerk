@@ -1,0 +1,191 @@
+{
+  "ticker": "EQIX",
+  "name": "Equinix",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz von 2027 bis 2029 jedes Jahr um 10 bis 13 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum pro Jahr 2027–2029",
+      "zielwert": "10–13 % pro Jahr",
+      "zahl": 10,
+      "einheit": "Prozent pro Jahr",
+      "zieljahr": 2029,
+      "ausgang": "vorheriges Ziel 7–10 %; 2026 erwartet: ca. 12 %",
+      "status": "auf_kurs",
+      "status_grund": "Equinix hob im Oktober 2026 die Jahresprognose zum dritten Mal an und erwartet für 2026 rund 12 % Umsatzplus.",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-07-29-Equinix-Reports-Second-Quarter-Results,-Raises-2026-Guidance-and-Long-Term-Outlook",
+        "titel": "Equinix Reports Second-Quarter Results, Raises 2026 Guidance and Long-Term Outlook",
+        "datum": "2026-07-29"
+      }
+    },
+    {
+      "was": "Bereinigte EBITDA-Marge 2029 von mindestens 53 %",
+      "kategorie": "marge",
+      "kennzahl": "Adjusted-EBITDA-Marge 2029",
+      "zielwert": "53 %+",
+      "zahl": 53,
+      "einheit": "Prozent",
+      "zieljahr": 2029,
+      "ausgang": "2026 erwartet: ca. 51 %",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 erwartet Equinix rund 51 % Marge, etwa 2 Punkte mehr als im Vorjahr.",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-07-29-Equinix-Reports-Second-Quarter-Results,-Raises-2026-Guidance-and-Long-Term-Outlook",
+        "titel": "Equinix Reports Second-Quarter Results, Raises 2026 Guidance and Long-Term Outlook",
+        "datum": "2026-07-29"
+      }
+    },
+    {
+      "was": "AFFO je Aktie von 2027 bis 2029 jedes Jahr um 9 bis 12 % steigern; Dividende wächst etwa genauso",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum AFFO je Aktie pro Jahr",
+      "zielwert": "9–12 % pro Jahr",
+      "zahl": 9,
+      "einheit": "Prozent pro Jahr",
+      "zieljahr": 2029,
+      "ausgang": "2026 erwartet: 43,71–44,11 USD (+11–12 %)",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 erwartet Equinix 11–12 % mehr AFFO je Aktie, also im Zielbereich.",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-07-29-Equinix-Reports-Second-Quarter-Results,-Raises-2026-Guidance-and-Long-Term-Outlook",
+        "titel": "Equinix Reports Second-Quarter Results, Raises 2026 Guidance and Long-Term Outlook",
+        "datum": "2026-07-29"
+      }
+    },
+    {
+      "was": "Umsatz 2026 von 10,325 bis 10,365 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz 2026",
+      "zielwert": "10,325–10,365 Mrd. USD",
+      "zahl": 10325000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 2,571 Mrd. USD (+11 %)",
+      "status": "auf_kurs",
+      "status_grund": "Prognose am 28.10.2026 zum dritten Mal in Folge angehoben, Rekord bei Neubuchungen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+        "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "AFFO je Aktie 2026 von 43,71 bis 44,11 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "AFFO je Aktie 2026",
+      "zielwert": "43,71–44,11 USD",
+      "zahl": 43.71,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "vorher 42,69–43,29 USD",
+      "status": "auf_kurs",
+      "status_grund": "Am 28.10.2026 angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+        "titel": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 5000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "pro Jahr 2027–2029",
+      "text": "Equinix plant von 2027 bis 2029 jedes Jahr Investitionen von 5 bis 7 Mrd. USD (vorher 3 bis 4 Mrd. USD).",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-07-29-Equinix-Reports-Second-Quarter-Results,-Raises-2026-Guidance-and-Long-Term-Outlook",
+        "titel": "Equinix Reports Second-Quarter Results, Raises 2026 Guidance and Long-Term Outlook",
+        "datum": "2026-07-29"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "IE",
+      "ort": "Blanchardstown, Dublin",
+      "art": "rechenzentrum",
+      "betrag": 92000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Neues Rechenzentrum DB7x für 92 Mio. USD, Bau seit März 2026; Kunden können ab Anfang 2028 einziehen.",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-03-20-Equinix-begins-construction-on-new-data-center-in-Dublin",
+        "titel": "Equinix begins construction on new data center in Dublin",
+        "datum": "2026-03-20"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "San Jose, Kalifornien (Great Oaks South)",
+      "art": "rechenzentrum",
+      "betrag": 440000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Rechenzentrum SV18 für 440 Mio. USD, das 13. im Silicon Valley; Equinix zahlte die nötigen Netzausbauten selbst.",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-12-10-Equinix-Strengthens-Commitment-to-Sustainable-Growth-and-Community-Investment-in-San-Jose",
+        "titel": "Equinix Strengthens Commitment to Sustainable Growth and Community Investment in San Jose",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Elk Grove Village, Illinois (Chicago)",
+      "art": "rechenzentrum",
+      "betrag": 215000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Rechenzentrum CH5, erste Investition 215 Mio. USD, im Endausbau über 190.000 Quadratfuß Fläche. Die Quelle nennt keine Eröffnung; der Endausbau steht noch aus.",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-10-29-Equinix-Advances-Responsible-Digital-Infrastructure-Growth-in-Northern-Illinois",
+        "titel": "Equinix Advances Responsible Digital Infrastructure Growth in Northern Illinois",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "land": "SG",
+      "ort": "Singapur",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Sechstes Rechenzentrum SG6 in Singapur eröffnet, mit Flüssigkühlung für KI-Rechner.",
+      "quelle": {
+        "url": "https://newsroom.equinix.com/2026-11-06-Equinix-Opens-SG6-in-Singapore,-Expanding-AI-Ready-Capacity-in-One-of-Asia-Pacifics-Most-Connected-Markets",
+        "titel": "Equinix Opens SG6 in Singapore, Expanding AI-Ready Capacity",
+        "datum": "2026-11-06"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Dallas, Texas (nahe Love Field)",
+      "art": "rechenzentrum",
+      "betrag": 500000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Laut Bauantrag beim Staat Texas ist ein vierstöckiges Rechenzentrum (vorläufiger Name DA13) für rund 500 Mio. USD geplant; Angaben können sich noch ändern.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/real-estate/articles/equinix-doubles-down-dallas-500m-210000321.html",
+        "titel": "Equinix doubles down on Dallas with $500M-plus data center near Love Field (The Real Deal via Yahoo Finance)",
+        "datum": "2026-11-16"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle sieben Quellen geöffnet, Zahlen bestätigt. Dallas beruht nur auf einem Bauantrag (The Real Deal), nicht auf einer Mitteilung von Equinix. Bei Chicago (CH5) nennt die Quelle kein Eröffnungsdatum; Jahr entfernt. Jahr bei Dallas entfernt. Status von Chicago (CH5) auf „im Bau“ gesetzt, weil keine Eröffnung genannt ist.",
+    "gestrichen": []
+  }
+}

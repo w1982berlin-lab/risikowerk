@@ -4,173 +4,20 @@
   "stand": "2026-12-29",
   "ziele": [
     {
-      "was": "Eigenkapitalrendite (ROTCE) mittelfristig 16–18 % (ca. 3–5 Jahre ab Nov. 2025, also etwa 2028–2030)",
-      "kategorie": "rendite",
-      "kennzahl": "ROTCE",
-      "zielwert": "16–18 %",
-      "zahl": 17,
-      "einheit": "%",
-      "zieljahr": 2028,
-      "ausgang": "3Q25: 15 %; 9 Monate 2026: 15,2 % berichtet, 16 % ohne Strafzahlung",
-      "status": "auf_kurs",
-      "status_grund": "Die Bank bestätigte das Ziel im November 2026; ohne die 1,2-Mrd.-Strafzahlung lag die Rendite 2026 schon bei 16 %.",
-      "quelle": {
-        "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/968/10420/file_upload/BofAInvestorDay_FinancialOverview_ADA.pdf",
-        "titel": "Bank of America Investor Day 2025 – Financial Overview",
-        "datum": "2025-11-05"
-      }
-    },
-    {
-      "was": "Eigenkapitalrendite (ROTCE) kurzfristig 15 % (unter 3 Jahren ab Nov. 2025)",
-      "kategorie": "rendite",
-      "kennzahl": "ROTCE",
-      "zielwert": "15 %",
-      "zahl": 15,
-      "einheit": "%",
-      "zieljahr": 2027,
-      "ausgang": "2024: 13 %, 2025: 14 %",
-      "status": "erreicht",
-      "status_grund": "In den ersten 9 Monaten 2026 lag die berichtete Rendite bei 15,2 %.",
-      "quelle": {
-        "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/968/10420/file_upload/BofAInvestorDay_FinancialOverview_ADA.pdf",
-        "titel": "Bank of America Investor Day 2025 – Financial Overview",
-        "datum": "2025-11-05"
-      }
-    },
-    {
-      "was": "Kosten-Ertrags-Verhältnis (Effizienz) mittelfristig 55–59 %",
-      "kategorie": "marge",
-      "kennzahl": "Efficiency ratio",
-      "zielwert": "55–59 %",
-      "zahl": 57,
-      "einheit": "%",
-      "zieljahr": 2028,
-      "ausgang": "3Q26: 66 % (mit Strafzahlung)",
-      "status": "hinten",
-      "status_grund": "Im 3. Quartal 2026 lag die Quote wegen der Strafzahlung bei 66 %, also weit über dem Zielband.",
-      "quelle": {
-        "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/968/10420/file_upload/BofAInvestorDay_FinancialOverview_ADA.pdf",
-        "titel": "Bank of America Investor Day 2025 – Financial Overview",
-        "datum": "2025-11-05"
-      }
-    },
-    {
-      "was": "Gewinn je Aktie mittelfristig um mindestens 12 % pro Jahr steigern",
-      "kategorie": "gewinn",
-      "kennzahl": "EPS-Wachstum",
-      "zielwert": "12 %+ pro Jahr",
-      "zahl": 12,
-      "einheit": "% pro Jahr",
-      "zieljahr": 2028,
-      "ausgang": "Früher: 10–12 %+ (2015–2024)",
-      "status": "unklar",
-      "status_grund": "Ziel im November 2026 bestätigt; die Strafzahlung von 1,2 Mrd. USD drückte den Gewinn im 3. Quartal 2026.",
-      "quelle": {
-        "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/968/10420/file_upload/BofAInvestorDay_FinancialOverview_ADA.pdf",
-        "titel": "Bank of America Investor Day 2025 – Financial Overview",
-        "datum": "2025-11-05"
-      }
-    },
-    {
-      "was": "Zinsüberschuss mittelfristig um 5–7 % pro Jahr steigern",
-      "kategorie": "wachstum",
-      "kennzahl": "NII-Wachstum (FTE), CAGR",
-      "zielwert": "5–7 % pro Jahr",
-      "zahl": 6,
-      "einheit": "% pro Jahr",
-      "zieljahr": 2028,
-      "ausgang": "9 Monate 2026: +9 %",
-      "status": "auf_kurs",
-      "status_grund": "Der Zinsüberschuss wuchs in den ersten 9 Monaten 2026 um 9 %, also schneller als das Ziel.",
-      "quelle": {
-        "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/968/10420/file_upload/BofAInvestorDay_FinancialOverview_ADA.pdf",
-        "titel": "Bank of America Investor Day 2025 – Financial Overview",
-        "datum": "2025-11-05"
-      }
-    },
-    {
-      "was": "Zinsüberschuss 2027 um mindestens 8 % steigern (2026: rund +8 %)",
-      "kategorie": "wachstum",
-      "kennzahl": "NII-Wachstum",
-      "zielwert": "mindestens +8 %",
-      "zahl": 8,
-      "einheit": "%",
-      "zieljahr": 2027,
-      "ausgang": "9 Monate 2026: +9 %",
-      "status": "auf_kurs",
-      "status_grund": "Das Management erwartet 8 % für 2026 und mindestens 8 % für 2027, mehr als das alte Mittelfrist-Ziel von 5–7 %.",
-      "quelle": {
-        "url": "https://uk.finance.yahoo.com/news/bac-reaffirms-16-18-rotce-152400467.html",
-        "titel": "BAC Reaffirms 16-18% ROTCE Target: Can Profitability Improve Further? (Zacks)",
-        "datum": "2026-11-12"
-      }
-    },
-    {
-      "was": "Zinsmarge (Net Interest Yield) mittelfristig rund 2,30 %, langfristig 2,40 %+",
-      "kategorie": "marge",
-      "kennzahl": "Net interest yield",
-      "zielwert": "~2,30 %",
-      "zahl": 2.3,
-      "einheit": "%",
-      "zieljahr": 2028,
-      "ausgang": "3Q25: 2,01 %; 3Q26: 2,16 %",
-      "status": "auf_kurs",
-      "status_grund": "Die Zinsmarge stieg bis zum 3. Quartal 2026 auf 2,16 % und nähert sich dem Ziel.",
-      "quelle": {
-        "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/968/10420/file_upload/BofAInvestorDay_FinancialOverview_ADA.pdf",
-        "titel": "Bank of America Investor Day 2025 – Financial Overview",
-        "datum": "2025-11-05"
-      }
-    },
-    {
-      "was": "Operating Leverage mittelfristig 200–300 Basispunkte und mehr",
-      "kategorie": "marge",
-      "kennzahl": "Operating leverage",
-      "zielwert": "200–300 bp+",
-      "zahl": 200,
-      "einheit": "Basispunkte",
-      "zieljahr": 2028,
-      "ausgang": "9 Monate 2026: 185 bp ohne Strafzahlung",
-      "status": "hinten",
-      "status_grund": "In den ersten 9 Monaten 2026 erreichte die Bank ohne Strafzahlung 185 Basispunkte, knapp unter dem Ziel.",
-      "quelle": {
-        "url": "https://uk.finance.yahoo.com/news/bac-reaffirms-16-18-rotce-152400467.html",
-        "titel": "BAC Reaffirms 16-18% ROTCE Target: Can Profitability Improve Further? (Zacks)",
-        "datum": "2026-11-12"
-      }
-    },
-    {
-      "was": "Harte Kernkapitalquote (CET1) mittelfristig 10,5 % (Mindestanforderung 10 % plus 0,5 % Puffer)",
-      "kategorie": "schulden",
-      "kennzahl": "CET1-Quote",
-      "zielwert": "10,5 %",
-      "zahl": 10.5,
-      "einheit": "%",
-      "zieljahr": 2028,
-      "ausgang": "3Q26: 10,9 %",
-      "status": "auf_kurs",
-      "status_grund": "Ende 3. Quartal 2026 lag die Quote bei 10,9 % und damit über dem Ziel.",
-      "quelle": {
-        "url": "https://d1io3yog0oux5.cloudfront.net/_f5ddf73376b274530831a137ed188b16/bankofamerica/db/968/10420/file_upload/BofAInvestorDay_FinancialOverview_ADA.pdf",
-        "titel": "Bank of America Investor Day 2025 – Financial Overview",
-        "datum": "2025-11-05"
-      }
-    },
-    {
-      "was": "250 Mrd. Dollar Finanzierung für US-Infrastruktur (Rechenzentren, Energie, Netze) bis 4. Juli 2027",
+      "was": "250 Mrd. Dollar für US-Infrastruktur (u. a. Rechenzentren, Energie, Netze) bis 4. Juli 2027 bereitstellen",
       "kategorie": "ki",
       "kennzahl": "mobilisierte Finanzierung",
       "zielwert": "250 Mrd. USD",
       "zahl": 250000000000,
       "einheit": "USD",
       "zieljahr": 2027,
-      "ausgang": "Programm im August 2026 gestartet",
-      "status": "auf_kurs",
-      "status_grund": "Chef Moynihan sagte im Dezember 2026, die Bank liege im Plan, um 250 Mrd. USD bis Juli 2027 zu erreichen.",
+      "ausgang": "Zählt alle passenden Geschäfte vom 1. Januar 2026 bis 4. Juli 2027 (bekanntgegeben 12.08.2026)",
+      "status": "unklar",
+      "status_grund": "Einen offiziellen Zwischenstand hat die Bank in den geöffneten Quellen nicht veröffentlicht.",
       "quelle": {
-        "url": "https://finance.yahoo.com/technology/ai/articles/bank-america-ceo-targets-250-153746317.html",
-        "titel": "Bank of America's CEO Targets \"$250 Billion\" of Data Center and Power Financing (TIKR)",
-        "datum": "2026-12-23"
+        "url": "https://www.prnewswire.com/news-releases/bank-of-america-launches-250-billion-18-month-critical-infrastructure-finance-initiative-in-honor-of-americas-250th-anniversary-302849153.html",
+        "titel": "Bank of America Launches $250 Billion, 18-Month Critical Infrastructure Finance Initiative in Honor of America's 250th Anniversary",
+        "datum": "2026-08-12"
       }
     },
     {
@@ -181,13 +28,13 @@
       "zahl": 1500000000000,
       "einheit": "USD",
       "zieljahr": 2030,
-      "ausgang": "Ende 2025: rund 924 Mrd. USD",
+      "ausgang": "Ende 2025: fast 924 Mrd. USD (seit 2021)",
       "status": "auf_kurs",
-      "status_grund": "Bis Ende 2025 waren rund 924 Mrd. USD erreicht, 2025 allein über 182 Mrd. USD.",
+      "status_grund": "Bis Ende 2025 waren fast 924 Mrd. USD erreicht, davon mehr als 182 Mrd. USD im Jahr 2025.",
       "quelle": {
-        "url": "https://esgnews.com/bank-of-america-sustainability-tracker/",
-        "titel": "Bank of America Sustainability Tracker (2021–2026): Progress Toward $1.5 Trillion in Sustainable Finance by 2030 (ESG News)",
-        "datum": "2026-12-23"
+        "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf",
+        "titel": "Sustainability at Bank of America 2026",
+        "datum": "2026-11-16"
       }
     },
     {
@@ -198,17 +45,17 @@
       "zahl": null,
       "einheit": null,
       "zieljahr": 2050,
-      "ausgang": "Eigener Betrieb seit 2019 CO2-neutral (mit Zertifikaten)",
+      "ausgang": "Eigener Betrieb CO2-neutral und mit 100 % Ökostrom",
       "status": "unklar",
-      "status_grund": "Fortschritt uneinheitlich: Emissionsintensität im Kraftwerks-Kreditbuch stieg um 24,2 %.",
+      "status_grund": "Fortschritt uneinheitlich: Laut Bericht 2026 liegt die Emissionsintensität im Zement-Kreditbuch 24,2 % höher.",
       "quelle": {
-        "url": "https://esgnews.com/bank-of-america-sustainability-tracker/",
-        "titel": "Bank of America Sustainability Tracker (2021–2026): Progress Toward $1.5 Trillion in Sustainable Finance by 2030 (ESG News)",
-        "datum": "2026-12-23"
+        "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf",
+        "titel": "Sustainability at Bank of America 2026",
+        "datum": "2026-11-16"
       }
     },
     {
-      "was": "Quartalsdividende 0,32 Dollar je Aktie (+14 %), Ziel rund 30 % Ausschüttungsquote",
+      "was": "Quartalsdividende 0,32 Dollar je Aktie (+14 %)",
       "kategorie": "rueckgabe",
       "kennzahl": "Dividende je Aktie (Quartal)",
       "zielwert": "0,32 USD",
@@ -228,11 +75,11 @@
   "geld": [
     {
       "art": "rueckkauf",
-      "betrag": 40000000000,
+      "betrag": 17000000000,
       "waehrung": "USD",
-      "jahr": 2025,
-      "zeitraum": "Programm seit 1. August 2025, ohne festes Ende",
-      "text": "Aktienrückkauf-Programm über 40 Mrd. USD; am 30.06.2026 waren noch rund 17 Mrd. USD offen.",
+      "jahr": 2026,
+      "zeitraum": "Programm seit 1. August 2025, Stand 30.06.2026",
+      "text": "Vom 40-Mrd.-USD-Rückkaufprogramm waren am 30.06.2026 noch rund 17 Mrd. USD verbleibend; im 3. Quartal 2026 kaufte die Bank weitere 6,0 Mrd. USD zurück.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000364/exhibit991.htm",
         "titel": "Bank of America Increases Common Stock Dividend 14% to $0.32 Per Share",
@@ -288,9 +135,19 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Neun Ziele gestrichen, weil das Zieljahr nur aus „mittelfristig/kurzfristig“ (3–5 bzw. unter 3 Jahre) abgeleitet war oder nur auf Zacks-/TIKR-Texten beruhte; Infrastruktur- und Klimaziele auf Firmenquellen umgestellt, Rückkauf auf den verbleibenden Betrag gesetzt.",
+    "gestrichen": [
+      "Ziel: ROTCE 16–18 % (Zieljahr 2028) – nur „medium-term“ (ca. 3–5 Jahre), kein Endjahr genannt",
+      "Ziel: ROTCE 15 % (Zieljahr 2027) – nur „near-term“ (unter 3 Jahre), kein Jahr genannt",
+      "Ziel: Effizienz 55–59 % – nur „medium-term“",
+      "Ziel: Gewinn je Aktie +12 % pro Jahr – nur „medium-term“",
+      "Ziel: Zinsüberschuss +5–7 % pro Jahr – nur „medium-term“",
+      "Ziel: Zinsüberschuss 2027 mindestens +8 % – nur Zacks-Text, keine Firmenquelle gefunden",
+      "Ziel: Zinsmarge ca. 2,30 % – nur „medium-term“",
+      "Ziel: Operating Leverage 200–300 bp – nur „medium-term“, Quelle Zacks-Text",
+      "Ziel: CET1 10,5 % – nur „medium-term“"
+    ]
   }
 }

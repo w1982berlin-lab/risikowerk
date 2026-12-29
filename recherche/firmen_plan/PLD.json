@@ -1,0 +1,133 @@
+{
+  "ticker": "PLD",
+  "name": "Prologis",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Übernahme des britischen Lagerhallen-Konzerns SEGRO im 1. Halbjahr 2027 abschließen",
+      "kategorie": "wachstum",
+      "kennzahl": "Abschluss SEGRO-Kauf",
+      "zielwert": "Abschluss 1. Halbjahr 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Vereinbart am 04.08.2026 (Wert ca. 18,8 Mrd. USD)",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom Oktober 2026 haben die SEGRO-Aktionäre zugestimmt; es fehlen noch Behörden-Freigaben, Abschluss weiter für das 1. Halbjahr 2027 erwartet.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526436160/pld-20260930.htm",
+        "titel": "Prologis Form 10-Q Q3 2026",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Kern-Gewinn je Aktie (Core FFO) 2026 von 6,25 bis 6,29 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Core FFO je Aktie",
+      "zielwert": "6,25–6,29 USD",
+      "zahl": 6.25,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 1,60 USD (Vorjahr 1,49 USD)",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 wurde die Spanne eingeengt (vorher 6,22–6,30 USD); das 3. Quartal lag über dem Vorjahr.",
+      "quelle": {
+        "url": "https://ir.prologis.com/news-events/press-releases/detail/1055/prologis-reports-third-quarter-2026-results",
+        "titel": "Prologis Reports Third Quarter 2026 Results",
+        "datum": "2026-10-15"
+      }
+    },
+    {
+      "was": "Laufende Neubauten (Gesamtkosten 6,1 Mrd. USD, davon 2,6 Mrd. USD Rechenzentren mit 680 Megawatt) bis Februar 2029 fertigstellen",
+      "kategorie": "produktion",
+      "kennzahl": "Fertigstellung Neubau-Portfolio",
+      "zielwert": "fertig vor Februar 2029",
+      "zahl": 6100000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "30.09.2026: zu 34,8 % vermietet, 3,2 Mrd. USD schon investiert",
+      "status": "unklar",
+      "status_grund": "Laut 10-Q läuft der Bau; erst 34,8 % der Flächen sind vermietet.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526436160/pld-20260930.htm",
+        "titel": "Prologis Form 10-Q Q3 2026",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "firmenkauf",
+      "betrag": 18800000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Abschluss 1. Halbjahr 2027",
+      "text": "Kauf von SEGRO für rund 18,8 Mrd. USD, bezahlt teils mit neuen Prologis-Aktien, teils bar (bis ca. 3,5 Mrd. GBP).",
+      "quelle": {
+        "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc",
+        "titel": "Prologis Announces Recommended Acquisition of SEGRO plc",
+        "datum": "2026-08-04"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-21",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026 und Ausblick 2027",
+      "quelle": {
+        "url": "https://finance.yahoo.com/real-estate/articles/prologis-announce-fourth-quarter-2026-220000966.html",
+        "titel": "Prologis to Announce Fourth Quarter 2026 Results on January 21, 2027 (PR Newswire via Yahoo Finance)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der SEGRO-Übernahme erwartet im 1. Halbjahr 2027 (Freigabe der britischen Wettbewerbsbehörde CMA nötig)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526436160/pld-20260930.htm",
+        "titel": "Prologis Form 10-Q Q3 2026",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Trenton, Ohio (Butler County)",
+      "art": "rechenzentrum",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Rechenzentrums-Projekt mit vier Gebäuden; Bürger stimmten im November 2026 für ein Verbot großer Rechenzentren, Prologis klagt.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/prologis-sues-ohios-trenton-city-after-residents-vote-against-data-centers/",
+        "titel": "Prologis sues Ohio's Trenton city after residents vote against data centers – DCD",
+        "datum": "2026-11-16"
+      }
+    },
+    {
+      "land": "CA",
+      "ort": "Mississauga, Ontario",
+      "art": "rechenzentrum",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Geplantes Rechenzentrum (220.000 Quadratfuß) ist durch einen Baustopp der Stadt blockiert; Prologis hat Einspruch eingelegt.",
+      "quelle": {
+        "url": "https://globalnews.ca/news/12150219/mississaugas-data-centre-moratorium-facing-challenge-american-company/",
+        "titel": "Mississauga's data centre moratorium facing challenge from American company – Global News",
+        "datum": "2026-11-16"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsbericht, Firmenmeldungen und Medienberichte geöffnet; Ziele, Termine und Standorte stimmen. Bei den Neubauten steht jetzt nur der Rest (6,1 minus 3,2 Mrd. USD, selbst gerechnet). SEGRO wird überwiegend mit Aktien bezahlt.",
+    "gestrichen": [
+      "Geld: 2,9 Mrd. USD Rest der Neubauten selbst ausgerechnet (6,1 − 3,2), steht nicht in der Quelle"
+    ]
+  }
+}

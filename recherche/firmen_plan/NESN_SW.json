@@ -140,7 +140,7 @@
       "datum": "2027-04-15",
       "genau": true,
       "art": "hauptversammlung",
-      "was": "160. Generalversammlung",
+      "was": "Generalversammlung 2027",
       "quelle": {
         "url": "https://www.nestle.com/media/mediaeventscalendar",
         "titel": "Nestlé Events calendar (Nestlé-Mitteilung; gelesen über web.archive.org, da nestle.com automatische Abrufe sperrt), Stand 24.08.2026",
@@ -266,9 +266,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Ziele und Termine stehen so in den Nestlé-Mitteilungen (9 Monate 2026, Halbjahr 2026, Jahr 2025) und im Termin-Kalender (nestle.com blockt Abrufe, geprüft über Archiv-Kopien derselben Seiten); die vier Standorte sind durch Fachartikel bzw. die Pressemitteilung belegt. Nur die nicht belegte Zählung „160.“ bei der Generalversammlung entfernt.",
     "gestrichen": []
   }
 }

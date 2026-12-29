@@ -1,319 +1,298 @@
 {
- "ticker": "005930.KS",
- "name": "Samsung",
- "stand": "2026-12-29",
- "ziele": [
-  {
-   "was": "Aktionärsrendite 2026 von 90 bis 110 Bio. KRW",
-   "kategorie": "rueckgabe",
-   "kennzahl": "Ausschüttung gesamt 2026",
-   "zielwert": "90–110 Bio. KRW",
-   "zahl": 90,
-   "einheit": "Bio. KRW",
-   "zieljahr": 2026,
-   "ausgang": "35 Bio. KRW bereits geplant oder erledigt",
-   "status": "auf_kurs",
-   "status_grund": "Der Rest von 55 bis 75 Bio. KRW (Rückkauf mit Einzug plus Dividende) wird Ende Januar 2027 vom Vorstand festgelegt.",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "was": "Neues Chipwerk in Taylor (Texas) nimmt 2027 den Betrieb auf",
-   "kategorie": "produktion",
-   "kennzahl": "Werksstart Foundry Taylor",
-   "zielwert": "Betriebsstart",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2027,
-   "ausgang": "Werk im Aufbau",
-   "status": "auf_kurs",
-   "status_grund": "Das erste Werk in Taylor läuft laut Presse bereits an, die volle Massenproduktion soll 2027 starten.",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "was": "Zweites Werk in Taylor soll bis 2030 produzieren",
-   "kategorie": "produktion",
-   "kennzahl": "Produktionsstart Fab 2",
-   "zielwert": "Produktionsstart",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2030,
-   "ausgang": "Fab 2 im Bau",
-   "status": "auf_kurs",
-   "status_grund": "Fab 2 ist laut CNBC im Bau mit dem Ziel Produktionsstart bis 2030.",
-   "quelle": {
-    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-    "titel": "Samsung ups Texas investment to $133 billion, will build three more chip fabs (CNBC)",
-    "datum": "2026-12-16"
-   }
-  },
-  {
-   "was": "Foundry: zweistelliges Umsatzwachstum im 4. Quartal 2026",
-   "kategorie": "wachstum",
-   "kennzahl": "Foundry-Umsatz Q4 zu Q3",
-   "zielwert": "zweistellig in %",
-   "zahl": null,
-   "einheit": "%",
-   "zieljahr": 2026,
-   "ausgang": "Q3 2026 mit deutlicher Verbesserung",
-   "status": "unklar",
-   "status_grund": "Zahlen zum 4. Quartal liegen noch nicht vor.",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "was": "100 % Ökostrom in der DX-Sparte und allen Auslandsstandorten",
-   "kategorie": "klima",
-   "kennzahl": "Anteil erneuerbarer Strom",
-   "zielwert": "100 %",
-   "zahl": 100,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": "DX-Sparte 94,8 %, Gesamtfirma 32,5 %",
-   "status": "auf_kurs",
-   "status_grund": "Die DX-Sparte liegt laut Samsung schon bei 94,8 % Ökostrom.",
-   "quelle": {
-    "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
-    "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "Netto-Null CO2 in der DX-Sparte (Scope 1 und 2)",
-   "kategorie": "klima",
-   "kennzahl": "CO2-Emissionen Scope 1+2 DX",
-   "zielwert": "netto null",
-   "zahl": 0,
-   "einheit": "t CO2",
-   "zieljahr": 2030,
-   "ausgang": "DX-Ökostromanteil 94,8 %",
-   "status": "unklar",
-   "status_grund": "Samsung nennt Fortschritte beim Ökostrom, aber keine aktuelle Emissionszahl für DX auf der Seite.",
-   "quelle": {
-    "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
-    "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "Netto-Null CO2 für die ganze Firma (Scope 1 und 2)",
-   "kategorie": "klima",
-   "kennzahl": "CO2-Emissionen Scope 1+2 gesamt",
-   "zielwert": "netto null",
-   "zahl": 0,
-   "einheit": "t CO2",
-   "zieljahr": 2050,
-   "ausgang": "Ökostromanteil gesamt 32,5 %",
-   "status": "unklar",
-   "status_grund": "Langfristziel; die Chipsparte (DS) liegt erst bei 26,2 % Ökostrom.",
-   "quelle": {
-    "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
-    "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "100 % Ökostrom für alle Standorte weltweit",
-   "kategorie": "klima",
-   "kennzahl": "Anteil erneuerbarer Strom gesamt",
-   "zielwert": "100 %",
-   "zahl": 100,
-   "einheit": "%",
-   "zieljahr": 2050,
-   "ausgang": "32,5 % firmenweit",
-   "status": "unklar",
-   "status_grund": "Firmenweit 32,5 % Ökostrom, in Korea ist Ökostrom schwer zu bekommen.",
-   "quelle": {
-    "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
-    "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "Stromverbrauch der Top-Modelle in 7 Produktgruppen um 30 % senken (gegenüber 2019)",
-   "kategorie": "klima",
-   "kennzahl": "Energieeffizienz gegenüber 2019",
-   "zielwert": "30 %",
-   "zahl": 30,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "2025: 34,4 % besser als 2019",
-   "status": "erreicht",
-   "status_grund": "Mit 34,4 % Verbesserung (2025) ist das 30-%-Ziel bereits übertroffen.",
-   "quelle": {
-    "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
-    "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
-    "datum": "2026-12-29"
-   }
+  "ticker": "005930.KS",
+  "name": "Samsung",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Aktionärsrendite 2026 von 90 bis 110 Bio. KRW",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttung gesamt 2026",
+      "zielwert": "90–110 Bio. KRW",
+      "zahl": 90,
+      "einheit": "Bio. KRW",
+      "zieljahr": 2026,
+      "ausgang": "35 Bio. KRW bereits geplant oder erledigt",
+      "status": "auf_kurs",
+      "status_grund": "Der Rest von 55 bis 75 Bio. KRW (Rückkauf mit Einzug plus Dividende) wird Ende Januar 2027 vom Vorstand festgelegt.",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Neues Chipwerk in Taylor (Texas) nimmt 2027 den Betrieb auf",
+      "kategorie": "produktion",
+      "kennzahl": "Werksstart Foundry Taylor",
+      "zielwert": "Betriebsstart",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Werk im Aufbau",
+      "status": "auf_kurs",
+      "status_grund": "Samsung plant den Betriebsstart für 2027; laut Presse läuft das erste Werk schon an, die volle Massenproduktion soll 2027 starten.",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Zweites Werk in Taylor soll bis 2030 produzieren",
+      "kategorie": "produktion",
+      "kennzahl": "Produktionsstart Fab 2",
+      "zielwert": "Produktionsstart",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Fab 2 im Bau",
+      "status": "auf_kurs",
+      "status_grund": "Fab 2 ist laut CNBC im Bau mit dem Ziel Produktionsstart bis 2030.",
+      "quelle": {
+        "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+        "titel": "Samsung ups Texas investment to $133 billion, will build three more chip fabs (CNBC)",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "was": "Foundry: zweistelliges Umsatzwachstum im 4. Quartal 2026",
+      "kategorie": "wachstum",
+      "kennzahl": "Foundry-Umsatz Q4 zu Q3",
+      "zielwert": "zweistellig in %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026 mit deutlicher Verbesserung",
+      "status": "unklar",
+      "status_grund": "Zahlen zum 4. Quartal liegen noch nicht vor.",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "100 % Ökostrom in der DX-Sparte und allen Auslandsstandorten",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbarer Strom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "DX-Sparte 94,8 %, Gesamtfirma 32,5 %",
+      "status": "auf_kurs",
+      "status_grund": "Die DX-Sparte liegt laut Samsung schon bei 94,8 % Ökostrom.",
+      "quelle": {
+        "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
+        "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Netto-Null CO2 in der DX-Sparte (Scope 1 und 2)",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Emissionen Scope 1+2 DX",
+      "zielwert": "netto null",
+      "zahl": 0,
+      "einheit": "t CO2",
+      "zieljahr": 2030,
+      "ausgang": "DX-Ökostromanteil 94,8 %",
+      "status": "unklar",
+      "status_grund": "Samsung nennt Fortschritte beim Ökostrom, aber keine aktuelle Emissionszahl für DX auf der Seite.",
+      "quelle": {
+        "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
+        "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Netto-Null CO2 für die ganze Firma (Scope 1 und 2)",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Emissionen Scope 1+2 gesamt",
+      "zielwert": "netto null",
+      "zahl": 0,
+      "einheit": "t CO2",
+      "zieljahr": 2050,
+      "ausgang": "Ökostromanteil gesamt 32,5 %",
+      "status": "unklar",
+      "status_grund": "Langfristziel; die Chipsparte (DS) liegt erst bei 26,2 % Ökostrom.",
+      "quelle": {
+        "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
+        "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "100 % Ökostrom für alle Standorte weltweit",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbarer Strom gesamt",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2050,
+      "ausgang": "32,5 % firmenweit",
+      "status": "unklar",
+      "status_grund": "Firmenweit 32,5 % Ökostrom, in Korea ist Ökostrom schwer zu bekommen.",
+      "quelle": {
+        "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
+        "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Stromverbrauch der Top-Modelle in 7 Produktgruppen um 30 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "Energieeffizienz gegenüber 2019",
+      "zielwert": "30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: 34,4 % besser als 2019",
+      "status": "erreicht",
+      "status_grund": "Mit 34,4 % Verbesserung (2025) ist das 30-%-Ziel bereits übertroffen.",
+      "quelle": {
+        "url": "https://www.samsung.com/global/sustainability/planet/climate-action/",
+        "titel": "Samsung Electronics – Climate Action (Nachhaltigkeit)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 84400000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Samsung erwartet für 2026 Investitionen von rund 84,4 Bio. KRW, davon 76,8 Bio. für Chips (DS).",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 76800000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (nur Chipsparte DS)",
+      "text": "Die Chipsparte DS bekommt 2026 rund 76,8 Bio. KRW für neue Fabriken und Infrastruktur (KI- und HPC-Nachfrage).",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": 30000000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "zeitraum": "3. Quartal 2026 (inkl. Sonderdividende)",
+      "text": "Dividende für das 3. Quartal: 4.601 KRW je Aktie, zusammen 30 Bio. KRW.",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 55000000000000,
+      "waehrung": "KRW",
+      "jahr": 2026,
+      "zeitraum": "Rest-Ausschüttung 2026 (Untergrenze der Spanne 55–75 Bio.)",
+      "text": "Noch offen sind 55 bis 75 Bio. KRW Aktionärsrendite für 2026 – mit großem Aktienrückkauf und Einzug plus Bardividende.",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Vorstandssitzung Ende Januar 2027: endgültige Aktionärsrendite 2026 und neue Ausschüttungspolitik ab 2027",
+      "quelle": {
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+        "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Taylor, Texas (3 weitere Fabs)",
+      "art": "werk",
+      "betrag": 133000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Samsung erhöht die Texas-Investition von 37 auf bis zu 133 Mrd. USD und baut drei weitere Chipfabriken für 2 nm oder besser.",
+      "quelle": {
+        "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+        "titel": "Samsung ups Texas investment to $133 billion, will build three more chip fabs (CNBC)",
+        "datum": "2026-12-16"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Taylor, Texas (Fab 2)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2030,
+      "status": "im_bau",
+      "text": "Das zweite Werk in Taylor ist im Bau und soll ab 2030 produzieren.",
+      "quelle": {
+        "url": "https://en.sedaily.com/business/2026/12/17/samsung-to-invest-181-trillion-won-in-texas-adding-three",
+        "titel": "Samsung to Invest 181 Trillion Won in Texas, Adding Three Advanced Chip Fabs (Seoul Economic Daily)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Taylor, Texas (Fab 1)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "eroeffnet",
+      "text": "Das erste Werk in Taylor hat den Betrieb aufgenommen; die volle Massenproduktion soll 2027 starten.",
+      "quelle": {
+        "url": "https://en.sedaily.com/business/2026/12/17/samsung-to-invest-181-trillion-won-in-texas-adding-three",
+        "titel": "Samsung to Invest 181 Trillion Won in Texas, Adding Three Advanced Chip Fabs (Seoul Economic Daily)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "land": "KR",
+      "ort": "Pyeongtaek (Campus P5)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Der Bau der Chipfabrik P5 in Pyeongtaek läuft; Schwesterfirmen meldeten im Dezember 2026 Ausbau-Aufträge über 5,4306 Bio. KRW.",
+      "quelle": {
+        "url": "https://news.jkn.co.kr/editions/english/post/1204617",
+        "titel": "Samsung Electronics Invests 76 Trillion Won in Semiconductors, Plans Up to 75 Trillion Won in Shareholder Returns",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen bestätigt. Gestrichen: die alte Jahres-Dividende und ein Termin ohne Monat. Ob die Q3-Dividende von 30 Bio. KRW schon ausgezahlt ist, steht nicht in der Quelle. Die Texas-Angaben (bis zu 133 Mrd. USD) stammen aus CNBC und Sedaily.",
+    "gestrichen": [
+      "Samsung zahlt im Rahmen der Politik 2024–2026 eine reguläre Dividende von 9,8 Bio. KRW pro Jahr. – Dividenden-Politik endet 2026, die Beträge für 2026 sind zum größten Teil schon gezahlt; der offene Rest steckt in der Zeile Rest-Ausschüttung",
+      "Erstes Chipwerk in Taylor (Texas): Start der vollen Massenproduktion im Lauf von 2027 – die Quelle nennt nur das Jahr 2027, keinen Monat und kein Quartal"
+    ]
   }
- ],
- "geld": [
-  {
-   "art": "investitionen",
-   "betrag": 84400000000000,
-   "waehrung": "KRW",
-   "jahr": 2026,
-   "zeitraum": "Geschäftsjahr 2026",
-   "text": "Samsung erwartet für 2026 Investitionen von rund 84,4 Bio. KRW, davon 76,8 Bio. für Chips (DS).",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 76800000000000,
-   "waehrung": "KRW",
-   "jahr": 2026,
-   "zeitraum": "Geschäftsjahr 2026 (nur Chipsparte DS)",
-   "text": "Die Chipsparte DS bekommt 2026 rund 76,8 Bio. KRW für neue Fabriken und Infrastruktur (KI- und HPC-Nachfrage).",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "art": "dividende",
-   "betrag": 30000000000000,
-   "waehrung": "KRW",
-   "jahr": 2026,
-   "zeitraum": "3. Quartal 2026 (inkl. Sonderdividende)",
-   "text": "Dividende für das 3. Quartal: 4.601 KRW je Aktie, zusammen 30 Bio. KRW.",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "art": "dividende",
-   "betrag": 9800000000000,
-   "waehrung": "KRW",
-   "jahr": 2026,
-   "zeitraum": "jährlich, Politik 2024–2026",
-   "text": "Samsung zahlt im Rahmen der Politik 2024–2026 eine reguläre Dividende von 9,8 Bio. KRW pro Jahr.",
-   "quelle": {
-    "url": "https://news.jkn.co.kr/editions/english/post/1204617",
-    "titel": "Samsung Electronics Invests 76 Trillion Won in Semiconductors, Plans Up to 75 Trillion Won in Shareholder Returns",
-    "datum": "2026-12-28"
-   }
-  },
-  {
-   "art": "rueckkauf",
-   "betrag": 55000000000000,
-   "waehrung": "KRW",
-   "jahr": 2026,
-   "zeitraum": "Rest-Ausschüttung 2026 (Untergrenze der Spanne 55–75 Bio.)",
-   "text": "Noch offen sind 55 bis 75 Bio. KRW Aktionärsrendite für 2026 – mit großem Aktienrückkauf und Einzug plus Bardividende.",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  }
- ],
- "termine": [
-  {
-   "datum": "2027-01-01",
-   "genau": false,
-   "art": "sonstiges",
-   "was": "Vorstandssitzung Ende Januar 2027: endgültige Aktionärsrendite 2026 und neue Ausschüttungspolitik ab 2027",
-   "quelle": {
-    "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
-    "titel": "Samsung Electronics Announces Third Quarter 2026 Results (Samsung Newsroom)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "datum": "2027-01-01",
-   "genau": false,
-   "art": "werk",
-   "was": "Erstes Chipwerk in Taylor (Texas): Start der vollen Massenproduktion im Lauf von 2027",
-   "quelle": {
-    "url": "https://en.sedaily.com/business/2026/12/17/samsung-to-invest-181-trillion-won-in-texas-adding-three",
-    "titel": "Samsung to Invest 181 Trillion Won in Texas, Adding Three Advanced Chip Fabs (Seoul Economic Daily)",
-    "datum": "2026-12-17"
-   }
-  }
- ],
- "standorte": [
-  {
-   "land": "US",
-   "ort": "Taylor, Texas (3 weitere Fabs)",
-   "art": "werk",
-   "betrag": 133000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "Samsung erhöht die Texas-Investition von 37 auf bis zu 133 Mrd. USD und baut drei weitere Chipfabriken für 2 nm oder besser.",
-   "quelle": {
-    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-    "titel": "Samsung ups Texas investment to $133 billion, will build three more chip fabs (CNBC)",
-    "datum": "2026-12-16"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Taylor, Texas (Fab 2)",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2030,
-   "status": "im_bau",
-   "text": "Das zweite Werk in Taylor ist im Bau und soll ab 2030 produzieren.",
-   "quelle": {
-    "url": "https://en.sedaily.com/business/2026/12/17/samsung-to-invest-181-trillion-won-in-texas-adding-three",
-    "titel": "Samsung to Invest 181 Trillion Won in Texas, Adding Three Advanced Chip Fabs (Seoul Economic Daily)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Taylor, Texas (Fab 1)",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2027,
-   "status": "eroeffnet",
-   "text": "Das erste Werk in Taylor hat den Betrieb aufgenommen; die volle Massenproduktion soll 2027 starten.",
-   "quelle": {
-    "url": "https://en.sedaily.com/business/2026/12/17/samsung-to-invest-181-trillion-won-in-texas-adding-three",
-    "titel": "Samsung to Invest 181 Trillion Won in Texas, Adding Three Advanced Chip Fabs (Seoul Economic Daily)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "land": "KR",
-   "ort": "Pyeongtaek (Campus P5)",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Der Bau der Chipfabrik P5 in Pyeongtaek läuft; Schwesterfirmen meldeten im Dezember 2026 Ausbau-Aufträge über 5,4306 Bio. KRW.",
-   "quelle": {
-    "url": "https://news.jkn.co.kr/editions/english/post/1204617",
-    "titel": "Samsung Electronics Invests 76 Trillion Won in Semiconductors, Plans Up to 75 Trillion Won in Shareholder Returns",
-    "datum": "2026-12-28"
-   }
-  }
- ],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

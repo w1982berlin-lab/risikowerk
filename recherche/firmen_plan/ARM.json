@@ -1,0 +1,158 @@
+{
+  "ticker": "ARM",
+  "name": "Arm Holdings",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Mit dem eigenen Chip Arm AGI CPU in den Geschäftsjahren 2027 und 2028 zusammen bis zu 2 Mrd. $ Umsatz",
+      "kategorie": "ki",
+      "kennzahl": "Umsatz Arm AGI CPU (GJ 2027–2028)",
+      "zielwert": "bis 2 Mrd. USD",
+      "zahl": 2000000000,
+      "einheit": "USD",
+      "zieljahr": 2028,
+      "ausgang": "Chip seit März 2026 auf dem Markt, erste Auslieferungen im 4. Quartal GJ 2027",
+      "status": "auf_kurs",
+      "status_grund": "Im November 2026 schrieb Arm, die Zuversicht für das Ziel sei in den letzten 90 Tagen gestiegen; Bestellungen mehrerer Kunden reichen bis ins Jahr 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+        "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Umsatz im 3. Quartal GJ 2027 (Okt.–Dez. 2026) von 1,54 Mrd. $ (plus/minus 50 Mio. $)",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q3 GJ 2027",
+      "zielwert": "1,54 Mrd. USD ± 50 Mio.",
+      "zahl": 1540000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q2 GJ 2027: 1,443 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Im 2. Quartal lag der Umsatz mit 1,443 Mrd. $ über der eigenen Prognose von 1,38 Mrd. $.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+        "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im 3. Quartal GJ 2027 von 0,56 $ (plus/minus 0,04 $)",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP EPS Q3 GJ 2027",
+      "zielwert": "0,56 USD ± 0,04",
+      "zahl": 0.56,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q2 GJ 2027: 0,52 USD",
+      "status": "auf_kurs",
+      "status_grund": "Im 2. Quartal lag der bereinigte Gewinn je Aktie mit 0,52 $ über der Prognose von 0,47 $.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+        "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Treibhausgase bis zum Geschäftsjahr 2030 um 50 % senken (Basis GJ 2020, alle Quellen)",
+      "kategorie": "klima",
+      "kennzahl": "Absolute CO2e-Emissionen",
+      "zielwert": "-50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2020 (Basisjahr)",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2025 lagen die Emissionen 76 % unter dem Basisjahr, aber 25 % höher als im Jahr davor, weil die Firma stark wächst.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000135/armukconsolidatedannualr.htm",
+        "titel": "Arm Holdings plc: Consolidated annual report and accounts FYE26 (6-K)",
+        "datum": "2026-09-18"
+      }
+    },
+    {
+      "was": "Emissionen aus der Lieferkette bis zum GJ 2030 um 42 % senken (Basis GJ 2020)",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Lieferkette (Scope 3 Kat. 1 und 2)",
+      "zielwert": "-42 %",
+      "zahl": 42,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2020 (Basisjahr)",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2025 lagen die Lieferketten-Emissionen 79 % unter dem Basisjahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000135/armukconsolidatedannualr.htm",
+        "titel": "Arm Holdings plc: Consolidated annual report and accounts FYE26 (6-K)",
+        "datum": "2026-09-18"
+      }
+    },
+    {
+      "was": "Emissionen aus Dienstreisen bis zum GJ 2030 um 7 % senken (Basis GJ 2020)",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Dienstreisen",
+      "zielwert": "-7 %",
+      "zahl": 7,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2020 (Basisjahr)",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2025 lagen die Dienstreise-Emissionen 36 % unter dem Basisjahr (im Jahr davor noch 57 %).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000135/armukconsolidatedannualr.htm",
+        "titel": "Arm Holdings plc: Consolidated annual report and accounts FYE26 (6-K)",
+        "datum": "2026-09-18"
+      }
+    },
+    {
+      "was": "Strom bis zum GJ 2030 weiter zu 100 % aus erneuerbaren Quellen (RE100)",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Ökostrom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "seit GJ 2023: 100 %",
+      "status": "erreicht",
+      "status_grund": "Seit dem GJ 2023 kommt der ganze Strom von Arm aus erneuerbaren Quellen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000135/armukconsolidatedannualr.htm",
+        "titel": "Arm Holdings plc: Consolidated annual report and accounts FYE26 (6-K)",
+        "datum": "2026-09-18"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-14",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Außerordentliche Hauptversammlung in Cambridge: Abstimmung über das neue Vergütungs- und Halte-Paket für Chef Rene Haas",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/a991armgm-noticetoshareh.htm",
+        "titel": "Arm Holdings plc: Notice of General Meeting, 14 January 2027 (6-K, Exhibit 99.1)",
+        "datum": "2026-12-23"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Erste Auslieferungen des eigenen Server-Chips Arm AGI CPU an Kunden (4. Quartal GJ 2027, Jan.–März 2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+        "titel": "Arm Holdings plc: Q2 FYE27 Shareholder Letter (6-K, Exhibit 99.2)",
+        "datum": "2026-11-04"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Aktionärsbrief vom 04.11.2026, Jahresbericht GJ 2026 und Einladung zur Hauptversammlung geöffnet; alle Zahlen, Jahre und Termine stehen im Text. Keine Änderungen nötig.",
+    "gestrichen": []
+  }
+}

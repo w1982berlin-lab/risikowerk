@@ -38,7 +38,7 @@
       }
     },
     {
-      "was": "Gewinn je Aktie mittelfristig jedes Jahr um mindestens 7 % steigern (Investor-Day-Ziel, gilt auch für 2027)",
+      "was": "Gewinn je Aktie jedes Jahr um mindestens 7 % steigern (jährlich, Investor-Day-Ziel)",
       "kategorie": "gewinn",
       "kennzahl": "Wachstum verwässerter Gewinn je Aktie",
       "zielwert": "7 % oder mehr pro Jahr",
@@ -62,9 +62,9 @@
       "zahl": null,
       "einheit": null,
       "zieljahr": 2027,
-      "ausgang": "positiv 2,6 % im Geschäftsjahr 2026",
+      "ausgang": "bereinigt +3,1 % im Geschäftsjahr 2026 (ohne Verkäufe 2,6 %)",
       "status": "auf_kurs",
-      "status_grund": "2026 wuchsen die Erträge um 12 % und die Kosten um 10 %, der operative Hebel lag bei positiv 2,6 %.",
+      "status_grund": "2026 wuchsen die Erträge schneller als die Kosten; der bereinigte operative Hebel lag laut Pressemitteilung bei +3,1 %, ohne Verkäufe bei 2,6 %.",
       "quelle": {
         "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-bns-q4-2026-earnings-002753718.html",
         "titel": "Scotiabank (BNS) Q4 2026 Earnings Call Transcript",
@@ -76,7 +76,7 @@
       "kategorie": "sonstiges",
       "kennzahl": "Impaired-PCL-Quote",
       "zielwert": "45–55 Basispunkte",
-      "zahl": 55,
+      "zahl": 45,
       "einheit": "Basispunkte",
       "zieljahr": 2027,
       "ausgang": null,
@@ -129,5 +129,10 @@
     }
   ],
   "standorte": [],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle drei Quellen geöffnet, Zahlen und Termine bestätigt. Korrigiert: unteres Ende der Spanne bei den Kreditausfällen; operativer Hebel 2026 auf den amtlichen Wert +3,1 % (2,6 % gilt ohne Verkäufe). ROE-Ziel über 14 % und Technik-Ausgaben 2027 stehen nur im Mitschnitt der Telefonkonferenz.",
+    "gestrichen": []
+  }
 }

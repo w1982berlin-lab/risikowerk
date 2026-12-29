@@ -1,0 +1,111 @@
+{
+  "ticker": "ADI",
+  "name": "Analog Devices",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 1. Quartal GJ2027 von rund 4,4 Mrd. USD (plus/minus 150 Mio.)",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q1 GJ2027",
+      "zielwert": "4,4 Mrd. USD +/- 0,15 Mrd.",
+      "zahl": 4400000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 4,373 Mrd. USD (Rekord)",
+      "status": "unklar",
+      "status_grund": "Das Quartal läuft bis Ende Januar 2027, Zahlen gibt es noch nicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+        "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-24"
+      }
+    },
+    {
+      "was": "Bereinigte operative Marge im 1. Quartal GJ2027 von etwa 50,5 %",
+      "kategorie": "marge",
+      "kennzahl": "Bereinigte operative Marge Q1 GJ2027",
+      "zielwert": "ca. 50,5 % +/- 1 Punkt",
+      "zahl": 50.5,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 52,3 %",
+      "status": "unklar",
+      "status_grund": "Das Quartal läuft noch; die Firma rechnet wegen Werksferien mit etwas weniger Marge als im Vorquartal.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+        "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-24"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im 1. Quartal GJ2027 von 3,82 USD (plus/minus 0,20)",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes EPS Q1 GJ2027",
+      "zielwert": "3,82 USD +/- 0,20",
+      "zahl": 3.82,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 4,06 USD",
+      "status": "unklar",
+      "status_grund": "Das Quartal läuft noch, Zahlen kommen 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000087/adiq426exhibit991.htm",
+        "titel": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-24"
+      }
+    },
+    {
+      "was": "Freier Cashflow im GJ2027 trotz höherer Investitionen deutlich steigern",
+      "kategorie": "sonstiges",
+      "kennzahl": "Freier Cashflow",
+      "zielwert": "deutlich über GJ2026",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "GJ2026: 5,5 Mrd. USD (36 % vom Umsatz)",
+      "status": "unklar",
+      "status_grund": "Ziel wurde im Telefonat zu den Jahreszahlen am 24.11.2026 genannt, das Geschäftsjahr hat gerade erst begonnen.",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/takeaways/2026/11/25/analog-devices-3-key-takeaways-for-long-term-investors/",
+        "titel": "Analog Devices: 3 Key Takeaways for Long-Term Investors (The Motley Fool)",
+        "datum": "2026-11-25"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 1600000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "ADI plant im GJ2027 Investitionen von etwa 1,6 bis 1,9 Mrd. USD, vor allem für mehr Reinraum- und Testkapazität.",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/takeaways/2026/11/25/analog-devices-3-key-takeaways-for-long-term-investors/",
+        "titel": "Analog Devices: 3 Key Takeaways for Long-Term Investors (The Motley Fool)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 6500000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibend, Stand 31.10.2026, ohne Ablaufdatum",
+      "text": "Vom Rückkaufprogramm sind noch 6,5 Mrd. USD für Aktienrückkäufe übrig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+        "titel": "Analog Devices Annual Report Form 10-K for fiscal year ended October 31, 2026",
+        "datum": "2026-11-24"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Ergänzt: Zahl beim Gewinn je Aktie. Ziel zum freien Cashflow und Investitionen 2027 stehen nur bei Motley Fool (zitiert den Finanzchef).",
+    "gestrichen": []
+  }
+}

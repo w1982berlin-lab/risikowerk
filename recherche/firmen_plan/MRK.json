@@ -14,7 +14,11 @@
       "ausgang": "vorher 66,3–67,3 Mrd. USD",
       "status": "auf_kurs",
       "status_grund": "Im dritten Quartal 2026 stieg der Umsatz auf 18,1 Mrd. USD (+5 %), Merck hat die Spanne eingeengt und die Mitte angehoben.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm", "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)", "datum": "2026-10-29"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+        "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
     },
     {
       "was": "Bereinigter Gewinn je Aktie (Non-GAAP) 2026 zwischen 2,77 und 2,82 US-Dollar",
@@ -27,7 +31,11 @@
       "ausgang": "vorher 2,66–2,76 USD; 2025: 8,98 USD",
       "status": "auf_kurs",
       "status_grund": "Spanne im Oktober 2026 angehoben; der niedrige Wert kommt von Einmal-Kosten für die Käufe von Cidara (3,62 USD je Aktie) und Terns (2,31 USD je Aktie).",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm", "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)", "datum": "2026-10-29"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+        "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
     },
     {
       "was": "Bereinigte Bruttomarge 2026 von etwa 81 %",
@@ -40,7 +48,11 @@
       "ausgang": "unverändert zur vorherigen Prognose",
       "status": "auf_kurs",
       "status_grund": "Merck hat das Ziel im Oktober 2026 bestätigt.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm", "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)", "datum": "2026-10-29"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+        "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
     },
     {
       "was": "Dividende für das erste Quartal 2027: 0,88 US-Dollar je Aktie",
@@ -50,10 +62,14 @@
       "zahl": 0.88,
       "einheit": "USD je Aktie",
       "zieljahr": 2027,
-      "ausgang": "0,85 USD je Aktie im dritten Quartal 2026",
+      "ausgang": "0,85 USD je Aktie für das vierte Quartal 2026 (gezahlt im Oktober 2026)",
       "status": "auf_kurs",
       "status_grund": "Der Vorstand hat die Dividende beschlossen, Zahlung am 8. Januar 2027.",
-      "quelle": {"url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/", "titel": "Merck Announces First-Quarter 2027 Dividend", "datum": "2026-11-17"}
+      "quelle": {
+        "url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/",
+        "titel": "Merck Announces First-Quarter 2027 Dividend",
+        "datum": "2026-11-17"
+      }
     },
     {
       "was": "Eigene Treibhausgase (Scope 1 und 2) bis 2030 um 46 % senken (Basis 2019)",
@@ -66,7 +82,11 @@
       "ausgang": "Basisjahr 2019",
       "status": "unklar",
       "status_grund": "Im Jahresbericht steht kein aktueller Fortschrittswert; zusätzlich will Merck weiter 100 % des eingekauften Stroms aus erneuerbaren Quellen beziehen.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm", "titel": "Merck & Co. Form 10-K 2025", "datum": "2026-02-24"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+        "titel": "Merck & Co. Form 10-K 2025",
+        "datum": "2026-02-24"
+      }
     },
     {
       "was": "Treibhausgase in der Lieferkette (Scope 3) bis 2030 um 30 % senken (Basis 2019)",
@@ -79,7 +99,11 @@
       "ausgang": "Basisjahr 2019",
       "status": "unklar",
       "status_grund": "Kein aktueller Fortschrittswert im Jahresbericht.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm", "titel": "Merck & Co. Form 10-K 2025", "datum": "2026-02-24"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+        "titel": "Merck & Co. Form 10-K 2025",
+        "datum": "2026-02-24"
+      }
     },
     {
       "was": "Netto-Null bei allen Treibhausgasen (Scope 1, 2 und 3) bis 2045",
@@ -92,7 +116,11 @@
       "ausgang": "Ziel 2024 beschlossen, nach SBTi-Regeln",
       "status": "unklar",
       "status_grund": "Langfristziel, noch kein Zwischenstand veröffentlicht.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm", "titel": "Merck & Co. Form 10-K 2025", "datum": "2026-02-24"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+        "titel": "Merck & Co. Form 10-K 2025",
+        "datum": "2026-02-24"
+      }
     },
     {
       "was": "100 Millionen Menschen bis 2030 besseren Zugang zu Gesundheitsversorgung geben",
@@ -105,7 +133,11 @@
       "ausgang": "neues Ziel 2026; alle Ziele für 2025 erreicht",
       "status": "unklar",
       "status_grund": "Ziel wurde erst 2026 eingeführt, noch kein Zwischenstand.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm", "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)", "datum": "2026-10-29"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+        "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
     }
   ],
   "geld": [
@@ -116,7 +148,11 @@
       "jahr": 2029,
       "zeitraum": "2025–2029",
       "text": "Merck plant etwa 20 Mrd. USD für Bauprojekte von 2025 bis 2029, davon mehr als 12 Mrd. USD in den USA.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm", "titel": "Merck & Co. Form 10-K 2025", "datum": "2026-02-24"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+        "titel": "Merck & Co. Form 10-K 2025",
+        "datum": "2026-02-24"
+      }
     },
     {
       "art": "investitionen",
@@ -125,36 +161,215 @@
       "jahr": 2025,
       "zeitraum": "ab 2025, über mehrere Jahre",
       "text": "Mehr als 70 Mrd. USD für Fabriken sowie Forschung und Entwicklung in den USA, ohne künftige Firmenkäufe.",
-      "quelle": {"url": "https://www.merck.com/stories/the-new-manufacturing-facilities-powering-our-us-growth/", "titel": "The new manufacturing facilities powering our U.S. growth (Merck)", "datum": "2026-10-14"}
+      "quelle": {
+        "url": "https://www.merck.com/stories/the-new-manufacturing-facilities-powering-our-us-growth/",
+        "titel": "The new manufacturing facilities powering our U.S. growth (Merck)",
+        "datum": "2026-10-14"
+      }
     },
     {
       "art": "rueckkauf",
-      "betrag": 3000000000,
+      "betrag": 5100000000,
       "waehrung": "USD",
       "jahr": 2026,
-      "zeitraum": "Gesamtjahr 2026",
-      "text": "Merck will 2026 eigene Aktien für etwa 3,0 Mrd. USD zurückkaufen; bis Ende September waren es 2,3 Mrd. USD, danach bleiben 5,1 Mrd. USD aus dem 10-Mrd.-Programm.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm", "titel": "Merck & Co. Form 10-Q Q3 2026", "datum": "2026-11-04"}
+      "zeitraum": "Programm vom Januar 2025, ohne Zeitlimit",
+      "text": "Verbleibend: Vom 10-Mrd.-USD-Rückkaufprogramm waren am 30.09.2026 noch 5,1 Mrd. USD frei; für 2026 plant Merck Rückkäufe von etwa 3,0 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm",
+        "titel": "Merck & Co. Form 10-Q Q3 2026",
+        "datum": "2026-11-04"
+      }
     }
   ],
   "termine": [
-    {"datum": "2027-01-08", "genau": true, "art": "sonstiges", "was": "Auszahlung der Dividende (0,88 USD je Aktie)", "quelle": {"url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/", "titel": "Merck Announces First-Quarter 2027 Dividend", "datum": "2026-11-17"}},
-    {"datum": "2027-02-02", "genau": true, "art": "zahlen", "was": "Zahlen 4. Quartal 2026", "quelle": {"url": "https://www.merck.com/investor-relations/events-and-presentations/", "titel": "Merck Investor Relations – Events & Presentations", "datum": "2026-12-29"}},
-    {"datum": "2027-03-22", "genau": true, "art": "zulassung", "was": "US-Entscheidung (PDUFA) ENFLONSIA für Kinder bis 2 Jahre in der zweiten RSV-Saison", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm", "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)", "datum": "2026-10-29"}},
-    {"datum": "2027-04-22", "genau": true, "art": "zulassung", "was": "US-Entscheidung (PDUFA) IDVYNSO gegen HIV-1 (zwei Zusatzanträge)", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm", "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)", "datum": "2026-10-29"}},
-    {"datum": "2027-04-29", "genau": true, "art": "zahlen", "was": "Zahlen 1. Quartal 2027", "quelle": {"url": "https://www.merck.com/investor-relations/events-and-presentations/", "titel": "Merck Investor Relations – Events & Presentations", "datum": "2026-12-29"}},
-    {"datum": "2027-06-15", "genau": true, "art": "zulassung", "was": "US-Entscheidung (PDUFA) sac-TMT bei Gebärmutterkrebs", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm", "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)", "datum": "2026-10-29"}},
-    {"datum": "2027-06-28", "genau": true, "art": "zulassung", "was": "US-Entscheidung (PDUFA) Krebs-Impfstoff Intismeran plus KEYTRUDA bei Melanom (mit Moderna)", "quelle": {"url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/", "titel": "Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA", "datum": "2026-12-22"}},
-    {"datum": "2027-07-18", "genau": true, "art": "zulassung", "was": "US-Entscheidung (PDUFA) KEYTRUDA allein bei dMMR-Gebärmutterkrebs", "quelle": {"url": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/", "titel": "U.S. FDA Accepts Merck's sBLAs for KEYTRUDA and KEYTRUDA QLEX in dMMR Endometrial Cancer", "datum": "2026-12-03"}},
-    {"datum": "2027-07-25", "genau": true, "art": "zulassung", "was": "US-Entscheidung (PDUFA) HIV-Tablette einmal pro Woche (Islatravir/Lenacapavir, mit Gilead)", "quelle": {"url": "https://www.merck.com/news/u-s-fda-accepts-and-ema-validates-applications-for-islatravir-lenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen/", "titel": "U.S. FDA Accepts and EMA Validates Applications for Islatravir/Lenacapavir", "datum": "2026-12-14"}},
-    {"datum": "2027-08-03", "genau": true, "art": "zahlen", "was": "Zahlen 2. Quartal 2027", "quelle": {"url": "https://www.merck.com/investor-relations/events-and-presentations/", "titel": "Merck Investor Relations – Events & Presentations", "datum": "2026-12-29"}},
-    {"datum": "2027-10-28", "genau": true, "art": "zahlen", "was": "Zahlen 3. Quartal 2027", "quelle": {"url": "https://www.merck.com/investor-relations/events-and-presentations/", "titel": "Merck Investor Relations – Events & Presentations", "datum": "2026-12-29"}}
+    {
+      "datum": "2027-01-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Dividende (0,88 USD je Aktie)",
+      "quelle": {
+        "url": "https://www.merck.com/news/merck-announces-first-quarter-2027-dividend/",
+        "titel": "Merck Announces First-Quarter 2027 Dividend",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "datum": "2027-02-02",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026",
+      "quelle": {
+        "url": "https://www.merck.com/investor-relations/events-and-presentations/",
+        "titel": "Merck Investor Relations – Events & Presentations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-03-22",
+      "genau": true,
+      "art": "zulassung",
+      "was": "US-Entscheidung (PDUFA) ENFLONSIA für Kinder bis 2 Jahre in der zweiten RSV-Saison",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+        "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "datum": "2027-04-22",
+      "genau": true,
+      "art": "zulassung",
+      "was": "US-Entscheidung (PDUFA) IDVYNSO gegen HIV-1 (zwei Zusatzanträge)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+        "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "datum": "2027-04-29",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.merck.com/investor-relations/events-and-presentations/",
+        "titel": "Merck Investor Relations – Events & Presentations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-06-15",
+      "genau": true,
+      "art": "zulassung",
+      "was": "US-Entscheidung (PDUFA) sac-TMT bei Gebärmutterkrebs",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+        "titel": "Merck Announces Third-Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "datum": "2027-06-28",
+      "genau": true,
+      "art": "zulassung",
+      "was": "US-Entscheidung (PDUFA) Krebs-Impfstoff Intismeran plus KEYTRUDA bei Melanom (mit Moderna)",
+      "quelle": {
+        "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+        "titel": "Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA",
+        "datum": "2026-12-22"
+      }
+    },
+    {
+      "datum": "2027-07-18",
+      "genau": true,
+      "art": "zulassung",
+      "was": "US-Entscheidung (PDUFA) KEYTRUDA allein bei dMMR-Gebärmutterkrebs",
+      "quelle": {
+        "url": "https://www.merck.com/news/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patien/",
+        "titel": "U.S. FDA Accepts Merck's sBLAs for KEYTRUDA and KEYTRUDA QLEX in dMMR Endometrial Cancer",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-07-25",
+      "genau": true,
+      "art": "zulassung",
+      "was": "US-Entscheidung (PDUFA) HIV-Tablette einmal pro Woche (Islatravir/Lenacapavir, mit Gilead)",
+      "quelle": {
+        "url": "https://www.merck.com/news/u-s-fda-accepts-and-ema-validates-applications-for-islatravir-lenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen/",
+        "titel": "U.S. FDA Accepts and EMA Validates Applications for Islatravir/Lenacapavir",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "datum": "2027-08-03",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal 2027",
+      "quelle": {
+        "url": "https://www.merck.com/investor-relations/events-and-presentations/",
+        "titel": "Merck Investor Relations – Events & Presentations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-10-28",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal 2027",
+      "quelle": {
+        "url": "https://www.merck.com/investor-relations/events-and-presentations/",
+        "titel": "Merck Investor Relations – Events & Presentations",
+        "datum": "2026-12-29"
+      }
+    }
   ],
   "standorte": [
-    {"land": "US", "ort": "West Point, Pennsylvania", "art": "forschung", "betrag": 550000000, "waehrung": "USD", "jahr": 2026, "status": "eroeffnet", "text": "Neues Labor ADVANCE für Blut- und Gewebeproben aus Studien eröffnet; rund 550 Mio. USD für ADVANCE und den nahen Spring House Innovation Park.", "quelle": {"url": "https://www.merck.com/news/merck-inaugurates-state-of-the-art-advance-bioanalytical-facility-on-west-point-pennsylvania-campus/", "titel": "Merck Inaugurates State-of-the-Art ADVANCE Bioanalytical Facility", "datum": "2026-10-14"}},
-    {"land": "US", "ort": "Elkton, Virginia", "art": "werk", "betrag": 3000000000, "waehrung": "USD", "jahr": 2025, "status": "im_bau", "text": "Neues Werk für Tabletten-Wirkstoffe (400.000 Quadratfuß), Baustart Oktober 2025, mehr als 500 neue Stellen möglich.", "quelle": {"url": "https://www.merck.com/news/merck-breaks-ground-on-3-billion-center-of-excellence-for-pharmaceutical-manufacturing-in-elkton-virginia/", "titel": "Merck Breaks Ground on $3 Billion Center of Excellence for Pharmaceutical Manufacturing in Elkton, Virginia", "datum": "2025-10-20"}},
-    {"land": "US", "ort": "Wilmington, Delaware", "art": "werk", "betrag": 1000000000, "waehrung": "USD", "jahr": 2028, "status": "im_bau", "text": "Neues Biotech-Werk (u. a. KEYTRUDA, Antikörper-Wirkstoff-Konjugate); Labor bis 2028 voll in Betrieb, Produktion ab 2030 geplant.", "quelle": {"url": "https://www.merck.com/news/merck-breaks-ground-on-new-1-billion-biologics-center-of-excellence-in-wilmington-delaware/", "titel": "Merck Breaks Ground on New $1 Billion Biologics Center of Excellence in Wilmington, Delaware", "datum": "2025-04-29"}},
-    {"land": "US", "ort": "De Soto, Kansas", "art": "werk", "betrag": 895000000, "waehrung": "USD", "jahr": 2025, "status": "im_bau", "text": "Ausbau Tiergesundheit: neues Werk für Bio-Arzneien (200.000 Quadratfuß) plus Forschung, Baustart Mai 2025.", "quelle": {"url": "https://www.merck.com/stories/the-new-manufacturing-facilities-powering-our-us-growth/", "titel": "The new manufacturing facilities powering our U.S. growth (Merck)", "datum": "2026-10-14"}}
+    {
+      "land": "US",
+      "ort": "West Point, Pennsylvania",
+      "art": "forschung",
+      "betrag": 550000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neues Labor ADVANCE für Blut- und Gewebeproben aus Studien eröffnet; rund 550 Mio. USD für ADVANCE und den nahen Spring House Innovation Park.",
+      "quelle": {
+        "url": "https://www.merck.com/news/merck-inaugurates-state-of-the-art-advance-bioanalytical-facility-on-west-point-pennsylvania-campus/",
+        "titel": "Merck Inaugurates State-of-the-Art ADVANCE Bioanalytical Facility",
+        "datum": "2026-10-14"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Elkton, Virginia",
+      "art": "werk",
+      "betrag": 3000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Neues Werk für Tabletten-Wirkstoffe (400.000 Quadratfuß), Baustart Oktober 2025, mehr als 500 neue Stellen möglich.",
+      "quelle": {
+        "url": "https://www.merck.com/news/merck-breaks-ground-on-3-billion-center-of-excellence-for-pharmaceutical-manufacturing-in-elkton-virginia/",
+        "titel": "Merck Breaks Ground on $3 Billion Center of Excellence for Pharmaceutical Manufacturing in Elkton, Virginia",
+        "datum": "2025-10-20"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Wilmington, Delaware",
+      "art": "werk",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Neues Biotech-Werk (u. a. KEYTRUDA, Antikörper-Wirkstoff-Konjugate); Labor bis 2028 voll in Betrieb, Produktion ab 2030 geplant.",
+      "quelle": {
+        "url": "https://www.merck.com/news/merck-breaks-ground-on-new-1-billion-biologics-center-of-excellence-in-wilmington-delaware/",
+        "titel": "Merck Breaks Ground on New $1 Billion Biologics Center of Excellence in Wilmington, Delaware",
+        "datum": "2025-04-29"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "De Soto, Kansas",
+      "art": "werk",
+      "betrag": 895000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Ausbau Tiergesundheit: neues Werk für Bio-Arzneien (200.000 Quadratfuß) plus Forschung, Baustart Mai 2025.",
+      "quelle": {
+        "url": "https://www.merck.com/stories/the-new-manufacturing-facilities-powering-our-us-growth/",
+        "titel": "The new manufacturing facilities powering our U.S. growth (Merck)",
+        "datum": "2026-10-14"
+      }
+    }
   ],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Zahlen, Zieljahre und Termine stehen in den geöffneten Merck-Quellen (8-K Q3 2026, 10-K 2025, 10-Q Q3 2026, IR-Kalender, Pressemitteilungen). Rückkauf auf den verbleibenden Rest des Programms umgestellt und den Ausgangswert der Dividende korrigiert.",
+    "gestrichen": []
+  }
 }

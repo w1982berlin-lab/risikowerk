@@ -28,9 +28,9 @@
       "zahl": 10900000000,
       "einheit": "USD",
       "zieljahr": 2026,
-      "ausgang": "2025: 9,1 Mrd. $; ursprüngliche Prognose 9,85–10,25 Mrd. $",
+      "ausgang": "2025: 9,1 Mrd. $",
       "status": "auf_kurs",
-      "status_grund": "Das Ziel wurde im Jahr zweimal angehoben, zuletzt am 20.10.2026.",
+      "status_grund": "Die Prognose wurde zuletzt am 20.10.2026 angehoben.",
       "quelle": {
         "url": "https://www.geaerospace.com/sites/default/files/geaerospace_webcast_pressrelease_10202026.pdf",
         "titel": "GE Aerospace announces third quarter 2026 results",
@@ -185,19 +185,6 @@
       }
     },
     {
-      "art": "investitionen",
-      "betrag": 11750000000,
-      "waehrung": "USD",
-      "jahr": 2027,
-      "zeitraum": "Abschluss 2. Halbjahr 2027",
-      "text": "Kauf von CPP für 11,75 Mrd. $, bezahlt mit rund 7 Mrd. $ Bargeld und neuen Schulden.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
-        "titel": "GE Aerospace Form 10-Q for the quarter ended September 30, 2026",
-        "datum": "2026-10-20"
-      }
-    },
-    {
       "art": "forschung",
       "betrag": 3000000000,
       "waehrung": "USD",
@@ -221,19 +208,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
         "titel": "GE Aerospace Form 10-Q for the quarter ended September 30, 2026",
         "datum": "2026-10-20"
-      }
-    },
-    {
-      "art": "dividende",
-      "betrag": null,
-      "waehrung": "USD",
-      "jahr": 2027,
-      "zeitraum": "Quartalsdividende, Zahlung 25.01.2027",
-      "text": "GE zahlt eine Quartalsdividende von 0,47 $ je Aktie.",
-      "quelle": {
-        "url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-board-directors-authorizes-quarterly-dividend-2",
-        "titel": "GE Aerospace Board of Directors Authorizes Quarterly Dividend",
-        "datum": "2026-12-11"
       }
     }
   ],
@@ -290,9 +264,12 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet. Die alte Prognose 9,85–10,25 Mrd. $ und „zweimal angehoben“ standen nicht in der Quelle und wurden entfernt; übrige Zahlen bestätigt.",
+    "gestrichen": [
+      "GE zahlt eine Quartalsdividende von 0,47 $ je Aktie. – kein Gesamtbetrag genannt; die Zahlung steht schon bei den Terminen",
+      "Kauf von CPP für 11,75 Mrd. $, bezahlt mit rund 7 Mrd. $ Bargeld und neuen Schulden. – Firmenübernahme, keine Investition; steht schon bei Zielen und Terminen"
+    ]
   }
 }

@@ -12,8 +12,8 @@
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": "Prognose vom 03.11.2026",
-      "status": "auf_kurs",
-      "status_grund": "Amgen nannte diese Spanne am 3.11.2026 zusammen mit den Zahlen zum 3. Quartal.",
+      "status": "unklar",
+      "status_grund": "Amgen nannte diese Spanne am 3.11.2026 mit den Zahlen zum 3. Quartal; die Jahreszahlen 2026 stehen noch aus.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
         "titel": "Amgen Reports Third Quarter 2026 Financial Results (Form 8-K Exhibit 99.1)",
@@ -29,8 +29,8 @@
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": "Prognose vom 03.11.2026",
-      "status": "auf_kurs",
-      "status_grund": "Amgen nannte diese Spanne am 3.11.2026 zusammen mit den Zahlen zum 3. Quartal.",
+      "status": "unklar",
+      "status_grund": "Amgen nannte diese Spanne am 3.11.2026 mit den Zahlen zum 3. Quartal; die Jahreszahlen 2026 stehen noch aus.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
         "titel": "Amgen Reports Third Quarter 2026 Financial Results (Form 8-K Exhibit 99.1)",
@@ -126,7 +126,7 @@
       "waehrung": "USD",
       "jahr": 2026,
       "zeitraum": "Geschäftsjahr 2026 (Obergrenze)",
-      "text": "Aktienrückkäufe 2026 höchstens 3 Mrd. USD; bis Ende September 2026 kaufte Amgen keine Aktien zurück.",
+      "text": "Aktienrückkäufe 2026 höchstens 3 Mrd. USD; im 3. Quartal 2026 kaufte Amgen keine Aktien zurück.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
         "titel": "Amgen Reports Third Quarter 2026 Financial Results (Form 8-K Exhibit 99.1)",
@@ -178,9 +178,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Zahlen, Jahre und Termine in den geöffneten Quellen (Amgen-8-Ks, Amgen-Nachhaltigkeitsseite, Columbus-CEO-Nachdruck) bestätigt; Status der Jahresprognose auf 'unklar' gesetzt, weil die Jahreszahlen noch fehlen, und eine zu weit gefasste Aussage zu Rückkäufen (nur 3. Quartal belegt) korrigiert.",
     "gestrichen": []
   }
 }

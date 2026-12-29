@@ -8,7 +8,7 @@
       "kategorie": "gewinn",
       "kennzahl": "Bereinigtes verwässertes EPS",
       "zielwert": "13,95–13,99 USD",
-      "zahl": 13.99,
+      "zahl": 13.95,
       "einheit": "USD je Aktie",
       "zieljahr": 2026,
       "ausgang": "Vorherige Spanne: 13,76–13,96 USD",
@@ -36,23 +36,6 @@
         "titel": "AbbVie Reports Third-Quarter 2026 Financial Results",
         "datum": "2026-10-30"
       }
-    },
-    {
-      "was": "100 Mrd. US-Dollar in den USA für Forschung und Investitionen (inkl. Fabriken) im nächsten Jahrzehnt",
-      "kategorie": "produktion",
-      "kennzahl": "US-Investitionen und Forschung",
-      "zielwert": "100 Mrd. USD",
-      "zahl": 100000000000,
-      "einheit": "USD",
-      "zieljahr": 2035,
-      "ausgang": "Zusage im Rahmen einer freiwilligen Vereinbarung mit der US-Regierung",
-      "status": "auf_kurs",
-      "status_grund": "Laut Quartalsbericht kündigte AbbVie 2026 u. a. einen neuen Campus in North Carolina und zwei neue Werke in Illinois an.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm",
-        "titel": "AbbVie Inc. – Quarterly Report (Form 10-Q) for the quarter ended September 30, 2026",
-        "datum": "2026-11-03"
-      }
     }
   ],
   "geld": [
@@ -60,8 +43,8 @@
       "art": "investitionen",
       "betrag": 100000000000,
       "waehrung": "USD",
-      "jahr": 2035,
-      "zeitraum": "nächstes Jahrzehnt (Zusage 2025/2026)",
+      "jahr": null,
+      "zeitraum": "nächstes Jahrzehnt (kein Endjahr genannt)",
       "text": "AbbVie hat 100 Mrd. US-Dollar für Forschung und Investitionen in den USA im nächsten Jahrzehnt zugesagt, im Gegenzug drei Jahre ohne Zölle.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm",
@@ -189,7 +172,7 @@
       "waehrung": "USD",
       "jahr": 2026,
       "status": "eroeffnet",
-      "text": "AbbVie kauft ein Werk für Spritzen-Geräte in Tempe von West und will mehr als 175 Mio. US-Dollar für Kauf und Modernisierung ausgeben; Abschluss war für Mitte 2026 geplant.",
+      "text": "AbbVie hat ein Werk für Spritzen-Geräte in Tempe von West gekauft (Abschluss Juli 2026) und will für Kauf und Modernisierung mehr als 175 Mio. US-Dollar ausgeben.",
       "quelle": {
         "url": "https://news.abbvie.com/2026-01-12-AbbVie-to-Acquire-Arizona-Manufacturing-Facility,-Further-Strengthening-Manufacturing-Capabilities-in-the-United-States",
         "titel": "AbbVie to Acquire Arizona Manufacturing Facility, Further Strengthening Manufacturing Capabilities in the United States",
@@ -213,9 +196,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen bestätigt. Das Jahr 2035 für die 100 Mrd. US-Dollar war abgeleitet und wurde entfernt. Beim Gewinn je Aktie gilt jetzt das untere Ende der Spanne; der Kauf in Tempe ist laut 10-Q im Juli 2026 abgeschlossen.",
+    "gestrichen": [
+      "100 Mrd. US-Dollar in den USA für Forschung und Investitionen (inkl. Fabriken) im nächsten Jahrzehnt – Quelle sagt nur „over the next decade“; das Zieljahr 2035 war abgeleitet und steht nirgends"
+    ]
   }
 }

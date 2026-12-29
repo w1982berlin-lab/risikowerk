@@ -1,0 +1,151 @@
+{
+  "ticker": "9984.T",
+  "name": "SoftBank Group Corp.",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Verschuldungsquote (LTV: Netto-Schulden zu Wert der Beteiligungen) normalerweise unter 25 % halten (jährlich)",
+      "kategorie": "schulden",
+      "kennzahl": "LTV",
+      "zielwert": "unter 25 % (Obergrenze 35 %)",
+      "zahl": 25,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "30.09.2026: 17,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Am 30.09.2026 lag der LTV bei 17,0 %; die 40-Mrd.-USD-Brückenfinanzierung wurde vorzeitig zurückgezahlt.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "was": "KI-Rechenzentren in Frankreich: 3,1 GW der geplanten 5 GW bis 2031",
+      "kategorie": "ki",
+      "kennzahl": "Rechenzentrums-Leistung Frankreich",
+      "zielwert": "3,1 GW",
+      "zahl": 3.1,
+      "einheit": "GW",
+      "zieljahr": 2031,
+      "ausgang": "Dunkirk (1,3 GW) und Bosquel (1,0 GW) mit staatlicher Schnell-Genehmigung",
+      "status": "unklar",
+      "status_grund": "Entwicklung und Genehmigungen laufen; noch kein Abnehmer festgelegt.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "was": "Mindestens 2 Jahre Anleihe-Rückzahlungen als Bargeld halten (jährlich)",
+      "kategorie": "schulden",
+      "kennzahl": "Bargeld-Reserve",
+      "zielwert": "mind. 2 Jahre Anleihe-Tilgungen",
+      "zahl": 2,
+      "einheit": "Jahre",
+      "zieljahr": 2027,
+      "ausgang": "Finanzpolitik unverändert (Nov. 2026)",
+      "status": "auf_kurs",
+      "status_grund": "SoftBank bestätigt die Finanzpolitik im November 2026 als unverändert.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "stufenweise",
+      "text": "SoftBank-Anteil von 1 Mrd. USD an geplanten 1,85 Mrd. USD für KI-Infrastruktur in Malaysia (mit Grab und PETROS), noch nicht endgültig vereinbart.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Milam County, Texas",
+      "art": "rechenzentrum",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "KI-Rechenzentrum mit 753 MW IT-Leistung; Abnehmer OpenAI (15-Jahres-Vertrag).",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "PORTS-Pike, Pike County, Ohio",
+      "art": "rechenzentrum",
+      "jahr": null,
+      "status": "geplant",
+      "text": "KI-Campus mit 8,0 GW IT-Leistung in Bauvorbereitung; 20-Jahres-Vertrag mit OpenAI, NVIDIA bürgt für die ersten 4,25 GW.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Dunkirk (Dünkirchen)",
+      "art": "rechenzentrum",
+      "jahr": null,
+      "status": "geplant",
+      "text": "KI-Rechenzentrum mit 1,3 GW, staatliche Schnell-Genehmigung; Teil des Ziels 3,1 GW bis 2031.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Bosquel",
+      "art": "rechenzentrum",
+      "jahr": null,
+      "status": "geplant",
+      "text": "KI-Rechenzentrum mit 1,0 GW, staatliche Schnell-Genehmigung.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "land": "MY",
+      "ort": "Malaysia (Halbinsel und Sarawak)",
+      "art": "rechenzentrum",
+      "betrag": 1850000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "KI-Infrastruktur mit Grab und PETROS, erste Investition 1,85 Mrd. USD in Stufen; langfristig 5 GW oder mehr geplant.",
+      "quelle": {
+        "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-presentation_q2fy2026_01_en.pdf",
+        "titel": "SoftBank Group – Earnings Results Investor Briefing Q2 FY2026 (Präsentation)",
+        "datum": "2026-11-10"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Präsentation zum 2. Quartal und die übrigen Quellen geöffnet; Ziele stimmen. Gestrichen: 3 Mrd. USD für SB Energy, das ist eine Zusage von NVIDIA. Für die zwei französischen Rechenzentren nennt die Quelle kein eigenes Eröffnungsjahr.",
+    "gestrichen": [
+      "Geld-Plan: Zusage, 3,0 Mrd. USD in SB Energy zu investieren (Rechenzentrum PORTS-Pike, Ohio); davon waren 1,5 Mrd. USD schon eingezahlt. – die Zusage über 3,0 Mrd. USD stammt laut Quelle von NVIDIA, nicht von SoftBank"
+    ]
+  }
+}

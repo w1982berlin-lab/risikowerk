@@ -33,6 +33,7 @@ Die Agenten-Zentrale (Live-Ansicht der Agenten) ist nur noch ein kleiner Link ob
 | 🗺️ Nur das Länder-Radar neu bauen | `python laender.py` (`--neu`, `--offline`) |
 | ⭐ Nur die Ergebnis-Seite neu bauen (aus den gespeicherten Säulen) | `python ergebnis.py` |
 | 💶😊🔭 Eine Säule neu rechnen | `python bereich_investition.py` · `python bereich_lq.py` · `python bereich_zukunft.py` (je `--offline`) |
+| 🏢 Nur den Firmen-Radar neu bauen | `python firmen_seite.py` |
 | 🕵️ **Komplett neue Recherche** mit Agenten | in **Claude Code** `/analyse` eintippen |
 
 Danach `ausgabe/start.html` (Ergebnisse) oder `ausgabe/bericht.html` (Dashboard) doppelklicken – funktioniert auch ohne Internet.
@@ -68,6 +69,12 @@ Die Agenten sind Claude-Code-Helfer. Python selbst fragt nie eine KI. Anleitung:
 Oben ein Satz Ergebnis und drei große Karten, darunter je Säule die 23 Bereiche: Investition als Kacheln
 (Paket · MSCI World · 60/40, Ampel besser/ähnlich/schlechter), Lebensqualität und Zukunft als Rangliste
 plus Land-Auswahl (Deutschland vorgewählt) mit allen Werten, Jahr, Punkten und Quelle. Rechenweg sichtbar.
+
+### 🏢 Firmen-Radar – `ausgabe/firmen.html`
+165 große Firmen weltweit, je Firma 23 Bereiche mit Quelle. Dazu die **Pläne der Firmen** in Grafiken:
+🎯 Ziel-Fahrplan · 💶 Geld-Plan · 📅 Termine · 🏭 Neue Standorte. Skeptiker-Agenten haben
+die Pläne geprüft; was nicht belegt war, wurde gestrichen. Das **Firmen-Signal** auf der Ergebnis-Seite ist nur eine Anzeige
+und ändert keine Empfehlung. Regeln und Quellen: `docs/firmen_radar.md`.
 
 ### 📊 Dashboard – `ausgabe/bericht.html`
 Oben „Einfach erklärt“ (siehe Bild ganz oben), darunter die Abteilungen, die Zeitmaschine, Bilanz, „Gelernt“ und Profi-Details.

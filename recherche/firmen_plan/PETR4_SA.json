@@ -1,0 +1,620 @@
+{
+  "ticker": "PETR4.SA",
+  "name": "Petrobras",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Gesamtförderung 2026 von 3,3 bis 3,4 Mio. Barrel Öläquivalent pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "Öl- und Gasförderung gesamt",
+      "zielwert": "3,3–3,4 Mio. boe/Tag",
+      "zahl": 3300000,
+      "einheit": "boe pro Tag",
+      "zieljahr": 2026,
+      "ausgang": "alte Prognose 3,1 Mio. boe/Tag",
+      "status": "auf_kurs",
+      "status_grund": "Petrobras hob die Prognose im November an, weil Plattformen schneller hochfahren und P-79 früher startete.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005231/pbr20261110_6k1.htm",
+        "titel": "Petrobras updates 2026 operational and financial projections (Form 6-K, SEC)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "was": "Öl- und NGL-Förderung 2026 von 2,7 bis 2,8 Mio. Barrel pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "Öl- und NGL-Förderung",
+      "zielwert": "2,7–2,8 Mio. Barrel/Tag",
+      "zahl": 2700000,
+      "einheit": "Barrel pro Tag",
+      "zieljahr": 2026,
+      "ausgang": "alte Prognose 2,5 Mio. Barrel/Tag",
+      "status": "auf_kurs",
+      "status_grund": "Die Prognose wurde im November von 2,5 auf 2,7–2,8 Mio. Barrel pro Tag angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005231/pbr20261110_6k1.htm",
+        "titel": "Petrobras updates 2026 operational and financial projections (Form 6-K, SEC)",
+        "datum": "2026-11-10"
+      }
+    },
+    {
+      "was": "Kommerzielle Öl- und Gasförderung 2027 von 3,1 Mio. Barrel Öläquivalent pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "Kommerzielle Förderung",
+      "zielwert": "3,1 Mio. boe/Tag",
+      "zahl": 3100000,
+      "einheit": "boe pro Tag",
+      "zieljahr": 2027,
+      "ausgang": "2026 erwartet: 2,9–3,0 Mio. boe/Tag",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; 2027 sollen die großen Plattformen P-80, P-82 und P-83 starten.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Kommerzielle Förderung von 3,2 Mio. Barrel Öläquivalent pro Tag von 2028 bis 2031 halten",
+      "kategorie": "produktion",
+      "kennzahl": "Kommerzielle Förderung",
+      "zielwert": "3,2 Mio. boe/Tag",
+      "zahl": 3200000,
+      "einheit": "boe pro Tag",
+      "zieljahr": 2031,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ziel aus dem neuen Geschäftsplan vom November 2026; noch kein Zwischenstand.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Öl- und NGL-Förderung auf 2,9 Mio. Barrel pro Tag bringen und bis 2031 halten",
+      "kategorie": "produktion",
+      "kennzahl": "Öl- und NGL-Förderung",
+      "zielwert": "2,9 Mio. Barrel/Tag",
+      "zahl": 2900000,
+      "einheit": "Barrel pro Tag",
+      "zieljahr": 2031,
+      "ausgang": "2026 erwartet: 2,7–2,8 Mio.",
+      "status": "unklar",
+      "status_grund": "Ziel aus dem neuen Geschäftsplan vom November 2026; noch kein Zwischenstand.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Raffineriekapazität bis 2031 auf 2,173 Mio. Barrel pro Tag erhöhen (+360.000)",
+      "kategorie": "produktion",
+      "kennzahl": "Raffinerie-Kapazität",
+      "zielwert": "2,173 Mio. Barrel/Tag",
+      "zahl": 2173000,
+      "einheit": "Barrel pro Tag",
+      "zieljahr": 2031,
+      "ausgang": "1,813 Mio. Barrel/Tag, davon 67.000 schon 2025/2026 umgesetzt",
+      "status": "unklar",
+      "status_grund": "Ohne neue Raffinerien, nur durch Projekte in bestehenden Werken; ein Teil ist schon umgesetzt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Kapazität für schwefelarmen Diesel S-10 bis 2031 um 405.000 Barrel pro Tag erhöhen",
+      "kategorie": "produktion",
+      "kennzahl": "S-10-Diesel-Kapazität",
+      "zielwert": "+405.000 Barrel/Tag",
+      "zahl": 405000,
+      "einheit": "Barrel pro Tag",
+      "zieljahr": 2031,
+      "ausgang": "112.000 Barrel/Tag schon 2025–2026 umgesetzt",
+      "status": "auf_kurs",
+      "status_grund": "112.000 Barrel pro Tag des Zuwachses sind laut Plan schon umgesetzt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Bruttoschulden höchstens 75 Mrd. US-Dollar, Richtung 65 Mrd. US-Dollar",
+      "kategorie": "schulden",
+      "kennzahl": "Bruttoschulden",
+      "zielwert": "max. 75 Mrd. USD, Ziel 65 Mrd.",
+      "zahl": 75000000000,
+      "einheit": "USD",
+      "zieljahr": 2031,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Annahme im Geschäftsplan 2027–2031; noch kein Zwischenstand zum neuen Plan.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Durchschnittliche Gesamtkosten des geförderten Öls von 31 US-Dollar je Barrel (2027–2031)",
+      "kategorie": "marge",
+      "kennzahl": "Total Cost of Produced Oil",
+      "zielwert": "31 USD je boe",
+      "zahl": 31,
+      "einheit": "USD je boe",
+      "zieljahr": 2031,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ziel aus dem neuen Geschäftsplan vom November 2026; noch kein Zwischenstand.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Absolute Betriebsemissionen bis 2030 um 18 % senken (Basis 2015)",
+      "kategorie": "klima",
+      "kennzahl": "Betriebsemissionen absolut",
+      "zielwert": "-18 % gegenüber 2015",
+      "zahl": 18,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2015",
+      "status": "unklar",
+      "status_grund": "Ziel wurde im neuen Plan an das aktuelle Portfolio angepasst; kein Zwischenstand genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Absolute Betriebsemissionen bis 2035 um 18 bis 20 % senken (Basis 2015)",
+      "kategorie": "klima",
+      "kennzahl": "Betriebsemissionen absolut",
+      "zielwert": "-18 bis -20 % gegenüber 2015",
+      "zahl": 18,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "Basisjahr 2015",
+      "status": "unklar",
+      "status_grund": "Neues Ziel für 2035; kein Zwischenstand genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Treibhausgas-Intensität der Förderung höchstens 15 kg CO2e je Barrel bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "E&P-Emissionsintensität",
+      "zielwert": "15 kgCO2e/boe",
+      "zahl": 15,
+      "einheit": "kgCO2e/boe",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Soll bis 2035 gehalten werden; kein Zwischenstand genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Treibhausgas-Intensität der Raffinerien 35 kg CO2e/CWT bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "Raffinerie-Emissionsintensität",
+      "zielwert": "35 kgCO2e/CWT",
+      "zahl": 35,
+      "einheit": "kgCO2e/CWT",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Bis 2035 soll sie auf 33–34 kg sinken; kein Zwischenstand genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "was": "Betriebsemissionen bis 2050 neutral (Netto-Null), Methan fast null bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "Betriebsemissionen",
+      "zielwert": "neutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Petrobras bestätigt das Ziel im Plan; kein Zwischenstand genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 122000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "2027–2031",
+      "text": "Petrobras plant von 2027 bis 2031 Investitionen von 122 Mrd. US-Dollar, davon 113 Mrd. für beschlossene Projekte.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 83000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "2027–2031",
+      "text": "Davon 83 Mrd. US-Dollar für Öl- und Gasförderung (beschlossene Projekte), 60 % im Vorsalz.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "2027–2031",
+      "text": "10 Mrd. US-Dollar für die Suche nach neuen Feldern, rund 50 Bohrungen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 23000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "2027–2031",
+      "text": "23 Mrd. US-Dollar für Raffinerien, Transport, Vertrieb, Dünger und Chemie.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 13500000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "2027–2031",
+      "text": "Rund 13,5 Mrd. US-Dollar für die Energiewende (u. a. Biokraftstoffe, Wind, Solar, CO2-Senkung).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 2000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "2027–2031",
+      "text": "2 Mrd. US-Dollar für Forschung, Entwicklung und Innovation zur Energiewende.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 11000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "bis 2031",
+      "text": "Rund 11 Mrd. US-Dollar für den Rückbau alter Förderanlagen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": 55000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "zeitraum": "2027–2031",
+      "text": "Petrobras erwartet 55 bis 60 Mrd. US-Dollar ordentliche Dividenden in fünf Jahren.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "art": "dividende",
+      "betrag": 15300000000,
+      "waehrung": "BRL",
+      "jahr": 2027,
+      "zeitraum": "Februar und März 2027",
+      "text": "Vorab-Ausschüttung für 2026 von 15,3 Mrd. Real (1,18732774 Real je Aktie) in zwei Raten.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005496/pbr20261210_6k.htm",
+        "titel": "Petrobras informs about the form of distribution of remuneration to shareholders related to 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-12-10"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-22",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Erste Rate der Ausschüttung: 0,59366387 Real je Aktie (Zinsen auf Eigenkapital)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005496/pbr20261210_6k.htm",
+        "titel": "Petrobras informs about the form of distribution of remuneration to shareholders related to 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "datum": "2027-03-22",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Zweite Rate der Ausschüttung: 0,59366387 Real je Aktie",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005496/pbr20261210_6k.htm",
+        "titel": "Petrobras informs about the form of distribution of remuneration to shareholders related to 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "datum": "2027-06-30",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Ende der verlängerten Prüfzeit für die Preisstrategie bei Diesel und Benzin",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005600/pbr20261222_6k1.htm",
+        "titel": "Petrobras approves temporary extension of the measurement period for its Commercial Strategy for Diesel and Gasoline (Form 6-K, SEC)",
+        "datum": "2026-12-22"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "BR",
+      "ort": "Feld Búzios (Santos-Becken) – P-80",
+      "art": "energie",
+      "betrag": 6500000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Förderplattform für 225.000 Barrel pro Tag; auf dem Weg nach Brasilien, Start 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Feld Búzios (Santos-Becken) – P-82",
+      "art": "energie",
+      "betrag": 7200000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Förderplattform für 225.000 Barrel pro Tag; auf dem Weg nach Brasilien, Start 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Feld Búzios (Santos-Becken) – P-83",
+      "art": "energie",
+      "betrag": 6400000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Förderplattform für 225.000 Barrel pro Tag im Bau, Start 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Raia Manta und Raia Pintada – FPSO Raia",
+      "art": "energie",
+      "betrag": 2900000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Förderplattform für 126.000 Barrel pro Tag (Petrobras-Anteil 30 %), Start 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Feld Atapu – P-84",
+      "art": "energie",
+      "betrag": 6400000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Förderplattform für 225.000 Barrel pro Tag im Bau, Start 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Raffinerie Abreu e Lima (RNEST) – Train 2",
+      "art": "werk",
+      "betrag": 2000000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Zweite Anlage der Raffinerie, +130.000 Barrel pro Tag Verarbeitung, Start 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Feld Sépia – P-85",
+      "art": "energie",
+      "betrag": 4700000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "status": "im_bau",
+      "text": "Förderplattform für 225.000 Barrel pro Tag im Bau, Start 2030.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "SEAP 2 (Tiefwasser vor Sergipe) – P-87",
+      "art": "energie",
+      "betrag": 6800000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "status": "im_bau",
+      "text": "Förderplattform für 120.000 Barrel pro Tag im Bau, Start 2030.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "SEAP 1 (Tiefwasser vor Sergipe) – P-81",
+      "art": "energie",
+      "betrag": 5500000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "status": "im_bau",
+      "text": "Förderplattform für 120.000 Barrel pro Tag, Start 2031 oder später.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm",
+        "titel": "Petrobras Performance Report 3Q26 (Form 6-K, SEC)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Feld Albacora (Campos-Becken) – P-88",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2031,
+      "status": "geplant",
+      "text": "Neue Plattform von Yinson für bis zu 120.000 Barrel pro Tag ersetzt P-31 und P-25; Start 2031.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005610/pbr20261223_6k1.htm",
+        "titel": "Petrobras signs contract for construction of an FPSO for the revitalization of the Albacora field (Form 6-K, SEC)",
+        "datum": "2026-12-23"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Raffinerie REDUC – Boaventura-Komplex",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Neue Anlagen für mehr Diesel S-10, Kerosin und Grundöle; Start 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Düngerwerk UFN-III",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Stickstoff-Düngerwerk mit 2.200 t Ammoniak und 3.600 t Harnstoff pro Tag; Start 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Raffinerie RPBC – HEFA-Anlage",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Anlage für erneuerbaren Diesel und Flugkraftstoff aus Pflanzen- und Tierfetten; Start 2030.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005380/pbr20261123_6k1.htm",
+        "titel": "Petrobras approves Business Plan 2027–2031 (Form 6-K, SEC)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "land": "BR",
+      "ort": "Bahia (Windpark mit EDF)",
+      "art": "energie",
+      "betrag": 1200000000,
+      "waehrung": "BRL",
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Windpark mit 167,4 MW für Transpetro, Investitionsentscheid gefallen, Betrieb ab 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005612/pbr20261223_6k2.htm",
+        "titel": "Petrobras and EDF power solutions sign partnership to build a wind power plant in Bahia (Form 6-K, SEC)",
+        "datum": "2026-12-23"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen (Form 6-K bei der SEC) geöffnet, Zahlen bestätigt. Korrigiert: unteres Ende der Spannen bei Förderung 2026 und Emissionen 2035; nicht belegte Angabe zu 45 % des freien Cashflows entfernt.",
+    "gestrichen": [
+      "Geld-Plan: Investitionen 2026 von 24 bis 25,5 Mrd. USD – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt",
+      "Termin: Start der Plattformen P-80, P-82, P-83 – nur das Jahr 2027 bekannt, kein Monat oder Quartal (bleiben als Standorte)"
+    ]
+  }
+}

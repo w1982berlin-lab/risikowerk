@@ -1,0 +1,146 @@
+{
+  "ticker": "C",
+  "name": "Citigroup",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Rendite auf das materielle Eigenkapital (RoTCE) 2026 über 11 %",
+      "kategorie": "rendite",
+      "kennzahl": "RoTCE",
+      "zielwert": "über 11 % (ursprünglich 10–11 %)",
+      "zahl": 11,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "ursprüngliches Ziel 10–11 %",
+      "status": "auf_kurs",
+      "status_grund": "Citi erwartet laut Finanzchef, das ursprüngliche Jahresziel zu übertreffen.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-sees-2026-returns-above-041209056.html",
+        "titel": "Citigroup Sees 2026 Returns Above 11% as Restructuring Gains Traction (MarketBeat via Yahoo Finance, Aussagen des Finanzchefs auf einer Konferenz)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "was": "RoTCE 2027 im Bereich 11 bis 13 %",
+      "kategorie": "rendite",
+      "kennzahl": "RoTCE",
+      "zielwert": "11–13 %",
+      "zahl": 11,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "2026: über 11 % erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Laut Finanzchef sollen die Renditen 2027 innerhalb der Spanne weiter steigen.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-sees-2026-returns-above-041209056.html",
+        "titel": "Citigroup Sees 2026 Returns Above 11% as Restructuring Gains Traction (MarketBeat via Yahoo Finance, Aussagen des Finanzchefs auf einer Konferenz)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "was": "RoTCE 2028 in der oberen Hälfte von 11 bis 13 %",
+      "kategorie": "rendite",
+      "kennzahl": "RoTCE",
+      "zielwert": "obere Hälfte von 11–13 %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2027: 11–13 %",
+      "status": "unklar",
+      "status_grund": "Bis 2028 ist es noch weit; Citi zieht dafür Investitionen vor.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-sees-2026-returns-above-041209056.html",
+        "titel": "Citigroup Sees 2026 Returns Above 11% as Restructuring Gains Traction (MarketBeat via Yahoo Finance, Aussagen des Finanzchefs auf einer Konferenz)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "was": "Kosten-Ertrags-Verhältnis 2026 unter 60 %",
+      "kategorie": "marge",
+      "kennzahl": "Efficiency Ratio",
+      "zielwert": "unter 60 %",
+      "zahl": 60,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Ziel im Dezember bestätigt",
+      "status": "auf_kurs",
+      "status_grund": "Citi bestätigte das Ziel im Dezember auf einer Konferenz.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-sees-2026-returns-above-041209056.html",
+        "titel": "Citigroup Sees 2026 Returns Above 11% as Restructuring Gains Traction (MarketBeat via Yahoo Finance, Aussagen des Finanzchefs auf einer Konferenz)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "was": "Zinsüberschuss ohne Handel 2026 wächst um 6 bis 7 %",
+      "kategorie": "umsatz",
+      "kennzahl": "Net Interest Income ex Markets",
+      "zielwert": "+6 bis 7 %",
+      "zahl": 6,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Prognose verbessert",
+      "status": "auf_kurs",
+      "status_grund": "Citi nannte die Spanne im Dezember auf einer Konferenz.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-sees-2026-returns-above-041209056.html",
+        "titel": "Citigroup Sees 2026 Returns Above 11% as Restructuring Gains Traction (MarketBeat via Yahoo Finance, Aussagen des Finanzchefs auf einer Konferenz)",
+        "datum": "2026-12-09"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Citi will Banamex (Mexiko) Anfang 2027 aus der Bilanz nehmen (Entkonsolidierung)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm",
+        "titel": "Citigroup 10-Q für Q3 2026 (SEC)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "datum": "2027-01-14",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026 (Telefonkonferenz 11:00 Uhr New Yorker Zeit)",
+      "quelle": {
+        "url": "https://www.citigroup.com/global/investors",
+        "titel": "Citi Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-13",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.citigroup.com/global/investors",
+        "titel": "Citi Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-07-13",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal 2027",
+      "quelle": {
+        "url": "https://www.citigroup.com/global/investors",
+        "titel": "Citi Investor Relations – Upcoming Events",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen und Termine bestätigt. Die Jahre 2027 und 2028 zum RoTCE-Ziel stehen nur bei MarketBeat (gibt Aussagen des Finanzchefs wieder); die Citi-Mitteilung vom 13.10.2026 nennt 11–13 % nur als kurzfristiges Ziel ohne Jahr.",
+    "gestrichen": []
+  }
+}

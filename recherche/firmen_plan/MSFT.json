@@ -1,0 +1,318 @@
+{
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Azure wächst im 2. Geschäftsquartal 2027 um 49 bis 50 % (ohne Währungseffekte)",
+      "kategorie": "wachstum",
+      "kennzahl": "Azure-Umsatzwachstum",
+      "zielwert": "49–50 %",
+      "zahl": 49,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Ausblick vom 28.10.2026 für Okt.–Dez. 2026",
+      "status": "unklar",
+      "status_grund": "Zahlen für das Quartal kommen erst Ende Januar 2027; laut Microsoft ist die Nachfrage größer als das Angebot.",
+      "quelle": {
+        "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+        "titel": "Microsoft FY27 Q1 Earnings Conference Call (Microsoft Investor Relations)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Im Geschäftsjahr 2027 weiter positiven freien Cashflow erzielen",
+      "kategorie": "gewinn",
+      "kennzahl": "Freier Cashflow",
+      "zielwert": "positiv",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "GJ2027 begann stark",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal lag der freie Cashflow trotz sehr hoher Investitionen bei 18,6 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+        "titel": "Microsoft FY27 Q1 Earnings Conference Call (Microsoft Investor Relations)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "CO2-negativ: mehr CO2 entfernen als ausstoßen",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Bilanz",
+      "zielwert": "negativ",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "100 % des Stromverbrauchs mit Ökostrom ausgeglichen",
+      "status": "unklar",
+      "status_grund": "Ökostrom-Ziel erreicht, aber die Seite nennt keinen aktuellen Stand der Gesamtemissionen.",
+      "quelle": {
+        "url": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability",
+        "titel": "Sustainability – Microsoft Corporate Responsibility",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Wasser-positiv: mehr Wasser zurückgeben als entnehmen",
+      "kategorie": "klima",
+      "kennzahl": "Wasserbilanz",
+      "zielwert": "positiv",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "über 14,2 Mio. m³ Wasser zurückgegeben",
+      "status": "auf_kurs",
+      "status_grund": "Erstmals wurde mehr Wasser zurückgegeben als Microsoft weltweit entnimmt.",
+      "quelle": {
+        "url": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability",
+        "titel": "Sustainability – Microsoft Corporate Responsibility",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Null Abfall (zero waste)",
+      "kategorie": "klima",
+      "kennzahl": "Abfall",
+      "zielwert": "null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "92 % der Server und Bauteile wiederverwendet oder recycelt",
+      "status": "auf_kurs",
+      "status_grund": "Das 90-%-Ziel für Server-Recycling wurde das zweite Jahr in Folge übertroffen.",
+      "quelle": {
+        "url": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability",
+        "titel": "Sustainability – Microsoft Corporate Responsibility",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Eine Million Menschen in den VAE in KI schulen",
+      "kategorie": "sonstiges",
+      "kennzahl": "geschulte Personen VAE",
+      "zielwert": "1.000.000",
+      "zahl": 1000000,
+      "einheit": "Personen",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Microsoft schreibt (Nov. 2025), man sei auf gutem Weg, das Ziel zu erreichen und zu übertreffen.",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/11/03/microsofts-15-2-billion-usd-investment-in-the-uae/",
+        "titel": "Microsoft's $15.2 billion USD investment in the UAE (Microsoft On the Issues)",
+        "datum": "2025-11-03"
+      }
+    },
+    {
+      "was": "250.000 Kanadier sollen KI-Zertifikate erwerben",
+      "kategorie": "sonstiges",
+      "kennzahl": "KI-Zertifikate Kanada",
+      "zielwert": "250.000",
+      "zahl": 250000,
+      "einheit": "Personen",
+      "zieljahr": 2026,
+      "ausgang": "Zusage Dezember 2025",
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand veröffentlicht.",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/12/09/microsoft-deepens-its-commitment-to-canada-with-landmark-19b-ai-investment/",
+        "titel": "Microsoft Deepens Its Commitment to Canada with Landmark $19B AI Investment (Microsoft On the Issues)",
+        "datum": "2025-12-09"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 50000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Q2 Geschäftsjahr 2027 (Okt.–Dez. 2026)",
+      "text": "Investitionen (Capex) von über 50 Mrd. Dollar im Quartal; für das zweite Halbjahr erwartet Microsoft noch höhere Ausgaben.",
+      "quelle": {
+        "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+        "titel": "Microsoft FY27 Q1 Earnings Conference Call (Microsoft Investor Relations)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 37700000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Programm ohne Enddatum (seit April 2025)",
+      "text": "Verbleibend 37,7 Mrd. Dollar aus dem 60-Mrd.-Rückkaufprogramm (Stand 30.09.2026).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+        "titel": "Microsoft Form 10-Q, Quartal bis 30.09.2026 (SEC)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 30000000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "2025 bis 2028",
+      "text": "30 Mrd. Dollar für KI-Infrastruktur und Betrieb in Großbritannien, davon 15 Mrd. Dollar Investitionen in Cloud- und KI-Rechenzentren.",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/09/16/microsoft-30-billion-uk-ai-future/",
+        "titel": "Microsoft invests $30 billion in UK to power AI future (Microsoft On the Issues)",
+        "datum": "2025-09-16"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 7900000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "zeitraum": "2026 bis 2029",
+      "text": "Mehr als 7,9 Mrd. Dollar Ausgaben in den VAE von 2026 bis Ende 2029 (Teil der Gesamtzusage von 15,2 Mrd. Dollar seit 2023).",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/11/03/microsofts-15-2-billion-usd-investment-in-the-uae/",
+        "titel": "Microsoft's $15.2 billion USD investment in the UAE (Microsoft On the Issues)",
+        "datum": "2025-11-03"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 7500000000,
+      "waehrung": "CAD",
+      "jahr": 2027,
+      "zeitraum": "2026 bis 2027",
+      "text": "Mehr als 7,5 Mrd. kanadische Dollar in den nächsten zwei Jahren (Teil von 19 Mrd. CAD 2023–2027).",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/12/09/microsoft-deepens-its-commitment-to-canada-with-landmark-19b-ai-investment/",
+        "titel": "Microsoft Deepens Its Commitment to Canada with Landmark $19B AI Investment (Microsoft On the Issues)",
+        "datum": "2025-12-09"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 17500000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "zeitraum": "2026 bis 2029",
+      "text": "17,5 Mrd. Dollar über vier Jahre für Cloud, KI-Infrastruktur, Schulungen und Betrieb in Indien.",
+      "quelle": {
+        "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+        "titel": "Microsoft invests US$17.5 billion in India to drive AI diffusion at population scale (Microsoft Source Asia)",
+        "datum": "2025-12-09"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 4000000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "drei Jahre ab September 2025",
+      "text": "Weitere 4 Mrd. Dollar für das zweite Rechenzentrum in Wisconsin; zusammen dort über 7 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+        "titel": "Made in Wisconsin: The world's most powerful AI datacenter (Microsoft On the Issues)",
+        "datum": "2025-09-18"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Mount Pleasant, Wisconsin (Fairwater, 1. Rechenzentrum)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "KI-Rechenzentrum Fairwater: fertig gebaut und laut Microsoft seit Juni 2026 voll in Betrieb, mit fast 550 Vollzeitkräften.",
+      "quelle": {
+        "url": "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
+        "titel": "Microsoft completes construction on first datacenter facility in Mount Pleasant, Wisconsin",
+        "datum": "2026-06-23"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Mount Pleasant, Wisconsin (2. Rechenzentrum)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Zweites Rechenzentrum direkt daneben: Fundamente und Stahlbau laufen, Fertigstellung für 2028 geplant.",
+      "quelle": {
+        "url": "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
+        "titel": "Microsoft completes construction on first datacenter facility in Mount Pleasant, Wisconsin",
+        "datum": "2026-06-23"
+      }
+    },
+    {
+      "land": "IN",
+      "ort": "Hyderabad, Telangana",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neue Cloud-Region India South Central mit drei Verfügbarkeitszonen, seit 6. August 2026 in Betrieb.",
+      "quelle": {
+        "url": "https://news.microsoft.com/source/asia/features/microsofts-newest-india-datacenter-region-goes-live-to-power-the-countrys-ai-economy-and-enable-frontier-firms/",
+        "titel": "Microsoft's newest India datacenter region goes live (Microsoft Source Asia)",
+        "datum": "2026-08-06"
+      }
+    },
+    {
+      "land": "NL",
+      "ort": "Amsterdam-Sloterdijk",
+      "art": "rechenzentrum",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "KI-Rechenzentrum, gebaut von Pure Data Centres für Microsoft, über 1 Mrd. Dollar; im November 2026 von Aktivisten besetzt.",
+      "quelle": {
+        "url": "https://www.livemint.com/companies/news/microsofts-1-billion-amsterdam-data-centre-project-faces-protests-over-ai-infrastructure-costs-details-inside-11794048139305.html",
+        "titel": "Microsoft's $1 billion Amsterdam data centre project faces protests (Mint/Reuters)",
+        "datum": "2026-11-07"
+      }
+    },
+    {
+      "land": "GB",
+      "ort": "Großbritannien (mit Nscale)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Cloud- und KI-Rechenzentren, darunter der größte Supercomputer des Landes mit über 23.000 NVIDIA-Chips; die 15 Mrd. Dollar sind Teil der 30 Mrd. Dollar im Geld-Plan.",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/09/16/microsoft-30-billion-uk-ai-future/",
+        "titel": "Microsoft invests $30 billion in UK to power AI future (Microsoft On the Issues)",
+        "datum": "2025-09-16"
+      }
+    },
+    {
+      "land": "CA",
+      "ort": "Kanada",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Neue Rechenzentrums-Kapazität soll ab dem zweiten Halbjahr 2026 ans Netz gehen.",
+      "quelle": {
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/12/09/microsoft-deepens-its-commitment-to-canada-with-landmark-19b-ai-investment/",
+        "titel": "Microsoft Deepens Its Commitment to Canada with Landmark $19B AI Investment (Microsoft On the Issues)",
+        "datum": "2025-12-09"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen geprüft. Fairwater 1 war veraltet: seit Juni 2026 in Betrieb. Fairwater 2 ist im Bau statt geplant; die 4 Mrd. USD stehen jetzt im Geld-Plan. Großbritannien: 15 Mrd. USD sind Teil der 30 Mrd. USD, Betrag beim Standort entfernt (doppelt). Amsterdam: Microsoft als Nutzer nur durch Presse (Mint/Reuters) belegt; der Bauherr Pure DC bestätigt den Bau und über 1 Mrd. Euro, nennt Microsoft aber nicht. VAE und Kanada: Stand Ende 2025.",
+    "gestrichen": []
+  }
+}

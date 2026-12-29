@@ -1,0 +1,141 @@
+{
+  "ticker": "COP",
+  "name": "ConocoPhillips",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Freien Cashflow bis 2029 um 7 Mrd. USD steigern (Free-Cashflow-Sprung)",
+      "kategorie": "gewinn",
+      "kennzahl": "Zusätzlicher freier Cashflow",
+      "zielwert": "+7 Mrd. USD",
+      "zahl": 7000000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "Q3 2026: Cash aus dem Geschäft 7,2 Mrd. USD im Quartal",
+      "status": "auf_kurs",
+      "status_grund": "Der Chef sagte am 5.11.2026, man bleibe auf Kurs für den 7-Mrd.-USD-Sprung bis 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+        "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Rund 45 % des operativen Cashflows 2026 an die Aktionäre zurückgeben",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Anteil Ausschüttung am CFO",
+      "zielwert": "ca. 45 %",
+      "zahl": 45,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 3,4 Mrd. USD ausgeschüttet bei 7,2 Mrd. USD CFO",
+      "status": "auf_kurs",
+      "status_grund": "Laut Zahlen vom 5.11.2026 ist die Firma auf Kurs für 45 % Rückgabe im Jahr 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+        "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Ölfeld Willow in Alaska: erstes Öl Anfang 2029",
+      "kategorie": "produktion",
+      "kennzahl": "Erstes Öl Willow",
+      "zielwert": "Anfang 2029",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2029,
+      "ausgang": "Modulbau zu über 75 % fertig",
+      "status": "auf_kurs",
+      "status_grund": "Laut Zahlen vom 5.11.2026 ist die Fertigung der Module zu über 75 % erledigt und das Projekt auf Kurs.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+        "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Förderung im 4. Quartal 2026 von 2,32 bis 2,36 Mio. Barrel Öläquivalent pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "Förderung Q4 2026",
+      "zielwert": "2,32–2,36 Mio. boe/Tag",
+      "zahl": 2320000,
+      "einheit": "Barrel Öläquivalent pro Tag",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 2,302 Mio. boe/Tag",
+      "status": "unklar",
+      "status_grund": "Das Quartal endet am 31.12.2026; Förderung in Katar ist wegen des Nahost-Konflikts eingeschränkt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105x8kexx991.htm",
+        "titel": "ConocoPhillips announces third-quarter 2026 results and increases quarterly ordinary dividend by 11% (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Kostensenkungen und Margenverbesserungen von über 1 Mrd. USD pro Jahr bis Ende 2026",
+      "kategorie": "marge",
+      "kennzahl": "Kosteneinsparung (Run-Rate)",
+      "zielwert": "> 1 Mrd. USD pro Jahr",
+      "zahl": 1000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "angekündigt im 2. Halbjahr 2025",
+      "status": "unklar",
+      "status_grund": "Im 10-Q vom 5.11.2026 wird das Ziel bestätigt, aber kein erreichter Betrag genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm",
+        "titel": "ConocoPhillips Quarterly Report Form 10-Q for quarter ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Verkäufe von Randgeschäften für 5 Mrd. USD bis Ende 2026",
+      "kategorie": "sonstiges",
+      "kennzahl": "Erlöse aus Verkäufen",
+      "zielwert": "5 Mrd. USD",
+      "zahl": 5000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Ziel aus dem 3. Quartal 2025",
+      "status": "erreicht",
+      "status_grund": "Nach dem Verkauf von Lower-48-Anteilen für ca. 1,7 Mrd. USD im 3. Quartal 2026 ist das Ziel erreicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm",
+        "titel": "ConocoPhillips Quarterly Report Form 10-Q for quarter ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-02-04",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026 und Ausblick 2027 (vor Börsenstart, Telefonkonferenz 12:00 Uhr US-Ostküste)",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/conocophillips-hold-fourth-quarter-earnings-170000867.html",
+        "titel": "ConocoPhillips to hold fourth-quarter earnings conference call on Thursday, Feb. 4 (Business Wire via Yahoo Finance)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Verkauf des Norwegen-Geschäfts und des Teesside-Terminals an Vår Energi (4,425 Mrd. USD) soll bis Ende des 1. Quartals 2027 abgeschlossen sein",
+      "quelle": {
+        "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/",
+        "titel": "ConocoPhillips announces agreement to sell Norway business and Teesside asset to Vår Energi",
+        "datum": "2026-11-23"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Korrigiert: Verkaufsziel lautet 5 Mrd. USD, nicht über 5 Mrd. USD.",
+    "gestrichen": []
+  }
+}

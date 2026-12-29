@@ -1,0 +1,104 @@
+{
+  "ticker": "APH",
+  "name": "Amphenol",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 von 36,9 bis 37,1 Mrd. Dollar (rund +60 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz",
+      "zielwert": "36,9–37,1 Mrd. USD",
+      "zahl": 36.9,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "Q4 2026: 10,3 bis 10,5 Mrd. Dollar erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal lag der Umsatz mit 10,2 Mrd. Dollar (+65 %) über dem oberen Ende der eigenen Prognose.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+        "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 2,82 bis 2,84 Dollar (rund +70 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigter Gewinn je Aktie",
+      "zielwert": "2,82–2,84 USD",
+      "zahl": 2.82,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q4 2026: 0,81 bis 0,83 Dollar erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Der bereinigte Gewinn je Aktie stieg im 3. Quartal um 74 % auf 0,80 Dollar und übertraf die eigene Prognose.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+        "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Rückkauf-Programm von 4 Mrd. Dollar über drei Jahre (2027 bis 2029)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf",
+      "zielwert": "4 Mrd. USD",
+      "zahl": 4,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2029,
+      "ausgang": "altes 2-Mrd.-Programm soll bis Ende 2026 fertig sein",
+      "status": "unklar",
+      "status_grund": "Das neue Programm startet erst am 1. Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+        "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 4000000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "zeitraum": "3 Jahre ab 01.01.2027",
+      "text": "Neues Aktienrückkauf-Programm über 4 Mrd. Dollar für drei Jahre, gültig ab 1. Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+        "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-13",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der um 20 % erhöhten Quartalsdividende von 0,15 Dollar je Aktie",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+        "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der Übernahme von Dexgreen im 1. Quartal 2027 erwartet",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926119421/aph-ex99d1.htm",
+        "titel": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quelle geöffnet, alle Zahlen und Termine bestätigt. Korrigiert: Jahr des Rückkaufs auf 2029 (Ende der drei Jahre).",
+    "gestrichen": []
+  }
+}

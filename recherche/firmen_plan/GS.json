@@ -4,40 +4,6 @@
   "stand": "2026-12-29",
   "ziele": [
     {
-      "was": "Eigenkapitalrendite (ROE) im Durchschnitt über den Konjunkturzyklus im mittleren Zehnerbereich (14-16 %)",
-      "kategorie": "rendite",
-      "kennzahl": "ROE (über den Zyklus)",
-      "zielwert": "14-16 % (ROTE 15-17 %)",
-      "zahl": 15,
-      "einheit": "%",
-      "zieljahr": 2026,
-      "ausgang": "2025: ROE 15,0 %",
-      "status": "erreicht",
-      "status_grund": "In den ersten 9 Monaten 2026 lag die Eigenkapitalrendite bei 20,7 %.",
-      "quelle": {
-        "url": "https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q4-earnings-results-presentation.pdf",
-        "titel": "Goldman Sachs Fourth Quarter 2025 Earnings Results Presentation (Firmwide through-the-cycle targets)",
-        "datum": "2026-01-15"
-      }
-    },
-    {
-      "was": "Kosten-Ertrags-Quote (Efficiency Ratio) über den Zyklus bei etwa 60 %",
-      "kategorie": "marge",
-      "kennzahl": "Efficiency Ratio (über den Zyklus)",
-      "zielwert": "ca. 60 %",
-      "zahl": 60,
-      "einheit": "%",
-      "zieljahr": 2026,
-      "ausgang": "Ziel laut Präsentation vom Januar 2026",
-      "status": "erreicht",
-      "status_grund": "In den ersten 9 Monaten 2026 lag die Kosten-Ertrags-Quote bei 59,4 %.",
-      "quelle": {
-        "url": "https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q4-earnings-results-presentation.pdf",
-        "titel": "Goldman Sachs Fourth Quarter 2025 Earnings Results Presentation (Firmwide through-the-cycle targets)",
-        "datum": "2026-01-15"
-      }
-    },
-    {
       "was": "Verwaltetes Vermögen in alternativen Anlagen (Alternatives AUS) bis 2030 auf 750 Mrd. USD steigern",
       "kategorie": "wachstum",
       "kennzahl": "Alternatives AUS",
@@ -55,16 +21,16 @@
       }
     },
     {
-      "was": "Jährlich 75-100 Mrd. USD neue Kundengelder für alternative Anlagen einsammeln",
+      "was": "Jedes Jahr 75-100 Mrd. USD neue Kundengelder für alternative Anlagen einsammeln (jährlich)",
       "kategorie": "wachstum",
       "kennzahl": "Alternatives Fundraising pro Jahr",
       "zielwert": "75-100 Mrd. USD pro Jahr",
       "zahl": 75000000000,
       "einheit": "USD",
-      "zieljahr": 2026,
+      "zieljahr": 2027,
       "ausgang": "2025: 115 Mrd. USD",
-      "status": "erreicht",
-      "status_grund": "Bis zum 3. Quartal 2026 wurden schon 122 Mrd. USD eingesammelt.",
+      "status": "auf_kurs",
+      "status_grund": "2026 wurden bis zum 3. Quartal schon 122 Mrd. USD eingesammelt, mehr als die Jahres-Spanne.",
       "quelle": {
         "url": "https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2026-q3-earnings-results-presentation.pdf",
         "titel": "Goldman Sachs Third Quarter 2026 Earnings Results Presentation",
@@ -72,13 +38,13 @@
       }
     },
     {
-      "was": "Gebühren aus alternativen Anlagen jedes Jahr zweistellig steigern",
+      "was": "Gebühren aus alternativen Anlagen jedes Jahr zweistellig steigern (jährlich)",
       "kategorie": "wachstum",
       "kennzahl": "Wachstum Verwaltungs- und sonstige Gebühren Alternatives",
       "zielwert": "zweistellig pro Jahr",
       "zahl": 10,
       "einheit": "%",
-      "zieljahr": 2026,
+      "zieljahr": 2027,
       "ausgang": "Ziel laut Präsentation vom Januar 2026",
       "status": "auf_kurs",
       "status_grund": "Im 3. Quartal 2026 stiegen diese Gebühren um 43 % auf 860 Mio. USD.",
@@ -89,53 +55,19 @@
       }
     },
     {
-      "was": "Vermögensverwaltung: langfristige gebührenpflichtige Netto-Zuflüsse jedes Jahr um etwa 5 % steigern",
+      "was": "Vermögensverwaltung: langfristige gebührenpflichtige Netto-Zuflüsse jedes Jahr um etwa 5 % steigern (jährlich)",
       "kategorie": "kunden",
       "kennzahl": "Wachstum langfristige Netto-Zuflüsse Wealth Management",
       "zielwert": "ca. 5 % pro Jahr",
       "zahl": 5,
       "einheit": "%",
-      "zieljahr": 2026,
+      "zieljahr": 2027,
       "ausgang": "Neues Ziel im Januar 2026",
       "status": "unklar",
-      "status_grund": "Im 3. Quartal 2026 flossen 47 Mrd. USD netto in die Vermögensverwaltung, eine Wachstumsrate nennt die Bank nicht.",
+      "status_grund": "Im 3. Quartal 2026 kamen über den Kundenkanal Vermögensverwaltung 47 Mrd. USD netto dazu, eine Wachstumsrate nennt die Bank nicht.",
       "quelle": {
         "url": "https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q4-earnings-results-presentation.pdf",
         "titel": "Goldman Sachs Fourth Quarter 2025 Earnings Results Presentation (New wealth management target)",
-        "datum": "2026-01-15"
-      }
-    },
-    {
-      "was": "Vermögens- und Fondsverwaltung (AWM): Vorsteuermarge mittelfristig etwa 30 % (kein Zieljahr, Stand 2026; altes Ziel Mitte 20 %)",
-      "kategorie": "marge",
-      "kennzahl": "AWM-Vorsteuermarge",
-      "zielwert": "ca. 30 %",
-      "zahl": 30,
-      "einheit": "%",
-      "zieljahr": 2026,
-      "ausgang": "altes Ziel: Mitte 20 %",
-      "status": "hinten",
-      "status_grund": "Laut Präsentation zum 3. Quartal 2026 lag die AWM-Vorsteuermarge in den ersten 9 Monaten bei 24 %.",
-      "quelle": {
-        "url": "https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q4-earnings-results-presentation.pdf",
-        "titel": "Goldman Sachs Fourth Quarter 2025 Earnings Results Presentation (Medium-term AWM targets)",
-        "datum": "2026-01-15"
-      }
-    },
-    {
-      "was": "Vermögens- und Fondsverwaltung (AWM): Eigenkapitalrendite mittelfristig im hohen Zehnerbereich (kein Zieljahr, Stand 2026; altes Ziel Mitte 10er)",
-      "kategorie": "rendite",
-      "kennzahl": "AWM-Eigenkapitalrendite",
-      "zielwert": "hoher Zehnerbereich (high-teens)",
-      "zahl": null,
-      "einheit": "%",
-      "zieljahr": 2026,
-      "ausgang": "altes Ziel: mittlerer Zehnerbereich",
-      "status": "hinten",
-      "status_grund": "Laut Präsentation zum 3. Quartal 2026 lag die AWM-Eigenkapitalrendite im Quartal bei 16,1 %.",
-      "quelle": {
-        "url": "https://www.goldmansachs.com/pressroom/press-releases/current/pdfs/2025-q4-earnings-results-presentation.pdf",
-        "titel": "Goldman Sachs Fourth Quarter 2025 Earnings Results Presentation (Medium-term AWM targets)",
         "datum": "2026-01-15"
       }
     }
@@ -146,8 +78,8 @@
       "betrag": 20000000000,
       "waehrung": "USD",
       "jahr": 2026,
-      "zeitraum": "Rest aus dem 40-Mrd.-USD-Programm von 2025 (Stand Sept. 2026), ohne Ablaufdatum",
-      "text": "Vom Rückkaufprogramm über 40 Mrd. USD waren Ende September 2026 noch 20 Mrd. USD übrig.",
+      "zeitraum": "verbleibender Rest aus dem 40-Mrd.-USD-Programm von 2025 (Stand Ende Sept. 2026), ohne Ablaufdatum",
+      "text": "Vom Rückkaufprogramm über 40 Mrd. USD waren Ende September 2026 noch 20 Mrd. USD verbleibend.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm",
         "titel": "The Goldman Sachs Group, Inc. Form 10-Q for the quarter ended September 30, 2026",
@@ -219,9 +151,14 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Präsentationen Q4 2025 und Q3 2026, 10-Q zum 30.09.2026, Termin-Mitteilungen und Bellevue-Meldung geöffnet; alle verbliebenen Zahlen und Termine stehen dort. Ziele ohne Zieljahr gestrichen, jährliche Ziele auf 2027 '(jährlich)' umgestellt.",
+    "gestrichen": [
+      "ROE über den Zyklus 14-16 % – kein Zieljahr (Platzhalter 2026), 'through-the-cycle'; Ausgangswert 15,0 % stand so nicht in der Quelle (dort 16,4 %)",
+      "Efficiency Ratio ca. 60 % über den Zyklus – kein Zieljahr (Platzhalter 2026)",
+      "AWM-Vorsteuermarge ca. 30 % – nur 'medium-term', kein Zieljahr",
+      "AWM-Eigenkapitalrendite hoher Zehnerbereich – nur 'medium-term', kein Zieljahr"
+    ]
   }
 }

@@ -54,11 +54,11 @@
     },
     {
       "art": "rueckkauf",
-      "betrag": 4000000000,
+      "betrag": 3980000000,
       "waehrung": "USD",
       "jahr": 2030,
       "zeitraum": "10.11.2026 bis November 2030",
-      "text": "Der Verwaltungsrat genehmigte ein neues Rückkaufprogramm über 4 Mrd. US-Dollar, das bis November 2030 läuft.",
+      "text": "Verbleibend 3,98 Mrd. US-Dollar aus dem neuen Rückkaufprogramm über 4 Mrd. US-Dollar, das bis November 2030 läuft (Stand 22.11.2026).",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
         "titel": "Costco Wholesale Corporation – Quarterly Report (Form 10-Q) for the quarter ended November 22, 2026",
@@ -81,9 +81,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "SEC-Quellen geöffnet (10-Q, Einladung zur Hauptversammlung), alle Zahlen und Termine bestätigt. Beim Rückkauf steht jetzt der noch offene Betrag.",
     "gestrichen": []
   }
 }

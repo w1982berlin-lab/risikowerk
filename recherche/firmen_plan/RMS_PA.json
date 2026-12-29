@@ -1,0 +1,201 @@
+{
+  "ticker": "RMS.PA",
+  "name": "Hermès",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Klimaziele 2030 (von der SBTi bestätigt) für Scope 1, 2 und 3 erreichen",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Ausstoß gegenüber 2018",
+      "zielwert": "SBTi-bestätigtes Ziel 2030",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Seit 2018: Scope 1 und 2 −69 % (absolut), Scope 3 −58 % (Intensität)",
+      "status": "auf_kurs",
+      "status_grund": "Laut Jahreszahlen 2025 liegt Hermès im Rahmen seiner Ziele für 2030; Scope 1 und 2 sind seit 2018 um 69 % gesunken.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-02/1770842738/hermes_20260212_pr_2025fullyearresults_va.pdf",
+        "titel": "Hermès – 2025 Full-Year Results (Pressemitteilung)",
+        "datum": "2026-02-12"
+      }
+    },
+    {
+      "was": "Neue Lederwerkstatt in Charleville-Mézières (Ardennen) bis 2027 eröffnen",
+      "kategorie": "produktion",
+      "kennzahl": "Lederwerkstätten",
+      "zielwert": "Werkstatt Nr. 26",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "25 Werkstätten (Loupes im April 2026 eröffnet)",
+      "status": "auf_kurs",
+      "status_grund": "Im Bericht zum 3. Quartal 2026 bestätigt Hermès die Eröffnung bis 2027.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+        "titel": "Hermès – Q3 2026 Revenue (Pressemitteilung)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Neue Lederwerkstatt in Colombelles (Calvados) bis 2028 eröffnen",
+      "kategorie": "produktion",
+      "kennzahl": "Lederwerkstätten",
+      "zielwert": "weitere Werkstatt",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "25 Werkstätten",
+      "status": "auf_kurs",
+      "status_grund": "Im Bericht zum 3. Quartal 2026 bestätigt.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+        "titel": "Hermès – Q3 2026 Revenue (Pressemitteilung)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Neue Lederwerkstatt in Les Andelys (Eure) bis 2030 eröffnen",
+      "kategorie": "produktion",
+      "kennzahl": "Lederwerkstätten",
+      "zielwert": "weitere Werkstatt",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "25 Werkstätten",
+      "status": "auf_kurs",
+      "status_grund": "Im Bericht zum 3. Quartal 2026 bestätigt.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+        "titel": "Hermès – Q3 2026 Revenue (Pressemitteilung)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Uhrenwerk in Le Noirmont (Schweiz) bis 2028 erweitern",
+      "kategorie": "produktion",
+      "kennzahl": "Produktionskapazität Uhren",
+      "zielwert": "Erweiterung fertig",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Ausbau läuft",
+      "status": "auf_kurs",
+      "status_grund": "Laut Bericht zum 3. Quartal 2026 geht der Ausbau weiter, Ziel bleibt 2028.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+        "titel": "Hermès – Q3 2026 Revenue (Pressemitteilung)",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-02-12",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026",
+      "quelle": {
+        "url": "https://finance.hermes.com/en/calendar/",
+        "titel": "Hermès Finance – Calendar",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-22",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Umsatz 1. Quartal 2027",
+      "quelle": {
+        "url": "https://finance.hermes.com/en/calendar/",
+        "titel": "Hermès Finance – Calendar",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-28",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027 (Beschluss über die Dividende für 2026)",
+      "quelle": {
+        "url": "https://finance.hermes.com/en/calendar/",
+        "titel": "Hermès Finance – Calendar",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "FR",
+      "ort": "Loupes (Gironde)",
+      "art": "werk",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "25. Lederwerkstatt, im April 2026 eröffnet; später rund 260 Handwerker-Stellen.",
+      "quelle": {
+        "url": "https://finance.hermes.com/fr/publications/hermes-inaugure-sa-vingt-cinquieme-maroquinerie-loupes-gironde-et-poursuit-ses/",
+        "titel": "Hermès inaugure sa vingt-cinquième maroquinerie à Loupes (Gironde) … 260 emplois",
+        "datum": "2026-04-10"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Charleville-Mézières (Ardennes)",
+      "art": "werk",
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Neue Lederwerkstatt soll bis 2027 öffnen.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+        "titel": "Hermès – Q3 2026 Revenue (Pressemitteilung)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Colombelles (Calvados)",
+      "art": "werk",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Neue Lederwerkstatt soll bis 2028 öffnen.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+        "titel": "Hermès – Q3 2026 Revenue (Pressemitteilung)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Les Andelys (Eure)",
+      "art": "werk",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Neue Lederwerkstatt soll bis 2030 öffnen.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf",
+        "titel": "Hermès – Q3 2026 Revenue (Pressemitteilung)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "land": "CH",
+      "ort": "Le Noirmont",
+      "art": "werk",
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Das Uhrenwerk wird erweitert, fertig bis 2028.",
+      "quelle": {
+        "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-07/1785260662/hermes_20260729_pr_firsthalfresults_va.pdf",
+        "titel": "Hermès – H1 2026 Results (Pressemitteilung)",
+        "datum": "2026-07-29"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet; Werkstätten, Klimawerte und Termine stimmen. Keine Änderung nötig.",
+    "gestrichen": []
+  }
+}

@@ -19,23 +19,6 @@
         "titel": "China Construction Bank – Interim Results Announcement for the Six Months Ended 30 June 2026 (HKEXnews)",
         "datum": "2026-08-28"
       }
-    },
-    {
-      "was": "CO2-Neutralität als Pilot für 195 Bürogebäude (nach 75 Gebäuden im Jahr 2025)",
-      "kategorie": "klima",
-      "kennzahl": "CO2-neutrale Bürogebäude",
-      "zielwert": "195 Gebäude",
-      "zahl": 195,
-      "einheit": "Gebäude",
-      "zieljahr": 2026,
-      "ausgang": "2025: 75 Bürogebäude CO2-neutral",
-      "status": "auf_kurs",
-      "status_grund": "Im 1. Halbjahr 2026 kauften die Pilotgebäude wie geplant Ökostrom am Strommarkt.",
-      "quelle": {
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800783.pdf",
-        "titel": "China Construction Bank – Interim Results Announcement for the Six Months Ended 30 June 2026 (HKEXnews)",
-        "datum": "2026-08-28"
-      }
     }
   ],
   "geld": [
@@ -79,9 +62,11 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, alle Zahlen im Text gefunden. Rest unverändert.",
+    "gestrichen": [
+      "CO2-Neutralität als Pilot für 195 Bürogebäude (nach 75 Gebäuden im Jahr 2025) – Bericht über laufende Pilotgebäude, kein erklärtes Ziel mit Zieljahr"
+    ]
   }
 }

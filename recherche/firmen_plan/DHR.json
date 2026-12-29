@@ -1,0 +1,79 @@
+{
+  "ticker": "DHR",
+  "name": "Danaher",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Gewinn je Aktie im Gesamtjahr 2026 von 8,57 bis 8,62 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes EPS 2026",
+      "zielwert": "8,57–8,62 USD",
+      "zahl": 8.57,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "vorherige Prognose 8,45–8,60 USD",
+      "status": "auf_kurs",
+      "status_grund": "Danaher hat die Prognose am 21.10.2026 angehoben, weil Umsatz, Gewinn und Cashflow im 3. Quartal besser als erwartet waren (bereinigtes EPS +11,5 %).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+        "titel": "Danaher Reports Third Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Kern-Umsatz ohne Atemwegs-Tests im 4. Quartal 2026 um 4 bis 5 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Kern-Umsatzwachstum ohne Respiratory Q4 2026",
+      "zielwert": "4,0–5,0 %",
+      "zahl": 4,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: +5,5 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal lag das Wachstum mit 5,5 % schon über dieser Spanne; Q4-Zahlen kommen am 27.01.2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+        "titel": "Danaher Reports Third Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Kern-Umsatz insgesamt im 4. Quartal 2026 um etwa 3 % steigern (Atemwegs-Tests bremsen um ca. 1,5 Punkte)",
+      "kategorie": "wachstum",
+      "kennzahl": "Kern-Umsatzwachstum Q4 2026",
+      "zielwert": "ca. 3,0 %",
+      "zahl": 3,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: +3,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal wuchs der Kern-Umsatz genau um 3,0 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000201/dhr-20261021xex991.htm",
+        "titel": "Danaher Reports Third Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-27",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026 und Ausblick 2027 (Telefonkonferenz 8:00 Uhr US-Ostküste)",
+      "quelle": {
+        "url": "https://www.stocktitan.net/news/DHR/danaher-schedules-fourth-quarter-2026-earnings-conference-h6ibwwdp96i1.html",
+        "titel": "Danaher Schedules Fourth Quarter 2026 Earnings Conference Call (PR Newswire via Stock Titan)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Ergänzt: Zahl beim Gewinn je Aktie. Der Termin im Januar steht bei Stock Titan (Text der PR-Newswire-Mitteilung).",
+    "gestrichen": []
+  }
+}

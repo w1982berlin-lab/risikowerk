@@ -1,0 +1,78 @@
+{
+  "ticker": "601088.SS",
+  "name": "China Shenhua Energy",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Kohle-zu-Gas-Anlage Zhundong (Xinjiang, 2 Mrd. m³ Gas pro Jahr) bis Ende 2027 in den Probebetrieb bringen",
+      "kategorie": "produktion",
+      "kennzahl": "Probebetrieb Kohle-zu-Gas-Anlage",
+      "zielwert": "Ende 2027, 2 Mrd. m³/Jahr",
+      "zahl": 2000000000,
+      "einheit": "m³/Jahr",
+      "zieljahr": 2027,
+      "ausgang": "Bau seit Oktober 2025; bis März 2026 1,775 Mrd. CNY verbaut",
+      "status": "unklar",
+      "status_grund": "Laut Shenhua ist die Anlage noch im Bau; bis Ende März 2026 waren 1,775 von 15,077 Mrd. CNY investiert.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301513.pdf",
+        "titel": "China Shenhua: Connected Transaction – Acquisition of 50% Equity Interest in Guoneng Xinjiang Coal-to-Gas Co., Ltd. (HKEX)",
+        "datum": "2026-10-23"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Probebetrieb der Kohle-zu-Gas-Anlage Zhundong in Xinjiang geplant (bis Ende 2027)",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301513.pdf",
+        "titel": "China Shenhua: Connected Transaction – Acquisition of 50% Equity Interest in Guoneng Xinjiang Coal-to-Gas Co., Ltd. (HKEX)",
+        "datum": "2026-10-23"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "CN",
+      "ort": "Zhundong, Xinjiang (Industriepark Xiheishan)",
+      "art": "werk",
+      "betrag": 15077000000,
+      "waehrung": "CNY",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Kohle-zu-Gas-Anlage mit 2 Mrd. m³ pro Jahr, geschätzte Gesamtkosten 15,077 Mrd. CNY, Probebetrieb bis Ende 2027.",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301513.pdf",
+        "titel": "China Shenhua: Connected Transaction – Acquisition of 50% Equity Interest in Guoneng Xinjiang Coal-to-Gas Co., Ltd. (HKEX)",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Bozhou, Anhui",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Block 2 des Kohlekraftwerks Bozhou (2 × 660 MW) hat im Dezember 2026 den 168-Stunden-Testlauf bestanden und ist in den kommerziellen Betrieb gegangen.",
+      "quelle": {
+        "url": "https://news.metal.com/newscontent/3T2JYBYL4BBGEJ7KJ4MLNSKRHAG7CZR3LAZTNJI-new-energy-china-shenhua-unit-2-of-bozhou-project-passes-168-hour-trial-run",
+        "titel": "China Shenhua: Unit 2 of Bozhou Project Passes 168-Hour Trial Run (SMM)",
+        "datum": "2026-12-28"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Börsenmeldung und SMM-Bericht geöffnet; Ziel, Termin und Standorte stimmen. Der Start von Block 2 in Bozhou stammt aus einem Medienbericht (SMM). „Frühe Bauphase“ stand nicht in der Quelle.",
+    "gestrichen": [
+      "Geld-Plan: Shenhua kauft 50 % an der Firma, die die Kohle-zu-Gas-Anlage in Zhundong baut, für rund 617,674 Mio. CNY in bar. – laut Quelle 30 Tage nach Wirksamkeit des Vertrags vom 23.10.2026 zu zahlen, also wohl schon bezahlt; Jahr 2027 steht nicht in der Quelle"
+    ]
+  }
+}

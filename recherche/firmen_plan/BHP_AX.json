@@ -1,0 +1,447 @@
+{
+  "ticker": "BHP.AX",
+  "name": "BHP Group",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Kupferproduktion im Geschäftsjahr 2027 (bis Juni 2027) von 1.650 bis 1.800 kt",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion GJ 2027",
+      "zielwert": "1.650–1.800 kt",
+      "zahl": 1650,
+      "einheit": "kt",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026 Q1: 494 kt",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal fiel die Kupferproduktion um 19 % auf 401 kt (geplant niedrigere Erzgehalte, Wartung, Unfall in Escondida); BHP ließ die Prognose unverändert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Eisenerzproduktion im Geschäftsjahr 2027 von 260 bis 272 Mt",
+      "kategorie": "produktion",
+      "kennzahl": "Eisenerzproduktion GJ 2027",
+      "zielwert": "260–272 Mt",
+      "zahl": 260,
+      "einheit": "Mt",
+      "zieljahr": 2027,
+      "ausgang": "Q1 GJ 2026: 64 Mt",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal stieg die Eisenerzproduktion um 4 % auf 66,5 Mt; Prognose unverändert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Kokskohle (BMA) im Geschäftsjahr 2027 von 18,5 bis 20,5 Mt",
+      "kategorie": "produktion",
+      "kennzahl": "Produktion Kokskohle BMA GJ 2027",
+      "zielwert": "18,5–20,5 Mt",
+      "zahl": 18.5,
+      "einheit": "Mt",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal war die Produktion bei BMA höher als im Vorjahr; Prognose unverändert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Kraftwerkskohle (NSWEC) im Geschäftsjahr 2027 von 14 bis 16 Mt",
+      "kategorie": "produktion",
+      "kennzahl": "Produktion Kraftwerkskohle GJ 2027",
+      "zielwert": "14–16 Mt",
+      "zahl": 14,
+      "einheit": "Mt",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal stieg die Produktion durch mehr direkt verkaufbare Kohle; Prognose unverändert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Eisenerz in Westaustralien (WAIO) bis Ende GJ 2028 auf mehr als 305 Mt pro Jahr (100 %-Basis) steigern",
+      "kategorie": "produktion",
+      "kennzahl": "WAIO-Kapazität",
+      "zielwert": ">305 Mt pro Jahr",
+      "zahl": 305,
+      "einheit": "Mt",
+      "zieljahr": 2028,
+      "ausgang": "GJ 2027-Prognose: 286–298 Mt (100 %)",
+      "status": "auf_kurs",
+      "status_grund": "BHP meldet gute Fortschritte; der sechste Waggon-Kipper (CD6) im Hafen Port Hedland soll im 4. Quartal GJ 2028 fertig sein.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Kupfer in Südaustralien bis 2035 auf rund 500 kt pro Jahr steigern",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion Copper SA",
+      "zielwert": "~500 kt pro Jahr",
+      "zahl": 500,
+      "einheit": "kt",
+      "zieljahr": 2035,
+      "ausgang": "GJ 2026: 321 kt",
+      "status": "unklar",
+      "status_grund": "BHP treibt die Strategie voran und erhöhte im Oktober 2026 die Rohstoff-Ressource von Olympic Dam; die Prognose für GJ 2027 liegt bei 290–320 kt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Kupfer in Südaustralien bis 2040 auf bis zu 650 kt pro Jahr steigern",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion Copper SA",
+      "zielwert": "bis 650 kt pro Jahr",
+      "zahl": 650,
+      "einheit": "kt",
+      "zieljahr": 2040,
+      "ausgang": "GJ 2026: 321 kt",
+      "status": "unklar",
+      "status_grund": "Langfristiges Ziel; Fortschritt erst in einigen Jahren messbar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Produktion des ganzen Konzerns bis 2035 um rund 3–4 % pro Jahr steigern, Kupfer um rund 5 % pro Jahr",
+      "kategorie": "wachstum",
+      "kennzahl": "Produktionswachstum pro Jahr",
+      "zielwert": "3–4 % (Kupfer ~5 %)",
+      "zahl": 3,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "Pläne vom Oktober 2026",
+      "status": "unklar",
+      "status_grund": "Der Verwaltungsratschef sagte im Oktober 2026, das Wachstum müsse nach Plan geliefert werden; im 1. Quartal sank die Kupferproduktion.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526428328/d156336d6k.htm",
+        "titel": "BHP Annual General Meeting 2026 addresses (6-K)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Kali-Mine Jansen Stufe 1 (Kanada): erste Produktion Mitte 2027, danach 2 Jahre Hochlauf auf 4,15 Mt pro Jahr",
+      "kategorie": "produktion",
+      "kennzahl": "Erste Kali-Produktion Jansen Stufe 1",
+      "zielwert": "Mitte 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Ende Sept. 2026: 87 % fertig",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 war Stufe 1 zu 87 % fertig und laut BHP im Zeitplan für Mitte 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "was": "Kali-Mine Jansen Stufe 2: erste Produktion Ende GJ 2031",
+      "kategorie": "produktion",
+      "kennzahl": "Erste Produktion Jansen Stufe 2",
+      "zielwert": "Ende GJ 2031",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2031,
+      "ausgang": "Juni 2026: 16 % fertig",
+      "status": "hinten",
+      "status_grund": "Im Juni 2026 stiegen die Kosten von 4,9 auf 6,9 Mrd. $ und der Starttermin wurde auf Ende GJ 2031 gelegt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "was": "Kupfer-Gold-Projekt Vicuña Stufe 1 (Argentinien): erste Produktion im 2. Halbjahr 2030",
+      "kategorie": "produktion",
+      "kennzahl": "Erste Produktion Vicuña Stufe 1",
+      "zielwert": "2. Halbjahr 2030, ~300 kt CuEq pro Jahr",
+      "zahl": 300,
+      "einheit": "kt CuEq",
+      "zieljahr": 2030,
+      "ausgang": "Baubeschluss Dezember 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im Dezember 2026 haben BHP und Lundin Mining den Bau beschlossen; die Bauzeit beträgt rund 3,5 Jahre.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526485855/d191362d6k.htm",
+        "titel": "BHP approves Vicuña Stage 1 copper project and investment (6-K)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "was": "Eigene Treibhausgase (Betrieb) bis GJ 2030 um mindestens 30 % senken (Basis GJ 2020)",
+      "kategorie": "klima",
+      "kennzahl": "Operative CO2e-Emissionen",
+      "zielwert": "-30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basis GJ 2020",
+      "status": "auf_kurs",
+      "status_grund": "Laut Jahresbericht 2026 ist BHP auf Kurs; 80 % des Stroms in eigenen Betrieben kam aus erneuerbaren Quellen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "was": "Netto null eigene Treibhausgase (Betrieb) bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Operative CO2e-Emissionen",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": "Basis GJ 2020",
+      "status": "unklar",
+      "status_grund": "Langfristiges Ziel; das Zwischenziel für 2030 ist laut BHP auf Kurs.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "was": "Netto null Treibhausgase in der Wertschöpfungskette (Scope 3) bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Scope-3-Emissionen",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": "-",
+      "status": "unklar",
+      "status_grund": "BHP schreibt selbst, dass das Ziel unsicher ist, weil es vor allem von den Stahlkunden abhängt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "was": "Mindestens 50 % des bereinigten Gewinns als Dividende ausschütten (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Mindest-Ausschüttungsquote",
+      "zielwert": "mind. 50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 66 %",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 lag die Ausschüttungsquote bei 66 % (172 US-Cent je Aktie, 8,7 Mrd. $).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "was": "Mindestens 2 Mio. Hektar Land und Wasser bis GJ 2030 schützen, renaturieren oder nachhaltig bewirtschaften",
+      "kategorie": "sonstiges",
+      "kennzahl": "Fläche unter Schutz/Renaturierung",
+      "zielwert": "2 Mio. ha",
+      "zahl": 2000000,
+      "einheit": "ha",
+      "zieljahr": 2030,
+      "ausgang": "rund 30 % der Fläche von GJ 2023",
+      "status": "unklar",
+      "status_grund": "Im Jahresbericht 2026 wurde das Ziel neu als feste Fläche formuliert; ein Zwischenstand steht im ESG-Datenbuch.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 1400000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Für das Wachstum der eigenen Kupferminen plant BHP rund 1,4 Mrd. $ im GJ 2027, 1,9 Mrd. $ im GJ 2028 und danach im Schnitt 3 Mrd. $ pro Jahr (GJ 2029–2031).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 1900000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "Geschäftsjahr 2028",
+      "text": "Geplante Investitionen in das Wachstum der eigenen Kupferminen im GJ 2028: rund 1,9 Mrd. $.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 4300000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "zeitraum": "Bau ca. 2027–2030",
+      "text": "BHP-Anteil (50 %) an Stufe 1 des Kupfer-Gold-Projekts Vicuña in Argentinien: 4,3 Mrd. $; rund 16 % der Baukosten fallen 2027 an, 30 % 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526485855/d191362d6k.htm",
+        "titel": "BHP approves Vicuña Stage 1 copper project and investment (6-K)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 50000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Für zusätzliche CO2-Senkung im eigenen Betrieb plant BHP rund 50 Mio. $ im GJ 2027 und rund 0,5 Mrd. $ in den GJ 2028–2031.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "BHP will bis Februar 2027 entscheiden, wie es mit dem stillgelegten Nickel-Geschäft in Westaustralien weitergeht (auch Verkauf möglich)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "datum": "2027-02-16",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen GJ 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526456620/d62587d6k.htm",
+        "titel": "BHP Chief Financial Officer – exchange release (6-K)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-02-17",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Neuer Finanzchef Adrian Wood übernimmt",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526456620/d62587d6k.htm",
+        "titel": "BHP Chief Financial Officer – exchange release (6-K)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Erste Kali-Produktion der Mine Jansen Stufe 1 in Kanada (Mitte 2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "AR",
+      "ort": "Vicuña (Josemaria), Provinz San Juan",
+      "art": "mine",
+      "betrag": 4300000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Baubeschluss im Dezember 2026; BHP-Anteil 4,3 Mrd. $, erste Produktion im 2. Halbjahr 2030 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526485855/d191362d6k.htm",
+        "titel": "BHP approves Vicuña Stage 1 copper project and investment (6-K)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "land": "CA",
+      "ort": "Jansen, Saskatchewan (Stufe 1)",
+      "art": "mine",
+      "betrag": 8400000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Kali-Mine Stufe 1, geschätzte Kosten 8,4 Mrd. $, Ende September 2026 zu 87 % fertig, erste Produktion Mitte 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "land": "CA",
+      "ort": "Jansen, Saskatchewan (Stufe 2)",
+      "art": "mine",
+      "betrag": 6900000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "status": "im_bau",
+      "text": "Zweite Ausbaustufe der Kali-Mine, Kosten auf 6,9 Mrd. $ gestiegen, erste Produktion Ende GJ 2031.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526355840/d54971d6k.htm",
+        "titel": "BHP Annual Report 2026 (6-K)",
+        "datum": "2026-08-19"
+      }
+    },
+    {
+      "land": "AU",
+      "ort": "Port Hedland, Westaustralien",
+      "art": "sonstiges",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Sechster Waggon-Kipper (CD6) im Eisenerz-Hafen soll im 4. Quartal GJ 2028 fertig sein.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312526426886/d293555d6k.htm",
+        "titel": "BHP Operational review for the quarter ended 30 September 2026 (6-K)",
+        "datum": "2026-10-20"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle fünf SEC-Dokumente geöffnet (Betriebsbericht, Hauptversammlung, Jahresbericht 2026, Vicuña, Finanzchef); Mengen, Beträge, Jahre und Termine stimmen. Aktualisiert: Jansen Stufe 1 ist laut Bericht vom 20.10.2026 zu 87 % fertig. „Mitte 2027“ bleibt als ungenaues Datum 01.07.2027.",
+    "gestrichen": []
+  }
+}

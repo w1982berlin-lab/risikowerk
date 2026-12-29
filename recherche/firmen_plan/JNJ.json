@@ -198,7 +198,7 @@
       "waehrung": "USD",
       "jahr": 2029,
       "zeitraum": "bis Anfang 2029",
-      "text": "J&J investiert 55 Mrd. USD in Fabriken, Forschung und Technik in den USA bis Anfang 2029.",
+      "text": "J&J investiert 55 Mrd. USD in Fabriken, Forschung und Technik in den USA bis Anfang 2029; bis Ende 2026 sollen davon etwa 25 Mrd. USD investiert oder zugesagt sein.",
       "quelle": {
         "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
         "titel": "Johnson & Johnson Announces New Manufacturing and R&D Investments as Part of its Unprecedented $55B U.S. Commitment",
@@ -253,7 +253,7 @@
       "betrag": 1000000000,
       "waehrung": "USD",
       "jahr": 2028,
-      "status": "im_bau",
+      "status": "geplant",
       "text": "Mehr als 1 Mrd. USD für Fertigung von ACUVUE-Kontaktlinsen, Betrieb ab 2028 geplant.",
       "quelle": {
         "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-manufacturing-and-r-d-investments-as-part-of-its-unprecedented-55b-u-s-commitment",
@@ -308,9 +308,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen bestätigt (zwei jnj.com-Seiten nur über das Web-Lesewerkzeug; Zahlen für 2026 zusätzlich in den SEC-Mitteilungen vom 13.10. und 1.12.2026 geprüft). Berichtigt: Jacksonville auf „geplant“, weil kein Baubeginn genannt ist; beim 55-Mrd.-Plan steht jetzt dabei, was schon zugesagt ist.",
     "gestrichen": []
   }
 }

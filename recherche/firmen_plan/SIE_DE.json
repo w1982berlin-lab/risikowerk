@@ -106,40 +106,6 @@
       }
     },
     {
-      "was": "Kapitalrendite (ROCE) im Geschäftsjahr 2027 im Zielband von 15 bis 20 %",
-      "kategorie": "rendite",
-      "kennzahl": "ROCE",
-      "zielwert": "15-20 %",
-      "zahl": 15,
-      "einheit": "Prozent",
-      "zieljahr": 2027,
-      "ausgang": "GJ 2026 ohne Healthineers und Siemens Energy: 17,6 %",
-      "status": "auf_kurs",
-      "status_grund": "Vergleichbar lag der ROCE im GJ 2026 schon bei 17,6 %, also im Zielband.",
-      "quelle": {
-        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
-        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
-        "datum": "2026-11-30"
-      }
-    },
-    {
-      "was": "Verschuldung (Industrial net debt / EBITDA) im Geschäftsjahr 2027 deutlich unter 1,5",
-      "kategorie": "schulden",
-      "kennzahl": "Industrial net debt / EBITDA",
-      "zielwert": "< 1,5",
-      "zahl": 1.5,
-      "einheit": "Verhältnis",
-      "zieljahr": 2027,
-      "ausgang": "Q4 GJ 2026: 0,3x",
-      "status": "auf_kurs",
-      "status_grund": "Nach dem Healthineers-Spin-off soll Healthineers rund 12 Mrd. Euro Schulden an Siemens zurückzahlen.",
-      "quelle": {
-        "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
-        "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
-        "datum": "2026-11-30"
-      }
-    },
-    {
       "was": "CO2-Ausstoß Scope 1 und 2 bis 2030 um 90 % senken (gegenüber 2019)",
       "kategorie": "klima",
       "kennzahl": "Scope 1+2 vs. 2019",
@@ -232,7 +198,7 @@
       "waehrung": "EUR",
       "jahr": 2031,
       "zeitraum": "1.7.2026 bis spätestens 31.7.2031",
-      "text": "Neues Aktienrückkaufprogramm von bis zu 6 Mrd. Euro, Start am 1. Juli 2026, Ende spätestens am 31. Juli 2031.",
+      "text": "Aktienrückkaufprogramm von bis zu 6 Mrd. Euro (Start 1. Juli 2026, Ende spätestens 31. Juli 2031); seit dem Start wurden bis Ende September 2026 schon 1,7 Mrd. Euro zurückgekauft.",
       "quelle": {
         "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
         "titel": "Siemens Report / Annual Report 2026 (Geschäftsbericht GJ 2026)",
@@ -308,17 +274,6 @@
         "titel": "Financial Calendar of Siemens AG (Investor Relations)",
         "datum": "2026-12-29"
       }
-    },
-    {
-      "datum": "2027-11-11",
-      "genau": true,
-      "art": "zahlen",
-      "was": "Zahlen 4. Quartal und Gesamtjahr 2027",
-      "quelle": {
-        "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
-        "titel": "Financial Calendar of Siemens AG (Investor Relations)",
-        "datum": "2026-12-29"
-      }
     }
   ],
   "standorte": [
@@ -339,9 +294,13 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Prognose GJ 2027, Klimaziele, Rückkauf, Dividende, Spin-off und Werk Georgia stehen so in Siemens-Quellen (Q4-Meldung, Präsentation, Geschäftsbericht 2026, Finanzkalender) bzw. im AJC-Artikel; zwei Ziele ohne Zieljahr (ROCE „über einen mittelfristigen Zyklus“, Verschuldungsgrenze) und ein nicht belegter Termin gestrichen.",
+    "gestrichen": [
+      "Ziel: ROCE 15–20 % im GJ 2027 – laut Geschäftsbericht nur „over a mid-term cycle“, kein Jahr",
+      "Ziel: Industrial net debt/EBITDA unter 1,5 im GJ 2027 – Dauerziel „up to 1.5“ ohne Jahr; Zusatz zu 12 Mrd. Euro nicht belegt",
+      "Termin: Zahlen Q4 GJ 2027 am 11.11.2027 – steht nicht im Siemens-Finanzkalender"
+    ]
   }
 }

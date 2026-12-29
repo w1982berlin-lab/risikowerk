@@ -1,0 +1,253 @@
+{
+  "ticker": "STX",
+  "name": "Seagate Technology",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 2. Quartal Geschäftsjahr 2027 (bis Anfang Januar 2027) von rund 4,8 Mrd. USD (plus/minus 100 Mio.)",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz",
+      "zielwert": "4,8 Mrd. USD ± 0,1 Mrd.",
+      "zahl": 4800000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "1. Quartal GJ 2027: 4,2 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Prognose vom 27.10.2026; die Zahlen für das Quartal sind noch nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+        "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results (Form 8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im 2. Quartal Geschäftsjahr 2027 von rund 9,20 USD (plus/minus 0,20 USD)",
+      "kategorie": "gewinn",
+      "kennzahl": "bereinigter Gewinn je Aktie (Non-GAAP EPS)",
+      "zielwert": "9,20 USD ± 0,20",
+      "zahl": null,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "1. Quartal GJ 2027: Rekord 7,68 USD",
+      "status": "unklar",
+      "status_grund": "Prognose vom 27.10.2026; die Quartalszahlen kommen erst 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+        "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results (Form 8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "HAMR-Festplatten sollen Ende 2026 rund 50 % der gelieferten Nearline-Speichermenge (Exabyte) ausmachen",
+      "kategorie": "produktion",
+      "kennzahl": "HAMR-Anteil an Nearline-Exabyte-Lieferungen",
+      "zielwert": "ca. 50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Mozaic 4 läuft hoch (Okt. 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigte die Firmenleitung das Ziel von etwa 50 % zum Jahresende 2026.",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+        "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Neue Festplatten-Generation Mozaic 5 (50 TB und mehr): erste Test-Lieferungen an Kunden gegen Ende 2027",
+      "kategorie": "produktion",
+      "kennzahl": "Start Kunden-Qualifizierung Mozaic 5",
+      "zielwert": "Ende Kalenderjahr 2027",
+      "zahl": 50,
+      "einheit": "TB je Laufwerk",
+      "zieljahr": 2027,
+      "ausgang": "Entwicklung läuft (Okt. 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Laut Firmenleitung liegt die Entwicklung von Mozaic 5 im Plan (Oktober 2026).",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+        "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Investitionen (Capex) im Geschäftsjahr 2027 bei 4 bis 6 % vom Umsatz halten",
+      "kategorie": "sonstiges",
+      "kennzahl": "Capex in % vom Umsatz",
+      "zielwert": "4–6 %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "1. Quartal GJ 2027: 211 Mio. USD = 5 % vom Umsatz",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal lagen die Investitionen mit 5 % vom Umsatz mitten im Zielband.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+        "titel": "Seagate Technology Holdings plc Form 10-Q (Quartal bis 2. Oktober 2026)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Ende 2026 mehr Bargeld als Schulden haben (netto schuldenfrei)",
+      "kategorie": "schulden",
+      "kennzahl": "Nettoverschuldung",
+      "zielwert": "Netto-Cash positiv",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "Bruttoschulden nach Tilgung im Okt. 2026: ca. 1,6 Mrd. USD; Cash Ende Sept.: 1,3 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Seagate tilgte im Oktober 2026 weitere 750 Mio. USD und erwartet, zum Jahresende netto schuldenfrei zu sein.",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+        "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Ab 2027 deutlich mehr eigene Aktien zurückkaufen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkäufe",
+      "zielwert": "deutlich höher als 2026",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "1. Quartal GJ 2027: 400 Mio. USD Rückkauf; 4,4 Mrd. USD Genehmigung offen",
+      "status": "unklar",
+      "status_grund": "Plan aus dem Oktober 2026; die Rückkäufe sollen erst ab Kalenderjahr 2027 steigen.",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+        "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "100 % erneuerbarer Strom in allen Werken und Forschungsstandorten bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbare Energie",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Ziel seit Geschäftsjahr 2022",
+      "status": "unklar",
+      "status_grund": "Auf der Firmenseite steht das Ziel, aber kein aktueller Stand für 2026.",
+      "quelle": {
+        "url": "https://www.seagate.com/esg/planet/",
+        "titel": "Seagate – Planet (Nachhaltigkeit, Klimaziele)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Klimaneutral (CO2-neutral) bis 2040",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Bilanz",
+      "zielwert": "neutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2040,
+      "ausgang": "Ziel seit Geschäftsjahr 2022",
+      "status": "unklar",
+      "status_grund": "Langfristziel; kein aktueller Fortschrittswert auf der Firmenseite.",
+      "quelle": {
+        "url": "https://www.seagate.com/esg/planet/",
+        "titel": "Seagate – Planet (Nachhaltigkeit, Klimaziele)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Eigene Treibhausgase (Scope 1 und 2) bis 2040 um 60 % senken",
+      "kategorie": "klima",
+      "kennzahl": "absolute Emissionen Scope 1+2",
+      "zielwert": "-60 %",
+      "zahl": 60,
+      "einheit": "%",
+      "zieljahr": 2040,
+      "ausgang": "Zwischenziel -20 % für 2025",
+      "status": "unklar",
+      "status_grund": "Die Firmenseite nennt das Ziel, aber keinen Stand für 2026.",
+      "quelle": {
+        "url": "https://www.seagate.com/esg/planet/",
+        "titel": "Seagate – Planet (Nachhaltigkeit, Klimaziele)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Treibhausgase in der Lieferkette (Scope 3) bis 2040 um 60 % senken",
+      "kategorie": "klima",
+      "kennzahl": "absolute Emissionen Scope 3",
+      "zielwert": "-60 %",
+      "zahl": 60,
+      "einheit": "%",
+      "zieljahr": 2040,
+      "ausgang": "Zwischenziel -20 % für 2025",
+      "status": "unklar",
+      "status_grund": "Die Firmenseite nennt das Ziel, aber keinen Stand für 2026.",
+      "quelle": {
+        "url": "https://www.seagate.com/esg/planet/",
+        "titel": "Seagate – Planet (Nachhaltigkeit, Klimaziele)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 4400000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "offene Genehmigung ohne Enddatum (Stand 2.10.2026)",
+      "text": "Für Aktienrückkäufe sind noch 4,4 Mrd. USD genehmigt; ab 2027 will Seagate deutlich mehr zurückkaufen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+        "titel": "Seagate Technology Holdings plc Form 10-Q (Quartal bis 2. Oktober 2026)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 413000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "innerhalb eines Jahres ab 2.10.2026",
+      "text": "Feste Bestellungen vor allem für Maschinen: 503 Mio. USD, davon rund 413 Mio. USD innerhalb eines Jahres fällig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+        "titel": "Seagate Technology Holdings plc Form 10-Q (Quartal bis 2. Oktober 2026)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-07",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,76 USD je Aktie",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stxq12027pressreleasefinan.htm",
+        "titel": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results (Form 8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Erste Test-Lieferungen der Festplatten-Generation Mozaic 5 (50 TB+) an Kunden, gegen Ende 2027",
+      "quelle": {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/seagate-stx-q1-2027-earnings-call-transcript/",
+        "titel": "Seagate (STX) Q1 2027 Earnings Call Transcript - The Motley Fool",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalszahlen, 10-Q und Mitschrift der Telefonkonferenz geöffnet; alle Zahlen stimmen. Nicht geprüft: die vier Klimaziele, weil die Seite seagate.com/esg/planet mehrfach Fehler 429 meldete; auch im 10-K und in der Einladung zur Hauptversammlung stehen sie nicht.",
+    "gestrichen": []
+  }
+}

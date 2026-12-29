@@ -1,0 +1,146 @@
+{
+  "ticker": "ULVR.L",
+  "name": "Unilever",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Zugrunde liegender Umsatz 2026 wächst 4–6 %, Volumen mindestens 3 %, operative Marge leicht über 20,0 %",
+      "kategorie": "umsatz",
+      "kennzahl": "zugrunde liegendes Umsatzwachstum",
+      "zielwert": "4–6 %",
+      "zahl": 4,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: +5,2 %",
+      "status": "auf_kurs",
+      "status_grund": "Nach starken neun Monaten hat Unilever den Ausblick für 2026 im Oktober angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000021741026000061/a2026-10x28xunileverq320.htm",
+        "titel": "Unilever – Trading Statement Third Quarter 2026 (Form 6-K)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Zugrunde liegender Umsatz wächst jedes Jahr 4–6 % (jährlich)",
+      "kategorie": "wachstum",
+      "kennzahl": "zugrunde liegendes Umsatzwachstum",
+      "zielwert": "4–6 % pro Jahr",
+      "zahl": 4,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: +5,2 %",
+      "status": "auf_kurs",
+      "status_grund": "Mehrjahres-Ziel beim Investoren-Treffen im November 2026 bestätigt; 2026 liegt im Rahmen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000021741026000061/a2026-10x28xunileverq320.htm",
+        "titel": "Unilever – Trading Statement Third Quarter 2026 (Form 6-K)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Rund 1 Mrd. EUR Produktivitäts-Einsparungen bis Ende 2029",
+      "kategorie": "marge",
+      "kennzahl": "Einsparungen",
+      "zielwert": "ca. 1 Mrd. EUR",
+      "zahl": 1000000000,
+      "einheit": "EUR",
+      "zieljahr": 2029,
+      "ausgang": "Plan vom November 2026",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; soll Kosten der Abspaltung des Lebensmittel-Geschäfts ausgleichen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426009451/a6665b.htm",
+        "titel": "Unilever Investor Event 2026 (Form 6-K)",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Lebensmittel-Geschäft mit McCormick zusammenlegen, Abschluss bis Mitte 2027",
+      "kategorie": "sonstiges",
+      "kennzahl": "Abschluss Foods-McCormick",
+      "zielwert": "Abschluss bis Mitte 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Vertrag vom 31.03.2026",
+      "status": "auf_kurs",
+      "status_grund": "Laut Q3-Bericht gute Fortschritte bei den Behörden-Freigaben; es fehlen noch Zustimmung der McCormick-Aktionäre und Freigaben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63754/000162828026080064/mccormick-sx4.htm",
+        "titel": "McCormick Form S-4 (Zusammenschluss mit Unilever Foods)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "was": "Aktienrückkäufe über 6 Mrd. EUR zwischen 2026 und 2029",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf",
+      "zielwert": "6 Mrd. EUR",
+      "zahl": 6000000000,
+      "einheit": "EUR",
+      "zieljahr": 2029,
+      "ausgang": "Plan vom März 2026",
+      "status": "unklar",
+      "status_grund": "Finanziert vor allem aus dem Bargeld des McCormick-Deals, der noch nicht abgeschlossen ist.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000021741026000019/a2026-03x31xunileverfood.htm",
+        "titel": "Unilever announces the combination of Unilever Foods with McCormick (Form 6-K)",
+        "datum": "2026-03-31"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "forschung",
+      "betrag": 270000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "zeitraum": "langfristig, Eröffnung bis Frühjahr 2029",
+      "text": "270 Mio. USD für ein neues weltweites Forschungszentrum (Körperpflege, Schönheit) in New Haven, davon 50 Mio. USD Sachinvestitionen.",
+      "quelle": {
+        "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-investing-270m-in-global-innovation-centre-in-new-haven-connecticut/",
+        "titel": "Unilever Investing $270m in Global Innovation Centre in New Haven, Connecticut",
+        "datum": "2026-05-27"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss des Zusammenschlusses von Unilever Foods mit McCormick erwartet bis Mitte 2027",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/63754/000162828026080064/mccormick-sx4.htm",
+        "titel": "McCormick Form S-4 (Zusammenschluss mit Unilever Foods)",
+        "datum": "2026-12-17"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "New Haven, Connecticut",
+      "art": "forschung",
+      "betrag": 270000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Neues weltweites Innovationszentrum für Körperpflege, Schönheit und Wellbeing, Eröffnung bis Frühjahr 2029.",
+      "quelle": {
+        "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-investing-270m-in-global-innovation-centre-in-new-haven-connecticut/",
+        "titel": "Unilever Investing $270m in Global Innovation Centre in New Haven, Connecticut",
+        "datum": "2026-05-27"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Die Seiten von unilever.com ließen sich nicht öffnen (Fehler 403); die Angaben wurden an den Originalen bei der SEC geprüft und die Quellen umgestellt. Nicht geprüft: das Forschungszentrum New Haven (270 Mio. USD, 2029), dafür fand sich keine zweite Quelle.",
+    "gestrichen": [
+      "Geld-Plan: Rund 6 Mrd. EUR Aktienrückkäufe von 2026 bis 2029, gestützt auf 15,7 Mrd. USD Bargeld aus dem McCormick-Deal. – Gesamtsumme 2026 bis 2029; der noch offene Betrag steht nicht in der Quelle (bleibt als Ziel)",
+      "Ziel: Nach dem Abschluss Schulden auf rund 2,0-fach Netto-Schulden zu EBITDA halten – gilt erst nach dem Abschluss des noch offenen McCormick-Deals; ein Zieljahr steht nicht in der Quelle"
+    ]
+  }
+}

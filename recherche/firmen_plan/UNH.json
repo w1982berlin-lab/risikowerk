@@ -11,10 +11,14 @@
       "zahl": 457000000000,
       "einheit": "USD",
       "zieljahr": 2027,
-      "ausgang": "2026 erwartet rund 449,5 Mrd. USD",
+      "ausgang": "Q3 2026: Umsatz 112,7 Mrd. USD im Quartal",
       "status": "unklar",
-      "status_grund": "Ausblick erst am 15.12.2026 gegeben; der Wert liegt unter den Erwartungen der Analysten (463,3 Mrd. USD).",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm", "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027", "datum": "2026-12-15"}
+      "status_grund": "Ausblick erst am 15.12.2026 gegeben, noch keine Zahlen für 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+        "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027",
+        "datum": "2026-12-15"
+      }
     },
     {
       "was": "Bereinigter Gewinn je Aktie 2027 über 23,50 Dollar",
@@ -26,8 +30,12 @@
       "zieljahr": 2027,
       "ausgang": "2026 erwartet rund 20,75 USD",
       "status": "unklar",
-      "status_grund": "Neuer Ausblick vom 15.12.2026; 2026 wurde das Gewinnziel im Jahresverlauf mehrmals angehoben.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm", "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027", "datum": "2026-12-15"}
+      "status_grund": "Neuer Ausblick vom 15.12.2026; für 2026 erwartet UnitedHealth jetzt rund 20,75 USD, im Oktober waren es noch mindestens 20,50 USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+        "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027",
+        "datum": "2026-12-15"
+      }
     },
     {
       "was": "Gewinn je Aktie (GAAP) 2027 über 22,30 Dollar",
@@ -40,7 +48,11 @@
       "ausgang": "2026 erwartet rund 19,40 USD",
       "status": "unklar",
       "status_grund": "Neuer Ausblick vom 15.12.2026, noch keine Zahlen für 2027.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm", "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027", "datum": "2026-12-15"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+        "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027",
+        "datum": "2026-12-15"
+      }
     },
     {
       "was": "Geldzufluss aus dem Geschäft 2027 über 25 Mrd. Dollar",
@@ -53,7 +65,11 @@
       "ausgang": "Q3 2026: 5,1 Mrd. USD (1,2-faches des Gewinns)",
       "status": "unklar",
       "status_grund": "Ziel neu für 2027, noch keine Ist-Zahlen.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm", "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027", "datum": "2026-12-15"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+        "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027",
+        "datum": "2026-12-15"
+      }
     },
     {
       "was": "Bereinigter Gewinn je Aktie 2026 rund 20,75 Dollar",
@@ -66,7 +82,11 @@
       "ausgang": "Ziel im Oktober 2026: mindestens 20,50 USD",
       "status": "auf_kurs",
       "status_grund": "Im Dezember 2026 von mindestens 20,50 auf rund 20,75 USD angehoben; Jahreszahlen kommen am 15.01.2027.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm", "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027", "datum": "2026-12-15"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+        "titel": "UnitedHealth Group 8-K: 2026 Enterprise Summit, Ausblick 2027",
+        "datum": "2026-12-15"
+      }
     },
     {
       "was": "Verschuldung (Schulden zu Kapital) bis Jahresende 2026 auf rund 40 %",
@@ -78,8 +98,12 @@
       "zieljahr": 2026,
       "ausgang": "41,7 % am 30.09.2026",
       "status": "hinten",
-      "status_grund": "Ende Q3 2026 lag die Quote mit 41,7 % noch über dem Ziel und sogar über dem Vorquartal (41,2 %).",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm", "titel": "UnitedHealth Group Reports Third Quarter 2026 Results", "datum": "2026-10-13"}
+      "status_grund": "Ende Q3 2026 lag die Quote mit 41,7 % noch über dem Ziel von rund 40 % und über dem Vorquartal (41,2 %).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+        "titel": "UnitedHealth Group Reports Third Quarter 2026 Results",
+        "datum": "2026-10-13"
+      }
     },
     {
       "was": "Über 70 % der Vorab-Genehmigungen von UnitedHealthcare elektronisch standardisiert bis Ende 2026",
@@ -92,7 +116,11 @@
       "ausgang": null,
       "status": "unklar",
       "status_grund": "Kein Zwischenstand veröffentlicht.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm", "titel": "UnitedHealth Group Reports Third Quarter 2026 Results", "datum": "2026-10-13"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+        "titel": "UnitedHealth Group Reports Third Quarter 2026 Results",
+        "datum": "2026-10-13"
+      }
     },
     {
       "was": "Über 7 Mio. Versicherte mit Anspruch auf Doula-Betreuung bis Januar 2027",
@@ -105,7 +133,11 @@
       "ausgang": null,
       "status": "unklar",
       "status_grund": "Ausweitung angekündigt, kein Zwischenstand veröffentlicht.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm", "titel": "UnitedHealth Group Reports Third Quarter 2026 Results", "datum": "2026-10-13"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+        "titel": "UnitedHealth Group Reports Third Quarter 2026 Results",
+        "datum": "2026-10-13"
+      }
     }
   ],
   "geld": [],
@@ -115,9 +147,18 @@
       "genau": true,
       "art": "zahlen",
       "was": "Zahlen Q4 und Gesamtjahr 2026 (Telefonkonferenz 8 Uhr US-Ostküste)",
-      "quelle": {"url": "https://www.unitedhealthgroup.com/investors.html", "titel": "UnitedHealth Group Investor Relations – Events", "datum": "2026-12-29"}
+      "quelle": {
+        "url": "https://www.unitedhealthgroup.com/investors.html",
+        "titel": "UnitedHealth Group Investor Relations (Termin: Jan. 15 at 8 a.m. ET, Q4 and Full Year 2026 Earnings Call)",
+        "datum": "2026-12-29"
+      }
     }
   ],
   "standorte": [],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Ausblick 2027 und Ziele im 8-K vom 15.12.2026 und im Q3-Bericht 2026 bestätigt, Termin 15.01.2027 auf der IR-Seite bestätigt. Nicht belegte Umsatz-Ausgangszahl (449,5 Mrd.) und Analysten-Schätzung (463,3 Mrd.) entfernt.",
+    "gestrichen": []
+  }
 }

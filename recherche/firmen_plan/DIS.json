@@ -45,9 +45,9 @@
       "zahl": null,
       "einheit": null,
       "zieljahr": 2027,
-      "ausgang": "GJ 2026: Rekord, +12 % Betriebsgewinn",
+      "ausgang": "GJ 2026: Rekord, +12 % Betriebsgewinn (davon ca. 2 % aus der 53. Woche)",
       "status": "auf_kurs",
-      "status_grund": "Disney erwartet für das 1. Quartal GJ 2027 weiter mehr Gäste, aber weniger Besucher in Hongkong und Shanghai.",
+      "status_grund": "Neue Prognose vom 17.11.2026; im GJ 2026 kamen 5 % mehr Gäste in Parks und auf Schiffe, ein Rekord.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
         "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
@@ -136,6 +136,17 @@
   ],
   "termine": [
     {
+      "datum": "2027-01-22",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der ersten Dividenden-Rate von 1,00 USD je Aktie (Stichtag 16.12.2026)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
+      }
+    },
+    {
       "datum": "2027-02-01",
       "genau": false,
       "art": "zahlen",
@@ -155,6 +166,17 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-host-investor-112500909.html",
         "titel": "The Walt Disney Company to Host an Investor Event on May 19, 2027 (Business Wire via Yahoo Finance)",
         "datum": "2026-12-14"
+      }
+    },
+    {
+      "datum": "2027-07-13",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der zweiten Dividenden-Rate von 1,00 USD je Aktie (Stichtag 11.06.2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+        "titel": "The Walt Disney Company Q4 and fiscal 2026 earnings (Form 8-K Exhibit 99.1)",
+        "datum": "2026-11-17"
       }
     },
     {
@@ -237,9 +259,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Ziele, Geld-Pläne und Standorte im 8-K zu Q4 GJ 2026 und im 10-K bestätigt, Investoren-Tag 19.05.2027 in der Business-Wire-Mitteilung. Nicht belegte Begründung beim Experiences-Ziel ersetzt, zwei Dividenden-Termine ergänzt; ob das Shanghai-Hotel im Dezember 2026 schon öffnete, ist nicht bestätigt (Text sagt 'sollte').",
     "gestrichen": []
   }
 }

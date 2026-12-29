@@ -1,0 +1,184 @@
+{
+  "ticker": "AI.PA",
+  "name": "Air Liquide",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigten Gewinn je Aktie von Ende 2025 bis Ende 2030 um rund 10 % pro Jahr steigern (±2 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "wiederkehrender Gewinn je Aktie, jährliches Wachstum",
+      "zielwert": "+10 % pro Jahr (±2 %)",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basis Ende 2025",
+      "status": "unklar",
+      "status_grund": "Plan erst im Oktober 2026 gestartet; im 3. Quartal 2026 wuchs der Umsatz mit Gasen und Diensten vergleichbar um 3,6 %.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/frances-air-liquide-announces-strategy-081828768.html",
+        "titel": "France's Air Liquide announces strategy to 2030 (dpa-AFX via Yahoo Finance)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "was": "Umsatz bis 2030 um rund 5 % pro Jahr steigern (±1 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz, jährliches Wachstum",
+      "zielwert": "+5 % pro Jahr (±1 %)",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Plan gestartet Oktober 2026",
+      "status": "unklar",
+      "status_grund": "Plan erst im Oktober 2026 gestartet; im 3. Quartal 2026 wuchs der Umsatz mit Gasen und Diensten vergleichbar um 3,6 %.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/frances-air-liquide-announces-strategy-081828768.html",
+        "titel": "France's Air Liquide announces strategy to 2030 (dpa-AFX via Yahoo Finance)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "was": "Kapitalrendite (wiederkehrender ROCE) 2030 über 11 %",
+      "kategorie": "rendite",
+      "kennzahl": "ROCE",
+      "zielwert": "über 11 %",
+      "zahl": 11,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Plan gestartet Oktober 2026",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; noch keine Zwischenstände veröffentlicht.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/frances-air-liquide-announces-strategy-081828768.html",
+        "titel": "France's Air Liquide announces strategy to 2030 (dpa-AFX via Yahoo Finance)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "was": "Operative Marge 2026–2030 um 400 bis 600 Basispunkte verbessern",
+      "kategorie": "marge",
+      "kennzahl": "operative Marge",
+      "zielwert": "+400 bis +600 Basispunkte",
+      "zahl": 400,
+      "einheit": "Basispunkte",
+      "zieljahr": 2030,
+      "ausgang": "Plan gestartet Oktober 2026",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; erster Schritt sind +100 Basispunkte 2026 und 2027.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/frances-air-liquide-announces-strategy-081828768.html",
+        "titel": "France's Air Liquide announces strategy to 2030 (dpa-AFX via Yahoo Finance)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "was": "Operative Marge 2027 um 100 Basispunkte steigern",
+      "kategorie": "marge",
+      "kennzahl": "operative Marge",
+      "zielwert": "+100 Basispunkte",
+      "zahl": 100,
+      "einheit": "Basispunkte",
+      "zieljahr": 2027,
+      "ausgang": "Ziel für 2026: ebenfalls +100 Basispunkte",
+      "status": "auf_kurs",
+      "status_grund": "Air Liquide hat den Ausblick für 2026 und 2027 am 29.10.2026 bestätigt.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/air-liquide-beats-sales-estimates-073903088.html",
+        "titel": "Air Liquide beats sales estimates, Q3 2026 (Investing.com via Yahoo Finance)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß (Scope 1 und 2) bis 2035 um 33 % senken (gegenüber 2020)",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Ausstoß Scope 1+2",
+      "zielwert": "−33 % gegenüber 2020",
+      "zahl": 33,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "Basis 2020",
+      "status": "unklar",
+      "status_grund": "Teil des neuen Plans BEYOND; kein aktueller Zwischenstand in der Quelle.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/frances-air-liquide-announces-strategy-081828768.html",
+        "titel": "France's Air Liquide announces strategy to 2030 (dpa-AFX via Yahoo Finance)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "was": "Aktienrückkauf von 4 Mrd. EUR bis Ende 2028",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf",
+      "zielwert": "4 Mrd. EUR",
+      "zahl": 4000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "Erste Tranche 1 Mrd. EUR bis Ende 2026",
+      "status": "auf_kurs",
+      "status_grund": "Die erste Tranche von 1 Mrd. EUR wurde gestartet und soll bis Ende Dezember 2026 fertig sein.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/air-liquide-beats-sales-estimates-073903088.html",
+        "titel": "Air Liquide beats sales estimates, Q3 2026 (Investing.com via Yahoo Finance)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 24000000000,
+      "waehrung": "EUR",
+      "jahr": 2030,
+      "zeitraum": "Plan BEYOND 2026–2030",
+      "text": "Rund 24 Mrd. EUR an Investitions-Entscheidungen für die Industrie; insgesamt über 40 Mrd. EUR Kapitaleinsatz.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/energy/articles/frances-air-liquide-announces-strategy-081828768.html",
+        "titel": "France's Air Liquide announces strategy to 2030 (dpa-AFX via Yahoo Finance)",
+        "datum": "2026-10-05"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Saukville, Wisconsin",
+      "art": "werk",
+      "betrag": 100000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Neue Luftzerlegungsanlage (über 100 Mio. USD) für den Stahlkunden Charter Steel, Start 2029 geplant.",
+      "quelle": {
+        "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/air-liquide-stock-company-commits-over-usd-100-million-to-wisconsin/70564759",
+        "titel": "Air Liquide commits over USD 100 million to Wisconsin (ad-hoc-news)",
+        "datum": "2026-11-28"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Bay City, Texas",
+      "art": "werk",
+      "betrag": 200000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Über 200 Mio. USD für eine neue Anlage (partielle Oxidation) am Standort des Partners Oxea.",
+      "quelle": {
+        "url": "https://www.morningstar.com/news/dow-jones/202607096491/air-liquide-to-invest-over-200-million-to-expand-production-at-oxeas-texas-site",
+        "titel": "Air Liquide to Invest Over $200 Million to Expand Production at Oxea's Texas Site (Dow Jones via Morningstar)",
+        "datum": "2026-07-09"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "airliquide.com sperrt den Zugriff (403), die vier Original-Quellen konnten nicht geöffnet werden. Alle Zeilen stattdessen in geöffneten Agentur-Berichten (dpa-AFX, Investing.com, Dow Jones, ad-hoc-news) geprüft und auf diese umgestellt. Status der Wachstumsziele auf unklar, Details ohne Beleg entfernt.",
+    "gestrichen": [
+      "Geld-Plan: Aktienrückkauf 4 Mrd. EUR bis Ende 2028 – erste Tranche von 1 Mrd. läuft bis Ende 2026, verbleibender Betrag nicht genannt (Ziel bleibt)",
+      "Geld-Plan: Dividenden 12 bis 13 Mrd. EUR bis 2030 – Air-Liquide-Seite gesperrt (403), keine andere Quelle",
+      "Termin: Jahreszahlen am 19.02.2027 – Air-Liquide-Kalender gesperrt (403), keine andere Quelle"
+    ]
+  }
+}

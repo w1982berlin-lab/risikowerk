@@ -1,0 +1,165 @@
+{
+  "ticker": "AIR.PA",
+  "name": "Airbus",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Rund 870 Verkehrsflugzeuge im Jahr 2026 ausliefern",
+      "kategorie": "produktion",
+      "kennzahl": "Auslieferungen Verkehrsflugzeuge 2026",
+      "zielwert": "~870",
+      "zahl": 870,
+      "einheit": "Flugzeuge",
+      "zieljahr": 2026,
+      "ausgang": "2025: 793",
+      "status": "hinten",
+      "status_grund": "Bis Ende November waren es 709; für 870 bräuchte Airbus im Dezember einen Rekord von 161 Auslieferungen.",
+      "quelle": {
+        "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+        "titel": "Airbus reports Nine-Month (9m) 2026 results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Bereinigtes EBIT 2026 von rund 7,5 Mrd. €",
+      "kategorie": "gewinn",
+      "kennzahl": "EBIT Adjusted 2026",
+      "zielwert": "~7,5 Mrd. EUR",
+      "zahl": 7500000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "9M 2026: 4,5 Mrd. EUR",
+      "status": "unklar",
+      "status_grund": "Nach neun Monaten lag das bereinigte EBIT bei 4,5 Mrd. €; Airbus bestätigte im Oktober die Prognose, das Ergebnis hängt stark an den Auslieferungen im 4. Quartal.",
+      "quelle": {
+        "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+        "titel": "Airbus reports Nine-Month (9m) 2026 results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Freier Mittelzufluss vor Kundenfinanzierung 2026 von rund 4,5 Mrd. €",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cash Flow vor Kundenfinanzierung 2026",
+      "zielwert": "~4,5 Mrd. EUR",
+      "zahl": 4500000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "9M 2026: -1,3 Mrd. EUR",
+      "status": "unklar",
+      "status_grund": "Nach neun Monaten lag der Wert bei -1,3 Mrd. € wegen hoher Lagerbestände vor den Auslieferungen am Jahresende.",
+      "quelle": {
+        "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+        "titel": "Airbus reports Nine-Month (9m) 2026 results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "A320-Familie: Produktionsrate von 70–75 Flugzeugen pro Monat bis Ende 2027, danach stabil bei 75",
+      "kategorie": "produktion",
+      "kennzahl": "A320-Rate pro Monat",
+      "zielwert": "70–75 pro Monat",
+      "zahl": 70,
+      "einheit": "Flugzeuge/Monat",
+      "zieljahr": 2027,
+      "ausgang": "-",
+      "status": "auf_kurs",
+      "status_grund": "Airbus bestätigte das Ziel im Oktober 2026 unverändert.",
+      "quelle": {
+        "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+        "titel": "Airbus reports Nine-Month (9m) 2026 results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "A220: Produktionsrate von 13 Flugzeugen pro Monat im Jahr 2028",
+      "kategorie": "produktion",
+      "kennzahl": "A220-Rate pro Monat",
+      "zielwert": "13 pro Monat",
+      "zahl": 13,
+      "einheit": "Flugzeuge/Monat",
+      "zieljahr": 2028,
+      "ausgang": "-",
+      "status": "auf_kurs",
+      "status_grund": "Der Hochlauf läuft; Airbus bestätigte das Ziel im Oktober 2026.",
+      "quelle": {
+        "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+        "titel": "Airbus reports Nine-Month (9m) 2026 results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "A350: Produktionsrate von 12 Flugzeugen pro Monat im Jahr 2028",
+      "kategorie": "produktion",
+      "kennzahl": "A350-Rate pro Monat",
+      "zielwert": "12 pro Monat",
+      "zahl": 12,
+      "einheit": "Flugzeuge/Monat",
+      "zieljahr": 2028,
+      "ausgang": "-",
+      "status": "auf_kurs",
+      "status_grund": "Airbus bestätigte das Ziel im Oktober 2026; im Dezember wurde dafür der Ausbau des Werks in Kinston (USA) angekündigt.",
+      "quelle": {
+        "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+        "titel": "Airbus reports Nine-Month (9m) 2026 results",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "A330: Produktionsrate von 5 Flugzeugen pro Monat im Jahr 2029",
+      "kategorie": "produktion",
+      "kennzahl": "A330-Rate pro Monat",
+      "zielwert": "5 pro Monat",
+      "zahl": 5,
+      "einheit": "Flugzeuge/Monat",
+      "zieljahr": 2029,
+      "ausgang": "-",
+      "status": "unklar",
+      "status_grund": "Airbus bestätigte das Ziel im Oktober 2026; ein Zwischenstand wurde nicht genannt.",
+      "quelle": {
+        "url": "https://mediaassets.airbus.com/pm_38_942_942888-eyfb5ynik9.pdf?fileName=airbus-nine-month-9m-2026-press-release.pdf",
+        "titel": "Airbus reports Nine-Month (9m) 2026 results",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 203100000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "ohne festes Endjahr",
+      "text": "Airbus investiert mehr als 203,1 Mio. $ in den Ausbau seines A350-Verbundwerkstoff-Werks in Kinston (North Carolina).",
+      "quelle": {
+        "url": "https://www.commerce.nc.gov/news/press-releases/2026/12/15/governor-stein-announces-200-million-expansion-airbus-composites-manufacturing-facility-lenoir",
+        "titel": "Governor Stein Announces $200 Million Expansion for Airbus’ Composites Manufacturing Facility (NC Commerce)",
+        "datum": "2026-12-15"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Kinston, North Carolina (Global TransPark)",
+      "art": "werk",
+      "betrag": 203100000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Das A350-Werk für Rumpfteile und Flügelholme wird um 365.000 Quadratfuß (mehr als 50 %) erweitert, 300 neue Stellen; Teil des Plans für 12 A350 pro Monat bis 2028.",
+      "quelle": {
+        "url": "https://www.commerce.nc.gov/news/press-releases/2026/12/15/governor-stein-announces-200-million-expansion-airbus-composites-manufacturing-facility-lenoir",
+        "titel": "Governor Stein Announces $200 Million Expansion for Airbus’ Composites Manufacturing Facility (NC Commerce)",
+        "datum": "2026-12-15"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Neunmonatsbericht und Airbus-Seite zu Auslieferungen geöffnet; alle Ziele stimmen, 709 Auslieferungen bis Ende November sind bestätigt. Der Medienbericht zu Kinston war gesperrt und wurde durch die Meldung des Bundesstaats ersetzt. 2028 gilt dort nur für die Produktionsrate, nicht für den Ausbau.",
+    "gestrichen": []
+  }
+}

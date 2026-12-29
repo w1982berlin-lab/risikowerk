@@ -26,7 +26,7 @@ KATEGORIEN = {"umsatz": "Umsatz", "gewinn": "Gewinn", "marge": "Marge", "rendite
 STATUS = {"auf_kurs": "auf Kurs", "erreicht": "erreicht", "hinten": "hinten dran", "unklar": "unklar"}
 STATUS_FOLGE = ("auf_kurs", "erreicht", "hinten", "unklar")
 GELD_ART = {"investitionen": "Investitionen", "forschung": "Forschung", "rueckkauf": "Aktienrückkauf",
-            "dividende": "Dividende"}
+            "dividende": "Dividende", "firmenkauf": "Firmenkäufe"}
 TERMIN_ART = {"zahlen": "Quartalszahlen", "kapitalmarkttag": "Kapitalmarkttag", "hauptversammlung": "Hauptversammlung",
               "produkt": "Produktstart", "werk": "Werk-Eröffnung", "zulassung": "Zulassung", "sonstiges": "Sonstiges"}
 STANDORT_ART = {"werk": "Werk", "rechenzentrum": "Rechenzentrum", "forschung": "Forschung", "buero": "Büro",
@@ -185,6 +185,20 @@ def in_eur(betrag, waehrung, kurse):
 
 # ---------------------------------------------------------------- Zusammenfassen
 
+_NUR_JAHR = re.compile(r"^(?:Geschäftsjahr|Kalenderjahr|Rest von|[1-4]\. Quartal) (20\d\d)\b")
+
+
+def zeitraum_vorbei(g, heute):
+    """True, wenn der Betrag nur für ein Jahr gilt, das (bis auf höchstens 7 Tage) vorbei ist.
+    Nennt der Zeitraum ein späteres Jahr (z. B. „April 2026 – März 2027“), läuft er noch."""
+    zr = g["zeitraum"] or ""
+    m = _NUR_JAHR.match(zr)
+    if not m:
+        return False
+    jahr = max(int(x) for x in re.findall(r"20\d\d", zr))
+    return (dt.date(jahr, 12, 31) - heute).days <= 7
+
+
 def zusammen(firmen, plaene, kurse, heute=None, monate=6):
     """firmen = firmen_seite.lade()["firmen"]; plaene = lade(...)."""
     heute = heute or dt.date.today()
@@ -202,10 +216,22 @@ def zusammen(firmen, plaene, kurse, heute=None, monate=6):
             ziele_liste.append({**z, "ticker": t, "name": name.get(t, t)})
     # 25 Geld-Plan: je Art und (Investitionen + Forschung) je Branche, in Euro; je Firma nur das nächste Jahr je Art
     geld_art, geld_branche, ohne_kurs = collections.Counter(), collections.Counter(), 0
-    groesste_inv = []
+    groesste_inv, vorbei = [], []
     for t, p in plaene.items():
         naechstes = {}
         for g in p["geld"]:
+            if g["art"] == "firmenkauf":           # jeder Kauf ist ein eigenes Geschäft -> alle zählen, nie als Investition
+                eur = in_eur(g["betrag"], g["waehrung"], kurse)
+                if eur is None:
+                    ohne_kurs += 1
+                else:
+                    geld_art["firmenkauf"] += eur
+                continue
+            if zeitraum_vorbei(g, heute):          # Jahr fast vorbei -> kein Plan mehr, nur als Hinweis
+                eur = in_eur(g["betrag"], g["waehrung"], kurse)
+                if eur is not None and g["art"] == "investitionen":
+                    vorbei.append({"ticker": t, "name": name.get(t, t), "eur": eur, "zeitraum": g["zeitraum"]})
+                continue
             j = g["jahr"] or 9999
             if g["art"] not in naechstes or j < (naechstes[g["art"]]["jahr"] or 9999):
                 naechstes[g["art"]] = g
@@ -221,6 +247,7 @@ def zusammen(firmen, plaene, kurse, heute=None, monate=6):
                 groesste_inv.append({"ticker": t, "name": name.get(t, t), "eur": eur, "jahr": g["jahr"],
                                      "zeitraum": g["zeitraum"]})
     groesste_inv.sort(key=lambda x: -x["eur"])
+    vorbei.sort(key=lambda x: -x["eur"])
     # 26 Termine: ab heute, die nächsten <monate> Monate
     start_j, start_m = heute.year, heute.month
     naechster = dt.date(heute.year + heute.month // 12, heute.month % 12 + 1, 1)
@@ -263,7 +290,7 @@ def zusammen(firmen, plaene, kurse, heute=None, monate=6):
         "geprueft": sum(1 for p in plaene.values() if p["geprueft"]),
         "ziele": {"anzahl": len(ziele_liste), "jahre": {j: dict(c) for j, c in sorted(jahre.items())},
                   "kategorien": kat.most_common(), "liste": sorted(ziele_liste, key=lambda z: (z["zieljahr"], z["name"]))},
-        "geld": {"art": dict(geld_art), "branche": geld_branche.most_common(), "groesste_inv": groesste_inv[:8],
+        "geld": {"art": dict(geld_art), "branche": geld_branche.most_common(), "groesste_inv": groesste_inv[:8], "vorbei": vorbei,
                  "ohne_kurs": ohne_kurs},
         "termine": {"anzahl": len(termine), "monate": [{"jahr": j, "monat": m, "liste": l} for (j, m), l in je_monat.items()]},
         "standorte": {"anzahl": sum(x["anzahl"] for x in laender), "laender": laender},
@@ -324,14 +351,22 @@ def _hbalken(zeilen, wert_text):
 def grafik_geld(g):
     if not g["art"]:
         return _leer("Noch keine Geld-Pläne gesammelt.")
-    arten = [(GELD_ART[a], g["art"][a], f"{GELD_ART[a]}: {mrd(g['art'][a])} (nächstes geplantes Jahr je Firma)")
+    arten = [(GELD_ART[a], g["art"][a], f"{GELD_ART[a]}: {mrd(g['art'][a])} "
+              + ("(angekündigte Käufe, zum Teil mit Aktien bezahlt)" if a == "firmenkauf"
+                 else "(nächster Plan je Firma, zum Teil über mehrere Jahre)"))
              for a in GELD_ART if g["art"].get(a)]
     branchen = [(b, w, f"{b}: {mrd(w)} Investitionen + Forschung") for b, w in g["branche"][:8]]
     gross = " · ".join(f"{e(x['name'])} {e(mrd(x['eur']))}" for x in g["groesste_inv"][:5])
     hinweis = f" {g['ohne_kurs']} Beträge ohne Euro-Kurs nicht mitgezählt." if g["ohne_kurs"] else ""
+    alt = g.get("vorbei") or []
+    alt_text = ""
+    if alt:
+        alt_text = (f'<p class="klein"><b>Nicht mitgezählt:</b> {len(alt)} Investitions-Beträge gelten nur für ein Jahr, '
+                    'das fast vorbei ist. Die größten: '
+                    + " · ".join(f"{e(x['name'])} {e(mrd(x['eur']))}" for x in alt[:4]) + ".</p>")
     return (f'<h4>Wofür</h4>{_hbalken(arten, mrd)}'
             f'<h4>Investitionen + Forschung je Branche</h4>{_hbalken(branchen, mrd)}'
-            f'<p class="klein"><b>Größte Investitions-Pläne:</b> {gross}.{e(hinweis)}</p>')
+            f'<p class="klein"><b>Größte Investitions-Pläne:</b> {gross}. Manche Beträge gelten für mehrere Jahre.{e(hinweis)}</p>{alt_text}')
 
 
 def grafik_termine(t, max_je_monat=6):
@@ -373,7 +408,7 @@ def sektion_html(zf, land_name=None, id_="plaene"):
             f'<div class="plan-grid">'
             f'<div class="card pg"><h3>Ziel-Fahrplan <small>{zf["ziele"]["anzahl"]} Ziele · je Zieljahr</small></h3>'
             f'{grafik_ziele(zf["ziele"])}</div>'
-            f'<div class="card pg"><h3>Geld-Plan <small>in Euro, nächstes geplantes Jahr</small></h3>{grafik_geld(zf["geld"])}</div>'
+            f'<div class="card pg"><h3>Geld-Plan <small>in Euro, nächster Plan je Firma, zum Teil über mehrere Jahre</small></h3>{grafik_geld(zf["geld"])}</div>'
             f'<div class="card pg breit"><h3>Termine <small>{zf["termine"]["anzahl"]} in den nächsten 6 Monaten</small></h3>'
             f'{grafik_termine(zf["termine"])}</div>'
             f'<div class="card pg breit"><h3>Neue Standorte <small>{zf["standorte"]["anzahl"]} · je Land</small></h3>'

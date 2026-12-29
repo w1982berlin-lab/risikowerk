@@ -14,7 +14,11 @@
       "ausgang": "seit Juni 2022 über 49 Mrd. USD an Prosus- und Naspers-Aktionäre zurückgegeben",
       "status": "auf_kurs",
       "status_grund": "Im Halbjahresbericht vom November 2026 nennt Prosus das 5-Mrd.-Programm ausdrücklich auf Kurs.",
-      "quelle": {"url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf", "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026", "datum": "2026-11-25"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+        "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026",
+        "datum": "2026-11-25"
+      }
     },
     {
       "was": "iFood: bereinigtes EBITDA über 100 Mio. US-Dollar im Geschäftsjahr 2027",
@@ -27,7 +31,11 @@
       "ausgang": "GJ 2027 ist ein Investitionsjahr im Essens-Lieferdienst",
       "status": "auf_kurs",
       "status_grund": "Prosus erwartet ein stärkeres 2. Halbjahr durch saisonal mehr Bestellungen, iFood Pago und Werbung.",
-      "quelle": {"url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf", "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026", "datum": "2026-11-25"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+        "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026",
+        "datum": "2026-11-25"
+      }
     },
     {
       "was": "Just Eat Takeaway (JET): bereinigtes EBITDA von rund 100 Mio. US-Dollar im Geschäftsjahr 2027 (ohne Einmalkosten)",
@@ -40,7 +48,11 @@
       "ausgang": "JET seit Oktober 2025 im Konzern",
       "status": "auf_kurs",
       "status_grund": "Prosus nennt das Ziel im Halbjahresbericht; JET spart Kosten (z. B. Rückzug aus Bulgarien) und investiert in Wachstum.",
-      "quelle": {"url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf", "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026", "datum": "2026-11-25"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+        "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026",
+        "datum": "2026-11-25"
+      }
     },
     {
       "was": "E-Commerce-Umsatz von GJ 2025 bis GJ 2028 mehr als verdoppeln (15-20 % organisches Wachstum pro Jahr)",
@@ -53,7 +65,11 @@
       "ausgang": "GJ 2025: 6,2 Mrd. USD",
       "status": "hinten",
       "status_grund": "Im 1. Halbjahr GJ 2027 stieg der Umsatz um 59 % auf 5,7 Mrd. USD, ohne Zukäufe in Landeswährung aber nur um 10 %.",
-      "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/investors/cmd/cmd25-scaling-profitability.pdf", "titel": "Prosus Capital Markets Day 2025: Scaling Profitability & Allocating Capital with Discipline", "datum": "2025-06-25"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/investors/cmd/cmd25-scaling-profitability.pdf",
+        "titel": "Prosus Capital Markets Day 2025: Scaling Profitability & Allocating Capital with Discipline",
+        "datum": "2025-06-25"
+      }
     },
     {
       "was": "Bereinigtes E-Commerce-EBITDA von GJ 2025 bis GJ 2028 mehr als 3,5-fach steigern",
@@ -66,7 +82,11 @@
       "ausgang": "GJ 2025: 655 Mio. USD",
       "status": "hinten",
       "status_grund": "Im 1. Halbjahr GJ 2027 sank das bereinigte Konzern-EBITDA um 7 % auf 393 Mio. USD, weil Prosus stark in iFood und JET investiert.",
-      "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/investors/cmd/cmd25-scaling-profitability.pdf", "titel": "Prosus Capital Markets Day 2025: Scaling Profitability & Allocating Capital with Discipline", "datum": "2025-06-25"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/investors/cmd/cmd25-scaling-profitability.pdf",
+        "titel": "Prosus Capital Markets Day 2025: Scaling Profitability & Allocating Capital with Discipline",
+        "datum": "2025-06-25"
+      }
     },
     {
       "was": "Rückkehr zu wachsendem bereinigtem EBITDA im Geschäftsjahr 2028",
@@ -79,7 +99,11 @@
       "ausgang": "1. Halbjahr GJ 2027: aEBITDA −7 %",
       "status": "unklar",
       "status_grund": "Der Finanzchef erwartet im 2. Halbjahr bessere Gewinne und Cashflows, belegt ist das noch nicht.",
-      "quelle": {"url": "https://www.prosus.com/news-insights/2026/strong-ecosystem-execution-alongside-investment-in-food-adjusted-eps-up-12-percent", "titel": "Prosus: Strong ecosystem execution alongside investment in food; adjusted EPS up 12%", "datum": "2026-11-25"}
+      "quelle": {
+        "url": "https://www.prosus.com/news-insights/2026/strong-ecosystem-execution-alongside-investment-in-food-adjusted-eps-up-12-percent",
+        "titel": "Prosus: Strong ecosystem execution alongside investment in food; adjusted EPS up 12%",
+        "datum": "2026-11-25"
+      }
     },
     {
       "was": "Eigene Emissionen (Scope 1 und 2) bis GJ 2028 um 100 % gegenüber GJ 2020 senken",
@@ -92,7 +116,11 @@
       "ausgang": "Basisjahr GJ 2020",
       "status": "unklar",
       "status_grund": "Der Jahresbericht 2026 nennt das Ziel (SBTi-geprüft), der Zwischenstand ist aus der Tabelle nicht eindeutig ablesbar.",
-      "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf", "titel": "Prosus Annual Report 2026", "datum": "2026-06-29"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf",
+        "titel": "Prosus Annual Report 2026",
+        "datum": "2026-06-29"
+      }
     },
     {
       "was": "Emissionen aus Geschäftsflügen bis GJ 2030 um 30 % gegenüber GJ 2020 senken",
@@ -105,7 +133,11 @@
       "ausgang": "GJ 2020: 9.474 t CO2e",
       "status": "erreicht",
       "status_grund": "Im GJ 2026 lagen die Flug-Emissionen bei 6.539 t CO2e, also 31 % unter dem Basisjahr.",
-      "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf", "titel": "Prosus Annual Report 2026", "datum": "2026-06-29"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf",
+        "titel": "Prosus Annual Report 2026",
+        "datum": "2026-06-29"
+      }
     },
     {
       "was": "50 % der Beteiligungen (nach investiertem Kapital) sollen bis GJ 2030 geprüfte Klimaziele (SBTi) haben",
@@ -118,7 +150,11 @@
       "ausgang": "GJ 2026: 26 % (mit neuen Zukäufen 19 %)",
       "status": "unklar",
       "status_grund": "Die Abdeckung stieg auf 26 %, mit den neuen Zukäufen Despegar, JET und La Centrale sind es nur 19 %.",
-      "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf", "titel": "Prosus Annual Report 2026", "datum": "2026-06-29"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf",
+        "titel": "Prosus Annual Report 2026",
+        "datum": "2026-06-29"
+      }
     },
     {
       "was": "50.000 Menschen in den Märkten von Prosus digital stärken (Ziel für dieses Geschäftsjahr)",
@@ -131,25 +167,56 @@
       "ausgang": "Found-HER: über 1.500 von Frauen geführte Start-ups",
       "status": "unklar",
       "status_grund": "Prosus hat das Ziel im GJ 2027 angehoben, nennt aber keinen Zwischenstand.",
-      "quelle": {"url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf", "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026", "datum": "2026-11-25"}
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf",
+        "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026",
+        "datum": "2026-11-25"
+      }
     }
   ],
-  "geld": [
-    {
-      "art": "rueckkauf",
-      "betrag": 5000000000,
-      "waehrung": "USD",
-      "jahr": 2027,
-      "zeitraum": "Geschäftsjahr 2027 (April 2026 - März 2027)",
-      "text": "Prosus will im Geschäftsjahr 2027 eigene Aktien für 5 Mrd. US-Dollar zurückkaufen, auch finanziert durch Verkäufe von Beteiligungen.",
-      "quelle": {"url": "https://www.prosus.com/~/media/files/p/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-consolidated-financial-statements.pdf", "titel": "Prosus condensed consolidated interim financial statements for the six months ended 30 September 2026", "datum": "2026-11-25"}
-    }
-  ],
+  "geld": [],
   "termine": [
-    {"datum": "2027-06-01", "genau": false, "art": "zahlen", "was": "Jahreszahlen Geschäftsjahr 2027 (Juni, genauer Tag noch offen)", "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf", "titel": "Prosus Annual Report 2026 – Shareholders' diary", "datum": "2026-06-29"}},
-    {"datum": "2027-08-01", "genau": false, "art": "hauptversammlung", "was": "Hauptversammlung (August, genauer Tag noch offen)", "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf", "titel": "Prosus Annual Report 2026 – Shareholders' diary", "datum": "2026-06-29"}},
-    {"datum": "2027-11-01", "genau": false, "art": "zahlen", "was": "Halbjahreszahlen Geschäftsjahr 2028 (November/Dezember)", "quelle": {"url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf", "titel": "Prosus Annual Report 2026 – Shareholders' diary", "datum": "2026-06-29"}}
+    {
+      "datum": "2027-06-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Jahreszahlen Geschäftsjahr 2027 (Juni, genauer Tag noch offen)",
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf",
+        "titel": "Prosus Annual Report 2026 – Shareholders' diary",
+        "datum": "2026-06-29"
+      }
+    },
+    {
+      "datum": "2027-08-01",
+      "genau": false,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung (August, genauer Tag noch offen)",
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf",
+        "titel": "Prosus Annual Report 2026 – Shareholders' diary",
+        "datum": "2026-06-29"
+      }
+    },
+    {
+      "datum": "2027-11-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen Geschäftsjahr 2028 (November/Dezember)",
+      "quelle": {
+        "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/annual-report/2026/fy2026-annual-report.pdf",
+        "titel": "Prosus Annual Report 2026 – Shareholders' diary",
+        "datum": "2026-06-29"
+      }
+    }
   ],
   "standorte": [],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Halbjahresbericht, Kapitalmarkttag-Unterlagen und Kalender geöffnet; alle Ziele und Termine stimmen. Der Rückkauf bleibt als Ziel, wurde aber im Geld-Plan gestrichen.",
+    "gestrichen": [
+      "Geld-Plan: Prosus will im Geschäftsjahr 2027 eigene Aktien für 5 Mrd. US-Dollar zurückkaufen, auch finanziert durch Verkäufe von Beteiligungen. – nur die Gesamtsumme des Rückkaufs, der noch offene Betrag steht nicht in der Quelle; das Geschäftsjahr ist mehr als zur Hälfte vorbei"
+    ]
+  }
 }

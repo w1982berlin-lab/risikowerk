@@ -1,0 +1,84 @@
+{
+  "ticker": "6758.T",
+  "name": "Sony",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Betriebsgewinn im Geschäftsjahr bis März 2027 von 1.870 Mrd. Yen (+29,2 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "Betriebsgewinn",
+      "zielwert": "1.870 Mrd. JPY",
+      "zahl": 1870000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2025: 1.447,5 Mrd. JPY",
+      "status": "auf_kurs",
+      "status_grund": "Im November 2026 hob Sony die Prognose an (Betriebsgewinn +150 Mrd. Yen), vor allem dank Spielen und Filmen.",
+      "quelle": {
+        "url": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sony.pdf",
+        "titel": "Sony Group – Consolidated Financial Results for the Second Quarter Ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Umsatz im Geschäftsjahr bis März 2027 von 13.000 Mrd. Yen (+4,2 %)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz",
+      "zielwert": "13.000 Mrd. JPY",
+      "zahl": 13000000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2025: 12.479,6 Mrd. JPY",
+      "status": "auf_kurs",
+      "status_grund": "Prognose im November 2026 von 12.500 auf 13.000 Mrd. Yen angehoben.",
+      "quelle": {
+        "url": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sonypre.pdf",
+        "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results (Präsentation)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Nettogewinn im Geschäftsjahr bis März 2027 von 1.330 Mrd. Yen (+29,0 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettogewinn",
+      "zielwert": "1.330 Mrd. JPY",
+      "zahl": 1330000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2025: 1.030,9 Mrd. JPY (fortgeführte Geschäfte)",
+      "status": "auf_kurs",
+      "status_grund": "Im November 2026 hob Sony die Prognose an (Betriebsgewinn +150 Mrd. Yen), vor allem dank Spielen und Filmen.",
+      "quelle": {
+        "url": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sony.pdf",
+        "titel": "Sony Group – Consolidated Financial Results for the Second Quarter Ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Dividende im Geschäftsjahr bis März 2027 auf 35 Yen je Aktie erhöhen (+10 Yen)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie",
+      "zielwert": "35 JPY",
+      "zahl": 35,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "+10 Yen gegenüber dem Vorjahr (ohne Sachdividende SFGI)",
+      "status": "auf_kurs",
+      "status_grund": "Je 17,5 Yen Zwischen- und Schlussdividende geplant.",
+      "quelle": {
+        "url": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_sonypre.pdf",
+        "titel": "Sony Group – Q2 FY2026 Consolidated Financial Results (Präsentation)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsbericht und Präsentation vom November 2026 geöffnet; alle vier Prognosen und die Vorjahreswerte stimmen. Keine Änderung nötig.",
+    "gestrichen": []
+  }
+}

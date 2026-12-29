@@ -115,24 +115,7 @@
       "zieljahr": 2026,
       "ausgang": "seit Anfang 2025",
       "status": "auf_kurs",
-      "status_grund": "Bis zum 3. Quartal 2026 sind Einsparungen von etwa 1,9 Mrd. USD pro Jahr umgesetzt.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
-        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
-        "datum": "2026-10-27"
-      }
-    },
-    {
-      "was": "Harte Kernkapitalquote (CET1) mittelfristig zwischen 14 % und 14,5 % halten (kein Zieljahr, Stand 2026)",
-      "kategorie": "sonstiges",
-      "kennzahl": "CET1-Quote",
-      "zielwert": "14-14,5 %",
-      "zahl": 14,
-      "einheit": "%",
-      "zieljahr": 2026,
-      "ausgang": "Zielspanne mittelfristig",
-      "status": "hinten",
-      "status_grund": "Am 30.09.2026 lag die CET1-Quote bei 13,9 % und damit knapp unter der Spanne.",
+      "status_grund": "Seit Anfang 2025 sind laut Bericht zum 3. Quartal 2026 jährliche Einsparungen von etwa 1,9 Mrd. USD umgesetzt.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
         "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
@@ -174,21 +157,7 @@
       }
     }
   ],
-  "geld": [
-    {
-      "art": "rueckkauf",
-      "betrag": 1000000000,
-      "waehrung": "USD",
-      "jahr": 2026,
-      "zeitraum": "bis zur Vorlage der Jahreszahlen 2026 (Februar 2027)",
-      "text": "HSBC startet einen weiteren Aktienrückkauf über bis zu 1 Mrd. USD, der bis zu den Jahreszahlen 2026 fertig sein soll.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
-        "titel": "HSBC Holdings plc Earnings Release 3Q26 (SEC 6-K)",
-        "datum": "2026-10-27"
-      }
-    }
-  ],
+  "geld": [],
   "termine": [
     {
       "datum": "2027-02-23",
@@ -231,9 +200,12 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Ziele, Zahlen und Termine im 6-K zum 3. Quartal 2026, im HSBC-Finanzkalender und in der Reuters-Meldung nachgeprüft und bestätigt. Das CET1-Ziel ohne Zieljahr und der schon laufende Rückkauf wurden gestrichen.",
+    "gestrichen": [
+      "CET1-Quote 14–14,5 % – nur 'mittelfristig', kein Zieljahr (Platzhalter 2026)",
+      "Aktienrückkauf bis zu 1 Mrd. USD – läuft seit Ende Oktober 2026 und ist zum Teil schon ausgeführt, der verbleibende Rest ist nicht veröffentlicht"
+    ]
   }
 }

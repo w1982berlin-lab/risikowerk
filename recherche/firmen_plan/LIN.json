@@ -8,12 +8,12 @@
       "kategorie": "gewinn",
       "kennzahl": "bereinigter Gewinn je Aktie 2026",
       "zielwert": "17,82–17,92 USD",
-      "zahl": 17.92,
+      "zahl": 17.82,
       "einheit": "USD je Aktie",
       "zieljahr": 2026,
-      "ausgang": "Prognose im Februar 2026: 17,40–17,90 USD",
+      "ausgang": "GJ 2025 als Basis (Wachstum 8–9 %)",
       "status": "auf_kurs",
-      "status_grund": "Im Oktober wurde die Prognose angehoben; im 3. Quartal gab es Rekord-Gewinn je Aktie von 4,59 USD (plus 9 %).",
+      "status_grund": "Im 3. Quartal 2026 gab es einen Rekord-Gewinn je Aktie von 4,59 USD (plus 9 %).",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
         "titel": "Linde Reports Third-Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
@@ -21,16 +21,16 @@
       }
     },
     {
-      "was": "Treibhausgas-Ausstoß bis 2035 um 35 % senken (gegenüber 2021)",
+      "was": "Treibhausgas-Ausstoß (absolut) bis 2035 um 35 % senken",
       "kategorie": "klima",
       "kennzahl": "absoluter Treibhausgas-Ausstoß vs. 2021",
       "zielwert": "−35 %",
       "zahl": 35,
       "einheit": "%",
       "zieljahr": 2035,
-      "ausgang": "2025: −10 % gegenüber 2021",
-      "status": "auf_kurs",
-      "status_grund": "Bis 2025 sank der Ausstoß um 10 % gegenüber 2021, der Anteil von Strom aus CO2-armen und erneuerbaren Quellen stieg auf 50 %.",
+      "ausgang": "2025: rund 50 % des Stroms aus CO2-armen und erneuerbaren Quellen",
+      "status": "unklar",
+      "status_grund": "Die Mitteilung nennt keinen aktuellen Emissions-Stand; Linde kauft aber mehr Ökostrom (7,6 TWh im Jahr 2025).",
       "quelle": {
         "url": "https://www.linde.com/news-and-media/2026/linde-expands-renewable-energy-sourcing-in-its-emea-and-apac-regions",
         "titel": "Linde Expands Renewable Energy Sourcing in its EMEA and APAC Regions",
@@ -41,10 +41,10 @@
   "geld": [
     {
       "art": "investitionen",
-      "betrag": 6000000000,
+      "betrag": 5500000000,
       "waehrung": "USD",
       "jahr": 2026,
-      "zeitraum": "Geschäftsjahr 2026 (Spanne 5,5–6,0 Mrd. USD, obere Grenze)",
+      "zeitraum": "Geschäftsjahr 2026 (Spanne 5,5–6,0 Mrd. USD, unteres Ende)",
       "text": "Linde erwartet 2026 Investitionen von 5,5 bis 6,0 Mrd. USD, auch für den Projektbestand von 7,9 Mrd. USD.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
@@ -112,9 +112,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Prognose, Investitionen, Rückkauf-Rest, Termin und Standorte stehen so in Linde-Quellen (Q3-Meldung, 10-Q, Pressemitteilungen, Telefonkonferenz); nicht belegte Ausgangswerte (Februar-Prognose, −10 % Emissionen) ersetzt, Klimaziel-Status auf „unklar“, Capex-Spanne auf das untere Ende gesetzt.",
     "gestrichen": []
   }
 }

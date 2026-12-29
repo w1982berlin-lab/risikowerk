@@ -72,91 +72,6 @@
       }
     },
     {
-      "was": "Langfristig 7 bis 9 % Umsatzwachstum pro Jahr (Rahmen bis GJ2030)",
-      "kategorie": "wachstum",
-      "kennzahl": "Umsatzwachstum pro Jahr (CAGR)",
-      "zielwert": "7-9 %",
-      "zahl": 7,
-      "einheit": "Prozent",
-      "zieljahr": 2030,
-      "ausgang": "GJ2026 als Basis",
-      "status": "auf_kurs",
-      "status_grund": "Laut Prognose vom 24.11.2026 wächst der Umsatz im GJ2027 um 78 %, weit über dem Rahmen.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525232662/d55706dex991.htm",
-        "titel": "Dell Technologies Securities Analyst Meeting October 7, 2025 – Präsentation (8-K Exhibit 99.1)",
-        "datum": "2025-10-07"
-      }
-    },
-    {
-      "was": "Gewinn je Aktie (verwässert) langfristig um 15 % oder mehr pro Jahr steigern (Rahmen bis GJ2030)",
-      "kategorie": "gewinn",
-      "kennzahl": "EPS-Wachstum pro Jahr",
-      "zielwert": "15 %+",
-      "zahl": 15,
-      "einheit": "Prozent",
-      "zieljahr": 2030,
-      "ausgang": "GJ2026 als Basis",
-      "status": "auf_kurs",
-      "status_grund": "Laut Prognose vom 24.11.2026 steigt der verwässerte Gewinn je Aktie im GJ2027 um 225 %.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525232662/d55706dex991.htm",
-        "titel": "Dell Technologies Securities Analyst Meeting October 7, 2025 – Präsentation (8-K Exhibit 99.1)",
-        "datum": "2025-10-07"
-      }
-    },
-    {
-      "was": "Infrastruktur-Sparte (ISG) langfristig um 11 bis 14 % pro Jahr wachsen lassen",
-      "kategorie": "wachstum",
-      "kennzahl": "ISG-Umsatzwachstum pro Jahr",
-      "zielwert": "11-14 %",
-      "zahl": 11,
-      "einheit": "Prozent",
-      "zieljahr": 2030,
-      "ausgang": "GJ2026 als Basis",
-      "status": "auf_kurs",
-      "status_grund": "Im 3. Quartal GJ2027 wuchs der ISG-Umsatz laut Zahlen vom 24.11.2026 um 198 % auf 42,0 Mrd. USD.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525232662/d55706dex991.htm",
-        "titel": "Dell Technologies Securities Analyst Meeting October 7, 2025 – Präsentation (8-K Exhibit 99.1)",
-        "datum": "2025-10-07"
-      }
-    },
-    {
-      "was": "PC-Sparte (CSG) langfristig um 2 bis 3 % pro Jahr wachsen lassen",
-      "kategorie": "wachstum",
-      "kennzahl": "CSG-Umsatzwachstum pro Jahr",
-      "zielwert": "2-3 %",
-      "zahl": 2,
-      "einheit": "Prozent",
-      "zieljahr": 2030,
-      "ausgang": "GJ2026 als Basis",
-      "status": "auf_kurs",
-      "status_grund": "Im 3. Quartal GJ2027 wuchs der CSG-Umsatz laut Zahlen vom 24.11.2026 um 3 % auf 12,9 Mrd. USD.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525232662/d55706dex991.htm",
-        "titel": "Dell Technologies Securities Analyst Meeting October 7, 2025 – Präsentation (8-K Exhibit 99.1)",
-        "datum": "2025-10-07"
-      }
-    },
-    {
-      "was": "Mindestens 80 % des bereinigten freien Cashflows an die Aktionäre zurückgeben",
-      "kategorie": "rueckgabe",
-      "kennzahl": "Ausschüttung in % des bereinigten FCF",
-      "zielwert": "80 %+",
-      "zahl": 80,
-      "einheit": "Prozent",
-      "zieljahr": 2030,
-      "ausgang": "Rahmen vom Oktober 2025",
-      "status": "unklar",
-      "status_grund": "In den ersten neun Monaten GJ2027 gab Dell laut 10-Q 9,8 Mrd. USD für Rückkäufe und 1,3 Mrd. USD für Dividenden aus.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525232662/d55706dex991.htm",
-        "titel": "Dell Technologies Securities Analyst Meeting October 7, 2025 – Präsentation (8-K Exhibit 99.1)",
-        "datum": "2025-10-07"
-      }
-    },
-    {
       "was": "Dividende bis GJ2030 jedes Jahr um 10 % oder mehr erhöhen",
       "kategorie": "rueckgabe",
       "kennzahl": "Dividendenwachstum pro Jahr",
@@ -166,7 +81,7 @@
       "zieljahr": 2030,
       "ausgang": "GJ2026",
       "status": "auf_kurs",
-      "status_grund": "Laut Mitteilung vom 26.02.2026 erhöhte Dell die Dividende um 20 %.",
+      "status_grund": "Laut 10-Q vom 08.12.2026 erhöhte Dell die Quartalsdividende im Februar 2026 um 20 % auf 0,63 USD je Aktie.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312525232662/d55706dex991.htm",
         "titel": "Dell Technologies Securities Analyst Meeting October 7, 2025 – Präsentation (8-K Exhibit 99.1)",
@@ -192,9 +107,15 @@
   "termine": [],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Prognosen für GJ2027, Dividendenziel bis GJ2030 und Rückkauf-Rest (29,0 Mrd. USD) stehen so im 8-K vom 24.11.2026, in der Analysten-Präsentation und im 10-Q. Fünf langfristige Rahmen-Ziele ohne genanntes Endjahr wurden gestrichen.",
+    "gestrichen": [
+      "Umsatzwachstum 7–9 % pro Jahr – nur „langfristiger Rahmen“ ohne genanntes Endjahr; Zieljahr 2030 war selbst abgeleitet",
+      "EPS-Wachstum 15 %+ pro Jahr – nur „langfristiger Rahmen“ ohne genanntes Endjahr; Zieljahr 2030 war selbst abgeleitet",
+      "ISG-Wachstum 11–14 % pro Jahr – nur „langfristiger Rahmen“ ohne genanntes Endjahr; Zieljahr 2030 war selbst abgeleitet",
+      "CSG-Wachstum 2–3 % pro Jahr – nur „langfristiger Rahmen“ ohne genanntes Endjahr; Zieljahr 2030 war selbst abgeleitet",
+      "80 %+ des bereinigten FCF an Aktionäre – nur „langfristiger Rahmen“ ohne genanntes Endjahr; Zieljahr 2030 war selbst abgeleitet"
+    ]
   }
 }

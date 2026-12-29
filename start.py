@@ -9,7 +9,7 @@ Die Lern-Abteilung (lernen.py) läuft hier nur, wenn ihre letzte Runde mindesten
 der Lauf seine Empfehlung ins Tagebuch (lernen/tagebuch.jsonl, höchstens ein Eintrag pro Tag).
 
 Nach dem Länder-Radar folgen die drei Säulen (je 23 Bereiche): Investition, Lebensqualität, Zukunft –
-dann der Firmen-Radar (Zahlen der 136 Firmen + Seite ausgabe/firmen.html) und ganz zuletzt die erste Seite
+dann der Firmen-Radar (Zahlen der 165 Firmen + Seite ausgabe/firmen.html) und ganz zuletzt die erste Seite
 ausgabe/start.html („Ergebnisse“), damit sie alles Vorherige zeigt. Diese Schritte sind freiwillig.
 „Firmen-Zahlen“ baut die Firmenliste NICHT neu (nur firmen.py liste tut das).
 

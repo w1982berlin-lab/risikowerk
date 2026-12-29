@@ -1,482 +1,482 @@
 {
- "ticker": "AMZN",
- "name": "Amazon",
- "stand": "2026-12-29",
- "ziele": [
-  {
-   "was": "AWS-Umsatz soll 2027 um mehr als 40 % wachsen",
-   "kategorie": "wachstum",
-   "kennzahl": "AWS-Umsatzwachstum",
-   "zielwert": "über 40 %",
-   "zahl": 40,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": "Q3 2026: +39 %",
-   "status": "auf_kurs",
-   "status_grund": "AWS wuchs im 3. Quartal 2026 um 39 %, so schnell wie seit fast fünf Jahren nicht.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
-    "titel": "Amazon.com Announces Third Quarter Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "was": "AWS-Umsatz soll auch 2028 um mehr als 40 % wachsen",
-   "kategorie": "wachstum",
-   "kennzahl": "AWS-Umsatzwachstum",
-   "zielwert": "über 40 %",
-   "zahl": 40,
-   "einheit": "%",
-   "zieljahr": 2028,
-   "ausgang": "Q3 2026: +39 %",
-   "status": "unklar",
-   "status_grund": "Die Prognose stammt vom Chef; bis 2028 ist es noch weit.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
-    "titel": "Amazon.com Announces Third Quarter Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "was": "Klimaneutral (Netto-Null CO2) im ganzen Betrieb",
-   "kategorie": "klima",
-   "kennzahl": "CO2-Emissionen netto",
-   "zielwert": "Netto-Null",
-   "zahl": 0,
-   "einheit": "t CO2e",
-   "zieljahr": 2040,
-   "ausgang": "2025 stiegen die absoluten Emissionen",
-   "status": "hinten",
-   "status_grund": "2025 stiegen die absoluten Emissionen, nur die CO2-Intensität sank seit 2019 um 38 %.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/sustainability/amazon-sustainability-report-2025",
-    "titel": "5 things to know from Amazon's 2025 Sustainability Report",
-    "datum": "2026-07-01"
-   }
-  },
-  {
-   "was": "CO2-Intensität des genutzten Stroms um 65 % senken (gegenüber 2019)",
-   "kategorie": "klima",
-   "kennzahl": "CO2 je Megawattstunde Strom",
-   "zielwert": "-65 %",
-   "zahl": 65,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "Basisjahr 2019",
-   "status": "unklar",
-   "status_grund": "Ziel wurde erst im November 2026 neu gesetzt.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/sustainability/amazon-carbon-intensity-goal-electricity-emissions",
-    "titel": "Amazon sets goal to cut electricity carbon intensity 65% by 2030",
-    "datum": "2026-11-17"
-   }
-  },
-  {
-   "was": "100.000 Elektro-Lieferwagen weltweit",
-   "kategorie": "klima",
-   "kennzahl": "Elektro-Lieferfahrzeuge",
-   "zielwert": "100.000",
-   "zahl": 100000,
-   "einheit": "Fahrzeuge",
-   "zieljahr": 2030,
-   "ausgang": "mehr als die Hälfte erreicht",
-   "status": "auf_kurs",
-   "status_grund": "Laut Nachhaltigkeitsbericht 2025 ist mehr als die Hälfte der 100.000 Fahrzeuge erreicht.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/sustainability/amazon-sustainability-report-2025",
-    "titel": "5 things to know from Amazon's 2025 Sustainability Report",
-    "datum": "2026-07-01"
-   }
-  },
-  {
-   "was": "Wasser-positiv: mehr Wasser zurückgeben als die Rechenzentren verbrauchen",
-   "kategorie": "klima",
-   "kennzahl": "Wasser-Rückgabe",
-   "zielwert": "über 100 %",
-   "zahl": 100,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "2025: 75 % erreicht",
-   "status": "auf_kurs",
-   "status_grund": "2025 gab Amazon drei von vier verbrauchten Litern zurück (75 % des Ziels).",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/sustainability/amazon-sustainability-report-2025",
-    "titel": "5 things to know from Amazon's 2025 Sustainability Report",
-    "datum": "2026-07-01"
-   }
-  },
-  {
-   "was": "Mit X-energy mehr als 5 Gigawatt neue Atomkraft (kleine Reaktoren) in den USA",
-   "kategorie": "klima",
-   "kennzahl": "neue Kernkraft-Leistung",
-   "zielwert": "über 5 GW",
-   "zahl": 5,
-   "einheit": "GW",
-   "zieljahr": 2039,
-   "ausgang": "2 Projekte (Washington, Indiana)",
-   "status": "unklar",
-   "status_grund": "Zweites Projekt in Indiana mit 960 MW wurde im Oktober 2026 vereinbart; gebaut ist noch nichts.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/sustainability/amazon-nuclear-energy-indiana-x-energy-aep",
-    "titel": "Amazon invests in nuclear energy project targeting nearly 1 gigawatt of carbon-free energy for Indiana",
-    "datum": "2026-10-19"
-   }
-  },
-  {
-   "was": "Rechenzentrum Canton (Mississippi) kühlt zu 100 % mit recyceltem Abwasser",
-   "kategorie": "klima",
-   "kennzahl": "Anteil recyceltes Abwasser",
-   "zielwert": "100 %",
-   "zahl": 100,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Kein Zwischenstand veröffentlicht.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
-    "titel": "Amazon plans to invest $25 billion in Mississippi data centers, create 2,000 jobs",
-    "datum": "2026-04-09"
-   }
-  },
-  {
-   "was": "AWS-KI-Zone in Saudi-Arabien mit HUMAIN: bis zu 50 MW Leistung",
-   "kategorie": "ki",
-   "kennzahl": "Rechenzentrums-Leistung",
-   "zielwert": "bis 50 MW",
-   "zahl": 50,
-   "einheit": "MW",
-   "zieljahr": 2028,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Kein Zwischenstand veröffentlicht.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
-    "titel": "AWS cloud region Saudi Arabia / HUMAIN AI Zone",
-    "datum": "2026-08-31"
-   }
-  },
-  {
-   "was": "Kostenlose KI-/Cloud-Schulung für 300.000 Menschen in Chile",
-   "kategorie": "sonstiges",
-   "kennzahl": "geschulte Personen",
-   "zielwert": "300.000",
-   "zahl": 300000,
-   "einheit": "Personen",
-   "zieljahr": 2028,
-   "ausgang": "seit 2017 über 200.000 in Chile geschult",
-   "status": "auf_kurs",
-   "status_grund": "Programm AWS Entrena Chile läuft seit September 2026.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
-    "titel": "AWS has launched its first cloud infrastructure region in Chile, investing more than $4 billion",
-    "datum": "2026-12-14"
-   }
+  "ticker": "AMZN",
+  "name": "Amazon",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "AWS-Umsatz soll 2027 um mehr als 40 % wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "AWS-Umsatzwachstum",
+      "zielwert": "über 40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: +39 %",
+      "status": "auf_kurs",
+      "status_grund": "AWS wuchs im 3. Quartal 2026 um 39 %, so schnell wie seit fast fünf Jahren nicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+        "titel": "Amazon.com Announces Third Quarter Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "AWS-Umsatz soll auch 2028 um mehr als 40 % wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "AWS-Umsatzwachstum",
+      "zielwert": "über 40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "Q3 2026: +39 %",
+      "status": "unklar",
+      "status_grund": "Die Prognose stammt vom Chef; bis 2028 ist es noch weit.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+        "titel": "Amazon.com Announces Third Quarter Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Klimaneutral (Netto-Null CO2) im ganzen Betrieb",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Emissionen netto",
+      "zielwert": "Netto-Null",
+      "zahl": 0,
+      "einheit": "t CO2e",
+      "zieljahr": 2040,
+      "ausgang": "2025 stiegen die absoluten Emissionen",
+      "status": "hinten",
+      "status_grund": "2025 stiegen die absoluten Emissionen, nur die CO2-Intensität sank seit 2019 um 38 %.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-sustainability-report-2025",
+        "titel": "5 things to know from Amazon's 2025 Sustainability Report",
+        "datum": "2026-07-01"
+      }
+    },
+    {
+      "was": "CO2-Intensität des genutzten Stroms um 65 % senken (gegenüber 2019)",
+      "kategorie": "klima",
+      "kennzahl": "CO2 je Megawattstunde Strom",
+      "zielwert": "-65 %",
+      "zahl": 65,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2019",
+      "status": "unklar",
+      "status_grund": "Ziel wurde erst im November 2026 neu gesetzt.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-carbon-intensity-goal-electricity-emissions",
+        "titel": "Amazon sets goal to cut electricity carbon intensity 65% by 2030",
+        "datum": "2026-11-17"
+      }
+    },
+    {
+      "was": "100.000 Elektro-Lieferwagen weltweit",
+      "kategorie": "klima",
+      "kennzahl": "Elektro-Lieferfahrzeuge",
+      "zielwert": "100.000",
+      "zahl": 100000,
+      "einheit": "Fahrzeuge",
+      "zieljahr": 2030,
+      "ausgang": "mehr als die Hälfte erreicht",
+      "status": "auf_kurs",
+      "status_grund": "Laut Nachhaltigkeitsbericht 2025 ist mehr als die Hälfte der 100.000 Fahrzeuge erreicht.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-sustainability-report-2025",
+        "titel": "5 things to know from Amazon's 2025 Sustainability Report",
+        "datum": "2026-07-01"
+      }
+    },
+    {
+      "was": "Wasser-positiv: mehr Wasser zurückgeben als die Rechenzentren verbrauchen",
+      "kategorie": "klima",
+      "kennzahl": "Wasser-Rückgabe",
+      "zielwert": "über 100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: 75 % erreicht",
+      "status": "auf_kurs",
+      "status_grund": "2025 gab Amazon drei von vier verbrauchten Litern zurück (75 % des Ziels).",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-sustainability-report-2025",
+        "titel": "5 things to know from Amazon's 2025 Sustainability Report",
+        "datum": "2026-07-01"
+      }
+    },
+    {
+      "was": "Mit X-energy mehr als 5 Gigawatt neue Atomkraft (kleine Reaktoren) in den USA",
+      "kategorie": "klima",
+      "kennzahl": "neue Kernkraft-Leistung",
+      "zielwert": "über 5 GW",
+      "zahl": 5,
+      "einheit": "GW",
+      "zieljahr": 2039,
+      "ausgang": "2 Projekte (Washington, Indiana)",
+      "status": "unklar",
+      "status_grund": "Zweites Projekt in Indiana mit 960 MW wurde im Oktober 2026 vereinbart; gebaut ist noch nichts.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-nuclear-energy-indiana-x-energy-aep",
+        "titel": "Amazon invests in nuclear energy project targeting nearly 1 gigawatt of carbon-free energy for Indiana",
+        "datum": "2026-10-19"
+      }
+    },
+    {
+      "was": "Rechenzentrum Canton (Mississippi) kühlt zu 100 % mit recyceltem Abwasser",
+      "kategorie": "klima",
+      "kennzahl": "Anteil recyceltes Abwasser",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand veröffentlicht.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+        "titel": "Amazon plans to invest $25 billion in Mississippi data centers, create 2,000 jobs",
+        "datum": "2026-04-09"
+      }
+    },
+    {
+      "was": "AWS-KI-Zone in Saudi-Arabien mit HUMAIN: bis zu 50 MW Leistung",
+      "kategorie": "ki",
+      "kennzahl": "Rechenzentrums-Leistung",
+      "zielwert": "bis 50 MW",
+      "zahl": 50,
+      "einheit": "MW",
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand veröffentlicht.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
+        "titel": "AWS cloud region Saudi Arabia / HUMAIN AI Zone",
+        "datum": "2026-08-31"
+      }
+    },
+    {
+      "was": "Kostenlose KI-/Cloud-Schulung für 300.000 Menschen in Chile",
+      "kategorie": "sonstiges",
+      "kennzahl": "geschulte Personen",
+      "zielwert": "300.000",
+      "zahl": 300000,
+      "einheit": "Personen",
+      "zieljahr": 2028,
+      "ausgang": "seit 2017 über 200.000 in Chile geschult",
+      "status": "auf_kurs",
+      "status_grund": "Programm AWS Entrena Chile läuft seit September 2026.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
+        "titel": "AWS has launched its first cloud infrastructure region in Chile, investing more than $4 billion",
+        "datum": "2026-12-14"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 220000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Amazon erwartet für 2026 Investitionen (Cash-Capex) von rund 220 Mrd. Dollar, vor allem für KI-Rechenzentren.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+        "titel": "Amazon.com Announces Third Quarter Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 6100000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "seit März 2022, ohne Ablaufdatum",
+      "text": "Verbleibend 6,1 Mrd. Dollar aus dem Rückkaufprogramm über 10 Mrd. Dollar (Stand Ende September 2026); 2026 wurde bis dahin nichts zurückgekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+        "titel": "Amazon.com, Inc. Form 10-Q Q3 2026 (SEC)",
+        "datum": "2026-10-30"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 16000000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Jahr 2027",
+      "text": "Amazon will 2027 mehr als 16 Mrd. Euro in Deutschland investieren (Rechenzentren, KI, Leo, Logistik, Prime Video).",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/company-news/amazon-germany-investment",
+        "titel": "Amazon announces plan to invest €16 billion in Germany in 2027",
+        "datum": "2026-10-20"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 15000000000,
+      "waehrung": "EUR",
+      "jahr": 2028,
+      "zeitraum": "2026 bis 2028",
+      "text": "Mehr als 15 Mrd. Euro Investitionen in Frankreich über drei Jahre (Logistik, Cloud und KI).",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-france-15-billion-investment",
+        "titel": "Amazon announces plans to invest more than €15 billion in France",
+        "datum": "2026-05-05"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 48000000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "zeitraum": "2026 bis 2030",
+      "text": "Amazon will in Indien insgesamt 48 Mrd. Dollar investieren, davon 13 Mrd. zusätzlich für KI- und Cloud-Rechenzentren.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-india-investment",
+        "titel": "Amazon announces it will invest $48 billion in India by 2030",
+        "datum": "2026-06-25"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 33700000000,
+      "waehrung": "EUR",
+      "jahr": 2035,
+      "zeitraum": "bis 2035",
+      "text": "Amazon plant in Spanien Investitionen von 33,7 Mrd. Euro bis 2035 für Rechenzentren.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-spain",
+        "titel": "How Amazon data centers in Spain are helping businesses create jobs and opportunities",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 33000000000,
+      "waehrung": "USD",
+      "jahr": 2039,
+      "zeitraum": "bis 2039",
+      "text": "Mehr als 33 Mrd. Dollar für Cloud- und KI-Infrastruktur in Indonesien, Malaysia, Singapur und Thailand bis 2039.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/aws/amazon-southeast-asia-investment-cloud-ai-2039",
+        "titel": "How Amazon is building AI infrastructure across Southeast Asia",
+        "datum": "2026-05-21"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-03-29",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Beginn des Kartell-Prozesses der US-Handelsbehörde FTC gegen Amazon (Richter lehnte Verschiebung ab)",
+      "quelle": {
+        "url": "https://www.pymnts.com/cpi-posts/amazon-loses-bid-to-delay-ftc-antitrust-trial-as-california-case-looms/",
+        "titel": "Amazon Loses Bid to Delay FTC Antitrust Trial as California Case Looms (PYMNTS/CPI)",
+        "datum": "2026-10-11"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Start des neuen Verteilzentrums in Ensisheim (Frankreich, 2.000 Stellen), geplant Ende 2027",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-france-15-billion-investment",
+        "titel": "Amazon announces plans to invest more than €15 billion in France",
+        "datum": "2026-05-05"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Wheatfield, Jasper County, Indiana",
+      "art": "rechenzentrum",
+      "betrag": 7000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Spatenstich am 14.12.2026 für ein Rechenzentrums-Gelände über 7 Mrd. Dollar (Teil von 15 Mrd. in Nord-Indiana).",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+        "titel": "Amazon data center communities: Here's what's happening near data centers across the US in 2026",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Mississippi (Madison County, Hinds County)",
+      "art": "rechenzentrum",
+      "betrag": 25000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Geplante Gesamtinvestition in Mississippi auf 25 Mrd. Dollar erhöht, 2.000 Stellen; u. a. 11 Mrd. zusätzlich in Madison County.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+        "titel": "Amazon plans to invest $25 billion in Mississippi data centers, create 2,000 jobs",
+        "datum": "2026-04-09"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Caddo und Bossier Parish / Shreveport, Louisiana",
+      "art": "rechenzentrum",
+      "betrag": 18000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Drei geplante Rechenzentrums-Gelände, Investition von 12 auf 18 Mrd. Dollar erhöht.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+        "titel": "Amazon increases planned investment in Louisiana to $18 billion",
+        "datum": "2026-08-18"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Montgomery County, Missouri",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Neues Rechenzentrums-Gelände für mehrere Milliarden Dollar mit über 400 Stellen.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+        "titel": "Amazon strengthens its investment in Missouri",
+        "datum": "2026-06-15"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Pecos County, Texas",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Geplantes Rechenzentrums-Gelände mit eigener Stromerzeugung vor Ort.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
+        "titel": "Amazon's statement on a planned data center campus in Pecos County, Texas",
+        "datum": "2026-08-10"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Port of Seattle und Bellevue, Washington",
+      "art": "werk",
+      "betrag": 2000000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Neue Satellitenfabrik für Amazon Leo (ab 2028) und Forschungscampus, zusammen fast 2 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue",
+        "titel": "Amazon Leo invests nearly $2 billion in satellite production and R&D facilities in Washington state",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Indiana (mit X-energy und AEP)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Geplantes Kernkraftwerk aus 12 kleinen Reaktoren mit 960 MW, Amazon finanziert die Entwicklung.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/sustainability/amazon-nuclear-energy-indiana-x-energy-aep",
+        "titel": "Amazon invests in nuclear energy project targeting nearly 1 gigawatt of carbon-free energy for Indiana",
+        "datum": "2026-10-19"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Socorro, Texas",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Ausbau der Server-Fabrik von Partner Wiwynn für Amazon, fast 1.000 neue Stellen bis Ende 2027.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-wiwynn-data-center-manufacturing-jobs-texas",
+        "titel": "Amazon and Wiwynn announce expansion of advanced manufacturing facility in Texas",
+        "datum": "2026-09-09"
+      }
+    },
+    {
+      "land": "CL",
+      "ort": "Chile",
+      "art": "rechenzentrum",
+      "betrag": 4000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Erste AWS-Cloud-Region in Chile seit 9.12.2026 in Betrieb, über 4 Mrd. Dollar Investition.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
+        "titel": "AWS has launched its first cloud infrastructure region in Chile, investing more than $4 billion",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "land": "SA",
+      "ort": "Saudi-Arabien (KI-Zone mit HUMAIN)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Bis zu 50 MW KI-Rechenleistung in der ersten KI-Zone Saudi-Arabiens bis 2028.",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
+        "titel": "AWS cloud region Saudi Arabia / HUMAIN AI Zone",
+        "datum": "2026-08-31"
+      }
+    },
+    {
+      "land": "IN",
+      "ort": "Mumbai und Hyderabad",
+      "art": "rechenzentrum",
+      "betrag": 13000000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Zusätzlich 13 Mrd. Dollar für mehr AWS-Rechenzentrums-Kapazität in Mumbai und Hyderabad (bis 2030).",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-india-investment",
+        "titel": "Amazon announces it will invest $48 billion in India by 2030",
+        "datum": "2026-06-25"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Ensisheim",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Neues Verteilzentrum mit 2.000 Stellen, Start Ende 2027 (Teil des 15-Mrd.-Euro-Plans).",
+      "quelle": {
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-france-15-billion-investment",
+        "titel": "Amazon announces plans to invest more than €15 billion in France",
+        "datum": "2026-05-05"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Ziele, Beträge und Standorte bestätigt. Berichtigt: Beim Rückkauf zählt nur der offene Rest von 6,1 Mrd. Dollar (vorher 10 Mrd.).",
+    "gestrichen": []
   }
- ],
- "geld": [
-  {
-   "art": "investitionen",
-   "betrag": 220000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "Geschäftsjahr 2026",
-   "text": "Amazon erwartet für 2026 Investitionen (Cash-Capex) von rund 220 Mrd. Dollar, vor allem für KI-Rechenzentren.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
-    "titel": "Amazon.com Announces Third Quarter Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-29"
-   }
-  },
-  {
-   "art": "rueckkauf",
-   "betrag": 10000000000,
-   "waehrung": "USD",
-   "jahr": null,
-   "zeitraum": "seit März 2022, ohne Ablaufdatum",
-   "text": "Rückkaufprogramm über 10 Mrd. Dollar; Ende September 2026 waren noch 6,1 Mrd. offen, 2026 wurde nichts zurückgekauft.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
-    "titel": "Amazon.com, Inc. Form 10-Q Q3 2026 (SEC)",
-    "datum": "2026-10-30"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 16000000000,
-   "waehrung": "EUR",
-   "jahr": 2027,
-   "zeitraum": "Jahr 2027",
-   "text": "Amazon will 2027 mehr als 16 Mrd. Euro in Deutschland investieren (Rechenzentren, KI, Leo, Logistik, Prime Video).",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/company-news/amazon-germany-investment",
-    "titel": "Amazon announces plan to invest €16 billion in Germany in 2027",
-    "datum": "2026-10-20"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 15000000000,
-   "waehrung": "EUR",
-   "jahr": 2028,
-   "zeitraum": "2026 bis 2028",
-   "text": "Mehr als 15 Mrd. Euro Investitionen in Frankreich über drei Jahre (Logistik, Cloud und KI).",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-france-15-billion-investment",
-    "titel": "Amazon announces plans to invest more than €15 billion in France",
-    "datum": "2026-05-05"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 48000000000,
-   "waehrung": "USD",
-   "jahr": 2030,
-   "zeitraum": "2026 bis 2030",
-   "text": "Amazon will in Indien insgesamt 48 Mrd. Dollar investieren, davon 13 Mrd. zusätzlich für KI- und Cloud-Rechenzentren.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-india-investment",
-    "titel": "Amazon announces it will invest $48 billion in India by 2030",
-    "datum": "2026-06-25"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 33700000000,
-   "waehrung": "EUR",
-   "jahr": 2035,
-   "zeitraum": "bis 2035",
-   "text": "Amazon plant in Spanien Investitionen von 33,7 Mrd. Euro bis 2035 für Rechenzentren.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-spain",
-    "titel": "How Amazon data centers in Spain are helping businesses create jobs and opportunities",
-    "datum": "2026-10-27"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 33000000000,
-   "waehrung": "USD",
-   "jahr": 2039,
-   "zeitraum": "bis 2039",
-   "text": "Mehr als 33 Mrd. Dollar für Cloud- und KI-Infrastruktur in Indonesien, Malaysia, Singapur und Thailand bis 2039.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/aws/amazon-southeast-asia-investment-cloud-ai-2039",
-    "titel": "How Amazon is building AI infrastructure across Southeast Asia",
-    "datum": "2026-05-21"
-   }
-  }
- ],
- "termine": [
-  {
-   "datum": "2027-03-29",
-   "genau": true,
-   "art": "sonstiges",
-   "was": "Beginn des Kartell-Prozesses der US-Handelsbehörde FTC gegen Amazon (Richter lehnte Verschiebung ab)",
-   "quelle": {
-    "url": "https://www.pymnts.com/cpi-posts/amazon-loses-bid-to-delay-ftc-antitrust-trial-as-california-case-looms/",
-    "titel": "Amazon Loses Bid to Delay FTC Antitrust Trial as California Case Looms (PYMNTS/CPI)",
-    "datum": "2026-10-11"
-   }
-  },
-  {
-   "datum": "2027-10-01",
-   "genau": false,
-   "art": "werk",
-   "was": "Start des neuen Verteilzentrums in Ensisheim (Frankreich, 2.000 Stellen), geplant Ende 2027",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-france-15-billion-investment",
-    "titel": "Amazon announces plans to invest more than €15 billion in France",
-    "datum": "2026-05-05"
-   }
-  }
- ],
- "standorte": [
-  {
-   "land": "US",
-   "ort": "Wheatfield, Jasper County, Indiana",
-   "art": "rechenzentrum",
-   "betrag": 7000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Spatenstich am 14.12.2026 für ein Rechenzentrums-Gelände über 7 Mrd. Dollar (Teil von 15 Mrd. in Nord-Indiana).",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
-    "titel": "Amazon data center communities: Here's what's happening near data centers across the US in 2026",
-    "datum": "2026-12-15"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Mississippi (Madison County, Hinds County)",
-   "art": "rechenzentrum",
-   "betrag": 25000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Geplante Gesamtinvestition in Mississippi auf 25 Mrd. Dollar erhöht, 2.000 Stellen; u. a. 11 Mrd. zusätzlich in Madison County.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
-    "titel": "Amazon plans to invest $25 billion in Mississippi data centers, create 2,000 jobs",
-    "datum": "2026-04-09"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Caddo und Bossier Parish / Shreveport, Louisiana",
-   "art": "rechenzentrum",
-   "betrag": 18000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "Drei geplante Rechenzentrums-Gelände, Investition von 12 auf 18 Mrd. Dollar erhöht.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
-    "titel": "Amazon increases planned investment in Louisiana to $18 billion",
-    "datum": "2026-08-18"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Montgomery County, Missouri",
-   "art": "rechenzentrum",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "Neues Rechenzentrums-Gelände für mehrere Milliarden Dollar mit über 400 Stellen.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
-    "titel": "Amazon strengthens its investment in Missouri",
-    "datum": "2026-06-15"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Pecos County, Texas",
-   "art": "rechenzentrum",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "Geplantes Rechenzentrums-Gelände mit eigener Stromerzeugung vor Ort.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
-    "titel": "Amazon's statement on a planned data center campus in Pecos County, Texas",
-    "datum": "2026-08-10"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Port of Seattle und Bellevue, Washington",
-   "art": "werk",
-   "betrag": 2000000000,
-   "waehrung": "USD",
-   "jahr": 2028,
-   "status": "geplant",
-   "text": "Neue Satellitenfabrik für Amazon Leo (ab 2028) und Forschungscampus, zusammen fast 2 Mrd. Dollar.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue",
-    "titel": "Amazon Leo invests nearly $2 billion in satellite production and R&D facilities in Washington state",
-    "datum": "2026-12-02"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Indiana (mit X-energy und AEP)",
-   "art": "energie",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "Geplantes Kernkraftwerk aus 12 kleinen Reaktoren mit 960 MW, Amazon finanziert die Entwicklung.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/sustainability/amazon-nuclear-energy-indiana-x-energy-aep",
-    "titel": "Amazon invests in nuclear energy project targeting nearly 1 gigawatt of carbon-free energy for Indiana",
-    "datum": "2026-10-19"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Socorro, Texas",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2027,
-   "status": "geplant",
-   "text": "Ausbau der Server-Fabrik von Partner Wiwynn für Amazon, fast 1.000 neue Stellen bis Ende 2027.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-wiwynn-data-center-manufacturing-jobs-texas",
-    "titel": "Amazon and Wiwynn announce expansion of advanced manufacturing facility in Texas",
-    "datum": "2026-09-09"
-   }
-  },
-  {
-   "land": "CL",
-   "ort": "Chile",
-   "art": "rechenzentrum",
-   "betrag": 4000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "eroeffnet",
-   "text": "Erste AWS-Cloud-Region in Chile seit 9.12.2026 in Betrieb, über 4 Mrd. Dollar Investition.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
-    "titel": "AWS has launched its first cloud infrastructure region in Chile, investing more than $4 billion",
-    "datum": "2026-12-14"
-   }
-  },
-  {
-   "land": "SA",
-   "ort": "Saudi-Arabien (KI-Zone mit HUMAIN)",
-   "art": "rechenzentrum",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2028,
-   "status": "geplant",
-   "text": "Bis zu 50 MW KI-Rechenleistung in der ersten KI-Zone Saudi-Arabiens bis 2028.",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/aws/aws-cloud-region-saudi-arabia",
-    "titel": "AWS cloud region Saudi Arabia / HUMAIN AI Zone",
-    "datum": "2026-08-31"
-   }
-  },
-  {
-   "land": "IN",
-   "ort": "Mumbai und Hyderabad",
-   "art": "rechenzentrum",
-   "betrag": 13000000000,
-   "waehrung": "USD",
-   "jahr": 2030,
-   "status": "geplant",
-   "text": "Zusätzlich 13 Mrd. Dollar für mehr AWS-Rechenzentrums-Kapazität in Mumbai und Hyderabad (bis 2030).",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-india-investment",
-    "titel": "Amazon announces it will invest $48 billion in India by 2030",
-    "datum": "2026-06-25"
-   }
-  },
-  {
-   "land": "FR",
-   "ort": "Ensisheim",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2027,
-   "status": "geplant",
-   "text": "Neues Verteilzentrum mit 2.000 Stellen, Start Ende 2027 (Teil des 15-Mrd.-Euro-Plans).",
-   "quelle": {
-    "url": "https://www.aboutamazon.com/news/company-news/amazon-france-15-billion-investment",
-    "titel": "Amazon announces plans to invest more than €15 billion in France",
-    "datum": "2026-05-05"
-   }
-  }
- ],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

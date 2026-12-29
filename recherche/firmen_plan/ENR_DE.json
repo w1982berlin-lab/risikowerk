@@ -1,0 +1,231 @@
+{
+  "ticker": "ENR.DE",
+  "name": "Siemens Energy",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im Geschäftsjahr 2027 vergleichbar um 14–16 % steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum vergleichbar",
+      "zielwert": "+14 bis +16 %",
+      "zahl": 14,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 44,2 Mrd. EUR (+15,5 %)",
+      "status": "auf_kurs",
+      "status_grund": "Im Geschäftsjahr 2026 wurden alle angehobenen Ziele erreicht oder übertroffen (Umsatz +15,5 %, Marge 12,4 %).",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "was": "Gewinnmarge vor Sondereffekten im Geschäftsjahr 2027 von 14–16 %",
+      "kategorie": "marge",
+      "kennzahl": "Gewinnmarge vor Sondereffekten",
+      "zielwert": "14–16 %",
+      "zahl": 14,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 12,4 %",
+      "status": "auf_kurs",
+      "status_grund": "Im Geschäftsjahr 2026 wurden alle angehobenen Ziele erreicht oder übertroffen (Umsatz +15,5 %, Marge 12,4 %).",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "was": "Nettogewinn im Geschäftsjahr 2027 von rund 5 Mrd. EUR",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettogewinn",
+      "zielwert": "ca. 5 Mrd. EUR",
+      "zahl": 5000000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: gut 4,1 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Im Geschäftsjahr 2026 wurden alle angehobenen Ziele erreicht oder übertroffen (Umsatz +15,5 %, Marge 12,4 %).",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "was": "Freier Mittelzufluss vor Steuern im Geschäftsjahr 2027 von rund 10 Mrd. EUR",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow vor Steuern",
+      "zielwert": "ca. 10 Mrd. EUR",
+      "zahl": 10000000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 8,8 Mrd. EUR (Ziel war ca. 8 Mrd.)",
+      "status": "auf_kurs",
+      "status_grund": "Im Geschäftsjahr 2026 wurden alle angehobenen Ziele erreicht oder übertroffen (Umsatz +15,5 %, Marge 12,4 %).",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "was": "Umsatz bis Geschäftsjahr 2030 jedes Jahr vergleichbar um 12–14 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "jährliches Umsatzwachstum",
+      "zielwert": "+12 bis +14 % pro Jahr",
+      "zahl": 12,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026: 44,2 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Rekord-Auftragsbestand von 164 Mrd. EUR stützt das Wachstum; GJ 2027 sollen +14–16 % kommen.",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "was": "Gewinnmarge vor Sondereffekten im Geschäftsjahr 2030 von 20–22 %",
+      "kategorie": "marge",
+      "kennzahl": "Gewinnmarge vor Sondereffekten",
+      "zielwert": "20–22 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026: 12,4 %",
+      "status": "auf_kurs",
+      "status_grund": "Die Marge hat sich in zwölf Monaten mehr als verdoppelt (+640 Basispunkte).",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "was": "Zusätzlich eigene Aktien für bis zu 9 Mrd. EUR bis Ende Geschäftsjahr 2030 zurückkaufen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf",
+      "zielwert": "bis zu 9 Mrd. EUR",
+      "zahl": 9000000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "GJ 2026: 5 Mrd. EUR Ausschüttung inkl. Rückkäufe",
+      "status": "auf_kurs",
+      "status_grund": "Neues Programm vom November 2026, geplant sind rund 3 Mrd. EUR pro Jahr.",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "was": "Dividende 40–60 % des Nettogewinns ausschütten (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote",
+      "zielwert": "40–60 % des Nettogewinns",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Für GJ 2026 vorgeschlagen: 2,30 EUR je Aktie (Vorjahr 0,70 EUR)",
+      "status": "auf_kurs",
+      "status_grund": "Die Dividende für 2026 wurde mehr als verdreifacht.",
+      "quelle": {
+        "url": "https://assets.omterra.com/dam/13b0d6f9-68af-4a11-9dd4-b4fe0159e4b5/Presentation-English-pdf_Original%20file.pdf",
+        "titel": "Siemens Energy Annual Press Conference 2026 (Präsentation)",
+        "datum": "2026-11-11"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 9000000000,
+      "waehrung": "EUR",
+      "jahr": 2030,
+      "zeitraum": "bis Ende GJ 2030",
+      "text": "Zusätzliches Rückkaufprogramm von bis zu 9 Mrd. EUR, etwa 3 Mrd. EUR pro Jahr.",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+        "titel": "Siemens Energy reports record year and sets ambitious targets for 2030 (Pressemitteilung)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 2000000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "pro Jahr, GJ 2027–2030",
+      "text": "Rund 2 Mrd. EUR Sachinvestitionen pro Jahr, Teil von ca. 25 % des operativen Mittelzuflusses für Betrieb und Wachstum.",
+      "quelle": {
+        "url": "https://assets.omterra.com/dam/13b0d6f9-68af-4a11-9dd4-b4fe0159e4b5/Presentation-English-pdf_Original%20file.pdf",
+        "titel": "Siemens Energy Annual Press Conference 2026 (Präsentation)",
+        "datum": "2026-11-11"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://assets.omterra.com/dam/13b0d6f9-68af-4a11-9dd4-b4fe0159e4b5/Presentation-English-pdf_Original%20file.pdf",
+        "titel": "Siemens Energy Annual Press Conference 2026 (Präsentation)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "datum": "2027-02-25",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung (Dividende 2,30 EUR je Aktie vorgeschlagen)",
+      "quelle": {
+        "url": "https://assets.omterra.com/dam/13b0d6f9-68af-4a11-9dd4-b4fe0159e4b5/Presentation-English-pdf_Original%20file.pdf",
+        "titel": "Siemens Energy Annual Press Conference 2026 (Präsentation)",
+        "datum": "2026-11-11"
+      }
+    },
+    {
+      "datum": "2027-05-13",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal Geschäftsjahr 2027",
+      "quelle": {
+        "url": "https://assets.omterra.com/dam/13b0d6f9-68af-4a11-9dd4-b4fe0159e4b5/Presentation-English-pdf_Original%20file.pdf",
+        "titel": "Siemens Energy Annual Press Conference 2026 (Präsentation)",
+        "datum": "2026-11-11"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "SA",
+      "ort": "Dammam",
+      "art": "werk",
+      "betrag": 140000000,
+      "waehrung": "EUR",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Transformatoren-Werk wird um 60.000 m² erweitert, rund 130 neue Stellen; dazu Rahmenvertrag über 1,4 Mrd. EUR mit Saudi Energy.",
+      "quelle": {
+        "url": "https://www.omterra.com/global/en/home/press-releases/siemens-energy-strengthens-saudi-arabia-s-grid-with--1-4-billion.html",
+        "titel": "Siemens Energy strengthens Saudi Arabia’s grid with €1.4 billion agreement and local production",
+        "datum": "2026-11-30"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Pressemitteilung und Präsentation vom 11.11.2026 sowie die Meldung zu Dammam geöffnet: Ziele 2027/2030, Rückkauf, Investitionen und Termine stimmen. Eine doppelte Geld-Zeile ohne Jahr gestrichen.",
+    "gestrichen": [
+      "Geld-Plan: 140 Mio. EUR Dammam – kein Jahr in der Quelle und schon als Standort erfasst (Standort-Zeile bleibt)"
+    ]
+  }
+}

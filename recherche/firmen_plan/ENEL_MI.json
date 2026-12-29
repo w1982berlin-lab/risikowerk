@@ -1,0 +1,317 @@
+{
+  "ticker": "ENEL.MI",
+  "name": "Enel",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 0,72 bis 0,74 Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "Ordinary EPS",
+      "zielwert": "0,72–0,74 EUR",
+      "zahl": 0.72,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "2025: rund 0,69 EUR",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten lag der Gewinn je Aktie bei 0,61 Euro (+8 %); Enel erwartet rund 0,74 Euro, das obere Ende.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+        "titel": "Enel: results of the nine months of 2026 (Pressemitteilung)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2028 von 0,80 bis 0,82 Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "Ordinary EPS",
+      "zielwert": "0,80–0,82 EUR",
+      "zahl": 0.8,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "2025: rund 0,69 EUR",
+      "status": "auf_kurs",
+      "status_grund": "2026 soll mit rund 0,74 Euro am oberen Ende der Prognose landen.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "was": "Dividende je Aktie von 2025 bis 2028 um rund 6 % pro Jahr steigern",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie (CAGR)",
+      "zielwert": "rund +6 % pro Jahr",
+      "zahl": 6,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2025: 0,49 EUR je Aktie",
+      "status": "auf_kurs",
+      "status_grund": "Die Zwischendividende für 2026 steigt um 7 % auf 0,245 Euro je Aktie.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+        "titel": "Enel: results of the nine months of 2026 (Pressemitteilung)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Installierte Leistung auf über 80 GW bis 2028 steigern (rund 15 GW neue erneuerbare Anlagen)",
+      "kategorie": "produktion",
+      "kennzahl": "Installierte Leistung",
+      "zielwert": "über 80 GW",
+      "zahl": 80,
+      "einheit": "GW",
+      "zieljahr": 2028,
+      "ausgang": "rund 68 GW Ende 2025",
+      "status": "unklar",
+      "status_grund": "Plan erst Anfang 2026 gestartet; Enel nennt für Ende September 61,8 GW erneuerbare Leistung, aber keine vergleichbare Zahl zur gesamten installierten Leistung.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "was": "Rund 26 Mio. Kunden im freien Markt (Strom, Gas, Glasfaser) bis 2028",
+      "kategorie": "kunden",
+      "kennzahl": "Kunden freier Markt",
+      "zielwert": "rund 26 Mio.",
+      "zahl": 26000000,
+      "einheit": "Kunden",
+      "zieljahr": 2028,
+      "ausgang": "rund 23 Mio. im Jahr 2025",
+      "status": "unklar",
+      "status_grund": "Im Neun-Monats-Bericht nennt Enel keinen Zwischenstand; der Stromabsatz sank um 5,2 %.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "was": "Regulierte Netz-Vermögensbasis (RAB) auf rund 58 Mrd. Euro bis 2028 steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Regulated Asset Base Netze",
+      "zielwert": "rund 58 Mrd. EUR",
+      "zahl": 58000000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "rund 47 Mrd. EUR Ende 2025",
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand veröffentlicht; die Investitionen stiegen nach neun Monaten um 19,1 %.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "was": "Zusätzliche Einsparungen von rund 700 Mio. Euro bis 2028",
+      "kategorie": "sonstiges",
+      "kennzahl": "Kosten-Einsparungen",
+      "zielwert": "rund 700 Mio. EUR",
+      "zahl": 700000000,
+      "einheit": "EUR",
+      "zieljahr": 2028,
+      "ausgang": "1 Mrd. EUR Einsparungen aus altem Plan schon erreicht",
+      "status": "unklar",
+      "status_grund": "Kein Zwischenstand veröffentlicht.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "was": "Verschuldung auf rund das 3,0-fache des EBITDA erhöhen (für mehr Investitionen)",
+      "kategorie": "schulden",
+      "kennzahl": "Netto-Finanzschulden / EBITDA",
+      "zielwert": "rund 3,0x",
+      "zahl": 3.0,
+      "einheit": "x",
+      "zieljahr": 2028,
+      "ausgang": "2,5x im Jahr 2025",
+      "status": "unklar",
+      "status_grund": "Die Netto-Schulden stiegen bis Ende September um 15,7 % auf 66,2 Mrd. Euro; eine Kennzahl nennt Enel nicht.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+        "titel": "Enel: results of the nine months of 2026 (Pressemitteilung)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie bis 2030 weiter um rund 6 % pro Jahr steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Ordinary EPS (CAGR ab 2025)",
+      "zielwert": "rund +6 % pro Jahr",
+      "zahl": 6,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "rund 0,69 EUR im Jahr 2025",
+      "status": "auf_kurs",
+      "status_grund": "Der Gewinn je Aktie stieg nach neun Monaten 2026 um 8 %.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen in allen Bereichen (Scope 1–3) bis 2040",
+      "kategorie": "klima",
+      "kennzahl": "Treibhausgas-Emissionen",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2040,
+      "ausgang": "Ende 2025 fast 70 % weniger als 2017",
+      "status": "auf_kurs",
+      "status_grund": "Enel hat laut Plan die Emissionen bis Ende 2025 um fast 70 % gesenkt und ist nahe am Ziel für 2030.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 53000000000,
+      "waehrung": "EUR",
+      "jahr": 2028,
+      "zeitraum": "2026–2028",
+      "text": "Enel plant von 2026 bis 2028 rund 53 Mrd. Euro Investitionen, 10 Mrd. mehr als im alten Plan.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 20000000000,
+      "waehrung": "EUR",
+      "jahr": 2028,
+      "zeitraum": "2026–2028",
+      "text": "Davon rund 20 Mrd. Euro für erneuerbare Energien (rund 15 GW neue Leistung).",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 26000000000,
+      "waehrung": "EUR",
+      "jahr": 2028,
+      "zeitraum": "2026–2028",
+      "text": "Über 26 Mrd. Euro fließen in Stromnetze, rund 55 % davon in Italien.",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-february/Enel%202026%202028%20Strategic%20Plan.pdf",
+        "titel": "Enel, 2026-2028 Strategic Plan: 53 billion euros of investments (Pressemitteilung)",
+        "datum": "2026-02-23"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-20",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Zwischendividende 2026 von 0,245 Euro je Aktie",
+      "quelle": {
+        "url": "https://www.enel.com/content/dam/enel-common/press/en/2026-november/Enel%20results%209M2026.pdf",
+        "titel": "Enel: results of the nine months of 2026 (Pressemitteilung)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-02-22",
+      "genau": true,
+      "art": "kapitalmarkttag",
+      "was": "Update der Unternehmensstrategie (Strategieplan)",
+      "quelle": {
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=365891",
+        "titel": "Enel: 2027 Calendar of Corporate events (Pressemitteilung via WebWire)",
+        "datum": "2026-12-24"
+      }
+    },
+    {
+      "datum": "2027-03-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026",
+      "quelle": {
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=365891",
+        "titel": "Enel: 2027 Calendar of Corporate events (Pressemitteilung via WebWire)",
+        "datum": "2026-12-24"
+      }
+    },
+    {
+      "datum": "2027-05-06",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=365891",
+        "titel": "Enel: 2027 Calendar of Corporate events (Pressemitteilung via WebWire)",
+        "datum": "2026-12-24"
+      }
+    },
+    {
+      "datum": "2027-06-10",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung",
+      "quelle": {
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=365891",
+        "titel": "Enel: 2027 Calendar of Corporate events (Pressemitteilung via WebWire)",
+        "datum": "2026-12-24"
+      }
+    },
+    {
+      "datum": "2027-07-21",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Restdividende für 2026 (Abschlag im Juli)",
+      "quelle": {
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=365891",
+        "titel": "Enel: 2027 Calendar of Corporate events (Pressemitteilung via WebWire)",
+        "datum": "2026-12-24"
+      }
+    },
+    {
+      "datum": "2027-07-29",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen 2027",
+      "quelle": {
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=365891",
+        "titel": "Enel: 2027 Calendar of Corporate events (Pressemitteilung via WebWire)",
+        "datum": "2026-12-24"
+      }
+    },
+    {
+      "datum": "2027-11-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen erste neun Monate 2027",
+      "quelle": {
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=365891",
+        "titel": "Enel: 2027 Calendar of Corporate events (Pressemitteilung via WebWire)",
+        "datum": "2026-12-24"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle drei Quellen geöffnet, Zahlen bestätigt. Korrigiert: unteres Ende der Spannen bei Gewinn je Aktie 2026 und 2028, Status der Leistung (vorher hinten, Zahlen nicht vergleichbar). Die Termine 2027 stehen nur im WebWire-Abdruck der Enel-Mitteilung vom 24.12.2026, ein Original wurde nicht gefunden.",
+    "gestrichen": [
+      "Geld-Plan: Aktienrückkauf-Tranche bis zu 1 Mrd. EUR – läuft seit 2026, verbleibender Betrag nicht genannt"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "ticker": "AMT",
+  "name": "American Tower",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "AFFO je Aktie 2026 von 11,04 bis 11,16 USD (Mitte: +3,2 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "AFFO je Aktie 2026",
+      "zielwert": "11,04–11,16 USD",
+      "zahl": 11.04,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: AFFO 1,335 Mrd. USD (+2,4 %)",
+      "status": "auf_kurs",
+      "status_grund": "American Tower hat die Jahresprognose im Oktober zum dritten Mal in diesem Jahr angehoben; die Mitte beim AFFO je Aktie stieg um 0,02 USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+        "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Mietumsatz (Property Revenue) 2026 von 10,785 bis 10,865 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Property Revenue 2026",
+      "zielwert": "10,785–10,865 Mrd. USD",
+      "zahl": 10785000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 2,734 Mrd. USD (+4,5 %)",
+      "status": "auf_kurs",
+      "status_grund": "Wegen starker Rechenzentren (CoreSite) wurde die Mitte der Prognose um 55 Mio. USD angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+        "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Organisches Mietwachstum (Organic Tenant Billings) 2026 von rund 1 %",
+      "kategorie": "wachstum",
+      "kennzahl": "Organic Tenant Billings Growth 2026",
+      "zielwert": "ca. 1 %",
+      "zahl": 1,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 1,1 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal lag der Wert bei 1,1 %; der Chef nennt 2026 wegen der DISH-Kündigungen ein Tiefpunkt-Jahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+        "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 2000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Aufstockung vom 23.10.2026",
+      "text": "Der Vorstand gab weitere 2,0 Mrd. USD für Aktienrückkäufe frei, zusätzlich zum noch offenen Rest von ca. 1,1 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+        "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 1100000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibend, Stand 20.10.2026",
+      "text": "Aus dem bisherigen Rückkaufprogramm waren am 20.10.2026 noch ca. 1,1 Mrd. USD übrig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000154/pressreleaseq32026.htm",
+        "titel": "American Tower Corporation Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-27"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Raleigh, North Carolina",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "eroeffnet",
+      "text": "Kleines Edge-Rechenzentrum am Fuß eines Funkturms mit 4 MW in vier Modulen; das erste läuft voll belegt, das zweite ist vermietet und fast fertig.",
+      "quelle": {
+        "url": "https://insidetowers.com/american-tower-sees-growth-rebound-as-dish-drag-fades/",
+        "titel": "American Tower Sees Growth Rebound as DISH Drag Fades (Inside Towers)",
+        "datum": "2026-12-10"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Beide Quellen geöffnet, Zahlen bestätigt. Korrigiert: Die Mitte der Prognose beim AFFO je Aktie blieb nicht gleich, sondern stieg um 0,02 USD; Eröffnungsjahr in Raleigh entfernt (nicht genannt).",
+    "gestrichen": []
+  }
+}

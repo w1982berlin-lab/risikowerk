@@ -1,0 +1,442 @@
+{
+  "ticker": "TTE.PA",
+  "name": "TotalEnergies",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Energieproduktion (Öl, Gas und Strom) bis 2030 jedes Jahr um 4 % steigern",
+      "kategorie": "produktion",
+      "kennzahl": "Wachstum Energieproduktion pro Jahr",
+      "zielwert": "+4 % pro Jahr bis 2030",
+      "zahl": 4,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Ziel bestätigt am 28.09.2026",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 wuchs die Öl- und Gasproduktion ohne Nahost-Effekt im Jahresvergleich um mehr als 4 %, der Strom um mehr als 20 %.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Öl- und Gasproduktion von 2025 bis 2030 im Schnitt um mehr als 3 % pro Jahr steigern",
+      "kategorie": "produktion",
+      "kennzahl": "Wachstum Öl- und Gasproduktion pro Jahr",
+      "zielwert": "mehr als +3 % pro Jahr",
+      "zahl": 3,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "3. Quartal 2026: 2,474 Mio. Barrel Öläquivalent pro Tag",
+      "status": "auf_kurs",
+      "status_grund": "Laut Zahlen zum 3. Quartal 2026 sind alle Projekte für dieses Ziel jetzt im Bau, die Produktion stieg ohne Nahost-Effekt um mehr als 4 %.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+        "titel": "Résultats du troisième trimestre 2026 (Communiqué de presse)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Stromerzeugung bis 2030 auf 100 bis 120 Terawattstunden pro Jahr steigern (mehr als 20 % Wachstum pro Jahr)",
+      "kategorie": "produktion",
+      "kennzahl": "Netto-Stromerzeugung pro Jahr",
+      "zielwert": "100–120 TWh",
+      "zahl": 100,
+      "einheit": "TWh",
+      "zieljahr": 2030,
+      "ausgang": "2025: 48 TWh",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 stieg die Stromproduktion um mehr als 20 %, also im Tempo des Ziels.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Strom-Sparte (Integrated Power) soll 2027 positiven freien Cashflow liefern (2026 ausgeglichen)",
+      "kategorie": "gewinn",
+      "kennzahl": "Freier Cashflow Integrated Power",
+      "zielwert": "positiv",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "2026: ausgeglichen geplant",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal 2026 brachte Integrated Power fast 0,8 Mrd. $ Cashflow, ob der freie Cashflow 2027 positiv wird, zeigt sich erst dann.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Strom-Sparte (Integrated Power) soll bis 2030 eine Kapitalrendite (ROACE) von 12 % erreichen",
+      "kategorie": "rendite",
+      "kennzahl": "ROACE Integrated Power",
+      "zielwert": "12 %",
+      "zahl": 12,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Ziel genannt am 28.09.2026",
+      "status": "unklar",
+      "status_grund": "Für die Rendite der Strom-Sparte gibt es im Quartalsbericht keinen Zwischenstand.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Freier Cashflow soll von 2025 bis 2030 um rund 10 Mrd. $ steigen (bei gleichen Preisen), mehr als 4 $ je Aktie",
+      "kategorie": "gewinn",
+      "kennzahl": "Freier Cashflow",
+      "zielwert": "+10 Mrd. USD gegenüber 2025",
+      "zahl": 10000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2025",
+      "status": "unklar",
+      "status_grund": "Der Cashflow lag im 3. Quartal 2026 bei 12,3 Mrd. $, wird aber stark von den hohen Öl- und Gaspreisen getrieben.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Dividende von 2026 bis 2030 jedes Jahr um mehr als 5 % erhöhen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividendenwachstum pro Jahr",
+      "zielwert": "mehr als +5 % pro Jahr",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Geschäftsjahr 2025 als Basis",
+      "status": "auf_kurs",
+      "status_grund": "Die Abschlagsdividende für 2026 liegt bei 0,90 Euro je Aktie, 5,9 % mehr als 2025.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Mindestens 40 % des Cashflows an die Aktionäre zurückgeben (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Anteil Cashflow für Aktionäre",
+      "zielwert": "mindestens 40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "laufende Regel, im Oktober 2026 bestätigt",
+      "status": "auf_kurs",
+      "status_grund": "Im Rahmen dieses Ziels bestätigte der Verwaltungsrat im Oktober 2026 Rückkäufe von 2,5 Mrd. $ für das 4. Quartal 2026 und das 1. Quartal 2027.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+        "titel": "Résultats du troisième trimestre 2026 (Communiqué de presse)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Verschuldungsquote (Gearing) bis Ende 2026 unter 10 % senken",
+      "kategorie": "schulden",
+      "kennzahl": "Gearing",
+      "zielwert": "unter 10 %",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "30.06.2026: 13,1 %",
+      "status": "erreicht",
+      "status_grund": "Am 30. September 2026 lag das Gearing schon bei 9,1 %.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+        "titel": "Résultats du troisième trimestre 2026 (Communiqué de presse)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß (Scope 1+2) der betriebenen Anlagen bis 2030 netto um 40 % senken (Basis 2015)",
+      "kategorie": "klima",
+      "kennzahl": "Scope 1+2 (betriebene Anlagen, netto)",
+      "zielwert": "-40 % gegenüber 2015",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2015: 46 Mt; 2025: 33,1 Mt (-28 %)",
+      "status": "auf_kurs",
+      "status_grund": "2025 lagen die Emissionen schon 28 % unter 2015 (Öl und Gas: 38 %) und unter dem Zwischenziel von 37 Mt.",
+      "quelle": {
+        "url": "https://totalenergies.com/system/files/documents/totalenergies_sustainability-climate-2026-progress-report_2026_en.pdf",
+        "titel": "TotalEnergies Sustainability & Climate 2026 Progress Report",
+        "datum": "2026-03-26"
+      }
+    },
+    {
+      "was": "Methan-Ausstoß bis 2030 um 80 % senken (Basis 2020)",
+      "kategorie": "klima",
+      "kennzahl": "Methan-Emissionen (betrieben)",
+      "zielwert": "-80 % gegenüber 2020",
+      "zahl": 80,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: -65 % gegenüber 2020",
+      "status": "auf_kurs",
+      "status_grund": "2025 war der Methan-Ausstoß 65 % niedriger als 2020, das Zwischenziel von 60 % wurde übertroffen.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/more-energy-less-emissions-totalenergies-publishes-its-sustainability-climate-2026-progress-report/?lang=eng",
+        "titel": "« More Energy, Less Emissions » TotalEnergies publishes its Sustainability & Climate 2026 Progress Report",
+        "datum": "2026-03-26"
+      }
+    },
+    {
+      "was": "Öl- und Gasproduktion bis 2035 auf etwa 3 Mio. Barrel Öläquivalent pro Tag halten",
+      "kategorie": "produktion",
+      "kennzahl": "Öl- und Gasproduktion",
+      "zielwert": "rund 3 Mboe/d",
+      "zahl": 3,
+      "einheit": "Mio. boe/Tag",
+      "zieljahr": 2035,
+      "ausgang": "3. Quartal 2026: 2,474 Mboe/d",
+      "status": "unklar",
+      "status_grund": "Das Ziel liegt weit in der Zukunft, die Projekte in Namibia, Nigeria, Libyen, Malaysia, Mosambik und Papua-Neuguinea sollen es tragen.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Öl- und Gasproduktion von 2030 bis 2035 um 2 bis 3 % pro Jahr steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Öl- und Gasproduktion 2030–2035",
+      "zielwert": "+2–3 % pro Jahr",
+      "zahl": 2,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "Ziel genannt am 28.09.2026",
+      "status": "unklar",
+      "status_grund": "Langfrist-Ziel, hängt von Explorationserfolgen ab.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "Strom soll bis 2035 ein Viertel (25 %) des Energiemixes ausmachen",
+      "kategorie": "wachstum",
+      "kennzahl": "Stromanteil am Energiemix",
+      "zielwert": "25 %",
+      "zahl": 25,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "2030 geplant: rund 20 %",
+      "status": "unklar",
+      "status_grund": "Langfrist-Ziel, dafür soll die Stromerzeugung 2030 bis 2035 um 10 bis 12 TWh pro Jahr wachsen.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "was": "LNG-Produktion und -Abnahme bis 2030 um 50 % steigern",
+      "kategorie": "produktion",
+      "kennzahl": "LNG-Produktion und Abnahme",
+      "zielwert": "+50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: LNG-Portfolio 44 Mio. Tonnen",
+      "status": "unklar",
+      "status_grund": "Mit Papua LNG (Bau beschlossen im Dezember 2026) und neuen Zügen in Rio Grande LNG kommen weitere Mengen, ein Zwischenstand fehlt.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/liquefied-natural-gas-totalenergies-and-nextdecade-sign-a-strategic-agreement-to-jointly-develop-3-new-6-mtpa-trains-in-rio-grande-lng/?lang=eng",
+        "titel": "United States: TotalEnergies and NextDecade Sign a Strategic Agreement to Jointly Develop 3 New Trains in Rio Grande LNG",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 15000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "TotalEnergies plant für 2026 Netto-Investitionen von rund 15 Mrd. $, in den ersten neun Monaten waren es 11,2 Mrd. $.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+        "titel": "Résultats du troisième trimestre 2026 (Communiqué de presse)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 14000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "pro Jahr 2027–2032",
+      "text": "Von 2027 bis 2032 plant TotalEnergies Netto-Investitionen zwischen 14 und 17 Mrd. $ pro Jahr.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/presentation-strategie-et-perspectives-2026-501175/?lang=eng",
+        "titel": "TotalEnergies confirms its objectives of growth for oil, gas & electricity production and free cash flow towards 2030 and presents its ambitions for growth at 2035 horizon",
+        "datum": "2026-09-28"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 2500000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "1. Quartal 2027",
+      "text": "Für das 1. Quartal 2027 sind Aktienrückkäufe von 2 bis 2,5 Mrd. $ genehmigt, im Oktober 2026 auf 2,5 Mrd. $ bestätigt.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/download/?n=4cd1fd4aa5d178c11dda10c54a42a20b-keeexed.pdf&picid=77613",
+        "titel": "Résultats du troisième trimestre 2026 (Communiqué de presse)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Neuer Supercomputer Pangea 5 in Pau geht 2027 erstmals in Betrieb",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/totalenergies-develops-pangea-5-a-next-generation-supercomputer-469512/?lang=eng",
+        "titel": "TotalEnergies Develops Pangea 5, a Next-Generation Supercomputer That Will Increase its Computing Power Sixfold",
+        "datum": "2026-05-06"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Investitionsentscheidung für Rio Grande LNG Zug 6 (Texas) im 2. Halbjahr 2027 geplant",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/liquefied-natural-gas-totalenergies-and-nextdecade-sign-a-strategic-agreement-to-jointly-develop-3-new-6-mtpa-trains-in-rio-grande-lng/?lang=eng",
+        "titel": "United States: TotalEnergies and NextDecade Sign a Strategic Agreement to Jointly Develop 3 New Trains in Rio Grande LNG",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "PG",
+      "ort": "Papua LNG (Provinz Gulf / bei Port Moresby)",
+      "art": "energie",
+      "betrag": 14000000000,
+      "waehrung": "USD",
+      "jahr": 2031,
+      "status": "geplant",
+      "text": "Bau des LNG-Projekts im Dezember 2026 beschlossen: rund 14 Mrd. $ Investition, 5,6 Mio. Tonnen LNG pro Jahr, erstes Gas Ende 2031, TotalEnergies hält 20 %.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/?lang=eng",
+        "titel": "Papua New Guinea: TotalEnergies Approves Final Investment Decision for Papua LNG",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "land": "CY",
+      "ort": "Gasfeld Cronos (Block 6, vor Zypern)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Erstes Gasfeld Zyperns, Bau im Juli 2026 beschlossen, Start 2028, rund 2,8 Mio. Tonnen LNG pro Jahr über Ägypten nach Europa.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/cyprus-totalenergies-approves-the-development-of-the-cronos-gas-field-to-supply-europe-with-lng/?lang=eng",
+        "titel": "Cyprus: TotalEnergies Approves the Development of the Cronos Gas Field to Supply Europe with LNG",
+        "datum": "2026-07-28"
+      }
+    },
+    {
+      "land": "NG",
+      "ort": "Gasfeld Ima (bei Bonny Island)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2028,
+      "status": "im_bau",
+      "text": "Bau im September 2026 beschlossen, Start 2028 mit 350 Mio. Kubikfuß Gas pro Tag für Nigeria LNG.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/nigeria-totalenergies-launches-the-ima-gas-development-to-supply-nigeria-lng-liquefaction-plant/?lang=eng",
+        "titel": "Nigeria: TotalEnergies launches the Ima Gas Development to Supply Nigeria LNG liquefaction plant",
+        "datum": "2026-09-23"
+      }
+    },
+    {
+      "land": "AE",
+      "ort": "Umm Shaif Gas Cap (vor Abu Dhabi)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2030,
+      "status": "im_bau",
+      "text": "Bau im Juli 2026 beschlossen, bis 2030 mehr als 600 Mio. Kubikfuß Gas pro Tag, TotalEnergies hält 20 %.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/united-arab-emirates-totalenergies-announces-final-investment-decision-for-the-umm-shaif-gas-cap-development/?lang=eng",
+        "titel": "United Arab Emirates: TotalEnergies Announces Final Investment Decision for the Umm Shaif Gas Cap Development",
+        "datum": "2026-07-21"
+      }
+    },
+    {
+      "land": "KZ",
+      "ort": "Windpark Mirny (Südosten Kasachstans)",
+      "art": "energie",
+      "betrag": 1200000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "1 GW Windkraft mit 600 MWh Batteriespeicher für 1,2 Mrd. $, volle Leistung 2029.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/kazakhstan-totalenergies-takes-final-investment-decision-for-its-giant-wind-and-bess-project/?lang=eng",
+        "titel": "Kazakhstan: TotalEnergies Takes Final Investment Decision for Its Giant Wind and BESS Project",
+        "datum": "2026-04-24"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Pau (Forschungszentrum CSTJF)",
+      "art": "rechenzentrum",
+      "betrag": 100000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Supercomputer Pangea 5 mit sechsfacher Rechenleistung für mehr als 100 Mio. Euro, Inbetriebnahme 2027.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/totalenergies-develops-pangea-5-a-next-generation-supercomputer-469512/?lang=eng",
+        "titel": "TotalEnergies Develops Pangea 5, a Next-Generation Supercomputer That Will Increase its Computing Power Sixfold",
+        "datum": "2026-05-06"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Rio Grande LNG, Brownsville (Texas)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Drei neue LNG-Züge mit je 6 Mio. Tonnen pro Jahr geplant, TotalEnergies soll 25 % halten, Entscheidung für Zug 6 im 2. Halbjahr 2027.",
+      "quelle": {
+        "url": "https://totalenergies.com/newsroom/liquefied-natural-gas-totalenergies-and-nextdecade-sign-a-strategic-agreement-to-jointly-develop-3-new-6-mtpa-trains-in-rio-grande-lng/?lang=eng",
+        "titel": "United States: TotalEnergies and NextDecade Sign a Strategic Agreement to Jointly Develop 3 New Trains in Rio Grande LNG",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen neu gelesen (Strategie September 2026, Bericht 3. Quartal, Klimabericht 2026, Projekt-Mitteilungen). Korrigiert: Klimaziel ist −40 % netto für Scope 1+2 (nicht −50 % für Öl und Gas); Spannen auf das untere Ende gesetzt; Rückkauf 4. Quartal 2026 gestrichen.",
+    "gestrichen": [
+      "Geld-Plan: Im 4. Quartal 2026 kauft TotalEnergies eigene Aktien für 2,5 Mrd. $ zurück. – 4. Quartal 2026 ist fast vorbei, der Rückkauf größtenteils ausgeführt; ein Restbetrag ist nicht veröffentlicht"
+    ]
+  }
+}

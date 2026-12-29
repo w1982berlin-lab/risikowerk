@@ -1,0 +1,49 @@
+{
+  "ticker": "600900.SS",
+  "name": "China Yangtze Power",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "2026 bis 2030 jedes Jahr mindestens 70 % des Nettogewinns als Bar-Dividende auszahlen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote (Bar-Dividende)",
+      "zielwert": "mindestens 70 %",
+      "zahl": 70,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "neuer Fünf-Jahres-Plan ab Geschäftsjahr 2026",
+      "status": "unklar",
+      "status_grund": "Erstes Jahr des Plans ist 2026; die Dividende dafür wird erst 2027 beschlossen.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2025-08-15/1224487379.PDF",
+        "titel": "长江电力关于未来五年（2026-2030年）股东分红回报规划的公告 (2025-038, cninfo)",
+        "datum": "2025-08-15"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "CN",
+      "ort": "Xinjiang, Taklamakan-Wüste (Südxinjiang-Basis, Gesellschaft in Ürümqi)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Beteiligung von 33 % an einer neuen Gesellschaft für die Basis für erneuerbare Energie in der Taklamakan-Wüste; bezahlt mit Firmenanteilen im Wert von 832,7 Mio. Yuan, nicht mit Geld.",
+      "quelle": {
+        "url": "http://static.cninfo.com.cn/finalpage/2026-10-31/1225648858.PDF",
+        "titel": "长江电力关于参与设立三峡（新疆）能源投资有限公司暨关联交易的公告 (2026-035, cninfo)",
+        "datum": "2026-10-31"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Die SSE-Links zeigten nur eine Schutzseite; beide Mitteilungen wurden stattdessen im Original auf cninfo (amtliche Plattform) geöffnet und verlinkt. 70 % Dividende 2026–2030 und 33 % Beteiligung stimmen. Die 832,7 Mio. Yuan sind eine Sacheinlage in Anteilen, daher kein Investitionsbetrag; Baujahr nicht genannt.",
+    "gestrichen": []
+  }
+}

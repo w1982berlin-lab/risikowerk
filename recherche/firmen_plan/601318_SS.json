@@ -1,0 +1,33 @@
+{
+  "ticker": "601318.SS",
+  "name": "Ping An Insurance",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "CO2-Neutralität im eigenen Betrieb bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Ausstoß Betrieb",
+      "zielwert": "klimaneutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "2025: Ausstoß −16 % zum Vorjahr",
+      "status": "auf_kurs",
+      "status_grund": "Laut Nachhaltigkeitsbericht 2025 sank der Ausstoß 2025 um mehr als 16 %; die Firma sieht sich auf dem Weg zum Ziel 2030.",
+      "quelle": {
+        "url": "https://www.prnewswire.com/apac/news-releases/ping-an-releases-2025-sustainability-report-unveils-simple-framework-to-drive-long-term-value-creation-302751478.html",
+        "titel": "Ping An Releases 2025 Sustainability Report, Unveils \"SIMPLE\" Framework (PR Newswire)",
+        "datum": "2026-04-23"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Firmenmeldung zum Nachhaltigkeitsbericht 2025 geöffnet; das Ziel 2030 und der Rückgang um mehr als 16 % stimmen. Keine Änderung nötig.",
+    "gestrichen": []
+  }
+}

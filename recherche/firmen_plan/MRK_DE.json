@@ -1,0 +1,142 @@
+{
+  "ticker": "MRK.DE",
+  "name": "Merck KGaA",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2026 von 21,5 bis 21,9 Mrd. Euro",
+      "kategorie": "umsatz",
+      "kennzahl": "Nettoumsatz",
+      "zielwert": "21,5–21,9 Mrd. EUR",
+      "zahl": 21.5,
+      "einheit": "Mrd. EUR",
+      "zieljahr": 2026,
+      "ausgang": "Prognose im November angehoben",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal stieg der Umsatz auf 5,6 Mrd. Euro (organisch +5,1 %); Merck hob die Prognose erneut an.",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Press-Release-EN.pdf",
+        "titel": "Merck – Q3 2026 News Release: Company raises full-year 2026 guidance (PDF)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "EBITDA pre 2026 von 6,2 bis 6,4 Mrd. Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "EBITDA pre",
+      "zielwert": "6,2–6,4 Mrd. EUR",
+      "zahl": 6.2,
+      "einheit": "Mrd. EUR",
+      "zieljahr": 2026,
+      "ausgang": "Prognose im November angehoben",
+      "status": "auf_kurs",
+      "status_grund": "Das EBITDA pre lag im 3. Quartal mit 1,7 Mrd. Euro etwa auf Vorjahreshöhe; die Jahresprognose wurde trotzdem angehoben.",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Press-Release-EN.pdf",
+        "titel": "Merck – Q3 2026 News Release: Company raises full-year 2026 guidance (PDF)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie pre 2026 von 8,30 bis 8,70 Euro",
+      "kategorie": "gewinn",
+      "kennzahl": "EPS pre",
+      "zielwert": "8,30–8,70 EUR",
+      "zahl": 8.3,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "Prognose 2026",
+      "status": "auf_kurs",
+      "status_grund": "Teil der im November angehobenen Prognose; Nettoverschuldung nur 1,2-faches EBITDA pre.",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Earnings-Presentation-EN.pdf",
+        "titel": "Merck Q3 2026 Results Presentation (PDF)",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der Übernahme von Silence Therapeutics (Großbritannien) im 1. Quartal 2027 erwartet",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Press-Release-EN.pdf",
+        "titel": "Merck – Q3 2026 News Release: Company raises full-year 2026 guidance (PDF)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-03-04",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal 2026",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Earnings-Presentation-EN.pdf",
+        "titel": "Merck Q3 2026 Results Presentation (PDF)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-04-23",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Earnings-Presentation-EN.pdf",
+        "titel": "Merck Q3 2026 Results Presentation (PDF)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-05-13",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Earnings-Presentation-EN.pdf",
+        "titel": "Merck Q3 2026 Results Presentation (PDF)",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Verkauf des Auftragsfertigungs-Geschäfts (CDMO) an Lonza soll Mitte 2027 abgeschlossen sein",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Press-Release-EN.pdf",
+        "titel": "Merck – Q3 2026 News Release: Company raises full-year 2026 guidance (PDF)",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "KR",
+      "ort": "Eumseong",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neue Produktionslinie für Molybdän-Materialien für Chips, eröffnet im Oktober 2026; Verkauf nach Freigabe durch die Kunden im Jahr 2027.",
+      "quelle": {
+        "url": "https://www.merckgroup.com/content/dam/web/corporate/non-images/investors/reports-and-financials/earnings-materials/2026-q3/en/2026-Q3-Press-Release-EN.pdf",
+        "titel": "Merck – Q3 2026 News Release: Company raises full-year 2026 guidance (PDF)",
+        "datum": "2026-11-12"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Mitteilung und Präsentation zum 3. Quartal geöffnet, Zahlen bestätigt. Merck-Kalenderseite nicht zu öffnen (403): Termine März bis Mai 2027 stattdessen in der Präsentation bestätigt. Standort Südkorea auf die Merck-Mitteilung umgestellt (vorher UPI).",
+    "gestrichen": [
+      "Termin: Zahlen 2. Quartal 2027 am 05.08.2027 – Kalenderseite gesperrt (403), in keiner anderen Quelle gefunden",
+      "Termin: Zahlen 3. Quartal 2027 am 11.11.2027 – Kalenderseite gesperrt (403), in keiner anderen Quelle gefunden"
+    ]
+  }
+}

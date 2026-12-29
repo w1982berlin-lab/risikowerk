@@ -1,0 +1,192 @@
+{
+  "ticker": "MC.PA",
+  "name": "LVMH",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Treibhausgase aus Energieverbrauch (Scope 1 und 2) bis 2026 um 50 % senken (Basis 2023)",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Scope 1 und 2 (Energie)",
+      "zielwert": "-50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: -37 %",
+      "status": "hinten",
+      "status_grund": "2025 lag die Senkung erst bei 37 %; bis Ende 2026 fehlen noch 13 Prozentpunkte.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Bis 2026 nur noch erneuerbare oder CO2-arme Energie in allen Läden und Standorten",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbare/CO2-arme Energie",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025: 75 % erneuerbar",
+      "status": "hinten",
+      "status_grund": "2025 kamen 75 % der Energie aus erneuerbaren Quellen.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Treibhausgase Scope 1 und 2 bis 2030 um 68 % senken (Basis 2023)",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Scope 1 und 2",
+      "zielwert": "-68 %",
+      "zahl": 68,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: -37 %",
+      "status": "unklar",
+      "status_grund": "2025 lag die Senkung bei 37 %; der Weg bis 2030 ist noch lang.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Emissionen aus Industrie-Prozessen (Scope 3) bis 2030 um 23 % senken",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Industrie-Prozesse (Scope 3)",
+      "zielwert": "-23 %",
+      "zahl": 23,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: -16 %",
+      "status": "auf_kurs",
+      "status_grund": "2025 waren schon 16 % geschafft.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Emissionen aus der Landwirtschaft (Scope 3) bis 2030 um 27 % senken",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Landwirtschaft (Scope 3)",
+      "zielwert": "-27 %",
+      "zahl": 27,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: -4 %",
+      "status": "hinten",
+      "status_grund": "2025 lag die Senkung erst bei 4 %.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Bis 2030 5 Mio. Hektar natürliche Lebensräume erhalten oder wiederherstellen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Geschützte/wiederhergestellte Fläche",
+      "zielwert": "5 Mio. ha",
+      "zahl": 5000000,
+      "einheit": "ha",
+      "zieljahr": 2030,
+      "ausgang": "2025: 4,3 Mio. ha",
+      "status": "auf_kurs",
+      "status_grund": "2025 waren es schon 4,3 Mio. Hektar.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Bis 2026 kein neues Plastik aus Erdöl mehr in Kundenverpackungen",
+      "kategorie": "klima",
+      "kennzahl": "Neues fossiles Plastik in Verpackungen",
+      "zielwert": "0 t",
+      "zahl": 0,
+      "einheit": "t",
+      "zieljahr": 2026,
+      "ausgang": "2025: 7.400 t",
+      "status": "hinten",
+      "status_grund": "2025 wurden noch 7.400 Tonnen neues fossiles Plastik in Kundenverpackungen genutzt.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Bis 2030 alle neuen Produkte nach Öko-Design-Regeln entwickeln",
+      "kategorie": "sonstiges",
+      "kennzahl": "Anteil Öko-Design bei neuen Produkten",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: 37 % (Mode und Lederwaren)",
+      "status": "unklar",
+      "status_grund": "2025 waren 37 % der Mode- und Lederwaren-Produkte nach Öko-Design entwickelt.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Industrielle Wasserentnahme bis 2030 um 30 % senken",
+      "kategorie": "klima",
+      "kennzahl": "Industrielle Wasserentnahme",
+      "zielwert": "-30 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: -19 %",
+      "status": "auf_kurs",
+      "status_grund": "2025 lag die industrielle Wasserentnahme schon 19 % niedriger; 971.500 m³ Wasser wurden wiederverwendet.",
+      "quelle": {
+        "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+        "titel": "LVMH – For the Environment (LIFE 360 targets and 2025 results)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2026-12-30",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Hauptversammlung von Christian Dior (Holding der Familie Arnault, größter LVMH-Aktionär) stimmt über den Umbau in eine Kommanditgesellschaft auf Aktien ab",
+      "quelle": {
+        "url": "https://markets.businessinsider.com/news-release/2026/12/23/3427082/0/en/christian-dior-proposed-tender-offer-for-christian-dior-shares-2x1mp6",
+        "titel": "Christian Dior: Proposed tender offer for Christian Dior shares (press release)",
+        "datum": "2026-12-23"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Übernahmeangebot für Christian-Dior-Aktien (426 € je Aktie) soll im Januar 2027 bei der Börsenaufsicht AMF eingereicht werden",
+      "quelle": {
+        "url": "https://markets.businessinsider.com/news-release/2026/12/23/3427082/0/en/christian-dior-proposed-tender-offer-for-christian-dior-shares-2x1mp6",
+        "titel": "Christian Dior: Proposed tender offer for Christian Dior shares (press release)",
+        "datum": "2026-12-23"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "LVMH-Umweltseite und die Dior-Mitteilung geöffnet; Ziele, Zwischenstände 2025 und die beiden Termine stimmen. Ergänzt: Zwischenstand bei der Wasserentnahme (−19 %). Die Dior-Termine betreffen den Großaktionär, nicht LVMH selbst.",
+    "gestrichen": []
+  }
+}

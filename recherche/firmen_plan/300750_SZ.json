@@ -1,0 +1,105 @@
+{
+  "ticker": "300750.SZ",
+  "name": "CATL",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Natrium-Ionen-Speicher (TENER Sodium): bis Ende 2026 insgesamt 1 GWh ausliefern",
+      "kategorie": "produktion",
+      "kennzahl": "Auslieferungen Natrium-Speicher",
+      "zielwert": "1 GWh",
+      "zahl": 1,
+      "einheit": "GWh",
+      "zieljahr": 2026,
+      "ausgang": "Prognose vom Juni 2026",
+      "status": "unklar",
+      "status_grund": "Im Dezember 2026 begannen die ersten Lieferungen; zum Stand des Ziels sagte CATL nichts.",
+      "quelle": {
+        "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/",
+        "titel": "CATL ships its first sodium-ion storage systems in China – ESS News",
+        "datum": "2026-12-21"
+      }
+    },
+    {
+      "was": "CO2-Neutralität im eigenen Kernbetrieb",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Bilanz Kernbetrieb",
+      "zielwert": "klimaneutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2025,
+      "ausgang": "—",
+      "status": "erreicht",
+      "status_grund": "Laut Jahresbericht 2025 hat CATL die CO2-Neutralität im Kernbetrieb 2025 erreicht; die Lieferkette folgt noch.",
+      "quelle": {
+        "url": "https://www.catl.com/en/news/6773.html",
+        "titel": "Zero-Carbon Technology Powers “All-Domain Growth”: CATL Releases 2025 Annual Report",
+        "datum": "2026-03-10"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "ID",
+      "ort": "Karawang, West-Java",
+      "art": "werk",
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Batteriezellen-Werk, erste Stufe 6,9 GWh pro Jahr, am 09.12.2026 eröffnet.",
+      "quelle": {
+        "url": "https://www.catl.com/en/news/7101.html",
+        "titel": "CATL inaugurates cell plant in Karawang, Indonesia (Indonesia Battery Integration Project)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "land": "ID",
+      "ort": "East Halmahera, Nord-Molukken",
+      "art": "werk",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Spatenstich im Dezember 2026 für eine Nickel-Laugungsanlage (HPAL) und ein Batteriematerial-Werk.",
+      "quelle": {
+        "url": "https://www.catl.com/en/news/7101.html",
+        "titel": "CATL inaugurates cell plant in Karawang, Indonesia (Indonesia Battery Integration Project)",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "land": "HU",
+      "ort": "Debrecen",
+      "art": "werk",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Zweites europäisches Batteriewerk: seit 22.09.2026 Probebetrieb der Zellfertigung, Serienfertigung soll folgen.",
+      "quelle": {
+        "url": "https://www.prnewswire.com/il/news-releases/catl-kicks-off-trial-production-of-battery-cells-in-hungary-302886109.html",
+        "titel": "CATL kicks off trial production of battery cells in Hungary (PR Newswire)",
+        "datum": "2026-09-22"
+      }
+    },
+    {
+      "land": "CN",
+      "ort": "Shandong",
+      "art": "werk",
+      "jahr": null,
+      "status": "geplant",
+      "text": "40-GWh-Batteriewerk, das zu 100 % mit direktem Grünstrom aus einem netzunabhängigen Industriepark versorgt werden soll.",
+      "quelle": {
+        "url": "https://www.catl.com/en/news/6773.html",
+        "titel": "Zero-Carbon Technology Powers “All-Domain Growth”: CATL Releases 2025 Annual Report",
+        "datum": "2026-03-10"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet; Standorte und das Klimaziel stimmen. Beim Natrium-Akku steht jetzt nur, was die Quelle nennt. Den Investitionsbetrag für Indonesien teilt sich CATL mit Partnern, er wurde gestrichen.",
+    "gestrichen": [
+      "Geld-Plan: Geplante Investition von fast 6 Mrd. USD für das Indonesien-Projekt (mit Partnern ANTAM und IBC), vom Nickelabbau bis zum Recycling. – Gesamtsumme des Projekts mit Partnern; eigener Anteil, Jahr und noch offener Betrag nicht genannt"
+    ]
+  }
+}

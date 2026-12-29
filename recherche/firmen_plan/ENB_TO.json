@@ -8,16 +8,16 @@
       "kategorie": "gewinn",
       "kennzahl": "Adjusted EBITDA",
       "zielwert": "20,2–20,8 Mrd. CAD",
-      "zahl": 20800000000,
+      "zahl": 20200000000,
       "einheit": "CAD",
       "zieljahr": 2026,
       "ausgang": "9 Monate 2026: 15,0 Mrd. CAD",
       "status": "auf_kurs",
-      "status_grund": "Enbridge erwartet, das Jahr in der Mitte der Spanne abzuschließen.",
+      "status_grund": "Enbridge hat die Prognose im November bestätigt und erwartet laut Meldung vom 2.12.2026 die Mitte der Spanne.",
       "quelle": {
-        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
-        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
-        "datum": "2026-12-02"
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
       }
     },
     {
@@ -25,16 +25,16 @@
       "kategorie": "gewinn",
       "kennzahl": "DCF je Aktie",
       "zielwert": "5,70–6,10 CAD",
-      "zahl": 6.1,
+      "zahl": 5.7,
       "einheit": "CAD",
       "zieljahr": 2026,
       "ausgang": null,
       "status": "auf_kurs",
-      "status_grund": "Enbridge erwartet, das Jahr in der Mitte der Spanne abzuschließen.",
+      "status_grund": "Enbridge hat die Prognose im November bestätigt und erwartet laut Meldung vom 2.12.2026 die Mitte der Spanne.",
       "quelle": {
-        "url": "https://www.enbridge.com/media-center/news/details?id=123897",
-        "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
-        "datum": "2026-12-02"
+        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
+        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
+        "datum": "2026-11-06"
       }
     },
     {
@@ -42,7 +42,7 @@
       "kategorie": "gewinn",
       "kennzahl": "Adjusted EBITDA",
       "zielwert": "21,2–22,0 Mrd. CAD",
-      "zahl": 22000000000,
+      "zahl": 21200000000,
       "einheit": "CAD",
       "zieljahr": 2027,
       "ausgang": "2026: 20,2–20,8 Mrd. CAD erwartet",
@@ -59,7 +59,7 @@
       "kategorie": "gewinn",
       "kennzahl": "DCF je Aktie",
       "zielwert": "5,90–6,30 CAD",
-      "zahl": 6.3,
+      "zahl": 5.9,
       "einheit": "CAD",
       "zieljahr": 2027,
       "ausgang": "2026: 5,70–6,10 CAD",
@@ -72,16 +72,16 @@
       }
     },
     {
-      "was": "EBITDA, Gewinn je Aktie und Cashflow je Aktie mittelfristig um rund 5 % pro Jahr steigern",
-      "kategorie": "wachstum",
-      "kennzahl": "Wachstum EBITDA/EPS/DCF je Aktie",
-      "zielwert": "rund 5 % pro Jahr",
-      "zahl": 5,
-      "einheit": "%",
+      "was": "Verschuldung von 4,5- bis 5,0-fachem EBITDA",
+      "kategorie": "schulden",
+      "kennzahl": "Debt-to-EBITDA",
+      "zielwert": "4,5–5,0x",
+      "zahl": 4.5,
+      "einheit": "x",
       "zieljahr": 2027,
-      "ausgang": null,
-      "status": "auf_kurs",
-      "status_grund": "Die Mitte der Prognose 2027 bedeutet rund 5,5 % mehr EBITDA.",
+      "ausgang": "Ende Q3 2026: 5,1x",
+      "status": "hinten",
+      "status_grund": "Ende September lag der Wert mit 5,1x leicht über dem Zielbereich, vor allem wegen des Wechselkurses.",
       "quelle": {
         "url": "https://www.enbridge.com/media-center/news/details?id=123897",
         "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
@@ -89,28 +89,11 @@
       }
     },
     {
-      "was": "Verschuldung von 4,5- bis 5,0-fachem EBITDA",
-      "kategorie": "schulden",
-      "kennzahl": "Debt-to-EBITDA",
-      "zielwert": "4,5–5,0x",
-      "zahl": 5.0,
-      "einheit": "x",
-      "zieljahr": 2027,
-      "ausgang": "Ende Q3 2026: 5,1x",
-      "status": "hinten",
-      "status_grund": "Ende September lag der Wert mit 5,1x leicht über dem Zielbereich, vor allem wegen des Wechselkurses.",
-      "quelle": {
-        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
-        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
-        "datum": "2026-11-06"
-      }
-    },
-    {
       "was": "Neue Projekte für 10 bis 20 Mrd. CAD bis 2027 ankündigen",
       "kategorie": "wachstum",
       "kennzahl": "Neu angekündigte Projekte",
       "zielwert": "10–20 Mrd. CAD",
-      "zahl": 20000000000,
+      "zahl": 10000000000,
       "einheit": "CAD",
       "zieljahr": 2027,
       "ausgang": "gesicherter Projektbestand rund 38 Mrd. CAD",
@@ -169,19 +152,6 @@
         "url": "https://www.enbridge.com/media-center/news/details?id=123897",
         "titel": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
         "datum": "2026-12-02"
-      }
-    },
-    {
-      "art": "investitionen",
-      "betrag": 4000000000,
-      "waehrung": "CAD",
-      "jahr": 2028,
-      "zeitraum": "bis Inbetriebnahme 2028",
-      "text": "Die Sunrise-Erweiterung der B.C.-Gasleitung kostet rund 4 Mrd. CAD; KKR und Apollo geben bis zu 2 Mrd. CAD dazu.",
-      "quelle": {
-        "url": "https://www.enbridge.com/media-center/news/details?id=123894&lang=en",
-        "titel": "Enbridge Reports Strong Third Quarter Results, Places Over $3 Billion of Gas Transmission Projects Into Service, and Reaffirms 2026 Financial Guidance",
-        "datum": "2026-11-06"
       }
     }
   ],
@@ -339,9 +309,12 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle drei Enbridge-Seiten geöffnet. Bei Spannen das untere statt das obere Ende eingetragen, die Quelle der Prognose 2026 auf den Quartalsbericht gesetzt (dort stehen die Zahlen), ein Ziel ohne genanntes Jahr gestrichen.",
+    "gestrichen": [
+      "Ziel: rund 5 % Wachstum pro Jahr – die Firma sagt nur „mittelfristig“, das Jahr 2027 war abgeleitet",
+      "Geld-Plan: 4 Mrd. CAD Sunrise-Erweiterung – Gesamtbetrag, ein Teil ist schon ausgegeben, Rest nicht genannt (Standort-Zeile bleibt)"
+    ]
   }
 }

@@ -25,7 +25,7 @@
       "kategorie": "wachstum",
       "kennzahl": "Next-Generation Security ARR",
       "zielwert": "11,475–11,525 Mrd. USD",
-      "zahl": 11525000000,
+      "zahl": 11475000000,
       "einheit": "USD",
       "zieljahr": 2027,
       "ausgang": "9,73 Mrd. USD Ende Oktober 2026",
@@ -42,7 +42,7 @@
       "kategorie": "umsatz",
       "kennzahl": "Gesamtumsatz",
       "zielwert": "14,52–14,57 Mrd. USD",
-      "zahl": 14570000000,
+      "zahl": 14520000000,
       "einheit": "USD",
       "zieljahr": 2027,
       "ausgang": "3,44 Mrd. USD im 1. Quartal GJ2027",
@@ -76,7 +76,7 @@
       "kategorie": "gewinn",
       "kennzahl": "Non-GAAP EPS (verwässert)",
       "zielwert": "4,26–4,30 USD",
-      "zahl": 4.3,
+      "zahl": 4.26,
       "einheit": "USD je Aktie",
       "zieljahr": 2027,
       "ausgang": "1,05 USD im 1. Quartal GJ2027",
@@ -110,7 +110,7 @@
       "kategorie": "kunden",
       "kennzahl": "Remaining Performance Obligations",
       "zielwert": "25,3–25,5 Mrd. USD",
-      "zahl": 25500000000,
+      "zahl": 25300000000,
       "einheit": "USD",
       "zieljahr": 2027,
       "ausgang": "21,0 Mrd. USD Ende Oktober 2026",
@@ -175,9 +175,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen, Jahre und geplante Abschlüsse bestätigt. Berichtigt: Bei vier Spannen stand das obere statt das untere Ende.",
     "gestrichen": []
   }
 }

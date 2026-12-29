@@ -79,7 +79,7 @@
       "waehrung": "USD",
       "jahr": 2027,
       "zeitraum": "Rest am 30.09.2026 aus 5 Mrd. USD Rahmen, ohne Enddatum",
-      "text": "Vom Rückkauf-Rahmen über 5 Mrd. USD (2026 beschlossen) waren Ende September noch 2,524 Mrd. USD frei.",
+      "text": "Verbleibend: Vom Rückkauf-Rahmen über 5 Mrd. USD (2026 beschlossen, ohne Enddatum) waren am 30.09.2026 noch 2,524 Mrd. USD frei.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm",
         "titel": "Shopify Form 10-Q, Quartal bis 30.09.2026",
@@ -90,9 +90,9 @@
   "termine": [],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Q4-Ziele und Q3-Zahlen stehen so in der Q3-Pressemitteilung (8-K), der Rückkauf-Rest von 2,524 Mrd. USD im 10-Q; nichts gestrichen, beim Rückkauf \"verbleibend\" ergänzt.",
     "gestrichen": []
   }
 }

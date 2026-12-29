@@ -81,7 +81,7 @@
       "zieljahr": 2028,
       "ausgang": "Ende September 2026 zu 49,6 % fertig",
       "status": "auf_kurs",
-      "status_grund": "Das Projekt war Ende September zur Hälfte fertig und läuft laut Firma nach Zeitplan.",
+      "status_grund": "Ende September 2026 waren 884,3 Mio. US-Dollar investiert, die großen Erdarbeiten sind fertig; der Start im 1. Halbjahr 2028 wurde bestätigt.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
         "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
@@ -103,23 +103,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
         "titel": "Southern Copper Corp Form 10-Q for the quarter ended September 30, 2026 (SEC)",
         "datum": "2026-10-30"
-      }
-    },
-    {
-      "was": "Mit Tía María und El Pilar über 1 Mio. Tonnen Kupfer pro Jahr (85 % raffiniert)",
-      "kategorie": "produktion",
-      "kennzahl": "Jahres-Kupferproduktion",
-      "zielwert": "über 1 Mio. t",
-      "zahl": 1000000,
-      "einheit": "t",
-      "zieljahr": 2029,
-      "ausgang": "2026 erwartet: 918.000 t",
-      "status": "unklar",
-      "status_grund": "Hängt am Start beider neuer Minen; El Pilar soll erst im 2. Halbjahr 2029 Kupfer liefern.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
-        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
-        "datum": "2026-10-20"
       }
     },
     {
@@ -164,7 +147,7 @@
       "zahl": 900000,
       "einheit": "t",
       "zieljahr": 2031,
-      "ausgang": "rund 500.000 t weniger als das Ziel",
+      "ausgang": "Zuwachs von rund 500.000 t durch vier Projekte in Peru",
       "status": "unklar",
       "status_grund": "Laut Finanzchef ein vorsichtiges Szenario; alle vier Projekte brauchen noch Bau, Genehmigungen oder Vorstands-Beschluss.",
       "quelle": {
@@ -174,65 +157,12 @@
       }
     }
   ],
-  "geld": [
-    {
-      "art": "investitionen",
-      "betrag": 15000000000,
-      "waehrung": "USD",
-      "jahr": null,
-      "zeitraum": "dieses Jahrzehnt",
-      "text": "Das Investitionsprogramm für dieses Jahrzehnt liegt bei über 15 Mrd. US-Dollar für Projekte in Peru und Mexiko.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
-        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
-        "datum": "2026-10-20"
-      }
-    },
-    {
-      "art": "investitionen",
-      "betrag": 10300000000,
-      "waehrung": "USD",
-      "jahr": null,
-      "zeitraum": "nächstes Jahrzehnt",
-      "text": "Die Investitionen in Projekte in Peru könnten im nächsten Jahrzehnt über 10,3 Mrd. US-Dollar liegen.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
-        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
-        "datum": "2026-10-20"
-      }
-    },
-    {
-      "art": "investitionen",
-      "betrag": 10200000000,
-      "waehrung": "USD",
-      "jahr": null,
-      "zeitraum": "ohne Jahresangabe",
-      "text": "Southern Copper verhandelt mit der Regierung in Mexiko über Investitionen von 10,2 Mrd. US-Dollar.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926117588/scco-ex99d1.htm",
-        "titel": "Southern Copper Third Quarter and Nine Months 2026 Results (8-K Exhibit 99.1, SEC)",
-        "datum": "2026-10-20"
-      }
-    },
-    {
-      "art": "investitionen",
-      "betrag": 1800000000,
-      "waehrung": "USD",
-      "jahr": 2028,
-      "zeitraum": "bis Start 1. Halbjahr 2028",
-      "text": "Für die Mine Tía María plant Southern Copper rund 1,8 Mrd. US-Dollar; bis Ende September 2026 waren 884,3 Mio. investiert.",
-      "quelle": {
-        "url": "https://finance.yahoo.com/markets/commodities/articles/southern-coppers-investment-plan-drive-130600396.html",
-        "titel": "Will Southern Copper's Investment Plan Drive Production Growth? - Yahoo Finance (Zacks)",
-        "datum": "2026-12-28"
-      }
-    }
-  ],
+  "geld": [],
   "termine": [
     {
       "datum": "2027-01-01",
       "genau": false,
-      "art": "werk",
+      "art": "sonstiges",
       "was": "Baubeginn der Kupfermine El Pilar in Sonora (Mexiko) im 1. Quartal 2027",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
@@ -286,7 +216,7 @@
       "betrag": 551000000,
       "waehrung": "USD",
       "jahr": 2029,
-      "status": "im_bau",
+      "status": "geplant",
       "text": "Neue Kupfermine mit 36.000 t pro Jahr; Vorarbeiten seit September 2026, Bau ab 1. Quartal 2027, Produktion ab 2. Halbjahr 2029.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
@@ -356,9 +286,15 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "10-Q und Quartalsmeldung Q3 2026 (SEC) sowie Rio Times und Zacks geöffnet; Mengen, Startjahre und Beträge der Minen stimmen. El Pilar von „im Bau“ auf „geplant“ gesetzt (Bau beginnt erst Q1 2027). Der Betrag von 1,8 Mrd. für Tía María steht nur bei Zacks, nicht in den Firmenberichten; der 900.000-t-Plan stammt aus einem Gestión-Interview, geprüft über Rio Times.",
+    "gestrichen": [
+      "Ziel: über 1 Mio. t Kupfer pro Jahr – die Firma nennt dafür kein Jahr, 2029 war nur aus dem Start von El Pilar abgeleitet",
+      "Geld-Plan: über 15 Mrd. US-Dollar für dieses Jahrzehnt – enthält schon ausgegebenes Geld, kein Jahr genannt",
+      "Geld-Plan: 10,3 Mrd. US-Dollar Peru im nächsten Jahrzehnt – nur „könnte“, kein Jahr, Teil derselben Projekte (doppelt)",
+      "Geld-Plan: 10,2 Mrd. US-Dollar Mexiko – nur Gespräche mit der Regierung, kein Jahr",
+      "Geld-Plan: 1,8 Mrd. US-Dollar Tía María – Gesamtbetrag, davon schon 884,3 Mio. ausgegeben, Rest nicht genannt (Standort-Zeile bleibt)"
+    ]
   }
 }

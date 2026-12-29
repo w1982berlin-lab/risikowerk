@@ -1,0 +1,348 @@
+{
+  "ticker": "DE",
+  "name": "Deere & Company",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Netto-Umsatz der Maschinensparte von 2025 bis 2030 um rund 10 % pro Jahr steigern (auf etwa 63 Mrd. USD)",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum pro Jahr (CAGR)",
+      "zielwert": "10 % pro Jahr, ca. 63 Mrd. USD im Jahr 2030",
+      "zahl": 10,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "GJ2025: 38,9 Mrd. USD",
+      "status": "hinten",
+      "status_grund": "Im GJ2026 stieg der Netto-Umsatz der Maschinensparte auf 41,292 Mrd. USD nach 38,917 Mrd. USD (rund +6 %), also langsamer als 10 % pro Jahr.",
+      "quelle": {
+        "url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf",
+        "titel": "John Deere NYSE Investor Day – Transkript (Investor-Relations-Seite)",
+        "datum": "2025-12-08"
+      }
+    },
+    {
+      "was": "Operative Marge (OROS) über den ganzen Zyklus von 20 % bis 2030",
+      "kategorie": "marge",
+      "kennzahl": "Operating Return on Sales (OROS)",
+      "zielwert": "20 % über den Zyklus",
+      "zahl": 20,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "2020–2025 im Schnitt rund 17 %",
+      "status": "unklar",
+      "status_grund": "Im 4. Quartal GJ2026 lagen die Margen der großen Sparten bei 10,1 % (Großlandtechnik) und 8,6 % (Kleintechnik) – Deere ist nahe am Zyklus-Tief, eine Jahres-OROS steht nicht in der Mitteilung.",
+      "quelle": {
+        "url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf",
+        "titel": "John Deere NYSE Investor Day – Transkript (Investor-Relations-Seite)",
+        "datum": "2025-12-08"
+      }
+    },
+    {
+      "was": "Rendite auf das Betriebsvermögen (OROA) von 45 % bis 2030",
+      "kategorie": "rendite",
+      "kennzahl": "Operating Return on Assets (OROA)",
+      "zielwert": "45 %",
+      "zahl": 45,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "keine Angabe",
+      "status": "unklar",
+      "status_grund": "Deere hat keine aktuelle OROA-Zahl zum Ziel veröffentlicht.",
+      "quelle": {
+        "url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf",
+        "titel": "John Deere NYSE Investor Day – Transkript (Investor-Relations-Seite)",
+        "datum": "2025-12-08"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie von 40 bis 45 USD im mittleren Zyklus, wenn die 2030-Ziele erreicht sind (Zieljahr abgeleitet aus den 2030-Zielen)",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn je Aktie (EPS) im mittleren Zyklus",
+      "zielwert": "40–45 USD (Tief 20–25, Hoch 55–60)",
+      "zahl": 40,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "GJ2026: 17,95 USD",
+      "status": "unklar",
+      "status_grund": "GJ2026 lag der Gewinn je Aktie bei 17,95 USD, das ist ein Zyklus-Tief; der Zielwert gilt erst für einen mittleren Zyklus.",
+      "quelle": {
+        "url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf",
+        "titel": "John Deere NYSE Investor Day – Transkript (Investor-Relations-Seite)",
+        "datum": "2025-12-08"
+      }
+    },
+    {
+      "was": "Vernetzte Ackerfläche (Engaged Acres) bis 2030 auf 600 Mio. Acres steigern",
+      "kategorie": "kunden",
+      "kennzahl": "Engaged Acres",
+      "zielwert": "600 Mio. Acres",
+      "zahl": 600000000,
+      "einheit": "Acres",
+      "zieljahr": 2030,
+      "ausgang": "Dez. 2025: über 500 Mio. Acres",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel für 2026 (500 Mio.) wurde laut Deere schon ein Jahr früher erreicht.",
+      "quelle": {
+        "url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf",
+        "titel": "John Deere NYSE Investor Day – Transkript (Investor-Relations-Seite)",
+        "datum": "2025-12-08"
+      }
+    },
+    {
+      "was": "Anteil der stark genutzten Ackerfläche (Highly Engaged Acres) bis 2030 auf 50 % steigern",
+      "kategorie": "kunden",
+      "kennzahl": "Anteil Highly Engaged Acres",
+      "zielwert": "50 %",
+      "zahl": 50,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Dez. 2025: 30 %",
+      "status": "unklar",
+      "status_grund": "Deere hat seit Dezember 2025 keinen neuen Wert veröffentlicht.",
+      "quelle": {
+        "url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf",
+        "titel": "John Deere NYSE Investor Day – Transkript (Investor-Relations-Seite)",
+        "datum": "2025-12-08"
+      }
+    },
+    {
+      "was": "Monatlich aktive digitale Nutzer bis 2030 auf 1 Mio. steigern",
+      "kategorie": "ki",
+      "kennzahl": "Unique Active Monthly Digital Users",
+      "zielwert": "1 Mio.",
+      "zahl": 1000000,
+      "einheit": "Nutzer",
+      "zieljahr": 2030,
+      "ausgang": "Dez. 2025: etwa 400.000",
+      "status": "unklar",
+      "status_grund": "Neue Kennzahl seit Dezember 2025, noch kein neuer Wert veröffentlicht.",
+      "quelle": {
+        "url": "https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf",
+        "titel": "John Deere NYSE Investor Day – Transkript (Investor-Relations-Seite)",
+        "datum": "2025-12-08"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß der eigenen Werke (Scope 1 und 2) bis 2030 um 50 % senken (Basis 2021)",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Scope 1+2",
+      "zielwert": "-50 % ggü. 2021",
+      "zahl": 50,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2021",
+      "status": "unklar",
+      "status_grund": "Fortschritt steht im Nachhaltigkeitsbericht, im Geschäftsbericht 2026 keine Zahl.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm",
+        "titel": "Deere & Company Proxy Statement 2026 (DEF 14A)",
+        "datum": "2026-01-14"
+      }
+    },
+    {
+      "was": "CO2-Ausstoß bei Zulieferteilen und Maschinen-Nutzung (Scope 3, Kategorien 1 und 11) bis 2030 um 30 % senken (Basis 2021)",
+      "kategorie": "klima",
+      "kennzahl": "CO2e Scope 3 (Kat. 1 und 11)",
+      "zielwert": "-30 % ggü. 2021",
+      "zahl": 30,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2021; Scope 3 = über 99 % der Emissionen (2024)",
+      "status": "unklar",
+      "status_grund": "Deere sagte im Dezember 2025, die Ziele bleiben unverändert; neue Fortschrittszahlen fehlen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm",
+        "titel": "Deere & Company Proxy Statement 2026 (DEF 14A)",
+        "datum": "2026-01-14"
+      }
+    },
+    {
+      "was": "Nettogewinn im Geschäftsjahr 2027 zwischen 4,50 und 5,25 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettogewinn GJ2027",
+      "zielwert": "4,50–5,25 Mrd. USD",
+      "zahl": 4500000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "GJ2026: 4,860 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Das Geschäftsjahr 2027 hat gerade erst begonnen (Prognose vom 25.11.2026).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+        "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year (8-K Exhibit 99.1)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "was": "Nettogewinn der Finanzsparte (John Deere Financial) im GJ2027 rund 0,90 Mrd. USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettogewinn Finanzsparte GJ2027",
+      "zielwert": "ca. 0,90 Mrd. USD",
+      "zahl": 900000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "keine Angabe",
+      "status": "unklar",
+      "status_grund": "Prognose vom 25.11.2026, das Jahr läuft gerade erst an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+        "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year (8-K Exhibit 99.1)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "was": "Umsatz Großlandtechnik (Production & Precision Ag) im GJ2027 um 5 bis 15 % steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Netto-Umsatz PPA GJ2027",
+      "zielwert": "+5 bis +15 %",
+      "zahl": 5,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 4,018 Mrd. USD (-15 %)",
+      "status": "unklar",
+      "status_grund": "Prognose vom 25.11.2026; Nordamerika soll die Erholung anführen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+        "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year (8-K Exhibit 99.1)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "was": "Umsatz Bau- und Forstmaschinen im GJ2027 gleich bis 10 % höher",
+      "kategorie": "umsatz",
+      "kennzahl": "Netto-Umsatz Construction & Forestry GJ2027",
+      "zielwert": "0 bis +10 %",
+      "zahl": 0,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "keine Angabe",
+      "status": "unklar",
+      "status_grund": "Prognose vom 25.11.2026, das Jahr läuft gerade erst an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+        "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year (8-K Exhibit 99.1)",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "was": "Umsatz Kleintechnik und Rasen (Small Ag & Turf) im GJ2027 etwa gleich bleibend",
+      "kategorie": "umsatz",
+      "kennzahl": "Netto-Umsatz SAT GJ2027",
+      "zielwert": "etwa gleich",
+      "zahl": 0,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 2,703 Mrd. USD (+10 %)",
+      "status": "unklar",
+      "status_grund": "Prognose vom 25.11.2026, das Jahr läuft gerade erst an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+        "titel": "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year (8-K Exhibit 99.1)",
+        "datum": "2026-11-25"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 1500000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Deere plant für 2027 Investitionen (Capex) von 1,5 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+        "titel": "Deere & Company Form 10-K für das Geschäftsjahr 2026 (bis 1.11.2026)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 7100000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "offen (Programm von Dezember 2022 über 18,0 Mrd. USD)",
+      "text": "Ende des 4. Quartals 2026 waren im Rückkauf-Programm noch 7,1 Mrd. USD für Aktienrückkäufe übrig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+        "titel": "Deere & Company Form 10-K für das Geschäftsjahr 2026 (bis 1.11.2026)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 20000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "über die nächsten 10 Jahre (Zusage 2026)",
+      "text": "Chef John May bekräftigte die Zusage, in den nächsten 10 Jahren 20 Mrd. USD in die Fertigung in den USA zu investieren.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/news/john-deere-announces-major-expansion-225700178.html",
+        "titel": "John Deere Announces Major Expansion with Two New U.S. Facilities Coming (PR Newswire)",
+        "datum": "2026-01-27"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der erhöhten Quartalsdividende von 1,70 USD je Aktie (vorher 1,62 USD)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm",
+        "titel": "Deere & Company Announces Quarterly Dividend (8-K Exhibit 99.1)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "datum": "2027-02-24",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung (Annual Meeting of Stockholders) von Deere",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+        "titel": "Deere & Company Form 10-K für das Geschäftsjahr 2026 (bis 1.11.2026)",
+        "datum": "2026-12-17"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Kernersville, North Carolina",
+      "art": "werk",
+      "betrag": 70000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Neues Bagger-Werk für 70 Mio. USD mit über 150 Jobs; übernimmt Bagger, die bisher in Japan gebaut wurden. Eröffnung laut Ankündigung 2027.",
+      "quelle": {
+        "url": "https://www.constructionequipment.com/industry-news/news/55353737/deere-announces-two-new-facilities",
+        "titel": "Deere Announces Two New Facilities (Construction Equipment)",
+        "datum": "2026-01-28"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "bei Hebron, Indiana",
+      "art": "sonstiges",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Neues Ersatzteil-Verteilzentrum mit etwa 150 Jobs; Spatenstich laut Bericht vom Januar 2026 erfolgt, Eröffnung 2027.",
+      "quelle": {
+        "url": "https://www.constructionequipment.com/industry-news/news/55353737/deere-announces-two-new-facilities",
+        "titel": "Deere Announces Two New Facilities (Construction Equipment)",
+        "datum": "2026-01-28"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle sieben Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Korrigiert: unteres Ende der Spanne bei Baumaschinen, Verteilzentrum in Indiana im Bau. Zum Werk in North Carolina wurde kein neuerer Baustand gefunden.",
+    "gestrichen": []
+  }
+}

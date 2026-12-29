@@ -1,0 +1,45 @@
+{
+  "ticker": "HDFCBANK.NS",
+  "name": "HDFC Bank",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "CO2-Neutralität bei den eigenen direkten Emissionen bis zum Geschäftsjahr 2032",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Bilanz",
+      "zielwert": "klimaneutral",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2032,
+      "ausgang": "Nach der Fusion mit HDFC Ltd. wurde die Basis neu festgelegt",
+      "status": "unklar",
+      "status_grund": "Laut 20-F bleibt das Ziel unverändert, die Bank nennt aber Risiken (z. B. andere Prioritäten); ein Zwischenstand fehlt in der Quelle.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526322004/d88195d20f.htm",
+        "titel": "HDFC Bank Annual Report Form 20-F fiscal year 2026",
+        "datum": "2026-07-29"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-16",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Vorstandssitzung: Zahlen 3. Quartal Geschäftsjahr 2027 (Okt.–Dez. 2026)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526506076/d173239dex99.htm",
+        "titel": "HDFC Bank – Intimation of Board Meeting (Form 6-K Exhibit 99)",
+        "datum": "2026-12-22"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Jahresbericht 20-F und die Börsenmeldung geöffnet; Ziel und Termin stimmen. Das Klimaziel gilt nur für die eigenen direkten Emissionen.",
+    "gestrichen": []
+  }
+}

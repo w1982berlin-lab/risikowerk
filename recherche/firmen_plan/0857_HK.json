@@ -72,7 +72,7 @@
       }
     },
     {
-      "was": "Gewinn stabil steigern und Firmenwert stetig erhöhen (2026)",
+      "was": "Gewinn stabil steigern und Firmenwert stetig erhöhen (Ausblick 2. Halbjahr 2026)",
       "kategorie": "gewinn",
       "kennzahl": "Gewinn 2026",
       "zielwert": "stabiles Wachstum",
@@ -97,19 +97,6 @@
       "jahr": 2026,
       "zeitraum": "Geschäftsjahr 2026 (Schätzung)",
       "text": "PetroChina plant 2026 Investitionen von 279.400 Mio. RMB, davon 220.800 Mio. RMB für Öl, Gas und neue Energie.",
-      "quelle": {
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
-        "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
-        "datum": "2026-08-30"
-      }
-    },
-    {
-      "art": "dividende",
-      "betrag": 47585000000,
-      "waehrung": "CNY",
-      "jahr": 2026,
-      "zeitraum": "Zwischendividende 2026 (0,26 RMB je Aktie)",
-      "text": "Die Zwischendividende 2026 von 0,26 RMB je Aktie kostet zusammen rund 47.585 Mio. RMB.",
       "quelle": {
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0830/2026083000017.pdf",
         "titel": "PetroChina: Results Announcement for the Six Months Ended June 30, 2026 (HKEX-Mitteilung)",
@@ -142,7 +129,7 @@
       "waehrung": null,
       "jahr": 2026,
       "status": "im_bau",
-      "text": "Neues Werk für hochwertige Kunststoffe (Polyolefine): erste Teile wurden übergeben, die Inbetriebnahme läuft.",
+      "text": "Neues Werk für hochwertige Kunststoffe (Polyolefine): erste Teile wurden bis Ende September 2026 übergeben.",
       "quelle": {
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102801189.pdf",
         "titel": "PetroChina: Third Quarterly Report of 2026 (HKEX-Mitteilung)",
@@ -196,9 +183,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Förderpläne, Investitionen und Standorte stehen so im Jahresbericht 2025, Halbjahresbericht und Q3-Bericht 2026 (HKEX) bzw. im Reuters-Nachdruck; die schon im September/Oktober 2026 gezahlte Zwischendividende wurde gestrichen.",
+    "gestrichen": [
+      "Geld: Zwischendividende 2026 (0,26 RMB je Aktie, 47.585 Mio. RMB) – im September/Oktober 2026 schon gezahlt"
+    ]
   }
 }

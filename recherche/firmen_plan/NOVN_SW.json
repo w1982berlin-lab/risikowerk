@@ -11,10 +11,14 @@
       "zahl": 5,
       "einheit": "% pro Jahr",
       "zieljahr": 2031,
-      "ausgang": "Bisheriges Ziel: +5–6 % pro Jahr bis 2030; 2026 erwartet niedriges einstelliges Wachstum",
+      "ausgang": "2026 erwartet: niedriges einstelliges Wachstum",
       "status": "auf_kurs",
-      "status_grund": "Ziel am 19.11.2026 neu gesetzt; Novartis sieht sich laut Q3-Bericht gut auf Kurs für die mittelfristigen Ziele.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm", "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)", "datum": "2026-11-19"}
+      "status_grund": "Ziel am 19.11.2026 neu gesetzt; laut Q3-Bericht ist Novartis „gut auf Kurs“ für die mittel- und langfristigen Ziele.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+        "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)",
+        "datum": "2026-11-19"
+      }
     },
     {
       "was": "Kern-Betriebsmarge soll bis 2029 wieder über 40 % liegen",
@@ -27,7 +31,11 @@
       "ausgang": "Q3 2026: 41,6 % (ein Quartal)",
       "status": "auf_kurs",
       "status_grund": "Novartis sagt selbst, die Marge sei auf Kurs; im 3. Quartal 2026 lag sie bei 41,6 %.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm", "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)", "datum": "2026-11-19"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+        "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)",
+        "datum": "2026-11-19"
+      }
     },
     {
       "was": "Mehr als 35 mögliche zulassungsrelevante Studienergebnisse bis 2031",
@@ -39,8 +47,12 @@
       "zieljahr": 2031,
       "ausgang": "30+ wichtige Pipeline-Projekte, 10 davon in später Entwicklung mit Milliarden-Potenzial",
       "status": "unklar",
-      "status_grund": "2026 gab es Rückschläge (pelacarsen, del-desiran), aber auch Zulassungen wie Rhapsido und Khondaya.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm", "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)", "datum": "2026-11-19"}
+      "status_grund": "2026 verfehlten pelacarsen und del-desiran ihre Studienziele; Rhapsido bekam im Oktober 2026 eine weitere FDA-Zulassung.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+        "titel": "Novartis projects +5% cc sales CAGR through 2031 (6-K)",
+        "datum": "2026-11-19"
+      }
     },
     {
       "was": "Umsatz 2026: Wachstum im niedrigen einstelligen Prozentbereich",
@@ -53,7 +65,11 @@
       "ausgang": "9 Monate 2026: 0 % (cc), Q3 2026: +4 % (cc)",
       "status": "auf_kurs",
       "status_grund": "Ziel im Oktober 2026 unverändert bestätigt; Q3 wuchs mit +4 %.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026", "datum": "2026-10-27"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+        "titel": "Novartis Financial Report Q3 2026",
+        "datum": "2026-10-27"
+      }
     },
     {
       "was": "Kern-Betriebsgewinn 2026: gleich bis leicht wachsend (niedrig einstellig)",
@@ -66,18 +82,26 @@
       "ausgang": "Vorher erwartet: leichter Rückgang",
       "status": "auf_kurs",
       "status_grund": "Im Oktober 2026 angehoben, weil Q3 beim Kern-Betriebsgewinn +10 % (cc) brachte.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026", "datum": "2026-10-27"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+        "titel": "Novartis Financial Report Q3 2026",
+        "datum": "2026-10-27"
+      }
     }
   ],
   "geld": [
     {
       "art": "rueckkauf",
-      "betrag": 10000000000,
+      "betrag": 4900000000,
       "waehrung": "USD",
-      "jahr": 2025,
-      "zeitraum": "angekündigt Juli 2025, läuft noch",
-      "text": "Aktienrückkauf bis zu 10 Mrd. USD; Ende September 2026 waren noch bis zu 4,9 Mrd. USD offen.",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026", "datum": "2026-10-27"}
+      "jahr": 2026,
+      "zeitraum": "angekündigt Juli 2025, Stand 30.09.2026",
+      "text": "Vom Aktienrückkauf über bis zu 10 Mrd. USD sind Ende September 2026 noch bis zu 4,9 Mrd. USD verbleibend.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+        "titel": "Novartis Financial Report Q3 2026",
+        "datum": "2026-10-27"
+      }
     },
     {
       "art": "investitionen",
@@ -86,7 +110,11 @@
       "jahr": 2026,
       "zeitraum": "laufende US-Investitionszusage (Stand Februar 2026)",
       "text": "Novartis baut mit einer US-Investition von 23 Mrd. USD neue Werke und Forschungszentren in den USA.",
-      "quelle": {"url": "https://menafn.com/1110787830/Novartis-To-Build-New-Radioligand-Therapy-Site-In-Denton-Texas-Delivering-More-NextGeneration-Treatments-To-Patients", "titel": "Novartis To Build New Radioligand Therapy Site In Denton, Texas (GlobeNewswire)", "datum": "2026-02-25"}
+      "quelle": {
+        "url": "https://menafn.com/1110787830/Novartis-To-Build-New-Radioligand-Therapy-Site-In-Denton-Texas-Delivering-More-NextGeneration-Treatments-To-Patients",
+        "titel": "Novartis To Build New Radioligand Therapy Site In Denton, Texas (GlobeNewswire)",
+        "datum": "2026-02-25"
+      }
     }
   ],
   "termine": [
@@ -95,14 +123,22 @@
       "genau": true,
       "art": "zahlen",
       "was": "Zahlen Q4 und Gesamtjahr 2026",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026 – Important dates", "datum": "2026-10-27"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+        "titel": "Novartis Financial Report Q3 2026 – Important dates",
+        "datum": "2026-10-27"
+      }
     },
     {
       "datum": "2027-03-05",
       "genau": true,
       "art": "hauptversammlung",
       "was": "Generalversammlung 2027",
-      "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm", "titel": "Novartis Financial Report Q3 2026 – Important dates", "datum": "2026-10-27"}
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+        "titel": "Novartis Financial Report Q3 2026 – Important dates",
+        "datum": "2026-10-27"
+      }
     }
   ],
   "standorte": [
@@ -115,8 +151,17 @@
       "jahr": 2028,
       "status": "geplant",
       "text": "Neues Werk für Radioligand-Krebstherapien (46.000 Quadratfuß), Baustart 2026 geplant, voll in Betrieb 2028; fünftes RLT-Werk in den USA.",
-      "quelle": {"url": "https://menafn.com/1110787830/Novartis-To-Build-New-Radioligand-Therapy-Site-In-Denton-Texas-Delivering-More-NextGeneration-Treatments-To-Patients", "titel": "Novartis To Build New Radioligand Therapy Site In Denton, Texas (GlobeNewswire)", "datum": "2026-02-25"}
+      "quelle": {
+        "url": "https://menafn.com/1110787830/Novartis-To-Build-New-Radioligand-Therapy-Site-In-Denton-Texas-Delivering-More-NextGeneration-Treatments-To-Patients",
+        "titel": "Novartis To Build New Radioligand Therapy Site In Denton, Texas (GlobeNewswire)",
+        "datum": "2026-02-25"
+      }
     }
   ],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Ziele, Termine, US-Investition und Werk Denton stehen so in den Novartis-Mitteilungen (6-K vom 19.11.2026, Q3-Bericht, Pressemitteilung vom 25.02.2026); nicht belegte Angaben (altes Ziel 5–6 %, Khondaya) ersetzt und Rückkauf auf den verbleibenden Betrag gesetzt.",
+    "gestrichen": []
+  }
 }

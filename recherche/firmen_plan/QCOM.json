@@ -1,0 +1,134 @@
+{
+  "ticker": "QCOM",
+  "name": "QUALCOMM",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz mit Rechenzentrums-Chips (Data Center) im Geschäftsjahr 2027 von 5 Mrd. USD",
+      "kategorie": "ki",
+      "kennzahl": "Data-Center-Umsatz",
+      "zielwert": "5 Mrd. USD",
+      "zahl": 5000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Geschäft startet erst im GJ2027 richtig",
+      "status": "auf_kurs",
+      "status_grund": "Bei den Jahreszahlen am 4.11.2026 hat der Chef das Ziel von 5 Mrd. USD für das GJ2027 ausdrücklich bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+        "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Umsatz außerhalb von Handys (Auto, IoT, Rechenzentren) im GJ2027 um mehr als 60 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Nicht-Handy-Umsatz",
+      "zielwert": "> 60 %",
+      "zahl": 60,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": "GJ2026: Auto 6,004 Mrd. USD (+52 %), IoT 7,132 Mrd. USD (+8 %)",
+      "status": "unklar",
+      "status_grund": "Das Geschäftsjahr 2027 hat erst im Oktober 2026 begonnen, Zahlen für das 1. Quartal kommen erst 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+        "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Rechenzentrums-Umsatz im Geschäftsjahr 2029 auf 15 Mrd. USD steigern",
+      "kategorie": "ki",
+      "kennzahl": "Data-Center-Umsatz",
+      "zielwert": "15 Mrd. USD",
+      "zahl": 15000000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "Ziel GJ2027: 5 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Langfristziel aus dem Telefonat zu den Jahreszahlen (November 2026), es gibt noch keine Ist-Zahlen.",
+      "quelle": {
+        "url": "https://www.theglobeandmail.com/investing/markets/stocks/QCOM-Q/pressreleases/8846324/qualcomm-earnings-call-highlights-growth-beyond-smartphones/",
+        "titel": "Qualcomm Earnings Call Highlights Growth Beyond Smartphones (The Globe and Mail)",
+        "datum": "2026-11-15"
+      }
+    },
+    {
+      "was": "Rechenzentrums-Umsatz im 1. Quartal GJ2027 von mehr als 650 Mio. USD",
+      "kategorie": "ki",
+      "kennzahl": "Data-Center-Umsatz Q1 GJ2027",
+      "zielwert": "über 650 Mio. USD",
+      "zahl": 650000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "keine Angabe",
+      "status": "unklar",
+      "status_grund": "Das Quartal endet im Dezember 2026, Zahlen gibt es noch nicht.",
+      "quelle": {
+        "url": "https://www.theglobeandmail.com/investing/markets/stocks/QCOM-Q/pressreleases/8846324/qualcomm-earnings-call-highlights-growth-beyond-smartphones/",
+        "titel": "Qualcomm Earnings Call Highlights Growth Beyond Smartphones (The Globe and Mail)",
+        "datum": "2026-11-15"
+      }
+    },
+    {
+      "was": "Umsatz im 1. Quartal GJ2027 von 10,4 bis 11,2 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q1 GJ2027",
+      "zielwert": "10,4–11,2 Mrd. USD",
+      "zahl": 10400000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 10,322 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Das Quartal ist gerade zu Ende, die Zahlen sind noch nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+        "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im 1. Quartal GJ2027 von 2,15 bis 2,35 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP-EPS Q1 GJ2027",
+      "zielwert": "2,15–2,35 USD",
+      "zahl": 2.15,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "Q4 GJ2026: 2,17 USD",
+      "status": "unklar",
+      "status_grund": "Das Quartal ist gerade zu Ende, die Zahlen sind noch nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm",
+        "titel": "Qualcomm Announces Fourth Quarter and Fiscal 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-11-04"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 19600000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibend, Stand 27.09.2026, ohne Ablaufdatum",
+      "text": "Vom 20-Mrd.-USD-Rückkaufprogramm (März 2026) sind noch 19,6 Mrd. USD für Aktienrückkäufe übrig; das Programm hat kein Ablaufdatum.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+        "titel": "Qualcomm Annual Report Form 10-K for fiscal year ended September 27, 2026",
+        "datum": "2026-11-04"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Zahlen bestätigt, Rest des Rückkaufs von 19,6 Mrd. USD im Jahresbericht gefunden. Android Headlines war gesperrt (403), beide Zeilen auf The Globe and Mail umgestellt. Korrigiert: mehr als (nicht rund) 650 Mio. USD.",
+    "gestrichen": [
+      "Termin: Zahlen 1. Quartal GJ2027 am 03.02.2027 – nur Schätzung eines Medienberichts, von Qualcomm nicht bestätigt"
+    ]
+  }
+}

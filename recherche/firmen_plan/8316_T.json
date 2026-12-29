@@ -1,0 +1,145 @@
+{
+  "ticker": "8316.T",
+  "name": "Sumitomo Mitsui Financial Group",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Nettogewinn im Geschäftsjahr bis März 2027 von 1,9 Billionen Yen",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettogewinn",
+      "zielwert": "1,9 Bio. JPY",
+      "zahl": 1900000000000,
+      "einheit": "JPY",
+      "zieljahr": 2027,
+      "ausgang": "1. Halbjahr GJ 3/27: 1.003 Mrd. JPY",
+      "status": "auf_kurs",
+      "status_grund": "Prognose im November 2026 um 200 Mrd. Yen angehoben; das Halbjahr lag erstmals über 1 Billion Yen.",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Nettogewinn von 2 Billionen Yen im Geschäftsjahr bis März 2029 (Mittelfristplan)",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettogewinn",
+      "zielwert": "2 Bio. JPY",
+      "zahl": 2000000000000,
+      "einheit": "JPY",
+      "zieljahr": 2029,
+      "ausgang": "1. Halbjahr GJ 3/26: 868,5 Mrd. JPY (ohne Kotak-Verkauf)",
+      "status": "auf_kurs",
+      "status_grund": "Schon für GJ 3/27 werden 1,9 Billionen Yen erwartet; SMFG will die Ziele früher erreichen.",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Rendite auf das materielle Eigenkapital (ROTE) von 13 % im Geschäftsjahr bis März 2029",
+      "kategorie": "rendite",
+      "kennzahl": "ROTE",
+      "zielwert": "13 %",
+      "zahl": 13,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "1. Halbjahr GJ 3/27: 13,9 %",
+      "status": "auf_kurs",
+      "status_grund": "SMFG will das ROTE-Ziel laut Präsentation vorzeitig erreichen.",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Kostenquote (Overhead Ratio) bis März 2029 im niedrigen 50-%-Bereich",
+      "kategorie": "marge",
+      "kennzahl": "Overhead Ratio",
+      "zielwert": "niedrige 50 %",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2029,
+      "ausgang": "1. Halbjahr GJ 3/27: 51,5 %",
+      "status": "auf_kurs",
+      "status_grund": "Mit 51,5 % liegt die Quote schon im Zielbereich.",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Strategische Aktienbeteiligungen bis März 2029 unter 20 % des Eigenkapitals senken (Abbau 600 Mrd. Yen 2025–2029)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Beteiligungen / konsolidiertes Eigenkapital",
+      "zielwert": "unter 20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "Sep. 2026: 28,6 %",
+      "status": "auf_kurs",
+      "status_grund": "Laut Präsentation läuft der Abbau schneller als geplant.",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Dividende jedes Jahr erhöhen, Ausschüttungsquote 40 % (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende / Ausschüttungsquote",
+      "zielwert": "40 %",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 3/27: 100 Yen je Aktie geplant (+21 Yen)",
+      "status": "auf_kurs",
+      "status_grund": "Dividende im November 2026 wegen höherer Gewinnprognose auf 100 Yen angehoben.",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 220000000000,
+      "waehrung": "JPY",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr bis März 2027",
+      "text": "Zusätzliche Aktienrückkäufe bis zu 220 Mrd. Yen beschlossen; damit Rekord-Rückkäufe im Gesamtjahr.",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 1000000000000,
+      "waehrung": "JPY",
+      "jahr": 2029,
+      "zeitraum": "GJ 3/27 bis GJ 3/29",
+      "text": "IT-Investitionen von 1 Billion Yen über drei Jahre (u. a. KI, Cybersicherheit).",
+      "quelle": {
+        "url": "https://www.smfg.co.jp/english/investor/financial/latest_statement/2027_3/2027_2q_e_pre.pdf",
+        "titel": "SMFG – FY3/27 1H Financial Results and Progress of the Medium-Term Management Plan (Investor Presentation)",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Präsentation vom November 2026 geöffnet und die Folie 22 als Bild geprüft: 13 % ROTE ist das Ziel für das Jahr bis März 2029. Korrigiert: 868,5 Mrd. Yen ist der Gewinn im 1. Halbjahr, nicht im ganzen Vorjahr. Vom neuen Rückkauf kann ein Teil schon erledigt sein.",
+    "gestrichen": []
+  }
+}

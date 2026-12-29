@@ -1,306 +1,283 @@
 {
- "ticker": "2222.SR",
- "name": "Saudi Aramco",
- "stand": "2026-12-29",
- "ziele": [
-  {
-   "was": "Förderkapazität für verkaufsfähiges Erdgas um rund 80 % steigern (gegenüber 2021)",
-   "kategorie": "produktion",
-   "kennzahl": "Sales-Gas-Kapazität",
-   "zielwert": "ca. +80 % ggü. 2021",
-   "zahl": 80,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "Stand 2021",
-   "status": "auf_kurs",
-   "status_grund": "Jafurah, Fadhili-Erweiterung und weitere Gasprojekte kamen im 3. Quartal 2026 voran.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Jafurah-Gasfeld liefert dauerhaft 2,0 Mrd. Kubikfuß Gas pro Tag",
-   "kategorie": "produktion",
-   "kennzahl": "Sales-Gas-Rate Jafurah",
-   "zielwert": "2,0 bscfd",
-   "zahl": 2.0,
-   "einheit": "Mrd. Kubikfuß/Tag",
-   "zieljahr": 2030,
-   "ausgang": "Gasanlage läuft stabil",
-   "status": "auf_kurs",
-   "status_grund": "Die Jafurah-Gasanlage lieferte im 3. Quartal stetig; Phase 2 soll 2027 fertig werden.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Jafurah Phase 2 fertigstellen (Ausbau Gasanlage + neue Riyas-NGL-Anlage)",
-   "kategorie": "produktion",
-   "kennzahl": "Fertigstellung Phase 2",
-   "zielwert": "2027",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2027,
-   "ausgang": null,
-   "status": "auf_kurs",
-   "status_grund": "Laut Zwischenbericht weiter auf dem Zielpfad für 2027.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Fadhili-Gasanlage erweitern: +1,5 Mrd. Kubikfuß Rohgas pro Tag",
-   "kategorie": "produktion",
-   "kennzahl": "Zusätzliche Verarbeitungskapazität",
-   "zielwert": "1,5 bscfd",
-   "zahl": 1.5,
-   "einheit": "Mrd. Kubikfuß/Tag",
-   "zieljahr": 2027,
-   "ausgang": null,
-   "status": "auf_kurs",
-   "status_grund": "Bauarbeiten liefen im 3. Quartal 2026 weiter.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Dammam-Projekt Phase 2: +50.000 Barrel Öl pro Tag",
-   "kategorie": "produktion",
-   "kennzahl": "Zusätzliche Ölkapazität",
-   "zielwert": "50 mbpd",
-   "zahl": 50000,
-   "einheit": "Barrel/Tag",
-   "zieljahr": 2027,
-   "ausgang": null,
-   "status": "auf_kurs",
-   "status_grund": "Planung, Einkauf und Bau für Phase 2 kamen voran.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Lithium-Pilotprojekt mit 2.000 Tonnen Lithiumcarbonat pro Jahr",
-   "kategorie": "produktion",
-   "kennzahl": "Lithiumcarbonat-Produktion",
-   "zielwert": "2.000 t/Jahr",
-   "zahl": 2000,
-   "einheit": "t/Jahr",
-   "zieljahr": 2027,
-   "ausgang": "Vertrag mit NESR im Oktober 2026",
-   "status": "unklar",
-   "status_grund": "Inbetriebnahme und Produktionsstart sind für Ende 2027 geplant.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "HUMAIN (49 % Aramco): 3 Gigawatt KI-Rechenzentrums-Kapazität",
-   "kategorie": "ki",
-   "kennzahl": "KI-Rechenzentrums-Kapazität",
-   "zielwert": "3 GW",
-   "zahl": 3,
-   "einheit": "GW",
-   "zieljahr": 2030,
-   "ausgang": "Aramco hält 49 %",
-   "status": "unklar",
-   "status_grund": "Aramco ist erst 2026 eingestiegen; noch keine Fortschrittszahl.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
-    "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "was": "Netto-Null-Emissionen (Scope 1 und 2) bei eigenen Anlagen",
-   "kategorie": "klima",
-   "kennzahl": "Scope 1+2 Emissionen",
-   "zielwert": "netto null",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2050,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
-   "quelle": {
-    "url": "https://www.aramco.com/en/sustainability/climate-change",
-    "titel": "Aramco – Climate change",
-    "datum": "2026-12-29"
-   }
+  "ticker": "2222.SR",
+  "name": "Saudi Aramco",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Förderkapazität für verkaufsfähiges Erdgas um rund 80 % steigern (gegenüber 2021)",
+      "kategorie": "produktion",
+      "kennzahl": "Sales-Gas-Kapazität",
+      "zielwert": "ca. +80 % ggü. 2021",
+      "zahl": 80,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Stand 2021",
+      "status": "auf_kurs",
+      "status_grund": "Jafurah, Fadhili-Erweiterung und weitere Gasprojekte kamen im 3. Quartal 2026 voran.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Jafurah-Gasfeld liefert dauerhaft 2,0 Mrd. Kubikfuß Gas pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "Sales-Gas-Rate Jafurah",
+      "zielwert": "2,0 bscfd",
+      "zahl": 2.0,
+      "einheit": "Mrd. Kubikfuß/Tag",
+      "zieljahr": 2030,
+      "ausgang": "Gasanlage läuft stabil",
+      "status": "auf_kurs",
+      "status_grund": "Die Jafurah-Gasanlage lieferte im 3. Quartal stetig; Phase 2 soll 2027 fertig werden.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Jafurah Phase 2 fertigstellen (Ausbau Gasanlage + neue Riyas-NGL-Anlage)",
+      "kategorie": "produktion",
+      "kennzahl": "Fertigstellung Phase 2",
+      "zielwert": "2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Laut Zwischenbericht weiter auf dem Zielpfad für 2027.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Fadhili-Gasanlage erweitern: +1,5 Mrd. Kubikfuß Rohgas pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "Zusätzliche Verarbeitungskapazität",
+      "zielwert": "1,5 bscfd",
+      "zahl": 1.5,
+      "einheit": "Mrd. Kubikfuß/Tag",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Bauarbeiten liefen im 3. Quartal 2026 weiter.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Dammam-Projekt Phase 2: +50.000 Barrel Öl pro Tag",
+      "kategorie": "produktion",
+      "kennzahl": "Zusätzliche Ölkapazität",
+      "zielwert": "50 mbpd",
+      "zahl": 50000,
+      "einheit": "Barrel/Tag",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Planung, Einkauf und Bau für Phase 2 kamen voran.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Lithium-Pilotprojekt mit 2.000 Tonnen Lithiumcarbonat pro Jahr",
+      "kategorie": "produktion",
+      "kennzahl": "Lithiumcarbonat-Produktion",
+      "zielwert": "2.000 t/Jahr",
+      "zahl": 2000,
+      "einheit": "t/Jahr",
+      "zieljahr": 2027,
+      "ausgang": "Vertrag mit NESR im Oktober 2026",
+      "status": "unklar",
+      "status_grund": "Inbetriebnahme und Produktionsstart sind für Ende 2027 geplant.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "HUMAIN (49 % Aramco): 3 Gigawatt KI-Rechenzentrums-Kapazität",
+      "kategorie": "ki",
+      "kennzahl": "KI-Rechenzentrums-Kapazität",
+      "zielwert": "3 GW",
+      "zahl": 3,
+      "einheit": "GW",
+      "zieljahr": 2030,
+      "ausgang": "Aramco hält 49 %",
+      "status": "unklar",
+      "status_grund": "Aramco ist erst 2026 eingestiegen; noch keine Fortschrittszahl.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
+        "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen (Scope 1 und 2) bei eigenen Anlagen",
+      "kategorie": "klima",
+      "kennzahl": "Scope 1+2 Emissionen",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
+      "quelle": {
+        "url": "https://www.aramco.com/en/sustainability/climate-change",
+        "titel": "Aramco – Climate change",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 50000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Aramco plant 2026 Investitionen von 50 bis 55 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
+        "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-03-02",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026 mit Telefonkonferenz (erwartetes Datum)",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
+        "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "datum": "2027-05-12",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027 mit Telefonkonferenz (erwartetes Datum)",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
+        "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "KR",
+      "ort": "Ulsan (Shaheen-Projekt, S-OIL)",
+      "art": "werk",
+      "betrag": 7000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Chemie-Großanlage für 7 Mrd. Dollar, im November 2026 eingeweiht; kommerzieller Betrieb ab 2027 nach der Inbetriebnahme.",
+      "quelle": {
+        "url": "https://www.aramco.com/en/news-media/news/2026/aramco-and-s-oil-inaugurate-shaheen-project",
+        "titel": "Aramco and S-OIL inaugurate Shaheen Project",
+        "datum": "2026-11-25"
+      }
+    },
+    {
+      "land": "SA",
+      "ort": "Jafurah (Gasanlage Phase 2 + Riyas-NGL-Anlage)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Großer Ausbau der Jafurah-Gasanlage und neue Riyas-Fraktionieranlage, Fertigstellung 2027 geplant.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "land": "SA",
+      "ort": "Fadhili (Gasanlage-Erweiterung)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Erweiterung um 1,5 Mrd. Kubikfuß Rohgas pro Tag, fertig 2027.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "land": "SA",
+      "ort": "Dammam (Ölfeld-Entwicklung Phase 2)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "im_bau",
+      "text": "Phase 2 soll 2027 starten und 50.000 Barrel Öl pro Tag mehr liefern.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "land": "SA",
+      "ort": "Zuluf (Öl-Erweiterung)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Förderung startete im Oktober 2026; bis zu 600.000 Barrel pro Tag über eine zentrale Anlage.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "land": "SA",
+      "ort": "Saudi-Arabien (Lithium-Pilotanlage mit NESR)",
+      "art": "mine",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Pilotprojekt für 2.000 Tonnen Lithiumcarbonat pro Jahr, Start Ende 2027.",
+      "quelle": {
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+        "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet und Zahlen bestätigt (drei Aramco-Seiten nur über das Web-Lesewerkzeug lesbar). Im Geld-Plan zwei Zeilen gestrichen, weil sie nicht mehr zukünftig sind.",
+    "gestrichen": [
+      "Rückkauf von bis zu 350 Mio. Aktien für höchstens 3,01 Mrd. Dollar (für Mitarbeiter-Aktien); bis Ende September 2026 für 0,61 Mrd. Dollar erledigt. – bis Ende September schon 0,61 Mrd. Dollar ausgegeben; der verbleibende Betrag steht nicht in der Quelle",
+      "Basis-Dividende von 21,9 Mrd. Dollar für das 3. Quartal 2026, 3,5 % mehr als im Vorjahr. – laut Aramco Zahlung im 4. Quartal 2026, also nichts Zukünftiges mehr"
+    ]
   }
- ],
- "geld": [
-  {
-   "art": "investitionen",
-   "betrag": 50000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "Geschäftsjahr 2026",
-   "text": "Aramco plant 2026 Investitionen von 50 bis 55 Mrd. Dollar.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
-    "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "art": "dividende",
-   "betrag": 21900000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "Basis-Dividende Q3 2026, Zahlung im 4. Quartal 2026",
-   "text": "Basis-Dividende von 21,9 Mrd. Dollar für das 3. Quartal 2026, 3,5 % mehr als im Vorjahr.",
-   "quelle": {
-    "url": "https://www.aramco.com/en/news-media/news/2026/aramco-announces-third-quarter-2026-results",
-    "titel": "Aramco announces third quarter 2026 results",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "art": "rueckkauf",
-   "betrag": 3010000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "18 Monate ab März 2026",
-   "text": "Rückkauf von bis zu 350 Mio. Aktien für höchstens 3,01 Mrd. Dollar (für Mitarbeiter-Aktien); bis Ende September 2026 für 0,61 Mrd. Dollar erledigt.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  }
- ],
- "termine": [
-  {
-   "datum": "2027-03-02",
-   "genau": true,
-   "art": "zahlen",
-   "was": "Jahreszahlen 2026 mit Telefonkonferenz (erwartetes Datum)",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
-    "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "datum": "2027-05-12",
-   "genau": true,
-   "art": "zahlen",
-   "was": "Zahlen 1. Quartal 2027 mit Telefonkonferenz (erwartetes Datum)",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-slides-v2-english.pdf",
-    "titel": "Saudi Aramco Q3 2026 Results – Webcast-Folien",
-    "datum": "2026-11-03"
-   }
-  }
- ],
- "standorte": [
-  {
-   "land": "KR",
-   "ort": "Ulsan (Shaheen-Projekt, S-OIL)",
-   "art": "werk",
-   "betrag": 7000000000,
-   "waehrung": "USD",
-   "jahr": 2027,
-   "status": "im_bau",
-   "text": "Chemie-Großanlage für 7 Mrd. Dollar, im November 2026 eingeweiht; kommerzieller Betrieb ab 2027 nach der Inbetriebnahme.",
-   "quelle": {
-    "url": "https://www.aramco.com/en/news-media/news/2026/aramco-and-s-oil-inaugurate-shaheen-project",
-    "titel": "Aramco and S-OIL inaugurate Shaheen Project",
-    "datum": "2026-11-25"
-   }
-  },
-  {
-   "land": "SA",
-   "ort": "Jafurah (Gasanlage Phase 2 + Riyas-NGL-Anlage)",
-   "art": "energie",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2027,
-   "status": "im_bau",
-   "text": "Großer Ausbau der Jafurah-Gasanlage und neue Riyas-Fraktionieranlage, Fertigstellung 2027 geplant.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "land": "SA",
-   "ort": "Fadhili (Gasanlage-Erweiterung)",
-   "art": "energie",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2027,
-   "status": "im_bau",
-   "text": "Erweiterung um 1,5 Mrd. Kubikfuß Rohgas pro Tag, fertig 2027.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "land": "SA",
-   "ort": "Dammam (Ölfeld-Entwicklung Phase 2)",
-   "art": "energie",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2027,
-   "status": "im_bau",
-   "text": "Phase 2 soll 2027 starten und 50.000 Barrel Öl pro Tag mehr liefern.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "land": "SA",
-   "ort": "Zuluf (Öl-Erweiterung)",
-   "art": "energie",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "eroeffnet",
-   "text": "Förderung startete im Oktober 2026; bis zu 600.000 Barrel pro Tag über eine zentrale Anlage.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  },
-  {
-   "land": "SA",
-   "ort": "Saudi-Arabien (Lithium-Pilotanlage mit NESR)",
-   "art": "mine",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2027,
-   "status": "geplant",
-   "text": "Pilotprojekt für 2.000 Tonnen Lithiumcarbonat pro Jahr, Start Ende 2027.",
-   "quelle": {
-    "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
-    "titel": "Saudi Aramco Third quarter and nine months interim report 2026",
-    "datum": "2026-11-03"
-   }
-  }
- ],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

@@ -1,0 +1,167 @@
+{
+  "ticker": "TMUS",
+  "name": "T-Mobile US",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Rund 1,0 Million neue Vertragskunden-Konten (Postpaid-Accounts) 2026",
+      "kategorie": "kunden",
+      "kennzahl": "Postpaid-Netto-Kontenzuwachs",
+      "zielwert": "rund 1,0 Mio.",
+      "zahl": 1000000,
+      "einheit": "Konten",
+      "zieljahr": 2026,
+      "ausgang": "vorher 950.000 bis 1,05 Mio.",
+      "status": "auf_kurs",
+      "status_grund": "T-Mobile legte sich im Oktober auf die Mitte der Spanne fest und bestätigte die Prognose im Dezember.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+        "titel": "T-Mobile Q3 2026 Earnings Release (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Core Adjusted EBITDA 2026 von 37,35 bis 37,45 Mrd. Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "Core Adjusted EBITDA",
+      "zielwert": "37,35–37,45 Mrd. USD",
+      "zahl": 37.35,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "vorher 37,1 bis 37,5 Mrd.",
+      "status": "auf_kurs",
+      "status_grund": "Die Mitte der Prognose wurde im Oktober angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+        "titel": "T-Mobile Q3 2026 Earnings Release (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Bereinigter freier Mittelzufluss 2026 von 18,7 bis 18,8 Mrd. Dollar",
+      "kategorie": "sonstiges",
+      "kennzahl": "Adjusted Free Cash Flow",
+      "zielwert": "18,7–18,8 Mrd. USD",
+      "zahl": 18.7,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2026,
+      "ausgang": "vorher 18,4 bis 18,8 Mrd.",
+      "status": "auf_kurs",
+      "status_grund": "Die Mitte der Prognose wurde im Oktober angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000128/tmus09302026ex991.htm",
+        "titel": "T-Mobile Q3 2026 Earnings Release (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Service-Umsatz 2027 von 80,5 bis 81,5 Mrd. Dollar",
+      "kategorie": "umsatz",
+      "kennzahl": "Service Revenues",
+      "zielwert": "80,5–81,5 Mrd. USD",
+      "zahl": 80.5,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2027,
+      "ausgang": "altes Ziel von 2024: 75 bis 76 Mrd.",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde im Februar 2026 angehoben; für 2026 erwartete T-Mobile damals rund 77 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526045679/d106287dex991.htm",
+        "titel": "T-Mobile Capital Markets Day Update – neue Ziele bis 2027 und 2030 (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-02-11"
+      }
+    },
+    {
+      "was": "Core Adjusted EBITDA 2027 von 40 bis 41 Mrd. Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "Core Adjusted EBITDA",
+      "zielwert": "40–41 Mrd. USD",
+      "zahl": 40,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2027,
+      "ausgang": "altes Ziel von 2024: 38 bis 39 Mrd.",
+      "status": "auf_kurs",
+      "status_grund": "Im Februar 2026 angehoben; die Prognose für 2026 stieg im Oktober auf 37,35 bis 37,45 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526045679/d106287dex991.htm",
+        "titel": "T-Mobile Capital Markets Day Update – neue Ziele bis 2027 und 2030 (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-02-11"
+      }
+    },
+    {
+      "was": "Bereinigter freier Mittelzufluss 2027 von 19,5 bis 20,5 Mrd. Dollar",
+      "kategorie": "sonstiges",
+      "kennzahl": "Adjusted Free Cash Flow",
+      "zielwert": "19,5–20,5 Mrd. USD",
+      "zahl": 19.5,
+      "einheit": "Mrd. USD",
+      "zieljahr": 2027,
+      "ausgang": "altes Ziel von 2024: 18 bis 19 Mrd.",
+      "status": "auf_kurs",
+      "status_grund": "Im Februar 2026 angehoben; die Prognose für 2026 stieg im Oktober auf 18,7 bis 18,8 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526045679/d106287dex991.htm",
+        "titel": "T-Mobile Capital Markets Day Update – neue Ziele bis 2027 und 2030 (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-02-11"
+      }
+    },
+    {
+      "was": "15 Millionen Kunden für 5G-Internet bis Ende 2030",
+      "kategorie": "kunden",
+      "kennzahl": "5G-Broadband-Kunden",
+      "zielwert": "15 Mio.",
+      "zahl": 15000000,
+      "einheit": "Kunden",
+      "zieljahr": 2030,
+      "ausgang": "altes Ziel: 12 Mio. bis Ende 2028",
+      "status": "unklar",
+      "status_grund": "Kein aktueller Zwischenstand in den geprüften Quellen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526045679/d106287dex991.htm",
+        "titel": "T-Mobile Capital Markets Day Update – neue Ziele bis 2027 und 2030 (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-02-11"
+      }
+    },
+    {
+      "was": "Verschuldung von rund dem 2,5-Fachen halten (jährlich)",
+      "kategorie": "schulden",
+      "kennzahl": "Verschuldungsgrad (Leverage)",
+      "zielwert": "2,5-fach",
+      "zahl": 2.5,
+      "einheit": "x",
+      "zieljahr": 2027,
+      "ausgang": "Ziel im Februar 2026 bestätigt",
+      "status": "unklar",
+      "status_grund": "Kein aktueller Wert in den geprüften Quellen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526045679/d106287dex991.htm",
+        "titel": "T-Mobile Capital Markets Day Update – neue Ziele bis 2027 und 2030 (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-02-11"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-28",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2026 (16:30 Uhr New Yorker Zeit)",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-host-q4-full-170000809.html",
+        "titel": "T-Mobile to Host Q4 and Full Year 2026 Earnings Call on January 28, 2027 (Business Wire via Yahoo Finance)",
+        "datum": "2026-12-10"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet. Wichtig: Die Ziele für 2027 und 2028 stammten vom Kapitalmarkttag 2024 und waren überholt; auf den neuen Plan vom 11.02.2026 (8-K) umgestellt. Prognose 2026 und Termin bestätigt.",
+    "gestrichen": [
+      "Geld-Plan: Investitionen 2026 von rund 10,0 Mrd. USD – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt",
+      "Geld-Plan: 9 bis 10 Mrd. USD Investitionen pro Jahr bis 2027 – Plan von 2024, im neuen Plan vom Februar 2026 nicht wiederholt"
+    ]
+  }
+}

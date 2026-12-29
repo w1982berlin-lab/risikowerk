@@ -4,11 +4,11 @@
   "stand": "2026-12-29",
   "ziele": [
     {
-      "was": "Durch Künstliche Intelligenz 700 Mio. bis 1 Mrd. CAD zusätzlichen Unternehmenswert schaffen",
+      "was": "Durch Künstliche Intelligenz bis 2027 700 Mio. bis 1 Mrd. CAD zusätzlichen Unternehmenswert schaffen",
       "kategorie": "ki",
       "kennzahl": "zusätzlicher Unternehmenswert durch KI",
       "zielwert": "0,7–1 Mrd. CAD",
-      "zahl": 1000000000,
+      "zahl": 700000000,
       "einheit": "CAD",
       "zieljahr": 2027,
       "ausgang": "Ziel 2025 gesetzt",
@@ -143,9 +143,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Ziele, Rückkauf-Zahlen und Termine stehen so im Jahresbericht 2026 (SEC 6-K vom 03.12.2026) bzw. auf der RBC-Investor-Seite; nur die Spanne beim KI-Ziel auf das untere Ende (700 Mio. CAD) gesetzt.",
     "gestrichen": []
   }
 }

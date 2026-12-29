@@ -1,0 +1,95 @@
+{
+  "ticker": "UNP",
+  "name": "Union Pacific Corporation",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Gewinn je Aktie über 3 Jahre bis 2027 jährlich hoch-einstellig bis niedrig-zweistellig steigern (Investorentag-Ziel)",
+      "kategorie": "gewinn",
+      "kennzahl": "EPS-Wachstum pro Jahr (3-Jahres-CAGR)",
+      "zielwert": "hoch-einstellig bis niedrig-zweistellig %",
+      "zahl": null,
+      "einheit": "Prozent pro Jahr",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: EPS 3,49 USD (+16 %)",
+      "status": "auf_kurs",
+      "status_grund": "Union Pacific schreibt am 22.10.2026, man sei auf Kurs mit den Investorentag-Zielen; das EPS stieg im 3. Quartal um 16 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+        "titel": "Union Pacific Reports Third Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-22"
+      }
+    },
+    {
+      "was": "Gewinn je Aktie 2026 hoch-einstellig steigern",
+      "kategorie": "gewinn",
+      "kennzahl": "EPS-Wachstum 2026",
+      "zielwert": "hoch-einstellig %",
+      "zahl": null,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: +16 %",
+      "status": "auf_kurs",
+      "status_grund": "Ziel am 22.10.2026 bestätigt, Rekordergebnis im 3. Quartal bei 6 % mehr Ladungen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000319/a2026-10x228xkex991earning.htm",
+        "titel": "Union Pacific Reports Third Quarter 2026 Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-04",
+      "genau": true,
+      "art": "zulassung",
+      "was": "Fusion mit Norfolk Southern: Behörde STB hält vom 4. bis 21. Januar 2027 14 öffentliche Anhörungen zur Umweltprüfung ab",
+      "quelle": {
+        "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24592/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+        "titel": "Surface Transportation Board: Notice of Intent, Umweltprüfung Union Pacific – Norfolk Southern (Federal Register)",
+        "datum": "2026-12-04"
+      }
+    },
+    {
+      "datum": "2027-01-29",
+      "genau": true,
+      "art": "zulassung",
+      "was": "Fusion mit Norfolk Southern: Frist für schriftliche Kommentare zur Umweltprüfung und zum Sicherheitsplan",
+      "quelle": {
+        "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24592/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+        "titel": "Surface Transportation Board: Notice of Intent, Umweltprüfung Union Pacific – Norfolk Southern (Federal Register)",
+        "datum": "2026-12-04"
+      }
+    },
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "zulassung",
+      "was": "Union Pacific antwortet im Februar 2027 auf die Einwände gegen die Fusion bei der Behörde STB",
+      "quelle": {
+        "url": "https://www.up.com/news/people/jim-vena-whats-next-261222",
+        "titel": "Jim Vena: What's Next (Union Pacific)",
+        "datum": "2026-12-22"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Übernahme von Norfolk Southern soll in der zweiten Jahreshälfte 2027 abgeschlossen werden (wenn die Behörde zustimmt)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000321/unp-20260930.htm",
+        "titel": "Union Pacific Quarterly Report Form 10-Q for quarter ended September 30, 2026",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen und Termine bestätigt. Termine der Behörde STB auf das Original im Federal Register umgestellt (vorher FreightWaves).",
+    "gestrichen": []
+  }
+}

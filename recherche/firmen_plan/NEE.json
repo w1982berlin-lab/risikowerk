@@ -1,0 +1,266 @@
+{
+  "ticker": "NEE",
+  "name": "NextEra Energy",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 3,92 bis 4,02 $, angepeilt ist das obere Ende",
+      "kategorie": "gewinn",
+      "kennzahl": "Adjusted EPS 2026",
+      "zielwert": "3,92–4,02 USD",
+      "zahl": 3.92,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "2025: 3,71 USD",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 stieg der bereinigte Gewinn je Aktie von 1,13 $ auf 1,24 $; die Firma zielt weiter auf das obere Ende.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie soll bis 2032 jedes Jahr um mindestens 8 % wachsen (Basis 2025: 3,71 $)",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Adjusted EPS pro Jahr",
+      "zielwert": "8 %+ pro Jahr",
+      "zahl": 8,
+      "einheit": "%",
+      "zieljahr": 2032,
+      "ausgang": "2025: 3,71 USD",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigte NextEra die langfristigen Ziele unverändert; im 3. Quartal stieg der bereinigte Gewinn je Aktie von 1,13 $ auf 1,24 $.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Auch von 2032 bis 2035 soll der bereinigte Gewinn je Aktie jedes Jahr um mindestens 8 % wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Adjusted EPS pro Jahr",
+      "zielwert": "8 %+ pro Jahr",
+      "zahl": 8,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "2025: 3,71 USD",
+      "status": "unklar",
+      "status_grund": "Das Ziel liegt weit in der Zukunft; im Oktober 2026 wurde es bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Dividende je Aktie bis 2026 um rund 10 % pro Jahr erhöhen (Basis 2024)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Wachstum Dividende je Aktie",
+      "zielwert": "rund 10 % pro Jahr",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Basis 2024",
+      "status": "auf_kurs",
+      "status_grund": "Im Oktober 2026 bestätigte NextEra das Dividendenziel unverändert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Dividende je Aktie von Ende 2026 bis 2028 um 6 % pro Jahr erhöhen",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Wachstum Dividende je Aktie",
+      "zielwert": "6 % pro Jahr",
+      "zahl": 6,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "Dividende Ende 2026",
+      "status": "unklar",
+      "status_grund": "Der Zeitraum beginnt erst Ende 2026; das Ziel wurde im Oktober 2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Nach der Fusion mit Dominion Energy: bereinigter Gewinn je Aktie bis 2032 um mindestens 9 % pro Jahr, regulierte Kapitalbasis um rund 11 % pro Jahr (Basis 2025)",
+      "kategorie": "wachstum",
+      "kennzahl": "Adjusted EPS und Regulatory capital employed (fusionierte Firma)",
+      "zielwert": "EPS 9 %+ / Kapital ~11 % pro Jahr",
+      "zahl": 9,
+      "einheit": "%",
+      "zieljahr": 2032,
+      "ausgang": "Basis 2025",
+      "status": "unklar",
+      "status_grund": "Gilt nur, wenn die Fusion kommt; die Prüfung durch die Behörden läuft, Abschluss erwartet im 2. Halbjahr 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Nach der Fusion mit Dominion Energy: bereinigter Gewinn je Aktie auch bis 2035 um mindestens 9 % pro Jahr",
+      "kategorie": "wachstum",
+      "kennzahl": "Adjusted EPS (fusionierte Firma)",
+      "zielwert": "9 %+ pro Jahr",
+      "zahl": 9,
+      "einheit": "%",
+      "zieljahr": 2035,
+      "ausgang": "Basis 2025",
+      "status": "unklar",
+      "status_grund": "Gilt nur, wenn die Fusion kommt; die Fusion ist noch nicht genehmigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Fusion mit Dominion Energy im 2. Halbjahr 2027 abschließen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Abschluss der Fusion",
+      "zielwert": "2. Halbjahr 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Aktionäre beider Firmen stimmten am 3. Sept. 2026 zu",
+      "status": "auf_kurs",
+      "status_grund": "Die Aktionäre haben zugestimmt, die Prüfungen in Virginia, South Carolina und North Carolina laufen nach Zeitplan.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Atomkraftwerk Duane Arnold (Iowa) spätestens im 1. Quartal 2029 wieder ans Netz bringen",
+      "kategorie": "produktion",
+      "kennzahl": "Wiederinbetriebnahme Kernkraftwerk",
+      "zielwert": "spätestens Q1 2029",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2029,
+      "ausgang": "Kraftwerk stillgelegt",
+      "status": "auf_kurs",
+      "status_grund": "Laut Firma im Zeitplan; im 3. Quartal 2026 wurde ein Kredit des US-Energieministeriums über bis zu 1,9 Mrd. $ abgeschlossen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Liste möglicher Energie-Hubs für Großkunden (z. B. Rechenzentren) bis Ende 2026 von 30 auf 40 erweitern",
+      "kategorie": "ki",
+      "kennzahl": "Anzahl möglicher Hubs in Entwicklung",
+      "zielwert": "40",
+      "zahl": 40,
+      "einheit": "Hubs",
+      "zieljahr": 2026,
+      "ausgang": "Okt. 2026: 30",
+      "status": "unklar",
+      "status_grund": "Im Oktober 2026 waren es 30; ein neuerer Stand ist nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "zulassung",
+      "was": "Erwartete Entscheidungen der Behörden in Virginia und South Carolina zur Fusion mit Dominion Energy (Januar 2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "datum": "2027-02-01",
+      "genau": false,
+      "art": "zulassung",
+      "was": "Anhörungen der Behörde in North Carolina zur Fusion mit Dominion Energy beginnen (Februar 2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Geplanter Abschluss der Fusion mit Dominion Energy (2. Halbjahr 2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Paducah, Kentucky (Gelände des US-Energieministeriums)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Für einen geplanten Rechenzentrums-Campus will NextEra eigene Kraftwerke bauen: bis zu 2 GW Gas und bis zu 2,6 GW Batteriespeicher.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Duane Arnold, Iowa",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Das stillgelegte Atomkraftwerk soll spätestens im 1. Quartal 2029 wieder Strom liefern; das US-Energieministerium leiht dafür bis zu 1,9 Mrd. $.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Texas (2 Projekte) und Pennsylvania (1 Projekt)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Für drei staatliche Energie-Hubs mit zusammen rund 16,5 GW hat NextEra Verträge unterschrieben; NextEra plant, baut und betreibt sie gegen Gebühr, ohne eigenes Kapital.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm",
+        "titel": "NextEra Energy reports third-quarter 2026 financial results (8-K, Exhibit 99)",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsmitteilung vom 21.10.2026 geöffnet; Gewinn-, Dividenden- und Fusionsziele sowie die Behörden-Termine stimmen. Bei Duane Arnold wurde der Betrag entfernt: 1,9 Mrd. $ sind ein Kredit, nicht die Investitionssumme.",
+    "gestrichen": []
+  }
+}

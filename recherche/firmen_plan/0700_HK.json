@@ -122,9 +122,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, alle Zahlen im Text gefunden. Keine Änderung nötig.",
     "gestrichen": []
   }
 }

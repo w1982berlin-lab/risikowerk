@@ -55,7 +55,7 @@
       }
     },
     {
-      "was": "Ausschüttungsquote der Dividende bei etwa 40 % halten",
+      "was": "Ausschüttungsquote der Dividende bei etwa 40 % halten (jährlich)",
       "kategorie": "rueckgabe",
       "kennzahl": "Dividenden-Ausschüttungsquote",
       "zielwert": "ca. 40 %",
@@ -89,7 +89,7 @@
       }
     },
     {
-      "was": "Harte Kernkapitalquote (CET1) im Zielband von 9,5 bis 10,5 %",
+      "was": "Harte Kernkapitalquote (CET1) im Zielband von 9,5 bis 10,5 % (jährlich)",
       "kategorie": "schulden",
       "kennzahl": "CET1-Quote (Basel III final)",
       "zielwert": "9,5–10,5 %",
@@ -140,7 +140,7 @@
       }
     },
     {
-      "was": "Nachhaltige Finanzierungen von 100 Billionen Yen bis 2030 (seit 2019 zusammengezählt)",
+      "was": "Nachhaltige Finanzierungen von 100 Billionen Yen bis zum Geschäftsjahr 2030 (seit GJ 2019 zusammengezählt)",
       "kategorie": "klima",
       "kennzahl": "Nachhaltige Finanzierung kumuliert",
       "zielwert": "100 Bio. Yen",
@@ -164,20 +164,7 @@
       "waehrung": "JPY",
       "jahr": 2027,
       "zeitraum": "2. Halbjahr GJ 2026 (bis 31.03.2027)",
-      "text": "MUFG kauft zusätzlich eigene Aktien für bis zu 200 Mrd. Yen zurück; im ganzen Geschäftsjahr sind es 300 Mrd. Yen.",
-      "quelle": {
-        "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
-        "titel": "MUFG FY2026H1 IR Presentation",
-        "datum": "2026-11-17"
-      }
-    },
-    {
-      "art": "rueckkauf",
-      "betrag": 300000000000,
-      "waehrung": "JPY",
-      "jahr": 2027,
-      "zeitraum": "Geschäftsjahr bis 31.03.2027",
-      "text": "Gesamter Aktienrückkauf im Geschäftsjahr bis März 2027: 300 Mrd. Yen.",
+      "text": "MUFG hat im November 2026 weitere Aktienrückkäufe von bis zu 200 Mrd. Yen für das 2. Halbjahr beschlossen (ganzes Geschäftsjahr zusammen 300 Mrd. Yen).",
       "quelle": {
         "url": "https://www.mufg.jp/dam/ir/presentation/2026/pdf/slides2609_en.pdf",
         "titel": "MUFG FY2026H1 IR Presentation",
@@ -251,7 +238,7 @@
       "waehrung": null,
       "jahr": 2026,
       "status": "eroeffnet",
-      "text": "Neues Büro für über 1000 Mitarbeiter von MUFG Pension & Market Services und MUFG Global Service; dritter Standort in Indien.",
+      "text": "Neues Büro für über 1000 Mitarbeiter von MUFG Pension & Market Services und MUFG Global Service; für MUFG Global Service der dritte Standort in Indien.",
       "quelle": {
         "url": "https://finance.yahoo.com/technology/articles/mufg-expands-presence-pune-office-032800127.html",
         "titel": "MUFG expands its presence in Pune with new office in Wakad (PR Newswire)",
@@ -260,9 +247,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "IR-Präsentation vom 17.11.2026, IR-Kalender (Bild auf der IR-Seite, nur Monate) und die Pune-Meldung geöffnet; Zahlen stimmen. Der doppelte Rückkauf-Eintrag (Jahressumme enthält schon ausgeführte Käufe) wurde gestrichen, Dauer-Ziele sind als jährlich gekennzeichnet.",
+    "gestrichen": [
+      "Geld-Plan: Gesamter Aktienrückkauf im Geschäftsjahr bis März 2027: 300 Mrd. Yen. – Jahressumme enthält die schon ausgeführten Rückkäufe des 1. Halbjahrs und zählt die 200 Mrd. Yen doppelt"
+    ]
   }
 }

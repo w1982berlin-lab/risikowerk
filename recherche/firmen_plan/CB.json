@@ -1,0 +1,157 @@
+{
+  "ticker": "CB",
+  "name": "Chubb",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Mehr als 90 % der Bruttoprämien über digital und mit KI umgebaute Abläufe abwickeln (bis 2029)",
+      "kategorie": "ki",
+      "kennzahl": "Anteil Bruttoprämien mit Digital- und KI-Umbau",
+      "zielwert": "> 90 %",
+      "zahl": 90,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "2026: rund ein Viertel der Prämien",
+      "status": "auf_kurs",
+      "status_grund": "Chubb meldet im Dezember 2026 deutliche Fortschritte; 2027 soll schon mehr als die Hälfte erreicht sein.",
+      "quelle": {
+        "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+        "titel": "Chubb Investor Presentation December 2026",
+        "datum": "2026-12-07"
+      }
+    },
+    {
+      "was": "Bis Ende 2027 mehr als die Hälfte der Geschäfte im Digital- und KI-Umbau",
+      "kategorie": "ki",
+      "kennzahl": "Anteil Geschäfte/Prämien im KI-Umbau",
+      "zielwert": "> 50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "2026: 25 % der Geschäfte im Umbau",
+      "status": "auf_kurs",
+      "status_grund": "Laut Präsentation vom Dezember 2026 läuft der Umbau im dritten Jahr und soll sich beschleunigen.",
+      "quelle": {
+        "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+        "titel": "Chubb Investor Presentation December 2026",
+        "datum": "2026-12-07"
+      }
+    },
+    {
+      "was": "85 % der wichtigen Abläufe in Zeichnung, Schadenbearbeitung und Vertrieb automatisieren (bis 2029)",
+      "kategorie": "ki",
+      "kennzahl": "Automatisierungsgrad Kernprozesse",
+      "zielwert": "85 %",
+      "zahl": 85,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "z. B. Schäden Nordamerika: 90 % der Dokumente ohne Handarbeit verarbeitet",
+      "status": "auf_kurs",
+      "status_grund": "Erste Bereiche laufen schon weitgehend automatisch; ein eigenes KI-Sprachmodell (ChubbLLM) kommt 2027 breit zum Einsatz.",
+      "quelle": {
+        "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+        "titel": "Chubb Investor Presentation December 2026",
+        "datum": "2026-12-07"
+      }
+    },
+    {
+      "was": "Eigenes KI-Sprachmodell ChubbLLM im Jahr 2027 im ganzen Konzern einführen",
+      "kategorie": "ki",
+      "kennzahl": "Einführung ChubbLLM",
+      "zielwert": "Rollout 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "2026 vorgestellt",
+      "status": "auf_kurs",
+      "status_grund": "ChubbLLM wurde 2026 eingeführt; der breite Einsatz ist für 2027 geplant.",
+      "quelle": {
+        "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+        "titel": "Chubb Investor Presentation December 2026",
+        "datum": "2026-12-07"
+      }
+    },
+    {
+      "was": "Personalbestand durch KI und schlankere Abläufe um 20 % senken (bis 2029)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Abbau Mitarbeiter und Externe",
+      "zielwert": "-20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2029,
+      "ausgang": "2026: 5 % weniger Personal erreicht",
+      "status": "auf_kurs",
+      "status_grund": "2026 wurden bereits 5 % abgebaut; Chubb will 2027 auf diesem Kurs bleiben.",
+      "quelle": {
+        "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+        "titel": "Chubb Investor Presentation December 2026",
+        "datum": "2026-12-07"
+      }
+    },
+    {
+      "was": "Schaden-Kosten-Quote (Combined Ratio) durch Einsparungen um 1,5 Prozentpunkte verbessern (bis 2029)",
+      "kategorie": "marge",
+      "kennzahl": "Verbesserung Combined Ratio",
+      "zielwert": "-1,5 Prozentpunkte",
+      "zahl": 1.5,
+      "einheit": "Prozentpunkte",
+      "zieljahr": 2029,
+      "ausgang": "3. Quartal 2026: Combined Ratio 84,1 %",
+      "status": "auf_kurs",
+      "status_grund": "Laut Präsentation ist Chubb auf Kurs bei den geplanten Einsparungen; mehrere hundert Mio. USD wurden schon gespart.",
+      "quelle": {
+        "url": "https://investors.chubb.com/Chubb-Investor-Presentation-December-2026",
+        "titel": "Chubb Investor Presentation December 2026",
+        "datum": "2026-12-07"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 6020000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Rest der Genehmigung über 7,5 Mrd. USD (Stand 27.10.2026), ohne Enddatum",
+      "text": "Der Verwaltungsrat genehmigte im Mai 2026 Aktienrückkäufe bis 7,5 Mrd. USD; am 27.10.2026 waren davon noch 6,02 Mrd. USD offen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm",
+        "titel": "Chubb Limited Form 10-Q (Quartal bis 30. September 2026)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "art": "firmenkauf",
+      "betrag": 1200000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Abschluss im Jahr 2027 geplant",
+      "text": "Chubb kauft für rund 1,2 Mrd. USD in bar den Versicherer ASSA Seguros (Nr. 1 der privaten Versicherer in Mittelamerika).",
+      "quelle": {
+        "url": "https://news.chubb.com/2026-12-22-Chubb-to-Acquire-ASSA-Seguros,-Grupo-ASSAs-Insurance-Business-and-the-1-Privately-Held-Insurer-in-Central-America,-for-1-2-Billion",
+        "titel": "Chubb to Acquire ASSA Seguros, Grupo ASSA's Insurance Business, for $1.2 Billion",
+        "datum": "2026-12-22"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 1,02 USD je Aktie",
+      "quelle": {
+        "url": "https://news.chubb.com/2026-11-19-Chubb-Limited-Board-Declares-Quarterly-Dividend",
+        "titel": "Chubb Limited Board Declares Quarterly Dividend",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Investoren-Präsentation, Quartalsbericht und zwei Firmenmeldungen geöffnet; alle Zahlen und Termine stimmen. Die Combined Ratio von 84,1 % steht im Quartalsbericht. Der Kauf von ASSA ist jetzt als Firmenkauf gekennzeichnet.",
+    "gestrichen": []
+  }
+}

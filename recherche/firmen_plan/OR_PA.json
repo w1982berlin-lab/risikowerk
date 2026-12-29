@@ -171,9 +171,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Ziele, Termine und der Standort stehen so in den geöffneten L'Oréal-Quellen (Umsatz 9 Monate, Klima-Seite, Halbjahres- und Jahresbericht, Finanzkalender). Für die Klimaziele nennt L'Oréal keinen aktuellen Zwischenstand, daher bleibt der Status unklar.",
     "gestrichen": []
   }
 }

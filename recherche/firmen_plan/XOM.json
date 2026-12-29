@@ -134,8 +134,8 @@
       "status": "auf_kurs",
       "status_grund": "Exxon erwartet, das Methan-Ziel für 2030 schon 2026 zu erreichen.",
       "quelle": {
-        "url": "https://investor.exxonmobil.com/news-events/corporate-plan-update",
-        "titel": "ExxonMobil Corporate Plan Update (Plan to 2030)",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_46da4813b850caafc967d46b14ac5ffc/exxonmobil/db/2261/22512/file/ExxonMobil+Corporate+Plan+Update+-+Press+Release.pdf",
+        "titel": "ExxonMobil Corporate Plan Update, Press Release (PDF)",
         "datum": "2025-12-09"
       }
     },
@@ -151,8 +151,8 @@
       "status": "erreicht",
       "status_grund": "Laut Plan-Update hat Exxon die Ziele für Treibhausgas und Abfackeln schon erreicht.",
       "quelle": {
-        "url": "https://investor.exxonmobil.com/news-events/corporate-plan-update",
-        "titel": "ExxonMobil Corporate Plan Update (Plan to 2030)",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_46da4813b850caafc967d46b14ac5ffc/exxonmobil/db/2261/22512/file/ExxonMobil+Corporate+Plan+Update+-+Press+Release.pdf",
+        "titel": "ExxonMobil Corporate Plan Update, Press Release (PDF)",
         "datum": "2025-12-09"
       }
     },
@@ -194,10 +194,10 @@
   "geld": [
     {
       "art": "investitionen",
-      "betrag": 30000000000,
+      "betrag": 28000000000,
       "waehrung": "USD",
       "jahr": 2027,
-      "zeitraum": "Geschäftsjahr 2027 (Spanne 28-30 Mrd. USD, obere Grenze)",
+      "zeitraum": "Geschäftsjahr 2027",
       "text": "Exxon plant 2027 Bar-Investitionen von 28 bis 30 Mrd. USD.",
       "quelle": {
         "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
@@ -207,10 +207,10 @@
     },
     {
       "art": "investitionen",
-      "betrag": 32000000000,
+      "betrag": 28000000000,
       "waehrung": "USD",
       "jahr": 2028,
-      "zeitraum": "pro Jahr 2027-2030 (Spanne 28-32 Mrd. USD, obere Grenze)",
+      "zeitraum": "pro Jahr 2027-2030",
       "text": "Laut Plan bis 2030 investiert Exxon 28 bis 32 Mrd. USD pro Jahr.",
       "quelle": {
         "url": "https://investor.exxonmobil.com/news-events/corporate-plan-update",
@@ -255,17 +255,6 @@
         "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1216/exxonmobil-starts-production-at-uaru-raising-guyanas",
         "titel": "ExxonMobil starts production at Uaru, raising Guyana's installed capacity to 1.1 million barrels per day",
         "datum": "2026-11-16"
-      }
-    },
-    {
-      "datum": "2027-01-01",
-      "genau": false,
-      "art": "werk",
-      "was": "Start von zwei weiteren Verflüssigungs-Linien bei Golden Pass LNG im Jahr 2027",
-      "quelle": {
-        "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
-        "titel": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans",
-        "datum": "2026-12-01"
       }
     },
     {
@@ -358,9 +347,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen und Jahre bestätigt. Berichtigt: Bei beiden Investitions-Spannen stand das obere statt das untere Ende (jetzt 28 Mrd. USD). Die Klima-Prozente standen nicht auf der verlinkten Seite, sie sind jetzt mit der Exxon-Mitteilung vom 9.12.2025 belegt.",
+    "gestrichen": [
+      "Start von zwei weiteren Verflüssigungs-Linien bei Golden Pass LNG im Jahr 2027 – die Quelle nennt nur das Jahr 2027, keinen Monat und kein Quartal"
+    ]
   }
 }

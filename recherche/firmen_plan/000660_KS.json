@@ -89,7 +89,7 @@
       }
     },
     {
-      "was": "Wafer-Produktionskapazität innerhalb von fünf Jahren (ab 2026) verdoppeln",
+      "was": "Wafer-Produktionskapazität innerhalb der nächsten fünf Jahre (ab Juli 2026) verdoppeln",
       "kategorie": "produktion",
       "kennzahl": "Wafer-Kapazität",
       "zielwert": "x2",
@@ -142,29 +142,16 @@
   ],
   "geld": [
     {
-      "art": "dividende",
-      "betrag": 30000000000000,
-      "waehrung": "KRW",
-      "jahr": 2026,
-      "zeitraum": "Geschäftsjahr 2026 (teils Auszahlung 2027)",
-      "text": "Bardividenden von mindestens 30 Billionen Won für das Geschäftsjahr 2026.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526476869/d135553dex991.htm",
-        "titel": "SK hynix 2026 Corporate Value-up Progress (6-K Exhibit 99.1)",
-        "datum": "2026-11-25"
-      }
-    },
-    {
       "art": "rueckkauf",
-      "betrag": 60000000000000,
+      "betrag": 20000000000000,
       "waehrung": "KRW",
       "jahr": 2026,
-      "zeitraum": "Geschäftsjahr 2026",
-      "text": "Aktienrückkäufe und Einziehungen von mindestens 60 Billionen Won für 2026.",
+      "zeitraum": "im Oktober 2026 beschlossen",
+      "text": "Im Oktober 2026 beschlossener weiterer Aktienrückkauf über 20 Billionen Won; der Rückkauf über 40 Billionen Won ist schon abgeschlossen.",
       "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526476869/d135553dex991.htm",
-        "titel": "SK hynix 2026 Corporate Value-up Progress (6-K Exhibit 99.1)",
-        "datum": "2026-11-25"
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "titel": "SK hynix Q3 2026 Business Results",
+        "datum": "2026-10-28"
       }
     },
     {
@@ -340,9 +327,11 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen und Jahre bestätigt. Zieljahr 2031 ist zulässig: Der Prospekt vom Juli 2026 nennt ausdrücklich „innerhalb der nächsten fünf Jahre“. Berichtigt: Beim Rückkauf zählt nur das neue Programm über 20 Bio. Won, 40 Bio. sind erledigt.",
+    "gestrichen": [
+      "Bardividenden von mindestens 30 Billionen Won für das Geschäftsjahr 2026. – Dividenden für 2026 sind zum Teil schon ausgezahlt; der offene Rest steht nicht in der Quelle"
+    ]
   }
 }

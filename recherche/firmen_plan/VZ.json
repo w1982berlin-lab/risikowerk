@@ -1,0 +1,142 @@
+{
+  "ticker": "VZ",
+  "name": "Verizon",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 5,04 bis 5,06 Dollar (+7,0 bis 7,5 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigter Gewinn je Aktie (non-GAAP)",
+      "zielwert": "5,04–5,06 USD",
+      "zahl": 5.04,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "vorher +6,0 bis 7,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Nach einem starken 3. Quartal (bereinigt 1,31 Dollar je Aktie, +8,3 %) hob Verizon die Prognose zum dritten Mal an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+        "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results (8-K Exhibit 99, SEC)",
+        "datum": "2026-10-26"
+      }
+    },
+    {
+      "was": "1,1 bis 1,2 Millionen neue Vertragskunden mit Handy im Jahr 2026",
+      "kategorie": "kunden",
+      "kennzahl": "Postpaid-Phone-Nettozugänge",
+      "zielwert": "1,1–1,2 Mio.",
+      "zahl": 1100000,
+      "einheit": "Kunden",
+      "zieljahr": 2026,
+      "ausgang": "vorher obere Hälfte von 750.000 bis 1,0 Mio.",
+      "status": "auf_kurs",
+      "status_grund": "Allein im 3. Quartal kamen 406.000 Vertragskunden mit Handy hinzu, das beste 3. Quartal seit fünf Jahren.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+        "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results (8-K Exhibit 99, SEC)",
+        "datum": "2026-10-26"
+      }
+    },
+    {
+      "was": "Freier Mittelzufluss 2026 wächst um fast 12 %",
+      "kategorie": "sonstiges",
+      "kennzahl": "Free Cash Flow (non-GAAP)",
+      "zielwert": "fast +12 %",
+      "zahl": 12,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "vorher +9,0 bis 10,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Verizon hob das Ziel im Oktober wegen der guten Geschäftsentwicklung an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+        "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results (8-K Exhibit 99, SEC)",
+        "datum": "2026-10-26"
+      }
+    },
+    {
+      "was": "Mittelzufluss aus dem Geschäft 2026 wächst um 3,5 bis 5,0 %",
+      "kategorie": "sonstiges",
+      "kennzahl": "Operativer Cashflow",
+      "zielwert": "+3,5 bis 5,0 %",
+      "zahl": 3.5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "vorher +2,0 bis 4,0 %",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel wurde nach dem 3. Quartal angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+        "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results (8-K Exhibit 99, SEC)",
+        "datum": "2026-10-26"
+      }
+    },
+    {
+      "was": "Umsatz mit Mobilfunk- und Internetdiensten 2026 im oberen Teil von +2,5 bis 3,0 %",
+      "kategorie": "umsatz",
+      "kennzahl": "Mobility- und Broadband-Service-Umsatz",
+      "zielwert": "obere Hälfte von +2,5 bis 3,0 %",
+      "zahl": 2.5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "im 4. Quartal rund +4,0 % erwartet",
+      "status": "unklar",
+      "status_grund": "Im 3. Quartal lag das Wachstum bei 2,9 %; für das 4. Quartal braucht Verizon rund 4 %, das muss sich erst zeigen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/a2026q3exhibit99.htm",
+        "titel": "Verizon Delivers Another Record-Breaking Quarter with 3Q 2026 Results (8-K Exhibit 99, SEC)",
+        "datum": "2026-10-26"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 21000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "verbleibend, Stand 30.09.2026, ohne Enddatum",
+      "text": "Vom Rückkauf-Programm über 25 Mrd. Dollar sind noch bis zu 21,0 Mrd. Dollar für Aktienrückkäufe übrig.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/vz-20260930.htm",
+        "titel": "Verizon Communications 10-Q für Q3 2026 (SEC)",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Stichtag für die Quartalsdividende von 70,75 Cent je Aktie",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/verizon-declares-quarterly-dividend-december-195300776.html",
+        "titel": "Verizon declares quarterly dividend on December 3, 2026 (GlobeNewswire via Yahoo Finance)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-02-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 70,75 Cent je Aktie",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/verizon-declares-quarterly-dividend-december-195300776.html",
+        "titel": "Verizon declares quarterly dividend on December 3, 2026 (GlobeNewswire via Yahoo Finance)",
+        "datum": "2026-12-03"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen bestätigt. Korrigiert: Rückkauf von 25 auf den verbleibenden Betrag 21,0 Mrd. USD (10-Q).",
+    "gestrichen": [
+      "Ziel: Verschuldung soll 2027 die Ziel-Spanne erreichen – ohne Zahl, nur bei Trefis",
+      "Geld-Plan: Investitionen 2026 von 16,0 bis 16,5 Mrd. USD – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt",
+      "Termin: Zahlen 4. Quartal 2026 am 28.01.2027 – nur Medien-Kalender, von Verizon nicht bestätigt"
+    ]
+  }
+}

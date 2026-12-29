@@ -1,126 +1,126 @@
 {
- "ticker": "V",
- "name": "Visa",
- "stand": "2026-12-29",
- "ziele": [
-  {
-   "was": "Bereinigter Nettoumsatz soll im Geschäftsjahr 2027 niedrig zweistellig wachsen",
-   "kategorie": "wachstum",
-   "kennzahl": "Nettoumsatz-Wachstum (bereinigt, konstante Währung)",
-   "zielwert": "niedrig zweistellig",
-   "zahl": null,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": "+15 % im Geschäftsjahr 2026",
-   "status": "unklar",
-   "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
-   "quelle": {
-    "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
-    "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
-    "datum": "2026-10-27"
-   }
-  },
-  {
-   "was": "Bereinigter Gewinn je Aktie soll 2027 niedrig zweistellig bis niedrig im Zehner-Bereich wachsen",
-   "kategorie": "gewinn",
-   "kennzahl": "Wachstum Gewinn je Aktie (bereinigt)",
-   "zielwert": "low double digits bis low teens",
-   "zahl": null,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": "+16 % im Geschäftsjahr 2026",
-   "status": "unklar",
-   "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
-   "quelle": {
-    "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
-    "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
-    "datum": "2026-10-27"
-   }
-  },
-  {
-   "was": "Umsatz mit Zusatzdiensten (Value-added Services) soll 2027 um niedrige bis mittlere 20 % wachsen",
-   "kategorie": "wachstum",
-   "kennzahl": "Wachstum Value-added Services",
-   "zielwert": "low to mid-20s",
-   "zahl": null,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": "+30 % auf 14 Mrd. $ im Geschäftsjahr 2026",
-   "status": "unklar",
-   "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
-   "quelle": {
-    "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
-    "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
-    "datum": "2026-10-27"
-   }
-  },
-  {
-   "was": "Bereinigte Betriebskosten sollen 2027 niedrig zweistellig wachsen, etwas langsamer als der Umsatz",
-   "kategorie": "sonstiges",
-   "kennzahl": "Wachstum Betriebskosten (bereinigt)",
-   "zielwert": "niedrig zweistellig, unter Umsatzwachstum",
-   "zahl": null,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
-   "quelle": {
-    "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
-    "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
-    "datum": "2026-10-27"
-   }
+  "ticker": "V",
+  "name": "Visa",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Nettoumsatz soll im Geschäftsjahr 2027 niedrig zweistellig wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Nettoumsatz-Wachstum (bereinigt, konstante Währung)",
+      "zielwert": "niedrig zweistellig",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "+15 % im Geschäftsjahr 2026",
+      "status": "unklar",
+      "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
+      "quelle": {
+        "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
+        "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie soll 2027 niedrig zweistellig bis niedrig im Zehner-Bereich wachsen",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum Gewinn je Aktie (bereinigt)",
+      "zielwert": "low double digits bis low teens",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "+16 % im Geschäftsjahr 2026",
+      "status": "unklar",
+      "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
+      "quelle": {
+        "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
+        "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Umsatz mit Zusatzdiensten (Value-added Services) soll 2027 um niedrige bis mittlere 20 % wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Value-added Services",
+      "zielwert": "low to mid-20s",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "+30 % auf 14 Mrd. $ im Geschäftsjahr 2026",
+      "status": "unklar",
+      "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
+      "quelle": {
+        "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
+        "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
+        "datum": "2026-10-27"
+      }
+    },
+    {
+      "was": "Bereinigte Betriebskosten sollen 2027 niedrig zweistellig wachsen, etwas langsamer als der Umsatz",
+      "kategorie": "sonstiges",
+      "kennzahl": "Wachstum Betriebskosten (bereinigt)",
+      "zielwert": "niedrig zweistellig, unter Umsatzwachstum",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Geschäftsjahr 2026 wuchs der Umsatz um 15 %; erste Zahlen für 2027 kommen erst Ende Januar.",
+      "quelle": {
+        "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
+        "titel": "Visa Q4 FY2026 Earnings Call: 13% Revenue Growth and FY2027 Outlook (Transkript, TradingKey)",
+        "datum": "2026-10-27"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 24400000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibender Rahmen ab 30.09.2026",
+      "text": "Im April 2026 genehmigte der Verwaltungsrat weitere 20 Mrd. $ für Rückkäufe; Ende September 2026 waren noch 24,4 Mrd. $ frei.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+        "titel": "Visa Inc. Form 10-K für das Geschäftsjahr 2026 (bis 30.09.2026)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-26",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027 (virtuell, 8:30 Uhr Pazifik-Zeit)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm",
+        "titel": "Visa Inc. 2027 Proxy Statement (DEF 14A), Notice of 2027 Annual Meeting of Shareholders",
+        "datum": "2026-12-09"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "SG",
+      "ort": "Paya Lebar Green, Singapur",
+      "art": "forschung",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Neues Solution Center mit sechs weltweiten Hubs für KI, Cybersicherheit, Quantencomputing und digitales Geld; über 1.500 Beschäftigte.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/news/visa-sets-six-hubs-singapore-054842349.html",
+        "titel": "Visa sets up six hubs in Singapore for AI and 'next-generation payments' - Yahoo Finance",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, Zahlen und Termin bestätigt. Die Ziele für 2027 stehen im Mitschnitt der Telefonkonferenz (TradingKey), nicht in einer Firmenquelle.",
+    "gestrichen": []
   }
- ],
- "geld": [
-  {
-   "art": "rueckkauf",
-   "betrag": 24400000000,
-   "waehrung": "USD",
-   "jahr": 2027,
-   "zeitraum": "verbleibender Rahmen ab 30.09.2026",
-   "text": "Im April 2026 genehmigte der Verwaltungsrat weitere 20 Mrd. $ für Rückkäufe; Ende September 2026 waren noch 24,4 Mrd. $ frei.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
-    "titel": "Visa Inc. Form 10-K für das Geschäftsjahr 2026 (bis 30.09.2026)",
-    "datum": "2026-11-05"
-   }
-  }
- ],
- "termine": [
-  {
-   "datum": "2027-01-26",
-   "genau": true,
-   "art": "hauptversammlung",
-   "was": "Hauptversammlung 2027 (virtuell, 8:30 Uhr Pazifik-Zeit)",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm",
-    "titel": "Visa Inc. 2027 Proxy Statement (DEF 14A), Notice of 2027 Annual Meeting of Shareholders",
-    "datum": "2026-12-09"
-   }
-  }
- ],
- "standorte": [
-  {
-   "land": "SG",
-   "ort": "Paya Lebar Green, Singapur",
-   "art": "forschung",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "eroeffnet",
-   "text": "Neues Solution Center mit sechs weltweiten Hubs für KI, Cybersicherheit, Quantencomputing und digitales Geld; über 1.500 Beschäftigte.",
-   "quelle": {
-    "url": "https://finance.yahoo.com/news/visa-sets-six-hubs-singapore-054842349.html",
-    "titel": "Visa sets up six hubs in Singapore for AI and 'next-generation payments' - Yahoo Finance",
-    "datum": "2026-11-05"
-   }
-  }
- ],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

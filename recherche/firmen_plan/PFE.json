@@ -1,0 +1,168 @@
+{
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz 2027 von 58,0 bis 61,0 Mrd. USD (Patentabläufe kosten ca. 5 Mrd. USD)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz 2027",
+      "zielwert": "58,0–61,0 Mrd. USD",
+      "zahl": 58000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Prognose 2026: 62,0–64,0 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Neue Prognose vom 15.12.2026; sie liegt unter 2026, weil wichtige Patente auslaufen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+        "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2027 von 2,70 bis 2,90 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes EPS 2027",
+      "zielwert": "2,70–2,90 USD",
+      "zahl": 2.7,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "Prognose 2026: 2,95–3,05 USD",
+      "status": "unklar",
+      "status_grund": "Neue Prognose vom 15.12.2026, das Jahr 2027 hat noch nicht begonnen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+        "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "was": "Neue und zugekaufte Medikamente sollen 2027 rund 20 % mehr Umsatz bringen",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum Launched and Acquired Products 2027",
+      "zielwert": "ca. 20 %",
+      "zahl": 20,
+      "einheit": "Prozent",
+      "zieljahr": 2027,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ziel für 2027, das Jahr hat noch nicht begonnen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+        "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "was": "Umsatz 2026 von 62,0 bis 64,0 Mrd. USD",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz 2026",
+      "zielwert": "62,0–64,0 Mrd. USD",
+      "zahl": 62000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "im November 2026 angehoben",
+      "status": "auf_kurs",
+      "status_grund": "Pfizer hat die Prognose am 3.11.2026 angehoben und am 15.12.2026 bestätigt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+        "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 2,95 bis 3,05 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes EPS 2026",
+      "zielwert": "2,95–3,05 USD",
+      "zahl": 2.95,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Prognose vom 3.11.2026",
+      "status": "auf_kurs",
+      "status_grund": "Am 15.12.2026 bestätigt, obwohl eine Sonderbelastung von ca. 0,05 USD je Aktie dazukommt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+        "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "was": "Sparprogramm Kostenbasis: insgesamt ca. 6,7 Mrd. USD Netto-Einsparungen bis 2029",
+      "kategorie": "sonstiges",
+      "kennzahl": "Netto-Kosteneinsparungen (Realigning Our Cost Base)",
+      "zielwert": "ca. 6,7 Mrd. USD",
+      "zahl": 6700000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "bis Ende 2025 erreicht: 5,1 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom 3.11.2026 ist das Programm auf Kurs für 5,7 Mrd. USD bis Ende 2026; 1,0 Mrd. USD kommen 2027–2029 dazu.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+        "titel": "Pfizer Quarterly Report Form 10-Q for quarter ended September 27, 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Fertigung günstiger machen: erste Stufe ca. 1,5 Mrd. USD Einsparungen bis Ende 2027",
+      "kategorie": "sonstiges",
+      "kennzahl": "Einsparungen Manufacturing Optimization (Phase 1)",
+      "zielwert": "ca. 1,5 Mrd. USD",
+      "zahl": 1500000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "bis Ende 2026 erwartet: ca. 1,3 Mrd. USD",
+      "status": "auf_kurs",
+      "status_grund": "Pfizer schreibt im 10-Q, die erste Stufe sei auf Kurs.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+        "titel": "Pfizer Quarterly Report Form 10-Q for quarter ended September 27, 2026",
+        "datum": "2026-11-03"
+      }
+    },
+    {
+      "was": "Fertigung günstiger machen: insgesamt ca. 3,0 Mrd. USD Einsparungen bis 2029",
+      "kategorie": "sonstiges",
+      "kennzahl": "Einsparungen Manufacturing Optimization gesamt",
+      "zielwert": "ca. 3,0 Mrd. USD",
+      "zahl": 3000000000,
+      "einheit": "USD",
+      "zieljahr": 2029,
+      "ausgang": "nächste Stufe (ca. 1,5 Mrd. USD 2027–2029) im 3. Quartal 2026 angekündigt",
+      "status": "unklar",
+      "status_grund": "Die zweite Stufe ist neu; die Einmalkosten dafür liegen bei ca. 4,0 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm",
+        "titel": "Pfizer Quarterly Report Form 10-Q for quarter ended September 27, 2026",
+        "datum": "2026-11-03"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "forschung",
+      "betrag": 11000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Pfizer plant 2027 bereinigte Forschungskosten von 11,0 bis 12,0 Mrd. USD (2026: 10,8 bis 11,8 Mrd. USD).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+        "titel": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance (8-K Exhibit 99.1)",
+        "datum": "2026-12-15"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Ergänzt: Zahlen beim Gewinn je Aktie. Der Vergleichswert +32 % im 3. Quartal steht nicht in den zwei Quellen, wird aber von mehreren Medien zu den Zahlen vom 03.11.2026 genannt.",
+    "gestrichen": [
+      "Zusatz „Q3 2026: +32 %“: steht in keiner der angegebenen Quellen"
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "ticker": "VIC.VN",
+  "name": "Vingroup Company",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Konzern-Nettogewinn 2026 von 35 Billionen Dong (Plan, der Hauptversammlung im April 2026 vorgelegt)",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettogewinn 2026",
+      "zielwert": "35 Billionen VND",
+      "zahl": 35000000000000,
+      "einheit": "VND",
+      "zieljahr": 2026,
+      "ausgang": "2025: 11,1 Billionen VND",
+      "status": "unklar",
+      "status_grund": "Für die Konzernzahlen 2026 wurde keine lesbare Firmenquelle gefunden (Abschlüsse nur als gescannte PDF).",
+      "quelle": {
+        "url": "https://finance.yahoo.com/sectors/technology/articles/vietnams-vingroup-chairman-says-ev-032457808.html",
+        "titel": "Vietnam's Vingroup chairman says EV unit VinFast to break even in 2027 (Reuters via Yahoo Finance)",
+        "datum": "2026-04-22"
+      }
+    },
+    {
+      "was": "Elektroauto-Tochter VinFast soll 2027 die Gewinnschwelle erreichen",
+      "kategorie": "gewinn",
+      "kennzahl": "Break-even VinFast",
+      "zielwert": "Gewinnschwelle",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "VinFast macht noch Verluste",
+      "status": "unklar",
+      "status_grund": "VinFast meldete im 3. Quartal 2026 Rekordumsatz und 82.580 Auslieferungen, aber keinen Gewinn.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/sectors/technology/articles/vietnams-vingroup-chairman-says-ev-032457808.html",
+        "titel": "Vietnam's Vingroup chairman says EV unit VinFast to break even in 2027 (Reuters via Yahoo Finance)",
+        "datum": "2026-04-22"
+      }
+    },
+    {
+      "was": "VinFast soll 2026 rund 300.000 Elektroautos ausliefern (zwei Drittel in Vietnam)",
+      "kategorie": "produktion",
+      "kennzahl": "Auslieferungen VinFast 2026",
+      "zielwert": "300.000 Fahrzeuge",
+      "zahl": 300000,
+      "einheit": "Fahrzeuge",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 82.580 Fahrzeuge (+116,2 %)",
+      "status": "unklar",
+      "status_grund": "Es liegt nur die Quartalszahl vor, keine Summe für das Jahr.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/sectors/technology/articles/vietnams-vingroup-chairman-says-ev-032457808.html",
+        "titel": "Vietnam's Vingroup chairman says EV unit VinFast to break even in 2027 (Reuters via Yahoo Finance)",
+        "datum": "2026-04-22"
+      }
+    },
+    {
+      "was": "Taxi-Tochter Green SM soll 2028 an die Börse gehen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Börsengang Green SM",
+      "zielwert": "Börsengang",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "in Vorbereitung",
+      "status": "unklar",
+      "status_grund": "Ankündigung des Vorsitzenden auf der Hauptversammlung im April 2026, kein neuer Stand gefunden.",
+      "quelle": {
+        "url": "https://finance.yahoo.com/sectors/technology/articles/vietnams-vingroup-chairman-says-ev-032457808.html",
+        "titel": "Vietnam's Vingroup chairman says EV unit VinFast to break even in 2027 (Reuters via Yahoo Finance)",
+        "datum": "2026-04-22"
+      }
+    },
+    {
+      "was": "VinFast-Werke in Indien und Indonesien im 4. Quartal 2026 von je 50.000 auf 100.000 Autos pro Jahr ausbauen",
+      "kategorie": "produktion",
+      "kennzahl": "Kapazität je Werk",
+      "zielwert": "100.000 Fahrzeuge pro Jahr",
+      "zahl": 100000,
+      "einheit": "Fahrzeuge pro Jahr",
+      "zieljahr": 2026,
+      "ausgang": "Auslastung Q3 2026: 62 %",
+      "status": "unklar",
+      "status_grund": "Ob der Ausbau bis Ende 2026 fertig ist, wurde noch nicht gemeldet.",
+      "quelle": {
+        "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+        "titel": "VinFast Reports Highest Quarterly Revenue in the First Nine Months of 2026 (PR Newswire via FT.com)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Neues VinFast-Montagewerk auf den Philippinen: Produktionsstart 2028 mit zunächst 50.000 Autos pro Jahr",
+      "kategorie": "produktion",
+      "kennzahl": "Produktionsstart Philippinen",
+      "zielwert": "Start 2028, 50.000 Fahrzeuge pro Jahr",
+      "zahl": 50000,
+      "einheit": "Fahrzeuge pro Jahr",
+      "zieljahr": 2028,
+      "ausgang": "in Planung",
+      "status": "unklar",
+      "status_grund": "Das Werk ist noch in Planung, Baustart soll im 1. Quartal 2027 sein.",
+      "quelle": {
+        "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+        "titel": "VinFast Reports Highest Quarterly Revenue in the First Nine Months of 2026 (PR Newswire via FT.com)",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "firmenkauf",
+      "betrag": 370000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "Vertrag vom 30.11.2026, noch nicht abgeschlossen",
+      "text": "VinFast kauft das Autowerk COMPAS in Mexiko von Mercedes-Benz und Nissan für rund 370 Mio. USD.",
+      "quelle": {
+        "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+        "titel": "VinFast Reports Highest Quarterly Revenue in the First Nine Months of 2026 (PR Newswire via FT.com)",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Spatenstich für das VinFast-Werk mit Zulieferpark in New Clark City (Philippinen) im 1. Quartal 2027 geplant",
+      "quelle": {
+        "url": "https://newsbytes.ph/2026/12/07/vinfast-targets-q1-2027-groundbreaking-for-ev-plant-in-new-clark-city/",
+        "titel": "VinFast targets Q1 2027 groundbreaking for EV plant in New Clark City (Newsbytes.PH)",
+        "datum": "2026-12-07"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "MX",
+      "ort": "Aguascalientes (Werk COMPAS)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "VinFast kauft das Autowerk COMPAS von Mercedes-Benz und Nissan für ca. 370 Mio. USD; bis zu 200.000 Autos pro Jahr für Lateinamerika (Vertrag vom 30.11.2026).",
+      "quelle": {
+        "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612021022PR_NEWS_USPRX____LA10598-1",
+        "titel": "VinFast Reports Highest Quarterly Revenue in the First Nine Months of 2026 (PR Newswire via FT.com)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "land": "PH",
+      "ort": "New Clark City, Philippinen",
+      "art": "werk",
+      "betrag": 500000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "status": "geplant",
+      "text": "Geplantes Elektroauto-Werk für 500 Mio. USD, Baustart 1. Quartal 2027. Zur Größe widersprechen sich Handelsministerium (200.000 Autos) und VinFast (zunächst 50.000, ab 2028).",
+      "quelle": {
+        "url": "https://newsbytes.ph/2026/12/07/vinfast-targets-q1-2027-groundbreaking-for-ev-plant-in-new-clark-city/",
+        "titel": "VinFast targets Q1 2027 groundbreaking for EV plant in New Clark City (Newsbytes.PH)",
+        "datum": "2026-12-07"
+      }
+    },
+    {
+      "land": "VN",
+      "ort": "Minh Chau (Insel-Gemeinde), Hanoi",
+      "art": "sonstiges",
+      "betrag": 18120000000000,
+      "waehrung": "VND",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Kultur- und Tourismus-Anlage auf 204 Hektar für über 18,12 Billionen Dong (davon Vingroup selbst 2,72 Billionen); Bau ab 2. Quartal 2027, fertig bis Ende 2030.",
+      "quelle": {
+        "url": "https://theinvestor.vn/vingroup-eyes-697-mln-cultural-tourism-complex-in-hanoi-island-commune-d20731.html",
+        "titel": "Vingroup eyes $697 mln cultural, tourism complex in Hanoi island commune (The Investor)",
+        "datum": "2026-12-19"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Zahlen bestätigt. BusinessMirror war gesperrt (403), Philippinen-Zeilen in Newsbytes.PH geprüft. Konzernziele 2026 bis 2028 stehen nur bei Reuters (April 2026). Kaufpreis des Werks in Mexiko als Firmenkauf eingetragen, nicht als Investition.",
+    "gestrichen": []
+  }
+}

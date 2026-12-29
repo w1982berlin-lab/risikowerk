@@ -1,0 +1,287 @@
+{
+  "ticker": "RIO.L",
+  "name": "Rio Tinto",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Rund 1 Mio. Tonnen Kupfer pro Jahr bis 2030",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion pro Jahr",
+      "zielwert": "ca. 1 Mio. t",
+      "zahl": 1000000,
+      "einheit": "t",
+      "zieljahr": 2030,
+      "ausgang": "2026: oberes Ende von 800–870 Tsd. t erwartet",
+      "status": "auf_kurs",
+      "status_grund": "Rio sagt im Dezember 2026, man sei 'in Reichweite' des Ziels; 2027 sollen 890–980 Tsd. t kommen.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Produktion (in Kupfer gerechnet) von 2024 bis 2030 um 3 % pro Jahr steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "jährliches Produktionswachstum (Kupfer-Äquivalent)",
+      "zielwert": "3 % pro Jahr",
+      "zahl": 3,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basis 2024",
+      "status": "auf_kurs",
+      "status_grund": "Simandou, Oyu Tolgoi und die Lithium-Projekte in Argentinien laufen laut Rio nach Plan.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Kupferproduktion 2027: 890 bis 980 Tsd. Tonnen",
+      "kategorie": "produktion",
+      "kennzahl": "Kupferproduktion",
+      "zielwert": "890–980 Tsd. t",
+      "zahl": 890000,
+      "einheit": "t",
+      "zieljahr": 2027,
+      "ausgang": "2026: oberes Ende von 800–870 Tsd. t",
+      "status": "auf_kurs",
+      "status_grund": "Neue Prognose vom 14.12.2026, getragen vom Ausbau der Untertage-Mine Oyu Tolgoi.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Eisenerz-Verkäufe 2027: 358 bis 383 Mio. Tonnen (davon Simandou 20–30 Mio. t)",
+      "kategorie": "produktion",
+      "kennzahl": "Eisenerz-Verkäufe (100 %)",
+      "zielwert": "358–383 Mio. t",
+      "zahl": 358000000,
+      "einheit": "t",
+      "zieljahr": 2027,
+      "ausgang": "2026: 343–366 Mio. t",
+      "status": "auf_kurs",
+      "status_grund": "Neue Prognose vom 14.12.2026; Simandou-Mine und Hafen waren Ende November zu 92 % bzw. 95 % fertig.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Lithium-Produktion 2027: 67 bis 75 Tsd. Tonnen LCE",
+      "kategorie": "produktion",
+      "kennzahl": "Lithium (LCE)",
+      "zielwert": "67–75 Tsd. t",
+      "zahl": 67000,
+      "einheit": "t",
+      "zieljahr": 2027,
+      "ausgang": "2026: unteres Ende von 61–64 Tsd. t",
+      "status": "unklar",
+      "status_grund": "2026 liegt Lithium nur am unteren Ende der Prognose; die Projekte in Argentinien laufen erst an.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Weitere rund 1 Mrd. USD jährliche Produktivitäts-Gewinne bis Ende 2027",
+      "kategorie": "marge",
+      "kennzahl": "Produktivitäts-Gewinne (Run-Rate)",
+      "zielwert": "+ca. 1 Mrd. USD",
+      "zahl": 1000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2026 von 1,8 Mrd. USD übertroffen",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel für 2026 (1,8 Mrd. USD) wurde laut Rio übertroffen.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Netto-Schulden von ca. 14 auf ca. 10 Mrd. USD senken, wenn die Verkaufserlöse (ca. 10 Mrd. USD bis Ende 2027) da sind",
+      "kategorie": "schulden",
+      "kennzahl": "Netto-Schulden",
+      "zielwert": "ca. 10 Mrd. USD",
+      "zahl": 10000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "30.06.2026: ca. 14 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Die Verkäufe (Borate, Infrastruktur-Finanzierungen) sind teils noch nicht unterschrieben.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "was": "Kennecott-Kupfermine bis mindestens 2041 verlängern",
+      "kategorie": "produktion",
+      "kennzahl": "Laufzeit der Mine",
+      "zielwert": "bis mindestens 2041",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2041,
+      "ausgang": "Investitionsbeschluss Dezember 2026",
+      "status": "auf_kurs",
+      "status_grund": "Die 2,9 Mrd. USD für das Apex-Projekt sind freigegeben.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-invests-2-9-billion-to-extend-life-of-kennecott-copper-mine",
+        "titel": "Rio Tinto invests $2.9 billion to extend life of Kennecott copper mine",
+        "datum": "2026-12-09"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 11000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Sachinvestitionen 2027 von bis zu rund 11 Mrd. USD (wie 2026).",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 4000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "nächste Jahre",
+      "text": "Zusätzlich rund 4 Mrd. USD aus Verkaufserlösen, um das Kupfer-Wachstum zu beschleunigen.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 2900000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "über 9 Jahre",
+      "text": "Kennecott (USA): 2,9 Mrd. USD über neun Jahre für das Apex-Projekt, Mine läuft bis mindestens 2041.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-invests-2-9-billion-to-extend-life-of-kennecott-copper-mine",
+        "titel": "Rio Tinto invests $2.9 billion to extend life of Kennecott copper mine",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 79000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "nächste Projektphase",
+      "text": "Resolution Copper (Arizona): Rio-Anteil von 79 Mio. USD an den 144 Mio. USD für die nächste Phase.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-approves-144-million-investment-to-advance-resolution-copper-project",
+        "titel": "Rio Tinto approves $144 million investment to advance Resolution Copper project",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Verkauf von 60 % des Borate-Geschäfts: Verträge sollen im 1. Quartal 2027 unterschrieben werden",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Verkauf von 60 % des Borate-Geschäfts (Wert 1,7 Mrd. USD) soll im 3. Quartal 2027 abgeschlossen sein",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "GN",
+      "ort": "Simandou",
+      "art": "mine",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Hochwertige Eisenerz-Mine mit Hafen; Ende November 2026 zu 92 % (Mine) und 95 % (Hafen) fertig, 2027 sollen 20–30 Mio. t verkauft werden.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+        "titel": "Rio Tinto strengthens performance, exceeds commitments and accelerates growth (Investoren-Update)",
+        "datum": "2026-12-14"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Kennecott, Utah",
+      "art": "mine",
+      "betrag": 2900000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Apex-Projekt: neue Tagebau-Erweiterung, mehr Absetzbecken und Wassertechnik; rund 1 Mio. t zusätzliches Kupfer über sieben Jahre.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-invests-2-9-billion-to-extend-life-of-kennecott-copper-mine",
+        "titel": "Rio Tinto invests $2.9 billion to extend life of Kennecott copper mine",
+        "datum": "2026-12-09"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Resolution Copper, Superior (Arizona)",
+      "art": "mine",
+      "betrag": 144000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Nächste Entwicklungsphase einer der größten unerschlossenen Kupferlagerstätten; rund 50 neue Stellen.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-approves-144-million-investment-to-advance-resolution-copper-project",
+        "titel": "Rio Tinto approves $144 million investment to advance Resolution Copper project",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "land": "IN",
+      "ort": "Mahan, Madhya Pradesh",
+      "art": "werk",
+      "jahr": null,
+      "status": "geplant",
+      "text": "Absichtserklärung mit Hindalco: Ausbau der Aluminiumhütte um ca. 375.000 t pro Jahr, Rio mit Minderheitsanteil und eigener Technik.",
+      "quelle": {
+        "url": "https://www.riotinto.com/en/news/releases/2026/hindalco-and-rio-tinto-sign-mou-to-explore-joint-venture-to-expand-smelting-capacity-in-india",
+        "titel": "Hindalco and Rio Tinto sign MoU to explore joint venture to expand smelting capacity in India",
+        "datum": "2026-12-15"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle vier Firmenmeldungen geöffnet; Ziele, Prognosen, Termine und Standorte stimmen. Bei den Investitionen 2027 nennt Rio nur die Obergrenze. Bei Resolution Copper steht jetzt der eigene Anteil.",
+    "gestrichen": [
+      "Geld-Plan: Rund 2 Mrd. USD zusätzliche Ausschüttungen an Aktionäre, noch nicht vom Vorstand beschlossen. – Rio nennt nur „zusätzliche Ausschüttungen“, nicht ob Rückkauf oder Dividende; noch nicht vom Vorstand beschlossen"
+    ]
+  }
+}

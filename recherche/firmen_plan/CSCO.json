@@ -147,9 +147,9 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle SEC-Quellen geöffnet (Q1-Mitteilung, 10-Q, 10-K); alle Zahlen, Jahre und Termine bestätigt, keine Korrektur nötig.",
     "gestrichen": []
   }
 }

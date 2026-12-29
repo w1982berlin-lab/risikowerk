@@ -47,7 +47,7 @@
       "zieljahr": 2026,
       "ausgang": "im 3. Quartal 23.000 t",
       "status": "auf_kurs",
-      "status_grund": "Newmont bestätigt die Jahresprognose; Cadia hat sich nach dem Erdbeben im 2. Quartal erholt.",
+      "status_grund": "Newmont sieht sich auf Kurs für die Jahresprognose; Cadia arbeitet nach dem Erdbeben vom April wieder.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
         "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
@@ -72,7 +72,7 @@
       }
     },
     {
-      "was": "Feste Dividende von 1,1 Mrd. US-Dollar pro Jahr, je Aktie steigend durch Rückkäufe",
+      "was": "Feste Dividende von 1,1 Mrd. US-Dollar pro Jahr (jährlich), je Aktie steigend durch Rückkäufe",
       "kategorie": "rueckgabe",
       "kennzahl": "Bar-Dividende pro Jahr",
       "zielwert": "1,1 Mrd. USD pro Jahr",
@@ -89,16 +89,16 @@
       }
     },
     {
-      "was": "Netto-Cash von rund 1 Mrd. US-Dollar (Spielraum ±2 Mrd.) und mindestens 5 Mrd. US-Dollar Kasse",
+      "was": "Netto-Cash von rund 1 Mrd. US-Dollar (Spielraum ±2 Mrd.) und mindestens 5 Mrd. US-Dollar Kasse (jährlich)",
       "kategorie": "schulden",
       "kennzahl": "Netto-Cash-Bestand",
       "zielwert": "1 Mrd. USD (±2 Mrd.)",
       "zahl": 1000000000,
       "einheit": "USD",
-      "zieljahr": 2026,
+      "zieljahr": 2027,
       "ausgang": "Ende Q3 2026: 3,2 Mrd. USD Netto-Cash, 8,8 Mrd. USD Kasse",
       "status": "erreicht",
-      "status_grund": "Ende September lagen Netto-Cash (3,2 Mrd.) und Kasse (8,8 Mrd.) im bzw. über dem Zielrahmen.",
+      "status_grund": "Ende September lagen Netto-Cash (3,2 Mrd.) und Kasse (8,8 Mrd.) über dem Ziel; im 4. Quartal gehen davon noch 1,95 Mrd. an Barrick.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
         "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
@@ -144,7 +144,7 @@
       "kategorie": "produktion",
       "kennzahl": "Gold-Produktion Red Chris (100 %)",
       "zielwert": "275.000–325.000 Unzen pro Jahr (2035–2040)",
-      "zahl": 325000,
+      "zahl": 275000,
       "einheit": "Unzen",
       "zieljahr": 2033,
       "ausgang": "Investitionsentscheid Anfang 2027 erwartet",
@@ -159,38 +159,12 @@
   ],
   "geld": [
     {
-      "art": "investitionen",
-      "betrag": 1950000000,
-      "waehrung": "USD",
-      "jahr": 2026,
-      "zeitraum": "Geschäftsjahr 2026",
-      "text": "Newmont plant 2026 rund 1,95 Mrd. US-Dollar Erhaltungs-Investitionen, z. B. für Absetzbecken.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
-        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
-        "datum": "2026-10-22"
-      }
-    },
-    {
-      "art": "investitionen",
-      "betrag": 1400000000,
-      "waehrung": "USD",
-      "jahr": 2026,
-      "zeitraum": "Geschäftsjahr 2026",
-      "text": "Für Entwicklungsprojekte plant Newmont 2026 rund 1,4 Mrd. US-Dollar; 2027 sollen es rund 500 Mio. mehr werden.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
-        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
-        "datum": "2026-10-22"
-      }
-    },
-    {
       "art": "rueckkauf",
-      "betrag": 6000000000,
+      "betrag": 2800000000,
       "waehrung": "USD",
       "jahr": null,
-      "zeitraum": "ohne Frist",
-      "text": "Aktienrückkauf-Programm über 6,0 Mrd. US-Dollar, davon sind noch 2,8 Mrd. offen.",
+      "zeitraum": "ohne Frist, Stand 22.10.2026",
+      "text": "Verbleibend 2,8 Mrd. US-Dollar aus dem Aktienrückkauf-Programm über 6,0 Mrd. US-Dollar.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
         "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
@@ -204,19 +178,6 @@
       "jahr": 2027,
       "zeitraum": "pro Jahr",
       "text": "Newmont will dauerhaft 1,1 Mrd. US-Dollar Bar-Dividende pro Jahr zahlen.",
-      "quelle": {
-        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
-        "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
-        "datum": "2026-10-22"
-      }
-    },
-    {
-      "art": "investitionen",
-      "betrag": 4200000000,
-      "waehrung": "USD",
-      "jahr": 2033,
-      "zeitraum": "Bau ab 2027 bis Produktionsstart 2033",
-      "text": "Red Chris Block Cave kostet geschätzt 4,2 bis 4,8 Mrd. US-Dollar (100 %, nach 500 Mio. CAD Staatszuschuss).",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000041/newmontq32026earningsrelea.htm",
         "titel": "Newmont Reports Third Quarter 2026 Results with Record Third Quarter Adjusted Net Income (8-K Exhibit 99.1, SEC)",
@@ -341,9 +302,13 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsmeldung Q3 2026 (SEC) und Newmont-Webseite geöffnet, Mengen und Projekte stimmen. Rückkauf auf den verbleibenden Betrag von 2,8 Mrd. statt 6,0 Mrd. korrigiert, Red-Chris-Menge auf das untere Ende gesetzt; Investitionen 2026 gestrichen.",
+    "gestrichen": [
+      "Geld-Plan: 1,95 Mrd. US-Dollar Erhaltungs-Investitionen 2026 – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt",
+      "Geld-Plan: 1,4 Mrd. US-Dollar Entwicklungs-Investitionen 2026 – Geschäftsjahr 2026 endet am 31.12.2026, das Geld ist größtenteils schon ausgegeben und der Restbetrag nicht genannt",
+      "Geld-Plan: 4,2–4,8 Mrd. US-Dollar Red Chris – noch nicht beschlossen (Entscheid Anfang 2027), Betrag steht schon beim Standort"
+    ]
   }
 }

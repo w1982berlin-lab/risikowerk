@@ -1,0 +1,381 @@
+{
+  "ticker": "KLAC",
+  "name": "KLA",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im Jahr 2030 von rund 26 Mrd. USD (plus/minus 2,5 Mrd.)",
+      "kategorie": "umsatz",
+      "kennzahl": "Jahresumsatz 2030",
+      "zielwert": "26 Mrd. USD +/- 2,5 Mrd.",
+      "zahl": 26000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": "altes Ziel für 2026: 14 Mrd. USD +/- 0,5 Mrd. (wird laut KLA übertroffen)",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal GJ2027 (bis 30.09.2026) stieg der Umsatz um 29 % auf 4,14 Mrd. USD, für das Dezember-Quartal plant KLA 4,7 Mrd. USD.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Umsatz soll von 2025 bis 2030 um etwa 13–17 % pro Jahr wachsen",
+      "kategorie": "wachstum",
+      "kennzahl": "Umsatzwachstum pro Jahr (CAGR)",
+      "zielwert": "ca. 13–17 % pro Jahr",
+      "zahl": 13,
+      "einheit": "Prozent (Mitte der Spanne)",
+      "zieljahr": 2030,
+      "ausgang": "Basis Kalenderjahr 2025",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal GJ2027 wuchs der Umsatz um 29 % zum Vorjahr, also schneller als die Ziel-Spanne.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2030 rund 84 USD (plus/minus 8 USD) – Wert vor dem Aktiensplit 10:1 vom Juni 2026",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP-EPS 2030 (vor Split)",
+      "zielwert": "84 USD +/- 8 USD (vor Split 10:1)",
+      "zahl": 84,
+      "einheit": "USD je Aktie (vor Split)",
+      "zieljahr": 2030,
+      "ausgang": "altes Ziel für 2026: 38 USD +/- 1,50 USD (vor Split)",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal GJ2027 stieg der bereinigte Gewinn je Aktie (nach Split) auf 1,22 USD nach 0,88 USD im Vorjahr.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Bereinigte operative Marge 2030 von 45–47 %",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP-operative Marge",
+      "zielwert": "45–47 %",
+      "zahl": 45,
+      "einheit": "Prozent (Mitte der Spanne)",
+      "zieljahr": 2030,
+      "ausgang": "2025: 43,6 %",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal GJ2027 lag die bereinigte operative Marge erstmals über 46 % (46,1 %).",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Bereinigte Bruttomarge 2030 von rund 63,5 % (plus/minus 0,5 Punkte)",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP-Bruttomarge",
+      "zielwert": "ca. 63,5 % +/- 0,5 Punkte",
+      "zahl": 63.5,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "Ziel-Modell 2026: ca. 63 %",
+      "status": "unklar",
+      "status_grund": "Im 1. Quartal GJ2027 lag die Bruttomarge bei 62,7 % und damit knapp unter der Spanne; teure Speicherchips drücken laut KLA.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Forschungskosten 2030 bei etwa 11 % vom Umsatz (Ziel-Modell)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Forschungsquote (Non-GAAP)",
+      "zielwert": "ca. 11 % vom Umsatz",
+      "zahl": 11,
+      "einheit": "Prozent vom Umsatz",
+      "zieljahr": 2030,
+      "ausgang": "Ziel-Modell 2026: ca. 13 %",
+      "status": "unklar",
+      "status_grund": "Im 1. Quartal GJ2027 gab KLA 395 Mio. USD für Forschung aus bei 4,14 Mrd. USD Umsatz; eine eigene Quoten-Angabe fehlt.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Mehr als 90 % des freien Geldflusses an die Aktionäre zurückgeben (Ziel-Modell 2026–2030)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Kapitalrückgabe in % vom freien Geldfluss",
+      "zielwert": "> 90 %",
+      "zahl": 90,
+      "einheit": "Prozent vom FCF",
+      "zieljahr": 2030,
+      "ausgang": "seit 2022: mehr als 85 %",
+      "status": "auf_kurs",
+      "status_grund": "In den letzten 12 Monaten bis September 2026 gab KLA 3,8 Mrd. USD zurück bei 4,0 Mrd. USD freiem Geldfluss.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Service-Umsatz soll jedes Jahr um 13–15 % wachsen (Ziel-Modell bis 2030)",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Service-Umsatz",
+      "zielwert": "13–15 % pro Jahr",
+      "zahl": 13,
+      "einheit": "Prozent (Mitte der Spanne)",
+      "zieljahr": 2030,
+      "ausgang": "2021–2025: 13 % pro Jahr",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Quartal GJ2027 wuchs der Service-Umsatz um 14 % auf 850 Mio. USD; für 2026 erwartet KLA das obere Ende der Spanne.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1117/10679/letter_to_shareholders/KLA_Earnings_Shareholder_Letter_-_Q1_FY27.pdf",
+        "titel": "KLA Earnings Letter to Shareholders, September 2026 Quarter",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Marktanteil bei Chip-Fertigungsanlagen (Wafer Equipment) bis 2030 um etwa 1,5 Prozentpunkte (+/- 0,25) steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Anteil am Wafer-Equipment-Markt",
+      "zielwert": "ca. +150 Basispunkte (+/- 25)",
+      "zahl": 150,
+      "einheit": "Basispunkte",
+      "zieljahr": 2030,
+      "ausgang": "2021–2025: mehr als +150 Basispunkte erreicht",
+      "status": "unklar",
+      "status_grund": "KLA nennt seit dem Investorentag keine neue Marktanteils-Zahl.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Verschuldungsgrad (Schulden zu bereinigtem EBITDA) langfristig 1,5–2,0-fach (Zieljahr abgeleitet aus Ziel-Modell 2030)",
+      "kategorie": "schulden",
+      "kennzahl": "Schulden / bereinigtes EBITDA",
+      "zielwert": "1,5–2,0x (langfristige Zielspanne)",
+      "zahl": 1.5,
+      "einheit": "Faktor (Obergrenze)",
+      "zieljahr": 2030,
+      "ausgang": "31.12.2025: 1,0x",
+      "status": "unklar",
+      "status_grund": "Ende September 2026 hatte KLA 5,95 Mrd. USD Schulden und 4,7 Mrd. USD Bargeld; eine neue Kennzahl wurde nicht genannt.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1167/10643/presentation/2026+Investor+Day_Higgins_Final_IR+copy.pdf",
+        "titel": "KLA Investor Day 2026: Path to 2030 Target Model (Präsentation Finanzchef Bren Higgins)",
+        "datum": "2026-03-12"
+      }
+    },
+    {
+      "was": "Umsatz mit Prüfsystemen für Advanced Packaging im Kalenderjahr 2026 rund 1,1 Mrd. USD (mehr als 70 % Wachstum)",
+      "kategorie": "ki",
+      "kennzahl": "Umsatz Advanced-Packaging-Prozesskontrolle",
+      "zielwert": "ca. 1,1 Mrd. USD",
+      "zahl": 1100000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Kalenderjahr 2025",
+      "status": "auf_kurs",
+      "status_grund": "Laut Brief an die Aktionäre vom 28.10.2026 ist KLA weiter auf Kurs für rund 1,1 Mrd. USD.",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1117/10679/letter_to_shareholders/KLA_Earnings_Shareholder_Letter_-_Q1_FY27.pdf",
+        "titel": "KLA Earnings Letter to Shareholders, September 2026 Quarter",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Umsatz im Dezember-Quartal 2026 (Q2 GJ2027) rund 4,7 Mrd. USD (plus/minus 0,2 Mrd.)",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q2 GJ2027",
+      "zielwert": "4,7 Mrd. USD +/- 0,2 Mrd.",
+      "zahl": 4700000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q1 GJ2027: 4,14 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Das Quartal endet am 31.12.2026, Zahlen kommen Ende Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/exhibit991earningsrelease0.htm",
+        "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im Dezember-Quartal 2026 rund 1,44 USD (plus/minus 0,11 USD)",
+      "kategorie": "gewinn",
+      "kennzahl": "Non-GAAP-EPS Q2 GJ2027",
+      "zielwert": "1,44 USD +/- 0,11 USD",
+      "zahl": 1.44,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "Q1 GJ2027: 1,22 USD",
+      "status": "unklar",
+      "status_grund": "Das Quartal endet am 31.12.2026, Zahlen kommen Ende Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/exhibit991earningsrelease0.htm",
+        "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Bereinigte Bruttomarge im Dezember-Quartal 2026 rund 62,5 % (plus/minus 1 Punkt)",
+      "kategorie": "marge",
+      "kennzahl": "Non-GAAP-Bruttomarge Q2 GJ2027",
+      "zielwert": "62,5 % +/- 1,0 Punkt",
+      "zahl": 62.5,
+      "einheit": "Prozent",
+      "zieljahr": 2026,
+      "ausgang": "Q1 GJ2027: 62,7 %",
+      "status": "unklar",
+      "status_grund": "Das Quartal endet am 31.12.2026, Zahlen kommen Ende Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/exhibit991earningsrelease0.htm",
+        "titel": "KLA Corporation Reports Fiscal 2027 First Quarter Results (8-K Exhibit 99.1)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Ausstoß von Treibhausgasen (Scope 1 und 2) bis 2030 halbieren, Basisjahr 2021",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1- und -2-Emissionen",
+      "zielwert": "-50 % gegenüber 2021",
+      "zahl": 50,
+      "einheit": "Prozent Minderung",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2021",
+      "status": "unklar",
+      "status_grund": "Der Jahresbericht nennt das Ziel und einen Ökostrom-Vertrag, aber keinen aktuellen Fortschritts-Wert.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+        "titel": "KLA Form 10-K, Geschäftsjahr bis 30.06.2026",
+        "datum": "2026-08-06"
+      }
+    },
+    {
+      "was": "Bis 2030 weltweit 100 % Ökostrom nutzen",
+      "kategorie": "klima",
+      "kennzahl": "Anteil erneuerbarer Strom",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "Prozent",
+      "zieljahr": 2030,
+      "ausgang": "keine Angabe",
+      "status": "unklar",
+      "status_grund": "Ein Stromvertrag mit Herkunftsnachweisen soll helfen, eine Fortschritts-Zahl fehlt im Jahresbericht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+        "titel": "KLA Form 10-K, Geschäftsjahr bis 30.06.2026",
+        "datum": "2026-08-06"
+      }
+    },
+    {
+      "was": "Ausstoß durch verkaufte Geräte (Scope 3) bis 2030 um 52 % je Milliarde geprüfter Transistoren senken, Basisjahr 2021",
+      "kategorie": "klima",
+      "kennzahl": "Scope-3-Emissionen aus Nutzung verkaufter Produkte (je Mrd. Transistoren)",
+      "zielwert": "-52 % gegenüber 2021",
+      "zahl": 52,
+      "einheit": "Prozent Minderung",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2021",
+      "status": "unklar",
+      "status_grund": "Kein aktueller Fortschritts-Wert im Jahresbericht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+        "titel": "KLA Form 10-K, Geschäftsjahr bis 30.06.2026",
+        "datum": "2026-08-06"
+      }
+    },
+    {
+      "was": "Netto null Treibhausgase aus eigenem Betrieb und Strom (Scope 1 und 2) bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1- und -2-Emissionen netto",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": "keine Angabe",
+      "status": "unklar",
+      "status_grund": "Langfristiges Ziel, kein Zwischenstand veröffentlicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+        "titel": "KLA Form 10-K, Geschäftsjahr bis 30.06.2026",
+        "datum": "2026-08-06"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 8810000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "noch verfügbar am 30.09.2026, ohne Enddatum",
+      "text": "Für Aktienrückkäufe sind noch 8,81 Mrd. USD genehmigt; im März 2026 kamen 7,00 Mrd. USD dazu.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+        "titel": "KLA Form 10-Q, Quartal bis 30.09.2026",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "zahlen",
+      "was": "Zahlen für das Dezember-Quartal 2026 (Q2 GJ2027) mit Ausblick auf 2027 – laut KLA Ende Januar 2027",
+      "quelle": {
+        "url": "https://d1io3yog0oux5.cloudfront.net/_188dfffe948655771a9ebb5f1b53c52e/klatencor/db/1117/10679/letter_to_shareholders/KLA_Earnings_Shareholder_Letter_-_Q1_FY27.pdf",
+        "titel": "KLA Earnings Letter to Shareholders, September 2026 Quarter",
+        "datum": "2026-10-28"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "SG",
+      "ort": "Ang Mo Kio, Singapur (Gebäude 22B)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Gebäude 22B mit rund 210.000 Quadratfuß Fertigungsfläche und Reinräumen eröffnet; zusammen mit 22A rund 420.000 Quadratfuß.",
+      "quelle": {
+        "url": "https://ir.kla.com/news-events/press-releases/detail/526/kla-celebrates-building-22b-opening-in-singapore-and",
+        "titel": "KLA celebrates Building 22B opening in Singapore and outlines plans for further expansion",
+        "datum": "2026-11-20"
+      }
+    },
+    {
+      "land": "SG",
+      "ort": "Singapur (weitere Ausbau-Stufe)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "KLA plant eine weitere Ausbau-Stufe in Singapur; Grundstück und Genehmigungen sind noch nicht endgültig.",
+      "quelle": {
+        "url": "https://ir.kla.com/news-events/press-releases/detail/526/kla-celebrates-building-22b-opening-in-singapore-and",
+        "titel": "KLA celebrates Building 22B opening in Singapore and outlines plans for further expansion",
+        "datum": "2026-11-20"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle sechs Quellen geöffnet, Zahlen bestätigt. Korrigiert: unteres Ende der Spannen bei Umsatzwachstum, operativer Marge, Service-Wachstum und Verschuldungsgrad.",
+    "gestrichen": [
+      "Geld-Plan: 710 Mio. USD Betriebskosten im Dezember-Quartal 2026 – Quartal fast vorbei, enthält auch Verwaltung und Vertrieb, keine reine Forschung"
+    ]
+  }
+}

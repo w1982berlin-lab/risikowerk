@@ -8,7 +8,7 @@
       "kategorie": "umsatz",
       "kennzahl": "Organisches Umsatzwachstum",
       "zielwert": "+1 % bis +3 %",
-      "zahl": 3,
+      "zahl": 1,
       "einheit": "%",
       "zieljahr": 2027,
       "ausgang": "Geschäftsjahr 2026 als Basis",
@@ -25,7 +25,7 @@
       "kategorie": "gewinn",
       "kennzahl": "Core EPS",
       "zielwert": "6,89–7,11 USD",
-      "zahl": 7.11,
+      "zahl": 6.89,
       "einheit": "USD je Aktie",
       "zieljahr": 2027,
       "ausgang": "6,89 USD im Geschäftsjahr 2026",
@@ -42,7 +42,7 @@
       "kategorie": "sonstiges",
       "kennzahl": "Free-Cashflow-Produktivität",
       "zielwert": "85–90 %",
-      "zahl": 90,
+      "zahl": 85,
       "einheit": "%",
       "zieljahr": 2027,
       "ausgang": null,
@@ -149,19 +149,6 @@
         "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
         "datum": "2026-10-22"
       }
-    },
-    {
-      "art": "investitionen",
-      "betrag": null,
-      "waehrung": "USD",
-      "jahr": 2027,
-      "zeitraum": "Geschäftsjahr 2027 (Juli 2026 bis Juni 2027)",
-      "text": "Investitionen sollen 4,5 bis 5,5 % des Umsatzes im Geschäftsjahr 2027 betragen; einen festen Betrag nennt P&G nicht.",
-      "quelle": {
-        "url": "https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/default.aspx",
-        "titel": "P&G Announces Fiscal Year 2027 First Quarter Results",
-        "datum": "2026-10-22"
-      }
     }
   ],
   "termine": [
@@ -179,9 +166,11 @@
   ],
   "standorte": [],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, alle Zahlen im Text gefunden. Bei drei Spannen das untere Ende eingetragen.",
+    "gestrichen": [
+      "Investitionen sollen 4,5 bis 5,5 % des Umsatzes im Geschäftsjahr 2027 betragen; einen festen Betrag nennt P&G nicht. – P&G nennt keinen festen Betrag, nur 4,5 bis 5,5 % des Umsatzes"
+    ]
   }
 }

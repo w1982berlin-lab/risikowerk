@@ -1,0 +1,408 @@
+{
+  "ticker": "MUV2.DE",
+  "name": "Munich Re (Münchener Rück)",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Ambition 2030: Eigenkapitalrendite über 18 % bis Ende 2030",
+      "kategorie": "rendite",
+      "kennzahl": "Eigenkapitalrendite (RoE)",
+      "zielwert": "über 18 %",
+      "zahl": 18,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Strategie vom Dezember 2025",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. bis 3. Quartal 2026 lag die aufs Jahr gerechnete Eigenkapitalrendite bei 21,9 %, also über dem Ziel.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-10.html",
+        "titel": "Munich Re announces new Ambition 2030 multi-year strategy and 2026 financial targets",
+        "datum": "2025-12-10"
+      }
+    },
+    {
+      "was": "Ambition 2030: Gewinn je Aktie im Schnitt jedes Jahr um mehr als 8 % steigern",
+      "kategorie": "gewinn",
+      "kennzahl": "Wachstum Gewinn je Aktie (Durchschnitt pro Jahr)",
+      "zielwert": "über 8 % pro Jahr",
+      "zahl": 8,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Nettogewinn 6,1 Mrd. Euro im Jahr 2025",
+      "status": "auf_kurs",
+      "status_grund": "Munich Re erwartet 2026 einen Gewinn von 6,6 Mrd. Euro (2025: 6,1 Mrd. Euro) und sieht sich auf gutem Weg zu den Zielen von Ambition 2030.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-10.html",
+        "titel": "Munich Re announces new Ambition 2030 multi-year strategy and 2026 financial targets",
+        "datum": "2025-12-10"
+      }
+    },
+    {
+      "was": "Ambition 2030: jedes Jahr mehr als 80 % des Gewinns als Dividende und Aktienrückkauf an die Aktionäre geben",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Gesamt-Ausschüttungsquote (Dividende + Rückkauf / Nettogewinn)",
+      "zielwert": "über 80 % pro Jahr",
+      "zahl": 80,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Munich Re kauft bis zur Hauptversammlung im April 2027 Aktien für bis zu 2,25 Mrd. Euro zurück.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2025/media-release-2025-12-10.html",
+        "titel": "Munich Re announces new Ambition 2030 multi-year strategy and 2026 financial targets",
+        "datum": "2025-12-10"
+      }
+    },
+    {
+      "was": "Ambition 2030: Solvenzquote über 200 % halten",
+      "kategorie": "sonstiges",
+      "kennzahl": "Solvenzquote (Solvency II)",
+      "zielwert": "über 200 %",
+      "zahl": 200,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "298 % am 31.12.2025",
+      "status": "auf_kurs",
+      "status_grund": "Die Solvenzquote lag am 30.9.2026 bei 301 % und damit weit über dem Ziel.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+        "titel": "Quarterly statement: Munich Re expands its business and raises its profit target to €6.6bn",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Ambition 2030: jährliche Kosteneinsparungen auf rund 600 Mio. Euro steigern",
+      "kategorie": "marge",
+      "kennzahl": "Jährliche Kosteneinsparungen",
+      "zielwert": "rund 600 Mio. Euro pro Jahr",
+      "zahl": 600000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Munich Re nennt auf der Strategieseite keinen Zwischenstand zu den Einsparungen.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/about-munich-re/munich-re-group-ambition-2030.html",
+        "titel": "Our Strategy – Munich Re Group Ambition 2030",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Ambition 2030: Anteil von Leben/Gesundheit-Rückversicherung, Spezialversicherung (GSI) und ERGO am Gewinn auf rund 60 % erhöhen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Anteil weniger zyklischer Bereiche am Nettogewinn",
+      "zielwert": "rund 60 %",
+      "zahl": 60,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "rund 50 % (heute laut Strategie)",
+      "status": "unklar",
+      "status_grund": "Ausgangswert rund 50 %; für 2027 plant Munich Re mehr Gewinn in Leben/Gesundheit und bei ERGO, weniger in der Schaden-Rückversicherung.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/about-munich-re/munich-re-group-ambition-2030.html",
+        "titel": "Our Strategy – Munich Re Group Ambition 2030",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Ambition 2030: Umsatz der Rückversicherung von 48 bis 57 Mrd. Euro bis 2030",
+      "kategorie": "umsatz",
+      "kennzahl": "Versicherungsumsatz Rückversicherung",
+      "zielwert": "48–57 Mrd. Euro",
+      "zahl": 48000000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "Ziel 2026: 38 Mrd. Euro, Ziel 2027: 40 Mrd. Euro",
+      "status": "unklar",
+      "status_grund": "Für 2027 plant Munich Re 40 Mrd. Euro Umsatz in der Rückversicherung; bis 2030 ist noch ein großer Schritt nötig.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/about-munich-re/munich-re-group-ambition-2030.html",
+        "titel": "Our Strategy – Munich Re Group Ambition 2030",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Ambition 2030: ERGO-Umsatz von 26 bis 30 Mrd. Euro und Eigenkapitalrendite über 18 % bis 2030",
+      "kategorie": "umsatz",
+      "kennzahl": "Versicherungsumsatz ERGO",
+      "zielwert": "26–30 Mrd. Euro",
+      "zahl": 26000000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "Ziel 2027: 25 Mrd. Euro",
+      "status": "auf_kurs",
+      "status_grund": "ERGO soll schon 2027 rund 25 Mrd. Euro Umsatz erreichen (Ziel 2026: 24 Mrd. Euro).",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/about-munich-re/munich-re-group-ambition-2030.html",
+        "titel": "Our Strategy – Munich Re Group Ambition 2030",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Ambition 2030: Schaden-Kosten-Quote in der Schaden-Rückversicherung von 79 bis 83 % bis 2030",
+      "kategorie": "marge",
+      "kennzahl": "Combined Ratio Schaden/Unfall-Rückversicherung",
+      "zielwert": "79–83 %",
+      "zahl": 79,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "ursprüngliches Ziel 2025: 79 %",
+      "status": "unklar",
+      "status_grund": "Für 2027 plant Munich Re eine Quote unter 84 %, also knapp über dem Zielband.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/about-munich-re/munich-re-group-ambition-2030.html",
+        "titel": "Our Strategy – Munich Re Group Ambition 2030",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Nettogewinn von 6,6 Mrd. Euro im Jahr 2026 (angehoben von 6,3 Mrd. Euro)",
+      "kategorie": "gewinn",
+      "kennzahl": "IFRS-Konzernergebnis",
+      "zielwert": "6,6 Mrd. Euro",
+      "zahl": 6600000000,
+      "einheit": "EUR",
+      "zieljahr": 2026,
+      "ausgang": "vorher 6,3 Mrd. Euro geplant",
+      "status": "auf_kurs",
+      "status_grund": "Nach neun Monaten lag der Gewinn schon bei 5,7 Mrd. Euro.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/quarterly-statement-3-2026.html",
+        "titel": "Quarterly statement: Munich Re expands its business and raises its profit target to €6.6bn",
+        "datum": "2026-11-12"
+      }
+    },
+    {
+      "was": "Nettogewinn von 6,4 Mrd. Euro im Jahr 2027",
+      "kategorie": "gewinn",
+      "kennzahl": "IFRS-Konzernergebnis",
+      "zielwert": "6,4 Mrd. Euro",
+      "zahl": 6400000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2026: 6,6 Mrd. Euro (ursprünglich 6,3 Mrd. Euro)",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde am 10.12.2026 neu gesetzt; erste Zahlen für 2027 kommen am 12. Mai 2027.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "Versicherungsumsatz des Konzerns von 65 Mrd. Euro im Jahr 2027",
+      "kategorie": "umsatz",
+      "kennzahl": "Versicherungsumsatz (Insurance revenue)",
+      "zielwert": "65 Mrd. Euro",
+      "zahl": 65000000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "60,4 Mrd. Euro im Jahr 2025",
+      "status": "unklar",
+      "status_grund": "Neues Ziel vom 10.12.2026; der Umsatz lag 2025 bei 60,4 Mrd. Euro.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "Kapitalanlage-Rendite über 3,5 % im Jahr 2027",
+      "kategorie": "rendite",
+      "kennzahl": "Return on investment (Konzern)",
+      "zielwert": "über 3,5 %",
+      "zahl": 3.5,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "3,2 % im 3. Quartal 2026",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; im 3. Quartal 2026 lag die Rendite der Kapitalanlagen bei 3,2 %.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "Rückversicherung: Nettogewinn von 5,4 Mrd. Euro und Umsatz von 40 Mrd. Euro im Jahr 2027",
+      "kategorie": "gewinn",
+      "kennzahl": "Nettoergebnis Rückversicherung",
+      "zielwert": "5,4 Mrd. Euro",
+      "zahl": 5400000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2026: ebenfalls 5,4 Mrd. Euro",
+      "status": "unklar",
+      "status_grund": "Neues Ziel vom 10.12.2026, gleich hoch wie das Ziel für 2026.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "Schaden-Rückversicherung: Schaden-Kosten-Quote unter 84 % im Jahr 2027",
+      "kategorie": "marge",
+      "kennzahl": "Combined Ratio Schaden/Unfall-Rückversicherung",
+      "zielwert": "unter 84 %",
+      "zahl": 84,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "80,0 % im 3. Quartal 2026",
+      "status": "unklar",
+      "status_grund": "Munich Re rechnet wegen sinkender Preise mit schwächeren Ergebnissen in diesem Bereich; im 3. Quartal 2026 lag die Quote bei 80,0 %.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "Leben/Gesundheit-Rückversicherung: technisches Ergebnis von 2,1 Mrd. Euro im Jahr 2027",
+      "kategorie": "gewinn",
+      "kennzahl": "Total technical result Leben/Gesundheit",
+      "zielwert": "2,1 Mrd. Euro",
+      "zahl": 2100000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2026: 1,9 Mrd. Euro",
+      "status": "unklar",
+      "status_grund": "Neues Ziel vom 10.12.2026, höher als das Ziel für 2026.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "Global Specialty Insurance: Schaden-Kosten-Quote von 88 % im Jahr 2027",
+      "kategorie": "marge",
+      "kennzahl": "Combined Ratio GSI",
+      "zielwert": "88 %",
+      "zahl": 88,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2026: unter 90 %",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; im 3. Quartal 2026 lag die Quote bei 83,9 %.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "ERGO: Gewinnbeitrag von 1,0 Mrd. Euro und Umsatz von 25 Mrd. Euro im Jahr 2027",
+      "kategorie": "gewinn",
+      "kennzahl": "Ergebnisbeitrag ERGO",
+      "zielwert": "1,0 Mrd. Euro",
+      "zahl": 1000000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Ziel 2026: 0,9 Mrd. Euro",
+      "status": "unklar",
+      "status_grund": "Neues Ziel; nach neun Monaten 2026 hatte ERGO 819 Mio. Euro zum Gewinn beigetragen.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "was": "ERGO Deutschland und ERGO International: Schaden-Kosten-Quote von 89 % im Jahr 2027",
+      "kategorie": "marge",
+      "kennzahl": "Combined Ratio ERGO",
+      "zielwert": "89 %",
+      "zahl": 89,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "88,8 % (Deutschland) und 89,4 % (International) im 1.–3. Quartal 2026",
+      "status": "unklar",
+      "status_grund": "Gleiches Ziel wie 2026; nach neun Monaten 2026 lagen beide Bereiche etwa beim Zielwert.",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/media-relations/media-information-and-corporate-news/media-information/2026/media-release-2026-12-10.html",
+        "titel": "Munich Re sets elevated profit target of €6.4bn for 2027",
+        "datum": "2026-12-10"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-02-25",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Bilanzpressekonferenz: Jahreszahlen 2026",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "titel": "Event calendar – Munich Re Investor Relations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-03-18",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Geschäftsbericht 2026 (Konzern und Gesellschaft)",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "titel": "Event calendar – Munich Re Investor Relations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-29",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027 (auch Ende des laufenden Aktienrückkaufs)",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "titel": "Event calendar – Munich Re Investor Relations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-05-12",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Quartalsmitteilung zum 31. März 2027",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "titel": "Event calendar – Munich Re Investor Relations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-08-10",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Halbjahresfinanzbericht zum 30. Juni 2027",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "titel": "Event calendar – Munich Re Investor Relations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-11-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Quartalsmitteilung zum 30. September 2027",
+      "quelle": {
+        "url": "https://www.munichre.com/en/company/investors/event-calendar.html",
+        "titel": "Event calendar – Munich Re Investor Relations",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle sechs Quellen geöffnet, Zahlen und Termine bestätigt. Korrigiert: unteres Ende der Spannen bei Umsatz Rückversicherung, Umsatz ERGO und Schaden-Kosten-Quote 2030.",
+    "gestrichen": [
+      "Geld-Plan: Aktienrückkauf bis zu 2,25 Mrd. EUR bis April 2027 – läuft seit 29.4.2026, zwei Tranchen sind schon gekauft, verbleibender Betrag nicht genannt"
+    ]
+  }
+}

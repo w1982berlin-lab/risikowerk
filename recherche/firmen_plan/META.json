@@ -1,321 +1,321 @@
 {
- "ticker": "META",
- "name": "Meta Platforms",
- "stand": "2026-12-29",
- "ziele": [
-  {
-   "was": "Verlust der Sparte Reality Labs 2026 auf 18 bis 19 Mrd. Dollar senken",
-   "kategorie": "gewinn",
-   "kennzahl": "Betriebsverlust Reality Labs",
-   "zielwert": "18–19 Mrd. USD",
-   "zahl": 18000000000,
-   "einheit": "USD",
-   "zieljahr": 2026,
-   "ausgang": "Verlust 2025 höher (laut Meta: Rückgang gegenüber 2025)",
-   "status": "auf_kurs",
-   "status_grund": "Meta hat die Spanne im Oktober 2026 nach dem 3. Quartal bestätigt (\"now expect\").",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
-    "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-21"
-   }
-  },
-  {
-   "was": "Betriebsgewinn 2026 über dem von 2025 (ohne die Rechtskosten von 9,9 Mrd. Dollar)",
-   "kategorie": "gewinn",
-   "kennzahl": "Betriebsgewinn ohne Sonderlast",
-   "zielwert": "höher als 2025",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2026,
-   "ausgang": "Betriebsgewinn 2025",
-   "status": "auf_kurs",
-   "status_grund": "Im 3. Quartal hätte der Betriebsgewinn ohne die Rechtskosten 22,88 Mrd. Dollar betragen; Meta hält am Ziel fest.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
-    "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-21"
-   }
-  },
-  {
-   "was": "Umsatz im 4. Quartal 2026 von 73 bis 76 Mrd. Dollar",
-   "kategorie": "umsatz",
-   "kennzahl": "Quartalsumsatz Q4 2026",
-   "zielwert": "73–76 Mrd. USD",
-   "zahl": 73000000000,
-   "einheit": "USD",
-   "zieljahr": 2026,
-   "ausgang": "Q3 2026: 64,6 Mrd. Dollar (+26 %)",
-   "status": "unklar",
-   "status_grund": "Die Zahlen für das 4. Quartal kommen erst Ende Januar 2027.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
-    "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-21"
-   }
-  },
-  {
-   "was": "Gesamtkosten 2026 von 175 bis 179 Mrd. Dollar (inkl. Rechtskosten)",
-   "kategorie": "sonstiges",
-   "kennzahl": "Gesamtkosten 2026",
-   "zielwert": "175–179 Mrd. USD",
-   "zahl": 175000000000,
-   "einheit": "USD",
-   "zieljahr": 2026,
-   "ausgang": "Prognose wegen 9,9 Mrd. Dollar Rechtskosten angehoben",
-   "status": "unklar",
-   "status_grund": "Die Kostenprognose wurde im Oktober 2026 erhöht; Endzahl kommt Ende Januar 2027.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
-    "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-21"
-   }
-  },
-  {
-   "was": "Netto-Null-Emissionen in der gesamten Wertschöpfungskette",
-   "kategorie": "klima",
-   "kennzahl": "CO2-Emissionen Wertschöpfungskette",
-   "zielwert": "netto null",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2030,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle; KI-Rechenzentren erhöhen den Strombedarf stark.",
-   "quelle": {
-    "url": "https://sustainability.atmeta.com/",
-    "titel": "Meta Sustainability – Goals",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "Wasser-positiv: mehr Wasser zurückgeben als verbraucht",
-   "kategorie": "klima",
-   "kennzahl": "Wasserbilanz",
-   "zielwert": "positiv",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2030,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
-   "quelle": {
-    "url": "https://sustainability.atmeta.com/",
-    "titel": "Meta Sustainability – Goals",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "Scope-1- und Scope-2-Emissionen um 42 % senken (Basis 2021)",
-   "kategorie": "klima",
-   "kennzahl": "Scope 1+2 Emissionen",
-   "zielwert": "-42 %",
-   "zahl": 42,
-   "einheit": "%",
-   "zieljahr": 2031,
-   "ausgang": "Basisjahr 2021",
-   "status": "unklar",
-   "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
-   "quelle": {
-    "url": "https://sustainability.atmeta.com/",
-    "titel": "Meta Sustainability – Goals",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "Scope-3-Emissionen nicht über dem Wert von 2021",
-   "kategorie": "klima",
-   "kennzahl": "Scope 3 Emissionen",
-   "zielwert": "≤ Stand 2021",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2031,
-   "ausgang": "Basisjahr 2021",
-   "status": "unklar",
-   "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
-   "quelle": {
-    "url": "https://sustainability.atmeta.com/",
-    "titel": "Meta Sustainability – Goals",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "was": "Mindestens zwei Drittel der Lieferanten setzen wissenschaftsbasierte Klimaziele",
-   "kategorie": "klima",
-   "kennzahl": "Anteil Lieferanten mit Klimazielen",
-   "zielwert": "≥ 2/3",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2026,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Frist endet Ende 2026; Ergebnis noch nicht veröffentlicht.",
-   "quelle": {
-    "url": "https://sustainability.atmeta.com/",
-    "titel": "Meta Sustainability – Goals",
-    "datum": "2026-12-29"
-   }
+  "ticker": "META",
+  "name": "Meta Platforms",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Verlust der Sparte Reality Labs 2026 auf 18 bis 19 Mrd. Dollar senken",
+      "kategorie": "gewinn",
+      "kennzahl": "Betriebsverlust Reality Labs",
+      "zielwert": "18–19 Mrd. USD",
+      "zahl": 18000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Verlust 2025 höher (laut Meta: Rückgang gegenüber 2025)",
+      "status": "auf_kurs",
+      "status_grund": "Meta hat die Spanne im Oktober 2026 nach dem 3. Quartal bestätigt (\"now expect\").",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+        "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Betriebsgewinn 2026 über dem von 2025 (ohne die Rechtskosten von 9,9 Mrd. Dollar)",
+      "kategorie": "gewinn",
+      "kennzahl": "Betriebsgewinn ohne Sonderlast",
+      "zielwert": "höher als 2025",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": "Betriebsgewinn 2025",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal hätte der Betriebsgewinn ohne die Rechtskosten 22,88 Mrd. Dollar betragen; Meta hält am Ziel fest.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+        "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Umsatz im 4. Quartal 2026 von 73 bis 76 Mrd. Dollar",
+      "kategorie": "umsatz",
+      "kennzahl": "Quartalsumsatz Q4 2026",
+      "zielwert": "73–76 Mrd. USD",
+      "zahl": 73000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 64,6 Mrd. Dollar (+26 %)",
+      "status": "unklar",
+      "status_grund": "Die Zahlen für das 4. Quartal kommen erst Ende Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+        "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Gesamtkosten 2026 von 175 bis 179 Mrd. Dollar (inkl. Rechtskosten)",
+      "kategorie": "sonstiges",
+      "kennzahl": "Gesamtkosten 2026",
+      "zielwert": "175–179 Mrd. USD",
+      "zahl": 175000000000,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Prognose wegen 9,9 Mrd. Dollar Rechtskosten angehoben",
+      "status": "unklar",
+      "status_grund": "Die Kostenprognose wurde im Oktober 2026 erhöht; Endzahl kommt Ende Januar 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+        "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen in der gesamten Wertschöpfungskette",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Emissionen Wertschöpfungskette",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle; KI-Rechenzentren erhöhen den Strombedarf stark.",
+      "quelle": {
+        "url": "https://sustainability.atmeta.com/",
+        "titel": "Meta Sustainability – Goals",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Wasser-positiv: mehr Wasser zurückgeben als verbraucht",
+      "kategorie": "klima",
+      "kennzahl": "Wasserbilanz",
+      "zielwert": "positiv",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
+      "quelle": {
+        "url": "https://sustainability.atmeta.com/",
+        "titel": "Meta Sustainability – Goals",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Scope-1- und Scope-2-Emissionen um 42 % senken (Basis 2021)",
+      "kategorie": "klima",
+      "kennzahl": "Scope 1+2 Emissionen",
+      "zielwert": "-42 %",
+      "zahl": 42,
+      "einheit": "%",
+      "zieljahr": 2031,
+      "ausgang": "Basisjahr 2021",
+      "status": "unklar",
+      "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
+      "quelle": {
+        "url": "https://sustainability.atmeta.com/",
+        "titel": "Meta Sustainability – Goals",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Scope-3-Emissionen nicht über dem Wert von 2021",
+      "kategorie": "klima",
+      "kennzahl": "Scope 3 Emissionen",
+      "zielwert": "≤ Stand 2021",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2031,
+      "ausgang": "Basisjahr 2021",
+      "status": "unklar",
+      "status_grund": "Keine aktuelle Fortschrittszahl in der geöffneten Quelle.",
+      "quelle": {
+        "url": "https://sustainability.atmeta.com/",
+        "titel": "Meta Sustainability – Goals",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "was": "Mindestens zwei Drittel der Lieferanten setzen wissenschaftsbasierte Klimaziele",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Lieferanten mit Klimazielen",
+      "zielwert": "≥ 2/3",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2026,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Frist endet Ende 2026; Ergebnis noch nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://sustainability.atmeta.com/",
+        "titel": "Meta Sustainability – Goals",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 135000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Meta plant 2026 Investitionen (inkl. Finanzierungsleasing) von 135 bis 145 Mrd. Dollar; für 2027 will Meta weiter 'aggressiv' investieren, Zahl noch offen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+        "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 25030000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "ohne Ablaufdatum",
+      "text": "Für Aktienrückkäufe sind noch 25,03 Mrd. Dollar genehmigt; 2026 (bis September) hat Meta keine Aktien zurückgekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+        "titel": "Meta Platforms Form 10-Q, Quartal bis 30.09.2026",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-19",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Neue Satzung mit stimmrechtslosen C-Aktien wird wirksam (Aktien-Dividende wirkt wie ein 2:1-Aktiensplit; wegen einer Klage vorerst ausgesetzt)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+        "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "datum": "2027-04-19",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Prozessbeginn in Delaware: Aktionärsklage gegen die neuen C-Aktien",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+        "titel": "Meta Platforms Form 8-K (Item 8.01, Class-C-Klage)",
+        "datum": "2026-11-23"
+      }
+    },
+    {
+      "datum": "2027-06-30",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Frist: Verzicht von Zuckerberg auf schnelle Auszahlung der C-Aktien-Dividende endet spätestens",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+        "titel": "Meta Platforms Form 8-K (Item 8.01, Class-C-Klage)",
+        "datum": "2026-11-23"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Richland Parish, Louisiana (Hyperion)",
+      "art": "rechenzentrum",
+      "betrag": 50000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "status": "im_bau",
+      "text": "Größtes KI-Rechenzentrum von Meta: über 50 Mrd. Dollar, 5 Gigawatt Rechenleistung für den KI-Cluster Hyperion.",
+      "quelle": {
+        "url": "https://datacenters.atmeta.com/asset/richland-parish-data-center-info-sheet/",
+        "titel": "Meta Richland Parish Data Center – Info Sheet",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "land": "CA",
+      "ort": "Sturgeon County, Alberta",
+      "art": "rechenzentrum",
+      "betrag": 13000000000,
+      "waehrung": "CAD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Neues Rechenzentrum in Kanada, über 13 Mrd. kanadische Dollar, Baubeginn 2026.",
+      "quelle": {
+        "url": "https://datacenters.atmeta.com/all-locations/",
+        "titel": "Meta Data Centers – All Locations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Lebanon, Indiana",
+      "art": "rechenzentrum",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Neues Rechenzentrum in Indiana, über 10 Mrd. Dollar, Baubeginn 2026.",
+      "quelle": {
+        "url": "https://datacenters.atmeta.com/all-locations/",
+        "titel": "Meta Data Centers – All Locations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "El Paso, Texas",
+      "art": "rechenzentrum",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Neues Rechenzentrum in Texas, über 10 Mrd. Dollar, Baubeginn 2025.",
+      "quelle": {
+        "url": "https://datacenters.atmeta.com/all-locations/",
+        "titel": "Meta Data Centers – All Locations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Beaver Dam, Wisconsin",
+      "art": "rechenzentrum",
+      "betrag": 1000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Rechenzentrum für über 1 Mrd. Dollar, Baubeginn 2025.",
+      "quelle": {
+        "url": "https://datacenters.atmeta.com/all-locations/",
+        "titel": "Meta Data Centers – All Locations",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Bowling Green, Ohio",
+      "art": "rechenzentrum",
+      "betrag": 800000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Rechenzentrum für über 800 Mio. Dollar, Baubeginn 2025.",
+      "quelle": {
+        "url": "https://datacenters.atmeta.com/all-locations/",
+        "titel": "Meta Data Centers – All Locations",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet (SEC-Zahlen Q3 2026, 10-Q, 8-K, Klima-Seite, Rechenzentrums-Seiten); alle Zahlen, Jahre und Termine bestätigt, keine Korrektur nötig.",
+    "gestrichen": []
   }
- ],
- "geld": [
-  {
-   "art": "investitionen",
-   "betrag": 135000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "Geschäftsjahr 2026",
-   "text": "Meta plant 2026 Investitionen (inkl. Finanzierungsleasing) von 135 bis 145 Mrd. Dollar; für 2027 will Meta weiter 'aggressiv' investieren, Zahl noch offen.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
-    "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-21"
-   }
-  },
-  {
-   "art": "rueckkauf",
-   "betrag": 25030000000,
-   "waehrung": "USD",
-   "jahr": null,
-   "zeitraum": "ohne Ablaufdatum",
-   "text": "Für Aktienrückkäufe sind noch 25,03 Mrd. Dollar genehmigt; 2026 (bis September) hat Meta keine Aktien zurückgekauft.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
-    "titel": "Meta Platforms Form 10-Q, Quartal bis 30.09.2026",
-    "datum": "2026-10-22"
-   }
-  }
- ],
- "termine": [
-  {
-   "datum": "2027-01-19",
-   "genau": true,
-   "art": "sonstiges",
-   "was": "Neue Satzung mit stimmrechtslosen C-Aktien wird wirksam (Aktien-Dividende wirkt wie ein 2:1-Aktiensplit; wegen einer Klage vorerst ausgesetzt)",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
-    "titel": "Meta Reports Third Quarter 2026 Results (SEC 8-K Exhibit 99.1)",
-    "datum": "2026-10-21"
-   }
-  },
-  {
-   "datum": "2027-04-19",
-   "genau": true,
-   "art": "sonstiges",
-   "was": "Prozessbeginn in Delaware: Aktionärsklage gegen die neuen C-Aktien",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
-    "titel": "Meta Platforms Form 8-K (Item 8.01, Class-C-Klage)",
-    "datum": "2026-11-23"
-   }
-  },
-  {
-   "datum": "2027-06-30",
-   "genau": true,
-   "art": "sonstiges",
-   "was": "Frist: Verzicht von Zuckerberg auf schnelle Auszahlung der C-Aktien-Dividende endet spätestens",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
-    "titel": "Meta Platforms Form 8-K (Item 8.01, Class-C-Klage)",
-    "datum": "2026-11-23"
-   }
-  }
- ],
- "standorte": [
-  {
-   "land": "US",
-   "ort": "Richland Parish, Louisiana (Hyperion)",
-   "art": "rechenzentrum",
-   "betrag": 50000000000,
-   "waehrung": "USD",
-   "jahr": null,
-   "status": "im_bau",
-   "text": "Größtes KI-Rechenzentrum von Meta: über 50 Mrd. Dollar, 5 Gigawatt Rechenleistung für den KI-Cluster Hyperion.",
-   "quelle": {
-    "url": "https://datacenters.atmeta.com/asset/richland-parish-data-center-info-sheet/",
-    "titel": "Meta Richland Parish Data Center – Info Sheet",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "land": "CA",
-   "ort": "Sturgeon County, Alberta",
-   "art": "rechenzentrum",
-   "betrag": 13000000000,
-   "waehrung": "CAD",
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Neues Rechenzentrum in Kanada, über 13 Mrd. kanadische Dollar, Baubeginn 2026.",
-   "quelle": {
-    "url": "https://datacenters.atmeta.com/all-locations/",
-    "titel": "Meta Data Centers – All Locations",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Lebanon, Indiana",
-   "art": "rechenzentrum",
-   "betrag": 10000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Neues Rechenzentrum in Indiana, über 10 Mrd. Dollar, Baubeginn 2026.",
-   "quelle": {
-    "url": "https://datacenters.atmeta.com/all-locations/",
-    "titel": "Meta Data Centers – All Locations",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "El Paso, Texas",
-   "art": "rechenzentrum",
-   "betrag": 10000000000,
-   "waehrung": "USD",
-   "jahr": 2025,
-   "status": "im_bau",
-   "text": "Neues Rechenzentrum in Texas, über 10 Mrd. Dollar, Baubeginn 2025.",
-   "quelle": {
-    "url": "https://datacenters.atmeta.com/all-locations/",
-    "titel": "Meta Data Centers – All Locations",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Beaver Dam, Wisconsin",
-   "art": "rechenzentrum",
-   "betrag": 1000000000,
-   "waehrung": "USD",
-   "jahr": 2025,
-   "status": "im_bau",
-   "text": "Rechenzentrum für über 1 Mrd. Dollar, Baubeginn 2025.",
-   "quelle": {
-    "url": "https://datacenters.atmeta.com/all-locations/",
-    "titel": "Meta Data Centers – All Locations",
-    "datum": "2026-12-29"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Bowling Green, Ohio",
-   "art": "rechenzentrum",
-   "betrag": 800000000,
-   "waehrung": "USD",
-   "jahr": 2025,
-   "status": "im_bau",
-   "text": "Rechenzentrum für über 800 Mio. Dollar, Baubeginn 2025.",
-   "quelle": {
-    "url": "https://datacenters.atmeta.com/all-locations/",
-    "titel": "Meta Data Centers – All Locations",
-    "datum": "2026-12-29"
-   }
-  }
- ],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

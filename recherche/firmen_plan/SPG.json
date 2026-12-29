@@ -1,0 +1,49 @@
+{
+  "ticker": "SPG",
+  "name": "Simon Property Group",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Real-Estate-FFO je Aktie 2026 von 13,30 bis 13,40 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Real Estate FFO je Aktie 2026",
+      "zielwert": "13,30–13,40 USD",
+      "zahl": 13.3,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "erste neun Monate 2026: 9,82 USD; vorherige Prognose 13,20–13,30 USD",
+      "status": "auf_kurs",
+      "status_grund": "Simon hob die Prognose am 5.11.2026 um 0,10 USD an; Mieten, Vermietung und Besucherzahlen stiegen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926123325/tm2627777d2_ex99-1.htm",
+        "titel": "Simon Reports Third Quarter 2026 Results, Increases Guidance for Full Year 2026 Real Estate FFO Per Share and Raises Quarterly Dividend (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 280758000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Für Umbauprojekte plant Simon im Jahr 2027 Investitionen von rund 280,8 Mio. USD (Firmenanteil).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926123325/tm2627777d2_ex99-1.htm",
+        "titel": "Simon Reports Third Quarter 2026 Results (8-K Exhibit 99.1, Development Activity Summary)",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quelle geöffnet, Zahlen bestätigt. Ergänzt: Zahl beim FFO je Aktie.",
+    "gestrichen": [
+      "Ziel: 9 % Rendite der Umbauprojekte – kein Zieljahr genannt, 2027 war abgeleitet"
+    ]
+  }
+}

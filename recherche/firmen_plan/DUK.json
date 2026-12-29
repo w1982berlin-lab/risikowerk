@@ -1,0 +1,159 @@
+{
+  "ticker": "DUK",
+  "name": "Duke Energy",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 6,70 bis 6,80 USD (eher am oberen Ende)",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigtes EPS 2026",
+      "zielwert": "6,70–6,80 USD",
+      "zahl": 6.7,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2026,
+      "ausgang": "2025: 6,31 USD",
+      "status": "auf_kurs",
+      "status_grund": "Am 5.11.2026 hat Duke die Spanne eingeengt und erwartet nach starken drei Quartalen ein Ergebnis nahe dem oberen Ende.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+        "titel": "Duke Energy reports third-quarter 2026 financial results (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Bereinigten Gewinn je Aktie bis 2030 jedes Jahr um 5 bis 7 % steigern (ab 2028 in der oberen Hälfte)",
+      "kategorie": "gewinn",
+      "kennzahl": "EPS-Wachstum pro Jahr bis 2030",
+      "zielwert": "5–7 % pro Jahr (Basis 6,30 USD für 2025)",
+      "zahl": 5,
+      "einheit": "Prozent pro Jahr",
+      "zieljahr": 2030,
+      "ausgang": "Basis: Mitte der Prognose 2025 = 6,30 USD",
+      "status": "auf_kurs",
+      "status_grund": "Das Ziel wurde am 5.11.2026 bestätigt; 2026 liegt die Prognose bei 6,70–6,80 USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+        "titel": "Duke Energy reports third-quarter 2026 financial results (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Rekord-Kraftwerksbau: 16 Gigawatt neue Leistung bis 2031",
+      "kategorie": "produktion",
+      "kennzahl": "Neue Erzeugungsleistung",
+      "zielwert": "16 GW",
+      "zahl": 16,
+      "einheit": "Gigawatt",
+      "zieljahr": 2031,
+      "ausgang": "2025: Baustart für 5 GW",
+      "status": "auf_kurs",
+      "status_grund": "Laut Zahlen vom 5.11.2026 läuft der Bau; mehrere neue Gaskraftwerke haben 2026 ihre Genehmigungen bekommen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000048/er-20260930xearningsreleas.htm",
+        "titel": "Duke Energy reports third-quarter 2026 financial results (8-K Exhibit 99.1)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Ertragsbasis (Rate Base) bis 2030 um 9,6 % pro Jahr wachsen lassen",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Ertragsbasis",
+      "zielwert": "9,6 % pro Jahr",
+      "zahl": 9.6,
+      "einheit": "Prozent pro Jahr",
+      "zieljahr": 2030,
+      "ausgang": "Plan vom Februar 2026",
+      "status": "unklar",
+      "status_grund": "Duke nennt im Jahresverlauf keine neue Zahl zur Ertragsbasis.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000007/er-20251231xearningsreleas.htm",
+        "titel": "Duke Energy reports fourth-quarter and full-year 2025 financial results (8-K Exhibit 99.1)",
+        "datum": "2026-02-10"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 103000000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "zeitraum": "Fünfjahresplan 2026–2030",
+      "text": "Duke plant über fünf Jahre bis 2030 Investitionen von 103 Mrd. USD in Netze und Kraftwerke.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000007/er-20251231xearningsreleas.htm",
+        "titel": "Duke Energy reports fourth-quarter and full-year 2025 financial results (8-K Exhibit 99.1)",
+        "datum": "2026-02-10"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Anderson County, South Carolina",
+      "art": "energie",
+      "betrag": 3200000000,
+      "waehrung": "USD",
+      "jahr": 2030,
+      "status": "geplant",
+      "text": "Neues Gaskraftwerk (1.365 MW, wasserstofffähig), Kosten ca. 3,2 Mrd. USD; Baustart 2027, Betrieb bis Ende 2030.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+        "titel": "Duke Energy Quarterly Report Form 10-Q for quarter ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Person County (Roxboro), North Carolina",
+      "art": "energie",
+      "betrag": 2200000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Zweiter Gas-Kombiblock (1.360 MW) am Kraftwerk Roxboro, ca. 2,2 Mrd. USD; Bau läuft an beiden Blöcken, Betrieb bis Ende 2029.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+        "titel": "Duke Energy Quarterly Report Form 10-Q for quarter ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Cayuga, Indiana",
+      "art": "energie",
+      "betrag": 3300000000,
+      "waehrung": "USD",
+      "jahr": 2029,
+      "status": "im_bau",
+      "text": "Zwei Gas-Kombiblöcke (1.476 MW) ersetzen das alte Kohlekraftwerk, ca. 3,3 Mrd. USD; erster Block soll 2029 laufen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+        "titel": "Duke Energy Quarterly Report Form 10-Q for quarter ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Buck-Kraftwerk, North Carolina",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2029,
+      "status": "geplant",
+      "text": "Zwei neue Gasturbinen für Spitzenlast (ca. 850 MW); Baustart 2027 geplant, Betrieb bis Ende 2029, Genehmigung steht noch aus.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm",
+        "titel": "Duke Energy Quarterly Report Form 10-Q for quarter ended September 30, 2026",
+        "datum": "2026-11-05"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. Ergänzt: Zahl beim Gewinn je Aktie. Der Investitionsplan über 103 Mrd. USD enthält auch das fast abgelaufene Jahr 2026.",
+    "gestrichen": []
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "ticker": "DTE.DE",
+  "name": "Deutsche Telekom",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigten Gewinn je Aktie bis 2027 auf rund 2,50 EUR steigern (Kapitalmarkttag 2024)",
+      "kategorie": "gewinn",
+      "kennzahl": "bereinigter Gewinn je Aktie (EPS)",
+      "zielwert": "ca. 2,50 EUR",
+      "zahl": 2.5,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Prognose 2026: 2,20 EUR",
+      "status": "auf_kurs",
+      "status_grund": "Am AI Investor Day (5.10.2026) bestätigte die Telekom ihre Mittelfrist-Ziele; für 2026 erwartet sie weiter 2,20 EUR.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Free Cashflow (AL) des Konzerns im Jahr 2027 von rund 21 Mrd. EUR",
+      "kategorie": "gewinn",
+      "kennzahl": "Free Cashflow AL Konzern",
+      "zielwert": "ca. 21 Mrd. EUR",
+      "zahl": 21000000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Prognose 2026: rund 20,1 Mrd. EUR (angehoben im November 2026)",
+      "status": "auf_kurs",
+      "status_grund": "Die Telekom hob die Free-Cashflow-Prognose 2026 im November 2026 auf rund 20,1 Mrd. EUR an.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Bereinigtes EBITDA AL des Konzerns von 2023 bis 2027 jedes Jahr um 4 bis 6 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "bereinigtes EBITDA AL, jährliches Wachstum",
+      "zielwert": "4–6 % pro Jahr",
+      "zahl": 4,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Prognose 2026: rund 47,6 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal 2026 stieg das bereinigte EBITDA AL organisch um 8,0 %; die Prognose 2026 wurde angehoben.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Konzernumsatz von 2023 bis 2027 jedes Jahr um rund 4 % steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz Konzern, jährliches Wachstum",
+      "zielwert": "ca. 4 % pro Jahr",
+      "zahl": 4,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: 31,1 Mrd. EUR Umsatz, organisch +5,5 %",
+      "status": "auf_kurs",
+      "status_grund": "Der Umsatz wuchs im 3. Quartal 2026 organisch um 5,5 % und damit schneller als das Ziel.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Service-Umsatz der Telekom ohne USA von 2023 bis 2027 jedes Jahr um 2,5 bis 3 % steigern",
+      "kategorie": "wachstum",
+      "kennzahl": "Service-Umsatz DT ohne USA, jährliches Wachstum",
+      "zielwert": "2,5–3 % pro Jahr",
+      "zahl": 2.5,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Q3 2026: Mobilfunk-Service-Umsatz Deutschland +2,9 %",
+      "status": "unklar",
+      "status_grund": "Eine Gesamtzahl für den Service-Umsatz ohne USA wurde in der Mitteilung zum 3. Quartal nicht genannt.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Kapitalrendite (ROCE) des Konzerns 2027 bei rund 9 % (über den Kapitalkosten)",
+      "kategorie": "rendite",
+      "kennzahl": "ROCE",
+      "zielwert": "ca. 9 %",
+      "zahl": 9,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Kapitalmarkttag Oktober 2024",
+      "status": "unklar",
+      "status_grund": "Ein aktueller ROCE-Wert stand nicht in den geöffneten Berichten; die Mittelfrist-Ziele wurden im Oktober 2026 bestätigt.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Verschuldung: Netto-Schulden höchstens rund das 2,75-Fache des bereinigten EBITDA (2023 bis 2027)",
+      "kategorie": "schulden",
+      "kennzahl": "Netto-Schulden / bereinigtes EBITDA",
+      "zielwert": "2,75x",
+      "zahl": 2.75,
+      "einheit": "x",
+      "zieljahr": 2027,
+      "ausgang": "Kapitalmarkttag Oktober 2024",
+      "status": "unklar",
+      "status_grund": "Ein aktueller Verschuldungsgrad stand nicht in den geöffneten Seiten; hohe Aktienrückkäufe bei T-Mobile US erhöhten 2026 die Netto-Schulden.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Dividende von 40 bis 60 % des bereinigten Gewinns je Aktie ausschütten (bis 2027)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote Dividende",
+      "zielwert": "40–60 % des bereinigten EPS",
+      "zahl": 40,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Dividende für 2025: 1,00 EUR je Aktie",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 will der Vorstand die Dividende um 10 % auf 1,10 EUR je Aktie erhöhen.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "KI-Umsatz außerhalb der USA bis 2030 auf rund 800 Mio. EUR steigern",
+      "kategorie": "ki",
+      "kennzahl": "KI-Umsatz ohne USA",
+      "zielwert": "ca. 800 Mio. EUR",
+      "zahl": 800000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "Erwartung 2026: rund 250 Mio. EUR",
+      "status": "unklar",
+      "status_grund": "Das Ziel wurde erst am 5.10.2026 genannt; erste Zahlen für 2026 kommen mit dem Jahresbericht im Februar 2027.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cff71d58-8d5c-4942-a016-fbb493d25172/original/as/dt-26q3-interim-report.pdf?attachment=true",
+        "titel": "Deutsche Telekom Interim Group Report 9M 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Durch KI und Automatisierung außerhalb der USA 2027 rund 1,1 Mrd. EUR brutto einsparen (gegenüber 2023)",
+      "kategorie": "ki",
+      "kennzahl": "Brutto-Einsparung durch KI und Automatisierung",
+      "zielwert": "ca. 1,1 Mrd. EUR",
+      "zahl": 1100000000,
+      "einheit": "EUR",
+      "zieljahr": 2027,
+      "ausgang": "Basisjahr 2023",
+      "status": "unklar",
+      "status_grund": "Neues Ziel vom AI Investor Day im Oktober 2026; Zwischenstand noch nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cff71d58-8d5c-4942-a016-fbb493d25172/original/as/dt-26q3-interim-report.pdf?attachment=true",
+        "titel": "Deutsche Telekom Interim Group Report 9M 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Indirekte Kosten bis 2030 um rund 2,5 Mrd. EUR senken (gegenüber 2023)",
+      "kategorie": "marge",
+      "kennzahl": "Einsparung indirekte Kosten",
+      "zielwert": "ca. 2,5 Mrd. EUR",
+      "zahl": 2500000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2023",
+      "status": "unklar",
+      "status_grund": "Neues Ziel vom AI Investor Day im Oktober 2026; Zwischenstand noch nicht veröffentlicht.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cff71d58-8d5c-4942-a016-fbb493d25172/original/as/dt-26q3-interim-report.pdf?attachment=true",
+        "titel": "Deutsche Telekom Interim Group Report 9M 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "was": "Treibhausgase (Scope 1–3) bis 2030 um 55 % senken (gegenüber 2020)",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Ausstoß Scope 1–3",
+      "zielwert": "-55 % gegenüber 2020",
+      "zahl": 55,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "von der SBTi bestätigte Ziele",
+      "status": "unklar",
+      "status_grund": "Ein aktueller Zwischenstand stand nicht in den geöffneten Quellen.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    },
+    {
+      "was": "Treibhausgase (Scope 1–3) bis 2040 um 90 % senken (gegenüber 2020), Weg zu Netto-Null",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Ausstoß Scope 1–3",
+      "zielwert": "-90 % gegenüber 2020",
+      "zahl": 90,
+      "einheit": "%",
+      "zieljahr": 2040,
+      "ausgang": "von der SBTi bestätigte Ziele",
+      "status": "unklar",
+      "status_grund": "Langfrist-Ziel; ein aktueller Zwischenstand stand nicht in den geöffneten Quellen.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "rueckkauf",
+      "betrag": 2000000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027",
+      "text": "Die Telekom will 2027 eigene Aktien für bis zu 2 Mrd. EUR zurückkaufen.",
+      "quelle": {
+        "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/more-growth-raised-guidance-record-dividend",
+        "titel": "More growth, raised guidance, record dividend: Deutsche Telekom remains on course in the third quarter",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 8000000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (Telekom ohne USA)",
+      "text": "Die Telekom plant für 2027 rund 8 Mrd. EUR Investitionen (Cash Capex) außerhalb der USA, etwa 21 % des Service-Umsatzes.",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:0729726b-e5f5-4b20-b269-8c067da4b528/original/as/DTCMD24-Group-Strategy.pdf?attachment=true",
+        "titel": "Deutsche Telekom Capital Markets Day 2024 – Group Strategy (Präsentation)",
+        "datum": "2024-10-10"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-25",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2026 (Geschäftsbericht)",
+      "quelle": {
+        "url": "https://www.telekom.com/en/investor-relations/service/financial-calendar",
+        "titel": "Deutsche Telekom Financial Calendar (abgerufen 29.12.2026)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-14",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027 in Bonn (Vorschlag: Dividende 1,10 EUR je Aktie)",
+      "quelle": {
+        "url": "https://www.telekom.com/en/investor-relations/service/financial-calendar",
+        "titel": "Deutsche Telekom Financial Calendar (abgerufen 29.12.2026)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-27",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Start der US-Frequenzauktion für das obere C-Band (wichtig für T-Mobile US)",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cff71d58-8d5c-4942-a016-fbb493d25172/original/as/dt-26q3-interim-report.pdf?attachment=true",
+        "titel": "Deutsche Telekom Interim Group Report 9M 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "datum": "2027-05-01",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Neuer Finanzvorstand Dhananjay Mirchandani übernimmt von Christian Illek",
+      "quelle": {
+        "url": "https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:cff71d58-8d5c-4942-a016-fbb493d25172/original/as/dt-26q3-interim-report.pdf?attachment=true",
+        "titel": "Deutsche Telekom Interim Group Report 9M 2026",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "datum": "2027-05-12",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 1. Quartal 2027",
+      "quelle": {
+        "url": "https://www.telekom.com/en/investor-relations/service/financial-calendar",
+        "titel": "Deutsche Telekom Financial Calendar (abgerufen 29.12.2026)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-08-05",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 2. Quartal 2027 (Termin vorläufig)",
+      "quelle": {
+        "url": "https://www.telekom.com/en/investor-relations/service/financial-calendar",
+        "titel": "Deutsche Telekom Financial Calendar (abgerufen 29.12.2026)",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-11-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 3. Quartal 2027 (Termin vorläufig)",
+      "quelle": {
+        "url": "https://www.telekom.com/en/investor-relations/service/financial-calendar",
+        "titel": "Deutsche Telekom Financial Calendar (abgerufen 29.12.2026)",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "DE",
+      "ort": "Schweinfurt (ehemalige Conn Barracks)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Geplante KI-Gigafabrik mit dem Freistaat Bayern (Absichtserklärung vom 21.12.2026); eine erste kleinere Ausbaustufe soll schon 2027 in Betrieb gehen.",
+      "quelle": {
+        "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+        "titel": "Deutsche Telekom und Freistaat Bayern beschließen nächsten Schritt für souveräne KI-Infrastruktur",
+        "datum": "2026-12-21"
+      }
+    },
+    {
+      "land": "DE",
+      "ort": "München (Tucherpark, Industrial AI Cloud)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "KI-Fabrik (Industrial AI Cloud) im Februar 2026 in Betrieb genommen; die erste Ausbaustufe war nach sieben Monaten ausgebucht.",
+      "quelle": {
+        "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/ki-nachfrage-steigt-telekom-erweitert-ki-fabrik-in-muenchen",
+        "titel": "KI-Nachfrage steigt: Telekom erweitert KI-Fabrik in München",
+        "datum": "2026-11-09"
+      }
+    },
+    {
+      "land": "DE",
+      "ort": "München (Tucherpark II, Ausbau KI-Fabrik)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": null,
+      "status": "geplant",
+      "text": "Ausbau der KI-Fabrik auf 20 Megawatt mit weiteren NVIDIA-B300-Chips; die Telekom investiert dafür knapp eine weitere Viertelmilliarde Euro.",
+      "quelle": {
+        "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/ki-nachfrage-steigt-telekom-erweitert-ki-fabrik-in-muenchen",
+        "titel": "KI-Nachfrage steigt: Telekom erweitert KI-Fabrik in München",
+        "datum": "2026-11-09"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet; Ziele, Geld-Plan und Termine stimmen. Beim zweiten Ausbau in München wurde das Jahr entfernt, weil die Quelle keines nennt.",
+    "gestrichen": []
+  }
+}

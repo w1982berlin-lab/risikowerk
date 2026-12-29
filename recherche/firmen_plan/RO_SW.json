@@ -94,7 +94,7 @@
       "art": "investitionen",
       "betrag": 50000000000,
       "waehrung": "USD",
-      "jahr": 2026,
+      "jahr": null,
       "zeitraum": "mehrjähriges Programm (Zeitraum in der Quelle nicht genannt)",
       "text": "Roche und Genentech investieren 50 Mrd. $ in Produktion und Forschung in den USA.",
       "quelle": {
@@ -107,7 +107,7 @@
       "art": "investitionen",
       "betrag": 750000000,
       "waehrung": "USD",
-      "jahr": 2026,
+      "jahr": null,
       "zeitraum": "Ankündigung September 2026",
       "text": "Rund 750 Mio. $ für die Verdopplung des Werks in Hillsboro (Oregon) mit 250 neuen Jobs.",
       "quelle": {
@@ -196,9 +196,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, alle Zahlen im Text gefunden. Für die 50 Mrd. USD und die 750 Mio. USD nennt Roche kein Jahr (2026 entfernt).",
     "gestrichen": []
   }
 }

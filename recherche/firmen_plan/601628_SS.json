@@ -1,0 +1,15 @@
+{
+  "ticker": "601628.SS",
+  "name": "China Life Insurance",
+  "stand": "2026-12-29",
+  "ziele": [],
+  "geld": [],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": false,
+    "datum": null,
+    "befund": null,
+    "gestrichen": []
+  }
+}

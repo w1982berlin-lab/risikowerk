@@ -1,0 +1,389 @@
+{
+  "ticker": "GOOG",
+  "name": "Alphabet (Google)",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Investitionen (Capex) 2027 deutlich über dem Niveau von 2026",
+      "kategorie": "sonstiges",
+      "kennzahl": "Investitionsausgaben 2027",
+      "zielwert": "deutlich mehr als 2026 (2026: 195–205 Mrd. USD)",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Capex im 3. Quartal 2026: 51,4 Mrd. USD",
+      "status": "unklar",
+      "status_grund": "Alphabet nennt die genaue Zahl für 2027 erst beim Q4-Call Anfang 2027.",
+      "quelle": {
+        "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+        "titel": "Alphabet 2026 Q3 Earnings Call (Transkript, abc.xyz)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Verkauf von TPU-Systemen (eigene KI-Chips) soll 2027 deutlich mehr Umsatz bringen",
+      "kategorie": "ki",
+      "kennzahl": "Umsatz TPU-Systeme",
+      "zielwert": "deutlicher Umsatzanstieg 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "TPU-Systemverkäufe trugen im 3. Quartal 2026 schon spürbar zum Cloud-Wachstum bei",
+      "status": "auf_kurs",
+      "status_grund": "Laut Finanzchefin steigen die TPU-Systemverkäufe im 4. Quartal weiter, danach folgt 2027 der große Umsatzschub.",
+      "quelle": {
+        "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+        "titel": "Alphabet 2026 Q3 Earnings Call (Transkript, abc.xyz)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "was": "Gut 55 % des Auftragsbestands (567,7 Mrd. USD) innerhalb von 24 Monaten als Umsatz verbuchen",
+      "kategorie": "umsatz",
+      "kennzahl": "Auftragsbestand (Revenue Backlog)",
+      "zielwert": "gut 55 % von 567,7 Mrd. USD bis Ende September 2028",
+      "zahl": 55,
+      "einheit": "Prozent",
+      "zieljahr": 2028,
+      "ausgang": "Auftragsbestand 30.09.2026: 567,7 Mrd. USD, davon 560,8 Mrd. bei Google Cloud",
+      "status": "unklar",
+      "status_grund": "Erwartung der Firma; Umsetzung hängt laut 10-Q davon ab, ob Alphabet die Kapazität rechtzeitig liefern kann.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+        "titel": "Alphabet Form 10-Q, Quartal bis 30.09.2026",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "was": "Netto-Null-Emissionen in Betrieb und gesamter Lieferkette",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Emissionen (ambition-based)",
+      "zielwert": "Netto-Null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "2025: ca. 14,5 Mio. t CO2e, +18 % zum Vorjahr und +81 % gegenüber 2019",
+      "status": "hinten",
+      "status_grund": "Die Emissionen steigen wegen des KI-Ausbaus weiter; Google selbst nennt das Ziel 'komplexer und schwieriger'.",
+      "quelle": {
+        "url": "https://sustainability.google/files/1699a2e19277e478b38a659f00cb38398a836e8c/download-1699a2e1.pdf",
+        "titel": "Google 2026 Environmental Report",
+        "datum": "2026-06-01"
+      }
+    },
+    {
+      "was": "Emissionen (Scope 1, 2 und 3) um 50 % gegenüber 2019 senken",
+      "kategorie": "klima",
+      "kennzahl": "CO2-Emissionen gegenüber 2019",
+      "zielwert": "-50 % gegenüber 2019",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: +81 % gegenüber dem Basisjahr 2019",
+      "status": "hinten",
+      "status_grund": "Statt zu sinken liegen die Emissionen 2025 deutlich über 2019.",
+      "quelle": {
+        "url": "https://sustainability.google/files/1699a2e19277e478b38a659f00cb38398a836e8c/download-1699a2e1.pdf",
+        "titel": "Google 2026 Environmental Report",
+        "datum": "2026-06-01"
+      }
+    },
+    {
+      "was": "Rund um die Uhr (24/7) mit CO2-freiem Strom arbeiten – auf jedem Stromnetz",
+      "kategorie": "klima",
+      "kennzahl": "Anteil CO2-freier Strom (CFE)",
+      "zielwert": "100 % jede Stunde",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: ca. 65 % CFE (2024: 66 %)",
+      "status": "hinten",
+      "status_grund": "Der Anteil stagniert, weil der Stromverbrauch 2025 um 37 % stieg und Netzanschlüsse lange dauern.",
+      "quelle": {
+        "url": "https://sustainability.google/files/1699a2e19277e478b38a659f00cb38398a836e8c/download-1699a2e1.pdf",
+        "titel": "Google 2026 Environmental Report",
+        "datum": "2026-06-01"
+      }
+    },
+    {
+      "was": "120 % des verbrauchten Süßwassers wieder auffüllen (Replenishment)",
+      "kategorie": "klima",
+      "kennzahl": "Wasser-Ausgleich",
+      "zielwert": "120 % des Verbrauchs",
+      "zahl": 120,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: ca. 7,7 Mrd. Gallonen = rund 78 % des Verbrauchs",
+      "status": "unklar",
+      "status_grund": "Fortschritt von 78 % in 2025; ob 120 % bis 2030 erreicht werden, hängt vom weiter steigenden Wasserbedarf der Rechenzentren ab.",
+      "quelle": {
+        "url": "https://sustainability.google/files/1699a2e19277e478b38a659f00cb38398a836e8c/download-1699a2e1.pdf",
+        "titel": "Google 2026 Environmental Report",
+        "datum": "2026-06-01"
+      }
+    },
+    {
+      "was": "Wasserprojekte sollen jährlich über 19 Mrd. Gallonen Wasser zurückgeben",
+      "kategorie": "klima",
+      "kennzahl": "Wasser-Ausgleich pro Jahr",
+      "zielwert": "über 19 Mrd. Gallonen pro Jahr",
+      "zahl": 19000000000,
+      "einheit": "Gallonen",
+      "zieljahr": 2030,
+      "ausgang": "165 Wasserprojekte in 97 Einzugsgebieten; 2025 über 7 Mrd. Gallonen",
+      "status": "auf_kurs",
+      "status_grund": "Google erwartet mit den laufenden Projekten mehr als das Doppelte des Verbrauchs von 2024.",
+      "quelle": {
+        "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/new-water-stewardship-commitments/",
+        "titel": "Google's water stewardship commitments for local communities (Google Blog)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Anderen helfen, jährlich 1 Gigatonne CO2-Emissionen einzusparen",
+      "kategorie": "klima",
+      "kennzahl": "eingesparte Emissionen Dritter",
+      "zielwert": "1 Gt CO2e pro Jahr",
+      "zahl": 1,
+      "einheit": "Gt CO2e",
+      "zieljahr": 2030,
+      "ausgang": "Wirkung bisher für 9 Lösungen geschätzt",
+      "status": "unklar",
+      "status_grund": "Google hat erst für einen Teil der Lösungen die Wirkung berechnet.",
+      "quelle": {
+        "url": "https://sustainability.google/files/1699a2e19277e478b38a659f00cb38398a836e8c/download-1699a2e1.pdf",
+        "titel": "Google 2026 Environmental Report",
+        "datum": "2026-06-01"
+      }
+    },
+    {
+      "was": "Mehr als 2.700 neue Elektriker-Lehrlinge in Georgia ausbilden",
+      "kategorie": "sonstiges",
+      "kennzahl": "Lehrlinge (Georgia)",
+      "zielwert": "über 2.700",
+      "zahl": 2700,
+      "einheit": "Personen",
+      "zieljahr": 2030,
+      "ausgang": "Programm Dezember 2026 gestartet (1 Mio. USD für Ausbildungszentren)",
+      "status": "unklar",
+      "status_grund": "Programm hat gerade erst begonnen.",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+        "titel": "We're announcing new energy, infrastructure, and community investments in Columbia County, Georgia (Google Blog)",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 195000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026",
+      "text": "Alphabet plant 2026 Investitionen von 195 bis 205 Mrd. Dollar (Prognose im Oktober bestätigt); 2027 soll die Summe deutlich steigen.",
+      "quelle": {
+        "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+        "titel": "Alphabet 2026 Q3 Earnings Call (Transkript, abc.xyz)",
+        "datum": "2026-10-28"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 69500000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "ohne Ablaufdatum",
+      "text": "Vom 70-Mrd.-Dollar-Rückkaufprogramm (April 2025) sind noch 69,5 Mrd. Dollar frei; 2026 (bis September) wurden keine Aktien zurückgekauft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+        "titel": "Alphabet Form 10-Q, Quartal bis 30.09.2026",
+        "datum": "2026-10-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": true,
+      "art": "produkt",
+      "was": "CES 2027: Waymo-Co-Chefin Tekedra Mawakana hält eine Keynote über die nächsten Schritte von Waymo",
+      "quelle": {
+        "url": "https://waymo.com/blog/2026/12/2026-year-in-review/",
+        "titel": "From 5 cities to 15: How Waymo scaled in 2026 (Waymo Blog)",
+        "datum": "2026-12-22"
+      }
+    },
+    {
+      "datum": "2027-08-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Texas, Haskell County: erste Fertigstellungen der Rechenzentrums-Campus 'Journey' und 'Thelma' (August 2027 bis März 2028)",
+      "quelle": {
+        "url": "https://www.dallasnews.com/business/energy/article/google-data-centers-haskell-county-texas-22470393.php",
+        "titel": "A rural Texas county was shrinking. Then Google brought two hyperscale data center campuses (Dallas Morning News)",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Columbia County, Georgia",
+      "art": "rechenzentrum",
+      "betrag": 17000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Neuer Rechenzentrums-Campus für 17 Mrd. Dollar mit 450 festen Arbeitsplätzen; dazu 15 Mio. Dollar Energiehilfe.",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+        "titel": "We're announcing new energy, infrastructure, and community investments in Columbia County, Georgia (Google Blog)",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Laramie County, Wyoming",
+      "art": "rechenzentrum",
+      "betrag": 17000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Erstes Google-Rechenzentrum in Wyoming, langfristige Investition von 17 Mrd. Dollar.",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+        "titel": "Investing in Wyoming's infrastructure, energy and workforce (Google Blog)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Laramie County, Wyoming (Stromversorgung)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "702-MW-Brennstoffzellen-Kraftwerk mit CO2-Abscheidung (mit AEP, Bloom Energy) für das neue Rechenzentrum.",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+        "titel": "Investing in Wyoming's infrastructure, energy and workforce (Google Blog)",
+        "datum": "2026-11-05"
+      }
+    },
+    {
+      "land": "FI",
+      "ort": "Hamina, Kajaani, Muhos, Vaala",
+      "art": "rechenzentrum",
+      "betrag": 13000000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Größte Einzelinvestition von Google in Europa: 13 Mrd. Euro in 2 Jahren für Rechenzentren und saubere Energie; Bau 2027/2028.",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland/",
+        "titel": "Google deepens its commitment to Finland with a EUR 13 billion investment in AI infrastructure (Google Blog)",
+        "datum": "2026-09-09"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Texas (u. a. Haskell County)",
+      "art": "rechenzentrum",
+      "betrag": 40000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "Teil der 40-Mrd.-Dollar-Investition in Texas bis 2027: zwei Campus ('Journey', 'Thelma') im Bau, fertig zwischen August 2027 und März 2028.",
+      "quelle": {
+        "url": "https://www.dallasnews.com/business/energy/article/google-data-centers-haskell-county-texas-22470393.php",
+        "titel": "A rural Texas county was shrinking. Then Google brought two hyperscale data center campuses (Dallas Morning News)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "land": "IN",
+      "ort": "Visakhapatnam, Andhra Pradesh",
+      "art": "rechenzentrum",
+      "betrag": 15000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "KI-Hub mit 1 Gigawatt: rund 15 Mrd. Dollar über 5 Jahre (2026–2030), Grundsteinlegung im April 2026.",
+      "quelle": {
+        "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/15/pm-modi-google-ceo-pichai-review-progress-of-15-bn-vizag-data-centre",
+        "titel": "PM Modi, Google CEO Pichai review progress of $15-bn Vizag data centre (The New Indian Express)",
+        "datum": "2026-12-15"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Oklahoma",
+      "art": "rechenzentrum",
+      "betrag": 9000000000,
+      "waehrung": "USD",
+      "jahr": 2025,
+      "status": "geplant",
+      "text": "Google hat 2025 Investitionen von 9 Mrd. Dollar in Oklahoma angekündigt; in Stillwater wird ein Google-Projekt für rund 3 Mrd. Dollar mit bis zu 6 Rechenzentren verhandelt.",
+      "quelle": {
+        "url": "https://hoodline.com/2026/12/stillwater-s-3b-google-data-center-deal-puts-tax-incentives-in-focus/",
+        "titel": "Stillwater's $3B Google Data Center Deal Puts Tax Incentives in Focus (Hoodline)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Lea County, New Mexico",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Google prüft ein neues Rechenzentrum; Gespräche laufen noch, keine Summe genannt.",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/lea-county-new-mexico/",
+        "titel": "We're exploring a potential data center in Lea County, New Mexico (Google Blog)",
+        "datum": "2026-09-14"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "West Virginia",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Solarpark mit Kurz- und Langzeit-Batteriespeichern (MN8 Energy, Eos) für eine geplante Google-Anlage in West Virginia.",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/west-virginia-long-duration-energy-storage/",
+        "titel": "Our new partnership brings long-duration energy storage to West Virginia (Google Blog)",
+        "datum": "2026-09-02"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "PJM-Netzgebiet (13 Bundesstaaten)",
+      "art": "energie",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Mit Voltus baut Google ein virtuelles Kraftwerk mit 1 Gigawatt flexibler Leistung (zehnmal mehr als die 100-MW-Vereinbarung).",
+      "quelle": {
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/virtual-power-plant-1-gigawatt/",
+        "titel": "We are working with Voltus to build a 1-gigawatt virtual power plant (Google Blog)",
+        "datum": "2026-10-22"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet, Zahlen und Jahre im Text gefunden. Berichtigt: Auftragsbestand (55 % bis September 2028), Oklahoma (Stillwater ist erst in Verhandlung, daher „geplant“) und der Text zur Waymo-Keynote. Ein Termin ohne Monat wurde gestrichen.",
+    "gestrichen": [
+      "Finnland: Bauphase der neuen Rechenzentren (13 Mrd. Euro) läuft 2027 und 2028 – die Quelle nennt für den Bau nur die Jahre 2027 und 2028, keinen Monat und kein Quartal"
+    ]
+  }
+}

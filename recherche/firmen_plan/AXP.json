@@ -1,0 +1,101 @@
+{
+  "ticker": "AXP",
+  "name": "American Express",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Gewinn je Aktie 2026 zwischen 18,30 und 18,60 Dollar (bereinigt 17,60 bis 17,90 Dollar)",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn je Aktie (GAAP)",
+      "zielwert": "18,30–18,60 USD",
+      "zahl": 18.3,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Prognose im Oktober angehoben",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal stieg der Gewinn je Aktie um 31 % auf 5,42 Dollar, deshalb hob American Express die Prognose an.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+        "titel": "American Express Q3 2026 Results – Raises FY 2026 EPS Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "was": "Umsatz 2026 wieder um 10 % steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatzwachstum",
+      "zielwert": "+10 %",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Rekord-Umsatz im 3. Quartal: 20,1 Mrd. Dollar",
+      "status": "auf_kurs",
+      "status_grund": "Laut Konzernchef ist American Express auf Kurs für ein weiteres Jahr mit 10 % Umsatzwachstum; im 3. Quartal +9 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm",
+        "titel": "American Express Q3 2026 Results – Raises FY 2026 EPS Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-23"
+      }
+    },
+    {
+      "was": "Harte Kernkapitalquote (CET1) im Zielband von 10 bis 11 % halten (jährlich)",
+      "kategorie": "schulden",
+      "kennzahl": "CET1-Kapitalquote",
+      "zielwert": "10–11 %",
+      "zahl": 10,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "im 3. Quartal 2026 im Zielband",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal lag die Quote im Zielband, überschüssiges Kapital geht an die Aktionäre zurück.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+        "titel": "American Express 10-Q für Q3 2026 (SEC)",
+        "datum": "2026-10-23"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-08",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Stichtag für die Quartalsdividende von 0,95 Dollar je Aktie",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-declares-regular-quarterly-211500931.html",
+        "titel": "American Express Declares Regular Quarterly Dividend on Common Shares (Business Wire via Yahoo Finance)",
+        "datum": "2026-12-03"
+      }
+    },
+    {
+      "datum": "2027-01-29",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Zahlen 4. Quartal und Gesamtjahr 2026 (Telefonkonferenz 8:30 Uhr New Yorker Zeit)",
+      "quelle": {
+        "url": "https://uk.finance.yahoo.com/news/american-express-plans-live-audio-211500277.html",
+        "titel": "American Express Plans Live Audio Webcast of Fourth-Quarter and Full-Year 2026 Earnings Conference Call (Business Wire via Yahoo Finance)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "datum": "2027-02-10",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 0,95 Dollar je Aktie",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-declares-regular-quarterly-211500931.html",
+        "titel": "American Express Declares Regular Quarterly Dividend on Common Shares (Business Wire via Yahoo Finance)",
+        "datum": "2026-12-03"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle vier Quellen geöffnet, alle Zahlen, Jahre und Termine bestätigt, keine Korrekturen.",
+    "gestrichen": []
+  }
+}

@@ -1,548 +1,533 @@
 {
- "ticker": "MU",
- "name": "Micron Technology",
- "stand": "2026-12-29",
- "ziele": [
-  {
-   "was": "Umsatz im 2. Geschäftsquartal 2027 von rund 68 Mrd. $ (plus/minus 1,5 Mrd.)",
-   "kategorie": "umsatz",
-   "kennzahl": "Umsatz pro Quartal",
-   "zielwert": "68,0 Mrd. $ ± 1,5 Mrd.",
-   "zahl": 68000000000,
-   "einheit": "USD",
-   "zieljahr": 2027,
-   "ausgang": "63,61 Mrd. $ im 1. Geschäftsquartal 2027",
-   "status": "auf_kurs",
-   "status_grund": "Im 1. Geschäftsquartal 2027 lagen Umsatz und Gewinn je Aktie über dem oberen Ende der eigenen Prognose.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-    "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "was": "Bruttomarge im 2. Geschäftsquartal 2027 von rund 87 %",
-   "kategorie": "marge",
-   "kennzahl": "Bruttomarge (GAAP)",
-   "zielwert": "ca. 87 %",
-   "zahl": 87,
-   "einheit": "%",
-   "zieljahr": 2027,
-   "ausgang": "86,7 % (GAAP) im 1. Geschäftsquartal 2027",
-   "status": "auf_kurs",
-   "status_grund": "Die Marge lag im 1. Quartal schon bei 86,7 %, also nah am Ziel.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-    "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "was": "Bereinigter Gewinn je Aktie im 2. Geschäftsquartal 2027 von rund 43,50 $",
-   "kategorie": "gewinn",
-   "kennzahl": "Gewinn je Aktie (Non-GAAP)",
-   "zielwert": "43,50 $ ± 1,00 $",
-   "zahl": 43.5,
-   "einheit": "USD je Aktie",
-   "zieljahr": 2027,
-   "ausgang": "39,93 $ im 1. Geschäftsquartal 2027",
-   "status": "auf_kurs",
-   "status_grund": "Im 1. Geschäftsquartal 2027 lagen Umsatz und Gewinn je Aktie über dem oberen Ende der eigenen Prognose.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-    "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "was": "Erste DRAM-Wafer aus dem neuen Werk in Boise (Idaho) Mitte 2027",
-   "kategorie": "produktion",
-   "kennzahl": "Produktionsstart Werk ID1",
-   "zielwert": "erste Wafer Mitte 2027",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2027,
-   "ausgang": "Bau seit Oktober 2023",
-   "status": "auf_kurs",
-   "status_grund": "Im 10-Q vom Dezember 2026 bestätigt Micron den Start Mitte 2027.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "was": "Mehr Verpackungs-Kapazität für KI-Speicher (HBM) in Singapur ab Anfang 2027",
-   "kategorie": "produktion",
-   "kennzahl": "HBM-Packaging-Kapazität",
-   "zielwert": "Start Anfang 2027",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2027,
-   "ausgang": "Baubeginn Januar 2025",
-   "status": "auf_kurs",
-   "status_grund": "Laut 10-Q vom Dezember 2026 weiter für Anfang 2027 geplant.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "was": "Nennenswerte Lieferungen aus dem gekauften Werk Tongluo (Taiwan) ab Mitte 2027",
-   "kategorie": "produktion",
-   "kennzahl": "Lieferstart Tongluo",
-   "zielwert": "Mitte 2027",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2027,
-   "ausgang": "Kauf im März 2026 abgeschlossen",
-   "status": "auf_kurs",
-   "status_grund": "Laut 10-Q vom Dezember 2026 weiter für Mitte 2027 geplant.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "was": "Zweites Werk in Idaho: Reinraum bereit Ende 2028",
-   "kategorie": "produktion",
-   "kennzahl": "Reinraum-Fertigstellung ID2",
-   "zielwert": "Ende 2028",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2028,
-   "ausgang": "Bau begann 2026",
-   "status": "auf_kurs",
-   "status_grund": "Laut 10-Q vom Dezember 2026 weiter für Ende 2028 geplant.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "was": "Neuer Reinraum in Hiroshima (Japan): erste Produktion im 2. Halbjahr 2028",
-   "kategorie": "produktion",
-   "kennzahl": "Produktionsstart Hiroshima-Ausbau",
-   "zielwert": "2. Halbjahr 2028",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2028,
-   "ausgang": "Baubeginn Juli 2026",
-   "status": "auf_kurs",
-   "status_grund": "Laut 10-Q vom Dezember 2026 im Plan.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "was": "Neues NAND-Werk in Singapur in Betrieb im 2. Halbjahr 2028",
-   "kategorie": "produktion",
-   "kennzahl": "Inbetriebnahme Singapur-Werk",
-   "zielwert": "2. Halbjahr 2028",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2028,
-   "ausgang": "Baubeginn Januar 2026",
-   "status": "auf_kurs",
-   "status_grund": "Laut 10-Q vom Dezember 2026 im Plan.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "was": "Pilotlinie für HBM-Verpackung im Wolfspeed-Werk Marcy (New York) bis 2028",
-   "kategorie": "produktion",
-   "kennzahl": "Pilotlinie Marcy",
-   "zielwert": "bis 2028",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2028,
-   "ausgang": "Vereinbarung im Dezember 2026",
-   "status": "unklar",
-   "status_grund": "Erst im Dezember 2026 angekündigt, noch kein Fortschritt gemeldet.",
-   "quelle": {
-    "url": "https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory",
-    "titel": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory (Pressemitteilung, TechPowerUp)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "was": "Erste Wafer aus dem ersten Werk in Clay (New York) im Jahr 2030",
-   "kategorie": "produktion",
-   "kennzahl": "Produktionsstart Clay Fab 1",
-   "zielwert": "2030",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2030,
-   "ausgang": "Baubeginn Januar 2026, Fundament seit Juli 2026",
-   "status": "auf_kurs",
-   "status_grund": "Laut 10-Q vom Dezember 2026 weiter für 2030 erwartet; eine Klage gegen die Umweltprüfung läuft.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "was": "Scope-1-Emissionen bis 2030 um 42 % senken (gegenüber 2020)",
-   "kategorie": "klima",
-   "kennzahl": "Scope-1-Emissionen",
-   "zielwert": "-42 % gegenüber 2020",
-   "zahl": 42,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": "Basisjahr 2020",
-   "status": "unklar",
-   "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
-    "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
-    "datum": "2026-11-24"
-   }
-  },
-  {
-   "was": "Netto null Emissionen (Scope 1 und 2) bis 2050",
-   "kategorie": "klima",
-   "kennzahl": "Scope-1- und -2-Emissionen",
-   "zielwert": "netto null",
-   "zahl": null,
-   "einheit": null,
-   "zieljahr": 2050,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
-    "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
-    "datum": "2026-11-24"
-   }
-  },
-  {
-   "was": "75 % des Wassers bis 2030 wiederverwenden, recyceln oder zurückgeben",
-   "kategorie": "klima",
-   "kennzahl": "Wasser-Einsparung",
-   "zielwert": "75 %",
-   "zahl": 75,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
-    "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
-    "datum": "2026-11-24"
-   }
-  },
-  {
-   "was": "95 % der Abfälle bis 2030 wiederverwerten, kein gefährlicher Abfall auf Deponien",
-   "kategorie": "klima",
-   "kennzahl": "Abfall-Verwertung",
-   "zielwert": "95 %",
-   "zahl": 95,
-   "einheit": "%",
-   "zieljahr": 2030,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
-    "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
-    "datum": "2026-11-24"
-   }
-  },
-  {
-   "was": "In den USA über 40.000 Lernende und Lehrkräfte in KI schulen bis 2030",
-   "kategorie": "ki",
-   "kennzahl": "KI-Bildung (Personen)",
-   "zielwert": "mehr als 40.000",
-   "zahl": 40000,
-   "einheit": "Personen",
-   "zieljahr": 2030,
-   "ausgang": null,
-   "status": "unklar",
-   "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
-    "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
-    "datum": "2026-11-24"
-   }
+  "ticker": "MU",
+  "name": "Micron Technology",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Umsatz im 2. Geschäftsquartal 2027 von rund 68 Mrd. $ (plus/minus 1,5 Mrd.)",
+      "kategorie": "umsatz",
+      "kennzahl": "Umsatz pro Quartal",
+      "zielwert": "68,0 Mrd. $ ± 1,5 Mrd.",
+      "zahl": 68000000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "63,61 Mrd. $ im 1. Geschäftsquartal 2027",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Geschäftsquartal 2027 lagen Umsatz und Gewinn je Aktie über dem oberen Ende der eigenen Prognose.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "was": "Bruttomarge im 2. Geschäftsquartal 2027 von rund 87 %",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge (GAAP)",
+      "zielwert": "ca. 87 %",
+      "zahl": 87,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "86,7 % (GAAP) im 1. Geschäftsquartal 2027",
+      "status": "auf_kurs",
+      "status_grund": "Die Marge lag im 1. Quartal schon bei 86,7 %, also nah am Ziel.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie im 2. Geschäftsquartal 2027 von rund 43,50 $",
+      "kategorie": "gewinn",
+      "kennzahl": "Gewinn je Aktie (Non-GAAP)",
+      "zielwert": "43,50 $ ± 1,00 $",
+      "zahl": 43.5,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "39,93 $ im 1. Geschäftsquartal 2027",
+      "status": "auf_kurs",
+      "status_grund": "Im 1. Geschäftsquartal 2027 lagen Umsatz und Gewinn je Aktie über dem oberen Ende der eigenen Prognose.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "was": "Erste DRAM-Wafer aus dem neuen Werk in Boise (Idaho) Mitte 2027",
+      "kategorie": "produktion",
+      "kennzahl": "Produktionsstart Werk ID1",
+      "zielwert": "erste Wafer Mitte 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Bau seit Oktober 2023",
+      "status": "auf_kurs",
+      "status_grund": "Im 10-Q vom Dezember 2026 bestätigt Micron den Start Mitte 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "was": "Mehr Verpackungs-Kapazität für KI-Speicher (HBM) in Singapur ab Anfang 2027",
+      "kategorie": "produktion",
+      "kennzahl": "HBM-Packaging-Kapazität",
+      "zielwert": "Start Anfang 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Baubeginn Januar 2025",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom Dezember 2026 weiter für Anfang 2027 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "was": "Nennenswerte Lieferungen aus dem gekauften Werk Tongluo (Taiwan) ab Mitte 2027",
+      "kategorie": "produktion",
+      "kennzahl": "Lieferstart Tongluo",
+      "zielwert": "Mitte 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Kauf im März 2026 abgeschlossen",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom Dezember 2026 weiter für Mitte 2027 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "was": "Zweites Werk in Idaho: Reinraum bereit Ende 2028",
+      "kategorie": "produktion",
+      "kennzahl": "Reinraum-Fertigstellung ID2",
+      "zielwert": "Ende 2028",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Bau begann 2026",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom Dezember 2026 weiter für Ende 2028 geplant.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "was": "Neuer Reinraum in Hiroshima (Japan): erste Produktion im 2. Halbjahr 2028",
+      "kategorie": "produktion",
+      "kennzahl": "Produktionsstart Hiroshima-Ausbau",
+      "zielwert": "2. Halbjahr 2028",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Baubeginn Juli 2026",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom Dezember 2026 im Plan.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "was": "Neues NAND-Werk in Singapur in Betrieb im 2. Halbjahr 2028",
+      "kategorie": "produktion",
+      "kennzahl": "Inbetriebnahme Singapur-Werk",
+      "zielwert": "2. Halbjahr 2028",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "Baubeginn Januar 2026",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom Dezember 2026 im Plan.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "was": "Erste Wafer aus dem ersten Werk in Clay (New York) im Jahr 2030",
+      "kategorie": "produktion",
+      "kennzahl": "Produktionsstart Clay Fab 1",
+      "zielwert": "2030",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2030,
+      "ausgang": "Baubeginn Januar 2026, Fundament seit Juli 2026",
+      "status": "auf_kurs",
+      "status_grund": "Laut 10-Q vom Dezember 2026 weiter für 2030 erwartet; eine Klage gegen die Umweltprüfung läuft.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "was": "Scope-1-Emissionen bis 2030 um 42 % senken (gegenüber 2020)",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1-Emissionen",
+      "zielwert": "-42 % gegenüber 2020",
+      "zahl": 42,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "Basisjahr 2020",
+      "status": "unklar",
+      "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+        "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
+        "datum": "2026-11-24"
+      }
+    },
+    {
+      "was": "Netto null Emissionen (Scope 1 und 2) bis 2050",
+      "kategorie": "klima",
+      "kennzahl": "Scope-1- und -2-Emissionen",
+      "zielwert": "netto null",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2050,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+        "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
+        "datum": "2026-11-24"
+      }
+    },
+    {
+      "was": "75 % des Wassers bis 2030 wiederverwenden, recyceln oder zurückgeben",
+      "kategorie": "klima",
+      "kennzahl": "Wasser-Einsparung",
+      "zielwert": "75 %",
+      "zahl": 75,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+        "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
+        "datum": "2026-11-24"
+      }
+    },
+    {
+      "was": "95 % der Abfälle bis 2030 wiederverwerten, kein gefährlicher Abfall auf Deponien",
+      "kategorie": "klima",
+      "kennzahl": "Abfall-Verwertung",
+      "zielwert": "95 %",
+      "zahl": 95,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+        "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
+        "datum": "2026-11-24"
+      }
+    },
+    {
+      "was": "In den USA über 40.000 Lernende und Lehrkräfte in KI schulen bis 2030",
+      "kategorie": "ki",
+      "kennzahl": "KI-Bildung (Personen)",
+      "zielwert": "mehr als 40.000",
+      "zahl": 40000,
+      "einheit": "Personen",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Im Proxy wird kein aktueller Fortschrittswert genannt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+        "titel": "Micron Technology Proxy Statement (DEF 14A) zur Hauptversammlung für das Geschäftsjahr 2026",
+        "datum": "2026-11-24"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 24000000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "1. Halbjahr GJ2027 (netto nach Fördergeld)",
+      "text": "Micron plant rund 24 Mrd. $ Investitionen in Anlagen im 1. Halbjahr des Geschäftsjahres 2027 und mehr im 2. Halbjahr.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 25000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "ohne Zeitangabe",
+      "text": "Geplante Investition von 25 Mrd. $ in ein HBM-Verpackungswerk in Marcy (New York).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "art": "forschung",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "nächste 10 Jahre (ab August 2026)",
+      "text": "Rund 10 Mrd. $ für das neue Forschungsinstitut Micron Research Labs über das nächste Jahrzehnt.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "art": "rueckkauf",
+      "betrag": 52040000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "verbleibender Rahmen ab 17.12.2026, ohne Ablaufdatum",
+      "text": "Nach der Erhöhung um 36 Mrd. $ am 17.12.2026 sind noch 52,04 Mrd. $ für Aktienrückkäufe freigegeben; vom 9. bis 17.12.2026 kaufte Micron schon für 19,12 Mrd. $ zurück.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-13",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung Quartalsdividende 0,15 $ je Aktie",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+        "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
+        "datum": "2026-12-17"
+      }
+    },
+    {
+      "datum": "2027-01-14",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung (für Geschäftsjahr 2026)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140314/tm2632310d1_defa14a.htm",
+        "titel": "Micron Technology Supplement to Proxy Statement for 2026 Annual Meeting (DEFA14A)",
+        "datum": "2026-12-23"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Anfang 2027: mehr HBM-Verpackungs-Kapazität in Singapur",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Mitte 2027: erste DRAM-Wafer aus dem neuen Werk Boise (Idaho)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "werk",
+      "was": "Mitte 2027: erste nennenswerte Lieferungen aus dem Werk Tongluo (Taiwan)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "US",
+      "ort": "Marcy, New York",
+      "art": "werk",
+      "betrag": 25000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Geplantes Werk für HBM-Verpackung für 25 Mrd. $, angekündigt im Dezember 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron 10-Q, 1. Quartal Geschäftsjahr 2027 (SEC)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Boise, Idaho (Werk 1)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2023,
+      "status": "im_bau",
+      "text": "Neues DRAM-Werk, Bau seit Oktober 2023, erste Wafer Mitte 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Boise, Idaho (Werk 2)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Zweites DRAM-Werk für KI-Nachfrage, Bau seit 2026, Reinraum bereit Ende 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Clay, New York",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Bis zu vier DRAM-Werke über 20+ Jahre; Baubeginn Januar 2026, erste Wafer 2030.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "Manassas, Virginia",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Ausbau und Modernisierung; 2026 startete dort die Produktion mit 1-alpha-DDR4-Technik (US-Fördergeld bis 275 Mio. $).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "US",
+      "ort": "USA (Micron Research Labs)",
+      "art": "forschung",
+      "betrag": 10000000000,
+      "waehrung": "USD",
+      "jahr": 2026,
+      "status": "geplant",
+      "text": "Neues Langzeit-Forschungsinstitut für Speicher und Chipfertigung, rund 10 Mrd. $ über 10 Jahre.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "SG",
+      "ort": "Singapur (HBM-Verpackung)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2025,
+      "status": "im_bau",
+      "text": "HBM-Verpackungswerk, Baubeginn Januar 2025, mehr Kapazität ab Anfang 2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "SG",
+      "ort": "Singapur (NAND-Werk)",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Zusätzliches Waferwerk im NAND-Komplex, Baubeginn Januar 2026, Betrieb im 2. Halbjahr 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "JP",
+      "ort": "Hiroshima",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Neuer Reinraum für künftige DRAM- und HBM-Technik, Baubeginn Juli 2026, Produktion 2. Halbjahr 2028.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    },
+    {
+      "land": "TW",
+      "ort": "Tongluo",
+      "art": "werk",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "im_bau",
+      "text": "Im März 2026 von PSMC gekauftes Werk; Lieferungen ab Mitte 2027, zweiter Reinraum im Bau.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
+        "datum": "2026-12-18"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "SEC-Quellen geöffnet, Zahlen, Jahre und Termine bestätigt. TechPowerUp ließ sich nicht öffnen: eine Ziel-Zeile gestrichen, der Standort Marcy steht jetzt mit dem 10-Q als Quelle (ohne Stellenzahlen). Bei zwei Investitionen ohne genanntes Jahr wurde das Jahr entfernt.",
+    "gestrichen": [
+      "Pilotlinie für HBM-Verpackung im Wolfspeed-Werk Marcy (New York) bis 2028 – Quelle TechPowerUp ist durch eine Bot-Prüfung gesperrt; im SEC-Bericht (10-Q) steht nichts von der Pilotlinie"
+    ]
   }
- ],
- "geld": [
-  {
-   "art": "investitionen",
-   "betrag": 24000000000,
-   "waehrung": "USD",
-   "jahr": 2027,
-   "zeitraum": "1. Halbjahr GJ2027 (netto nach Fördergeld)",
-   "text": "Micron plant rund 24 Mrd. $ Investitionen in Anlagen im 1. Halbjahr des Geschäftsjahres 2027 und mehr im 2. Halbjahr.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "art": "investitionen",
-   "betrag": 25000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "über die Bauzeit",
-   "text": "Geplante Investition von 25 Mrd. $ in ein HBM-Verpackungswerk in Marcy (New York).",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "art": "forschung",
-   "betrag": 10000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "zeitraum": "nächste 10 Jahre (ab August 2026)",
-   "text": "Rund 10 Mrd. $ für das neue Forschungsinstitut Micron Research Labs über das nächste Jahrzehnt.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "art": "rueckkauf",
-   "betrag": 52040000000,
-   "waehrung": "USD",
-   "jahr": 2027,
-   "zeitraum": "verbleibender Rahmen ab 17.12.2026, ohne Ablaufdatum",
-   "text": "Nach der Erhöhung um 36 Mrd. $ am 17.12.2026 sind noch 52,04 Mrd. $ für Aktienrückkäufe freigegeben; vom 9. bis 17.12.2026 kaufte Micron schon für 19,12 Mrd. $ zurück.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  }
- ],
- "termine": [
-  {
-   "datum": "2027-01-13",
-   "genau": true,
-   "art": "sonstiges",
-   "was": "Auszahlung Quartalsdividende 0,15 $ je Aktie",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-    "titel": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 (8-K, Exhibit 99.1)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "datum": "2027-01-14",
-   "genau": true,
-   "art": "hauptversammlung",
-   "was": "Hauptversammlung (für Geschäftsjahr 2026)",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926140314/tm2632310d1_defa14a.htm",
-    "titel": "Micron Technology Supplement to Proxy Statement for 2026 Annual Meeting (DEFA14A)",
-    "datum": "2026-12-23"
-   }
-  },
-  {
-   "datum": "2027-01-01",
-   "genau": false,
-   "art": "werk",
-   "was": "Anfang 2027: mehr HBM-Verpackungs-Kapazität in Singapur",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "datum": "2027-07-01",
-   "genau": false,
-   "art": "werk",
-   "was": "Mitte 2027: erste DRAM-Wafer aus dem neuen Werk Boise (Idaho)",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "datum": "2027-07-01",
-   "genau": false,
-   "art": "werk",
-   "was": "Mitte 2027: erste nennenswerte Lieferungen aus dem Werk Tongluo (Taiwan)",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  }
- ],
- "standorte": [
-  {
-   "land": "US",
-   "ort": "Marcy, New York",
-   "art": "werk",
-   "betrag": 25000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "Erstes US-Werk für HBM-Verpackung; rund 18.000 Stellen, davon 3.000 bei Micron.",
-   "quelle": {
-    "url": "https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory",
-    "titel": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory (Pressemitteilung, TechPowerUp)",
-    "datum": "2026-12-17"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Boise, Idaho (Werk 1)",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2023,
-   "status": "im_bau",
-   "text": "Neues DRAM-Werk, Bau seit Oktober 2023, erste Wafer Mitte 2027.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Boise, Idaho (Werk 2)",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Zweites DRAM-Werk für KI-Nachfrage, Bau seit 2026, Reinraum bereit Ende 2028.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Clay, New York",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Bis zu vier DRAM-Werke über 20+ Jahre; Baubeginn Januar 2026, erste Wafer 2030.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "Manassas, Virginia",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "eroeffnet",
-   "text": "Ausbau und Modernisierung; 2026 startete dort die Produktion mit 1-alpha-DDR4-Technik (US-Fördergeld bis 275 Mio. $).",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "US",
-   "ort": "USA (Micron Research Labs)",
-   "art": "forschung",
-   "betrag": 10000000000,
-   "waehrung": "USD",
-   "jahr": 2026,
-   "status": "geplant",
-   "text": "Neues Langzeit-Forschungsinstitut für Speicher und Chipfertigung, rund 10 Mrd. $ über 10 Jahre.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "SG",
-   "ort": "Singapur (HBM-Verpackung)",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2025,
-   "status": "im_bau",
-   "text": "HBM-Verpackungswerk, Baubeginn Januar 2025, mehr Kapazität ab Anfang 2027.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "SG",
-   "ort": "Singapur (NAND-Werk)",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Zusätzliches Waferwerk im NAND-Komplex, Baubeginn Januar 2026, Betrieb im 2. Halbjahr 2028.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "JP",
-   "ort": "Hiroshima",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Neuer Reinraum für künftige DRAM- und HBM-Technik, Baubeginn Juli 2026, Produktion 2. Halbjahr 2028.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  },
-  {
-   "land": "TW",
-   "ort": "Tongluo",
-   "art": "werk",
-   "betrag": null,
-   "waehrung": null,
-   "jahr": 2026,
-   "status": "im_bau",
-   "text": "Im März 2026 von PSMC gekauftes Werk; Lieferungen ab Mitte 2027, zweiter Reinraum im Bau.",
-   "quelle": {
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-    "titel": "Micron Technology Form 10-Q für das 1. Quartal des Geschäftsjahres 2027 (bis 3.12.2026)",
-    "datum": "2026-12-18"
-   }
-  }
- ],
- "skeptiker": {
-  "geprueft": false,
-  "datum": null,
-  "befund": null,
-  "gestrichen": []
- }
 }

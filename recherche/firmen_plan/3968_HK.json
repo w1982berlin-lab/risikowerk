@@ -1,0 +1,52 @@
+{
+  "ticker": "3968.HK",
+  "name": "CM Bank",
+  "stand": "2026-12-29",
+  "ziele": [],
+  "geld": [
+    {
+      "art": "dividende",
+      "betrag": 26304000000,
+      "waehrung": "CNY",
+      "jahr": 2027,
+      "zeitraum": "Zwischendividende 2026, Auszahlung Jan./Feb. 2027",
+      "text": "China Merchants Bank zahlt für das 1. Halbjahr 2026 rund 26,304 Mrd. CNY Dividende (1,043 CNY je Aktie, 35,01 % des Halbjahresgewinns).",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120402134.pdf",
+        "titel": "China Merchants Bank: Announcement on 2026 Interim Profit Distribution Plan (HKEX)",
+        "datum": "2026-12-04"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-05",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Auszahlung der Zwischendividende 2026 an A-Aktionäre in Shanghai (um den 5. Januar 2027)",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120402134.pdf",
+        "titel": "China Merchants Bank: Announcement on 2026 Interim Profit Distribution Plan (HKEX)",
+        "datum": "2026-12-04"
+      }
+    },
+    {
+      "datum": "2027-02-02",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Zwischendividende 2026 an H-Aktionäre in Hongkong (rund 1,218 HKD je Aktie)",
+      "quelle": {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120402134.pdf",
+        "titel": "China Merchants Bank: Announcement on 2026 Interim Profit Distribution Plan (HKEX)",
+        "datum": "2026-12-04"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Börsenmeldung vom 04.12.2026 geöffnet; Betrag, Dividende je Aktie und beide Zahltage stimmen. Die Dividende ist noch nicht bezahlt. Beim Zahltag in Shanghai steht „um den 5. Januar“.",
+    "gestrichen": []
+  }
+}

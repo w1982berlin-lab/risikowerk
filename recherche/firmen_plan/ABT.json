@@ -1,0 +1,90 @@
+{
+  "ticker": "ABT",
+  "name": "Abbott Laboratories",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Vergleichbares Umsatzwachstum 2026 von rund 6,0 %",
+      "kategorie": "umsatz",
+      "kennzahl": "Comparable Sales Growth",
+      "zielwert": "rund +6,0 %",
+      "zahl": 6.0,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "3. Quartal: +7,0 % vergleichbar",
+      "status": "auf_kurs",
+      "status_grund": "Im 3. Quartal wuchs der vergleichbare Umsatz um 7,0 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+        "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026 von 5,50 bis 5,55 Dollar",
+      "kategorie": "gewinn",
+      "kennzahl": "Bereinigter Gewinn je Aktie",
+      "zielwert": "5,50–5,55 USD",
+      "zahl": 5.5,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "Mitte der früheren Spanne bestätigt, Spanne verengt",
+      "status": "auf_kurs",
+      "status_grund": "Abbott bestätigte im Oktober die Mitte der Prognose; im 3. Quartal bereinigt 1,42 Dollar je Aktie.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026066601/abt-2026q3xexhibitx991.htm",
+        "titel": "Abbott Reports Third-Quarter 2026 Results and Reaffirms Full-Year EPS Guidance (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Ernährungs-Sparte (Similac, Ensure u. a., rund 8,5 Mrd. Dollar Umsatz) als eigene Firma an die Börse bringen – bis Ende 2027",
+      "kategorie": "sonstiges",
+      "kennzahl": "Abspaltung Nutrition",
+      "zielwert": "Abspaltung abgeschlossen",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Plan am 21.10.2026 angekündigt",
+      "status": "unklar",
+      "status_grund": "Die Abspaltung wurde erst im Oktober 2026 angekündigt und braucht noch Genehmigungen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926117587/tm2627971d1_ex99-1.htm",
+        "titel": "Abbott plans to separate its Nutrition business into an independent publicly traded company (8-K Exhibit 99.1, SEC)",
+        "datum": "2026-10-21"
+      }
+    }
+  ],
+  "geld": [],
+  "termine": [
+    {
+      "datum": "2027-01-15",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Stichtag für die erhöhte Quartalsdividende von 67 Cent je Aktie (+6,3 %)",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-increases-quarterly-dividend-55th-144600360.html",
+        "titel": "Abbott increases quarterly dividend for 55th consecutive year (PR Newswire via Yahoo Finance)",
+        "datum": "2026-12-11"
+      }
+    },
+    {
+      "datum": "2027-02-16",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 67 Cent je Aktie",
+      "quelle": {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/abbott-increases-quarterly-dividend-55th-144600360.html",
+        "titel": "Abbott increases quarterly dividend for 55th consecutive year (PR Newswire via Yahoo Finance)",
+        "datum": "2026-12-11"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle drei Quellen geöffnet, alle Zahlen, Jahre und Termine bestätigt, keine Korrekturen.",
+    "gestrichen": []
+  }
+}

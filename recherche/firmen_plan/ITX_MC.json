@@ -1,0 +1,123 @@
+{
+  "ticker": "ITX.MC",
+  "name": "Inditex",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Ladenfläche im Geschäftsjahr 2026 (bis Januar 2027) brutto um rund 5 % vergrößern",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Brutto-Verkaufsfläche",
+      "zielwert": "~5 %",
+      "zahl": 5,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Plan vom März 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im Dezember 2026 bestätigte Inditex die rund 5 % mit positivem Beitrag der Fläche und starkem Online-Verkauf.",
+      "quelle": {
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/dffef46d-36a5-47d7-8058-f505302d3088/interim-nine-months-2026-results",
+        "titel": "Inditex – Interim Nine Months 2026 Results",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Bruttomarge im Geschäftsjahr 2026 stabil halten (plus/minus 0,5 Prozentpunkte)",
+      "kategorie": "marge",
+      "kennzahl": "Bruttomarge",
+      "zielwert": "stabil ±50 Basispunkte",
+      "zahl": 50,
+      "einheit": "Basispunkte",
+      "zieljahr": 2026,
+      "ausgang": "2025: Bruttomarge gestiegen, Bruttogewinn 23,2 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "In den ersten neun Monaten 2026 lag die Bruttomarge bei 59,9 % (+0,25 Punkte).",
+      "quelle": {
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/dffef46d-36a5-47d7-8058-f505302d3088/interim-nine-months-2026-results",
+        "titel": "Inditex – Interim Nine Months 2026 Results",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "was": "Bis 2030 nur noch Textilfasern mit geringerer Umweltbelastung verwenden (100 %)",
+      "kategorie": "klima",
+      "kennzahl": "Anteil Fasern mit geringerer Umweltbelastung",
+      "zielwert": "100 %",
+      "zahl": 100,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": "2025: 88 %",
+      "status": "auf_kurs",
+      "status_grund": "2025 waren es schon 88 %, 47 % der Fasern kamen aus Recycling; Inditex sieht sich auf Kurs.",
+      "quelle": {
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results",
+        "titel": "Inditex – FY2025 Results",
+        "datum": "2026-03-11"
+      }
+    },
+    {
+      "was": "Dividende: 60 % des Gewinns als normale Dividende plus Sonderdividende (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote ordentliche Dividende",
+      "zielwert": "60 % + Bonus",
+      "zahl": 60,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2025: 1,75 EUR je Aktie (1,20 ordentlich + 0,55 Bonus)",
+      "status": "auf_kurs",
+      "status_grund": "Für das GJ 2025 zahlte Inditex 1,75 € je Aktie in zwei Raten (Mai und November 2026).",
+      "quelle": {
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results",
+        "titel": "Inditex – FY2025 Results",
+        "datum": "2026-03-11"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 2300000000,
+      "waehrung": "EUR",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (Feb. 2026–Jan. 2027)",
+      "text": "Inditex plant normale Investitionen von rund 2,3 Mrd. € für Läden, Technik und Online-Plattformen.",
+      "quelle": {
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/dffef46d-36a5-47d7-8058-f505302d3088/interim-nine-months-2026-results",
+        "titel": "Inditex – Interim Nine Months 2026 Results",
+        "datum": "2026-12-02"
+      }
+    },
+    {
+      "art": "investitionen",
+      "betrag": 200000000,
+      "waehrung": "EUR",
+      "jahr": 2026,
+      "zeitraum": "Geschäftsjahr 2026 (Feb. 2026–Jan. 2027)",
+      "text": "Zusätzlich fließen knapp 200 Mio. € als Sonder-Investition in die Modernisierung der eigenen Firmengebäude.",
+      "quelle": {
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/dffef46d-36a5-47d7-8058-f505302d3088/interim-nine-months-2026-results",
+        "titel": "Inditex – Interim Nine Months 2026 Results",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-03-10",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen Geschäftsjahr 2026 (Februar 2026 bis Januar 2027)",
+      "quelle": {
+        "url": "https://www.inditex.com/itxcomweb/es/en/press/news-detail/dffef46d-36a5-47d7-8058-f505302d3088/interim-nine-months-2026-results",
+        "titel": "Inditex – Interim Nine Months 2026 Results",
+        "datum": "2026-12-02"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Beide Inditex-Mitteilungen geöffnet, alle Zahlen und der Termin 10.03.2027 stehen im Text. Die Dividenden-Regel ist als jährlich gekennzeichnet.",
+    "gestrichen": []
+  }
+}

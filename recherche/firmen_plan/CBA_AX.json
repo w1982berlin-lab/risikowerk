@@ -1,0 +1,119 @@
+{
+  "ticker": "CBA.AX",
+  "name": "Commonwealth Bank",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Dividende: 70–80 % des bereinigten Gewinns (Cash NPAT) ausschütten (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Ausschüttungsquote",
+      "zielwert": "70–80 %",
+      "zahl": 70,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "GJ 2026: 77 %",
+      "status": "auf_kurs",
+      "status_grund": "Im GJ 2026 lag die Ausschüttungsquote mit 77 % innerhalb der Zielspanne (Dividende 5,05 A$ je Aktie).",
+      "quelle": {
+        "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+        "titel": "CBA FY26 Results – ASX Announcement (Media Release 215/2026)",
+        "datum": "2026-08-12"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 2400000000,
+      "waehrung": "AUD",
+      "jahr": 2027,
+      "zeitraum": "Geschäftsjahr 2027 (Juli 2026–Juni 2027)",
+      "text": "CBA will die Investitionen in Technik, Modernisierung, KI und Betrugsschutz im GJ 2027 bei 2,4 Mrd. A$ halten.",
+      "quelle": {
+        "url": "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA-2026-Full-Year-Results-ASX-Announcement.pdf",
+        "titel": "CBA FY26 Results – ASX Announcement (Media Release 215/2026)",
+        "datum": "2026-08-12"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-02-10",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Halbjahreszahlen GJ 2027 und Bekanntgabe der Zwischendividende",
+      "quelle": {
+        "url": "https://www.commbank.com.au/about-us/investors/financial-calendar.html",
+        "titel": "CBA Investor Centre – Financial calendar FY2027",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-04-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Auszahlung der Zwischendividende (um den 1. April 2027)",
+      "quelle": {
+        "url": "https://www.commbank.com.au/about-us/investors/financial-calendar.html",
+        "titel": "CBA Investor Centre – Financial calendar FY2027",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-08-11",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen GJ 2027 und Bekanntgabe der Schlussdividende",
+      "quelle": {
+        "url": "https://www.commbank.com.au/about-us/investors/financial-calendar.html",
+        "titel": "CBA Investor Centre – Financial calendar FY2027",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-10-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Auszahlung der Schlussdividende (um den 1. Oktober 2027)",
+      "quelle": {
+        "url": "https://www.commbank.com.au/about-us/investors/financial-calendar.html",
+        "titel": "CBA Investor Centre – Financial calendar FY2027",
+        "datum": "2026-12-29"
+      }
+    },
+    {
+      "datum": "2027-10-13",
+      "genau": true,
+      "art": "hauptversammlung",
+      "was": "Hauptversammlung 2027 in Perth",
+      "quelle": {
+        "url": "https://www.commbank.com.au/about-us/investors/financial-calendar.html",
+        "titel": "CBA Investor Centre – Financial calendar FY2027",
+        "datum": "2026-12-29"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "IN",
+      "ort": "Bengaluru (Embassy Manyata Business Park)",
+      "art": "buero",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Die indische Technik-Tochter CBA Services mietet rund 1,1 Mio. Quadratfuß Büros für 9 Jahre; Gesamtmiete inkl. Parken rund 1.874 Crore Rupien, Mietbeginn 13. März 2026.",
+      "quelle": {
+        "url": "https://propnewstime.com/latestnewsstories/NDM1Mjg=/commonwealth-bank-of-australia-arm-leases-1-1-million-sq-ft-at-bengaluru-s-embassy-manyata-business-park-for-inr-1-874-crore",
+        "titel": "Commonwealth Bank of Australia arm leases 1.1 million sq ft at Bengaluru's Embassy Manyata Business Park for INR 1,874 crore",
+        "datum": "2026-12-24"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Ergebnis-Mitteilung, Finanzkalender und der Artikel zum Mietvertrag geöffnet; Zahlen und Termine stimmen. Beim Büro Bengaluru (nur Medienquelle auf Basis von Registerdaten) wurde der Betrag entfernt, weil 1.874 Crore Rupien Miete und Parken über die Laufzeit sind, keine Investition.",
+    "gestrichen": []
+  }
+}

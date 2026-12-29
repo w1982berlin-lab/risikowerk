@@ -1,0 +1,210 @@
+{
+  "ticker": "SU.PA",
+  "name": "Schneider Electric",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Bereinigtes EBITA 2026 organisch um 18–21 % steigern (Umsatz +12 bis +14 %, Marge ca. 19,7–19,9 %)",
+      "kategorie": "gewinn",
+      "kennzahl": "bereinigtes EBITA, organisches Wachstum",
+      "zielwert": "+18 bis +21 %",
+      "zahl": 18,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: Umsatz +17 % organisch auf 11,5 Mrd. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Die Prognose wurde im Oktober 2026 erneut angehoben, nach einem Rekordquartal.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "was": "Übernahme von PTC (Software) bis zum 3. Quartal 2027 abschließen",
+      "kategorie": "wachstum",
+      "kennzahl": "Abschluss PTC-Kauf",
+      "zielwert": "Abschluss bis Q3 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "Vertrag unterschrieben am 05.10.2026",
+      "status": "auf_kurs",
+      "status_grund": "Beide Vorstände haben zugestimmt; es fehlen noch PTC-Aktionäre und Behörden.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "was": "Geschäfte mit 1,0–1,5 Mrd. EUR Umsatz bis 2030 verkaufen",
+      "kategorie": "sonstiges",
+      "kennzahl": "verkaufter Umsatz",
+      "zielwert": "1,0–1,5 Mrd. EUR",
+      "zahl": 1000000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "Programm vom Kapitalmarkttag 2025",
+      "status": "unklar",
+      "status_grund": "Im Oktober 2026 bestätigt; kein Zwischenstand genannt.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC",
+        "titel": "Schneider Electric to acquire PTC (Pressemitteilung)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "was": "Aktienrückkäufe von 2,5–3,5 Mrd. EUR bis Ende 2030 (Pause 2027 und 2028)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Aktienrückkauf",
+      "zielwert": "2,5–3,5 Mrd. EUR",
+      "zahl": 2500000000,
+      "einheit": "EUR",
+      "zieljahr": 2030,
+      "ausgang": "2026: Programm über 600 Mio. EUR",
+      "status": "auf_kurs",
+      "status_grund": "Das Programm 2026 lief nach Plan (497 Mio. EUR bis 12.10.2026); 2027 und 2028 ist eine Pause geplant.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "was": "Nachhaltigkeits-Score (Impact 2030) 2026 auf 4,20 von 10 bringen",
+      "kategorie": "klima",
+      "kennzahl": "Sustainability Impact Score",
+      "zielwert": "4,20/10 (2030: 10/10)",
+      "zahl": 4.2,
+      "einheit": "Punkte",
+      "zieljahr": 2026,
+      "ausgang": "Q3 2026: 4,04",
+      "status": "auf_kurs",
+      "status_grund": "Schneider sieht sich bei 4,04 auf Kurs; Scope 1+2 CO2 schon −83 % gegenüber 2017.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "was": "1.500 Lieferanten im Programm 'Zero Carbon Pathway' bis 2030",
+      "kategorie": "klima",
+      "kennzahl": "Lieferanten im CO2-Programm",
+      "zielwert": "1.500",
+      "zahl": 1500,
+      "einheit": "Lieferanten",
+      "zieljahr": 2030,
+      "ausgang": "Ende Q3 2026: 135 Lieferanten",
+      "status": "unklar",
+      "status_grund": "Starker Anstieg von 15 auf 135 im Jahr 2026, aber noch weit vom Ziel.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "was": "3 Millionen junge Menschen bis 2030 für Elektro- und Nachhaltigkeitsberufe ausbilden",
+      "kategorie": "sonstiges",
+      "kennzahl": "ausgebildete junge Menschen",
+      "zielwert": "3 Mio.",
+      "zahl": 3000000,
+      "einheit": "Personen",
+      "zieljahr": 2030,
+      "ausgang": "Seit 2009: 1,5 Mio.",
+      "status": "unklar",
+      "status_grund": "Zur Halbzeit-Marke 1,5 Mio. erreicht; Ziel bleibt bestätigt.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "firmenkauf",
+      "betrag": 22000000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Abschluss bis Q3 2027",
+      "text": "Kauf von PTC für rund 22 Mrd. EUR in bar (22,6 Mrd. USD Eigenkapitalwert), finanziert mit 5–6 Mrd. EUR neuen Aktien und 16–17 Mrd. EUR neuen Schulden.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/Schneider-Electric-to-acquire-PTC",
+        "titel": "Schneider Electric to acquire PTC (Pressemitteilung)",
+        "datum": "2026-10-05"
+      }
+    },
+    {
+      "art": "firmenkauf",
+      "betrag": 1200000000,
+      "waehrung": "EUR",
+      "jahr": 2027,
+      "zeitraum": "Abschluss bis Q1 2027",
+      "text": "Kauf von Shelly (Smart-Home/IoT) für rund 1,2 Mrd. EUR in bar.",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der Shelly-Übernahme bis zum 1. Quartal 2027 erwartet",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "datum": "2027-02-18",
+      "genau": true,
+      "art": "zahlen",
+      "was": "Jahreszahlen 2026",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "datum": "2027-05-10",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Dividende für 2026: Ex-Tag 10.05.2027, Zahlung am 12.05.2027",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    },
+    {
+      "datum": "2027-07-01",
+      "genau": false,
+      "art": "sonstiges",
+      "was": "Abschluss der PTC-Übernahme bis zum 3. Quartal 2027 erwartet",
+      "quelle": {
+        "url": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+        "titel": "Schneider Electric – Q3 2026 Revenues: Record revenues, strong execution and full year target upgraded",
+        "datum": "2026-10-16"
+      }
+    }
+  ],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Quellen geöffnet; Beträge sind dort in Euro genannt, Termine stimmen. Die zwei Firmenkäufe sind als solche gekennzeichnet.",
+    "gestrichen": [
+      "Geld-Plan: Rückkaufprogramm 2,5–3,5 Mrd. EUR bis 2030; 2027 und 2028 sind keine Rückkäufe geplant. – nur die Gesamtsumme des Rückkaufs, der noch offene Betrag steht nicht in der Quelle (Programm bis 2030 enthält schon ausgegebenes Geld)",
+      "Ziel: Kosten-Synergien von 250 Mio. EUR bis zum 3. Jahr nach dem PTC-Kauf – „3. Jahr nach Abschluss“ eines noch offenen Kaufs hat kein festes Zieljahr; 2030 war abgeleitet"
+    ]
+  }
+}

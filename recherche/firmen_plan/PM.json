@@ -3,25 +3,223 @@
   "name": "Philip Morris International",
   "stand": "2026-12-29",
   "ziele": [
-    {"was": "Netto-Umsatz organisch 6–8 % pro Jahr wachsen (2026–2028)", "kategorie": "umsatz", "kennzahl": "Netto-Umsatz, organisches Wachstum pro Jahr (CAGR)", "zielwert": "6–8 % pro Jahr", "zahl": null, "einheit": "%", "zieljahr": 2028, "ausgang": "2025", "status": "hinten", "status_grund": "Für 2026 erwartet PMI nur 5–7 % organisches Umsatzwachstum (eher Mitte/obere Hälfte), also eher am unteren Rand des Ziels.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm", "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)", "datum": "2026-02-18"}},
-    {"was": "Betriebsgewinn organisch 8–10 % pro Jahr wachsen (2026–2028)", "kategorie": "gewinn", "kennzahl": "Operating Income, organisches Wachstum pro Jahr (CAGR)", "zielwert": "8–10 % pro Jahr", "zahl": null, "einheit": "%", "zieljahr": 2028, "ausgang": "2025", "status": "hinten", "status_grund": "Für 2026 erwartet PMI nur 7–9 % organisches Gewinnwachstum, eher Mitte oder untere Hälfte, wegen Energie-Kosten und US-Investitionen.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm", "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)", "datum": "2026-02-18"}},
-    {"was": "Bereinigter Gewinn je Aktie ohne Währungseffekt 9–11 % pro Jahr wachsen (2026–2028)", "kategorie": "gewinn", "kennzahl": "Adjusted Diluted EPS, währungsneutral (CAGR)", "zielwert": "9–11 % pro Jahr", "zahl": null, "einheit": "%", "zieljahr": 2028, "ausgang": "7,54 USD (2025)", "status": "hinten", "status_grund": "Für 2026 erwartet PMI ohne Währungseffekt nur 7,5–9,5 % Plus beim bereinigten Gewinn je Aktie.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm", "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)", "datum": "2026-02-18"}},
-    {"was": "Gesamte Absatzmenge (Zigaretten + rauchfrei) soll pro Jahr wachsen (2026–2028)", "kategorie": "wachstum", "kennzahl": "Total Shipment Volume CAGR", "zielwert": "positiv", "zahl": null, "einheit": null, "zieljahr": 2028, "ausgang": "2025", "status": "auf_kurs", "status_grund": "PMI erwartet für 2026 jetzt eine wachsende Gesamtmenge und spricht vom sechsten Wachstumsjahr in Folge.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm", "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)", "datum": "2026-02-18"}},
-    {"was": "Rauchfreie Produkte: Menge hoch einstellig bis niedrig zweistellig pro Jahr steigern (2026–2028)", "kategorie": "wachstum", "kennzahl": "Total SFP Volume CAGR", "zielwert": "hoch einstellig bis niedrig zweistellig %", "zahl": null, "einheit": "%", "zieljahr": 2028, "ausgang": "2025", "status": "auf_kurs", "status_grund": "Für 2026 erwartet PMI ein hoch einstelliges Wachstum der rauchfreien Menge.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm", "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)", "datum": "2026-02-18"}},
-    {"was": "Operativer Cashflow von rund 45 Mrd. USD in den Jahren 2026–2028", "kategorie": "sonstiges", "kennzahl": "Operating Cash Flow (Summe 2026–2028)", "zielwert": "ca. 45 Mrd. USD", "zahl": 45000000000, "einheit": "USD", "zieljahr": 2028, "ausgang": "ca. 34 Mrd. USD in den 3 Jahren davor", "status": "unklar", "status_grund": "Für 2026 erwartet PMI einen operativen Cashflow von rund 13,5 Mrd. USD.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm", "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)", "datum": "2026-02-18"}},
-    {"was": "Schulden senken: Nettoverschuldung zu bereinigtem EBITDA nahe 2,0x Ende 2026", "kategorie": "schulden", "kennzahl": "Net Debt / Adjusted EBITDA", "zielwert": "nahe 2,0x", "zahl": 2.0, "einheit": "x", "zieljahr": 2026, "ausgang": "höher (Schuldenabbau läuft)", "status": "auf_kurs", "status_grund": "Im Q3-Bericht 2026 bestätigt PMI das Ziel von nahe 2,0x zum Jahresende.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm", "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)", "datum": "2026-10-21"}},
-    {"was": "Bereinigter Gewinn je Aktie 2026: 8,29–8,44 USD", "kategorie": "gewinn", "kennzahl": "Adjusted Diluted EPS 2026", "zielwert": "8,29–8,44 USD", "zahl": 8.29, "einheit": "USD", "zieljahr": 2026, "ausgang": "7,54 USD (2025)", "status": "auf_kurs", "status_grund": "Prognose im Oktober 2026 nur wegen Währung angepasst; ohne Währung weiter 7,5–9,5 % Plus.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm", "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)", "datum": "2026-10-21"}},
-    {"was": "Netto-Umsatz 2026 organisch 5–7 % steigern", "kategorie": "umsatz", "kennzahl": "Netto-Umsatz, organisches Wachstum 2026", "zielwert": "5–7 %", "zahl": null, "einheit": "%", "zieljahr": 2026, "ausgang": "2025", "status": "auf_kurs", "status_grund": "In Q3 2026 wuchs der Umsatz organisch um 7,1 %; PMI sieht eher die Mitte oder obere Hälfte der Spanne.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm", "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)", "datum": "2026-10-21"}},
-    {"was": "Dividende: 1,60 USD je Aktie pro Quartal (6,40 USD aufs Jahr gerechnet)", "kategorie": "rueckgabe", "kennzahl": "Dividende je Aktie (annualisiert)", "zielwert": "6,40 USD", "zahl": 6.4, "einheit": "USD je Aktie", "zieljahr": 2027, "ausgang": "Erhöhung um 8,8 % im September 2026", "status": "auf_kurs", "status_grund": "Am 10.12.2026 wieder 1,60 USD je Aktie erklärt, Zahlung am 20.01.2027.", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm", "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)", "datum": "2026-10-21"}}
+    {
+      "was": "Netto-Umsatz organisch 6–8 % pro Jahr wachsen (2026–2028)",
+      "kategorie": "umsatz",
+      "kennzahl": "Netto-Umsatz, organisches Wachstum pro Jahr (CAGR)",
+      "zielwert": "6–8 % pro Jahr",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2025",
+      "status": "unklar",
+      "status_grund": "Für 2026 erwartet PMI 5–7 % organisches Umsatzwachstum, eher Mitte oder obere Hälfte – das liegt nur am unteren Rand des Ziels von 6–8 %.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm",
+        "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)",
+        "datum": "2026-02-18"
+      }
+    },
+    {
+      "was": "Betriebsgewinn organisch 8–10 % pro Jahr wachsen (2026–2028)",
+      "kategorie": "gewinn",
+      "kennzahl": "Operating Income, organisches Wachstum pro Jahr (CAGR)",
+      "zielwert": "8–10 % pro Jahr",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2025",
+      "status": "hinten",
+      "status_grund": "Für 2026 erwartet PMI nur 7–9 % organisches Gewinnwachstum, eher Mitte oder untere Hälfte, wegen geopolitischer Spannungen und höherer US-Investitionen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm",
+        "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)",
+        "datum": "2026-02-18"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie ohne Währungseffekt 9–11 % pro Jahr wachsen (2026–2028)",
+      "kategorie": "gewinn",
+      "kennzahl": "Adjusted Diluted EPS, währungsneutral (CAGR)",
+      "zielwert": "9–11 % pro Jahr",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "7,54 USD (2025)",
+      "status": "hinten",
+      "status_grund": "Für 2026 erwartet PMI ohne Währungseffekt nur 7,5–9,5 % Plus beim bereinigten Gewinn je Aktie.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm",
+        "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)",
+        "datum": "2026-02-18"
+      }
+    },
+    {
+      "was": "Gesamte Absatzmenge (Zigaretten + rauchfrei) soll pro Jahr wachsen (2026–2028)",
+      "kategorie": "wachstum",
+      "kennzahl": "Total Shipment Volume CAGR",
+      "zielwert": "positiv",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2028,
+      "ausgang": "2025",
+      "status": "auf_kurs",
+      "status_grund": "PMI erwartet für 2026 jetzt eine wachsende Gesamtmenge und spricht vom sechsten Wachstumsjahr in Folge.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm",
+        "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)",
+        "datum": "2026-02-18"
+      }
+    },
+    {
+      "was": "Rauchfreie Produkte: Menge hoch einstellig bis niedrig zweistellig pro Jahr steigern (2026–2028)",
+      "kategorie": "wachstum",
+      "kennzahl": "Total SFP Volume CAGR",
+      "zielwert": "hoch einstellig bis niedrig zweistellig %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": "2025",
+      "status": "auf_kurs",
+      "status_grund": "Für 2026 erwartet PMI ein hoch einstelliges Wachstum der rauchfreien Menge.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm",
+        "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)",
+        "datum": "2026-02-18"
+      }
+    },
+    {
+      "was": "Operativer Cashflow von rund 45 Mrd. USD in den Jahren 2026–2028",
+      "kategorie": "sonstiges",
+      "kennzahl": "Operating Cash Flow (Summe 2026–2028)",
+      "zielwert": "ca. 45 Mrd. USD",
+      "zahl": 45000000000,
+      "einheit": "USD",
+      "zieljahr": 2028,
+      "ausgang": "ca. 34 Mrd. USD in den 3 Jahren davor",
+      "status": "unklar",
+      "status_grund": "Für 2026 erwartet PMI einen operativen Cashflow von rund 13,5 Mrd. USD.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm",
+        "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)",
+        "datum": "2026-02-18"
+      }
+    },
+    {
+      "was": "Schulden senken: Nettoverschuldung zu bereinigtem EBITDA nahe 2,0x Ende 2026",
+      "kategorie": "schulden",
+      "kennzahl": "Net Debt / Adjusted EBITDA",
+      "zielwert": "nahe 2,0x",
+      "zahl": 2.0,
+      "einheit": "x",
+      "zieljahr": 2026,
+      "ausgang": "höher (Schuldenabbau läuft)",
+      "status": "auf_kurs",
+      "status_grund": "Im Q3-Bericht 2026 bestätigt PMI das Ziel von nahe 2,0x zum Jahresende.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+        "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Bereinigter Gewinn je Aktie 2026: 8,29–8,44 USD",
+      "kategorie": "gewinn",
+      "kennzahl": "Adjusted Diluted EPS 2026",
+      "zielwert": "8,29–8,44 USD",
+      "zahl": 8.29,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "7,54 USD (2025)",
+      "status": "auf_kurs",
+      "status_grund": "Prognose im Oktober 2026 nur wegen Währung angepasst; ohne Währung weiter 7,5–9,5 % Plus.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+        "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Netto-Umsatz 2026 organisch 5–7 % steigern",
+      "kategorie": "umsatz",
+      "kennzahl": "Netto-Umsatz, organisches Wachstum 2026",
+      "zielwert": "5–7 %",
+      "zahl": null,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "2025",
+      "status": "auf_kurs",
+      "status_grund": "In Q3 2026 wuchs der Umsatz organisch um 7,1 %; PMI sieht eher die Mitte oder obere Hälfte der Spanne.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+        "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    },
+    {
+      "was": "Dividende: 1,60 USD je Aktie pro Quartal (6,40 USD aufs Jahr gerechnet) (jährlich)",
+      "kategorie": "rueckgabe",
+      "kennzahl": "Dividende je Aktie (annualisiert)",
+      "zielwert": "6,40 USD",
+      "zahl": 6.4,
+      "einheit": "USD je Aktie",
+      "zieljahr": 2027,
+      "ausgang": "Erhöhung um 8,8 % im September 2026",
+      "status": "auf_kurs",
+      "status_grund": "Im Q3-Bericht 2026 um 8,8 % auf 1,60 USD je Quartal erhöht; am 10.12.2026 wieder 1,60 USD erklärt, Zahlung am 20.01.2027.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm",
+        "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-21"
+      }
+    }
   ],
   "geld": [
-    {"art": "investitionen", "betrag": 1400000000, "waehrung": "USD", "jahr": 2026, "zeitraum": "Geschäftsjahr 2026", "text": "Investitionen (Capex) 2026 von 1,4 bis 1,6 Mrd. USD, vor allem für rauchfreie Produkte (Betrag = unterer Wert der Spanne).", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026066596/earningsreleasepm-ex991xq3.htm", "titel": "PMI Reports 2026 Third-Quarter & First Nine-Months Results (8-K, Exhibit 99.1)", "datum": "2026-10-21"}},
-    {"art": "investitionen", "betrag": 1300000000, "waehrung": "USD", "jahr": 2027, "zeitraum": "2026–2028, Durchschnitt pro Jahr", "text": "Im Schnitt 1,3 bis 1,5 Mrd. USD Investitionen pro Jahr 2026–2028 für Innovation und rauchfreie Produkte (Betrag = unterer Wert der Spanne).", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm", "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)", "datum": "2026-02-18"}}
+    {
+      "art": "investitionen",
+      "betrag": 1300000000,
+      "waehrung": "USD",
+      "jahr": 2027,
+      "zeitraum": "2026–2028, Durchschnitt pro Jahr",
+      "text": "Im Schnitt 1,3 bis 1,5 Mrd. USD Investitionen pro Jahr 2026–2028 für Innovation und rauchfreie Produkte (Betrag = unterer Wert der Spanne).",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026008831/a2026cagnyslides.htm",
+        "titel": "PMI CAGNY 2026 Präsentation (8-K-Anlage)",
+        "datum": "2026-02-18"
+      }
+    }
   ],
   "termine": [
-    {"datum": "2027-01-20", "genau": true, "art": "sonstiges", "was": "Auszahlung der Quartalsdividende von 1,60 USD je Aktie", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/december2026dividend.htm", "titel": "Philip Morris International Declares Regular Quarterly Dividend of $1.60 Per Share", "datum": "2026-12-10"}},
-    {"datum": "2027-01-01", "genau": false, "art": "produkt", "was": "Erste Lieferungen aus der Auftragsfertigung von Zigaretten mit Altria (Philip Morris USA) – Anfang 2027 erwartet", "quelle": {"url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026058513/a2026-08x24pressrelease.htm", "titel": "Philip Morris International Announces Contract Manufacturing Collaboration with Altria", "datum": "2026-08-24"}}
+    {
+      "datum": "2027-01-20",
+      "genau": true,
+      "art": "sonstiges",
+      "was": "Auszahlung der Quartalsdividende von 1,60 USD je Aktie",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/december2026dividend.htm",
+        "titel": "Philip Morris International Declares Regular Quarterly Dividend of $1.60 Per Share",
+        "datum": "2026-12-10"
+      }
+    },
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Erste Lieferungen aus der Auftragsfertigung von Zigaretten mit Altria (Philip Morris USA) – Anfang 2027 erwartet",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026058513/a2026-08x24pressrelease.htm",
+        "titel": "Philip Morris International Announces Contract Manufacturing Collaboration with Altria",
+        "datum": "2026-08-24"
+      }
+    }
   ],
   "standorte": [],
-  "skeptiker": {"geprueft": false, "datum": null, "befund": null, "gestrichen": []}
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Ziele 2026–2028 in der CAGNY-Präsentation, Prognose 2026 im Q3-Bericht, Dividende und Altria-Vertrag in den 8-K-Mitteilungen bestätigt. Status beim Umsatzziel auf unklar gesetzt, Begründung beim Gewinnziel korrigiert, Capex 2026 gestrichen.",
+    "gestrichen": [
+      "Capex 2026 von 1,4–1,6 Mrd. USD – Geschäftsjahr 2026 fast vorbei, Geld ist großteils schon ausgegeben (Ist-Ausgabe)"
+    ]
+  }
 }

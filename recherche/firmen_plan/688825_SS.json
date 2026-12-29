@@ -36,45 +36,15 @@
         "titel": "长鑫科技 关于以集中竞价交易方式回购公司股份的回购报告书 (Rückkaufbericht)",
         "datum": "2026-12-16"
       }
-    },
-    {
-      "was": "Neues Forschungsprojekt in Hefei mit 24,1 Mrd. Yuan in 30 Monaten Bauzeit umsetzen",
-      "kategorie": "produktion",
-      "kennzahl": "Bauzeit Forschungsprojekt",
-      "zielwert": "30 Monate",
-      "zahl": 30,
-      "einheit": "Monate",
-      "zieljahr": 2029,
-      "ausgang": "Beschluss des Verwaltungsrats am 28.9.2026",
-      "status": "unklar",
-      "status_grund": "Die Hauptversammlung hat im Oktober 2026 zugestimmt; ein Baufortschritt wurde noch nicht gemeldet.",
-      "quelle": {
-        "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF",
-        "titel": "长鑫科技 关于使用部分超募资金投资建设新项目的公告 (neue Projekte aus überzeichneten IPO-Mitteln)",
-        "datum": "2026-09-29"
-      }
     }
   ],
   "geld": [
     {
-      "art": "rueckkauf",
-      "betrag": 5000000000,
-      "waehrung": "CNY",
-      "jahr": 2027,
-      "zeitraum": "9.12.2026 bis 8.12.2027",
-      "text": "Rückkaufprogramm von mindestens 2,5 und höchstens 5 Mrd. Yuan (Obergrenze eingetragen), Höchstpreis 63,78 Yuan je Aktie.",
-      "quelle": {
-        "url": "http://static.cninfo.com.cn/finalpage/2026-12-26/1225747233.PDF",
-        "titel": "长鑫科技 关于以集中竞价交易方式首次回购公司股份的公告 (erster Aktienrückkauf)",
-        "datum": "2026-12-26"
-      }
-    },
-    {
       "art": "forschung",
       "betrag": 24100000000,
       "waehrung": "CNY",
-      "jahr": 2026,
-      "zeitraum": "30 Monate Bauzeit ab Beschluss 2026",
+      "jahr": null,
+      "zeitraum": "30 Monate Bauzeit",
       "text": "Neues Technik-Forschungsprojekt mit 24,1 Mrd. Yuan Gesamtinvestition, davon 13 Mrd. aus überzeichneten Börsengeldern.",
       "quelle": {
         "url": "http://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF",
@@ -86,7 +56,7 @@
       "art": "investitionen",
       "betrag": 10800000000,
       "waehrung": "CNY",
-      "jahr": 2026,
+      "jahr": null,
       "zeitraum": "37 Monate Bauzeit",
       "text": "Zweite Phase der Testfabrik in Hefei-Feixi für 10,8 Mrd. Yuan, davon 5 Mrd. aus Börsengeldern.",
       "quelle": {
@@ -99,7 +69,7 @@
       "art": "investitionen",
       "betrag": 18000000000,
       "waehrung": "CNY",
-      "jahr": 2026,
+      "jahr": null,
       "zeitraum": "Börsengang-Projekt (laufend)",
       "text": "DRAM-Technik-Upgrade mit 18 Mrd. Yuan Gesamtinvestition, davon 13 Mrd. aus dem Börsengang.",
       "quelle": {
@@ -112,7 +82,7 @@
       "art": "investitionen",
       "betrag": 7500000000,
       "waehrung": "CNY",
-      "jahr": 2026,
+      "jahr": null,
       "zeitraum": "Börsengang-Projekt (laufend)",
       "text": "Technische Aufrüstung der Wafer-Massenproduktionslinie für 7,5 Mrd. Yuan.",
       "quelle": {
@@ -125,7 +95,7 @@
       "art": "forschung",
       "betrag": 9000000000,
       "waehrung": "CNY",
-      "jahr": 2026,
+      "jahr": null,
       "zeitraum": "Börsengang-Projekt (laufend)",
       "text": "Forschung an DRAM-Zukunftstechnik für 9 Mrd. Yuan.",
       "quelle": {
@@ -192,9 +162,12 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
-    "gestrichen": []
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle vier PDF der Firma geöffnet und auf Chinesisch gelesen, Zahlen bestätigt. Das Jahr 2026 bei den Projektsummen stand nicht in der Quelle und wurde entfernt.",
+    "gestrichen": [
+      "Rückkaufprogramm von mindestens 2,5 und höchstens 5 Mrd. Yuan (Obergrenze eingetragen), Höchstpreis 63,78 Yuan je Aktie. – Obergrenze statt Untergrenze eingetragen; rund 500 Mio. Yuan sind schon ausgegeben, der Rest ist nicht genannt (Ziel bleibt)",
+      "Neues Forschungsprojekt in Hefei mit 24,1 Mrd. Yuan in 30 Monaten Bauzeit umsetzen – Zieljahr 2029 war aus 30 Monaten Bauzeit abgeleitet, Baubeginn und Ende stehen nicht in der Quelle; das Projekt bleibt bei Geld und Standorten"
+    ]
   }
 }

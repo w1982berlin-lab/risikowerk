@@ -1,0 +1,98 @@
+{
+  "ticker": "WELL",
+  "name": "Welltower",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "Normalisierter FFO (Mittelzufluss aus dem Betrieb) 2026 von 6,47 bis 6,53 $ je Aktie",
+      "kategorie": "gewinn",
+      "kennzahl": "Normalized FFO je Aktie 2026",
+      "zielwert": "6,47–6,53 USD",
+      "zahl": 6.47,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "vorherige Prognose: 6,36–6,44 USD",
+      "status": "auf_kurs",
+      "status_grund": "Welltower hat die Jahresprognose im Oktober 2026 nach dem 3. Quartal angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+        "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-26"
+      }
+    },
+    {
+      "was": "Reingewinn 2026 von 3,31 bis 3,37 $ je Aktie",
+      "kategorie": "gewinn",
+      "kennzahl": "Net income je Aktie 2026",
+      "zielwert": "3,31–3,37 USD",
+      "zahl": 3.31,
+      "einheit": "USD",
+      "zieljahr": 2026,
+      "ausgang": "vorherige Prognose: 3,11–3,19 USD",
+      "status": "auf_kurs",
+      "status_grund": "Die Gewinnprognose wurde im Oktober 2026 von 3,11–3,19 $ auf 3,31–3,37 $ angehoben.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+        "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-26"
+      }
+    },
+    {
+      "was": "Betriebsergebnis der gleichen Häuser (SSNOI) 2026 um 15,0 % bis 16,25 % steigern, bei Seniorenheimen in Eigenregie um 20,25 % bis 21,75 %",
+      "kategorie": "wachstum",
+      "kennzahl": "Same Store NOI-Wachstum 2026",
+      "zielwert": "+15,0 % bis +16,25 %",
+      "zahl": 15.0,
+      "einheit": "%",
+      "zieljahr": 2026,
+      "ausgang": "Prognose vom Oktober 2026",
+      "status": "auf_kurs",
+      "status_grund": "Die Nachfrage nach Seniorenwohnungen ist hoch; Welltower hat die Jahresprognose im Oktober 2026 erhöht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+        "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-26"
+      }
+    },
+    {
+      "was": "In den nächsten 12 Monaten Objekte und Kredite für 1,9 Mrd. $ verkaufen bzw. zurückbekommen",
+      "kategorie": "sonstiges",
+      "kennzahl": "Erlöse aus Verkäufen und Kreditrückzahlungen",
+      "zielwert": "1,9 Mrd. USD",
+      "zahl": 1900000000,
+      "einheit": "USD",
+      "zieljahr": 2027,
+      "ausgang": "2026 bis Ende Sept.: 4,1 Mrd. USD Verkäufe und Rückzahlungen",
+      "status": "unklar",
+      "status_grund": "Das Ziel gilt bis Herbst 2027; neuere Zahlen dazu gibt es noch nicht.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000043/a3q26pressreleaseprnnewswi.htm",
+        "titel": "Welltower Reports Third Quarter 2026 Results (8-K, Exhibit 99.1)",
+        "datum": "2026-10-26"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 701878000,
+      "waehrung": "USD",
+      "jahr": null,
+      "zeitraum": "verbleibend ab 30.09.2026",
+      "text": "Welltower hat sich verpflichtet, noch rund 702 Mio. $ zu zahlen, um laufende Bauprojekte fertigzustellen.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000046/well-20260930.htm",
+        "titel": "Welltower Inc. Quarterly Report (10-Q) for the period ended September 30, 2026",
+        "datum": "2026-10-27"
+      }
+    }
+  ],
+  "termine": [],
+  "standorte": [],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quartalsmitteilung und 10-Q zum 3. Quartal 2026 geöffnet; Prognosen, 1,9 Mrd. $ Verkäufe und der offene Baubetrag von 701,878 Mio. $ stehen im Text. Keine Änderungen nötig.",
+    "gestrichen": []
+  }
+}

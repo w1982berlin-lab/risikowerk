@@ -1,0 +1,265 @@
+{
+  "ticker": "9988.HK",
+  "name": "Alibaba",
+  "stand": "2026-12-29",
+  "ziele": [
+    {
+      "was": "100 Mrd. Dollar Umsatz mit Cloud-Kunden außerhalb des Konzerns bis 2030",
+      "kategorie": "umsatz",
+      "kennzahl": "Externer Cloud-Umsatz 2030",
+      "zielwert": "100 Mrd. USD",
+      "zahl": 100000000000,
+      "einheit": "USD",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Chef Eddie Wu sagte im November 2026, das Ziel für 2030 sei trotz neuer US-Chipregeln auf Kurs.",
+      "quelle": {
+        "url": "https://www.rte.ie/news/business/2026/1119/1599869-alibaba-quarterly-results/",
+        "titel": "Alibaba tops revenue estimates on AI cloud growth; profit up on investment gains (RTÉ/Reuters)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Cloud-Geschäft mit 20 % EBITDA-Marge bis 2030",
+      "kategorie": "marge",
+      "kennzahl": "EBITDA-Marge Cloud 2030",
+      "zielwert": "20 %",
+      "zahl": 20,
+      "einheit": "%",
+      "zieljahr": 2030,
+      "ausgang": null,
+      "status": "auf_kurs",
+      "status_grund": "Laut Eddie Wu im November 2026 weiter auf Kurs.",
+      "quelle": {
+        "url": "https://www.rte.ie/news/business/2026/1119/1599869-alibaba-quarterly-results/",
+        "titel": "Alibaba tops revenue estimates on AI cloud growth; profit up on investment gains (RTÉ/Reuters)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Cloud-Umsatz könnte 2027 um 30 bis 45 % wachsen (mögliches Ziel laut Chef)",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Cloud-Umsatz 2027",
+      "zielwert": "30–45 %",
+      "zahl": 30,
+      "einheit": "%",
+      "zieljahr": 2027,
+      "ausgang": "Sept.-Quartal 2026: +53 %",
+      "status": "unklar",
+      "status_grund": "Wu warnt, dass knappe Rechenleistung in China 2027 die Pläne bremsen kann.",
+      "quelle": {
+        "url": "https://www.rte.ie/news/business/2026/1119/1599869-alibaba-quarterly-results/",
+        "titel": "Alibaba tops revenue estimates on AI cloud growth; profit up on investment gains (RTÉ/Reuters)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "Cloud-Wachstum steigt 2028 wieder auf 50 % oder mehr",
+      "kategorie": "wachstum",
+      "kennzahl": "Wachstum Cloud-Umsatz 2028",
+      "zielwert": "mindestens 50 %",
+      "zahl": 50,
+      "einheit": "%",
+      "zieljahr": 2028,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Hängt davon ab, wie schnell eigene chinesische Rechenleistung ausgebaut wird.",
+      "quelle": {
+        "url": "https://www.rte.ie/news/business/2026/1119/1599869-alibaba-quarterly-results/",
+        "titel": "Alibaba tops revenue estimates on AI cloud growth; profit up on investment gains (RTÉ/Reuters)",
+        "datum": "2026-11-19"
+      }
+    },
+    {
+      "was": "20 Gigawatt Cloud-Rechenzentrumsleistung bis 2032",
+      "kategorie": "ki",
+      "kennzahl": "Rechenzentrums-Kapazität 2032",
+      "zielwert": "20 GW",
+      "zahl": 20,
+      "einheit": "GW",
+      "zieljahr": 2032,
+      "ausgang": null,
+      "status": "unklar",
+      "status_grund": "Ein Langfristziel des Chefs; Fortschritt wird noch nicht in GW berichtet.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-cloud-plans-new-cloud-regions-in-turkey-finland-the-netherlands/",
+        "titel": "Alibaba Cloud plans new cloud regions in Turkey, Finland, the Netherlands (DCD)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "was": "Eigener KI-Chip Zhenwu V900 kommt im 1. Quartal 2027 auf den Markt",
+      "kategorie": "produktion",
+      "kennzahl": "Marktstart KI-Chip Zhenwu V900",
+      "zielwert": "Q1 2027",
+      "zahl": null,
+      "einheit": null,
+      "zieljahr": 2027,
+      "ausgang": "im September 2026 vorgestellt",
+      "status": "auf_kurs",
+      "status_grund": "Alibaba bestätigt den Termin im Quartalsbericht vom November 2026.",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+        "titel": "Alibaba Group Announces September Quarter 2026 Results (SEC 6-K, Ex. 99.1)",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "geld": [
+    {
+      "art": "investitionen",
+      "betrag": 52700000000,
+      "waehrung": "USD",
+      "jahr": 2028,
+      "zeitraum": "bis Februar 2028 (Gesamtzusage)",
+      "text": "Alibaba hat zugesagt, bis Februar 2028 insgesamt 52,7 Mrd. Dollar in den Cloud-Ausbau zu stecken; ein Teil davon ist schon ausgegeben.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-cloud-plans-new-cloud-regions-in-turkey-finland-the-netherlands/",
+        "titel": "Alibaba Cloud plans new cloud regions in Turkey, Finland, the Netherlands (DCD)",
+        "datum": "2026-09-29"
+      }
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "genau": false,
+      "art": "produkt",
+      "was": "Marktstart des eigenen KI-Chips Zhenwu V900 (1. Quartal 2027)",
+      "quelle": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+        "titel": "Alibaba Group Announces September Quarter 2026 Results (SEC 6-K, Ex. 99.1)",
+        "datum": "2026-11-19"
+      }
+    }
+  ],
+  "standorte": [
+    {
+      "land": "NL",
+      "ort": "Amsterdam",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2026,
+      "status": "eroeffnet",
+      "text": "Erste Cloud-Region in den Niederlanden mit zwei Rechenzentren, eröffnet im Oktober 2026.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-launches-amsterdam-cloud-region-plans-further-european-expansion/",
+        "titel": "Alibaba launches Amsterdam cloud region, plans further European expansion (DCD)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "land": "FI",
+      "ort": "Finnland",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Erste Cloud-Region in Finnland geplant, Teil des Ausbaus der nächsten 12 Monate.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-launches-amsterdam-cloud-region-plans-further-european-expansion/",
+        "titel": "Alibaba launches Amsterdam cloud region, plans further European expansion (DCD)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "land": "TR",
+      "ort": "Türkei",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Neue Cloud-Region in der Türkei innerhalb der nächsten 12 Monate geplant.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-cloud-plans-new-cloud-regions-in-turkey-finland-the-netherlands/",
+        "titel": "Alibaba Cloud plans new cloud regions in Turkey, Finland, the Netherlands (DCD)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "land": "DE",
+      "ort": "Deutschland (Frankfurt)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Ausbau der Rechenzentren in Deutschland in den nächsten 12 Monaten.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-launches-amsterdam-cloud-region-plans-further-european-expansion/",
+        "titel": "Alibaba launches Amsterdam cloud region, plans further European expansion (DCD)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "land": "FR",
+      "ort": "Frankreich (Paris)",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Ausbau der Rechenzentren in Frankreich in den nächsten 12 Monaten.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-launches-amsterdam-cloud-region-plans-further-european-expansion/",
+        "titel": "Alibaba launches Amsterdam cloud region, plans further European expansion (DCD)",
+        "datum": "2026-10-29"
+      }
+    },
+    {
+      "land": "MY",
+      "ort": "Malaysia",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Mehr Rechenzentrumsfläche in Malaysia in den nächsten 12 Monaten.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-cloud-plans-new-cloud-regions-in-turkey-finland-the-netherlands/",
+        "titel": "Alibaba Cloud plans new cloud regions in Turkey, Finland, the Netherlands (DCD)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "land": "AE",
+      "ort": "Vereinigte Arabische Emirate",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Mehr Rechenzentrumsfläche in den Emiraten in den nächsten 12 Monaten.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-cloud-plans-new-cloud-regions-in-turkey-finland-the-netherlands/",
+        "titel": "Alibaba Cloud plans new cloud regions in Turkey, Finland, the Netherlands (DCD)",
+        "datum": "2026-09-29"
+      }
+    },
+    {
+      "land": "HK",
+      "ort": "Hongkong",
+      "art": "rechenzentrum",
+      "betrag": null,
+      "waehrung": null,
+      "jahr": 2027,
+      "status": "geplant",
+      "text": "Mehr Rechenzentrumsfläche in Hongkong in den nächsten 12 Monaten.",
+      "quelle": {
+        "url": "https://www.datacenterdynamics.com/en/news/alibaba-cloud-plans-new-cloud-regions-in-turkey-finland-the-netherlands/",
+        "titel": "Alibaba Cloud plans new cloud regions in Turkey, Finland, the Netherlands (DCD)",
+        "datum": "2026-09-29"
+      }
+    }
+  ],
+  "skeptiker": {
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Reuters-Bericht (RTÉ), zwei DCD-Artikel und der SEC-6-K geöffnet; Zahlen, Länder und der V900-Termin stimmen. Die Cloud-Ziele stehen nur in Medienberichten zur Telefonkonferenz, nicht im 6-K. Korrigiert: DCD-Datum 29.09.2026; Wachstum 2027 ist nur ein mögliches Ziel; 52,7 Mrd. USD sind die Gesamtzusage inklusive schon ausgegebener Mittel.",
+    "gestrichen": []
+  }
+}

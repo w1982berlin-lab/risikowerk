@@ -79,7 +79,7 @@
       "waehrung": "USD",
       "jahr": 2027,
       "zeitraum": "neuer Rahmen ab 05.11.2026, zusätzlich zu Restbeträgen, ohne Enddatum",
-      "text": "Lam darf eigene Aktien für bis zu 25 Mrd. USD zurückkaufen; dazu kommt eine Quartalsdividende von 0,33 USD je Aktie.",
+      "text": "Lam darf eigene Aktien für bis zu 25 Mrd. USD zurückkaufen (neu genehmigt, zusätzlich zum Rest des alten Programms); dazu kommt eine Quartalsdividende von 0,33 USD je Aktie.",
       "quelle": {
         "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx_exx991xsharexrepurcha.htm",
         "titel": "Lam Research announces $25 billion share repurchase authorization and quarterly dividend (8-K Exhibit 99.1)",
@@ -90,8 +90,8 @@
       "art": "investitionen",
       "betrag": 629600000,
       "waehrung": "USD",
-      "jahr": 2027,
-      "zeitraum": "geplante Investition Silfex-Werk Indien",
+      "jahr": null,
+      "zeitraum": "geplante Investition Silfex-Werk Indien, Zeitplan nicht genannt",
       "text": "Für das neue Silizium-Bauteile-Werk in Indien sind 629,6 Mio. USD geplant, als Teil eines 1-Mrd.-USD-Projekts.",
       "quelle": {
         "url": "https://economictimes.indiatimes.com/tech/technology/new-sez-advances-lam-researchs-1b-semiconductor-components-project-in-karnataka/articleshow/137116469.cms",
@@ -131,9 +131,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Alle Zahlen und Termine in den Lam-8-Ks und im Economic-Times-Bericht bestätigt; beim Indien-Werk ein nicht belegtes Investitionsjahr (2027) entfernt.",
     "gestrichen": []
   }
 }

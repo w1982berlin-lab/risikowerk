@@ -59,7 +59,7 @@
       "kategorie": "gewinn",
       "kennzahl": "Strukturelle Kostensenkung",
       "zielwert": "3–4 Mrd. USD",
-      "zahl": 4000000000,
+      "zahl": 3000000000,
       "einheit": "USD",
       "zieljahr": 2026,
       "ausgang": null,
@@ -76,7 +76,7 @@
       "kategorie": "sonstiges",
       "kennzahl": "Erlöse aus Anlageverkäufen",
       "zielwert": "10–15 Mrd. USD",
-      "zahl": 15000000000,
+      "zahl": 10000000000,
       "einheit": "USD",
       "zieljahr": 2028,
       "ausgang": "rund 9 Mrd. USD von 2024 bis Januar 2026",
@@ -93,7 +93,7 @@
       "kategorie": "sonstiges",
       "kennzahl": "Erlöse aus Anlageverkäufen pro Jahr",
       "zielwert": "1–2 Mrd. USD pro Jahr",
-      "zahl": 2000000000,
+      "zahl": 1000000000,
       "einheit": "USD pro Jahr",
       "zieljahr": 2030,
       "ausgang": null,
@@ -177,7 +177,7 @@
   "geld": [
     {
       "art": "investitionen",
-      "betrag": 19500000000,
+      "betrag": 18500000000,
       "waehrung": "USD",
       "jahr": 2027,
       "zeitraum": "Geschäftsjahr 2027",
@@ -190,7 +190,7 @@
     },
     {
       "art": "investitionen",
-      "betrag": 2800000000,
+      "betrag": 2400000000,
       "waehrung": "USD",
       "jahr": 2027,
       "zeitraum": "Geschäftsjahr 2027",
@@ -229,7 +229,7 @@
     },
     {
       "art": "rueckkauf",
-      "betrag": 3000000000,
+      "betrag": 2500000000,
       "waehrung": "USD",
       "jahr": 2026,
       "zeitraum": "4. Quartal 2026",
@@ -339,9 +339,9 @@
     }
   ],
   "skeptiker": {
-    "geprueft": false,
-    "datum": null,
-    "befund": null,
+    "geprueft": true,
+    "datum": "2026-12-29",
+    "befund": "Quellen geöffnet, alle Zahlen im Text gefunden. Bei Spannen war das obere Ende eingetragen, jetzt das untere (3 Ziele, 3 Geldzeilen). Budget 2027 und Kraftwerksprojekt nur über Yahoo-Nachdrucke der Firmenmeldung (Business Wire) belegt. Venezuela 2031 folgt aus „over the next five years“ (Okt. 2026).",
     "gestrichen": []
   }
 }
