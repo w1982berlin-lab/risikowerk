@@ -1,0 +1,246 @@
+{
+ "id": "ray_dalio",
+ "name": "Ray Dalio",
+ "stand": "2026-12-29",
+ "rolle": "Gründer des Hedgefonds Bridgewater. Er hat 2025 seinen letzten Anteil verkauft und den Verwaltungsrat verlassen (Bloomberg, 20.02.2026). Heute lenkt er die Anlagen seines Family Office. Käufe von Bridgewater sind darum nicht mehr seine.",
+ "land": "US",
+ "firma": "Dalio Family Office",
+ "investitionen": [
+  {
+   "name": "SPDR Gold Trust",
+   "ticker": "GLD",
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 421359472,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Der größte Teil der gemeldeten Anlagen steckt in diesem Gold-Fonds. Die Zahl der Anteile blieb gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "iShares TIPS Bond ETF",
+   "ticker": "TIP",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 13129224,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Fonds mit US-Staatsanleihen, die vor Inflation schützen sollen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "iShares 20+ Year Treasury Bond ETF",
+   "ticker": "TLT",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 12028910,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Fonds mit lang laufenden US-Staatsanleihen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "iShares Gold Trust",
+   "ticker": "IAU",
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 11674310,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Ein zweiter, kleinerer Gold-Fonds.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Vanguard FTSE Developed Markets ETF",
+   "ticker": "VEA",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 7983237,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Fonds mit Aktien aus reichen Ländern außerhalb der USA.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Vanguard S&P 500 ETF",
+   "ticker": "VOO",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 7594519,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Fonds mit den 500 großen US-Firmen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Beta Technologies",
+   "ticker": "BETA",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 6939223,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Einzelne Aktie im Family Office: Beta baut elektrische Flugzeuge.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "EquipmentShare",
+   "ticker": "EQPT",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Dalio Family Office (Marino Management)",
+   "betrag": 2722296,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu in der Meldung: Die Firma vermietet Baumaschinen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1845680/000117266126005308/xslForm13F_X02/infotable.xml",
+    "titel": "Marino Management (Dalio Family Office): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Bitcoin",
+   "ticker": "BTC",
+   "bereich": "krypto",
+   "land": "US",
+   "art": "krypto",
+   "ueber": "Ray Dalio selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-06",
+   "aktion": "unklar",
+   "text": "Dalio sagt, er hat etwa 1 % in Bitcoin. Ein Fan davon ist er nach eigenen Worten nicht.",
+   "quelle": {
+    "url": "https://www.businessinsider.com/ray-dalio-short-debt-big-on-gold-interest-rates-rise-2026-10",
+    "titel": "Ray Dalio is short debt, big on gold as interest rates rise (Business Insider)",
+    "datum": "2026-10-06"
+   }
+  },
+  {
+   "name": "Dalio Philanthropies",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Stiftung der Familie Dalio",
+   "betrag": 7500000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung hat seit der Gründung mehr als 7,5 Milliarden Dollar gegeben, zum Beispiel für Bildung und für die Meere.",
+   "quelle": {
+    "url": "https://www.daliophilanthropies.org/",
+    "titel": "Dalio Philanthropies: Unser Ansatz",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Mit OceanX will Dalio die Meere erforschen und schützen, damit Mensch und Meer gut zusammen leben.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://oceanx.org/about/",
+    "titel": "OceanX: About",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung will gleiche Chancen schaffen: besserer Zugang zu Bildung, Gesundheit, Kapital und Technik.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.daliophilanthropies.org/",
+    "titel": "Dalio Philanthropies: Unser Ansatz",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Dalio will das Verhältnis zwischen den USA und China verbessern, zum Beispiel mit gemeinsamen Forschungsfahrten.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/sectors/technology/articles/ray-mark-dalio-oceanx-completes-040000014.html",
+    "titel": "Ray and Mark Dalio's OceanX Completes a Joint U.S.-China Young Ocean Explorers Mission (Business Wire)",
+    "datum": "2026-04-10"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Dalio warnt vor einer Schuldenkrise und wettet gegen Schuldpapiere. Er rät, breit zu streuen und 5 bis 15 % in Gold zu halten.",
+  "quelle": {
+   "url": "https://www.businessinsider.com/ray-dalio-short-debt-big-on-gold-interest-rates-rise-2026-10",
+   "titel": "Ray Dalio is short debt, big on gold as interest rates rise (Business Insider)",
+   "datum": "2026-10-06"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

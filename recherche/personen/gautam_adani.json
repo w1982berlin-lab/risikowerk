@@ -1,0 +1,228 @@
+{
+ "id": "gautam_adani",
+ "name": "Gautam Adani",
+ "stand": "2026-12-29",
+ "rolle": "Gründer und Chairman der Adani-Gruppe (Indien)",
+ "land": "IN",
+ "firma": "Adani Group",
+ "investitionen": [
+  {
+   "name": "Adani Power",
+   "ticker": "ADANIPOWER.NS",
+   "bereich": "energie",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Gründerfamilie und ihre Firmen (Promoter-Gruppe)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 74.96,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Familie Adani und ihre Firmen halten 74,96 % des Stromerzeugers Adani Power.",
+   "quelle": {
+    "url": "https://www.cnbctv18.com/market/adani-power-share-price-block-deal-13650-crore-large-foreign-fund-likely-seller-exclusive-buyer-shareholding-20050263.htm",
+    "titel": "GQG Partners sells 3% stake in Adani Power for ₹10,153 crore",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "name": "Adani Green Energy",
+   "ticker": "ADANIGREEN.NS",
+   "bereich": "energie",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Adani Infra (India), Firma der Promoter-Gruppe",
+   "betrag": 23800000000,
+   "waehrung": "INR",
+   "anteil_prozent": 1.03,
+   "stichtag": "2026-08-03",
+   "aktion": "aufgestockt",
+   "text": "Adani Infra kaufte im August 2026 weitere 1,03 % von Adani Green für 23,8 Milliarden Rupien. Verkäufer war eine andere Firma der gleichen Gruppe, der Gesamtanteil änderte sich also nicht.",
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/companies/promoter-entity-adani-infra-buys-103-stake-in-adani-green-energy-for-2380-cr/article71304074.ece",
+    "titel": "Promoter entity Adani Infra buys 1.03% stake in Adani Green Energy for ₹2,380 cr",
+    "datum": "2026-08-04"
+   }
+  },
+  {
+   "name": "Adani Airports (Flughäfen)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Adani Enterprises",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 5.54,
+   "stichtag": "2026-10-07",
+   "aktion": "reduziert",
+   "text": "Adani Enterprises verkauft 5,54 % seiner Flughafen-Tochter an Investoren. Die Prozentzahl ist der verkaufte Anteil.",
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-gets-rating-upgrade-from-care-ratings-to-aa-stable-shares-up-21-in-2026/articleshow/134768104.cms",
+    "titel": "Adani Enterprises gets rating upgrade from CARE Ratings to AA; Stable",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Rechenzentren in Telangana",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Adani-Gruppe",
+   "betrag": 1000000000000,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "neu",
+   "text": "Die Adani-Gruppe plant in Telangana rund 1 Billion Rupien für Rechenzentren in fünf Jahren. Das ist ein Plan, noch keine fertige Ausgabe.",
+   "quelle": {
+    "url": "https://www.moneycontrol.com/news/business/companies/adani-group-plans-rs-1-lakh-crore-investment-in-telangana-data-centre-business-over-five-years-jeet-adani-14097839.html",
+    "titel": "Adani Group plans Rs 1 lakh crore investment in Telangana data centre business over five years",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "KI-Rechenzentren mit Google und Microsoft",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Adani-Gruppe",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-01",
+   "aktion": "unklar",
+   "text": "Die Gruppe baut mit Google ein großes KI-Rechenzentrum in Visakhapatnam und plant mit Microsoft ein neues Projekt in Dholera.",
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/companies/adani-microsoft-plan-ai-data-centre-project-at-dholera/article71764280.ece",
+    "titel": "Gujarat: Adani, Microsoft plan AI data centre project in Dholera",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "name": "Kernkraftwerke",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Adani-Gruppe",
+   "betrag": 2500000000000,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-30",
+   "aktion": "neu",
+   "text": "Gautam Adani nannte Pläne für mehr als 2,5 Billionen Rupien in Kernenergie. Das ist ein Plan, noch keine fertige Ausgabe.",
+   "quelle": {
+    "url": "https://www.moneycontrol.com/news/business/markets/adani-enterprises-adani-total-gas-gain-up-to-3-as-gautam-adani-outlines-plans-for-major-nuclear-investment-aircraft-ventures-14091995.html",
+    "titel": "Adani Enterprises, Adani Total Gas gain up to 3% as Gautam Adani outlines plans for major nuclear investment, aircraft ventures",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "Ambuja Cements",
+   "ticker": "AMBUJACEM.NS",
+   "bereich": "industrie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Ambuja Cements (Adani-Gruppe)",
+   "betrag": 145000000000,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-02",
+   "aktion": "aufgestockt",
+   "text": "Die Zementfirma Ambuja will rund 145 Milliarden Rupien in neue Werke stecken.",
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/companies/ambuja-cements-plans-30-mtpa-expansion-targets-155-mtpa-capacity-by-fy30/article71655800.ece",
+    "titel": "Ambuja Cements plans 30-MTPA expansion, targets 155-MTPA capacity by FY30",
+    "datum": "2026-11-02"
+   }
+  },
+  {
+   "name": "Karanja Terminal (Hafen bei Mumbai)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Adani Ports",
+   "betrag": 6820000000,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-06",
+   "aktion": "neu",
+   "text": "Adani Ports kaufte im Dezember 2026 den Karanja-Terminal für 6,82 Milliarden Rupien und will ihn ausbauen.",
+   "quelle": {
+    "url": "https://www.financialexpress.com/business/industry/apsez-completes-rs-682-cr-karanja-terminal-buyout-plans-rs-2000-cr-expansion/4403081/",
+    "titel": "APSEZ completes Rs 682 cr Karanja Terminal buyout; plans Rs 2,000+ cr expansion",
+    "datum": "2026-12-06"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Gruppe will in den nächsten fünf bis sechs Jahren über 120 Milliarden Dollar in Infrastruktur, Energie und Rechenzentren stecken.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.freepressjournal.in/business/adani-group-bets-big-on-infrastructure-data-centres-with-120-billion-plus-investment-plan-targets-debt-discipline",
+    "titel": "Adani Group Bets Big On Infrastructure & Data Centres With $120 Billion-Plus Investment Plan",
+    "datum": "2026-11-24"
+   }
+  },
+  {
+   "was": "Die Gruppe will bis 2035 Rechenzentren mit 5 Gigawatt Leistung haben.",
+   "bereich": "ki",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://www.freepressjournal.in/business/adani-group-bets-big-on-infrastructure-data-centres-with-120-billion-plus-investment-plan-targets-debt-discipline",
+    "titel": "Adani Group Bets Big On Infrastructure & Data Centres With $120 Billion-Plus Investment Plan",
+    "datum": "2026-11-24"
+   }
+  },
+  {
+   "was": "Die Häfen sollen bis 2030 eine Milliarde Tonnen pro Jahr erreichen.",
+   "bereich": "verkehr",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.adaniports.com/about-us",
+    "titel": "Adani Ports and SEZ Ltd – About us",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Adani Green will seine Batteriespeicher bis 2030 auf 50 Gigawattstunden ausbauen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.freepressjournal.in/business/adani-green-charges-ahead-with-record-1014-gwh-battery-storage-eyes-massive-50-gwh-capacity-by-2030",
+    "titel": "Adani Green Charges Ahead With Record 10.14 GWh Battery Storage",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "was": "Adani will zusammen mit Embraer in Dholera Passagierflugzeuge mit 140 Sitzen bauen.",
+   "bereich": "verkehr",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.moneycontrol.com/news/business/markets/adani-enterprises-adani-total-gas-gain-up-to-3-as-gautam-adani-outlines-plans-for-major-nuclear-investment-aircraft-ventures-14091995.html",
+    "titel": "Adani Enterprises, Adani Total Gas gain up to 3% as Gautam Adani outlines plans",
+    "datum": "2026-11-30"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Adani baut große Infrastruktur: Strom, Häfen, Flughäfen, Zement und Rechenzentren. Dabei will die Gruppe ihre Schulden unter dem 3,5-Fachen des Gewinns (EBITDA) halten.",
+  "quelle": {
+   "url": "https://www.freepressjournal.in/business/adani-group-bets-big-on-infrastructure-data-centres-with-120-billion-plus-investment-plan-targets-debt-discipline",
+   "titel": "Adani Group Bets Big On Infrastructure & Data Centres With $120 Billion-Plus Investment Plan",
+   "datum": "2026-11-24"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "id": "masayoshi_son",
+ "name": "Masayoshi Son",
+ "stand": "2026-12-29",
+ "rolle": "Gründer, Chairman und CEO der SoftBank Group (Japan)",
+ "land": "JP",
+ "firma": "SoftBank Group",
+ "investitionen": [
+  {
+   "name": "SoftBank Group",
+   "ticker": "9984.T",
+   "bereich": "technik",
+   "land": "JP",
+   "art": "aktie",
+   "ueber": "Masayoshi Son persönlich",
+   "betrag": null,
+   "waehrung": "JPY",
+   "anteil_prozent": 32.67,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Son selbst besitzt 32,67 % der SoftBank Group. Alle anderen Käufe hier macht die Firma, nicht er privat.",
+   "quelle": {
+    "url": "https://group.softbank/en/ir/stock/ownership",
+    "titel": "Ownership – SoftBank Group Corp.",
+    "datum": ""
+   }
+  },
+  {
+   "name": "OpenAI",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "SoftBank Group / Vision Fund 2",
+   "betrag": 64600000000,
+   "waehrung": "USD",
+   "anteil_prozent": 13,
+   "stichtag": "2026-10-01",
+   "aktion": "aufgestockt",
+   "text": "SoftBank hat insgesamt 64,6 Milliarden Dollar in OpenAI (ChatGPT) investiert und hält rund 13 %. Die letzten 10 Milliarden zahlte die Firma im Oktober 2026.",
+   "quelle": {
+    "url": "https://observer.com/2026/11/masayoshi-son-softbank-openai-investment-financing/",
+    "titel": "How SoftBank Group Chairman and CEO Masayoshi Son Paid for a $30 Billion OpenAI Deal",
+    "datum": "2026-11-24"
+   }
+  },
+  {
+   "name": "Arm Holdings",
+   "ticker": "ARM",
+   "bereich": "technik",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "SoftBank Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 86.4,
+   "stichtag": "2026-05-21",
+   "aktion": "unklar",
+   "text": "SoftBank besitzt rund 86,4 % des Chip-Entwicklers Arm. Ein großer Teil dieser Aktien dient als Sicherheit für Kredite.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
+    "titel": "Arm Holdings plc, Form 20-F (Geschäftsjahr bis 31.03.2026)",
+    "datum": "2026-05-26"
+   }
+  },
+  {
+   "name": "Intel",
+   "ticker": "INTC",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "SoftBank Group",
+   "betrag": 10454782640,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "SoftBank meldete 86.956.522 Intel-Aktien, gleich viele wie im Quartal davor. Der Wert gilt für Ende September; laut Presse ist der Kurs danach stark gefallen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326006050/xslForm13F_X02/form13fInfoTable.xml",
+    "titel": "SEC Form 13F-HR, SoftBank Group Corp., Q3 2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "T-Mobile US",
+   "ticker": "TMUS",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "SoftBank Group",
+   "betrag": 1630800000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "SoftBank meldete 10 Millionen Aktien von T-Mobile US, gleich viele wie im Quartal davor.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1065521/000106299326006050/xslForm13F_X02/form13fInfoTable.xml",
+    "titel": "SEC Form 13F-HR, SoftBank Group Corp., Q3 2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "DigitalBridge (Rechenzentren)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "SoftBank Group",
+   "betrag": 3100000000,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "SoftBank kaufte im September 2026 alle Stammaktien von DigitalBridge für rund 3,1 Milliarden Dollar. Die Firma investiert in Rechenzentren, Funkmasten und Glasfaser.",
+   "quelle": {
+    "url": "https://www.datacenterdynamics.com/en/news/softbank-closes-digitalbridge-acquisition/",
+    "titel": "SoftBank closes DigitalBridge acquisition",
+    "datum": "2026-09-30"
+   }
+  },
+  {
+   "name": "Ampere (Chips)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "SoftBank Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Der Chip-Entwickler Ampere gehört seit November 2025 zu 100 % SoftBank.",
+   "quelle": {
+    "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/annual_reports/annual-report_fy2026_04_en.pdf",
+    "titel": "SoftBank Group Report 2026: Growth Assets",
+    "datum": ""
+   }
+  },
+  {
+   "name": "KI-Rechenzentrum in Ohio",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "firma",
+   "ueber": "SB Energy (SoftBank-Tochter)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-25",
+   "aktion": "unklar",
+   "text": "SB Energy baut in Ohio ein sehr großes KI-Rechenzentrum; das ganze Projekt wird mit 500 Milliarden Dollar angegeben. Der Börsengang von SB Energy ist laut Bloomberg verschoben, deshalb ist die Finanzierung unsicher.",
+   "quelle": {
+    "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+    "titel": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause",
+    "datum": "2026-12-25"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Son will SoftBank zur Nummer 1 unter den Plattformen für künstliche Superintelligenz (ASI) machen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://group.softbank/en/philosophy/message",
+    "titel": "Message from Chairman & CEO – SoftBank Group",
+    "datum": ""
+   }
+  },
+  {
+   "was": "SoftBank soll bis 2042 einen Netto-Vermögenswert von 1 Billiarde Yen erreichen (japanisch: 1 quadrillion).",
+   "bereich": "finanzen",
+   "jahr": 2042,
+   "quelle": {
+    "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/annual_reports/annual-report_fy2026_02_en.pdf",
+    "titel": "SoftBank Group Report 2026: Message from Our CEO",
+    "datum": ""
+   }
+  },
+  {
+   "was": "KI soll in Roboter eingebaut werden, damit sie gefährliche und schwere Arbeit selbst erledigen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/annual_reports/annual-report_fy2026_02_en.pdf",
+    "titel": "SoftBank Group Report 2026: Message from Our CEO",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Der erste Teil des Rechenzentrums in Ohio soll 2028 in Betrieb gehen.",
+   "bereich": "ki",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+    "titel": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause",
+    "datum": "2026-12-25"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Son setzt fast alles auf künstliche Intelligenz: KI-Modelle, Chips, Rechenzentren und Roboter. SoftBank bezahlt das zu einem großen Teil mit Krediten und Anleihen, das erhöht das Risiko.",
+  "quelle": {
+   "url": "https://observer.com/2026/11/masayoshi-son-softbank-openai-investment-financing/",
+   "titel": "How SoftBank Group Chairman and CEO Masayoshi Son Paid for a $30 Billion OpenAI Deal",
+   "datum": "2026-11-24"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

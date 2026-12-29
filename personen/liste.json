@@ -1,0 +1,252 @@
+{
+ "stand": "2026-12-29",
+ "hinweis": "Bekannte Personen mit öffentlich gemeldeten Investitionen; keine Politiker.",
+ "gruppen": {
+  "investoren": "Große Investoren",
+  "technik": "Technik-Unternehmer",
+  "welt": "Unternehmer weltweit",
+  "stars": "Sport, Musik, Film, Stiftung"
+ },
+ "personen": [
+  {
+   "id": "warren_buffett",
+   "name": "Warren Buffett",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "bill_ackman",
+   "name": "Bill Ackman",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "ray_dalio",
+   "name": "Ray Dalio",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "michael_burry",
+   "name": "Michael Burry",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "stanley_druckenmiller",
+   "name": "Stanley Druckenmiller",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "george_soros",
+   "name": "George Soros",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "carl_icahn",
+   "name": "Carl Icahn",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "david_tepper",
+   "name": "David Tepper",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "seth_klarman",
+   "name": "Seth Klarman",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "cathie_wood",
+   "name": "Cathie Wood",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "howard_marks",
+   "name": "Howard Marks",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "ken_griffin",
+   "name": "Ken Griffin",
+   "gruppe": "investoren"
+  },
+  {
+   "id": "elon_musk",
+   "name": "Elon Musk",
+   "gruppe": "technik"
+  },
+  {
+   "id": "jeff_bezos",
+   "name": "Jeff Bezos",
+   "gruppe": "technik"
+  },
+  {
+   "id": "mark_zuckerberg",
+   "name": "Mark Zuckerberg",
+   "gruppe": "technik"
+  },
+  {
+   "id": "bill_gates",
+   "name": "Bill Gates",
+   "gruppe": "technik"
+  },
+  {
+   "id": "larry_ellison",
+   "name": "Larry Ellison",
+   "gruppe": "technik"
+  },
+  {
+   "id": "larry_page",
+   "name": "Larry Page",
+   "gruppe": "technik"
+  },
+  {
+   "id": "sergey_brin",
+   "name": "Sergey Brin",
+   "gruppe": "technik"
+  },
+  {
+   "id": "jensen_huang",
+   "name": "Jensen Huang",
+   "gruppe": "technik"
+  },
+  {
+   "id": "sam_altman",
+   "name": "Sam Altman",
+   "gruppe": "technik"
+  },
+  {
+   "id": "peter_thiel",
+   "name": "Peter Thiel",
+   "gruppe": "technik"
+  },
+  {
+   "id": "marc_andreessen",
+   "name": "Marc Andreessen",
+   "gruppe": "technik"
+  },
+  {
+   "id": "michael_dell",
+   "name": "Michael Dell",
+   "gruppe": "technik"
+  },
+  {
+   "id": "bernard_arnault",
+   "name": "Bernard Arnault",
+   "gruppe": "welt"
+  },
+  {
+   "id": "amancio_ortega",
+   "name": "Amancio Ortega",
+   "gruppe": "welt"
+  },
+  {
+   "id": "masayoshi_son",
+   "name": "Masayoshi Son",
+   "gruppe": "welt"
+  },
+  {
+   "id": "mukesh_ambani",
+   "name": "Mukesh Ambani",
+   "gruppe": "welt"
+  },
+  {
+   "id": "gautam_adani",
+   "name": "Gautam Adani",
+   "gruppe": "welt"
+  },
+  {
+   "id": "li_ka_shing",
+   "name": "Li Ka-shing",
+   "gruppe": "welt"
+  },
+  {
+   "id": "zhong_shanshan",
+   "name": "Zhong Shanshan",
+   "gruppe": "welt"
+  },
+  {
+   "id": "carlos_slim",
+   "name": "Carlos Slim",
+   "gruppe": "welt"
+  },
+  {
+   "id": "aliko_dangote",
+   "name": "Aliko Dangote",
+   "gruppe": "welt"
+  },
+  {
+   "id": "al_walid_bin_talal",
+   "name": "Al-Walid bin Talal",
+   "gruppe": "welt"
+  },
+  {
+   "id": "dieter_schwarz",
+   "name": "Dieter Schwarz",
+   "gruppe": "welt"
+  },
+  {
+   "id": "klaus_michael_kuehne",
+   "name": "Klaus-Michael Kühne",
+   "gruppe": "welt"
+  },
+  {
+   "id": "cristiano_ronaldo",
+   "name": "Cristiano Ronaldo",
+   "gruppe": "stars"
+  },
+  {
+   "id": "lionel_messi",
+   "name": "Lionel Messi",
+   "gruppe": "stars"
+  },
+  {
+   "id": "lebron_james",
+   "name": "LeBron James",
+   "gruppe": "stars"
+  },
+  {
+   "id": "serena_williams",
+   "name": "Serena Williams",
+   "gruppe": "stars"
+  },
+  {
+   "id": "roger_federer",
+   "name": "Roger Federer",
+   "gruppe": "stars"
+  },
+  {
+   "id": "rihanna",
+   "name": "Rihanna",
+   "gruppe": "stars"
+  },
+  {
+   "id": "jay_z",
+   "name": "Jay-Z",
+   "gruppe": "stars"
+  },
+  {
+   "id": "leonardo_dicaprio",
+   "name": "Leonardo DiCaprio",
+   "gruppe": "stars"
+  },
+  {
+   "id": "ashton_kutcher",
+   "name": "Ashton Kutcher",
+   "gruppe": "stars"
+  },
+  {
+   "id": "oprah_winfrey",
+   "name": "Oprah Winfrey",
+   "gruppe": "stars"
+  },
+  {
+   "id": "mackenzie_scott",
+   "name": "MacKenzie Scott",
+   "gruppe": "stars"
+  },
+  {
+   "id": "ryan_reynolds",
+   "name": "Ryan Reynolds",
+   "gruppe": "stars"
+  }
+ ]
+}

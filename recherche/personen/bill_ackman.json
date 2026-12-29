@@ -1,0 +1,246 @@
+{
+ "id": "bill_ackman",
+ "name": "Bill Ackman",
+ "stand": "2026-12-29",
+ "rolle": "Gründer und CEO von Pershing Square. Die Firma ist seit April 2026 selbst an der Börse (NYSE: PS).",
+ "land": "US",
+ "firma": "Pershing Square Inc.",
+ "investitionen": [
+  {
+   "name": "Uber",
+   "ticker": "UBER",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 2347719794,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Größte Aktie nach der eigenen Firma. Die Fonds haben nur ganz wenige Aktien verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 2119214838,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Pershing Square hält 8,5 Millionen Aktien, etwas weniger als im Juni.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 2084825149,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Pershing Square hat viele Microsoft-Aktien verkauft. Es bleibt trotzdem eine der größten Anlagen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Meta (Facebook)",
+   "ticker": "META",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 2054651769,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Die Fonds haben im dritten Quartal 2026 einen Teil der Aktien verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Howard Hughes Holdings",
+   "ticker": "HHH",
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Pershing Square Inc. und Fonds",
+   "betrag": 662580000,
+   "waehrung": "USD",
+   "anteil_prozent": 15.1,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Der Betrag gilt für die 9 Millionen Aktien von Pershing Square Inc. (15,1 %). Die Fonds halten weitere 31,0 %. Ackman baut die Immobilien-Firma zu einer Versicherungs-Holding um.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526450239/ps-20260930.htm",
+    "titel": "Pershing Square Inc.: Form 10-Q für Q3 2026 (SEC)",
+    "datum": "2026-11-06"
+   }
+  },
+  {
+   "name": "Brookfield Corporation",
+   "ticker": "BN",
+   "bereich": "finanzen",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 1871531870,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Großer Vermögensverwalter aus Kanada. Die Fonds haben einen Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Restaurant Brands (Burger King)",
+   "ticker": "QSR",
+   "bereich": "konsum",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 1564263175,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Firma hinter Burger King. Die Fonds haben einen Teil der Aktien verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Netflix",
+   "ticker": "NFLX",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 1072418728,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Die Fonds haben im dritten Quartal 2026 weitere Netflix-Aktien gekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Intercontinental Exchange",
+   "ticker": "ICE",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 1008855725,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu gekauft: Die Firma betreibt Börsen, auch die New Yorker Börse.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Alcon",
+   "ticker": "ALC",
+   "bereich": "gesundheit",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "Fonds von Pershing Square",
+   "betrag": 954175943,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu gekauft: Alcon macht Produkte für die Augen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/xslForm13F_X02/infotable.xml",
+    "titel": "Pershing Square Inc.: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Howard Hughes soll eine Holding nach dem Vorbild von Berkshire werden. Bis 2030 sollen 2,5 bis 3 Milliarden Dollar in die Versicherung Vantage fließen.",
+   "bereich": "finanzen",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.fool.com/investing/2026/10/07/bill-ackman-called-howard-hughes-holdings-a-compou/",
+    "titel": "Bill Ackman Called Howard Hughes Holdings a \"Compounding Machine\" (Motley Fool)",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "was": "Pershing Square will wachsen: mit Geld, das dauerhaft in den Fonds bleibt, und mit neuen Fonds dieser Art.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526443749/d141430dex991.htm",
+    "titel": "Pershing Square Inc. Reports Third Quarter 2026 Results (SEC)",
+    "datum": "2026-11-02"
+   }
+  },
+  {
+   "was": "Ackman plant einen neuen Fonds mit dem Namen Pershing Square Ventures.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.fool.com/investing/2026/09/04/bill-ackman-says-pershing-square-has-achieved-a-20/",
+    "titel": "Bill Ackman Says Pershing Square Has Achieved a 20% Gross Annual Return (Motley Fool)",
+    "datum": "2026-09-04"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Ackman kauft wenige, aber große Positionen. Er sucht Firmen, deren Gewinn lange stark wachsen kann und deren Preis noch gut ist. Oft hält er sie viele Jahre.",
+  "quelle": {
+   "url": "https://www.fool.com/investing/2026/09/04/bill-ackman-says-pershing-square-has-achieved-a-20/",
+   "titel": "Bill Ackman Says Pershing Square Has Achieved a 20% Gross Annual Return (Motley Fool)",
+   "datum": "2026-09-04"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

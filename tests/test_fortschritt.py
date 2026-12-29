@@ -14,7 +14,7 @@ from test_daten import MitTempCache
 
 NAMEN = ["Kurse aus Speicher", "Kennzahlen", "Szenarien", "Recherche prüfen", "Lern-Abteilung",
          "Bewertung", "Prüf-Abteilung", "Empfehlungen", "Länder-Radar", "Investition 23", "Lebensqualität 23",
-         "Zukunft 23", "Firmen-Zahlen", "Firmen-Radar", "Ergebnisse"]
+         "Zukunft 23", "Firmen-Zahlen", "Firmen-Radar", "Personen-Radar", "Ergebnisse"]
 
 
 class TestFortschritt(MitTempCache):
@@ -38,7 +38,7 @@ class TestFortschritt(MitTempCache):
         """start.main mit Mocks; ueber = {mock-name: side_effect}. Liefert (code, ausgabe, json)."""
         m = {n: mock.Mock(side_effect=ueber.get(n)) for n in
              ("laden", "risiko", "szenarien", "lernen", "bewertung", "backtest", "empfehlung", "laender",
-              "investition", "lq", "zukunft", "firmen_zahlen", "firmen_seite", "ergebnis")}
+              "investition", "lq", "zukunft", "firmen_zahlen", "firmen_seite", "personen_seite", "ergebnis")}
         self.mocks = m
         with mock.patch.object(sys, "argv", list(argv)), \
                 mock.patch.object(start, "kurse_aus_speicher", m["laden"]), \
@@ -55,6 +55,7 @@ class TestFortschritt(MitTempCache):
                 mock.patch.object(start.bereich_zukunft, "main", m["zukunft"]), \
                 mock.patch.object(start.firmen, "zahlen_laden", m["firmen_zahlen"]), \
                 mock.patch.object(start.firmen_seite, "main", m["firmen_seite"]), \
+                mock.patch.object(start.personen_seite, "main", m["personen_seite"]), \
                 mock.patch.object(start.ergebnis, "main", m["ergebnis"]), \
                 redirect_stdout(io.StringIO()) as aus, redirect_stderr(io.StringIO()):
             code = start.main()
@@ -128,10 +129,12 @@ class TestFortschritt(MitTempCache):
     def test_drei_saeulen_und_ergebnisse_sind_freiwillig(self):
         code, aus, fs = self.lauf(investition=ValueError("kein Paket"), lq=SystemExit("kein Speicher"),
                                   zukunft=RuntimeError("IMF fehlt"), ergebnis=ValueError("Seite kaputt"),
-                                  firmen_zahlen=SystemExit("liste fehlt"), firmen_seite=RuntimeError("kaputt"))
+                                  firmen_zahlen=SystemExit("liste fehlt"), firmen_seite=RuntimeError("kaputt"),
+                                  personen_seite=RuntimeError("kaputt"))
         self.assertEqual(code, 0, aus)
         st = self.status(fs)
-        for n in ("Investition 23", "Lebensqualität 23", "Zukunft 23", "Firmen-Zahlen", "Firmen-Radar", "Ergebnisse"):
+        for n in ("Investition 23", "Lebensqualität 23", "Zukunft 23", "Firmen-Zahlen", "Firmen-Radar", "Personen-Radar",
+                  "Ergebnisse"):
             self.assertEqual(st[n], "uebersprungen", n)
         self.assertEqual(fs["ergebnis"], "ok")
         self.assertIn("FERTIG", aus)
@@ -145,7 +148,7 @@ class TestFortschritt(MitTempCache):
         self.mocks["firmen_zahlen"].assert_called_once_with(offline=True)   # Schnell-Modus: nur Speicher
         self.mocks["firmen_seite"].assert_called_once_with()
         nr = {s["name"]: s["nr"] for s in fs["schritte"]}
-        self.assertEqual([nr[n] for n in NAMEN[-7:]], [9, 10, 11, 12, 13, 14, 15],
+        self.assertEqual([nr[n] for n in NAMEN[-8:]], [9, 10, 11, 12, 13, 14, 15, 16],
                          "nach dem Länder-Radar, Firmen vor den Ergebnissen, Ergebnisse zuletzt")
         self.assertEqual(NAMEN[-1], "Ergebnisse")
 

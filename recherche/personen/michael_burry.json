@@ -1,0 +1,198 @@
+{
+ "id": "michael_burry",
+ "name": "Michael Burry",
+ "stand": "2026-12-29",
+ "rolle": "Bekannt aus „The Big Short“. Er hat seinen Fonds Scion im Herbst 2025 geschlossen (The New Yorker, 28.12.2026) und schreibt jetzt den Newsletter „Cassandra Unchained“. Neue SEC-Berichte gibt es nicht mehr; alles hier sind seine eigenen Angaben.",
+ "land": "US",
+ "firma": "Cassandra Unchained (früher Scion Asset Management)",
+ "investitionen": [
+  {
+   "name": "Broadcom",
+   "ticker": "AVGO",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-23",
+   "aktion": "neu",
+   "text": "Burry hat Aktien und lang laufende Kauf-Optionen (Calls) des Chip-Herstellers gekauft. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://247wallst.com/investing/2026/12/24/michael-burry-ditched-his-nvidia-calls-and-bought-broadcom/",
+    "titel": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom (24/7 Wall St.)",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "name": "JD.com",
+   "ticker": "9618.HK",
+   "bereich": "konsum",
+   "land": "CN",
+   "art": "aktie",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-14",
+   "aktion": "aufgestockt",
+   "text": "Sein größter Wert an der Börse Hongkong. Er hat weiter gekauft. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://www.dimsumdaily.hk/michael-burry-doubles-down-on-hk-listed-chinese-tech-stocks-calling-valuations-lower-than-great-depression-era/",
+    "titel": "Michael Burry doubles down on HK-listed Chinese tech stocks (Dimsum Daily)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "Haidilao",
+   "ticker": "6862.HK",
+   "bereich": "konsum",
+   "land": "CN",
+   "art": "aktie",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-14",
+   "aktion": "aufgestockt",
+   "text": "Burry hat bei der chinesischen Restaurant-Kette nachgekauft. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://www.dimsumdaily.hk/michael-burry-doubles-down-on-hk-listed-chinese-tech-stocks-calling-valuations-lower-than-great-depression-era/",
+    "titel": "Michael Burry doubles down on HK-listed Chinese tech stocks (Dimsum Daily)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "JD Logistics",
+   "ticker": "2618.HK",
+   "bereich": "verkehr",
+   "land": "CN",
+   "art": "aktie",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-14",
+   "aktion": "neu",
+   "text": "Burry hat die Logistik-Tochter von JD.com gekauft. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://www.dimsumdaily.hk/michael-burry-doubles-down-on-hk-listed-chinese-tech-stocks-calling-valuations-lower-than-great-depression-era/",
+    "titel": "Michael Burry doubles down on HK-listed Chinese tech stocks (Dimsum Daily)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "Samsonite",
+   "ticker": "1910.HK",
+   "bereich": "konsum",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-14",
+   "aktion": "neu",
+   "text": "Burry hat Aktien des Koffer-Herstellers gekauft. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://www.dimsumdaily.hk/michael-burry-doubles-down-on-hk-listed-chinese-tech-stocks-calling-valuations-lower-than-great-depression-era/",
+    "titel": "Michael Burry doubles down on HK-listed Chinese tech stocks (Dimsum Daily)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "Meituan",
+   "ticker": "3690.HK",
+   "bereich": "konsum",
+   "land": "CN",
+   "art": "aktie",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-14",
+   "aktion": "gehalten",
+   "text": "Er hält den chinesischen Lieferdienst weiter. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://www.dimsumdaily.hk/michael-burry-doubles-down-on-hk-listed-chinese-tech-stocks-calling-valuations-lower-than-great-depression-era/",
+    "titel": "Michael Burry doubles down on HK-listed Chinese tech stocks (Dimsum Daily)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "Barratt Redrow",
+   "ticker": "BTRW.L",
+   "bereich": "immobilien",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-24",
+   "aktion": "neu",
+   "text": "Eine kleinere Anlage: Burry glaubt, dass Großbritannien viel zu wenig Wohnungen hat. Die Firma baut Häuser. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/real-estate/articles/michael-burry-bets-uk-homebuilder-130152379.html",
+    "titel": "Michael Burry bets on UK homebuilder Barratt Redrow (Investing.com)",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "name": "Wette gegen Palantir",
+   "ticker": "PLTR",
+   "bereich": "ki",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Michael Burry, eigene Angabe im Newsletter",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-21",
+   "aktion": "neu",
+   "text": "Das ist kein Kauf: Burry verdient, wenn die Aktie fällt (Leerverkauf). Er findet den Preis viel zu hoch. Wie viel Geld es ist, sagt er nicht.",
+   "quelle": {
+    "url": "https://247wallst.com/investing/2026/12/22/michael-burry-dumped-his-nvidia-calls-in-under-a-week-and-is-shorting-palantir-again/",
+    "titel": "Michael Burry Dumped His Nvidia Calls and Is Shorting Palantir Again (24/7 Wall St.)",
+    "datum": "2026-12-22"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Burry will vor der KI-Blase warnen. Er sagt: Die Blase ist geplatzt, und das wird man 2027 sehen.",
+   "bereich": "ki",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://247wallst.com/investing/2026/12/24/michael-burry-ditched-his-nvidia-calls-and-bought-broadcom/",
+    "titel": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom (24/7 Wall St.)",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "was": "Er schreibt jetzt für Leser statt Geld von Kunden zu verwalten. In seinem Newsletter zeigt er seine Käufe und seine Zweifel an KI-Firmen.",
+   "bereich": "medien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
+    "titel": "Is Michael Burry Right About the A.I. Boom? (The New Yorker)",
+    "datum": "2026-12-28"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Burry sucht billige Aktien, die andere nicht mögen, und liest dafür sehr genau Firmenberichte. Gegen Aktien, die er für viel zu teuer hält, wettet er.",
+  "quelle": {
+   "url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
+   "titel": "Is Michael Burry Right About the A.I. Boom? (The New Yorker)",
+   "datum": "2026-12-28"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "id": "howard_marks",
+ "name": "Howard Marks",
+ "stand": "2026-12-29",
+ "rolle": "Mitgründer und Co-Chairman von Oaktree. Seit August 2026 gehört Oaktree ganz zu Brookfield; dort sitzt Marks im Verwaltungsrat. Die Käufe machen die Oaktree-Fonds, nicht er selbst.",
+ "land": "US",
+ "firma": "Oaktree Capital (Brookfield)",
+ "investitionen": [
+  {
+   "name": "Expand Energy",
+   "ticker": "EXE",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": 440419440,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Großer US-Erdgas-Förderer. Die Zahl der Aktien blieb gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "SharonAI (Wandelanleihe)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": 392586144,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu: Oaktree gibt der Firma für KI-Rechner Geld über eine Anleihe, die man in Aktien tauschen kann.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "TORM",
+   "ticker": "TRMD",
+   "bereich": "verkehr",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": 240886848,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Reederei mit Öltankern. Oaktree hat den größten Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "Telephone and Data Systems",
+   "ticker": "TDS",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": 232225580,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "US-Firma für Telefon und Internet. Oaktree hat nachgekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "Viper Energy",
+   "ticker": "VNOM",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": 151240222,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Firma verdient an Öl- und Gasrechten. Die Zahl der Aktien blieb gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "Talen Energy",
+   "ticker": "TLN",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": 103536974,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Stromfirma mit Kraftwerken. Die Zahl der Aktien blieb gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "QVC Group",
+   "ticker": "QVCG",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu in der Liste: Firma für Einkaufen im Fernsehen. Im Dezember 2026 hat Oaktree laut SEC wieder einige Aktien verkauft. Der Bericht nennt zwei Zeilen und keine Summe.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "Western Digital",
+   "ticker": "WDC",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": 97708900,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu gekauft: Hersteller von Festplatten.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "Verkaufs-Optionen auf den Nasdaq-100 (QQQ)",
+   "ticker": "QQQ",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Oaktree (gehört zu Brookfield)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Das sind Put-Optionen: Sie gewinnen, wenn Technik-Aktien fallen. Sie können auch nur Schutz sein. Kein Betrag, denn die SEC-Zahl zeigt nur den Wert der Fonds-Anteile dahinter.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312526467250/xslForm13F_X02/61058.xml",
+    "titel": "Brookfield Corporation (mit Oaktree): Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-18"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Oaktree will gute Gewinne mit weniger Risiko als üblich. Verluste zu vermeiden ist am wichtigsten.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.oaktreecapital.com/about/investment-philosophy",
+    "titel": "Oaktree Capital: Investment Philosophy",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bei KI rät Marks: bescheiden sein bei Auswahl, Menge und Risiko, aber trotzdem handeln.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
+    "titel": "Howard Marks: A Layman Thinks About AI (Memo)",
+    "datum": "2026-11-11"
+   }
+  },
+  {
+   "was": "Brookfield und Oaktree wollen ihr Geschäft mit Krediten weltweit vergrößern.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://markets.financialcontent.com/streetinsider/article/gnwcq-2026-8-3-brookfield-completes-acquisition-of-oaktree",
+    "titel": "Brookfield Completes Acquisition of Oaktree (GlobeNewswire)",
+    "datum": "2026-08-03"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Marks sagt: KI steckt heute in fast jedem Depot, darum können schlechte Nachrichten alles treffen. Ob sich die vielen Milliarden lohnen, ist für ihn im Moment vor allem Glaubenssache.",
+  "quelle": {
+   "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
+   "titel": "Howard Marks: A Layman Thinks About AI (Memo)",
+   "datum": "2026-11-11"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

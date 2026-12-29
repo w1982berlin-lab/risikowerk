@@ -1,0 +1,246 @@
+{
+ "id": "cathie_wood",
+ "name": "Cathie Wood",
+ "stand": "2026-12-29",
+ "rolle": "Gründerin, CEO und Chefin der Anlagen (CIO) von ARK Invest.",
+ "land": "US",
+ "firma": "ARK Invest",
+ "investitionen": [
+  {
+   "name": "Tesla",
+   "ticker": "TSLA",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 1196306136,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Größte gemeldete Aktie. ARK hat im dritten Quartal 2026 nachgekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "SpaceX",
+   "ticker": "SPCX",
+   "bereich": "raumfahrt",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 1017764417,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Zweitgrößte Aktie. ARK hat im dritten Quartal 2026 viele Aktien dazu gekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Tempus AI",
+   "ticker": "TEM",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 766382941,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Tempus nutzt KI für die Medizin. ARK hat einen kleinen Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Twist Bioscience",
+   "ticker": "TWST",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 656640575,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Twist stellt künstliche DNA her. ARK hat einen Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "ticker": "NVDA",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 584932116,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "ARK hat im dritten Quartal 2026 viele Aktien dazu gekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "10x Genomics",
+   "ticker": "TXG",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 566828112,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Geräte für die Gen-Forschung. ARK hat einen großen Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Circle",
+   "ticker": "CRCL",
+   "bereich": "krypto",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 563479299,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Circle gibt den digitalen Dollar USDC heraus. ARK hat nachgekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Coinbase",
+   "ticker": "COIN",
+   "bereich": "krypto",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 545771189,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Große Börse für Kryptowährungen. ARK hat nachgekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1697748/000110465926126785/xslForm13F_X02/infotable.xml",
+    "titel": "ARK Investment Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Anthropic",
+   "ticker": "ANT",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "ARK Invest (Fonds)",
+   "betrag": 90800000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-19",
+   "aktion": "aufgestockt",
+   "text": "KI-Firma hinter Claude. ARK hat zum Börsenstart für 90,8 Millionen Dollar gekauft. Der Risiko-Fonds hält die Firma schon seit 2023.",
+   "quelle": {
+    "url": "https://www.cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html",
+    "titel": "Cathie Wood's Ark Invest was a big buyer of Anthropic (CNBC)",
+    "datum": "2026-11-20"
+   }
+  },
+  {
+   "name": "OpenAI",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "ARK Venture Fund",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-31",
+   "aktion": "unklar",
+   "text": "Firma hinter ChatGPT, nicht an der Börse. Ende Mai 2026 waren es 8,48 % vom ARK Venture Fund.",
+   "quelle": {
+    "url": "https://www.fool.com/investing/2026/06/29/cathie-woods-ark-venture-fund-is-sitting-on-spacex/",
+    "titel": "Cathie Wood's Ark Venture Fund Is Sitting on SpaceX, OpenAI, and Anthropic (Motley Fool)",
+    "datum": "2026-06-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "ARK will früh in Technik investieren, die die Welt verändert: KI, Roboter, Energiespeicher, DNA-Technik und Blockchain.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.ark-invest.com/",
+    "titel": "ARK Invest: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Wood will Anlagen auf die Blockchain bringen. Der ARK Venture Fund wird auf Ethereum als digitaler Anteil angeboten.",
+   "bereich": "krypto",
+   "jahr": null,
+   "quelle": {
+    "url": "https://news.bitcoin.com/blockchain/cathie-wood-takes-ark-invests-1-3b-venture-fund-onchain/",
+    "titel": "Cathie Wood Takes Ark Invest's $1.3B Venture Fund Onchain (Bitcoin.com News)",
+    "datum": "2026-09-24"
+   }
+  },
+  {
+   "was": "ARK rechnet damit, dass eine Tesla-Aktie 2029 etwa 2.600 Dollar wert ist. Das ist nur eine Prognose aus dem Jahr 2024, keine Garantie.",
+   "bereich": "verkehr",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://www.ark-invest.com/articles/valuation-models/arks-tesla-price-target-2029",
+    "titel": "ARK's Expected Value For Tesla In 2029: $2,600 Per Share",
+    "datum": "2024-06-12"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Wood kauft neue Technik-Firmen oft weiter, auch wenn der Kurs fällt. Sie bleibt trotz Angst vor einem KI-Hype optimistisch.",
+  "quelle": {
+   "url": "https://www.cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html",
+   "titel": "Cathie Wood's Ark Invest was a big buyer of Anthropic (CNBC)",
+   "datum": "2026-11-20"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

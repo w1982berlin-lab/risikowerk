@@ -1,0 +1,246 @@
+{
+ "id": "warren_buffett",
+ "name": "Warren Buffett",
+ "stand": "2026-12-29",
+ "rolle": "Verstorben am 1. Dezember 2026 mit 96 Jahren (Mitteilung von Berkshire Hathaway). Er führte die Firma bis Ende 2025 und war bis September 2026 Chairman. Heute entscheidet CEO Greg Abel; die Käufe hier sind von Berkshire.",
+ "land": "US",
+ "firma": "Berkshire Hathaway",
+ "investitionen": [
+  {
+   "name": "Berkshire Hathaway",
+   "ticker": "BRK.A",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Warren Buffett selbst (heute sein Nachlass)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 12.9,
+   "stichtag": "2026-11-16",
+   "aktion": "reduziert",
+   "text": "Nach der Spende im November 2026 blieben Buffett 182.140 A-Aktien. Das sind 12,9 % vom wirtschaftlichen Anteil an Berkshire. Seit seinem Tod verwaltet der Nachlass diese Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526465884/primary_doc.xml",
+    "titel": "Berkshire Hathaway: Schedule 13D/A von Warren Buffett (SEC)",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "Apple",
+   "ticker": "AAPL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Eine der fünf größten Aktien von Berkshire. Im dritten Quartal 2026 blieb die Stückzahl gleich. Der Bericht verteilt die Aktie auf mehrere Zeilen und nennt keine Summe, darum steht hier kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "American Express",
+   "ticker": "AXP",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Eine der fünf größten Aktien von Berkshire. Die Stückzahl blieb gleich. Der Bericht verteilt die Aktie auf mehrere Zeilen und nennt keine Summe, darum steht hier kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Coca-Cola",
+   "ticker": "KO",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Berkshire hält Coca-Cola weiter ohne Änderung. Der Bericht verteilt die Aktie auf mehrere Zeilen und nennt keine Summe, darum steht hier kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Alphabet (Google, Klasse A)",
+   "ticker": "GOOGL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Berkshire hält Alphabet weiter ohne Änderung. Dazu kommen noch Aktien der Klasse C. Der Bericht verteilt die Aktie auf mehrere Zeilen und nennt keine Summe, darum steht hier kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Bank of America",
+   "ticker": "BAC",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Berkshire hat im dritten Quartal 2026 einen Teil der Aktien verkauft. Der Bericht verteilt die Aktie auf mehrere Zeilen und nennt keine Summe, darum steht hier kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Occidental Petroleum",
+   "ticker": "OXY",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": 14656559963,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Berkshire hält 264,9 Millionen Aktien der Ölfirma. Die Zahl blieb gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Chubb",
+   "ticker": "CB",
+   "bereich": "finanzen",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": 11139546771,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Berkshire hält 34,2 Millionen Aktien der Versicherung. Die Zahl blieb gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Delta Air Lines",
+   "ticker": "DAL",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Berkshire Hathaway",
+   "betrag": 5378997000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Berkshire hat bei der Fluglinie im dritten Quartal 2026 nachgekauft. Laut einer SEC-Meldung vom 18.12.2026 kamen im Dezember weitere Käufe dazu.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "titel": "Berkshire Hathaway: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Taylor Morrison",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Berkshire Hathaway",
+   "betrag": 6800000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-24",
+   "aktion": "neu",
+   "text": "Berkshire hat die Hausbau-Firma ganz gekauft, für etwa 6,8 Milliarden Dollar. Seitdem gehört sie zu Berkshire. Chef war da schon Greg Abel.",
+   "quelle": {
+    "url": "https://www.berkshirehathaway.com/news/jul2426.pdf",
+    "titel": "Berkshire Hathaway Completes Acquisition of Taylor Morrison",
+    "datum": "2026-07-24"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Alle seine Berkshire-Aktien sollen bis zum 31. Dezember 2034 an vier Stiftungen gehen. Das hat Buffett noch selbst so festgelegt.",
+   "bereich": "sonstiges",
+   "jahr": 2034,
+   "quelle": {
+    "url": "https://www.berkshirehathaway.com/news/jul1426.pdf",
+    "titel": "Berkshire Hathaway News Release (Spende und Worte von Warren Buffett)",
+    "datum": "2026-07-14"
+   }
+  },
+  {
+   "was": "Die Spenden an die Stiftungen sollen jedes Jahr größer werden.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+    "titel": "Berkshire Hathaway: Thanksgiving Message from Warren Buffett",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "was": "Greg Abel soll Berkshire führen, und sein Sohn Howard soll Kultur und Werte der Firma schützen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+    "titel": "Warren E. Buffett Becomes Chairman Emeritus (mit Brief an die Aktionäre)",
+    "datum": "2026-09-18"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Buffett prüfte zuerst die Risiken einer Firma, erzählt sein Nachfolger Greg Abel: Man soll ein Geschäft führen und keine Wetten machen. Er suchte Aktionäre, die in Jahrzehnten denken.",
+  "quelle": {
+   "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+   "titel": "Berkshire Hathaway Announces the Passing of Warren E. Buffett (mit Nachruf von Greg Abel)",
+   "datum": "2026-12-01"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

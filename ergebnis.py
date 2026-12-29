@@ -952,7 +952,7 @@ def baue_seite(inv, lq, zk, emp, heute=None, firmen=None):
 <body>
 <header class="kopfleiste"><div class="in">
  <a class="marke" href="start.html">RisikoWerk</a>
- <nav class="nav" aria-label="Seiten"><a href="start.html" aria-current="page">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="../erklaerung.html">So funktioniert's</a><a class="klein-link" href="../agenten/zentrale.html">Agenten-Zentrale</a></nav>
+ <nav class="nav" aria-label="Seiten"><a href="start.html" aria-current="page">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="../erklaerung.html">So funktioniert's</a><a class="klein-link" href="../agenten/zentrale.html">Agenten-Zentrale</a></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">

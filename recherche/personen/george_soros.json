@@ -1,0 +1,236 @@
+{
+ "id": "george_soros",
+ "name": "George Soros",
+ "stand": "2026-12-29",
+ "rolle": "Gründer und Chairman von Soros Fund Management (SEC-Meldung vom Dezember 2026). Chef im Verwaltungsrat seiner Stiftung ist sein Sohn Alex Soros. Die Käufe macht der Fonds.",
+ "land": "US",
+ "firma": "Soros Fund Management",
+ "investitionen": [
+  {
+   "name": "Intel",
+   "ticker": "INTC",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Soros Fund Management",
+   "betrag": 340250900,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Jetzt die größte normale Aktie im Bericht. Der Fonds hat im dritten Quartal 2026 sehr viel gekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Soros Fund Management",
+   "betrag": 262939456,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Der Fonds hat einen kleinen Teil der Aktien verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "TSMC",
+   "ticker": "TSM",
+   "bereich": "technik",
+   "land": "TW",
+   "art": "aktie",
+   "ueber": "Soros Fund Management",
+   "betrag": 250409534,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Chip-Hersteller aus Taiwan. Der Fonds hat etwas nachgekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "PG&E (Wandelanleihe)",
+   "ticker": "PCG",
+   "bereich": "energie",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Soros Fund Management",
+   "betrag": 218712746,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Anleihe eines Stromversorgers in Kalifornien, die man in Aktien tauschen kann. Der Fonds hat mehr davon gekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Alphabet (Google)",
+   "ticker": "GOOGL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Soros Fund Management",
+   "betrag": 206778317,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Der Fonds hat wenige Aktien dazu gekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "ticker": "NVDA",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Soros Fund Management",
+   "betrag": 196137768,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Der Fonds hat einen Teil der Aktien verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Meta (Facebook)",
+   "ticker": "META",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Soros Fund Management",
+   "betrag": 109868396,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Der Fonds hat deutlich mehr Aktien als im Juni.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Verkaufs-Optionen auf US-Energie-Aktien",
+   "ticker": "XLE",
+   "bereich": "energie",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Soros Fund Management",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Das sind Put-Optionen: Sie gewinnen, wenn Energie-Aktien fallen. Sie können auch nur Schutz sein. Bei Optionen steht hier kein Betrag, denn die SEC-Zahl zeigt nur den Wert der Aktien dahinter.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/infotable.xml",
+    "titel": "Soros Fund Management: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "EVgo",
+   "ticker": "EVGO",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Soros Fund Management (Quantum Partners)",
+   "betrag": 19000000,
+   "waehrung": "USD",
+   "anteil_prozent": 5.8,
+   "stichtag": "2026-12-15",
+   "aktion": "aufgestockt",
+   "text": "EVgo betreibt Ladesäulen für E-Autos. Der Fonds hat dafür etwa 19 Millionen Dollar bezahlt und hält 5,8 % dieser Aktienklasse.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004953/primary_doc.xml",
+    "titel": "EVgo: Schedule 13D von Soros Fund Management (SEC)",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "name": "Open Society Foundations",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "George Soros selbst",
+   "betrag": 32000000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Soros hat seiner Stiftung seit 1979 mehr als 32 Milliarden Dollar gegeben.",
+   "quelle": {
+    "url": "https://www.opensocietyfoundations.org/who-we-are",
+    "titel": "Open Society Foundations: Who We Are",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will in den nächsten fünf Jahren 300 Millionen Dollar für demokratische Rechte und wirtschaftliche Sicherheit in den USA geben.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.courthousenews.com/george-soros-foundations-pledge-300m-for-us-democracy-amid-attacks-on-nonprofits/",
+    "titel": "George Soros' foundations pledge $300M for US democracy (AP)",
+    "datum": "2026-05-20"
+   }
+  },
+  {
+   "was": "Seine Stiftung will Rechte, Gleichheit und Gerechtigkeit auf der Welt stärken.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.opensocietyfoundations.org/who-we-are",
+    "titel": "Open Society Foundations: Who We Are",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Soros sagt: Menschen verstehen die Welt nie ganz, und ihre Fehler verändern auch die Märkte. Diese Idee nennt er Reflexivität. (Text aus dem Jahr 2014.)",
+  "quelle": {
+   "url": "https://www.georgesoros.com/2014/01/13/fallibility-reflexivity-and-the-human-uncertainty-principle-2/",
+   "titel": "George Soros: Fallibility, Reflexivity, and the Human Uncertainty Principle",
+   "datum": "2014-01-13"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "id": "ken_griffin",
+ "name": "Ken Griffin",
+ "stand": "2026-12-29",
+ "rolle": "Gründer und CEO des Hedgefonds Citadel und Gründer der Handelsfirma Citadel Securities.",
+ "land": "US",
+ "firma": "Citadel",
+ "investitionen": [
+  {
+   "name": "iShares Core S&P 500 ETF",
+   "ticker": "IVV",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Citadel (Hedgefonds)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Fonds mit den 500 großen US-Firmen. Citadel hat einen Teil verkauft. Mehrere Zeilen im Bericht, keine Summe, darum kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/xslForm13F_X02/infotable.xml",
+    "titel": "Citadel Advisors: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Citadel (Hedgefonds)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Citadel hat im dritten Quartal 2026 nachgekauft. Mehrere Zeilen im Bericht, keine Summe, darum kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/xslForm13F_X02/infotable.xml",
+    "titel": "Citadel Advisors: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Nvidia",
+   "ticker": "NVDA",
+   "bereich": "ki",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Citadel (Hedgefonds)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Citadel hat einen Teil der Aktien verkauft. Mehrere Zeilen im Bericht, keine Summe, darum kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/xslForm13F_X02/infotable.xml",
+    "titel": "Citadel Advisors: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Mastercard",
+   "ticker": "MA",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Citadel (Hedgefonds)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Citadel hat viele Aktien dazu gekauft. Mehrere Zeilen im Bericht, keine Summe, darum kein Betrag.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/xslForm13F_X02/infotable.xml",
+    "titel": "Citadel Advisors: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Apple",
+   "ticker": "AAPL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Citadel (Hedgefonds)",
+   "betrag": 1520533354,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Citadel hat einen Teil der Aktien verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/xslForm13F_X02/infotable.xml",
+    "titel": "Citadel Advisors: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "ARK Innovation ETF",
+   "ticker": "ARKK",
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Citadel (Hedgefonds)",
+   "betrag": 892323937,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu: Anteile am Technik-Fonds von Cathie Wood. Im selben Bericht stehen auch Put- und Call-Optionen auf diesen Fonds.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/xslForm13F_X02/infotable.xml",
+    "titel": "Citadel Advisors: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Kauf-Optionen auf den S&P 500 (SPY)",
+   "ticker": "SPY",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Citadel (Hedgefonds)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Das sind Call-Optionen: Sie gewinnen, wenn US-Aktien steigen. Citadel hält zugleich viele Put-Optionen. Kein Betrag, denn die SEC-Zahl zeigt nur den Wert der Fonds-Anteile dahinter.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1423053/000110465926128228/xslForm13F_X02/infotable.xml",
+    "titel": "Citadel Advisors: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Crypto.com",
+   "ticker": null,
+   "bereich": "krypto",
+   "land": "SG",
+   "art": "firma",
+   "ueber": "Citadel Securities",
+   "betrag": 400000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-16",
+   "aktion": "neu",
+   "text": "Griffins Handelsfirma hat 400 Millionen Dollar in die Krypto-Börse gesteckt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/crypto/articles/citadel-securities-invests-400-million-180424105.html",
+    "titel": "Citadel Securities invests $400 million in Crypto.com at $20 billion valuation (Reuters)",
+    "datum": "2026-07-16"
+   }
+  },
+  {
+   "name": "Kraken",
+   "ticker": null,
+   "bereich": "krypto",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Citadel Securities",
+   "betrag": 200000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Griffins Handelsfirma hat im November 2025 200 Millionen Dollar in diese Krypto-Börse gesteckt.",
+   "quelle": {
+    "url": "https://www.fool.com/investing/2026/08/03/billionaire-ken-griffin-just-invested-400-million/",
+    "titel": "Billionaire Ken Griffin Just Invested $400 Million Into Crypto.com (Motley Fool)",
+    "datum": "2026-08-03"
+   }
+  },
+  {
+   "name": "Carnegie Mellon University",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Ken Griffin selbst",
+   "betrag": 3000000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Spende von 3 Milliarden Dollar: 2 Milliarden für einen neuen Campus in Miami und 1 Milliarde für die Uni in Pittsburgh.",
+   "quelle": {
+    "url": "https://www.nbcnews.com/news/us-news/ken-griffin-donating-3-billion-bring-university-miami-rcna600671",
+    "titel": "Why Ken Griffin is donating $3 billion to bring this university's new campus to Miami (NBC News)",
+    "datum": "2026-09-30"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "In Miami soll ein neuer Campus der Uni Carnegie Mellon entstehen. Ab 2028 sollen dort die ersten Studenten lernen.",
+   "bereich": "bildung",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.nbcnews.com/news/us-news/ken-griffin-donating-3-billion-bring-university-miami-rcna600671",
+    "titel": "Why Ken Griffin is donating $3 billion to bring this university's new campus to Miami (NBC News)",
+    "datum": "2026-09-30"
+   }
+  },
+  {
+   "was": "Citadel will das erfolgreichste Investment-Team der Welt sein.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.citadel.com/who-we-are/",
+    "titel": "Citadel: Who We Are",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Mit Griffin Catalyst will er große Probleme in den USA lösen helfen, zum Beispiel bei Bildung und Medizin.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.griffincatalyst.org/",
+    "titel": "Griffin Catalyst: Catalyzing American Achievement",
+    "datum": "2026-10-13"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Citadel nutzt viele verschiedene Strategien zugleich und will auf lange Sicht sehr gute Gewinne für die Kunden. Die Käufe sind vom Fonds, nicht von Griffin privat.",
+  "quelle": {
+   "url": "https://www.citadel.com/who-we-are/",
+   "titel": "Citadel: Who We Are",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

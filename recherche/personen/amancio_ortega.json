@@ -1,0 +1,246 @@
+{
+ "id": "amancio_ortega",
+ "name": "Amancio Ortega",
+ "stand": "2026-12-29",
+ "rolle": "Gründer und größter Aktionär von Inditex (Zara); investiert über seine Holding Pontegadea",
+ "land": "ES",
+ "firma": "Inditex / Pontegadea",
+ "investitionen": [
+  {
+   "name": "Inditex (Zara)",
+   "ticker": "ITX.MC",
+   "bereich": "konsum",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Pontegadea Inversiones und Partler 2006",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 59.294,
+   "stichtag": "2026-12-24",
+   "aktion": "gehalten",
+   "text": "Ortega kontrolliert 59,294 % von Inditex. 2026 bekam er daraus 3.234 Millionen Euro Dividende.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/gl/empresas-gl/amancio-ortega-supera-111-000-millons-no-ibex-mais-blackrock-vanguard-capital-group-xuntos.html",
+    "titel": "Amancio Ortega supera os 111.000 millóns no Ibex",
+    "datum": "2026-12-25"
+   }
+  },
+  {
+   "name": "Bürokomplex in Paris",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "FR",
+   "art": "immobilie",
+   "ueber": "Pontegadea",
+   "betrag": 850000000,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "neu",
+   "text": "Pontegadea kaufte 2026 einen großen Bürokomplex in Paris im Wert von 850 Millionen Euro. Das war der größte Immobilienkauf des Jahres.",
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-mapa-propiedades-amancio-ortega-2026-torres-chicago-complejo-londres-zara-lisboa-oficinas-paris-20261207092954.html",
+    "titel": "Mapa: Propiedades de Amancio Ortega 2026",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "Büroturm in Chicago",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Pontegadea",
+   "betrag": 490000000,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "neu",
+   "text": "Pontegadea kaufte 2026 einen Büroturm in Chicago, bewertet mit 490 Millionen Euro.",
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-mapa-propiedades-amancio-ortega-2026-torres-chicago-complejo-londres-zara-lisboa-oficinas-paris-20261207092954.html",
+    "titel": "Mapa: Propiedades de Amancio Ortega 2026",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "Qube Holdings (Häfen und Logistik)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "AU",
+   "art": "firma",
+   "ueber": "Pontegadea",
+   "betrag": 700000000,
+   "waehrung": "EUR",
+   "anteil_prozent": 15,
+   "stichtag": "2026-11-30",
+   "aktion": "neu",
+   "text": "Pontegadea übernahm im August 2026 rund 15 % der australischen Logistikfirma Qube. Das Geschäft war etwa 1.070 Millionen Euro groß, davon rund 700 Millionen eigenes Geld.",
+   "quelle": {
+    "url": "https://www.laopinioncoruna.es/economia/2026/11/30/amancio-amancio-ortega-compras-pontegadea-inditex-inversiones-dividendos-2026-137012894.html",
+    "titel": "En qué se gasta Amancio Ortega los megadividendos que cobra de Inditex",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "PD Ports (britischer Hafenbetreiber)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 49,
+   "stichtag": "2026-09-05",
+   "aktion": "unklar",
+   "text": "Pontegadea stieg 2025 mit 49 % beim britischen Hafenbetreiber PD Ports ein.",
+   "quelle": {
+    "url": "https://www.infobae.com/espana/2026/09/05/amancio-ortega-bate-record-de-beneficios-con-pontegadea-y-multiplica-sus-apuestas-en-ladrillo-puertos-y-logistica/",
+    "titel": "Amancio Ortega bate récord de beneficios con Pontegadea",
+    "datum": "2026-09-05"
+   }
+  },
+  {
+   "name": "Redeia (Stromnetz)",
+   "ticker": "RED.MC",
+   "bereich": "energie",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 5,
+   "stichtag": "2026-12-24",
+   "aktion": "gehalten",
+   "text": "Pontegadea kaufte 2021 rund 5 % des spanischen Stromnetz-Betreibers Redeia und hält sie weiter.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/gl/empresas-gl/amancio-ortega-supera-111-000-millons-no-ibex-mais-blackrock-vanguard-capital-group-xuntos.html",
+    "titel": "Amancio Ortega supera os 111.000 millóns no Ibex",
+    "datum": "2026-12-25"
+   }
+  },
+  {
+   "name": "Enagás (Gasnetz)",
+   "ticker": "ENG.MC",
+   "bereich": "energie",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 5,
+   "stichtag": "2026-12-24",
+   "aktion": "gehalten",
+   "text": "Pontegadea kaufte 2019 rund 5 % des spanischen Gasnetz-Betreibers Enagás für 281,6 Millionen Euro und hält sie weiter.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/gl/empresas-gl/amancio-ortega-supera-111-000-millons-no-ibex-mais-blackrock-vanguard-capital-group-xuntos.html",
+    "titel": "Amancio Ortega supera os 111.000 millóns no Ibex",
+    "datum": "2026-12-25"
+   }
+  },
+  {
+   "name": "Wind- und Solarparks mit Repsol",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 49,
+   "stichtag": "2026-12-19",
+   "aktion": "unklar",
+   "text": "Pontegadea besitzt 49 % an mehreren Wind- und Solarparks von Repsol. Zwei der Käufe kosteten 245 und 363 Millionen Euro.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/empresas/amancio-ortega-cierra-circulo-energia-exolum-eolica-gas-solar-electricidad-hidrocarburos.html",
+    "titel": "Amancio Ortega cierra el círculo de la energía con Exolum",
+    "datum": "2026-12-19"
+   }
+  },
+  {
+   "name": "REN (Stromnetz Portugal)",
+   "ticker": "RENE.LS",
+   "bereich": "energie",
+   "land": "PT",
+   "art": "aktie",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 13.7,
+   "stichtag": "2026-10-11",
+   "aktion": "verkauft",
+   "text": "Pontegadea verkaufte 2026 ihre 13,7 % am portugiesischen Netzbetreiber REN an die staatliche Parpública. Die Prozentzahl ist der verkaufte Anteil.",
+   "quelle": {
+    "url": "https://www.eleconomista.es/energia/noticias/14020253/10/26/portugal-compra-un-53-mas-de-la-energetica-ren-tras-la-adquisicion-el-137-de-pontegadea.html",
+    "titel": "Portugal compra un 5,3% más de la energética REN",
+    "datum": "2026-10-11"
+   }
+  },
+  {
+   "name": "Telxius (Seekabel)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 30,
+   "stichtag": "2026-07-16",
+   "aktion": "verkauft",
+   "text": "Telefónica und Pontegadea vereinbarten im Juli 2026 den Verkauf von Telxius für rund 1.200 Millionen Euro. Pontegadea besaß davon 30 %; ob der Verkauf schon abgeschlossen ist, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-telefonica-pontegadea-acuerdan-vender-firma-cable-submarino-telxius-1200-millones-euros-20260716111614.html",
+    "titel": "Telefónica y Pontegadea acuerdan vender Telxius por 1.200 millones de euros",
+    "datum": "2026-07-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Seine Stiftung will zu einer Gesellschaft beitragen, in der alle die gleichen Chancen haben. Sie arbeitet für Bildung und soziale Hilfe.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.faortega.org/en/",
+    "titel": "Fundación Amancio Ortega – Home",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung vergibt 500 Stipendien, damit Jugendliche im Schuljahr 2027/2028 in Kanada oder den USA lernen können.",
+   "bereich": "bildung",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.elespanol.com/quincemil/cultura/educacion/20260901/fundacion-amancio-ortega-convoca-becas-estudiar-bachillerato-canada-unidos/1003744369304_0.html",
+    "titel": "La Fundación Amancio Ortega convoca 500 becas",
+    "datum": "2026-09-01"
+   }
+  },
+  {
+   "was": "Ein von der Stiftung bezahltes Gerät zur Protonentherapie gegen Krebs soll in Galicien ab Februar 2027 Patienten behandeln.",
+   "bereich": "gesundheit",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/actualidad/equipo-protonterapia-donado-amancio-ortega-empezara-tratar-pacientes-febrero.html",
+    "titel": "El equipo de protonterapia donado por Amancio Ortega empezará a tratar pacientes en febrero",
+    "datum": "2026-12-27"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Pontegadea kauft teure Gebäude in großen Städten und kleine Anteile an Netz- und Hafenfirmen. Bei Energiefirmen will sie laut Presse langfristig dabei bleiben.",
+  "quelle": {
+   "url": "https://www.economiadigital.es/galicia/empresas/amancio-ortega-cierra-circulo-energia-exolum-eolica-gas-solar-electricidad-hidrocarburos.html",
+   "titel": "Amancio Ortega cierra el círculo de la energía con Exolum",
+   "datum": "2026-12-19"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

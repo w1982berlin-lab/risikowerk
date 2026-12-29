@@ -1,0 +1,246 @@
+{
+ "id": "carl_icahn",
+ "name": "Carl Icahn",
+ "stand": "2026-12-29",
+ "rolle": "Investor, 90 Jahre alt, Chairman von Icahn Enterprises. Laut Presse steht er unter Druck: Im Mai 2027 muss die Firma 1,4 Milliarden Dollar Schulden zurückzahlen.",
+ "land": "US",
+ "firma": "Icahn Enterprises",
+ "investitionen": [
+  {
+   "name": "Icahn Enterprises",
+   "ticker": "IEP",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Carl Icahn selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 87,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Icahn gehören etwa 87 % seiner eigenen Holding. Die Zahl steigt, weil er Ausschüttungen oft in neuen Anteilen nimmt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926122308/tmb-20260930x10q.htm",
+    "titel": "Icahn Enterprises: Form 10-Q für Q3 2026 (SEC)",
+    "datum": "2026-11-04"
+   }
+  },
+  {
+   "name": "CVR Energy",
+   "ticker": "CVI",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 58.0,
+   "stichtag": "2026-12-15",
+   "aktion": "gehalten",
+   "text": "Ölraffinerien, an denen Icahn 58,0 % hält. Er hat nichts verkauft, aber CVR hat neue Aktien ausgegeben.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000119312526498040/primary_doc.xml",
+    "titel": "CVR Energy: Schedule 13D/A von Carl Icahn (SEC)",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "name": "CVR Partners",
+   "ticker": "UAN",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Firma macht Dünger. Die Zahl der Anteile blieb gleich. Der Bericht nennt zwei Zeilen und keine Summe.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/xslForm13F_X02/infotable.xml",
+    "titel": "Carl Icahn: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Centuri Holdings",
+   "ticker": "CTRI",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 4.53,
+   "stichtag": "2026-12-15",
+   "aktion": "reduziert",
+   "text": "Centuri baut Leitungen für Gas und Strom. Icahn hat im Herbst 2026 viel verkauft und hält noch 4,53 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003365/primary_doc.xml",
+    "titel": "Centuri Holdings: Schedule 13D/A von Carl Icahn (SEC)",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "International Flavors & Fragrances",
+   "ticker": "IFF",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": 249916413,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Die Firma macht Aromen und Düfte. Icahn hat einen Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/xslForm13F_X02/infotable.xml",
+    "titel": "Carl Icahn: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Caesars Entertainment",
+   "ticker": "CZR",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": 72349232,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Casinos und Hotels. Die Zahl der Aktien blieb gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/xslForm13F_X02/infotable.xml",
+    "titel": "Carl Icahn: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "SandRidge Energy",
+   "ticker": "SD",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": 68561946,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Kleine Öl- und Gasfirma. Icahn hat wenige Aktien dazu gekauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/xslForm13F_X02/infotable.xml",
+    "titel": "Carl Icahn: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "EchoStar",
+   "ticker": "SATS",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": 44705000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Satelliten und Mobilfunk. Icahn hat den größten Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/xslForm13F_X02/infotable.xml",
+    "titel": "Carl Icahn: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Bausch + Lomb",
+   "ticker": "BLCO",
+   "bereich": "gesundheit",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": 40427700,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Produkte für die Augen. Icahn hat einen Teil verkauft.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/xslForm13F_X02/infotable.xml",
+    "titel": "Carl Icahn: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Monro",
+   "ticker": "MNRO",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Icahn-Fonds und Icahn Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 0,
+   "stichtag": "2026-12-15",
+   "aktion": "verkauft",
+   "text": "Auto-Werkstätten: Icahn hat alle Aktien verkauft und besitzt seit dem 15. Dezember 2026 keine mehr.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003364/primary_doc.xml",
+    "titel": "Monro: Schedule 13D/A von Carl Icahn (SEC)",
+    "datum": "2026-12-17"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Icahn Enterprises will wieder mehr als aktiver Aktionär arbeiten: Anteile kaufen und Firmen zu Änderungen drängen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926122308/tmb-20260930x10q.htm",
+    "titel": "Icahn Enterprises: Form 10-Q für Q3 2026 (SEC)",
+    "datum": "2026-11-04"
+   }
+  },
+  {
+   "was": "Icahn Enterprises will eigene Anleihen für bis zu 300 Millionen Dollar zurückkaufen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/tm2629898d4_8k.htm",
+    "titel": "Icahn Enterprises: Form 8-K zum Rückkauf von Anleihen (SEC)",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "was": "Die Pharma-Tochter will ihr Mittel zum Abnehmen in zwölf weiteren Ländern in Europa verkaufen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926122308/tmb-20260930x10q.htm",
+    "titel": "Icahn Enterprises: Form 10-Q für Q3 2026 (SEC)",
+    "datum": "2026-11-04"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Icahn kauft Aktien, die er für zu billig hält, und drängt die Firmen zu Änderungen. Der Bericht warnt selbst: Das kann viel Geld kosten.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926122308/tmb-20260930x10q.htm",
+   "titel": "Icahn Enterprises: Form 10-Q für Q3 2026 (SEC)",
+   "datum": "2026-11-04"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "bernard_arnault",
+ "name": "Bernard Arnault",
+ "stand": "2026-12-29",
+ "rolle": "Chef (Chairman und CEO) des Luxuskonzerns LVMH; führt auch die Familien-Holding Agache",
+ "land": "FR",
+ "firma": "LVMH / Agache",
+ "investitionen": [
+  {
+   "name": "LVMH",
+   "ticker": "MC.PA",
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Familiengruppe Arnault (Agache, Christian Dior)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 50.33,
+   "stichtag": "2026-11-20",
+   "aktion": "unklar",
+   "text": "Die Familie Arnault hält zusammen 50,33 % der Aktien und 66,27 % der Stimmrechte von LVMH (Louis Vuitton, Dior, Tiffany).",
+   "quelle": {
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/lvmh-stock-agache-crosses-5-prozent-after-holding-merger/70559015",
+    "titel": "LVMH stock: Agache crosses 5% after holding merger",
+    "datum": "2026-11-26"
+   }
+  },
+  {
+   "name": "Christian Dior SE",
+   "ticker": "CDI.PA",
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Agache (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 96.0,
+   "stichtag": "2026-09-23",
+   "aktion": "unklar",
+   "text": "Christian Dior SE ist die börsennotierte Holding über LVMH. Die Familien-Holding besaß im September 2026 davon 96,00 % der Aktien; für den Rest plant die Familie ein Barangebot von 426 Euro je Aktie.",
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001274260en-6J1AUB13R9D96C7INRUQI49P4J",
+    "titel": "Christian Dior: The Arnault family group pursues the simplification of its corporate structures",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "name": "Paris FC",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Agache Sport",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-09",
+   "aktion": "gehalten",
+   "text": "Agache Sport hat 2024 zusammen mit Red Bull die Mehrheit am Fußballklub Paris FC gekauft. Sohn Antoine Arnault ist seit November 2026 Präsident des Klubs.",
+   "quelle": {
+    "url": "https://www.straitstimes.com/sport/football/arnault-appointed-paris-fc-president-as-ferracci-resigns-after-14-years",
+    "titel": "Arnault appointed Paris FC president as Ferracci resigns after 14 years",
+    "datum": "2026-11-09"
+   }
+  },
+  {
+   "name": "Le Parisien und Paris Match",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "LVMH / Familie Arnault (Quelle trennt das nicht)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Laut Guardian gehören Arnault fast die ganze Wirtschaftspresse Frankreichs, die Zeitung Le Parisien und das Magazin Paris Match.",
+   "quelle": {
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "titel": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "datum": "2026-11-28"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familie will ihre Holdings vereinfachen: Agache geht in Christian Dior auf, und eine einzige börsennotierte Firma soll LVMH kontrollieren. Das Barangebot ist für Anfang 2027 geplant.",
+   "bereich": "finanzen",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001274260en-6J1AUB13R9D96C7INRUQI49P4J",
+    "titel": "Christian Dior: The Arnault family group pursues the simplification of its corporate structures",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "was": "Paris FC soll Schritt für Schritt wachsen und bis 2029 einen Platz im Europapokal erreichen.",
+   "bereich": "sport",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://www.lemonde.fr/en/sports/article/2026/12/12/how-arnault-owned-paris-fc-is-climbing-up-ligue-1-ranks-expectedly-fast_6801841_9.html",
+    "titel": "How Arnault-owned Paris FC is climbing up Ligue 1 ranks unexpectedly fast",
+    "datum": "2026-12-12"
+   }
+  },
+  {
+   "was": "LVMH will bis 2030 fünf Millionen Hektar natürlichen Lebensraum schützen oder wiederherstellen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+    "titel": "Our commitment for Environment – LVMH (Programm LIFE 360)",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie will die Kontrolle über LVMH dauerhaft in einer Hand behalten. Dafür nutzt sie eine Rechtsform, bei der Bernard Arnault als Geschäftsführer der Holding die Leitung behält.",
+  "quelle": {
+   "url": "https://www.modaes.com/global/companies/the-arnaults-clear-the-final-regulatory-hurdle-to-restructure-lvmh-without-resorting-to-takeover-bids",
+   "titel": "LVMH Reorganization Moves Ahead as Arnaults Sidestep Final Regulatory Hurdle",
+   "datum": "2026-12-21"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

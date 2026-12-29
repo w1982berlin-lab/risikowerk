@@ -1,0 +1,246 @@
+{
+ "id": "seth_klarman",
+ "name": "Seth Klarman",
+ "stand": "2026-12-29",
+ "rolle": "CEO und Portfolio Manager der Baupost Group in Boston. Er leitet die Anlagen seit dem Start der Firma 1982.",
+ "land": "US",
+ "firma": "Baupost Group",
+ "investitionen": [
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 932781000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Größte gemeldete Aktie. Die Zahl blieb gleich. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Elevance Health",
+   "ticker": "ELV",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 495805000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "US-Krankenversicherung. Die Zahl der Aktien blieb gleich. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Restaurant Brands (Burger King)",
+   "ticker": "QSR",
+   "bereich": "konsum",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 480104000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Firma hinter Burger King. Die Zahl der Aktien blieb gleich. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Genuine Parts",
+   "ticker": "GPC",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 389540000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Händler für Auto- und Industrieteile. Der Fonds hat nachgekauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Ferguson",
+   "ticker": "FERG",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 349868000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Händler für Rohre, Bad und Heizung. Der Fonds hat nachgekauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Alphabet (Google)",
+   "ticker": "GOOG",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 323679000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Der Fonds hat einen großen Teil verkauft, hält aber noch viele Aktien. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "WESCO International",
+   "ticker": "WCC",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 258374000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Händler für Elektro- und Netztechnik. Der Fonds hat nachgekauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Union Pacific",
+   "ticker": "UNP",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 216451000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Große US-Güterbahn. Der Fonds hat einen großen Teil verkauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Honeywell Aerospace",
+   "ticker": "HONA",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Baupost Group",
+   "betrag": 175426000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu gekauft: Technik für Flugzeuge. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/xslForm13F_X02/baupost13fq32026.xml",
+    "titel": "Baupost Group: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Betreutes Wohnen für Senioren",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Baupost Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-24",
+   "aktion": "unklar",
+   "text": "Klarman sagt, Baupost hat hier eine Anlage aufgebaut. Viele Häuser waren nach Corona leer und günstig. Einen Betrag nennt er nicht.",
+   "quelle": {
+    "url": "https://www.morningstar.com/news/marketwatch/20260624108/the-buffett-of-boston-sees-investors-in-a-vulnerable-place-as-american-corporations-need-too-much-money",
+    "titel": "The 'Buffett of Boston' sees investors in a 'vulnerable place' (MarketWatch)",
+    "datum": "2026-06-24"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Baupost will das Geld der Kunden schützen und über viele Generationen vermehren.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.baupost.com/about",
+    "titel": "The Baupost Group: About Us",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bei KI will er Verlierer meiden und günstige Firmen finden, die von KI profitieren können, ohne viel dafür zu bezahlen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.morningstar.com/news/marketwatch/20260624108/the-buffett-of-boston-sees-investors-in-a-vulnerable-place-as-american-corporations-need-too-much-money",
+    "titel": "The 'Buffett of Boston' sees investors in a 'vulnerable place' (MarketWatch)",
+    "datum": "2026-06-24"
+   }
+  },
+  {
+   "was": "Klarman sagt: Wer Erfolg hat, soll die Welt besser verlassen, als er sie gefunden hat. (Aussage aus dem Jahr 2011.)",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.alumni.hbs.edu/news-insights/stories/seth-klarman-mba-1982",
+    "titel": "Seth Klarman, MBA 1982 (Harvard Business School Alumni)",
+    "datum": "2011-01-01"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Klarman denkt langfristig und kauft, was weniger kostet, als es wert ist. Baupost kauft nicht nur Aktien, sondern auch Kredite, private Firmen und Immobilien.",
+  "quelle": {
+   "url": "https://www.baupost.com/about",
+   "titel": "The Baupost Group: About Us",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}

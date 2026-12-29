@@ -1,0 +1,236 @@
+{
+ "id": "stanley_druckenmiller",
+ "name": "Stanley Druckenmiller",
+ "stand": "2026-12-29",
+ "rolle": "Investor. Er leitet das Duquesne Family Office.",
+ "land": "US",
+ "firma": "Duquesne Family Office",
+ "investitionen": [
+  {
+   "name": "Natera",
+   "ticker": "NTRA",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 1306335000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Mit Abstand seine größte Aktie. Natera macht Gen-Tests, zum Beispiel bei Krebs. Er hat nur wenige Aktien verkauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Seagate",
+   "ticker": "STX",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 315247000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Seagate baut Festplatten, auch für KI-Daten. Er hat die Zahl der Aktien stark erhöht. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 192493000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Er hat Amazon-Aktien nachgekauft. Dazu hält er Kauf-Optionen (Calls). (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Fox Corporation",
+   "ticker": "FOXA",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 190835000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Er hat beim US-Fernsehkonzern nachgekauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "YPF",
+   "ticker": "YPF",
+   "bereich": "energie",
+   "land": "AR",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 177555000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Ölfirma aus Argentinien. Er hat weitere Aktien gekauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Unity Software",
+   "ticker": "U",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 161935000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Unity macht Software für Spiele. Er hat sehr viele Aktien dazu gekauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Sea Limited",
+   "ticker": "SE",
+   "bereich": "konsum",
+   "land": "SG",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 155072000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Online-Handel und Spiele in Südostasien. Er hat nachgekauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Insmed",
+   "ticker": "INSM",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 124715000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Bei der Medizin-Firma hat er einen Teil der Aktien verkauft. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Newmont",
+   "ticker": "NEM",
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Duquesne Family Office",
+   "betrag": 43875000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Neu gekauft: Newmont fördert Gold. Dazu kamen neu auch Barrick und Agnico Eagle. (Die SEC-Tabelle zählt in Tausend Dollar.)",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "titel": "Duquesne Family Office: Form 13F für 30.09.2026 (SEC)",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Wette gegen Kupfer",
+   "ticker": null,
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Stanley Druckenmiller, eigene Aussage",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-17",
+   "aktion": "unklar",
+   "text": "Das ist kein Kauf: Er verdient, wenn der Kupferpreis fällt. Wie viel Geld es ist, steht nicht im Bericht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-dumps-google-stock-121500032.html",
+    "titel": "Stanley Druckenmiller dumps Google stock in a bid to 'not lose money' (Moneywise)",
+    "datum": "2026-11-20"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Im Moment will er vor allem kein Geld verlieren, statt viel zu verdienen. Er macht am Aktienmarkt eine Pause.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-dumps-google-stock-121500032.html",
+    "titel": "Stanley Druckenmiller dumps Google stock in a bid to 'not lose money' (Moneywise)",
+    "datum": "2026-11-20"
+   }
+  },
+  {
+   "was": "Bei KI sucht er jetzt Firmen, die mit der Technik Gewinn machen, und weniger die Firmen, die sie bauen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-dumps-google-stock-121500032.html",
+    "titel": "Stanley Druckenmiller dumps Google stock in a bid to 'not lose money' (Moneywise)",
+    "datum": "2026-11-20"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Er schaut auf die Wirtschaft und die Zinsen und ändert seine Meinung schnell. Die zweite Hälfte 2027 könnte nach seiner Sicht wirtschaftlich enttäuschen.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-dumps-google-stock-121500032.html",
+   "titel": "Stanley Druckenmiller dumps Google stock in a bid to 'not lose money' (Moneywise)",
+   "datum": "2026-11-20"
+  }
+ },
+ "skeptiker": {
+  "geprueft": false,
+  "datum": null,
+  "befund": null,
+  "gestrichen": []
+ }
+}
