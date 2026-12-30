@@ -43,7 +43,7 @@ class TestForschung(unittest.TestCase):
             with open(os.path.join(forschung.HIER, name), encoding="utf-8") as f:
                 seiten.append(f.read())
         for s in seiten:
-            for ziel in ("start", "bericht", "laender", "firmen", "personen", "familien", "zentrale", "erklaerung"):
+            for ziel in ("start", "bericht", "laender", "firmen", "personen", "familien", "leben", "laenger", "zentrale", "erklaerung"):
                 self.assertRegex(s.split("<body")[1], rf'href="[^"]*{ziel}\.html"')
 
     def test_jedes_thema_hat_bild_und_erklaerung(self):

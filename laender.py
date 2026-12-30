@@ -1779,7 +1779,7 @@ def baue_seite(statistik, recherche, karte, warnungen=None, heute=None):
 <body>
 <header class="kopfleiste"><div class="in">
  <a class="marke" href="start.html">RisikoWerk</a>
- <nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html" aria-current="page">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="familien.html">Familien-Radar</a><a href="../agenten/zentrale.html">Agenten-Zentrale</a><a href="../erklaerung.html">So funktioniert's</a></nav>
+ <nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html" aria-current="page">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="familien.html">Familien-Radar</a><a href="leben.html">Leben 1950–2033</a><a href="laenger.html">Länger leben</a><a href="../agenten/zentrale.html">Agenten-Zentrale</a><a href="../erklaerung.html">So funktioniert's</a></nav>
 </div></header>
 <div class="wrap">
 <div class="top">

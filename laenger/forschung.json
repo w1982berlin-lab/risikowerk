@@ -1,0 +1,392 @@
+{
+ "stand": "2026-12-30",
+ "gruppen": [
+  {
+   "name": "Was jeder selbst tun kann",
+   "studien": [
+    {
+     "titel": "Fünf gute Gewohnheiten",
+     "ergebnis": "Nicht rauchen, normales Gewicht, 30 Minuten Bewegung am Tag, wenig Alkohol, gutes Essen: Wer mit 50 alle fünf hat, lebt im Schnitt 14 Jahre (Frauen) oder 12 Jahre (Männer) länger als jemand ohne.",
+     "stufe": "z",
+     "wer": "Menschen, USA",
+     "jahr": 2018,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29712712/"
+    },
+    {
+     "titel": "Fünf Risiken fürs Herz",
+     "ergebnis": "Wer mit 50 keines der fünf bekannten Herz-Risiken hat, lebt etwa 14,5 Jahre (Frauen) oder 11,8 Jahre (Männer) länger als jemand mit allen fünf. Am meisten Lebenszeit bringt es, mit 55 bis 60 das Rauchen aufzuhören.",
+     "stufe": "z",
+     "wer": "Menschen, weltweit",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40162648/"
+    },
+    {
+     "titel": "Rauchen aufhören",
+     "ergebnis": "Es lohnt sich in jedem Alter. Wer seit 10 Jahren oder länger nicht mehr raucht, gewinnt etwa 10 Lebensjahre zurück.",
+     "stufe": "z",
+     "wer": "Menschen",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38329816/"
+    },
+    {
+     "titel": "Jeden Tag gehen",
+     "ergebnis": "Wer am meisten geht (rund 10.900 Schritte), hat ein etwa halb so hohes Sterberisiko wie die, die am wenigsten gehen. Ab 60 reichen 6.000 bis 8.000 Schritte, darunter 8.000 bis 10.000.",
+     "stufe": "z",
+     "wer": "Menschen, 15 Studien",
+     "jahr": 2022,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/"
+    },
+    {
+     "titel": "Fit sein",
+     "ergebnis": "Je besser die Ausdauer, desto niedriger das Sterberisiko. Eine Obergrenze fand die Studie nicht. Schlechte Fitness war so riskant wie Rauchen oder Diabetes.",
+     "stufe": "z",
+     "wer": "Menschen, USA",
+     "jahr": 2018,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30646252/"
+    },
+    {
+     "titel": "Essen wie am Mittelmeer",
+     "ergebnis": "Mit viel Olivenöl oder Nüssen gab es rund 30 % weniger Herzinfarkte, Schlaganfälle und Herztode als mit fettarmem Essen.",
+     "stufe": "b",
+     "wer": "Menschen mit Herz-Risiko",
+     "jahr": 2018,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29897866/"
+    },
+    {
+     "titel": "Essen umstellen, auch spät",
+     "ergebnis": "Ein Rechenmodell sagt: Wer mit 60 auf sehr gutes Essen umstellt, kann etwa 8 Jahre gewinnen, mit 80 noch gut 3 Jahre.",
+     "stufe": "z",
+     "wer": "Rechenmodell",
+     "jahr": 2022,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35134067/"
+    },
+    {
+     "titel": "Regelmäßig schlafen",
+     "ergebnis": "Wer jeden Tag zu ähnlichen Zeiten schläft, hat ein 20 bis 48 % niedrigeres Sterberisiko. Das war wichtiger als die Länge des Schlafs.",
+     "stufe": "z",
+     "wer": "60.977 Menschen, Großbritannien",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37738616/"
+    },
+    {
+     "titel": "Nicht allein sein",
+     "ergebnis": "Menschen mit wenig Kontakten sterben etwa 34 % öfter an Herzkrankheiten und 24 % öfter an Krebs.",
+     "stufe": "z",
+     "wer": "Menschen, 90 Studien",
+     "jahr": 2023,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37337095/"
+    },
+    {
+     "titel": "Hohen Blutdruck senken",
+     "ergebnis": "Wurde der Blutdruck stark gesenkt (unter 120), starben 27 % weniger Menschen. Es gab aber auch mehr Nebenwirkungen.",
+     "stufe": "b",
+     "wer": "Menschen mit Herz-Risiko",
+     "jahr": 2015,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26551272/"
+    },
+    {
+     "titel": "Darmkrebs-Vorsorge",
+     "ergebnis": "Von 50 bis 75 Jahren ist der Nutzen groß und sicher belegt, von 45 bis 49 Jahren mittelgroß.",
+     "stufe": "b",
+     "wer": "Empfehlung einer US-Expertengruppe",
+     "jahr": 2021,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34003218/"
+    },
+    {
+     "titel": "Impfung gegen Gürtelrose",
+     "ergebnis": "Geimpfte bekamen in 7 Jahren etwa 20 % seltener Demenz.",
+     "stufe": "z",
+     "wer": "Menschen, Wales",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40175543/"
+    },
+    {
+     "titel": "Impfung gegen HPV",
+     "ergebnis": "Wurden Mädchen mit 12 bis 13 geimpft, gab es später 87 % weniger Gebärmutterhals-Krebs.",
+     "stufe": "b",
+     "wer": "Menschen, England",
+     "jahr": 2021,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34741816/"
+    },
+    {
+     "titel": "Gesund leben in China",
+     "ergebnis": "Auch dort brachten fünf gute Gewohnheiten ab 30 rund 8 bis 9 Jahre mehr.",
+     "stufe": "z",
+     "wer": "Menschen, China",
+     "jahr": 2022,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35926549/"
+    }
+   ]
+  },
+  {
+   "name": "Neue Medizin, die es schon gibt",
+   "studien": [
+    {
+     "titel": "Abnehm-Spritze (Semaglutid)",
+     "ergebnis": "Bei Menschen mit Übergewicht und Herzkrankheit gab es 20 % weniger Herztode, Herzinfarkte und Schlaganfälle. Ob Gesunde damit länger leben, ist nicht bewiesen.",
+     "stufe": "b",
+     "wer": "17.604 Menschen",
+     "jahr": 2023,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+    },
+    {
+     "titel": "SGLT2-Tabletten bei Herzschwäche",
+     "ergebnis": "Es starben 8 % weniger Menschen.",
+     "stufe": "b",
+     "wer": "21.947 Menschen",
+     "jahr": 2022,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36041474/"
+    },
+    {
+     "titel": "Lecanemab gegen Alzheimer",
+     "ergebnis": "Bremst die Krankheit am Anfang etwas. Es heilt nicht und kann Schwellungen im Gehirn machen.",
+     "stufe": "b",
+     "wer": "Menschen mit frühem Alzheimer",
+     "jahr": 2023,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36449413/"
+    }
+   ]
+  },
+  {
+   "name": "Verjüngung: erste Versuche mit Menschen",
+   "studien": [
+    {
+     "titel": "Zellen jünger machen (ER-100)",
+     "ergebnis": "Der erste Versuch mit Menschen läuft, im Auge. Bei den ersten drei Personen gab es nach 56 Tagen keine schweren Nebenwirkungen. Bei zwei wurde das Sehfeld besser. Drei Personen sind noch kein Beweis.",
+     "stufe": "f",
+     "wer": "3 Menschen mit Grünem Star",
+     "jahr": 2026,
+     "url": "https://finance.yahoo.com/healthcare/articles/life-biosciences-announces-first-human-192000137.html"
+    },
+    {
+     "titel": "Abnehm-Spritze und Alterungs-Uhr",
+     "ergebnis": "Blutwerte, die das Altern messen, liefen langsamer (eine davon 9 %). Die Studie war klein und nicht dafür geplant.",
+     "stufe": "f",
+     "wer": "84 Menschen mit HIV",
+     "jahr": 2026,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42156721/"
+    },
+    {
+     "titel": "Weniger essen (Kalorien sparen)",
+     "ergebnis": "Zwei Jahre weniger Kalorien bremsten eine von mehreren Alterungs-Uhren ein wenig.",
+     "stufe": "f",
+     "wer": "Gesunde Erwachsene",
+     "jahr": 2023,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37118425/"
+    },
+    {
+     "titel": "Omega-3, Vitamin D und Sport",
+     "ergebnis": "In 3 Jahren wurden die Alterungs-Uhren um etwa 3 bis 4 Monate gebremst.",
+     "stufe": "f",
+     "wer": "777 ältere Menschen",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39900648/"
+    },
+    {
+     "titel": "Rapamycin in kleiner Dosis",
+     "ergebnis": "Nach 48 Wochen recht sicher. Das Hauptziel, weniger Bauchfett, wurde nicht erreicht. Frauen hatten mehr Muskelmasse und weniger Schmerzen.",
+     "stufe": "f",
+     "wer": "Gesunde Erwachsene",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+    },
+    {
+     "titel": "Blutplasma tauschen",
+     "ergebnis": "Alterungs-Uhren im Blut sahen danach jünger aus. Ob man länger lebt, ist offen.",
+     "stufe": "f",
+     "wer": "Kleine Studie",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40424097/"
+    },
+    {
+     "titel": "Gen-Spritze gegen Cholesterin",
+     "ergebnis": "Eine einzige Spritze senkte das schlechte Cholesterin um bis zu 62 %, bei vielen über ein Jahr lang.",
+     "stufe": "f",
+     "wer": "Menschen, frühe Studie",
+     "jahr": 2026,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42187087/"
+    },
+    {
+     "titel": "Impfung gegen Bauchspeicheldrüsen-Krebs",
+     "ergebnis": "Die Abwehrzellen blieben bei den meisten Behandelten mit Reaktion über 3 Jahre im Körper. Bei ihnen kam der Krebs später zurück.",
+     "stufe": "f",
+     "wer": "Sehr kleine Studie",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39972124/"
+    },
+    {
+     "titel": "Große Studie VITAL",
+     "ergebnis": "Medikamente gegen das Altern sollen an 1.200 Menschen geprüft werden. Geplant bis Ende 2030.",
+     "stufe": "f",
+     "wer": "Geplant",
+     "jahr": 2026,
+     "url": "https://clinicaltrials.gov/study/NCT07923630"
+    }
+   ]
+  },
+  {
+   "name": "Bisher nur bei Tieren",
+   "studien": [
+    {
+     "titel": "Rapamycin bei Mäusen",
+     "ergebnis": "Auch spät im Leben gegeben, lebten die ältesten Mäuse 9 % (Männchen) bis 14 % (Weibchen) länger.",
+     "stufe": "t",
+     "wer": "Mäuse",
+     "jahr": 2009,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19587680/"
+    },
+    {
+     "titel": "Rapamycin plus Trametinib",
+     "ergebnis": "Zusammen wirkten die zwei Mittel stärker als jedes allein.",
+     "stufe": "t",
+     "wer": "Mäuse",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40437307/"
+    },
+    {
+     "titel": "Entzündungs-Stoff IL-11 blocken",
+     "ergebnis": "Die Mäuse lebten 22 bis 25 % länger und waren gesünder.",
+     "stufe": "t",
+     "wer": "Mäuse",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39020175/"
+    },
+    {
+     "titel": "Zellen jünger machen",
+     "ergebnis": "Sehr alte Mäuse lebten noch gut doppelt so lange weiter wie unbehandelte.",
+     "stufe": "t",
+     "wer": "Männliche Mäuse",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38381405/"
+    },
+    {
+     "titel": "Metformin bei Affen",
+     "ergebnis": "Das Gehirn wirkte rund 6 Jahre jünger.",
+     "stufe": "t",
+     "wer": "Männliche Affen",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39270656/"
+    },
+    {
+     "titel": "Tablette für alte Hunde (LOY-002)",
+     "ergebnis": "Könnte 2027 in den USA als erstes Mittel für ein längeres Leben erlaubt werden. Die Prüfung der Herstellung fehlt noch.",
+     "stufe": "t",
+     "wer": "1.300 Hunde",
+     "jahr": 2026,
+     "url": "https://www.aol.com/articles/could-daily-pill-help-dog-133053000.html"
+    }
+   ]
+  },
+  {
+   "name": "Hat nicht geholfen oder ist unklar",
+   "studien": [
+    {
+     "titel": "Multivitamin-Tabletten",
+     "ergebnis": "Wer sie täglich nahm, lebte nicht länger.",
+     "stufe": "n",
+     "wer": "Über 390.000 Menschen, USA",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38922615/"
+    },
+    {
+     "titel": "NMN-Pulver",
+     "ergebnis": "Ein Blutwert (NAD) stieg, aber bei den wichtigen Gesundheitswerten half es meist nicht.",
+     "stufe": "n",
+     "wer": "513 Menschen, 12 Studien",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39116016/"
+    },
+    {
+     "titel": "Taurin",
+     "ergebnis": "2023 hieß es, Taurin-Mangel treibe das Altern an. 2025 zeigte eine neue Studie: Der Wert sinkt im Alter gar nicht immer.",
+     "stufe": "n",
+     "wer": "Menschen, Affen, Mäuse",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40472098/"
+    },
+    {
+     "titel": "Alte Zellen entfernen (Senolytika)",
+     "ergebnis": "Bei Frauen nach den Wechseljahren wurde der Knochenabbau insgesamt nicht weniger.",
+     "stufe": "n",
+     "wer": "Frauen, Phase 2",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38956196/"
+    }
+   ]
+  },
+  {
+   "name": "Gibt es eine Grenze?",
+   "studien": [
+    {
+     "titel": "100 werden bleibt selten",
+     "ergebnis": "Wohl höchstens 15 von 100 Frauen und 5 von 100 Männern werden 100. Mehr geht nur, wenn die Medizin das Altern selbst stark bremst.",
+     "stufe": "z",
+     "wer": "10 Länder und Gebiete",
+     "jahr": 2024,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39375565/"
+    },
+    {
+     "titel": "Es geht langsamer voran",
+     "ergebnis": "Die Lebenserwartung steigt weiter, aber der Anstieg wird 37 bis 52 % langsamer.",
+     "stufe": "z",
+     "wer": "23 reiche Länder",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40854133/"
+    },
+    {
+     "titel": "Höchstes Alter",
+     "ergebnis": "Eine Rechnung sieht die absolute Grenze bei 120 bis 150 Jahren.",
+     "stufe": "z",
+     "wer": "Rechenmodell",
+     "jahr": 2021,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34035236/"
+    },
+    {
+     "titel": "Gene",
+     "ergebnis": "Etwa die Hälfte der natürlichen Lebensdauer ist vererbt. Den Rest machen Umwelt, Verhalten und Zufall.",
+     "stufe": "z",
+     "wer": "Zwillings-Studien",
+     "jahr": 2026,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41610249/"
+    },
+    {
+     "titel": "Hitze kostet Leben",
+     "ergebnis": "Im Sommer 2024 starben in Europa etwa 62.800 Menschen durch Hitze.",
+     "stufe": "z",
+     "wer": "32 Länder in Europa",
+     "jahr": 2025,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40983745/"
+    }
+   ]
+  },
+  {
+   "name": "Firmen und Geld",
+   "studien": [
+    {
+     "titel": "Retro Biosciences",
+     "ergebnis": "Ziel: 10 Jahre mehr Leben. Sam Altman gab 180 Mio. Dollar.",
+     "stufe": "f",
+     "wer": "USA",
+     "jahr": 2023,
+     "url": "https://www.technologyreview.com/2023/03/08/1069523/sam-altman-investment-180-million-retro-biosciences-longevity-death/"
+    },
+    {
+     "titel": "NewLimit",
+     "ergebnis": "Hat 435 Mio. Dollar gesammelt und will 2027 mit Versuchen an Menschen beginnen (Leber).",
+     "stufe": "f",
+     "wer": "USA",
+     "jahr": 2026,
+     "url": "https://www.jdsupra.com/legalnews/when-aging-biology-shapes-the-trial-an-8511892/"
+    },
+    {
+     "titel": "193 Studien laufen",
+     "ergebnis": "So viele Studien rund ums Altern liefen Anfang 2026. Es fehlt aber noch ein sicherer Messwert dafür, ob man wirklich länger lebt.",
+     "stufe": "f",
+     "wer": "Weltweit",
+     "jahr": 2026,
+     "url": "https://www.jdsupra.com/legalnews/when-aging-biology-shapes-the-trial-an-8511892/"
+    }
+   ]
+  }
+ ]
+}

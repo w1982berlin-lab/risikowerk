@@ -2464,7 +2464,7 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
 <title>RisikoWerk – Bericht {jetzt:%d.%m.%Y}</title><style>{CSS}{forschung.STIL}</style></head>
 <body><div id="tip" role="tooltip"></div>
 <nav class="topbar" aria-label="Seiten"><div class="tb-in"><a class="tb-logo" href="start.html">RisikoWerk</a>
- <div class="tb-links"><a class="zentrale" href="start.html">Ergebnisse</a><a href="bericht.html" aria-current="page">Dashboard</a><a class="zentrale" href="laender.html">Länder-Radar</a><a class="zentrale" href="firmen.html">Firmen-Radar</a><a class="zentrale" href="personen.html">Personen-Radar</a><a class="zentrale" href="familien.html">Familien-Radar</a><a class="zentrale" href="../agenten/zentrale.html">Agenten-Zentrale</a><a class="zentrale" href="../erklaerung.html">So funktioniert's</a></div></div></nav>
+ <div class="tb-links"><a class="zentrale" href="start.html">Ergebnisse</a><a href="bericht.html" aria-current="page">Dashboard</a><a class="zentrale" href="laender.html">Länder-Radar</a><a class="zentrale" href="firmen.html">Firmen-Radar</a><a class="zentrale" href="personen.html">Personen-Radar</a><a class="zentrale" href="familien.html">Familien-Radar</a><a class="zentrale" href="leben.html">Leben 1950–2033</a><a class="zentrale" href="laenger.html">Länger leben</a><a class="zentrale" href="../agenten/zentrale.html">Agenten-Zentrale</a><a class="zentrale" href="../erklaerung.html">So funktioniert's</a></div></div></nav>
 <div class="wrap">
  {offline_banner(status)}
  <header class="hero">

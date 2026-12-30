@@ -80,6 +80,14 @@ und ändert keine Empfehlung. Regeln und Quellen: `docs/firmen_radar.md`.
 48 bekannte Menschen und 123 reiche Familien: wo sie investieren und welche Ziele sie öffentlich nennen, jede Zeile mit Quelle.
 Neu bauen: `python personen_seite.py`, `python familien_seite.py`. Regeln: `docs/familien_radar.md`.
 
+### 🕰️ Leben 1950–2033 – `ausgabe/leben.html`
+Wie war das Leben, wie ist es heute, was kommt bis 2033? Welt, Europa, Deutschland. Die Kurzfassung steht auf der ersten Seite.
+Neu bauen: `python leben.py` (`--neu` holt frische Zahlen, behalten wird nur `leben/daten.json`).
+
+### ⏳ Länger leben 2000–2050 – `ausgabe/laenger.html`
+Wie lange leben wir, was hat sich seit 2000 geändert, wie alt werden Menschen, die heute leben? Mit Alters-Rechner und allen Forschungen samt Quelle.
+Neu bauen: `python laenger.py` (`--neu` holt frische Zahlen). Forschungen: `laenger/forschung.json`, amtliche Tabellen: `laenger/kohorten.json`.
+
 ### 🌍 „Was will die Welt?“ – oben auf der ersten Seite
 `welt.py` zählt alle Abteilungen zusammen: gemeinsame Interessen und Ziele der nächsten 5 Jahre. Neue Abteilung = eine Zeile in `ABTEILUNGEN`.
 Das Aussehen aller Seiten steht in `forschung.py` (Regeln: `docs/design.md`).

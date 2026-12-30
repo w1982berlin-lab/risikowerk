@@ -319,7 +319,7 @@ def baue_seite(gruppen, personen, heute=None, firmen=(), w=WORTE, extra="", hinw
     da = [p for p in personen if p["rec"]]
     z = zusammen(personen)
     nav = "".join(f'<a href="{d}"{AKTIV if d == w["datei"] else ""}>{n}</a>'
-                  for d, n in (("personen.html", "Personen-Radar"), ("familien.html", "Familien-Radar")))
+                  for d, n in (("personen.html", "Personen-Radar"), ("familien.html", "Familien-Radar"), ("leben.html", "Leben 1950–2033"), ("laenger.html", "Länger leben")))
     n_inv, n_ziele = (sum(len(p["rec"][k]) for p in da) for k in ("investitionen", "ziele"))
     return f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

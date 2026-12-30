@@ -21,6 +21,7 @@ Analyse, keine Anlageberatung, keine Garantie.
 import datetime as dt
 import decimal
 import html
+import importlib
 import json
 import os
 import sys
@@ -934,6 +935,17 @@ def hilfe_daten(lq, zk):
     return h
 
 
+AKTIV = ' aria-current="page"'
+SEITEN = (("start.html", "Ergebnisse"), ("bericht.html", "Dashboard"), ("laender.html", "Länder-Radar"), ("firmen.html", "Firmen-Radar"),
+          ("personen.html", "Personen-Radar"), ("familien.html", "Familien-Radar"), ("leben.html", "Leben 1950–2033"), ("laenger.html", "Länger leben"),
+          ("../agenten/zentrale.html", "Agenten-Zentrale"), ("../erklaerung.html", "So funktioniert's"))
+
+
+def menue(aktiv):
+    return '<nav class="nav" aria-label="Seiten">' + "".join(
+        f'<a href="{d}"{AKTIV if d == aktiv else ""}>{n}</a>' for d, n in SEITEN) + "</nav>"
+
+
 def baue_seite(inv, lq, zk, emp, heute=None, firmen=None, welt=""):
     """firmen = firmen_seite.kurzfassung(...) oder None (dann Hinweis „Firmenliste fehlt“); welt = fertiger Block aus welt.py."""
     heute = heute or dt.date.today()
@@ -953,7 +965,7 @@ def baue_seite(inv, lq, zk, emp, heute=None, firmen=None, welt=""):
 <body>
 <header class="kopfleiste"><div class="in">
  <a class="marke" href="start.html">RisikoWerk</a>
- <nav class="nav" aria-label="Seiten"><a href="start.html" aria-current="page">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="familien.html">Familien-Radar</a><a href="../erklaerung.html">So funktioniert's</a><a class="klein-link" href="../agenten/zentrale.html">Agenten-Zentrale</a></nav>
+ {menue("start.html")}
 </div></header>
 
 {welt}
@@ -1347,6 +1359,18 @@ def lade_welt():
         return ""
 
 
+def lade_leben():
+    """Blöcke „Wie leben wir?“ (leben.py) und „Wie lange leben wir?“ (laenger.py) – Fehler stoppen die Seite nie."""
+    aus = ""
+    for name in ("leben", "laenger"):
+        try:
+            m = importlib.import_module(name)
+            aus += m.sektion_html(m.lade())
+        except Exception as ex:                  # noqa: BLE001 – die erste Seite soll immer entstehen
+            print(f"   !   Block {name} fehlt ({type(ex).__name__}: {ex})")
+    return aus
+
+
 def main(argv=None):
     """Baut ausgabe/start.html aus den gespeicherten Ergebnissen (kein Internet, keine Rechnung)."""
     inv, lq, zk, emp = lade(INVEST_DATEI), lade(LQ_DATEI), lade(ZUKUNFT_DATEI), lade(EMP_DATEI)
@@ -1356,7 +1380,7 @@ def main(argv=None):
         if not d:
             print(f"   !   {name} fehlt – diese Säule zeigt „noch keine Daten“")
     firmen = lade_firmen()
-    seite = baue_seite(inv, lq, zk, emp, firmen=firmen, welt=lade_welt())
+    seite = baue_seite(inv, lq, zk, emp, firmen=firmen, welt=lade_welt() + lade_leben())
     os.makedirs(os.path.dirname(DATEI), exist_ok=True)
     tmp = DATEI + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
