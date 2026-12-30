@@ -273,13 +273,13 @@ def grafik_kauf(z):
 def grafiken(z, interesse=()):
     def karte(titel, unter, inhalt):
         return f'<div class="card pg"><h3>{titel} <small>{unter}</small></h3>{inhalt}</div>'
-    return ('<div class="card pg ip-karte"><h3>Wofür sich Menschen UND Firmen interessieren <small>Interessen-Punkte 0–100</small></h3>'
-            + grafik_interessen(interesse) + '</div><div class="p-gitter">'
+    return ('<div class="card pg ip-karte"><h3>Gemeinsame Interessen: Menschen und Firmen <small>Interessen-Punkte 0–100</small></h3>'
+            + grafik_interessen(interesse) + '</div><div class="card pg ip-karte"><h3>Diese Firmen haben mehrere gemeinsam <small>Zahl = Personen, mindestens 2</small></h3>'
+            + _balken(z["gemeinsam"], str) + '</div><div class="p-gitter">'
             + karte("Wo investieren sie?", "Zahl = Personen", _balken(z["bereiche"], BEREICH.get))
             + karte("Welche Ziele haben sie?", "Zahl = Personen", _balken(z["ziele"], BEREICH.get))
             + karte("Kaufen oder verkaufen?", "gemeldete Änderungen je Bereich", grafik_kauf(z))
-            + karte("In welchen Ländern?", "Zahl = Personen", _balken(z["laender"], lambda i: fp.LAND_NAME.get(i, i)))
-            + karte("Was mehrere gemeinsam haben", "Zahl = Personen, mindestens 2", _balken(z["gemeinsam"], str)) + "</div>")
+            + karte("In welchen Ländern?", "Zahl = Personen", _balken(z["laender"], lambda i: fp.LAND_NAME.get(i, i))) + "</div>")
 
 
 CSS = """
@@ -313,11 +313,11 @@ def baue_seite(gruppen, personen, heute=None, firmen=()):
 <p class="satz">Und welche Ziele sie öffentlich nennen. Jede Zeile mit Quelle.</p>
 <div class="status"><span>Personen <b>{len(da)}</b>/{len(personen)} · geprüft <b>{sum(p["rec"]["geprueft"] for p in da)}</b></span><span><b>{n_inv}</b> Investitionen</span><span><b>{n_ziele}</b> Ziele</span><span>Seite gebaut <b>{heute.strftime("%d.%m.%Y")}</b></span></div>
 <p class="hinweis-pille">Analyse, keine Anlageberatung, keine Garantie</p></div></section>
+<section class="sektion" id="grafiken"><div class="wrap"><h2>Zusammenfassung in Grafiken <small>aus den Tabellen unten gezählt</small></h2>{grafiken(z, interessen(personen, firmen))}
+<p class="klein">Gezählt werden Personen, nicht Geld: Die Beträge haben verschiedene Stichtage und Währungen. Die Auswahl der {len(personen)} Personen ist nicht repräsentativ.</p></div></section>
 <section class="sektion weiss" id="uebersicht"><div class="wrap"><h2>Alle auf einen Blick <small>Klick auf einen Namen zeigt die ganze Tabelle</small></h2>{uebersicht(gruppen, personen)}</div></section>
 <section class="sektion" id="personen"><div class="wrap"><h2>Jede Person genau <small>zum Aufklappen</small></h2>{"".join(person_html(p) for p in da)}
-<p class="klein">„Über“ zeigt, wer wirklich gekauft hat: oft ein Fonds oder eine Firma, nicht die Person selbst. US-Fonds melden ihre Aktien bis zu 45 Tage später; Leerverkäufe stehen dort nicht. Nachkaufen ist deshalb riskant.</p></div></section>
-<section class="sektion weiss" id="grafiken"><div class="wrap"><h2>Zusammenfassung in Grafiken <small>aus den Tabellen oben gezählt</small></h2>{grafiken(z, interessen(personen, firmen))}
-<p class="klein">Gezählt werden Personen, nicht Geld: Die Beträge haben verschiedene Stichtage und Währungen. Die Auswahl der {len(personen)} Personen ist nicht repräsentativ.</p>
+<p class="klein">„Über“ zeigt, wer wirklich gekauft hat: oft ein Fonds oder eine Firma, nicht die Person selbst. US-Fonds melden ihre Aktien bis zu 45 Tage später; Leerverkäufe stehen dort nicht. Nachkaufen ist deshalb riskant.</p>
 <div class="disclaimer">Analyse, keine Anlageberatung, keine Garantie</div></div></section>
 <script>function auf(){{var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){{d.open=true;d.scrollIntoView()}}}}addEventListener("hashchange",auf);auf()</script>
 </body></html>"""

@@ -56,11 +56,13 @@ class TestPersonen(unittest.TestCase):
         self.assertEqual(ps.betrag_text({"betrag": 2_000_000, "waehrung": "EUR"}), "2 Mio. EUR")
         self.assertEqual(ps.betrag_text({"betrag": 5000, "waehrung": "EUR"}), "5.000 EUR")
 
-    def test_seite_escaped_und_grafik_am_ende(self):
+    def test_seite_escaped_und_grafik_zuerst(self):
         s = ps.baue_seite({"g": "Gruppe"}, [person("A", [inv(name="<b>x")]), {"id": "d", "name": "D", "gruppe": "g", "rec": None}], dt.date(2026, 12, 29))
         self.assertNotIn("<b>x", s)
         self.assertIn("Recherche läuft", s)
-        self.assertLess(s.index('id="personen"'), s.index('id="grafiken"'))
+        self.assertLess(s.index('id="grafiken"'), s.index('id="uebersicht"'))
+        self.assertLess(s.index('id="uebersicht"'), s.index('id="personen"'))
+        self.assertLess(s.index("Gemeinsame Interessen"), s.index("Wo investieren sie?"))
 
     def test_liste(self):
         gruppen, personen = ps.lade()
