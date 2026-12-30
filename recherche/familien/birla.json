@@ -1,0 +1,232 @@
+{
+ "id": "birla",
+ "name": "Birla",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter der Aditya Birla Group (Zement, Aluminium, Mode, Finanzen, Telekom). Kumar Mangalam Birla ist Chairman, Ananya und Aryaman Birla führen eigene Bereiche.",
+ "land": "IN",
+ "firma": "Aditya Birla Group",
+ "investitionen": [
+  {
+   "name": "Grasim Industries (Hauptfirma der Gruppe)",
+   "ticker": "GRASIM.NS",
+   "bereich": "industrie",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Promoter-Gruppe, größter Halter Birla Group Holdings",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Gründergruppe hält zusammen 45,20 % von Grasim. Das meiste liegt bei Birla Group Holdings (23,18 %). In der Gruppe sind auch andere Birla-Firmen wie Hindalco dabei.",
+   "quelle": {
+    "url": "https://www.grasim.com/Upload/PDF/shareholding-Pattern-as-on-30th-september-2026.pdf",
+    "titel": "Grasim: Shareholding Pattern as on 30th September 2026",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Vodafone Idea (Mobilfunk)",
+   "ticker": "IDEA.NS",
+   "bereich": "technik",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Suryaja Investments (Firma der Gründergruppe)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-11",
+   "aktion": "unklar",
+   "text": "Suryaja will bis zu 47,3 Milliarden Rupien (4.730 Crore) in 18 Monaten einzahlen, ein Viertel davon sofort. Der Anteil der Aditya Birla Group würde dann von 9,6 % auf etwa 13 % steigen. Ob schon gezahlt wurde, ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.livemint.com/companies/news/vodafone-idea-turnaround-kumar-mangalam-birla-promoter-funding-agr-dues-bank-financing-11781182319872.html",
+    "titel": "Vodafone Idea turnaround: Kumar Mangalam Birla promoter funding",
+    "datum": "2026-06-11"
+   }
+  },
+  {
+   "name": "Svatantra Microfin (Kleinkredite)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Ananya Birla und ihre Promoter-Gruppe",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 52.3,
+   "stichtag": "2026-12-23",
+   "aktion": "unklar",
+   "text": "Die Firma für Kleinkredite ging am 23. Dezember 2026 an die Börse. Danach hält die Gruppe um Ananya Birla noch 52,3 %, vorher waren es 60,4 %.",
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfin-ipo-listing-today-shares-of-ananya-birlas-microfinance-lender-to-make-d-street-debut-after-2-3x-subscription/articleshow/136967079.cms",
+    "titel": "Svatantra Microfin IPO listing today",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Royal Challengers Bengaluru (Kricket)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Aditya Birla Group mit drei Partnern",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-17",
+   "aktion": "neu",
+   "text": "Die Gruppe kaufte mit der Times-Gruppe, Bolt Ventures und Blackstone den ganzen Kricket-Klub für 166,6 Milliarden Rupien (16.660 Crore). Den eigenen Anteil nennt die Quelle nicht. Aryaman Birla ist Chairman.",
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/news/sports/aditya-birla-group-led-consortium-completes-rcb-acquisition-aryaman-birla-named-chairman/article71828520.ece",
+    "titel": "Aditya Birla Group-led consortium completes RCB acquisition",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "Sprng Energy (Solar- und Windparks)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Aditya Birla Renewables (Tochter von Grasim)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "neu",
+   "text": "Die Gruppe kaufte Sprng Energy von Shell. Der Wert mit Schulden lag bei 172 Milliarden Rupien (17.200 Crore). Zusammen hat sie jetzt 9,3 Gigawatt grünen Strom. Bezahlt wurde mit Krediten und Geld von Grasim und dem Investor GIP.",
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+    "titel": "Aditya Birla Group completes Rs 17,200 cr Sprng Energy acquisition from Shell",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "name": "Aditya Birla Capital (Finanzen)",
+   "ticker": "ABCAPITAL.NS",
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Grasim Industries",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-30",
+   "aktion": "aufgestockt",
+   "text": "Grasim erhöhte seinen Anteil am 30. November 2026 von 52,96 % auf 53,67 % und zahlte dafür 7,9907 Milliarden Rupien (799,07 Crore). Das ist der Anteil der Firma, nicht der Familie.",
+   "quelle": {
+    "url": "https://www.financialexpress.com/business/grasim-industries-acquires-0-71-additional-stake-in-aditya-birla-capital-for-79907-cr-4398630/",
+    "titel": "Grasim Industries acquires 0.71% additional stake in Aditya Birla Capital for ₹799.07 cr",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "name": "Aluminiumwerk Bay Minette (Novelis)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Novelis (Tochter von Hindalco)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-14",
+   "aktion": "unklar",
+   "text": "Novelis baut in Alabama ein Werk für 5 Milliarden Dollar, das Aluminium wiederverwertet und walzt. Es ist Geld der Firma.",
+   "quelle": {
+    "url": "https://www.businesstoday.in/latest/corporate/story/kumar-mangalam-birla-plans-up-to-30-billion-investment-despite-global-uncertainties-561646-2026-10-14",
+    "titel": "Kumar Mangalam Birla plans up to $30 billion investment despite global uncertainties",
+    "datum": "2026-10-14"
+   }
+  },
+  {
+   "name": "Spenden der Familie",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Kumar Mangalam Birla und Familie",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Laut Hurun-Liste gab die Familie im Geschäftsjahr bis März 2026 zusammen 3,66 Milliarden Rupien (366 Crore). Nur 16 % davon waren persönliches Geld. Das ist eine Schätzung aus der Presse.",
+   "quelle": {
+    "url": "https://www.livemint.com/companies/people/top-10-names-edelgive-hurun-india-philanthropy-list-2026-from-shiv-nadar-family-gautam-adani-to-bajaj-11795685535304.html",
+    "titel": "Top 10 names: EdelGive Hurun India Philanthropy List 2026",
+    "datum": "2026-11-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Gruppe will in den nächsten zwei bis drei Jahren bis zu 30 Milliarden Dollar investieren. Das ist ein Plan und Geld der Firmen.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.businesstoday.in/latest/corporate/story/kumar-mangalam-birla-plans-up-to-30-billion-investment-despite-global-uncertainties-561646-2026-10-14",
+    "titel": "Kumar Mangalam Birla plans up to $30 billion investment despite global uncertainties",
+    "datum": "2026-10-14"
+   }
+  },
+  {
+   "was": "Das Aluminiumwerk Bay Minette soll im zweiten Quartal 2027 mit der normalen Produktion starten.",
+   "bereich": "industrie",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://news.metal.com/newscontent/OWKGZBBKE2C536XVTIANJ2WEO3HN7JCZTVPXP7I-smm-aluminum-flash-news-novelis-casts-first-slabs-at-bay-minette-targets-q2-2027-commercial-start",
+    "titel": "Novelis Casts First Slabs at Bay Minette, Targets Q2 2027 Commercial Start",
+    "datum": "2026-12-18"
+   }
+  },
+  {
+   "was": "UltraTech will bis zum Geschäftsjahr 2031 fast 273 Millionen Tonnen Zement im Jahr herstellen können.",
+   "bereich": "industrie",
+   "jahr": 2031,
+   "quelle": {
+    "url": "https://indianexpress.com/article/business/ultratech-cement-rs-13779-crore-investment-expand-capacity-11005663/",
+    "titel": "UltraTech Cement: Rs 13,779 crore investment to expand capacity",
+    "datum": "2026-12-14"
+   }
+  },
+  {
+   "was": "Die Gruppe will ihren grünen Strom in den kommenden Jahren auf über 20 Gigawatt ausbauen.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/companies/aditya-birla-group-completes-rs-17200-cr-sprng-energy-acquisition-from-shell/article71845862.ece",
+    "titel": "Aditya Birla Group completes Rs 17,200 cr Sprng Energy acquisition from Shell",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "was": "Aditya Birla Real Estate will die Büro-Mieten in fünf Jahren von 1,5 Milliarden Rupien (150 Crore) auf 15 Milliarden Rupien (1.500 Crore) im Jahr steigern.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.moneycontrol.com/news/business/companies/aditya-birla-real-estate-aims-10-fold-jump-in-annual-office-rental-income-in-5yrs-to-rs-1-500-cr-14102682.html",
+    "titel": "Aditya Birla Real Estate aims 10-fold jump in annual office rental income in 5yrs",
+    "datum": "2026-12-13"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Gruppe investiert trotz unsicherer Weltlage weiter viel, in Indien und im Ausland. Bei künstlicher Intelligenz geht sie langsamer vor.",
+  "quelle": {
+   "url": "https://www.businesstoday.in/latest/corporate/story/kumar-mangalam-birla-plans-up-to-30-billion-investment-despite-global-uncertainties-561646-2026-10-14",
+   "titel": "Kumar Mangalam Birla plans up to $30 billion investment despite global uncertainties",
+   "datum": "2026-10-14"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Grasim: 45,20 % und 23,18 % am 30.09.2026 bestätigt. Vodafone Idea: 9,6 % nannte Birla im Juni 2026; Free Press Journal nennt für März 2026 dagegen 6,63 %. Beides ist der Anteil der Gruppe, nicht der Familie; der Unterschied ist nicht geklärt. RCB (17.12.2026) und Sprng (22.12.2026) sind abgeschlossen; der Teil der Birla-Gruppe an RCB ist nicht genannt. Spenden: Nur 16 % sind persönliches Geld, deshalb kein Betrag. Die 30 Milliarden Dollar sind ein Plan; darin stecken auch die 5 Milliarden für Bay Minette.",
+  "gestrichen": [
+   "Vodafone Idea: 9,6 % als Anteil der Familie",
+   "Sprng: „Es ist Geld der Firmen“ genauer gefasst (auch Kredite und Investor GIP)",
+   "Strategie: „vor allem in Indien und in den USA“ (stand so nicht in der Quelle)"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "duncan",
+ "name": "Duncan",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter dem Pipeline-Konzern Enterprise Products in Houston. Randa Duncan Williams ist Vorsitzende des Aufsichtsgremiums und der Holding EPCO.",
+ "land": "US",
+ "firma": "EPCO / Enterprise Products Partners",
+ "investitionen": [
+  {
+   "name": "Enterprise Products Partners (Pipelines)",
+   "ticker": "EPD",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Randa Duncan Williams, EPCO und Familien-Trusts",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 32.6,
+   "stichtag": "2026-10-02",
+   "aktion": "unklar",
+   "text": "Randa Duncan Williams werden 32,6 % der Anteile zugerechnet, das sind 702.584.914 Stück. Der größte Teil liegt bei der Familien-Holding EPCO.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000110465926113274/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "titel": "Randa Duncan Williams u. a.: Schedule 13D/A zu Enterprise Products",
+    "datum": "2026-10-02"
+   }
+  },
+  {
+   "name": "Neue Pipelines, Gas-Werke und Export-Hafen",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Enterprise Products Partners",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Enterprise baut gerade Projekte für 6,3 Milliarden Dollar, die bis 2028 starten sollen. Dazu gehören ein Gas-Werk und ein größerer Hafen bei Houston. Die Firma zahlt, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+    "titel": "Enterprise Products: Ergebnis 3. Quartal 2026",
+    "datum": "2026-10-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Enterprise will die laufenden Bau-Projekte für 6,3 Milliarden Dollar bis 2028 in Betrieb nehmen.",
+   "bereich": "energie",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+    "titel": "Enterprise Products: Ergebnis 3. Quartal 2026",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "was": "Enterprise will sein Netz aus Pipelines und Anlagen durch Bau-Projekte und passende Käufe vergrößern.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+    "titel": "Enterprise Products: Jahresbericht 10-K 2025",
+    "datum": "2026-02-27"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Fast alles, was öffentlich bekannt ist, steckt in einem Konzern: Enterprise Products. Er wächst mit eigenen Bau-Projekten und passenden Zukäufen.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+   "titel": "Enterprise Products: Jahresbericht 10-K 2025",
+   "datum": "2026-02-27"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 32,6 % und 702.584.914 Stück stehen in der Meldung 13D/A; sie werden Randa Duncan Williams zugerechnet, vor allem über Trusts und EPCO. Shell Plaza gestrichen: Die Quelle von 2012 zeigt nur einen Vertrag. 2025 nennt die Presse Busycon Properties als Besitzer; ob diese Firma zu EPCO gehört, war nicht zu belegen.",
+  "gestrichen": [
+   "Bürohaus Shell Plaza, Houston: nur Kauf-Vertrag von 2012, heutiger Besitz durch EPCO nicht belegt"
+  ]
+ }
+}

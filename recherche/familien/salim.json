@@ -1,0 +1,220 @@
+{
+ "id": "salim",
+ "name": "Salim",
+ "stand": "2026-12-30",
+ "rolle": "Indonesische Familie hinter der Salim-Gruppe (Indomie-Nudeln, Infrastruktur, Banken). Anthoni Salim führt die Gruppe; er ist Chairman von First Pacific und Chef von Indofood.",
+ "land": "ID",
+ "firma": "First Pacific / Indofood",
+ "investitionen": [
+  {
+   "name": "First Pacific (Holding in Hongkong)",
+   "ticker": "0142.HK",
+   "bereich": "finanzen",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Anthoni Salim über eigene Firmen",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 45.18,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Anthoni Salim werden 45,18 % von First Pacific zugerechnet. Die Holding besitzt Anteile an Lebensmitteln, Telefon, Strom, Wasser und Straßen in Asien.",
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/firstpacific/interim/2026/intrep.pdf",
+    "titel": "First Pacific: Interim Report 2026",
+    "datum": "2026-08-27"
+   }
+  },
+  {
+   "name": "Indofood (Lebensmittel, Indomie)",
+   "ticker": "INDF.JK",
+   "bereich": "konsum",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "First Pacific",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": 50.07,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "First Pacific hält 50,07 % von Indofood. Die Firma macht unter anderem die Nudeln der Marke Indomie.",
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/firstpacific/interim/2026/intrep.pdf",
+    "titel": "First Pacific: Interim Report 2026",
+    "datum": "2026-08-27"
+   }
+  },
+  {
+   "name": "PLDT (Telefon, Philippinen)",
+   "ticker": "TEL.PS",
+   "bereich": "technik",
+   "land": "PH",
+   "art": "aktie",
+   "ueber": "First Pacific",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": 25.6,
+   "stichtag": "2026-08-27",
+   "aktion": "unklar",
+   "text": "First Pacific hält wirtschaftlich 25,6 % des philippinischen Telefon-Konzerns PLDT.",
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/firstpacific/interim/2026/intrep.pdf",
+    "titel": "First Pacific: Interim Report 2026",
+    "datum": "2026-08-27"
+   }
+  },
+  {
+   "name": "Metro Pacific (Strom, Wasser, Straßen)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "PH",
+   "art": "firma",
+   "ueber": "First Pacific",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": 49.9,
+   "stichtag": "2026-08-27",
+   "aktion": "unklar",
+   "text": "First Pacific hält 49,9 % dieser Infrastruktur-Holding. Zu ihr gehören Anteile am Stromversorger Meralco und am Wasserversorger Maynilad.",
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/firstpacific/interim/2026/intrep.pdf",
+    "titel": "First Pacific: Interim Report 2026",
+    "datum": "2026-08-27"
+   }
+  },
+  {
+   "name": "Bumi Resources (Kohle)",
+   "ticker": "BUMI.JK",
+   "bereich": "rohstoffe",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Mach Energy (Hongkong); dahinter Anthoni Salim und Nirwan Bakrie",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-30",
+   "aktion": "unklar",
+   "text": "Mach Energy hält 45,78 % des Kohle-Konzerns. Bumi nennt zwei Eigentümer dahinter: Anthoni Salim und Nirwan Bakrie. Wie viel davon Salim gehört, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.bumiresources.com/about-us",
+    "titel": "Bumi Resources: Shareholder Structure, 30 November 2026",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "DCI Indonesia (Rechenzentren)",
+   "ticker": "DCII.JK",
+   "bereich": "technik",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Anthoni Salim persönlich",
+   "betrag": 1010000000000,
+   "waehrung": "IDR",
+   "anteil_prozent": 11.12,
+   "stichtag": "2021-06-03",
+   "aktion": "unklar",
+   "text": "Anthoni Salim kaufte 2021 Aktien für 1,01 Billionen Rupiah und kam auf 11,12 %. Fortune Indonesia nennt im November 2026 noch denselben Anteil.",
+   "quelle": {
+    "url": "https://www.tempo.co/ekonomi/saham-dcii-melesat-usai-ceo-indofood-rogoh-rp-1-t-simak-6-info-berikut-507499",
+    "titel": "Saham DCII Melesat usai CEO Indofood Rogoh Rp 1 T",
+    "datum": "2021-06-04"
+   }
+  },
+  {
+   "name": "Bank Ina Perdana",
+   "ticker": "BINA.JK",
+   "bereich": "finanzen",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Indoperkasa Suksesjaya Reasuransi (Finanz-Holding)",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-04",
+   "aktion": "aufgestockt",
+   "text": "Die Finanz-Holding der Salim-Gruppe kaufte im November 2026 alle neuen Aktien der Bank Ina. Die Bank bekam so 50 Milliarden Rupiah. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://wartaekonomi.co.id/read645678/holding-keuangan-grup-salim-borong-saham-baru-bank-ina-ada-apa",
+    "titel": "Holding Keuangan Grup Salim Borong Saham Baru Bank Ina",
+    "datum": "2026-11-04"
+   }
+  },
+  {
+   "name": "Jasamarga Transjawa (Autobahnen auf Java)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "ID",
+   "art": "firma",
+   "ueber": "Metro Pacific Tollways und Partner",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2024-09-18",
+   "aktion": "neu",
+   "text": "Firmen aus dem Umfeld von Anthoni Salim und ein weiterer Geldgeber kauften 2024 zusammen 30,18 % der Java-Autobahnen für 12,825 Billionen Rupiah. Es zahlten die Firmen.",
+   "quelle": {
+    "url": "https://www.tempo.co/ekonomi/akuisisi-saham-tol-trans-jawa-rp-12-8-triliun-grup-salim-jadi-raksasa-bisnis-tol-asia-tenggara--7853",
+    "titel": "Akuisisi Saham Tol Trans Jawa Rp 12,8 Triliun",
+    "datum": "2024-09-20"
+   }
+  },
+  {
+   "name": "Tamaris Hidro (Wasserkraft)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "ID",
+   "art": "firma",
+   "ueber": "Salim-Gruppe",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-26",
+   "aktion": "unklar",
+   "text": "Tamaris Hidro ist der Bereich der Salim-Gruppe für grünen Strom. Die Firma kaufte 2025 das Wasserkraftwerk Batu Gajah auf Sumatra.",
+   "quelle": {
+    "url": "https://www.thejakartapost.com/business/2026/02/26/salim-groups-green-energy-arm-saw-52-profit-jump-in-2025",
+    "titel": "Salim Group's green energy arm saw 52% profit jump in 2025",
+    "datum": "2026-02-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Indofood will stetig wachsen, dabei Marktanteil und Gewinn im Gleichgewicht halten und wenig Schulden-Risiko eingehen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.detik.com/bursa-dan-valas/d-8602062/laba-bersih-indf-icbp-kompak-anjlok-anthoni-salim-buka-suara",
+    "titel": "Laba Bersih INDF-ICBP Kompak Anjlok, Anthoni Salim Buka Suara",
+    "datum": "2026-08-03"
+   }
+  },
+  {
+   "was": "Der Stromversorger Meralco baut eigene grüne Kraftwerke mit mehr als 1.500 Megawatt. Das Ziel soll früher als 2030 erreicht werden.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/firstpacific/interim/2026/intrep.pdf",
+    "titel": "First Pacific: Interim Report 2026",
+    "datum": "2026-08-27"
+   }
+  },
+  {
+   "was": "PLDT will seine Rechenzentren als VITRO REIT an die philippinische Börse bringen, mit dem Geld Schulden zahlen und neu investieren.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://doc.irasia.com/listco/hk/firstpacific/interim/2026/intrep.pdf",
+    "titel": "First Pacific: Interim Report 2026",
+    "datum": "2026-08-27"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. First Pacific 45,18 % bestätigt. Bumi: jetzt mit der Firmenseite belegt (45,78 % bei Mach Energy, Eigentümer Salim und Bakrie); die Zahl steht nur im Text, weil die Kontrolle geteilt ist. DCI Indonesia: 11,12 % im November 2026 von Fortune Indonesia (fortuneidn.com) noch genannt. Bank Ina: Betrag entfernt, es zahlte eine Firma der Gruppe.",
+  "gestrichen": []
+ }
+}

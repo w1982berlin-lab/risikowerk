@@ -1,0 +1,152 @@
+{
+ "id": "shanghvi",
+ "name": "Shanghvi",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie des indischen Arzneiherstellers Sun Pharma. Dilip Shanghvi ist Executive Chairman; das Tagesgeschäft führt Kirti Ganorkar als Managing Director.",
+ "land": "IN",
+ "firma": "Sun Pharmaceutical Industries",
+ "investitionen": [
+  {
+   "name": "Sun Pharma (Arzneimittel)",
+   "ticker": "SUNPHARMA.NS",
+   "bereich": "gesundheit",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Shanghvi Finance, Dilip Shanghvi und weitere Mitglieder der Gründergruppe",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 52.68,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Gründergruppe hält 52,68 % von Sun Pharma. Davon liegen 40,30 % bei der Firma Shanghvi Finance und rund 9,60 % bei Dilip Shanghvi selbst.",
+   "quelle": {
+    "url": "https://sunpharma.com/wp-content/uploads/2026/10/Share-Holding-Pattern_30-Sep-2026.pdf",
+    "titel": "Sun Pharma: Shareholding Pattern, 30 September 2026",
+    "datum": "2026-10"
+   }
+  },
+  {
+   "name": "Organon (Frauengesundheit, USA)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Sun Pharma",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-11",
+   "aktion": "neu",
+   "text": "Sun Pharma kaufte Organon ganz und zahlte 14 Dollar je Aktie in bar. Der Kauf war am 11. Dezember 2026 fertig. Es zahlt die Firma, nicht die Familie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/sun-pharma-completes-acquisition-organon-135700481.html",
+    "titel": "Sun Pharma Completes Acquisition of Organon (PR Newswire)",
+    "datum": "2026-12-11"
+   }
+  },
+  {
+   "name": "Sun Petrochemicals / SunPetro (Öl und Gas)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Dilip Shanghvi (als Gründer und Förderer genannt)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "SunPetro nennt Dilip Shanghvi als seinen Förderer (promoter). Die Firma sucht und fördert Öl und Gas in Indien. Der genaue Anteil ist nicht angegeben.",
+   "quelle": {
+    "url": "https://www.sunpetro.com/about-us/",
+    "titel": "Sun Petrochemicals: About Us",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Krebs-Unterkunft in Wadala, Mumbai",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Shantilal Shanghvi Foundation, Geld von Sun Pharma",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung baute ein Haus für Krebs-Patienten in Mumbai auf. Es ist seit März 2025 offen. Sun Pharma gab dafür laut Bericht 450 Millionen Rupien. Das Geld kam also von der Firma.",
+   "quelle": {
+    "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+    "titel": "Sun Pharma: Annual Report 2025-26",
+    "datum": "2026-07"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Sun Pharma will weiter in neue Medikamente, gute Qualität und bessere Behandlung investieren. Das Geschäft mit eigenen, neuen Medikamenten ist ein Schwerpunkt.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sunpharma.com/wp-content/uploads/2026/07/Chairman-MDs-Message-and-Management-Discussion-Analysis.pdf",
+    "titel": "Sun Pharma: Chairman's Message, Annual Report 2025-26",
+    "datum": "2026-07"
+   }
+  },
+  {
+   "was": "Nach dem Kauf von Organon will Sun Pharma die Schulden schnell senken.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.rediff.com/business/report/sun-pharmas-dilip-shanghvi-on-organon-acquisition-debt-china-market--biosimilars/20260427.htm",
+    "titel": "What Dilip Shanghvi said on Sun Pharma's Organon Buy",
+    "datum": "2026-04-27"
+   }
+  },
+  {
+   "was": "Sun Pharma will seine direkten CO2-Emissionen und die aus gekaufter Energie bis 2030 um 35 % senken.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+    "titel": "Sun Pharma: Annual Report 2025-26",
+    "datum": "2026-07"
+   }
+  },
+  {
+   "was": "SunPetro will Indien bei der Energie unabhängiger machen, mit eigenem Öl und Gas.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sunpetro.com/about-us/",
+    "titel": "Sun Petrochemicals: About Us",
+    "datum": ""
+   }
+  },
+  {
+   "was": "SunPetro will im indischen Staat Telangana Pumpspeicher und Solar-Anlagen bauen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sunpetro.com/",
+    "titel": "Sun Petrochemicals: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Dilip Shanghvi sagt, seine Firma scheue Schulden, aber nicht das Risiko. In unruhigen Zeiten sieht er Käufe, die sonst schwer zu bekommen wären.",
+  "quelle": {
+   "url": "https://www.rediff.com/business/report/sun-pharmas-dilip-shanghvi-on-organon-acquisition-debt-china-market--biosimilars/20260427.htm",
+   "titel": "What Dilip Shanghvi said on Sun Pharma's Organon Buy",
+   "datum": "2026-04-27"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen stimmen. Die 52,68 % stehen in der Börsen-Meldung vom 30.09.2026; dort sind nur Familien-Mitglieder und Familien-Firmen als Gründergruppe genannt. Organon ist fertig gekauft, es zahlte die Firma. Bei SunPetro nennt die Quelle keinen Anteil.",
+  "gestrichen": []
+ }
+}

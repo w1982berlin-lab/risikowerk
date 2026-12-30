@@ -1,0 +1,194 @@
+{
+ "id": "yanai",
+ "name": "Yanai",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter der Modekette Uniqlo. Tadashi Yanai führt die Firma Fast Retailing als Chairman und Präsident.",
+ "land": "JP",
+ "firma": "Fast Retailing (Uniqlo)",
+ "investitionen": [
+  {
+   "name": "Fast Retailing (Uniqlo, GU)",
+   "ticker": "9983.T",
+   "bereich": "konsum",
+   "land": "JP",
+   "art": "aktie",
+   "ueber": "Tadashi Yanai direkt",
+   "betrag": null,
+   "waehrung": "JPY",
+   "anteil_prozent": 13.77,
+   "stichtag": "2026-08-31",
+   "aktion": "unklar",
+   "text": "Tadashi Yanai hält direkt 13,77 % der Aktien. In der Liste stehen auch Koji Yanai mit 4,68 % und Kazumi Yanai mit 4,67 %. Weitere Firmen in der Liste ordnet die Seite nicht der Familie zu.",
+   "quelle": {
+    "url": "https://www.fastretailing.com/eng/ir/stockinfo/breakdown.html",
+    "titel": "Fast Retailing: Shareholder Composition",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Stipendien der Yanai Tadashi Foundation",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "JP",
+   "art": "spende",
+   "ueber": "Yanai Tadashi Foundation",
+   "betrag": 11000000000,
+   "waehrung": "JPY",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung zahlte von 2017 bis August 2026 rund 11 Milliarden Yen für 350 Stipendiaten. 2026 kamen 40 neue dazu.",
+   "quelle": {
+    "url": "https://www.yanaitadashi-foundation.or.jp/",
+    "titel": "Yanai Tadashi Foundation – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Universität UCLA (japanische Literatur und Kultur)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Tadashi Yanai",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die UCLA meldet eine Spende von 31 Millionen Dollar aus dem Jahr 2024 für japanische Literatur und Kultur. Laut Presse war es eine Zusage. Ob schon alles bezahlt ist, steht dort nicht.",
+   "quelle": {
+    "url": "https://newsroom.ucla.edu/releases/early-modern-japanese-books-digitized-yanai-initiative-project-ucla-ucb-ucsf-",
+    "titel": "UCLA Newsroom: Thousands of early modern Japanese books to be digitized in Yanai Initiative project",
+    "datum": "2026-02-23"
+   }
+  },
+  {
+   "name": "Universität Kyoto (medizinische Forschung)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "JP",
+   "art": "spende",
+   "ueber": "Tadashi Yanai",
+   "betrag": null,
+   "waehrung": "JPY",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Yanai vereinbarte 2020 Spenden für die Krebs- und Stammzellen-Forschung an der Universität Kyoto, laut Presse zusammen 10 Milliarden Yen. Der Teil für die Krebs-Forschung läuft bis April 2030. Deshalb ist noch nicht alles bezahlt.",
+   "quelle": {
+    "url": "https://www.kyoto-u.ac.jp/sites/default/files/embed/jaaboutevents_newsofficesoumushogainews2020documents200624_101.pdf",
+    "titel": "Universität Kyoto: Unterlagen zur Spende von Tadashi Yanai",
+    "datum": "2020-06-24"
+   }
+  },
+  {
+   "name": "Bibliothek an der Waseda-Universität",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "JP",
+   "art": "spende",
+   "ueber": "Tadashi Yanai",
+   "betrag": 1200000000,
+   "waehrung": "JPY",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Yanai bezahlte den ganzen Umbau für die Bibliothek zum Schriftsteller Haruki Murakami an der Waseda-Universität in Tokio: 1,2 Milliarden Yen. Der Bericht dazu ist von Oktober 2021.",
+   "quelle": {
+    "url": "https://monocle.com/culture/art/haruki-murakami-library-tokyo-waseda/",
+    "titel": "Monocle: Haruki Murakami Library, Waseda",
+    "datum": "2021-10-18"
+   }
+  },
+  {
+   "name": "Hilfe nach dem Hurrikan Lala auf Hawaii",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Tadashi Yanai",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-19",
+   "aktion": "unklar",
+   "text": "Yanai kündigte im August 2026 eine persönliche Spende von 3 Millionen Dollar für Hilfsvereine an. Dazu kommen bis zu 50.000 Kleidungsstücke von Uniqlo USA. Ob das Geld schon gezahlt ist, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.staradvertiser.com/2026/08/19/breaking-news/uniqlo-founder-donates-3m-clothing-to-lala-relief-efforts/",
+    "titel": "Uniqlo founder donates $3M; nonprofits coordinate aid for Lala recovery efforts",
+    "datum": "2026-08-19"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Fast Retailing will 10 Billionen Yen Umsatz erreichen. Ein festes Jahr nennt die Quelle nicht.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.modaes.com/global/companies/sorpasso-confirmed-uniqlo-gains-ground-hampm-struggles-and-gap-shines-in-zaras-shadow",
+    "titel": "Uniqlo gains ground, H&M struggles and Gap shines in Zara's shadow",
+    "datum": "2026-12-18"
+   }
+  },
+  {
+   "was": "Uniqlo will in Nordamerika und in Europa in rund fünf Jahren jeweils 1 Billion Yen Umsatz machen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/fast-retailing-fy2026-annual-earnings-115104241.html",
+    "titel": "Fast Retailing FY2026 annual earnings: record profit for 5th year",
+    "datum": "2026-10-08"
+   }
+  },
+  {
+   "was": "Bis zum Geschäftsjahr 2030 sollen Läden und Büros zu 100 % Strom aus erneuerbaren Quellen nutzen.",
+   "bereich": "energie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.fastretailing.com/eng/sustainability/environment/climatechange.html",
+    "titel": "Fast Retailing: Climate Change",
+    "datum": "2026-12-18"
+   }
+  },
+  {
+   "was": "Bis 2030 soll die Lieferkette 30 % weniger Treibhausgase ausstoßen als 2019. Rund 50 % der Stoffe sollen klimafreundlicher sein.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.fastretailing.com/eng/sustainability/environment/climatechange.html",
+    "titel": "Fast Retailing: Climate Change",
+    "datum": "2026-12-18"
+   }
+  },
+  {
+   "was": "Fast Retailing will bis 2050 klimaneutral sein (netto null CO2).",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://www.fastretailing.com/eng/sustainability/environment/climatechange.html",
+    "titel": "Fast Retailing: Climate Change",
+    "datum": "2026-12-18"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Uniqlo wächst vor allem im Ausland und plant rund 40 neue Läden pro Jahr in Nordamerika und Europa. Auch die Schwestermarke GU soll weltweit bekannt werden.",
+  "quelle": {
+   "url": "https://www.modaes.com/global/companies/sorpasso-confirmed-uniqlo-gains-ground-hampm-struggles-and-gap-shines-in-zaras-shadow",
+   "titel": "Uniqlo gains ground, H&M struggles and Gap shines in Zara's shadow",
+   "datum": "2026-12-18"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, dazu drei bessere. Fast Retailing: 13,77 % direkt (31.08.2026) bestätigt. UCLA: City News Service schreibt „has committed to donating“, also eine Zusage; die früheren 25 Millionen Dollar wurden im Januar 2020 gemeldet, nicht 2014 (Los Angeles Business Journal). Hawaii: nur angekündigt; das Foto mit dem Scheck ist von November 2025 und zeigt eine andere Spende auf Maui. Kyoto: Die Unterlagen der Universität nennen Zahlungen bis 21. April 2030; die Summe von 10 Milliarden Yen steht nur in der Presse (Observer 2024). Stipendien von 11 Milliarden Yen sind laut Stiftung ausgezahlt.",
+  "gestrichen": [
+   "Hawaii: „übergab einen Scheck“ (falsch, anderes Ereignis) und 3 Millionen Dollar als gezahlter Betrag",
+   "UCLA: 25 Millionen Dollar im Jahr 2014 (falsches Jahr) und 31 Millionen Dollar als gezahlter Betrag",
+   "Kyoto: 10 Milliarden Yen als gezahlter Betrag"
+  ]
+ }
+}

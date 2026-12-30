@@ -1,0 +1,201 @@
+{
+ "id": "sy",
+ "name": "Sy",
+ "stand": "2026-12-30",
+ "rolle": "Familie des SM-Gründers Henry Sy (Philippinen): Einkaufszentren, Läden und Banken. Teresita Sy-Coson ist Vice Chairperson von SM Investments; Chef ist Frederic DyBuncio.",
+ "land": "PH",
+ "firma": "SM Investments",
+ "investitionen": [
+  {
+   "name": "SM Investments (Holding)",
+   "ticker": "SM.PS",
+   "bereich": "konsum",
+   "land": "PH",
+   "art": "aktie",
+   "ueber": "Mitglieder der Familie Sy und ihre Firmen",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Direktoren, Groß-Aktionäre und verbundene Firmen halten zusammen 52,97 %, fast alles davon Mitglieder der Familie Sy und Firmen. Eine eigene Zahl nur für die Familie steht nicht in der Meldung.",
+   "quelle": {
+    "url": "https://www.sminvestments.com/wp-content/uploads/2026/01/SM-Investments-Corporation-Public-Ownership-Report-as-of-12-31-2025.pdf",
+    "titel": "SM Investments: Public Ownership Report, 31 December 2025",
+    "datum": "2026-01-09"
+   }
+  },
+  {
+   "name": "Synergy Grid (Stromnetz der Philippinen)",
+   "ticker": "SGP.PS",
+   "bereich": "energie",
+   "land": "PH",
+   "art": "aktie",
+   "ueber": "Henry Sy Jr. über One Big Box Holdings",
+   "betrag": 45300000000,
+   "waehrung": "PHP",
+   "anteil_prozent": 38.94,
+   "stichtag": "2026-12-23",
+   "aktion": "gehalten",
+   "text": "Henry Sy Jr. hält 38,94 %, wert 45,3 Milliarden Peso. Er schob die Aktien im Dezember 2026 in seine eigene Firma. Synergy kontrolliert 60 % der Stimmen beim Netz-Betreiber.",
+   "quelle": {
+    "url": "https://insiderph.com/henry-sy-jr-transfers-p45-b-power-stake-after-shelved-maharlika-deal",
+    "titel": "Henry Sy Jr. transfers P45-B power stake after shelved Maharlika deal",
+    "datum": "2026-12-28"
+   }
+  },
+  {
+   "name": "BDO Unibank (größte Bank des Landes)",
+   "ticker": "BDO.PS",
+   "bereich": "finanzen",
+   "land": "PH",
+   "art": "aktie",
+   "ueber": "SM Investments",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "BDO ist die größte Bank der Philippinen und ein Kern der SM-Gruppe. Banken brachten in den ersten neun Monaten 2026 fast die Hälfte des Gewinns der Holding.",
+   "quelle": {
+    "url": "https://www.philstar.com/business/2026/11/12/2569457/sm-investments-earns-9-more-9-months",
+    "titel": "SM Investments earns 9% more in 9 months",
+    "datum": "2026-11-12"
+   }
+  },
+  {
+   "name": "SM Prime (Einkaufszentren, Wohnungen)",
+   "ticker": "SMPH.PS",
+   "bereich": "immobilien",
+   "land": "PH",
+   "art": "aktie",
+   "ueber": "SM Investments",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-26",
+   "aktion": "unklar",
+   "text": "SM Prime ist der größte Immobilien-Entwickler des Landes. Im November 2026 öffnete ein neues Einkaufszentrum für 7,7 Milliarden Peso.",
+   "quelle": {
+    "url": "http://bworldonline.com/corporate/2026/11/26/797138/sm-prime-opens-p7-7-billion-sm-nuvali-mall/",
+    "titel": "SM Prime opens P7.7-billion SM Nuvali mall",
+    "datum": "2026-11-26"
+   }
+  },
+  {
+   "name": "China Banking Corporation",
+   "ticker": "CBC.PS",
+   "bereich": "finanzen",
+   "land": "PH",
+   "art": "aktie",
+   "ueber": "SM Investments",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Auch die China Bank gehört zu den Bank-Beteiligungen der Holding. Ihre Kredite wuchsen in den ersten neun Monaten 2026 um 19 %.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/sm-investments-nine-month-net-income-rises-9-to-php70-billion-302946709.html",
+    "titel": "SM Investments' nine-month net income rises 9% to PHP70 billion",
+    "datum": "2026-11-20"
+   }
+  },
+  {
+   "name": "Atlas Consolidated Mining (Kupfer)",
+   "ticker": "AT.PS",
+   "bereich": "rohstoffe",
+   "land": "PH",
+   "art": "aktie",
+   "ueber": "SM Investments",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-28",
+   "aktion": "unklar",
+   "text": "Die Holding hat 34,1 % dieser Kupfer-Firma. 2027 will sie den Anteil an die Firma Dominion übertragen, an der die Familie Sy laut Presse beteiligt ist.",
+   "quelle": {
+    "url": "https://insiderph.com/sy-consunjis-p263-b-merger-opens-funding-route-for-tampakan",
+    "titel": "InsiderPH: Sy-Consunji’s P26.3-B merger opens funding route for Tampakan",
+    "datum": "2026-12-28"
+   }
+  },
+  {
+   "name": "Philippine Geothermal Production (Erdwärme)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "PH",
+   "art": "firma",
+   "ueber": "SM Investments",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Holding besitzt einen Anbieter von Dampf aus Erdwärme für Kraftwerke. Sein Umsatz stieg in den ersten neun Monaten 2026 um 13 %.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/sm-investments-nine-month-net-income-rises-9-to-php70-billion-302946709.html",
+    "titel": "SM Investments' nine-month net income rises 9% to PHP70 billion",
+    "datum": "2026-11-20"
+   }
+  },
+  {
+   "name": "2GO (Schiffe und Logistik)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "PH",
+   "art": "firma",
+   "ueber": "SM Investments",
+   "betrag": null,
+   "waehrung": "PHP",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "2GO fährt Passagiere und Container zwischen den Inseln. Der Umsatz stieg in den ersten neun Monaten 2026 um 15 %.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/sm-investments-nine-month-net-income-rises-9-to-php70-billion-302946709.html",
+    "titel": "SM Investments' nine-month net income rises 9% to PHP70 billion",
+    "datum": "2026-11-20"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "SM Investments will seine Treibhausgase bis 2040 um 40 % senken.",
+   "bereich": "klima",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://www.philstar.com/business/2026/10/26/2565642/sustainability-makes-cents-sm-investments",
+    "titel": "Sustainability makes cents for SM Investments",
+    "datum": "2026-10-26"
+   }
+  },
+  {
+   "was": "SM Prime will weitere große Stadt-Viertel mit Läden, Wohnungen und Hotels bauen, sagt Hans Sy.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.manilatimes.net/2026/07/11/business/corporate-news/sm-prime-eyeing-more-large-scale-developments/2382519",
+    "titel": "SM Prime eyeing more large-scale developments",
+    "datum": "2026-07-11"
+   }
+  },
+  {
+   "was": "Hans Sy will mit großen Hallen den Sport-Tourismus auf den Philippinen fördern.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.manilatimes.net/2026/07/11/business/corporate-news/sm-prime-eyeing-more-large-scale-developments/2382519",
+    "titel": "SM Prime eyeing more large-scale developments",
+    "datum": "2026-07-11"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. SM Investments: 52,97 % umfasst alle Direktoren, Groß-Aktionäre und verbundene Firmen; eine Zahl nur für die Familie wurde nicht gefunden, darum steht sie nur im Text. Synergy Grid: 38,94 % und 45,3 Milliarden Peso bestätigt. Atlas: geplante Übertragung 2027 ergänzt.",
+  "gestrichen": []
+ }
+}

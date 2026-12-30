@@ -1,0 +1,192 @@
+{
+ "id": "lauder",
+ "name": "Lauder",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie des Kosmetik-Konzerns Estée Lauder. William Lauder ist Chairman, Gary und Jane Lauder sitzen im Aufsichtsgremium (Board). Den Konzern leitet ein Manager von außen.",
+ "land": "US",
+ "firma": "The Estée Lauder Companies",
+ "investitionen": [
+  {
+   "name": "The Estée Lauder Companies (Kosmetik)",
+   "ticker": "EL",
+   "bereich": "luxus",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familie Lauder, Trusts und Familien-Firmen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-18",
+   "aktion": "unklar",
+   "text": "Die Familie hat rund 82 % der Stimmen und kontrolliert den Konzern. Das sind Stimmen, nicht der Anteil an der Firma: Ihre Klasse-B-Aktien haben je zehn Stimmen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465926112176/tm2623505-1_def14a.htm",
+    "titel": "The Estée Lauder Companies: Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-09-30"
+   }
+  },
+  {
+   "name": "SoundThinking (Technik für die Polizei)",
+   "ticker": "SSTI",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Gary Lauder, Lauder Partners und Trusts",
+   "betrag": 18043248,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-18",
+   "aktion": "verkauft",
+   "text": "Gary Lauder und seine Firmen gaben im November 2026 alle 2.255.406 Aktien ab, als die Firma übernommen wurde. Sie bekommen dafür 18.043.248 Dollar und vielleicht später noch etwas mehr.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1351636/000114036126045075/primary_doc.xml",
+    "titel": "SoundThinking: Schedule 13D/A (Gary M. Lauder)",
+    "datum": "2026-11-20"
+   }
+  },
+  {
+   "name": "Polkadog (Futter und Läden für Hunde)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Jane Lauder über TAW Ventures",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-27",
+   "aktion": "neu",
+   "text": "Jane Lauder kaufte mit ihrer neuen Firma TAW Ventures die Marke Polkadog. Der Preis ist geheim. TAW hat noch zwei kleinere Beteiligungen.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jane-lauder-taw-ventures-makes-164155081.html",
+    "titel": "Jane Lauder’s TAW Ventures Makes First Acquisition",
+    "datum": "2026-05-27"
+   }
+  },
+  {
+   "name": "Lithium-Feld Dobra (Ukraine)",
+   "ticker": null,
+   "bereich": "rohstoffe",
+   "land": "UA",
+   "art": "firma",
+   "ueber": "Ronald Lauder als Teil einer Investoren-Gruppe (laut Presse)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-12",
+   "aktion": "unklar",
+   "text": "Pressebericht: Eine Gruppe um die Firma TechMet bekam im Januar 2026 den Zuschlag für das Lithium-Feld. Laut New York Times gehört Ronald Lauder zu den Geldgebern. Sein Anteil und seine Summe sind nicht bekannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/ukraine-picks-us-linked-investors-230701860.html",
+    "titel": "Ukraine picks US-linked investors to develop Dobra lithium deposit (Reuters)",
+    "datum": "2026-01-12"
+   }
+  },
+  {
+   "name": "Wasser-Abfüller in Grönland",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GL",
+   "art": "firma",
+   "ueber": "Ronald Lauder (laut Presse)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-22",
+   "aktion": "unklar",
+   "text": "Pressebericht: Laut der dänischen Zeitung Politiken investierte Ronald Lauder in eine Firma, die Süßwasser aus Grönland abfüllt. Die Summe ist nicht bekannt, eine Bestätigung von ihm gibt es nicht.",
+   "quelle": {
+    "url": "https://www.thedp.com/article/2026/01/penn-trump-greenland-ronald-lauder-donor-financial-ties",
+    "titel": "The Daily Pennsylvanian: Bericht über Investitionen von Ronald Lauder in Grönland",
+    "datum": "2026-01-22"
+   }
+  },
+  {
+   "name": "Lauder Partners (Wagniskapital)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Gary Lauder",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-18",
+   "aktion": "unklar",
+   "text": "Gary Lauder investiert seit 1985 in junge Firmen, bisher in über 170. Heute geht es um Technik für Medizin, Polizei und Sicherheit.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465926112176/tm2623505-1_def14a.htm",
+    "titel": "The Estée Lauder Companies: Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-09-30"
+   }
+  },
+  {
+   "name": "Neue Galerie New York (Kunst-Museum)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Ronald Lauder",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-14",
+   "aktion": "unklar",
+   "text": "Ronald Lauder gründete das Museum für deutsche und österreichische Kunst. 2028 soll es Teil des Metropolitan Museum werden und seinen Namen tragen.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/articles/yorks-metropolitan-museum-set-merge-210836520.html",
+    "titel": "New York's Metropolitan Museum set to merge with Neue Galerie in 2028",
+    "datum": "2026-05-14"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Estée Lauder will bis zum Geschäftsjahr 2030 jedes Jahr im mittleren einstelligen Prozent-Bereich wachsen. Vom Umsatz sollen dann 16,5 bis 18,5 % als Betriebs-Gewinn bleiben.",
+   "bereich": "luxus",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000066/exhibit991capitalmarketsex.htm",
+    "titel": "Estée Lauder Companies Announces Fiscal 2030 Ambition",
+    "datum": "2026-11-04"
+   }
+  },
+  {
+   "was": "Die Neue Galerie soll 2028 mit dem Metropolitan Museum zusammengehen und als eigenes Haus weiterlaufen.",
+   "bereich": "sonstiges",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.yahoo.com/news/articles/yorks-metropolitan-museum-set-merge-210836520.html",
+    "titel": "New York's Metropolitan Museum set to merge with Neue Galerie in 2028",
+    "datum": "2026-05-14"
+   }
+  },
+  {
+   "was": "Gary Lauder will nach dem Verkauf wieder bei SoundThinking einsteigen, geplant sind rund 17,5 % an der neuen Besitzer-Firma. Im November 2026 war das noch nicht abgeschlossen, die Summe war offen.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1351636/000114036126038446/primary_doc.xml",
+    "titel": "SoundThinking: Schedule 13D (Gary M. Lauder); Stand November aus Schedule 13D/A vom 20.11.2026",
+    "datum": "2026-10-02"
+   }
+  },
+  {
+   "was": "Jane Lauder will Marken für Haustiere als Partnerin aufbauen und bei Werbung und Digital-Technik helfen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jane-lauder-taw-ventures-makes-164155081.html",
+    "titel": "Jane Lauder’s TAW Ventures Makes First Acquisition",
+    "datum": "2026-05-27"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 82 % sind Stimmen, darum kein Anteil in Prozent. SoundThinking: Die Übernahme ist seit 18.11.2026 abgeschlossen, der Erlös von 18.043.248 Dollar ist gemeldet; der Wieder-Einstieg war am 20.11.2026 noch offen. Lithium-Feld Dobra und Wasser-Firma in Grönland beruhen nur auf Presse aus zweiter Hand und sind so gekennzeichnet; die ersten Berichte (New York Times, Politiken) konnten nicht geöffnet werden. Politische Aussagen in Titeln wurden entfernt. Übrige Zeilen bestätigt.",
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "id": "del_vecchio",
+ "name": "Del Vecchio",
+ "stand": "2026-12-30",
+ "rolle": "Brillen-Familie (EssilorLuxottica, Ray-Ban). Die Holding Delfin leitet Francesco Milleri; Leonardo Maria Del Vecchio führt daneben LMDV Capital.",
+ "land": "IT",
+ "firma": "Delfin / EssilorLuxottica",
+ "investitionen": [
+  {
+   "name": "EssilorLuxottica (Brillen)",
+   "ticker": "EL.PA",
+   "bereich": "gesundheit",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Delfin (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 32.5,
+   "stichtag": "2026-11-03",
+   "aktion": "unklar",
+   "text": "Delfin hält 32,5 % am Brillenkonzern EssilorLuxottica. Das ist die wichtigste Beteiligung der Familie.",
+   "quelle": {
+    "url": "https://www.ilpost.it/2026/11/03/leonardo-maria-del-vecchio-delfin-quote-fratelli-30-miliardi/",
+    "titel": "Leonardo Maria Del Vecchio ci riprova",
+    "datum": "2026-11-03"
+   }
+  },
+  {
+   "name": "Generali (Versicherung)",
+   "ticker": "G.MI",
+   "bereich": "finanzen",
+   "land": "IT",
+   "art": "aktie",
+   "ueber": "Del-Vecchio-Gruppe",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 10.15,
+   "stichtag": "2026-10-07",
+   "aktion": "unklar",
+   "text": "Generali nennt die Del-Vecchio-Gruppe (Delfin) mit 10,15 % als einen der größten Aktionäre, Stand 7. Oktober 2026.",
+   "quelle": {
+    "url": "https://www.generali.com/investors/share-information-analysts/ownership-structure",
+    "titel": "Ownership structure - Generali Group",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Monte dei Paschi di Siena (Bank)",
+   "ticker": "BMPS.MI",
+   "bereich": "finanzen",
+   "land": "IT",
+   "art": "aktie",
+   "ueber": "Delfin",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 17.53,
+   "stichtag": "2026-12-23",
+   "aktion": "unklar",
+   "text": "Delfin hält 17,53 % der Bank und hat seine Depotbanken beauftragt, die Aktien in das Angebot von Intesa zu geben. Der Tausch ist nicht abgeschlossen: Das Angebot endet am 22. Januar, nach einer Verlängerung am 5. Februar 2027.",
+   "quelle": {
+    "url": "https://www.corriere.it/economia/finanza/26_dicembre_23/intesa-e-unicredit-l-anno-delle-mosse-finali-ecco-cosa-accadra-con-montepaschi-e-commerzbank-003d3540-0a61-4ef3-96fb-c56c2a03bxlk.shtml",
+    "titel": "Intesa e Unicredit, l'anno delle mosse finali",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Covivio (Immobilien)",
+   "ticker": "COV.PA",
+   "bereich": "immobilien",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Delfin",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-20",
+   "aktion": "unklar",
+   "text": "Delfin ist der größte Aktionär der Immobilienfirma Covivio. Die Quelle nennt keinen Prozentwert.",
+   "quelle": {
+    "url": "https://www.ilsole24ore.com/art/covivio-gli-eredi-delfin-risultati-positivi-dall-immobiliare-AJTLhMQ",
+    "titel": "Covivio, per gli eredi di Delfin risultati positivi dall’immobiliare",
+    "datum": "2026-07-20"
+   }
+  },
+  {
+   "name": "LMDV Capital (57 Beteiligungen)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "IT",
+   "art": "firma",
+   "ueber": "LMDV Capital (Leonardo Maria Del Vecchio)",
+   "betrag": 582200000,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Ende 2025 hatte LMDV Capital 57 Beteiligungen im Wert von 582,2 Mio. €. Ein Teil ist mit Kredit bezahlt: 335 Mio. € der Kreditlinie sind genutzt. Neues Geld ging vor allem in Hotels und Gastronomie, Immobilien und Medien.",
+   "quelle": {
+    "url": "https://www.quotidiano.net/economia/lmdv-capital-chiude-il-bilancio-2025-con-un-utile-raddoppiato-a-59-9-milioni-i9b2czlt",
+    "titel": "LMDV Capital chiude il bilancio 2025 con un utile raddoppiato a 59,9 milioni",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "name": "Editoriale Nazionale (Zeitungen)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "IT",
+   "art": "firma",
+   "ueber": "LMDV Capital",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 80,
+   "stichtag": "2026-11-10",
+   "aktion": "neu",
+   "text": "LMDV Capital hat 2026 80 % des Verlags gekauft. Er bringt QN, Il Giorno, La Nazione und Il Resto del Carlino heraus. Kein Preis genannt.",
+   "quelle": {
+    "url": "https://www.quotidiano.net/economia/lmdv-capital-chiude-il-bilancio-2025-con-un-utile-raddoppiato-a-59-9-milioni-i9b2czlt",
+    "titel": "LMDV Capital chiude il bilancio 2025 con un utile raddoppiato a 59,9 milioni",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "name": "Sound Ventures AI Fund (KI-Fonds)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "LMDV Capital",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-30",
+   "aktion": "verkauft",
+   "text": "LMDV Capital legte 2023 4,6 Mio. $ in den KI-Fonds an und verkaufte den Anteil am 30.10.2026 für 37 Mio. $.",
+   "quelle": {
+    "url": "https://www.quotidiano.net/economia/lmdv-capital-chiude-il-bilancio-2025-con-un-utile-raddoppiato-a-59-9-milioni-i9b2czlt",
+    "titel": "LMDV Capital chiude il bilancio 2025 con un utile raddoppiato a 59,9 milioni",
+    "datum": "2026-11-10"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Holding Delfin prüft, ob sie selbst an die Börse gehen soll. Das ist nur eine Überlegung, kein Beschluss.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.agefi.fr/news/entreprises/delfin-est-pret-a-se-laisser-charmer-par-la-bourse",
+    "titel": "Delfin est prêt à se laisser charmer par la Bourse",
+    "datum": "2026-03-05"
+   }
+  },
+  {
+   "was": "Die Stiftung Fondazione LMDV will 2027 auf 50 Mio. € kommen. Sie fördert Ausbildung, kleine Kinder, Kultur, soziales Wohnen und Gesundheit.",
+   "bereich": "bildung",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.quotidiano.net/cronaca/fondazione-lmdv-nuovo-impegno-per-la-salute-dalla-riabilitazione-infantile-alla-ricerca-sulle-malattie-rare-jwncopyw",
+    "titel": "Fondazione LMDV, nuovo impegno per la salute",
+    "datum": "2026-12-21"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "LMDV Capital zahlt den Gewinn 2025 nicht aus, sondern behält ihn, um weiter zu wachsen.",
+  "quelle": {
+   "url": "https://www.quotidiano.net/economia/lmdv-capital-chiude-il-bilancio-2025-con-un-utile-raddoppiato-a-59-9-milioni-i9b2czlt",
+   "titel": "LMDV Capital chiude il bilancio 2025 con un utile raddoppiato a 59,9 milioni",
+   "datum": "2026-11-10"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Monte dei Paschi: Der Auftrag an die Depotbanken ist belegt (Corriere, 23.12.2026). Am 28.12. waren 21,76 % aller Aktien angedient; wie viel davon Delfin gehört, war laut agenziaimpress.it noch nicht geklärt. Andere Medien nennen 17,6 % statt 17,53 %. Das Angebot läuft noch. LMDV Capital: 582,2 Mio. € sind der gemeldete Wert der eigenen Beteiligungen, ohne Abzug der Schulden; darum bleibt der Betrag. Covivio: neuere Quelle eingesetzt.",
+  "gestrichen": []
+ }
+}

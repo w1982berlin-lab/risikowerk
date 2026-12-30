@@ -1,0 +1,171 @@
+{
+ "id": "ellison",
+ "name": "Ellison",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt durch Oracle. Larry Ellison ist Gründer, Vorsitzender und Technik-Chef von Oracle; David Ellison leitet den Medien-Konzern Skydance (Paramount und Warner Bros.).",
+ "land": "US",
+ "firma": "Oracle / Skydance",
+ "investitionen": [
+  {
+   "name": "Oracle",
+   "ticker": "ORCL",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Larry Ellison selbst",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 38.2,
+   "stichtag": "2026-09-21",
+   "aktion": "unklar",
+   "text": "Ellison besitzt 1.158.375.174 Oracle-Aktien, das sind 38,2 %. 413 Millionen davon sind als Sicherheit für private Kredite verpfändet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm",
+    "titel": "Oracle, Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-09-25"
+   }
+  },
+  {
+   "name": "Skydance (früher Paramount Skydance, mit Warner Bros. Discovery)",
+   "ticker": "SKYD",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familie Ellison (Larry und Sohn David zusammen)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 35.0,
+   "stichtag": "2026-10-06",
+   "aktion": "aufgestockt",
+   "text": "Larry und David Ellison zusammen: Sie gaben beim Kauf von Warner Bros. Discovery 14,85 Milliarden Dollar. Danach hielten sie zusammen 35,0 % aller Aktien und indirekt etwa 77,5 % der Aktien mit Stimmrecht. Larrys eigener Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000067/skyd-20260930.htm",
+    "titel": "Skydance Corporation, Quartalsbericht 10-Q zum 30.09.2026",
+    "datum": "2026-11-09"
+   }
+  },
+  {
+   "name": "Ellison Institute of Technology, Oxford",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Ellison Institute of Technology",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2025-10-23",
+   "aktion": "unklar",
+   "text": "Das Ellison-Institut in Oxford rechnet damit, in den nächsten zehn Jahren mehr als 10 Milliarden Pfund auszugeben. Das ist eine Vorhersage des Instituts, kein schon gezahltes Geld von Ellison.",
+   "quelle": {
+    "url": "https://eit.org/news/eit-welcomes-cowley-branch-line-announcement-and-lays-out-ps10bn-science-investment-plan",
+    "titel": "EIT Lays Out £10bn Science Investment Plan",
+    "datum": "2025-10-23"
+   }
+  },
+  {
+   "name": "Forschung mit der Universität Oxford",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "GB",
+   "art": "spende",
+   "ueber": "Ellison Institute of Technology",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2024-12-03",
+   "aktion": "unklar",
+   "text": "Das von Ellison gegründete Institut gibt mindestens 130 Millionen Pfund für eine Partnerschaft mit der Universität Oxford. Das ist Geld des Instituts; Ellisons eigener Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://eit.org/news/university-of-oxford-and-ellison-institute-of-technology-join-forces-to-address-humanitys-greatest-challenges-in-a-transformative-strategic-alliance",
+    "titel": "EIT and University of Oxford join forces in a transformative strategic alliance",
+    "datum": "2024-12-03"
+   }
+  },
+  {
+   "name": "Annapurna (Filme)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Megan Ellison",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-26",
+   "aktion": "unklar",
+   "text": "Die Film-Firma von Megan Ellison verkaufte 2026 den Film „The Invite“. Im August 2026 strich sie 16 % der Stellen.",
+   "quelle": {
+    "url": "https://www.yahoo.com/entertainment/movies/articles/megan-ellison-annapurna-lays-off-155652011.html",
+    "titel": "Megan Ellison’s Annapurna Lays Off 16% of Work Force After Mounting Comeback with ‘The Invite’",
+    "datum": "2026-08-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Forschung soll schneller zu fertigen Lösungen für die schwersten Probleme der Menschheit werden.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://eit.org/news/university-of-oxford-and-ellison-institute-of-technology-join-forces-to-address-humanitys-greatest-challenges-in-a-transformative-strategic-alliance",
+    "titel": "EIT and University of Oxford join forces in a transformative strategic alliance",
+    "datum": "2024-12-03"
+   }
+  },
+  {
+   "was": "Das Institut arbeitet an vier Themen: Gesundheit, Ernährung, Klima sowie KI und Roboter.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://eit.org/news/eit-welcomes-cowley-branch-line-announcement-and-lays-out-ps10bn-science-investment-plan",
+    "titel": "EIT Lays Out £10bn Science Investment Plan",
+    "datum": "2025-10-23"
+   }
+  },
+  {
+   "was": "Das Ellison Medical Institute will die Behandlung von Krebs neu denken und verbessern.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://ellisonmedicalinstitute.org/",
+    "titel": "Ellison Medical Institute: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "David Ellison will mit Skydance 2027 über 30 Milliarden Dollar für Inhalte wie Filme und Serien ausgeben. Das ist Geld der Firma.",
+   "bereich": "medien",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://variety.com/2026/film/news/skydance-david-ellison-warner-bros-mistakes-budget-1236968697/",
+    "titel": "Skydance’s David Ellison Says One of Warner Bros.’ ‘Mistakes’ Was Not Matching Budget to ‘Addressable Audience’",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "was": "Skydance soll nach dem Kauf von Warner Bros. Discovery 6 Milliarden Dollar Kosten im Jahr sparen.",
+   "bereich": "medien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://variety.com/2026/film/news/skydance-david-ellison-warner-bros-mistakes-budget-1236968697/",
+    "titel": "Skydance’s David Ellison Says One of Warner Bros.’ ‘Mistakes’ Was Not Matching Budget to ‘Addressable Audience’",
+    "datum": "2026-12-08"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie hält ihren großen Anteil an Oracle und baut daneben einen Medien-Konzern auf. Einen Teil der Oracle-Aktien nutzt Larry Ellison als Sicherheit für private Kredite.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm",
+   "titel": "Oracle, Proxy Statement 2026 (DEF 14A)",
+   "datum": "2026-09-25"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die vier übernommenen Zeilen und drei Ziele stimmen mit der geprüften Datei von Larry Ellison überein (nur „ueber“ bei Oracle ist genauer). Neu und bestätigt: Annapurna sowie die zwei Ziele von David Ellison. Oracle (38,2 %, 413 Millionen verpfändet) und Skydance (35,0 %, 77,5 %, 14,85 Milliarden Dollar) noch einmal in den SEC-Berichten gefunden.",
+  "gestrichen": []
+ }
+}

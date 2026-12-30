@@ -1,0 +1,183 @@
+{
+ "id": "poonawalla",
+ "name": "Poonawalla",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter dem Serum Institute, einem der größten Impfstoff-Hersteller der Welt. Cyrus Poonawalla gründete es, Adar Poonawalla ist heute Chef (CEO).",
+ "land": "IN",
+ "firma": "Serum Institute of India",
+ "investitionen": [
+  {
+   "name": "Serum Institute of India (Impfstoffe)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Familie Poonawalla",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Cyrus Poonawalla gründete die Firma 1966. Nach eigenen Angaben stellt sie die meisten Impfdosen der Welt her und liefert in rund 170 Länder. Einen genauen Anteil der Familie nennt die Seite nicht.",
+   "quelle": {
+    "url": "https://www.seruminstitute.com/about_us.php",
+    "titel": "Serum Institute of India: About Us",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Rajasthan Royals (Kricket)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Adar Poonawalla",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 19,
+   "stichtag": "2026-12-23",
+   "aktion": "neu",
+   "text": "Adar Poonawalla kaufte 19 % am Kricket-Klub. Der Kauf wurde am 23. Dezember 2026 als fertig gemeldet. Alle drei Teams zusammen wurden mit 1,65 Milliarden Dollar bewertet. Was er selbst zahlte, ist nicht genannt. Die Mehrheit hat die Familie Mittal.",
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/news/sports/cricket/aditya-mittal-led-westview-to-hold-78-stake-in-rajasthan-royals/articleshow/137004093.cms",
+    "titel": "Aditya Mittal-led Westview to hold 78% stake in Rajasthan Royals",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "name": "Dharma Productions (Filmfirma)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Serene Productions (Adar Poonawalla)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 50,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Serene Productions, eine Firma von Adar Poonawalla, kaufte im Oktober 2024 die Hälfte der Filmfirma Dharma für 10 Milliarden Rupien (1.000 Crore). Gezahlt hat also die Firma. Ob er dafür eigenes Geld nahm, steht dort nicht.",
+   "quelle": {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/films-are-getting-more-expensive-why-dharma-productions-sold-50-stake-to-adar-poonawalla-10981287/",
+    "titel": "Why Dharma Productions sold 50% stake to Adar Poonawalla",
+    "datum": "2026-11-28"
+   }
+  },
+  {
+   "name": "Poonawalla Fincorp (Kredite)",
+   "ticker": "POONAWALLA.NS",
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Adar Poonawalla (Chairman)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-22",
+   "aktion": "unklar",
+   "text": "Adar Poonawalla ist Chairman der Kreditfirma Poonawalla Fincorp. Den genauen Anteil der Familie konnten wir nicht belegen.",
+   "quelle": {
+    "url": "https://www.espn.com/cricket/story/_/id/47693984/adar-poonawala-states-intent-bid-rcb-ownership",
+    "titel": "Adar Poonawalla states intent to bid for RCB ownership",
+    "datum": "2026-01-22"
+   }
+  },
+  {
+   "name": "Impfstoff gegen Tuberkulose",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Serum Institute of India",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-16",
+   "aktion": "unklar",
+   "text": "Das Serum Institute will mehr als 100 Millionen Dollar ausgeben, um einen neuen Impfstoff mit dem Gates-Forschungsinstitut herzustellen. Der Impfstoff wird noch getestet. Das ist ein Plan der Firma.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/science/articles/indias-serum-institute-partners-gates-155542914.html",
+    "titel": "India's Serum Institute partners with Gates MRI to make experimental TB vaccine",
+    "datum": "2026-07-16"
+   }
+  },
+  {
+   "name": "Biocon (Medikamente)",
+   "ticker": "BIOCON.NS",
+   "bereich": "gesundheit",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Serum Institute Life Sciences",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Serum tauschte seine Aktien an Biocon Biologics gegen Biocon-Aktien. Die neuen Aktien kamen am 5. Januar 2026. Ende September 2026 hielt Serum 3,40 % von Biocon. Das ist der Anteil der Firma, nicht der Familie.",
+   "quelle": {
+    "url": "https://www.biocon.com/docs/SHP-Website-Q2-FY27.pdf",
+    "titel": "Biocon: Shareholding Pattern, 30.09.2026",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Spenden der Familie",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Cyrus und Adar Poonawalla",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Laut Hurun-Liste 2026 spendeten Cyrus und Adar Poonawalla 3,36 Milliarden Rupien (336 Crore), 94 % mehr als vorher. Das ist eine Schätzung aus der Presse. Wie viel davon Geld der Firmen ist, steht dort nicht.",
+   "quelle": {
+    "url": "https://money.rediff.com/news/market/hcl-s-shiv-nadar-most-generous-indian-adani-doubles-donations/58472120261120",
+    "titel": "HCL's Shiv Nadar Most Generous Indian; Adani Doubles Donations",
+    "datum": "2026-11-20"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Das Serum Institute will den neuen Tuberkulose-Impfstoff in großer Menge herstellen, wenn die Tests gelingen. Ein Jahr ist nicht genannt.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.yahoo.com/news/science/articles/indias-serum-institute-partners-gates-155542914.html",
+    "titel": "India's Serum Institute partners with Gates MRI to make experimental TB vaccine",
+    "datum": "2026-07-16"
+   }
+  },
+  {
+   "was": "Poonawalla Fincorp will im Geschäftsjahr bis März 2027 um 35 bis 40 % wachsen.",
+   "bereich": "finanzen",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.livemint.com/market/stock-market-news/poonawalla-fincorp-share-price-after-25-jump-in-1-month-jm-financial-sees-21-further-upside-raises-target-11795515723611.html",
+    "titel": "Poonawalla Fincorp share price: JM Financial sees 21% further upside",
+    "datum": "2026-11-24"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Der Kern ist die Herstellung sehr vieler günstiger Impfstoffe für die ganze Welt.",
+  "quelle": {
+   "url": "https://www.seruminstitute.com/about_us.php",
+   "titel": "Serum Institute of India: About Us",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, dazu zwei Originale von Biocon. Aktien-Tausch: fertig; Biocon gab die Aktien am 05.01.2026 aus (Jahresbericht 2026), Serum Institute Life Sciences hielt am 30.09.2026 noch 55.448.765 Stück, 3,40 %. Rajasthan Royals: 19 % am Klub laut Economic Times und Meldung zum Abschluss; eine Seite (Pulse 2.0) schreibt dagegen 19 % an Westview. Gekauft wurde laut Presse über Poonawalla Sports and Fitness. Dharma: Käufer war Serene Productions, das Geld kam also nicht belegt von ihm selbst. Poonawalla Fincorp: Anteil der Familie nicht prüfbar, die Meldung zur Gründerfirma Rising Sun ließ sich nicht öffnen.",
+  "gestrichen": [
+   "Dharma: 10 Milliarden Rupien als Betrag der Familie",
+   "Biocon: Status „angekündigt“ (der Tausch ist fertig)",
+   "Spenden: 3,36 Milliarden Rupien als eigener Betrag der Familie (Schätzung, Geld der Firmen nicht getrennt)"
+  ]
+ }
+}

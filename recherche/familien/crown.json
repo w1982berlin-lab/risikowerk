@@ -1,0 +1,172 @@
+{
+ "id": "crown",
+ "name": "Crown",
+ "stand": "2026-12-30",
+ "rolle": "Familie aus Chicago mit altem Anteil am Rüstungskonzern General Dynamics; ihr Family Office heißt Henry Crown & Company, Lester Crown ist dort Ehren-Chairman",
+ "land": "US",
+ "firma": "Henry Crown & Company",
+ "investitionen": [
+  {
+   "name": "General Dynamics (Rüstung, Schiffe, Flugzeuge)",
+   "ticker": "GD",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Longview Asset Management (verwaltet Depots von Kunden)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-01",
+   "aktion": "reduziert",
+   "text": "Der Verwalter Longview meldete am 1. Oktober 2026 rund 9,0 % oder 24,4 Millionen Aktien. Das ist nicht alles Geld der Familie: Longview hat auch andere Kunden. Laut General Dynamics (2023) gehören zu den Kunden Konten rund um James Crown. Der Anteil der Familie allein ist nicht gemeldet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312526415880/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "titel": "General Dynamics: Schedule 13D/A Nr. 31 von Longview Asset Management",
+    "datum": "2026-10-06"
+   }
+  },
+  {
+   "name": "Aspen Skiing Company / Aspen One (Skigebiete, Hotels)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Crown / Henry Crown & Company",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": "2026-03-11",
+   "aktion": "gehalten",
+   "text": "Die Skifirma in Aspen gehört ganz der Familie Crown. Zuerst kaufte sie 1985 die Hälfte, seit 1993 ist sie alleinige Eigentümerin.",
+   "quelle": {
+    "url": "https://snowbrains.com/crown-family-alterra-ski-resorts-ikon-pass/",
+    "titel": "The Family That Quietly Owns America’s Ski Mountains",
+    "datum": "2026-03-11"
+   }
+  },
+  {
+   "name": "Alterra Mountain Company (Skigebiete, Ikon-Pass)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Henry Crown & Company, zusammen mit KSL Capital Partners",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-11",
+   "aktion": "unklar",
+   "text": "Alterra betreibt fast 20 Skigebiete. Besitzer sind die Finanzfirma KSL und das Family Office der Crowns. Wie viel den Crowns gehört, ist nicht genannt.",
+   "quelle": {
+    "url": "https://snowbrains.com/crown-family-alterra-ski-resorts-ikon-pass/",
+    "titel": "The Family That Quietly Owns America’s Ski Mountains",
+    "datum": "2026-03-11"
+   }
+  },
+  {
+   "name": "Rockefeller Center in New York",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Henry Crown and Company, Partner von Tishman Speyer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-30",
+   "aktion": "unklar",
+   "text": "Das Family Office hält einen Anteil am Rockefeller Center. Die Höhe ist nicht genannt.",
+   "quelle": {
+    "url": "https://observer.com/2026/10/the-nell-new-york-rockefeller-center-hotel/",
+    "titel": "Inside the Nell New York, Rockefeller Center’s First Hotel",
+    "datum": "2026-10-30"
+   }
+  },
+  {
+   "name": "Hotel The Nell New York",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Aspen Hospitality (Tochter von Aspen One)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-07",
+   "aktion": "unklar",
+   "text": "Das Hotel mit 134 Zimmern im Rockefeller Center ist geplant, Eröffnung soll im Herbst 2027 sein. Die Firma spricht von mehr als 350 Millionen Dollar.",
+   "quelle": {
+    "url": "https://www.aspentimes.com/news/aspen-hospitality-launches-nell-hotels-brand/",
+    "titel": "Aspen Hospitality launches Nell Hotels brand",
+    "datum": "2026-07-07"
+   }
+  },
+  {
+   "name": "Gillig (Stadtbusse) und Great Dane (Lkw-Anhänger), Stand 2008",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "CC Industries, gehört zu Henry Crown & Co.",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2008-08-01",
+   "aktion": "unklar",
+   "text": "2008 kaufte Henry Crown & Co. den Bushersteller Gillig; auch Great Dane gehörte damals zur Gruppe. Der heutige Stand ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.metro-magazine.com/news/gillig-corp-under-new-ownership",
+    "titel": "Gillig Corp. under new ownership",
+    "datum": "2008-08-01"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familien-Stiftung will Bildung, Umwelt, Gesundheit und soziale Hilfe fördern und dauerhafte Verbesserungen für die Gesellschaft erreichen.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://crownfamilyphilanthropies.org/",
+    "titel": "Crown Family Philanthropies – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung will, dass die Großen Seen und die Menschen dort gut leben und sich an den Klimawandel anpassen. Sie fördert auch saubere Energie.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://crownfamilyphilanthropies.org/our-work/environment/",
+    "titel": "Crown Family Philanthropies: Environment",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Hotelfirma der Familie will im Herbst 2027 in New York das erste Hotel im Rockefeller Center eröffnen.",
+   "bereich": "immobilien",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.aspentimes.com/news/aspen-hospitality-launches-nell-hotels-brand/",
+    "titel": "Aspen Hospitality launches Nell Hotels brand",
+    "datum": "2026-07-07"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Das Family Office streut breit: Aktien, private Firmen, eigene Betriebe, Immobilien, Sport-Teams und Hotels.",
+  "quelle": {
+   "url": "https://markets.financialcontent.com/streetinsider/article/bizwire-2026-7-20-henry-crown-and-company-appoints-two-new-directors-to-hcc-board",
+   "titel": "Henry Crown & Company Appoints Two New Directors to HCC Board",
+   "datum": "2026-07-20"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. General Dynamics: 9,0 % stimmt (Meldung Nr. 31, Stand 1.10.2026). Die 10 % sind älter: Meldung Nr. 30 nannte 27.096.788 Aktien oder rund 10 % am 26.8.2026; daher „reduziert“. Verbindung zur Familie: Der Proxy-Bericht 2023 von General Dynamics nennt unter Longviews Kunden Konten rund um James Crown (28,3 Millionen Aktien bei Longview, davon 15,3 Millionen mit Bezug zu ihm). Weil Longview auch andere Kunden hat, steht der Anteil nur im Text. Gillig und Great Dane: nur für 2008 belegt; heute nicht prüfbar. Gillig schreibt selbst nur, dass die Firma seit 1890 drei Familien gehörte, ohne Namen. Aspen und Alterra: Quelle ist ein Ski-Magazin, kein Firmenbericht.",
+  "gestrichen": [
+   "General Dynamics: 9,0 % als Anteil der Familie (es ist der Anteil des Verwalters Longview)"
+  ]
+ }
+}

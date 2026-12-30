@@ -1,0 +1,1436 @@
+{
+ "stand": "2026-12-30",
+ "hinweis": "Liste des Nutzers (100 + 11 knapp darunter) und 12 ergänzte Familien. Vermögen: Schätzungen aus der Liste, nicht nachgeprüft.",
+ "gruppen": {
+  "amerika": "USA und Kanada",
+  "europa": "Europa",
+  "asien": "Asien",
+  "nahost": "Naher Osten und Afrika",
+  "latein": "Lateinamerika"
+ },
+ "familien": [
+  {
+   "id": "walton",
+   "name": "Walton",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Walmart",
+   "vermoegen_mrd_usd": [
+    576
+   ],
+   "herkunft": "liste",
+   "platz": 1
+  },
+  {
+   "id": "al_nahyan",
+   "name": "Al Nahyan",
+   "gruppe": "nahost",
+   "land": "AE",
+   "bekannt_fuer": "Herrscherhaus Abu Dhabi, Öl",
+   "vermoegen_mrd_usd": [
+    307
+   ],
+   "herkunft": "liste",
+   "platz": 2
+  },
+  {
+   "id": "al_saud",
+   "name": "Al Saud",
+   "gruppe": "nahost",
+   "land": "SA",
+   "bekannt_fuer": "Königshaus, Öl",
+   "vermoegen_mrd_usd": [
+    210
+   ],
+   "herkunft": "liste",
+   "platz": 3
+  },
+  {
+   "id": "al_thani",
+   "name": "Al Thani",
+   "gruppe": "nahost",
+   "land": "QA",
+   "bekannt_fuer": "Herrscherhaus, Gas",
+   "vermoegen_mrd_usd": [
+    193
+   ],
+   "herkunft": "liste",
+   "platz": 4
+  },
+  {
+   "id": "ellison",
+   "name": "Ellison",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Oracle",
+   "vermoegen_mrd_usd": [
+    160
+   ],
+   "herkunft": "liste",
+   "platz": 21,
+   "person": "larry_ellison"
+  },
+  {
+   "id": "koch",
+   "name": "Koch",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Koch Inc. (Industrie, Energie)",
+   "vermoegen_mrd_usd": [
+    151
+   ],
+   "herkunft": "liste",
+   "platz": 5
+  },
+  {
+   "id": "mars",
+   "name": "Mars",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Süßwaren, Tierfutter",
+   "vermoegen_mrd_usd": [
+    150
+   ],
+   "herkunft": "liste",
+   "platz": 6
+  },
+  {
+   "id": "ortega",
+   "name": "Ortega",
+   "gruppe": "europa",
+   "land": "ES",
+   "bekannt_fuer": "Zara / Inditex",
+   "vermoegen_mrd_usd": [
+    150
+   ],
+   "herkunft": "liste",
+   "platz": 22,
+   "person": "amancio_ortega"
+  },
+  {
+   "id": "slim",
+   "name": "Slim",
+   "gruppe": "latein",
+   "land": "MX",
+   "bekannt_fuer": "América Móvil",
+   "vermoegen_mrd_usd": [
+    122
+   ],
+   "herkunft": "liste",
+   "platz": 23,
+   "person": "carlos_slim"
+  },
+  {
+   "id": "hermes",
+   "name": "Hermès (Dumas u. a.)",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "Hermès (Luxus)",
+   "vermoegen_mrd_usd": [
+    110
+   ],
+   "herkunft": "liste",
+   "platz": 7
+  },
+  {
+   "id": "arnault",
+   "name": "Arnault",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "LVMH",
+   "vermoegen_mrd_usd": [
+    108
+   ],
+   "herkunft": "liste",
+   "platz": 24,
+   "person": "bernard_arnault"
+  },
+  {
+   "id": "bettencourt_meyers",
+   "name": "Bettencourt Meyers",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "L’Oréal",
+   "vermoegen_mrd_usd": [
+    101
+   ],
+   "herkunft": "liste",
+   "platz": 25
+  },
+  {
+   "id": "ambani",
+   "name": "Ambani",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "Reliance",
+   "vermoegen_mrd_usd": [
+    94
+   ],
+   "herkunft": "liste",
+   "platz": 8,
+   "person": "mukesh_ambani"
+  },
+  {
+   "id": "adani",
+   "name": "Adani",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "Adani Group",
+   "vermoegen_mrd_usd": [
+    90,
+    100
+   ],
+   "herkunft": "liste",
+   "platz": 26,
+   "person": "gautam_adani"
+  },
+  {
+   "id": "wertheimer",
+   "name": "Wertheimer",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "Chanel",
+   "vermoegen_mrd_usd": [
+    88
+   ],
+   "herkunft": "liste",
+   "platz": 9
+  },
+  {
+   "id": "johnson_fidelity",
+   "name": "Johnson (Fidelity)",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Fidelity",
+   "vermoegen_mrd_usd": [
+    81
+   ],
+   "herkunft": "liste",
+   "platz": 10
+  },
+  {
+   "id": "thomson",
+   "name": "Thomson",
+   "gruppe": "amerika",
+   "land": "CA",
+   "bekannt_fuer": "Thomson Reuters",
+   "vermoegen_mrd_usd": [
+    79
+   ],
+   "herkunft": "liste",
+   "platz": 11
+  },
+  {
+   "id": "hoffmann_oeri",
+   "name": "Hoffmann / Oeri",
+   "gruppe": "europa",
+   "land": "CH",
+   "bekannt_fuer": "Roche",
+   "vermoegen_mrd_usd": [
+    78
+   ],
+   "herkunft": "liste",
+   "platz": 12
+  },
+  {
+   "id": "boehringer",
+   "name": "Boehringer",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Boehringer Ingelheim (Pharma)",
+   "vermoegen_mrd_usd": [
+    78
+   ],
+   "herkunft": "liste",
+   "platz": 27
+  },
+  {
+   "id": "cargill_macmillan",
+   "name": "Cargill / MacMillan",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Cargill (Agrarhandel)",
+   "vermoegen_mrd_usd": [
+    73
+   ],
+   "herkunft": "liste",
+   "platz": 13
+  },
+  {
+   "id": "pritzker",
+   "name": "Pritzker",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Hyatt",
+   "vermoegen_mrd_usd": [
+    73
+   ],
+   "herkunft": "liste",
+   "platz": 14
+  },
+  {
+   "id": "ofer",
+   "name": "Ofer",
+   "gruppe": "nahost",
+   "land": "IL",
+   "bekannt_fuer": "Schifffahrt, Immobilien",
+   "vermoegen_mrd_usd": [
+    69
+   ],
+   "herkunft": "liste",
+   "platz": 15
+  },
+  {
+   "id": "larrea",
+   "name": "Larrea",
+   "gruppe": "latein",
+   "land": "MX",
+   "bekannt_fuer": "Grupo México (Bergbau)",
+   "vermoegen_mrd_usd": [
+    65
+   ],
+   "herkunft": "liste",
+   "platz": 16
+  },
+  {
+   "id": "yanai",
+   "name": "Yanai",
+   "gruppe": "asien",
+   "land": "JP",
+   "bekannt_fuer": "Uniqlo",
+   "vermoegen_mrd_usd": [
+    64
+   ],
+   "herkunft": "liste",
+   "platz": 28
+  },
+  {
+   "id": "schwarz",
+   "name": "Schwarz",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Lidl, Kaufland",
+   "vermoegen_mrd_usd": [
+    63
+   ],
+   "herkunft": "liste",
+   "platz": 29,
+   "person": "dieter_schwarz"
+  },
+  {
+   "id": "van_damme_spoelberch_mevius",
+   "name": "Van Damme, de Spoelberch, de Mévius",
+   "gruppe": "europa",
+   "land": "BE",
+   "bekannt_fuer": "AB InBev",
+   "vermoegen_mrd_usd": [
+    59
+   ],
+   "herkunft": "liste",
+   "platz": 17
+  },
+  {
+   "id": "merck",
+   "name": "Merck",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Merck KGaA (Pharma, Chemie)",
+   "vermoegen_mrd_usd": [
+    59
+   ],
+   "herkunft": "liste",
+   "platz": 30
+  },
+  {
+   "id": "albrecht_sued",
+   "name": "Albrecht (Aldi Süd)",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Aldi",
+   "vermoegen_mrd_usd": [
+    58
+   ],
+   "herkunft": "liste",
+   "platz": 18
+  },
+  {
+   "id": "ferrero",
+   "name": "Ferrero",
+   "gruppe": "europa",
+   "land": "IT",
+   "bekannt_fuer": "Nutella, Ferrero Rocher",
+   "vermoegen_mrd_usd": [
+    55
+   ],
+   "herkunft": "liste",
+   "platz": 19
+  },
+  {
+   "id": "duncan",
+   "name": "Duncan",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Pipelines (Enterprise Products)",
+   "vermoegen_mrd_usd": [
+    54
+   ],
+   "herkunft": "liste",
+   "platz": 20
+  },
+  {
+   "id": "del_vecchio",
+   "name": "Del Vecchio",
+   "gruppe": "europa",
+   "land": "IT",
+   "bekannt_fuer": "Ray-Ban, EssilorLuxottica",
+   "vermoegen_mrd_usd": [
+    50
+   ],
+   "herkunft": "liste",
+   "platz": 31
+  },
+  {
+   "id": "chearavanont",
+   "name": "Chearavanont",
+   "gruppe": "asien",
+   "land": "TH",
+   "bekannt_fuer": "CP Group",
+   "vermoegen_mrd_usd": [
+    48
+   ],
+   "herkunft": "liste",
+   "platz": 32
+  },
+  {
+   "id": "olayan",
+   "name": "Olayan",
+   "gruppe": "nahost",
+   "land": "SA",
+   "bekannt_fuer": "Investitionen",
+   "vermoegen_mrd_usd": [
+    47
+   ],
+   "herkunft": "liste",
+   "platz": 33
+  },
+  {
+   "id": "luksic",
+   "name": "Luksic",
+   "gruppe": "latein",
+   "land": "CL",
+   "bekannt_fuer": "Kupfer, Banken",
+   "vermoegen_mrd_usd": [
+    46
+   ],
+   "herkunft": "liste",
+   "platz": 34
+  },
+  {
+   "id": "aponte",
+   "name": "Aponte",
+   "gruppe": "europa",
+   "land": "CH",
+   "bekannt_fuer": "MSC-Reederei",
+   "vermoegen_mrd_usd": [
+    45
+   ],
+   "herkunft": "liste",
+   "platz": 35
+  },
+  {
+   "id": "cathy",
+   "name": "Cathy",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Chick-fil-A",
+   "vermoegen_mrd_usd": [
+    40
+   ],
+   "herkunft": "liste",
+   "platz": 36
+  },
+  {
+   "id": "quandt_klatten",
+   "name": "Quandt / Klatten",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "BMW",
+   "vermoegen_mrd_usd": [
+    39
+   ],
+   "herkunft": "liste",
+   "platz": 37
+  },
+  {
+   "id": "sc_johnson",
+   "name": "S.C. Johnson",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Windex, Glade",
+   "vermoegen_mrd_usd": [
+    39
+   ],
+   "herkunft": "liste",
+   "platz": 38
+  },
+  {
+   "id": "cox",
+   "name": "Cox",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Medien, Auto",
+   "vermoegen_mrd_usd": [
+    38
+   ],
+   "herkunft": "liste",
+   "platz": 39
+  },
+  {
+   "id": "li",
+   "name": "Li Ka-shing",
+   "gruppe": "asien",
+   "land": "HK",
+   "bekannt_fuer": "CK Hutchison",
+   "vermoegen_mrd_usd": [
+    38
+   ],
+   "herkunft": "liste",
+   "platz": 40,
+   "person": "li_ka_shing"
+  },
+  {
+   "id": "lee_samsung",
+   "name": "Lee (Samsung-Erben)",
+   "gruppe": "asien",
+   "land": "KR",
+   "bekannt_fuer": "Samsung",
+   "vermoegen_mrd_usd": [
+    35
+   ],
+   "herkunft": "liste",
+   "platz": 41
+  },
+  {
+   "id": "mittal",
+   "name": "Mittal",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "ArcelorMittal (Stahl)",
+   "vermoegen_mrd_usd": [
+    35
+   ],
+   "herkunft": "liste",
+   "platz": 42
+  },
+  {
+   "id": "kwok",
+   "name": "Kwok",
+   "gruppe": "asien",
+   "land": "HK",
+   "bekannt_fuer": "Sun Hung Kai",
+   "vermoegen_mrd_usd": [
+    32
+   ],
+   "herkunft": "liste",
+   "platz": 43
+  },
+  {
+   "id": "poonawalla",
+   "name": "Poonawalla",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "Serum Institute",
+   "vermoegen_mrd_usd": [
+    32
+   ],
+   "herkunft": "liste",
+   "platz": 44
+  },
+  {
+   "id": "reyes",
+   "name": "Reyes",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Getränkehandel",
+   "vermoegen_mrd_usd": [
+    31
+   ],
+   "herkunft": "liste",
+   "platz": 45
+  },
+  {
+   "id": "mills",
+   "name": "Mills",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Medline",
+   "vermoegen_mrd_usd": [
+    30
+   ],
+   "herkunft": "liste",
+   "platz": 46
+  },
+  {
+   "id": "nadar",
+   "name": "Nadar",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "HCL",
+   "vermoegen_mrd_usd": [
+    29
+   ],
+   "herkunft": "liste",
+   "platz": 47
+  },
+  {
+   "id": "birla",
+   "name": "Birla",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "Aditya Birla",
+   "vermoegen_mrd_usd": [
+    28
+   ],
+   "herkunft": "liste",
+   "platz": 48
+  },
+  {
+   "id": "newhouse",
+   "name": "Newhouse",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Condé Nast",
+   "vermoegen_mrd_usd": [
+    28
+   ],
+   "herkunft": "liste",
+   "platz": 49
+  },
+  {
+   "id": "shanghvi",
+   "name": "Shanghvi",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "Sun Pharma",
+   "vermoegen_mrd_usd": [
+    28
+   ],
+   "herkunft": "liste",
+   "platz": 50
+  },
+  {
+   "id": "hartono",
+   "name": "Hartono",
+   "gruppe": "asien",
+   "land": "ID",
+   "bekannt_fuer": "Djarum, Bank BCA",
+   "vermoegen_mrd_usd": [
+    27
+   ],
+   "herkunft": "liste",
+   "platz": 51
+  },
+  {
+   "id": "premji",
+   "name": "Premji",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "Wipro",
+   "vermoegen_mrd_usd": [
+    27
+   ],
+   "herkunft": "liste",
+   "platz": 52
+  },
+  {
+   "id": "butt",
+   "name": "Butt",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "H-E-B",
+   "vermoegen_mrd_usd": [
+    27
+   ],
+   "herkunft": "liste",
+   "platz": 53
+  },
+  {
+   "id": "hunt",
+   "name": "Hunt",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Öl, Kansas City Chiefs",
+   "vermoegen_mrd_usd": [
+    26
+   ],
+   "herkunft": "liste",
+   "platz": 54
+  },
+  {
+   "id": "reimann",
+   "name": "Reimann",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "JAB (Kaffee, Coty)",
+   "vermoegen_mrd_usd": [
+    25
+   ],
+   "herkunft": "liste",
+   "platz": 55
+  },
+  {
+   "id": "busch",
+   "name": "Busch",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Anheuser-Busch",
+   "vermoegen_mrd_usd": [
+    24
+   ],
+   "herkunft": "liste",
+   "platz": 56
+  },
+  {
+   "id": "marriott",
+   "name": "Marriott",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Hotels",
+   "vermoegen_mrd_usd": [
+    24
+   ],
+   "herkunft": "liste",
+   "platz": 57
+  },
+  {
+   "id": "henkel",
+   "name": "Henkel",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Konsumgüter",
+   "vermoegen_mrd_usd": [
+    23
+   ],
+   "herkunft": "liste",
+   "platz": 58
+  },
+  {
+   "id": "smith",
+   "name": "Smith",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Illinois Tool Works",
+   "vermoegen_mrd_usd": [
+    23
+   ],
+   "herkunft": "liste",
+   "platz": 59
+  },
+  {
+   "id": "pinault",
+   "name": "Pinault",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "Kering (Gucci)",
+   "vermoegen_mrd_usd": [
+    22
+   ],
+   "herkunft": "liste",
+   "platz": 60
+  },
+  {
+   "id": "du_pont",
+   "name": "Du Pont",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Chemie",
+   "vermoegen_mrd_usd": [
+    22
+   ],
+   "herkunft": "liste",
+   "platz": 61
+  },
+  {
+   "id": "hearst",
+   "name": "Hearst",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Medien",
+   "vermoegen_mrd_usd": [
+    22
+   ],
+   "herkunft": "liste",
+   "platz": 62
+  },
+  {
+   "id": "lauder",
+   "name": "Lauder",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Estée Lauder",
+   "vermoegen_mrd_usd": [
+    22
+   ],
+   "herkunft": "liste",
+   "platz": 63
+  },
+  {
+   "id": "ziff",
+   "name": "Ziff",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Medien, Investments",
+   "vermoegen_mrd_usd": [
+    22
+   ],
+   "herkunft": "liste",
+   "platz": 66
+  },
+  {
+   "id": "millstone_winter_heyman",
+   "name": "Millstone / Winter / Heyman",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Standard Industries",
+   "vermoegen_mrd_usd": [
+    22
+   ],
+   "herkunft": "liste",
+   "platz": 67
+  },
+  {
+   "id": "meijer",
+   "name": "Meijer",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Supercenters",
+   "vermoegen_mrd_usd": [
+    21
+   ],
+   "herkunft": "liste",
+   "platz": 64
+  },
+  {
+   "id": "albrecht_nord",
+   "name": "Albrecht (Aldi Nord)",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Aldi Nord, Trader Joe’s",
+   "vermoegen_mrd_usd": [
+    21
+   ],
+   "herkunft": "liste",
+   "platz": 65
+  },
+  {
+   "id": "johnson_jj",
+   "name": "Johnson (Jets)",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Johnson & Johnson, NFL",
+   "vermoegen_mrd_usd": [
+    21
+   ],
+   "herkunft": "liste",
+   "platz": 68
+  },
+  {
+   "id": "taylor",
+   "name": "Taylor",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Enterprise Rent-A-Car",
+   "vermoegen_mrd_usd": [
+    20
+   ],
+   "herkunft": "liste",
+   "platz": 69
+  },
+  {
+   "id": "rausing",
+   "name": "Rausing",
+   "gruppe": "europa",
+   "land": "SE",
+   "bekannt_fuer": "Tetra Pak",
+   "vermoegen_mrd_usd": [
+    20
+   ],
+   "herkunft": "liste",
+   "platz": 70
+  },
+  {
+   "id": "mulliez",
+   "name": "Mulliez",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "Auchan",
+   "vermoegen_mrd_usd": [
+    20
+   ],
+   "herkunft": "liste",
+   "platz": 71
+  },
+  {
+   "id": "wallenberg",
+   "name": "Wallenberg",
+   "gruppe": "europa",
+   "land": "SE",
+   "bekannt_fuer": "Investor AB",
+   "vermoegen_mrd_usd": [
+    20
+   ],
+   "herkunft": "liste",
+   "platz": 72
+  },
+  {
+   "id": "agnelli",
+   "name": "Agnelli",
+   "gruppe": "europa",
+   "land": "IT",
+   "bekannt_fuer": "Exor, Fiat, Ferrari",
+   "vermoegen_mrd_usd": [
+    20
+   ],
+   "herkunft": "liste",
+   "platz": 73
+  },
+  {
+   "id": "tata",
+   "name": "Tata",
+   "gruppe": "asien",
+   "land": "IN",
+   "bekannt_fuer": "Tata Group (viel in Trusts)",
+   "vermoegen_mrd_usd": [
+    20
+   ],
+   "herkunft": "liste",
+   "platz": 74
+  },
+  {
+   "id": "persson",
+   "name": "Persson",
+   "gruppe": "europa",
+   "land": "SE",
+   "bekannt_fuer": "H&M",
+   "vermoegen_mrd_usd": [
+    18
+   ],
+   "herkunft": "liste",
+   "platz": 75
+  },
+  {
+   "id": "crown",
+   "name": "Crown",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "General Dynamics",
+   "vermoegen_mrd_usd": [
+    18
+   ],
+   "herkunft": "liste",
+   "platz": 76
+  },
+  {
+   "id": "winchester",
+   "name": "Winchester",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Quikrete",
+   "vermoegen_mrd_usd": [
+    18
+   ],
+   "herkunft": "liste",
+   "platz": 77
+  },
+  {
+   "id": "plattner",
+   "name": "Plattner",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "SAP",
+   "vermoegen_mrd_usd": [
+    18
+   ],
+   "herkunft": "liste",
+   "platz": 78
+  },
+  {
+   "id": "simon",
+   "name": "Simon",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Einkaufszentren",
+   "vermoegen_mrd_usd": [
+    17
+   ],
+   "herkunft": "liste",
+   "platz": 79
+  },
+  {
+   "id": "mellon",
+   "name": "Mellon",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Banken, Industrie",
+   "vermoegen_mrd_usd": [
+    17
+   ],
+   "herkunft": "liste",
+   "platz": 80
+  },
+  {
+   "id": "bass",
+   "name": "Bass",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Öl, Investments",
+   "vermoegen_mrd_usd": [
+    17
+   ],
+   "herkunft": "liste",
+   "platz": 81
+  },
+  {
+   "id": "dorrance",
+   "name": "Dorrance",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Campbell Soup",
+   "vermoegen_mrd_usd": [
+    17
+   ],
+   "herkunft": "liste",
+   "platz": 82
+  },
+  {
+   "id": "haslam",
+   "name": "Haslam",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Pilot, Cleveland Browns",
+   "vermoegen_mrd_usd": [
+    16
+   ],
+   "herkunft": "liste",
+   "platz": 83
+  },
+  {
+   "id": "estes",
+   "name": "Estes",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Spedition",
+   "vermoegen_mrd_usd": [
+    16
+   ],
+   "herkunft": "liste",
+   "platz": 84
+  },
+  {
+   "id": "stryker",
+   "name": "Stryker",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Medizintechnik",
+   "vermoegen_mrd_usd": [
+    16
+   ],
+   "herkunft": "liste",
+   "platz": 85
+  },
+  {
+   "id": "wuerth",
+   "name": "Würth",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Schrauben, Handel",
+   "vermoegen_mrd_usd": [
+    16
+   ],
+   "herkunft": "liste",
+   "platz": 86
+  },
+  {
+   "id": "schaeffler",
+   "name": "Schaeffler",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Auto-Zulieferer",
+   "vermoegen_mrd_usd": [
+    16
+   ],
+   "herkunft": "liste",
+   "platz": 87
+  },
+  {
+   "id": "jenkins",
+   "name": "Jenkins",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Publix",
+   "vermoegen_mrd_usd": [
+    15
+   ],
+   "herkunft": "liste",
+   "platz": 88
+  },
+  {
+   "id": "hughes",
+   "name": "Hughes",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Public Storage",
+   "vermoegen_mrd_usd": [
+    15
+   ],
+   "herkunft": "liste",
+   "platz": 89
+  },
+  {
+   "id": "porsche_piech",
+   "name": "Porsche / Piëch",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "VW, Porsche",
+   "vermoegen_mrd_usd": [
+    14
+   ],
+   "herkunft": "liste",
+   "platz": 90
+  },
+  {
+   "id": "farmer",
+   "name": "Farmer",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Cintas",
+   "vermoegen_mrd_usd": [
+    14
+   ],
+   "herkunft": "liste",
+   "platz": 91
+  },
+  {
+   "id": "tisch",
+   "name": "Tisch",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Loews",
+   "vermoegen_mrd_usd": [
+    14
+   ],
+   "herkunft": "liste",
+   "platz": 92
+  },
+  {
+   "id": "richards",
+   "name": "Richards",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Southwire",
+   "vermoegen_mrd_usd": [
+    13
+   ],
+   "herkunft": "liste",
+   "platz": 93
+  },
+  {
+   "id": "perot",
+   "name": "Perot",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "IT, Immobilien",
+   "vermoegen_mrd_usd": [
+    13
+   ],
+   "herkunft": "liste",
+   "platz": 94
+  },
+  {
+   "id": "brenninkmeijer",
+   "name": "Brenninkmeijer",
+   "gruppe": "europa",
+   "land": "NL",
+   "bekannt_fuer": "C&A",
+   "vermoegen_mrd_usd": [
+    13
+   ],
+   "herkunft": "liste",
+   "platz": 95
+  },
+  {
+   "id": "rollins",
+   "name": "Rollins",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Orkin",
+   "vermoegen_mrd_usd": [
+    13
+   ],
+   "herkunft": "liste",
+   "platz": 96
+  },
+  {
+   "id": "love",
+   "name": "Love",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Tankstellen",
+   "vermoegen_mrd_usd": [
+    13
+   ],
+   "herkunft": "liste",
+   "platz": 97
+  },
+  {
+   "id": "rockefeller",
+   "name": "Rockefeller",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Standard Oil, Investments",
+   "vermoegen_mrd_usd": [
+    12.5
+   ],
+   "herkunft": "liste",
+   "platz": 98
+  },
+  {
+   "id": "kohler",
+   "name": "Kohler",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Sanitär",
+   "vermoegen_mrd_usd": [
+    12
+   ],
+   "herkunft": "liste",
+   "platz": 99
+  },
+  {
+   "id": "sy",
+   "name": "Sy",
+   "gruppe": "asien",
+   "land": "PH",
+   "bekannt_fuer": "SM Malls",
+   "vermoegen_mrd_usd": [
+    12
+   ],
+   "herkunft": "liste",
+   "platz": 100
+  },
+  {
+   "id": "oetker",
+   "name": "Oetker",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Lebensmittel",
+   "vermoegen_mrd_usd": [
+    12
+   ],
+   "herkunft": "knapp"
+  },
+  {
+   "id": "simplot",
+   "name": "Simplot",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Agrar, McDonald’s-Pommes",
+   "vermoegen_mrd_usd": [
+    11
+   ],
+   "herkunft": "knapp"
+  },
+  {
+   "id": "ford",
+   "name": "Ford",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Auto",
+   "vermoegen_mrd_usd": [
+    10,
+    12
+   ],
+   "herkunft": "knapp"
+  },
+  {
+   "id": "mohn",
+   "name": "Mohn",
+   "gruppe": "europa",
+   "land": "DE",
+   "bekannt_fuer": "Bertelsmann",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "dassault",
+   "name": "Dassault",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "Luftfahrt",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "glazer",
+   "name": "Glazer",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Tampa Bay Buccaneers, Manchester United",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "scripps",
+   "name": "Scripps",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Medien",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "lockton",
+   "name": "Lockton",
+   "gruppe": "amerika",
+   "land": "US",
+   "bekannt_fuer": "Versicherungen",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "kamprad",
+   "name": "Kamprad-Erben",
+   "gruppe": "europa",
+   "land": "SE",
+   "bekannt_fuer": "IKEA",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "salim",
+   "name": "Salim",
+   "gruppe": "asien",
+   "land": "ID",
+   "bekannt_fuer": "Konglomerat",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "cheng",
+   "name": "Cheng",
+   "gruppe": "asien",
+   "land": "HK",
+   "bekannt_fuer": "Immobilien",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "knapp"
+  },
+  {
+   "id": "rothschild",
+   "name": "Rothschild",
+   "gruppe": "europa",
+   "land": "FR",
+   "bekannt_fuer": "Banken",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "kristiansen",
+   "name": "Kirk Kristiansen",
+   "gruppe": "europa",
+   "land": "DK",
+   "bekannt_fuer": "LEGO",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "moeller_maersk",
+   "name": "Mærsk Mc-Kinney Møller",
+   "gruppe": "europa",
+   "land": "DK",
+   "bekannt_fuer": "Maersk (Schifffahrt)",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "heineken",
+   "name": "de Carvalho-Heineken",
+   "gruppe": "europa",
+   "land": "NL",
+   "bekannt_fuer": "Heineken",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "weston",
+   "name": "Weston",
+   "gruppe": "amerika",
+   "land": "CA",
+   "bekannt_fuer": "Loblaw, Primark",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "rupert",
+   "name": "Rupert",
+   "gruppe": "nahost",
+   "land": "ZA",
+   "bekannt_fuer": "Richemont (Cartier)",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "safra",
+   "name": "Safra",
+   "gruppe": "latein",
+   "land": "BR",
+   "bekannt_fuer": "Banken",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "moreira_salles",
+   "name": "Moreira Salles",
+   "gruppe": "latein",
+   "land": "BR",
+   "bekannt_fuer": "Itaú, Niob-Bergbau",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "sawiris",
+   "name": "Sawiris",
+   "gruppe": "nahost",
+   "land": "EG",
+   "bekannt_fuer": "Orascom",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "koc",
+   "name": "Koç",
+   "gruppe": "nahost",
+   "land": "TR",
+   "bekannt_fuer": "Koç Holding",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "kuok",
+   "name": "Kuok",
+   "gruppe": "asien",
+   "land": "MY",
+   "bekannt_fuer": "Wilmar, Shangri-La",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  },
+  {
+   "id": "lee_shau_kee",
+   "name": "Lee Shau-kee",
+   "gruppe": "asien",
+   "land": "HK",
+   "bekannt_fuer": "Henderson Land",
+   "vermoegen_mrd_usd": null,
+   "herkunft": "ergaenzt"
+  }
+ ]
+}

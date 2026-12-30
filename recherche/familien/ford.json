@@ -1,0 +1,172 @@
+{
+ "id": "ford",
+ "name": "Ford",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie des Autobauers Ford. William Clay „Bill“ Ford Jr. leitet den Verwaltungsrat, Alexandra Ford English und Henry Ford III sitzen ebenfalls darin. Sheila Ford Hamp führt das Football-Team Detroit Lions.",
+ "land": "US",
+ "firma": "Ford Motor Company",
+ "investitionen": [
+  {
+   "name": "Ford Motor Company, Klasse-B-Aktien",
+   "ticker": "F",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Stimmrechts-Trust der Familie Ford",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-01",
+   "aktion": "gehalten",
+   "text": "Der Trust verwaltet 70.778.212 Klasse-B-Aktien, das sind 99,90 Prozent dieser Klasse. Alle Klasse-B-Aktien zusammen haben 40 Prozent der Stimmen bei Ford. Das ist Stimmrecht, kein Anteil am ganzen Unternehmen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
+    "titel": "Ford Motor Company: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Ford Motor Company, Anteil von Bill Ford",
+   "ticker": "F",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "William Clay Ford Jr.",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-01",
+   "aktion": "gehalten",
+   "text": "Bill Ford werden 19.519.161 Klasse-B-Aktien zugerechnet, das sind 27,55 Prozent dieser Klasse. Dazu kommen 3.002.466 normale Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
+    "titel": "Ford Motor Company: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Detroit Lions",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Sheila Ford Hamp als Haupteigentümerin, weitere Familienmitglieder",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Das Football-Team gehört der Familie. Sheila Ford Hamp ist seit Juni 2020 Haupteigentümerin und Vorsitzende. Eine Prozentzahl wird nicht genannt.",
+   "quelle": {
+    "url": "https://www.detroitlions.com/team/front-office-roster/sheila-ford-hamp",
+    "titel": "Detroit Lions: Sheila Ford Hamp",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Detroit Lions, Minderheitsanteil",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "William Clay Ford Jr. und Nachkommen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-27",
+   "aktion": "gehalten",
+   "text": "Bill Ford und seine Nachkommen besitzen laut Ford Motor einen Minderheitsanteil an dem Football-Team. Er ist dort auch Direktor. Die Größe wird nicht genannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
+    "titel": "Ford Motor Company: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Fontinalis Capital Partners II",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "William Clay Ford Jr.",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 7.6,
+   "stichtag": "2026-01-01",
+   "aktion": "gehalten",
+   "text": "Bill Ford hält 7,6 Prozent an diesem Fonds für junge Firmen rund um Verkehr und Mobilität. Auch Ford Motor hat dort Geld angelegt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
+    "titel": "Ford Motor Company: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Fontinalis Capital Partners II (Lynn F. Alandt)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Lynn F. Alandt",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 4,
+   "stichtag": "2026-01-01",
+   "aktion": "gehalten",
+   "text": "Lynn F. Alandt hält 4 Prozent an demselben Fonds für junge Mobilitätsfirmen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
+    "titel": "Ford Motor Company: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Fontinalis Partners",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "William Clay Ford Jr. als Mitgründer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Bill Ford gründete den Wagniskapitalgeber 2009 mit. 2023 gab er seine Aufgaben dort ab, die Firma führt ihn als Gründer im Ruhestand. Ob er noch an der Firma selbst beteiligt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.fontinalis.com/team",
+    "titel": "Fontinalis: Team",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Bill Ford wollte mit dem Kauf des alten Bahnhofs in Detroit einen Ort schaffen, an dem die Zukunft des Verkehrs entsteht. Das sagte er 2018. Heute heißt das Gelände Michigan Central.",
+   "bereich": "verkehr",
+   "jahr": null,
+   "quelle": {
+    "url": "https://michigancentral.com/bill-ford-shares-vision-for-corktown/",
+    "titel": "Bill Ford shares vision for Corktown (Michigan Central)",
+    "datum": "2018-06-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie sichert ihren Einfluss über besondere Klasse-B-Aktien, die gemeinsam in einem Trust liegen. So hat sie viel mehr Stimmen, als es ihrer Zahl an Aktien entspricht.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/37996/000155278126000164/e26003_f-def14a.htm",
+   "titel": "Ford Motor Company: Einladung zur Hauptversammlung 2026 (SEC)",
+   "datum": "2026-03-27"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Aktienzahlen stimmen. 99,90 % und 27,55 % gelten nur für die Klasse B, 40 % sind Stimmen; ein Familien-Anteil an ganz Ford ist nicht genannt, das Feld bleibt leer. Fontinalis Capital Partners II: 7,6 % und 4 % sind echte Anteile am Fonds zum 01.01.2026. Beide Zeilen zu den Detroit Lions meinen dasselbe Team.",
+  "gestrichen": [
+   "Ziel Detroit Lions: kein Ziel, sondern ein Satz aus einer privaten Trauermeldung",
+   "Ziel Michigan Central: „gehört Ford Motor“ stand nicht in der Quelle"
+  ]
+ }
+}

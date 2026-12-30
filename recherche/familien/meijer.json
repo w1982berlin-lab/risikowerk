@@ -1,0 +1,110 @@
+{
+ "id": "meijer",
+ "name": "Meijer",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter der Kaufhaus-Kette Meijer im Mittleren Westen der USA. Hank Meijer ist Executive Chairman, das Tagesgeschäft leitet Rick Keyes. Die Firma ist privat.",
+ "land": "US",
+ "firma": "Meijer",
+ "investitionen": [
+  {
+   "name": "Meijer (große Supermärkte)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Meijer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-06",
+   "aktion": "unklar",
+   "text": "Die private Kette gehört der Familie und hat mehr als 500 Läden, davon 241 sehr große. Genaue Anteile sind nicht öffentlich.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/sectors/healthcare/articles/meijer-grocery-store-opens-rochester-174800120.html",
+    "titel": "New Meijer Grocery Store Opens in Rochester Hills Today",
+    "datum": "2026-05-06"
+   }
+  },
+  {
+   "name": "Meijer Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Meijer Foundation",
+   "betrag": 12198723,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Stiftung gab 2025 rund 12,2 Millionen Dollar für ihre Zwecke aus und besaß rund 231 Millionen Dollar. Hank, Doug und Mark Meijer sitzen in der Leitung.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/365091795",
+    "titel": "Meijer Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Doug Meijer and Kendall Meijer Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Doug Meijer and Kendall Meijer Foundation",
+   "betrag": 2125628,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die eigene Stiftung von Doug Meijer gab 2025 rund 2,1 Millionen Dollar für ihre Zwecke aus und besaß rund 46 Millionen Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/854116661",
+    "titel": "Doug Meijer and Kendall Meijer Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Bis 2030 soll die Hälfte der Lebensmittel-Abfälle aus den Läden nicht mehr auf der Müllkippe landen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://meijercommunity.com/our-goals",
+    "titel": "Meijer Community – Our Goals",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Meijer will den Ausstoß von Treibhaus-Gasen auf Dauer um 50 % niedriger halten als 2018.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://meijercommunity.com/our-goals",
+    "titel": "Meijer Community – Our Goals",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Meijer will zum ersten Mal in den Westen von Pennsylvania gehen. Geplant sind Läden in Cranberry (genehmigt) und Murrysville (noch ganz am Anfang).",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://triblive.com/local/regional/inside-meijer-what-western-pennsylvania-shoppers-can-expect-from-the-midwest-grocery-chain/",
+    "titel": "Inside Meijer: What Western Pennsylvania shoppers can expect from the Midwest grocery chain",
+    "datum": "2026-12-16"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. „Co-Chairmen“ war nur mit Wikipedia und alter Presse belegt; laut Meldung der Firma vom 06.05.2026 ist Hank Meijer Executive Chairman. Eine heutige Aufgabe von Doug Meijer in der Firma wurde nicht gefunden, er sitzt in den Stiftungen. Stiftungen, Läden und Ziele stimmen. Wind- und Solarpark waren reine Strom-Verträge von 2022, keine Beteiligung.",
+  "gestrichen": [
+   "Rolle: Hank und Doug Meijer als Co-Chairmen",
+   "Windpark Lacy Creek (Strom-Vertrag, keine Geldanlage)",
+   "Solarpark Pisgah Ridge (Strom-Vertrag, keine Geldanlage)"
+  ]
+ }
+}

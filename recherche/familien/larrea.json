@@ -1,0 +1,203 @@
+{
+ "id": "larrea",
+ "name": "Larrea",
+ "stand": "2026-12-30",
+ "rolle": "Mexikanische Bergbau-Familie. Germán Larrea leitet Grupo México, einen der größten Kupfer-Konzerne, mit Eisenbahnen und Bau",
+ "land": "MX",
+ "firma": "Grupo México",
+ "investitionen": [
+  {
+   "name": "Grupo México (Kupfer, Eisenbahn)",
+   "ticker": "GMEXICOB.MX",
+   "bereich": "rohstoffe",
+   "land": "MX",
+   "art": "aktie",
+   "ueber": "Germán Larrea persönlich; dazu Familien-Holding EIM",
+   "betrag": null,
+   "waehrung": "MXN",
+   "anteil_prozent": 19.03,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Germán Larrea hält 19,03 % von Grupo México. Größter Aktionär ist die Familien-Holding EIM. Zusammen hat die Familie die Mehrheit der Stimmen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+    "titel": "Southern Copper: Proxy Statement 2026",
+    "datum": "2026-04-17"
+   }
+  },
+  {
+   "name": "Southern Copper (Kupfer)",
+   "ticker": "SCCO",
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Grupo México",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-17",
+   "aktion": "unklar",
+   "text": "Grupo México besitzt 88,9 % von Southern Copper mit Minen in Peru und Mexiko. Die Familie bestimmt über Grupo México mit.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+    "titel": "Southern Copper: Proxy Statement 2026",
+    "datum": "2026-04-17"
+   }
+  },
+  {
+   "name": "Asarco (Kupfer in den USA)",
+   "ticker": null,
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Grupo México",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-22",
+   "aktion": "unklar",
+   "text": "Grupo México will in den nächsten drei Jahren 4 bis 6 Milliarden Dollar in seine US-Tochter Asarco stecken. Das ist ein Plan und Geld der Firma.",
+   "quelle": {
+    "url": "https://www.reforma.com/preve-gmexico-invertir-hasta-6-000-mdd-en-su-filial-asarco/ar3300163",
+    "titel": "Prevé GMéxico invertir hasta 6,000 mdd en su filial Asarco",
+    "datum": "2026-10-22"
+   }
+  },
+  {
+   "name": "Eisenbahn GMXT (neue Lokomotiven)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "Grupo México Transportes",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-17",
+   "aktion": "unklar",
+   "text": "Die Bahn-Tochter von Grupo México schloss mit Wabtec einen Vertrag über neue und modernisierte Lokomotiven für 370 Millionen Dollar. Die Firma zahlt.",
+   "quelle": {
+    "url": "https://www.railway.supply/wabtec-corporation-deal-gmxt-expects-14-more-capacity/",
+    "titel": "Wabtec Corporation deal: GMXT expects 14% more capacity",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "Stromfirma mit Saavi Energía",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "Grupo México, mit dem Fonds GIP (BlackRock)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-08",
+   "aktion": "unklar",
+   "text": "Grupo México legte 2026 seine Kraftwerke mit Saavi Energía zusammen. Die neue Gruppe hat 14 Kraftwerke mit 4.510 Megawatt; Grupo México hält 70 %, der Fonds GIP 30 %.",
+   "quelle": {
+    "url": "https://www.milenio.com/negocios/grupo-mexico-lidera-fusion-generacion-electrica-privada",
+    "titel": "Grupo México lidera fusión para generación eléctrica privada",
+    "datum": "2026-09-08"
+   }
+  },
+  {
+   "name": "Cinemex (Kinos)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "Familie Larrea über Operadora de Cinemas",
+   "betrag": null,
+   "waehrung": "MXN",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-10",
+   "aktion": "unklar",
+   "text": "Zur Gruppe von Germán Larrea gehört auch die Kino-Kette Cinemex, eine der größten in Mexiko.",
+   "quelle": {
+    "url": "https://expansion.mx/empresas/2026/03/10/negocios-millonarios-german-larrea-segundo-rico-mexico",
+    "titel": "Del cobre a Cinemex: los negocios millonarios de Germán Larrea (Expansión)",
+    "datum": "2026-03-10"
+   }
+  },
+  {
+   "name": "Mextransport (Flugdienste)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "Familie Larrea",
+   "betrag": null,
+   "waehrung": "MXN",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familie Larrea kontrolliert auch die Flugfirma Mextransport. Sie fliegt unter anderem für die Kupfer-Firma.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm",
+    "titel": "Southern Copper: Form 10-K für 2025",
+    "datum": "2026-02-27"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Southern Copper will bis 2033 auf 1,6 Millionen Tonnen Kupfer im Jahr kommen.",
+   "bereich": "rohstoffe",
+   "jahr": 2033,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm",
+    "titel": "Southern Copper: Form 10-K für 2025",
+    "datum": "2026-02-27"
+   }
+  },
+  {
+   "was": "In Peru will Southern Copper bis 2030 oder 2031 rund 500.000 Tonnen Kupfer im Jahr mehr fördern, zusammen etwa 900.000 Tonnen.",
+   "bereich": "rohstoffe",
+   "jahr": 2031,
+   "quelle": {
+    "url": "https://www.riotimesonline.com/southern-copper-peru-900000-tonnes-copper-plan/",
+    "titel": "Southern Copper Eyes 900,000 Tonnes in Peru",
+    "datum": "2026-12-20"
+   }
+  },
+  {
+   "was": "Die neue Kupfer-Mine Tía María in Peru soll in der ersten Hälfte 2028 starten und 120.000 Tonnen Kupfer im Jahr liefern.",
+   "bereich": "rohstoffe",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+    "titel": "Southern Copper: Form 10-Q, 3. Quartal 2026",
+    "datum": "2026-10-30"
+   }
+  },
+  {
+   "was": "Die Kupfer-Mine Los Chancas in Peru soll 2031 starten. Geplant sind Kosten von 2,6 Milliarden Dollar.",
+   "bereich": "rohstoffe",
+   "jahr": 2031,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm",
+    "titel": "Southern Copper: Form 10-Q, 3. Quartal 2026",
+    "datum": "2026-10-30"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Southern Copper will die Kupfer-Förderung über viele Jahre ausbauen. Für 2026 genehmigte der Aufsichtsrat Ausgaben von rund 1,9 Milliarden Dollar.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm",
+   "titel": "Southern Copper: Form 10-K für 2025",
+   "datum": "2026-02-27"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet außer Trains.com (Seite gesperrt, ersetzt). Tía María: Start in der ersten Hälfte 2028 steht im SEC-Bericht zum 3. Quartal 2026; Anfang 2026 hieß es noch 2027. Los Chancas: 2031 und 2,6 Milliarden Dollar stimmen, der Bau hat aber nicht begonnen und illegale Bergleute stören das Projekt. 1,6 Millionen Tonnen bis 2033 stimmen (Jahresbericht). Asarco: 4 bis 6 Milliarden Dollar in drei Jahren sind ein Plan (Reuters in Reforma).",
+  "gestrichen": [
+   "Tía María: Quelle ad-hoc-news durch den SEC-Bericht ersetzt",
+   "Cinemex: Der Name stand nicht in der alten Quelle; durch Expansión ersetzt",
+   "Strategie: Aussage über die ganze Familie; die Quelle spricht nur von Southern Copper"
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "id": "oetker",
+ "name": "Oetker",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Pudding, Backpulver und Pizza. Seit 2021 gibt es zwei getrennte Teile: die Oetker-Gruppe und die Oetker Collection von Alfred und Ferdinand Oetker. Carl Oetker leitet das Lebensmittel-Geschäft der Gruppe.",
+ "land": "DE",
+ "firma": "Oetker-Gruppe / Oetker Collection",
+ "investitionen": [
+  {
+   "name": "Dr. Oetker und Coppenrath & Wiese (Lebensmittel)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Oetker-Gruppe (Dr. August Oetker KG)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Pizza, Kuchen und Backzutaten brachten 2025 zusammen 4,3 Milliarden Euro Umsatz. Ein großer Teil der Investitionen floss in mehr Pizza-Produktion im Ausland. Die Firma zahlt.",
+   "quelle": {
+    "url": "https://www.onvista.de/news/2026/04-16-ots-dr-oetker-dr-august-oetker-nahrungsmittel-kg-geschaeftsjahr-2025-0-10-26501234",
+    "titel": "Geschäftsjahr 2025: Dr. Oetker und Coppenrath & Wiese (Pressemitteilung)",
+    "datum": "2026-04-16"
+   }
+  },
+  {
+   "name": "Radeberger Gruppe (Bier)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Oetker-Gruppe (Dr. August Oetker KG)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Bier-Firma mit Marken wie Radeberger und Jever machte 2025 etwas über 2 Milliarden Euro Umsatz, etwas weniger als vorher.",
+   "quelle": {
+    "url": "https://www.onvista.de/news/2026/05-21-ots-oetker-gruppe-oetker-gruppe-behauptet-sich-erfolgreich-in-einem-0-10-26514232",
+    "titel": "Oetker-Gruppe behauptet sich erfolgreich (Pressemitteilung)",
+    "datum": "2026-05-21"
+   }
+  },
+  {
+   "name": "Stuttgarter Brauereien (mit Dinkelacker, geplant)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Radeberger Gruppe",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-16",
+   "aktion": "unklar",
+   "text": "Radeberger und Dinkelacker sollen je 50 % an einer gemeinsamen Brauerei-Firma halten. Das Kartellamt erlaubte es am 16. Dezember 2026. Ob die Firma schon gestartet ist, ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70400207-zusammenschluss-von-dinkelacker-und-radeberger-gebilligt-016.htm",
+    "titel": "Zusammenschluss von Dinkelacker und Radeberger gebilligt",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "flaschenpost (Lieferdienst)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Oetker-Gruppe (Dr. August Oetker KG)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Gruppe kaufte den Getränke-Lieferdienst Ende 2020, laut Schätzung für eine Milliarde Euro. Er wächst weiter und gehört zu den wichtigsten neuen Geschäften.",
+   "quelle": {
+    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/flaschenpost-oetker-getraenkelieferdienste-100.html",
+    "titel": "Umstrittene Machtkonzentration bei Lieferdiensten für Getränke",
+    "datum": "2025-07-16"
+   }
+  },
+  {
+   "name": "Luxus-Hotels Brenners Park und Hôtel du Cap-Eden-Roc",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "DE",
+   "art": "immobilie",
+   "ueber": "Oetker-Gruppe (Dr. August Oetker KG)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Zur Oetker-Gruppe gehören das Brenners Park-Hotel und das Hôtel du Cap-Eden-Roc.",
+   "quelle": {
+    "url": "https://www.oetker-gruppe.de/de_DE/geschaeftsbereiche/weitere-interessen",
+    "titel": "Oetker-Gruppe: Weitere Interessen",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Henkell Freixenet (Sekt)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Oetker Collection KG (Alfred und Ferdinand Oetker)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Sekt-Firma machte 2025 rund 1,25 Milliarden Euro Umsatz. Sie sieht sich als Weltmarktführer für Schaumwein.",
+   "quelle": {
+    "url": "https://de.finance.yahoo.com/nachrichten/oetker-collection-legt-umsatz-leicht-093705467.html",
+    "titel": "Oetker Collection legt bei Umsatz leicht zu",
+    "datum": "2026-06-18"
+   }
+  },
+  {
+   "name": "Martin Braun (Back-Zutaten)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Oetker Collection KG (Alfred und Ferdinand Oetker)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Firma liefert Zutaten für Bäcker und Gastronomie. Der Umsatz stieg 2025 um 4,5 % auf 747 Millionen Euro.",
+   "quelle": {
+    "url": "https://de.finance.yahoo.com/nachrichten/oetker-collection-legt-umsatz-leicht-093705467.html",
+    "titel": "Oetker Collection legt bei Umsatz leicht zu",
+    "datum": "2026-06-18"
+   }
+  },
+  {
+   "name": "Budenheim (Spezial-Chemie)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Oetker Collection KG (Alfred und Ferdinand Oetker)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Chemie-Firma verlor 2025 Umsatz: 412 Millionen Euro nach 432 Millionen Euro im Vorjahr.",
+   "quelle": {
+    "url": "https://de.finance.yahoo.com/nachrichten/oetker-collection-legt-umsatz-leicht-093705467.html",
+    "titel": "Oetker Collection legt bei Umsatz leicht zu",
+    "datum": "2026-06-18"
+   }
+  },
+  {
+   "name": "Hotels der Oetker Collection (Le Bristol Paris)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "immobilie",
+   "ueber": "Oetker Collection KG (Alfred und Ferdinand Oetker)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Zu den Hotels gehört das Le Bristol in Paris. Der Hotel-Umsatz stieg 2025 auf 141 Millionen Euro.",
+   "quelle": {
+    "url": "https://de.finance.yahoo.com/nachrichten/oetker-collection-legt-umsatz-leicht-093705467.html",
+    "titel": "Oetker Collection legt bei Umsatz leicht zu",
+    "datum": "2026-06-18"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Oetker-Gruppe will ähnlich viel investieren wie 2025, als es mehr als 330 Millionen Euro waren. Das Geld soll über mehrere Jahre in neue Ideen, Digitales und Nachhaltigkeit gehen.",
+   "bereich": "konsum",
+   "jahr": 2026,
+   "quelle": {
+    "url": "https://www.onvista.de/news/2026/05-21-ots-oetker-gruppe-oetker-gruppe-behauptet-sich-erfolgreich-in-einem-0-10-26514232",
+    "titel": "Oetker-Gruppe behauptet sich erfolgreich (Pressemitteilung)",
+    "datum": "2026-05-21"
+   }
+  },
+  {
+   "was": "Bis Ende 2028 sollen alle Stuttgarter Biermarken an einem gemeinsamen Standort gebraut werden.",
+   "bereich": "konsum",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://ms-aktuell.de/welt/dinkelacker-radeberger-kartellamt-16-12-2026/",
+    "titel": "Kartellamt genehmigt Zusammenschluss von Dinkelacker und Radeberger",
+    "datum": "2026-12-16"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Beide Familien-Teile setzen auf bekannte Marken für Essen und Trinken. Die Oetker-Gruppe wächst vor allem aus eigener Kraft und investiert am meisten in Deutschland.",
+  "quelle": {
+   "url": "https://www.onvista.de/news/2026/05-21-ots-oetker-gruppe-oetker-gruppe-behauptet-sich-erfolgreich-in-einem-0-10-26514232",
+   "titel": "Oetker-Gruppe behauptet sich erfolgreich (Pressemitteilung)",
+   "datum": "2026-05-21"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, Zahlen stimmen. Stuttgarter Brauereien: Plan vom 13. November 2026, Freigabe am 16. Dezember 2026; eine Meldung über den Start wurde nicht gefunden. Die zwei Familien-Teile sind richtig getrennt. flaschenpost: Der Preis von einer Milliarde Euro ist nur eine Schätzung der Presse, darum kein Betrag.",
+  "gestrichen": [
+   "Dr. Oetker: „neue Pizza-Werke“ stand nicht in der Quelle, dort steht mehr Pizza-Produktion im Ausland",
+   "Stuttgarter Brauereien: „neu“ in „unklar“ geändert"
+  ]
+ }
+}

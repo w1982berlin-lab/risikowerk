@@ -1,0 +1,67 @@
+{
+ "id": "mills",
+ "name": "Mills",
+ "stand": "2026-12-30",
+ "rolle": "Gründer-Familie des Medizin-Händlers Medline. Seit 2023 ist Jim Boyle Chef; Charles und Andrew Mills hatten die Firma vorher geführt. Familien-Mitglieder sitzen noch im Aufsichtsgremium.",
+ "land": "US",
+ "firma": "Medline / Mozart HoldCo",
+ "investitionen": [
+  {
+   "name": "Medline (Medizin-Bedarf)",
+   "ticker": "MDLN",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Mozart HoldCo, Inc. (Familie Mills und Trusts)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-19",
+   "aktion": "gehalten",
+   "text": "Die Familien-Holding hat 17,9 % der Stimmen und 233.520.656 B-Papiere. Sie steht nicht in der Liste der Verkäufer vom November 2026. Mehr als 20 % der Stimmen darf die Familie nie nutzen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312526468586/trident_iv_424b4.htm",
+    "titel": "Medline: Börsen-Prospekt 424B4",
+    "datum": "2026-11-19"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Medline will mehr Kunden mit festen Liefer-Verträgen gewinnen und neue Produkte entwickeln.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312526468586/trident_iv_424b4.htm",
+    "titel": "Medline: Börsen-Prospekt 424B4",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "was": "Medline will außerhalb der USA wachsen und dafür auch passende Firmen kaufen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312526468586/trident_iv_424b4.htm",
+    "titel": "Medline: Börsen-Prospekt 424B4",
+    "datum": "2026-11-19"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "2021 übernahmen Blackstone, Carlyle und H&F die Mehrheit an Medline. Die Familie behielt einen großen Anteil. Medline selbst wächst mit neuen Kunden, Produkten und Zukäufen.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2046386/000119312526468586/trident_iv_424b4.htm",
+   "titel": "Medline: Börsen-Prospekt 424B4",
+   "datum": "2026-11-19"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Quelle geöffnet. 17,9 % sind Stimmen und kein Besitz-Anteil; das Feld ist jetzt leer. Die 233.520.656 B-Papiere sind vor und nach dem Verkauf vom November 2026 gleich, darum „gehalten“. Den Anteil der Familie am Wert von Medline nennt der Prospekt an den geprüften Stellen nicht.",
+  "gestrichen": [
+   "Medline: 17,9 als Besitz-Anteil (es sind Stimmen)"
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "id": "hughes",
+ "name": "Hughes",
+ "stand": "2026-12-30",
+ "rolle": "Familie von B. Wayne Hughes († 2021), Gründer der Lagerraum-Firma Public Storage. Seine Tochter Tamara Hughes Gustavson sitzt dort und bei AMH im Verwaltungsrat",
+ "land": "US",
+ "firma": "Public Storage",
+ "investitionen": [
+  {
+   "name": "Public Storage (Lagerräume zum Mieten)",
+   "ticker": "PSA",
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Tamara Hughes Gustavson",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 9.9,
+   "stichtag": "2026-03-02",
+   "aktion": "unklar",
+   "text": "Im März 2026 war sie die größte einzelne Aktionärin mit 9,9 % oder 17,3 Millionen Aktien. Seit Juli 2026 gibt es durch die Übernahme von National Storage mehr Aktien. Ihr Anteil in Prozent ist heute wohl kleiner; eine neue Zahl ist nicht gemeldet.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526128991/psa-20260325.htm",
+    "titel": "Public Storage: Proxy Statement 2026",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "AMH / American Homes 4 Rent (Häuser zur Miete)",
+   "ticker": "AMH",
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familie Hughes, auch über die Firma HF LLC",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 18.4,
+   "stichtag": "2026-03-27",
+   "aktion": "unklar",
+   "text": "Die ganze Familie besitzt rund 18,4 % der Firma, wenn man alle Anteile mitzählt. Bei Abstimmungen hat sie rund 15,0 % der Stimmen. Das eigene Paket von Tamara Hughes Gustavson steckt schon in dieser Zahl.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1562401/000156240126000018/amh-20260327.htm",
+    "titel": "AMH (American Homes 4 Rent): Proxy Statement 2026",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Lager-Häuser in Kanada (PS Canada)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "CA",
+   "art": "immobilie",
+   "ueber": "Familie Gustavson (bis September 2026)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-01",
+   "aktion": "verkauft",
+   "text": "Die Familie verkaufte ihre 68 Lager-Häuser in Kanada am 1. September 2026 an Public Storage. Der Preis war rund 1,2 Milliarden Dollar: etwa 900 Millionen in Anteilen an Public Storage und 310 Millionen in Geld, vor Abzug von Schulden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526377690/d71712d8k.htm",
+    "titel": "Public Storage: Kauf von PS Canada abgeschlossen (Form 8-K)",
+    "datum": "2026-09-01"
+   }
+  },
+  {
+   "name": "Spendthrift Farm (Pferdezucht in Kentucky)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Tamara Hughes Gustavson und Eric Gustavson",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Das Paar besitzt und führt den Zuchtbetrieb für Rennpferde, den B. Wayne Hughes wieder aufgebaut hat.",
+   "quelle": {
+    "url": "https://www.spendthriftfarm.com/team/",
+    "titel": "Spendthrift Farm: Team",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Kinderkrebs-Forschung am Seattle Children’s Hospital",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "William Lawrence & Blanche Hughes Foundation",
+   "betrag": 50000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-03-29",
+   "aktion": "unklar",
+   "text": "Die Familien-Stiftung gab 50 Millionen Dollar für die Forschung gegen Krebs bei Kindern.",
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/50-million-gift-to-childrens-hospital-for-cancer-research-from-tamara-gustavson-family/",
+    "titel": "$50 million gift to children’s hospital for cancer research from Tamara Gustavson family",
+    "datum": "2024-03-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familien-Stiftung will Leukämie bei Kindern heilen und auf Dauer eine Zukunft ohne Krebs bei Kindern erreichen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/50-million-gift-to-childrens-hospital-for-cancer-research-from-tamara-gustavson-family/",
+    "titel": "$50 million gift to children’s hospital for cancer research from Tamara Gustavson family",
+    "datum": "2024-03-29"
+   }
+  },
+  {
+   "was": "Eine Gruppe um Grant Gustavson möchte das Fußball-Team Vancouver Whitecaps kaufen und nach Las Vegas holen. Das ist nur ein Angebot. Im Dezember 2026 lag laut Presse Sacramento als neuer Ort vorn.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.reviewjournal.com/sports/soccer/las-vegas-no-longer-leader-to-land-mls-whitecaps-via-relocation-report-says-3921992/",
+    "titel": "Las Vegas no longer leader to land MLS’ Whitecaps via relocation, report says",
+    "datum": "2026-12-02"
+   }
+  },
+  {
+   "was": "Die Familie will die Pferdezucht so weiterführen, wie B. Wayne Hughes sie geplant hat.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.spendthriftfarm.com/visit/",
+    "titel": "Spendthrift Farm: Visit",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie setzt vor allem auf Immobilien zum Mieten: Lagerräume und Häuser. Tamara Hughes Gustavson nennt ihre AMH-Aktien eine reine Geldanlage.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1562401/000119312526389440/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "titel": "American Homes 4 Rent: Schedule 13D von Tamara Hughes Gustavson",
+   "datum": "2026-09-11"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Wichtigste Korrektur: Die Lager-Häuser in Kanada gehören der Familie nicht mehr; Public Storage kaufte sie am 1.9.2026 (8-K). Im Quartalsbericht steht der Kauf mit 934 Millionen Dollar, weil Schulden und ein Abschlag anders gerechnet sind. Public Storage: 9,9 % gilt für den 2. März 2026. Am 19. Oktober 2026 gab es 186.843.449 Aktien; einen neuen Prozentwert hat niemand gemeldet. AMH: 5,98 % (21.470.284 Aktien, 30.6.2026) steckt in den 18,4 % und hat eine andere Rechen-Basis. Whitecaps: nur ein Angebot, kein Kauf.",
+  "gestrichen": [
+   "Zeile AMH 5,98 % von Tamara Hughes Gustavson (doppelt, steckt in 18,4 %)",
+   "67 Lager-Häuser in Kanada als heutiger Besitz (seit 1.9.2026 verkauft)"
+  ]
+ }
+}

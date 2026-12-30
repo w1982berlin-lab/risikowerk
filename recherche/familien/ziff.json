@@ -1,0 +1,58 @@
+{
+ "id": "ziff",
+ "name": "Ziff",
+ "stand": "2026-12-30",
+ "rolle": "Erben des Verlags Ziff Davis. Dirk Ziff investiert über das Family Office Ziff Capital Partners. Die Familie gibt fast nichts bekannt. Die heutige Börsen-Firma Ziff Davis trägt nur noch den Namen.",
+ "land": "US",
+ "firma": "Ziff Capital Partners",
+ "investitionen": [
+  {
+   "name": "Corner Therapeutics (Impfstoffe gegen Krebs)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Ziff Capital Partners (Dirk Ziff)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-04-18",
+   "aktion": "neu",
+   "text": "Ziff Capital Partners führte 2024 die erste große Finanzierungs-Runde an. Alle Geldgeber zusammen gaben 54 Millionen Dollar. Den Anteil von Ziff nennt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.statnews.com/2024/04/18/cancer-vaccine-startup-launches-with-54-million-spark-veteran-as-ceo/",
+    "titel": "Cancer vaccine startup launches with $54 million, Spark veteran as CEO",
+    "datum": "2024-04-18"
+   }
+  },
+  {
+   "name": "World Surf League (Surf-Wettkämpfe)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Dirk Ziff",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-04-11",
+   "aktion": "unklar",
+   "text": "Die Liga nennt Dirk Ziff ihren wichtigsten Geldgeber und Mitglied im Verwaltungsrat (Stand April 2024). Wie viel er besitzt, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.worldsurfleague.com/posts/528827/world-surf-league-welcomes-ryan-crosby-as-new-ceo",
+    "titel": "World Surf League Welcomes Ryan Crosby as New CEO",
+    "datum": "2024-04-11"
+   }
+  }
+ ],
+ "ziele": [],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Beide Quellen geöffnet. Corner Therapeutics bestätigt: Ziff Capital Partners führte die Runde an, 54 Millionen Dollar kamen von allen zusammen. World Surf League hing nur an Wikipedia; jetzt belegt eine Meldung der Liga selbst (April 2024) die Rolle von Dirk Ziff. Eine Suche zeigte einen Bericht vom Mai 2026, dass die Liga neue Geldgeber oder einen Verkauf prüft; er ließ sich nicht öffnen. Ob Ziff heute noch beteiligt ist, ist darum nicht sicher.",
+  "gestrichen": [
+   "World Surf League: Übernahme 2013 über ZoSea und Zeit als Chef 2017 (nur Wikipedia)"
+  ]
+ }
+}

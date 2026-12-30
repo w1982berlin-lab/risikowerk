@@ -1,0 +1,170 @@
+{
+ "id": "estes",
+ "name": "Estes",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter der Spedition Estes Express Lines (Virginia), 1931 von W. W. Estes gegründet. Webb Estes ist heute Präsident und leitet das Tagesgeschäft",
+ "land": "US",
+ "firma": "Estes Express Lines",
+ "investitionen": [
+  {
+   "name": "Estes Express Lines (Spedition)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Estes",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-17",
+   "aktion": "gehalten",
+   "text": "Estes ist eine private Spedition im Besitz der Familie. Nach eigenen Angaben ist sie die größte private Stückgut-Spedition in Nordamerika, mit über 300 Standorten.",
+   "quelle": {
+    "url": "https://www.freightwaves.com/news/estes-bets-56m-on-cross-border-offshore-freight-expansion",
+    "titel": "Estes bets $56M on cross-border, offshore freight expansion",
+    "datum": "2026-09-17"
+   }
+  },
+  {
+   "name": "52 Lkw-Terminals der Pleite-Firma Yellow",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Estes Express Lines",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-26",
+   "aktion": "unklar",
+   "text": "Estes kaufte 52 Terminals des insolventen Konkurrenten Yellow für 490,2 Millionen Dollar. Es zahlte die Firma. Die meisten sind schon wieder offen.",
+   "quelle": {
+    "url": "https://www.ttnews.com/articles/estes-adds-6-more-terminals",
+    "titel": "Estes Adds 6 More Terminals on Road to 14,000 Doors",
+    "datum": "2026-01-26"
+   }
+  },
+  {
+   "name": "Sechs weitere Terminals in den USA",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Estes Express Lines",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-26",
+   "aktion": "neu",
+   "text": "Anfang 2026 kaufte Estes sechs weitere Terminals von Konkurrenten, zum Beispiel in Kansas City und Lexington. Den Preis nennt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.ttnews.com/articles/estes-adds-6-more-terminals",
+    "titel": "Estes Adds 6 More Terminals on Road to 14,000 Doors",
+    "datum": "2026-01-26"
+   }
+  },
+  {
+   "name": "Ausbau für Kanada, Mexiko, Alaska und Hawaii",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Estes Express Lines",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-17",
+   "aktion": "neu",
+   "text": "Estes steckt fast 56 Millionen Dollar in Terminals und Fahrzeuge für diese Strecken. Dazu gehört ein größeres Terminal in Laredo an der Grenze zu Mexiko.",
+   "quelle": {
+    "url": "https://www.freightwaves.com/news/estes-bets-56m-on-cross-border-offshore-freight-expansion",
+    "titel": "Estes bets $56M on cross-border, offshore freight expansion",
+    "datum": "2026-09-17"
+   }
+  },
+  {
+   "name": "Key Trucking (Spedition im Nordwesten der USA)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Estes Logistics (Tochter von Estes Express Lines)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-16",
+   "aktion": "neu",
+   "text": "Die Tochterfirma übernahm Key Trucking zum Jahresanfang 2026. Der Preis ist nicht bekannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/estes-logistics-expands-key-trucking-174617609.html",
+    "titel": "Estes Logistics expands with Key Trucking acquisition",
+    "datum": "2026-02-16"
+   }
+  },
+  {
+   "name": "Elektro-Lkw und Elektro-Stapler",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "Estes Express Lines",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "In Kalifornien fahren 12 schwere Elektro-Lkw. Dazu kommen 14 elektrische Rangier-Fahrzeuge und über 340 Elektro-Stapler.",
+   "quelle": {
+    "url": "https://www.estes-express.com/sustainability/fleet",
+    "titel": "Estes: Fleet",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Estes will bis Ende 2026 auf mehr als 14.000 Lade-Tore in seinen Terminals kommen und dafür weitere Standorte kaufen.",
+   "bereich": "verkehr",
+   "jahr": 2026,
+   "quelle": {
+    "url": "https://www.ttnews.com/articles/estes-adds-6-more-terminals",
+    "titel": "Estes Adds 6 More Terminals on Road to 14,000 Doors",
+    "datum": "2026-01-26"
+   }
+  },
+  {
+   "was": "Estes will den CO2-Ausstoß senken, mit saubereren Kraftstoffen, Elektro-Fahrzeugen und Solar-Strom. Eine feste Jahreszahl nennt die Seite nicht.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.estes-express.com/sustainability/",
+    "titel": "Estes: Sustainability",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Estes will mehr Fracht nach Kanada, Mexiko und auf die Inseln fahren und richtet sich dabei auf viele Jahre ein.",
+   "bereich": "verkehr",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.freightwaves.com/news/estes-bets-56m-on-cross-border-offshore-freight-expansion",
+    "titel": "Estes bets $56M on cross-border, offshore freight expansion",
+    "datum": "2026-09-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familien-Firma denkt langfristig: Sie kauft Standorte auch in schwachen Zeiten, wenn sich eine Gelegenheit bietet.",
+  "quelle": {
+   "url": "https://www.freightwaves.com/news/estes-bets-56m-on-cross-border-offshore-freight-expansion",
+   "titel": "Estes bets $56M on cross-border, offshore freight expansion",
+   "datum": "2026-09-17"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen stimmen (490,2 Millionen Dollar für 52 Terminals, fast 56 Millionen für neue Strecken, 12 Elektro-Lkw, 14 Rangier-Fahrzeuge, über 340 Stapler). Familien-Besitz: von FreightWaves und dem Firmen-Manager bestätigt; ein Prozent-Anteil ist nirgends offiziell genannt und steht deshalb nicht hier. Ziel 14.000 Tore: Im September 2026 waren es 13.857, die Firma erwartete 14.000 bis Ende Oktober. Ob das erreicht wurde, ist nicht geprüft. Die Yellow-Terminals wurden schon vor 2026 gekauft, darum „unklar“ statt „neu“.",
+  "gestrichen": []
+ }
+}

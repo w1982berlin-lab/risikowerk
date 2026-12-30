@@ -1,0 +1,122 @@
+{
+ "id": "reyes",
+ "name": "Reyes",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Reyes Holdings, einem großen Händler für Getränke und Lebensmittel bei Chicago. Forbes nennt Duke Reyes als Chef.",
+ "land": "US",
+ "firma": "Reyes Holdings",
+ "investitionen": [
+  {
+   "name": "Reyes Holdings (Getränke und Lebensmittel)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Reyes",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-17",
+   "aktion": "unklar",
+   "text": "Die Firma gehört laut Forbes der Familie und wird von ihr geführt. Sie liefert über 1,3 Milliarden Kisten an mehr als 325.000 Kunden. Genaue Anteile sind nicht veröffentlicht.",
+   "quelle": {
+    "url": "https://www.forbes.com/companies/reyes-holdings/",
+    "titel": "Forbes: Reyes Holdings (Firmen-Profil)",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "RNDC-Geschäft in 11 US-Märkten (Wein, Spirituosen)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Reyes Beverage Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-29",
+   "aktion": "neu",
+   "text": "Reyes übernahm im Mai 2026 große Teile des Konkurrenten RNDC. Dazu gehören etwa 5.200 Mitarbeiter und mehr als 135.000 Kunden. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.vinetur.com/en/20261226114077/rndcs-collapse-accelerates-consolidation-among-us-beverage-distributors.html",
+    "titel": "RNDC’s Collapse Accelerates Consolidation Among U.S. Beverage Distributors",
+    "datum": "2026-12-26"
+   }
+  },
+  {
+   "name": "Coca-Cola-Werk in Rancho Cucamonga",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Reyes Coca-Cola Bottling",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-23",
+   "aktion": "neu",
+   "text": "Reyes baut in Kalifornien ein Abfüll-Werk mit Lager für 650 Millionen Dollar. Es soll Anfang 2027 öffnen. Das Geld kommt von der Firma.",
+   "quelle": {
+    "url": "https://www.sbsun.com/2026/06/23/reyes-coca-cola-bottling-building-600-million-plant-in-rancho-cucamonga/",
+    "titel": "Reyes Coca-Cola Bottling building $650 million plant in Rancho Cucamonga",
+    "datum": "2026-06-23"
+   }
+  },
+  {
+   "name": "Martin Brower (Lieferung für Restaurants)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Reyes Holdings",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Martin Brower gehört zu Reyes und ist nach eigenen Angaben weltweit der größte Lieferant von McDonald’s.",
+   "quelle": {
+    "url": "https://www.reyesholdings.com/",
+    "titel": "Reyes Holdings: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Das neue Coca-Cola-Werk soll Anfang 2027 öffnen und ein Vorzeige-Werk werden.",
+   "bereich": "industrie",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.sbsun.com/2026/06/23/reyes-coca-cola-bottling-building-600-million-plant-in-rancho-cucamonga/",
+    "titel": "Reyes Coca-Cola Bottling building $650 million plant in Rancho Cucamonga",
+    "datum": "2026-06-23"
+   }
+  },
+  {
+   "was": "Reyes will in den neuen Märkten von RNDC neue Mitarbeiter, Lieferanten und Kunden gewinnen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.just-drinks.com/news/reyes-beverage-rndc-assets-deal/",
+    "titel": "Reyes Beverage Group, RNDC reach agreement on assets sale",
+    "datum": "2026-03-24"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Reyes wächst durch Käufe von Händlern und den Ausbau des Sortiments: erst Bier, heute auch Wein, Spirituosen und Getränke ohne Alkohol.",
+  "quelle": {
+   "url": "https://reyesbeveragegroup.com/",
+   "titel": "Reyes Beverage Group: Startseite",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Dass die Firma der Familie gehört, steht im Forbes-Profil. Für den Getränke-Teil bestätigt es Reyes auf der eigenen Seite („family-owned“). Genaue Anteile sind nicht veröffentlicht. RNDC: Der Kauf war am 29.05.2026 fertig; der Preis ist nicht genannt. Eine zweite unabhängige Quelle für den Besitz wurde nicht gefunden.",
+  "gestrichen": []
+ }
+}

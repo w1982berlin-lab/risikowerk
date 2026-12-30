@@ -1,0 +1,219 @@
+{
+ "id": "mulliez",
+ "name": "Mulliez",
+ "stand": "2026-12-30",
+ "rolle": "Handels-Familie (Auchan, Decathlon, Leroy Merlin) mit mehr als 1.000 Mitgliedern, die ihre Firmen gemeinsam halten.",
+ "land": "FR",
+ "firma": "Elo (Auchan) / Adeo / Creadev",
+ "investitionen": [
+  {
+   "name": "Auchan (Supermärkte)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Familie Mulliez über die Holding Elo",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-08",
+   "aktion": "unklar",
+   "text": "Die Familie kontrolliert Auchan über ihre Holding. Auchan macht 32,4 Mrd. € Umsatz.",
+   "quelle": {
+    "url": "https://www.challenges.fr/classements/fortune/gerard-mulliez-et-sa-famille_26540/",
+    "titel": "Gérard Mulliez et sa famille - Challenges",
+    "datum": "2026-07-06"
+   }
+  },
+  {
+   "name": "Leroy Merlin (Baumärkte)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Familie Mulliez über die Holding Adeo",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-08",
+   "aktion": "unklar",
+   "text": "Die Baumarkt-Kette Leroy Merlin gehört über Adeo zur Familie. Weitere Ketten sind Boulanger, Kiabi und Norauto.",
+   "quelle": {
+    "url": "https://www.challenges.fr/classements/fortune/gerard-mulliez-et-sa-famille_26540/",
+    "titel": "Gérard Mulliez et sa famille - Challenges",
+    "datum": "2026-07-06"
+   }
+  },
+  {
+   "name": "Decathlon (Sport)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Familie Mulliez",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-17",
+   "aktion": "unklar",
+   "text": "Decathlon verkauft in 82 Märkten an 1.902 Standorten. Challenges zählt die Kette zu den Firmen der Familie Mulliez.",
+   "quelle": {
+    "url": "https://www.modaes.com/global/back-stage/decathlon-from-9999-francs-to-207-billion-euros-half-a-century-of-making-sports-accessible-to-everyone",
+    "titel": "Decathlon: From 9,999 Francs to €20.7 Billion in 50 Years of Democratizing Sport",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "72 Auchan-Supermärkte",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Auchan",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-26",
+   "aktion": "reduziert",
+   "text": "Auchan verkauft 72 Supermärkte an die Gruppe hinter Intermarché. Die Läden wechseln in Wellen von Ende September 2026 bis April 2027; ganz abgeschlossen ist es also noch nicht. 167 weitere behält Auchan und führt sie unter fremder Marke.",
+   "quelle": {
+    "url": "https://rmc.bfmtv.com/conso/alimentation/grande-distribution/supermarches-auchan-transformes-en-intermarche-voici-les-dates-de-changement-d-enseigne-par-ville_AN-202608260515.html",
+    "titel": "Supermarchés Auchan transformés en Intermarché: voici les dates de changement d’enseigne par ville",
+    "datum": "2026-08-26"
+   }
+  },
+  {
+   "name": "Krëfel (Elektro-Läden, Belgien)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "BE",
+   "art": "firma",
+   "ueber": "Boulanger (Familie Mulliez)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-03",
+   "aktion": "aufgestockt",
+   "text": "Krëfel bekommt 72,8 Mio. € neues Kapital von den Eigentümern. Die Kette gehört Boulanger, einer Firma der Familie, und macht Verlust.",
+   "quelle": {
+    "url": "https://www.rtbf.be/article/en-difficulte-depuis-des-annees-krefel-est-recapitalisee-par-la-famille-mulliez-de-73-millions-d-euros-11752109",
+    "titel": "En difficulté depuis des années, Krëfel est recapitalisée par la famille Mulliez de 73 millions d’euros",
+    "datum": "2026-07-03"
+   }
+  },
+  {
+   "name": "Creadev: Gesundheit",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "FR",
+   "art": "fonds",
+   "ueber": "Creadev (Investment-Firma der Familie)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Creadev hat 600 Mio. € in 8 Gesundheits-Firmen gesteckt (Summe über mehrere Jahre).",
+   "quelle": {
+    "url": "https://www.creadev.com/",
+    "titel": "CREADEV",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Creadev: Ernährung",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "fonds",
+   "ueber": "Creadev (Investment-Firma der Familie)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Creadev hat 450 Mio. € in 14 Firmen für Lebensmittel gesteckt (Summe über mehrere Jahre).",
+   "quelle": {
+    "url": "https://www.creadev.com/",
+    "titel": "CREADEV",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Creadev: Klima",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "FR",
+   "art": "fonds",
+   "ueber": "Creadev (Investment-Firma der Familie)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Creadev hat 60 Mio. € in 4 Klima-Firmen gesteckt (Summe über mehrere Jahre).",
+   "quelle": {
+    "url": "https://www.creadev.com/",
+    "titel": "CREADEV",
+    "datum": ""
+   }
+  },
+  {
+   "name": "SHFC / FCA Fertilisants (Dünger)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Creadev",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "neu",
+   "text": "Creadev kaufte im Juli 2026 die Mehrheit an der Dünger-Gruppe SHFC aus den Ardennen.",
+   "quelle": {
+    "url": "https://www.lerevenu.com/regions/grand-est/creadev-prend-le-controle-du-groupe-ardennais-de-f/",
+    "titel": "Creadev devient majoritaire dans SHFC (FCA Fertilisants)",
+    "datum": "2026-10-01"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Creadev will die führenden Firmen von morgen in Gesundheit, Ernährung und Klima aufbauen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.creadev.com/",
+    "titel": "CREADEV",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Auchan will sich in Frankreich auf seine großen Hypermärkte konzentrieren.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://actu.fr/societe/72-supermarches-auchan-vont-devenir-des-intermarche-la-liste-de-tous-les-magasins-concernes-partout-en-france_64345886.html",
+    "titel": "72 supermarchés Auchan vont devenir des Intermarché",
+    "datum": "2026-06-02"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Creadev steckt jedes Jahr bis zu 250 Mio. € in 5 bis 10 Firmen in Europa, Afrika und den USA.",
+  "quelle": {
+   "url": "https://www.creadev.com/",
+   "titel": "CREADEV",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, MSN-Datenlink zu Krëfel ersetzt (RTBF). 72 Supermärkte: Der Verkauf ist beschlossen und läuft seit Ende September 2026 in Wellen; die letzte Welle kommt im Frühjahr 2027. Belege für jede einzelne Übergabe gibt es hier nicht. Creadev: 600, 450 und 60 Mio. € sind Summen über mehrere Jahre, darum nur im Text. Die Angaben von Creadev haben kein Datum.",
+  "gestrichen": [
+   "Creadev: Beträge 600, 450 und 60 Mio. € (Summen über mehrere Jahre)"
+  ]
+ }
+}

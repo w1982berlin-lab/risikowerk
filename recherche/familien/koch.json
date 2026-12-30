@@ -1,0 +1,258 @@
+{
+ "id": "koch",
+ "name": "Koch",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Koch Inc., einem der größten privaten Konzerne der USA. Charles Koch ist Vorsitzender und Co-Chef, Chase Koch leitet den Bereich Partnerschaften.",
+ "land": "US",
+ "firma": "Koch Inc.",
+ "investitionen": [
+  {
+   "name": "Koch Inc. (Industrie, Energie, Papier, Software)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Julia Koch und Kinder (Teil der Familie)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 42,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Julia Koch und ihre Kinder erbten 2019 laut Forbes einen Anteil von 42 % am Familien-Konzern. Koch selbst veröffentlicht keine Anteile. Der Anteil von Charles Koch steht nicht in dieser Quelle.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/julia-koch/",
+    "titel": "Forbes: Julia Koch & family",
+    "datum": "2026-09-15"
+   }
+  },
+  {
+   "name": "BSE Global (Basketball: Brooklyn Nets, New York Liberty)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Julia Koch und Kinder (Teil der Familie)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 15,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "2024 kaufte dieser Teil der Familie 15 % der Firma hinter den Klubs. Laut Forbes zahlten sie dafür fast 700 Millionen Dollar.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/julia-koch/",
+    "titel": "Forbes: Profil von Julia Koch",
+    "datum": null
+   }
+  },
+  {
+   "name": "New York Giants (Football)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Julia Koch und Kinder (Teil der Familie)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 10,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "2025 kaufte die Familie 10 % vom Football-Klub. Laut Forbes wurde der ganze Klub dabei mit mehr als 10 Milliarden Dollar bewertet.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/julia-koch/",
+    "titel": "Forbes: Profil von Julia Koch",
+    "datum": null
+   }
+  },
+  {
+   "name": "Getty Images (Bilder)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Koch Equity Development (Koch Inc.)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "unklar",
+   "text": "Getty Images ordnet im Insolvenz-Verfahren seine Schulden und soll von der Börse gehen. Koch und die Familie Getty wollen zusammen bis zu 533 Millionen Dollar geben. Die EU stimmte im Dezember 2026 zu. Das Geld ist zugesagt, der Abschluss ist nicht belegt. Kochs Teil ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.law360.com/articles/2563670/eu-oks-getty-images-koch-backed-go-private-deal-in-ch-11",
+    "titel": "EU OKs Getty Images' Koch-Backed Go-Private Deal In Ch. 11",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "Infor (Firmen-Software)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Koch Inc. (früher Koch Industries)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2020-04-07",
+   "aktion": "unklar",
+   "text": "Koch übernahm 2020 auch den Rest des Software-Hauses Infor. Dieser Teil gehörte vorher Golden Gate Capital. Die Firma zahlte, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://www.dutchitleaders.nl/news/155421/koch-industries-rondt-overname-infor-af",
+    "titel": "Koch Industries rondt overname Infor af",
+    "datum": "2020-04-07"
+   }
+  },
+  {
+   "name": "Dünger-Werk Iowa Fertilizer",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Koch Ag & Energy Solutions (Koch Inc.)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-08-29",
+   "aktion": "unklar",
+   "text": "Koch kaufte 2024 das große Dünger-Werk in Wever, Iowa, von OCI Global für 3,6 Milliarden Dollar. Die Firma zahlte.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/koch-completes-controversial-3-6-173442326.html",
+    "titel": "Koch completes controversial $3.6 billion purchase of Iowa Fertilizer Co. plant",
+    "datum": "2024-08-30"
+   }
+  },
+  {
+   "name": "Edged (Rechenzentren)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Koch Real Estate Investments (Koch Inc.)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Koch hat die Firma Edged gegründet. Sie baut Rechenzentren für große Technik-Konzerne, zum Beispiel in Atlanta, Chicago, Dallas und Kansas City.",
+   "quelle": {
+    "url": "https://www.kochinc.com/news/koch-s-meaningful-investments-of-2025",
+    "titel": "5 Meaningful Koch Investments in 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Amherst Group (Immobilien)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Koch Real Estate Investments (Koch Inc.)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-11-05",
+   "aktion": "aufgestockt",
+   "text": "Koch stockte 2025 seinen Anteil auf und ist jetzt der größte institutionelle Aktionär des Immobilien-Hauses Amherst. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/koch-real-estate-investments-expands-153000665.html",
+    "titel": "Koch Real Estate Investments Expands Strategic Partnership with The Amherst Group",
+    "datum": "2025-11-05"
+   }
+  },
+  {
+   "name": "Orderful (Software für Lieferketten)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Koch Disruptive Technologies (Koch Inc.)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-29",
+   "aktion": "unklar",
+   "text": "Der Start-up-Arm von Koch führte 2026 eine Finanzierung über 35 Millionen Dollar an. Wie viel davon Koch gab, ist nicht genannt.",
+   "quelle": {
+    "url": "https://pulse2.com/orderful-raises-35-million-series-c-to-grow-ai-native-edi-infrastructure/",
+    "titel": "Orderful Raises $35 Million Series C To Grow AI-Native EDI Infrastructure",
+    "datum": "2026-06-29"
+   }
+  },
+  {
+   "name": "Musik-Viertel „Somewhere District“ in Wichita",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Movement Musick (gemeinnützige Firma von Chase Koch)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-08",
+   "aktion": "unklar",
+   "text": "Chase Kochs Organisation will etwa 20 Acres in der Innenstadt für 346 Millionen Dollar umbauen. Die Stadt gab dafür 12 Millionen Dollar Steuer-Nachlass. Das Projekt ist geplant.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/politics/articles/wichita-city-council-oks-deal-225448116.html",
+    "titel": "Wichita City Council OKs deal with Chase Koch’s music org",
+    "datum": "2026-12-08"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Koch steckt 90 % des Gewinns wieder in die eigene Firma.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kochinc.com/about",
+    "titel": "Koch: About Us",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Koch will dort investieren, wo die eigenen Fähigkeiten helfen, egal in welcher Branche.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kochinc.com/news/koch-s-meaningful-investments-of-2025",
+    "titel": "5 Meaningful Koch Investments in 2025",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Charles Koch will einen dauernden Kreislauf aus Wachstum und neuen Ideen. Fehler gehören für ihn dazu.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kochinc.com/news/charles-and-chase-koch-all-in-podcast-appearance",
+    "titel": "Charles Koch and Chase Koch Share the Principles Driving One of America’s Largest Private Companies",
+    "datum": "2026-05-29"
+   }
+  },
+  {
+   "was": "Chase Kochs Organisation will die Innenstadt von Wichita zu einem Musik-Viertel machen.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.yahoo.com/news/politics/articles/wichita-city-council-oks-deal-225448116.html",
+    "titel": "Wichita City Council OKs deal with Chase Koch’s music org",
+    "datum": "2026-12-08"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie nimmt wenig Geld heraus und denkt lang. Koch kauft Firmen, bei denen das eigene Können Mehrwert bringt, von Papier bis Software.",
+  "quelle": {
+   "url": "https://www.kochinc.com/news/koch-s-meaningful-investments-of-2025",
+   "titel": "5 Meaningful Koch Investments in 2025",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die 42 % stehen auch im Forbes-Profil; Koch selbst veröffentlicht keine Anteile. Getty Images ist seit 21.10.2026 in einem Insolvenz-Verfahren (Chapter 11); die alten Aktien sollen nach dem Plan nichts bekommen, darum kein Börsen-Kürzel mehr. Laut Überschrift im Wall Street Journal (24.12.2026, Text gesperrt) ist der Weg für den Kauf frei; ein Abschluss ist nicht belegt. Infor: die alte Zeile von 2016 durch die ganze Übernahme von 2020 ersetzt. BSE Global und New York Giants nachgetragen und im Forbes-Profil gelesen (einzige Quelle).",
+  "gestrichen": [
+   "Infor: „großer Anteil“ für mehr als 2 Milliarden Dollar (2016), überholt durch die Übernahme des Rests 2020"
+  ]
+ }
+}

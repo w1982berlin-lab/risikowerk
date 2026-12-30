@@ -1,0 +1,153 @@
+{
+ "id": "jenkins",
+ "name": "Jenkins",
+ "stand": "2026-12-30",
+ "rolle": "Familie von George Jenkins († 1996), Gründer der Supermarkt-Kette Publix in Florida. Jennifer Jenkins sitzt als einziges Familien-Mitglied im Verwaltungsrat",
+ "land": "US",
+ "firma": "Publix",
+ "investitionen": [
+  {
+   "name": "Publix (Supermärkte im Südosten der USA)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familie Jenkins",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-29",
+   "aktion": "unklar",
+   "text": "Forbes schätzt: 80 % von Publix gehören Mitarbeitern und früheren Mitarbeitern, der Rest der Familie. Eine offizielle Zahl für die ganze Familie gibt es nicht.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/jenkins/",
+    "titel": "Forbes: Jenkins family",
+    "datum": "2026-06-29"
+   }
+  },
+  {
+   "name": "Publix – Aktien von Jennifer Jenkins",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Jennifer A. Jenkins",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-03",
+   "aktion": "unklar",
+   "text": "Sie meldete 7.405.188 Aktien. Das ist weniger als 1 % der Firma. Bei 853.415 davon darf sie nicht selbst entscheiden.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/81061/000008106126000041/ck0000081061-20260304.htm",
+    "titel": "Publix Super Markets: Proxy Statement 2026",
+    "datum": "2026-03-05"
+   }
+  },
+  {
+   "name": "Bonnet Springs Park (Park in Lakeland, Florida)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Carol Jenkins Barnett († 2021) und Barney Barnett",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Der große öffentliche Park wurde mit privatem Geld gebaut und ist heute geöffnet. Er war das letzte Geschenk von Carol Jenkins Barnett an die Stadt. Auch andere Spender gaben Geld.",
+   "quelle": {
+    "url": "https://www.lkldnow.com/bonnet-springs-park-announces-opening-date-oct-22/",
+    "titel": "Bonnet Springs Park Announces Opening Date: Oct. 22",
+    "datum": "2022-06-09"
+   }
+  },
+  {
+   "name": "Polk State College (neuer Campus)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Hoyt R. „Barney“ Barnett",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-04-19",
+   "aktion": "unklar",
+   "text": "2024 sagte er 3 Millionen Dollar für einen neuen Campus zu. Das Geld kommt in Raten, die letzte war für 2026 geplant.",
+   "quelle": {
+    "url": "https://www.polk.edu/news/barnett-pledges-3-million-to-polk-state-haines-city-davenport-campus/",
+    "titel": "Barnett pledges $3 million to Polk State Haines City-Davenport Campus",
+    "datum": "2024-04-19"
+   }
+  },
+  {
+   "name": "Kunst-Museum in Lakeland",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Nicholas and Ashley Barnett Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-07-12",
+   "aktion": "unklar",
+   "text": "Die Stiftung machte dem Museum 2024 eine große Spende. Es heißt jetzt Ashley Gibson Barnett Museum of Art. Der Betrag ist nicht genannt.",
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/nick-and-ashley-barnett-make-transformational-gift-to-art-museum/",
+    "titel": "Nick and Ashley Barnett make transformational gift to art museum",
+    "datum": "2024-07-12"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der Park soll das Leben in Lakeland mit Natur, Kultur, Erholung und Bildung reicher machen.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://bonnetspringspark.com/history-and-vision/",
+    "titel": "Bonnet Springs Park: History and Vision",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Barney Barnett will bessere Bildung und mehr Ausbildung für Gesundheits-Berufe in Florida, weil dort immer mehr Pflege gebraucht wird.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.polk.edu/news/barnett-pledges-3-million-to-polk-state-haines-city-davenport-campus/",
+    "titel": "Barnett pledges $3 million to Polk State Haines City-Davenport Campus",
+    "datum": "2024-04-19"
+   }
+  },
+  {
+   "was": "Nicholas Barnett will das Museum zu einer Brücke zwischen Vergangenheit und Zukunft der Stadt machen.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/nick-and-ashley-barnett-make-transformational-gift-to-art-museum/",
+    "titel": "Nick and Ashley Barnett make transformational gift to art museum",
+    "datum": "2024-07-12"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie hält weiter Publix-Aktien und spendet vor allem in der Heimat in Florida. Zu anderen Geldanlagen sagt sie öffentlich fast nichts.",
+  "quelle": {
+   "url": "https://www.forbes.com/profile/jenkins/",
+   "titel": "Forbes: Jenkins family",
+   "datum": "2026-06-29"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Jennifer Jenkins: 7.405.188 Aktien, weniger als 1 %, stimmt. Die oft genannten 11,0 % stehen nicht in dieser Datei und gehören nicht der Familie: Der Proxy-Bericht nennt als große Halter den Mitarbeiter-Plan (20,93 %), den 401(k)-Plan (8,66 %) und Tina P. Johnson (2,38 %), die Treuhänderin des 401(k)-Plans. Der Familien-Anteil ist nur eine Schätzung von Forbes. Park: Öffnungszeiten auf der eigenen Seite zeigen, dass er offen ist. Polk State College: 3 Millionen Dollar waren eine Zusage; ob die letzte Rate 2026 kam, ist nicht prüfbar.",
+  "gestrichen": [
+   "Park: „sollte im Oktober 2022 öffnen“ (veraltet)"
+  ]
+ }
+}

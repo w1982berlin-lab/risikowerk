@@ -1,0 +1,56 @@
+{
+ "id": "du_pont",
+ "name": "Du Pont",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie des Chemie-Konzerns DuPont. Heute ist vor allem die Longwood Foundation sichtbar: Eleuthère I. du Pont leitet sie, weitere Mitglieder der Familie sitzen in der Leitung. Andere Stiftungen mit dem Namen duPont führen heute fremde Fachleute.",
+ "land": "US",
+ "firma": "Longwood Foundation",
+ "investitionen": [
+  {
+   "name": "Longwood Foundation (Hilfe für Vereine in Delaware)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Longwood Foundation",
+   "betrag": 44102799,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-09-30",
+   "aktion": "unklar",
+   "text": "Die Stiftung gab im Geschäftsjahr 2025 rund 44,1 Millionen Dollar für ihre Zwecke aus. Sie besaß rund 1,02 Milliarden Dollar. Gegründet hat sie Pierre S. du Pont.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/510066734",
+    "titel": "Longwood Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Longwood Foundation will gemeinnützige Vereine in Delaware und rund um Kennett Square stärker machen.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://longwoodfoundation.org/mission/",
+    "titel": "Longwood Foundation – Mission",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Nur die Longwood Foundation wird noch von der Familie geführt (Präsident und Vize-Präsidentin heißen du Pont); ihre Zahlen stimmen. Beim Alfred I. duPont Trust und beim Jessie Ball duPont Fund steht heute kein Mitglied mit dem Namen du Pont in der Leitung. Longwood Gardens wird von anderen geführt, dort heißen nur zwei von 18 Mitgliedern des Vorstands du Pont. Diese Zeilen sind keine Geldanlagen der Familie und wurden gestrichen.",
+  "gestrichen": [
+   "Longwood Gardens (nicht von der Familie geführt)",
+   "Landgut Granogue (Käufer war Longwood Gardens, nicht die Familie)",
+   "Nemours Children’s Health (Alfred I. duPont Trust, fremde Treuhänder)",
+   "Geldanlagen des Alfred I. duPont Trust (fremde Treuhänder)",
+   "Jessie Ball duPont Fund (fremde Treuhänder)",
+   "Ziele von Alfred I. duPont Trust, Longwood Gardens und Jessie Ball duPont Fund",
+   "Strategie (gehörte zum Alfred I. duPont Trust)"
+  ]
+ }
+}

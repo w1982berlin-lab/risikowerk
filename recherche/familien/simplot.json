@@ -1,0 +1,136 @@
+{
+ "id": "simplot",
+ "name": "Simplot",
+ "stand": "2026-12-30",
+ "rolle": "Eigentümerfamilie des Lebensmittel- und Agrarkonzerns J.R. Simplot aus Idaho, bekannt für Pommes frites. Scott Simplot leitet den Verwaltungsrat, auch Ted, J.D. und Gay Simplot sitzen darin.",
+ "land": "US",
+ "firma": "J.R. Simplot Company",
+ "investitionen": [
+  {
+   "name": "J.R. Simplot Company",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Simplot",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Die Firma gehört der Familie und ist seit 1929 in privatem Besitz. Sie hat mehr als 18.000 Beschäftigte. Zu ihr gehören Kartoffelprodukte, Dünger und Viehzucht.",
+   "quelle": {
+    "url": "https://www.simplot.com/about",
+    "titel": "J.R. Simplot Company: About",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Clarebout Potatoes",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "BE",
+   "art": "firma",
+   "ueber": "J.R. Simplot Company (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-11-06",
+   "aktion": "neu",
+   "text": "Simplot hat den Kauf des belgischen Herstellers von Pommes frites abgeschlossen, gemeldet am 6. November 2025. Damit kamen fünf Standorte dazu. Simplot zahlte, der Preis blieb geheim.",
+   "quelle": {
+    "url": "https://www.capitalpress.com/2025/11/06/simplot-completes-clarebout-potatoes-acquisition/",
+    "titel": "Simplot completes Clarebout Potatoes acquisition (Capital Press)",
+    "datum": "2025-11-06"
+   }
+  },
+  {
+   "name": "JUMP in Boise",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "J.R. Simplot Foundation (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Das Kreativ- und Veranstaltungszentrum gehört der Firma JUMP LLC. Sie ist zu 100 Prozent im Besitz der Stiftung und wird von ihr bezahlt.",
+   "quelle": {
+    "url": "https://jumpboise.org/about",
+    "titel": "About JUMP",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Lizenz für Gen-Bearbeitung bei Pflanzen",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "sonstiges",
+   "ueber": "J.R. Simplot Company (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2018-08-06",
+   "aktion": "unklar",
+   "text": "Simplot erwarb 2018 Rechte an einer Technik, mit der man das Erbgut von Pflanzen gezielt ändert. Die Rechte kamen von DowDuPont und dem Broad Institute. Ob sie heute noch genutzt werden, ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.seattletimes.com/business/idaho-agribusiness-lands-gene-editing-licensing-rights/",
+    "titel": "Idaho agribusiness lands gene-editing licensing rights (Seattle Times)",
+    "datum": "2018-08-06"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Simplot will bis 2030 je Tonne Ware 15 Prozent weniger Energie, 15 Prozent weniger Frischwasser und 20 Prozent weniger CO2 brauchen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.simplot.com/sustainability/planet/4sight2030",
+    "titel": "J.R. Simplot Company: 4Sight 2030",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Lebensmittelwerke sollen bis 2030 keinen Abfall mehr auf Deponien bringen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.simplot.com/sustainability/planet/4sight2030",
+    "titel": "J.R. Simplot Company: 4Sight 2030",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Simplot will helfen, eine wachsende Weltbevölkerung zu ernähren.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.simplot.com/sustainability",
+    "titel": "J.R. Simplot Company: Sustainability",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Firma ist in privatem Besitz. Mit dem Kauf von Clarebout bekam sie eigene Werke für Kartoffelprodukte in Europa.",
+  "quelle": {
+   "url": "https://www.capitalpress.com/2025/11/06/simplot-completes-clarebout-potatoes-acquisition/",
+   "titel": "Simplot completes Clarebout Potatoes acquisition (Capital Press)",
+   "datum": "2025-11-06"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Clarebout: Abschluss durch zwei Quellen bestätigt (boerenbusiness.nl meldete ihn schon am 31.10.2025). Dieselbe Seite meldete am 08.09.2026, dass Clarebout das Werk in Moeskroen schließen will. Micron war eine Anlage des Gründers von 1980; ein heutiger Anteil der Familie ist nicht belegt, deshalb zählt sie nicht als Investition. Die Lizenz für Gen-Bearbeitung ist von 2018, die heutige Nutzung ist nicht belegt.",
+  "gestrichen": [
+   "Micron Technology: nur Geschichte (40 % im Jahr 1980, 3,6 % im September 2000), kein heutiger Anteil belegt",
+   "Lizenz für Gen-Bearbeitung: Bereich Gesundheit, richtig ist Technik (es geht um Pflanzen)",
+   "Strategie: „seit 1929“ stand nicht in der Quelle der Strategie"
+  ]
+ }
+}

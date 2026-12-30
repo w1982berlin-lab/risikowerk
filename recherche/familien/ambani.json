@@ -1,0 +1,231 @@
+{
+ "id": "ambani",
+ "name": "Ambani",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Reliance (Energie, Handel, Mobilfunk). Mukesh Ambani ist Chairman. Isha Ambani führt den Handel, Akash Ambani die Technik und Anant Ambani die Energie.",
+ "land": "IN",
+ "firma": "Reliance Industries",
+ "investitionen": [
+  {
+   "name": "Reliance Industries",
+   "ticker": "RELIANCE.NS",
+   "bereich": "energie",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Gründerfamilie und ihre Firmen (Promoter-Gruppe)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 50.44,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Familie und ihre Firmen halten zusammen 50,44 % von Reliance. Mukesh Ambani persönlich hält direkt nur 0,12 %.",
+   "quelle": {
+    "url": "https://www.indiaipo.in/news/detail/ril-shareholding-did-you-know-mukesh-ambani-nita-ambani-children-own-just-012-stake-each-in-reliance-industries",
+    "titel": "RIL shareholding: Did you know Mukesh Ambani, Nita Ambani, children own just 0.12% stake each",
+    "datum": "2026-12-19"
+   }
+  },
+  {
+   "name": "Jio Platforms (Mobilfunk und Internet)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Reliance-Gruppe (Promoter-Gruppe)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-27",
+   "aktion": "unklar",
+   "text": "Jio ging im Oktober 2026 an die Börse und nahm 301,88 Milliarden Rupien ein. Danach hält die Reliance-Gruppe 64,48 %.",
+   "quelle": {
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/jio-platforms-lists-after-16-52-times-subscription-what-it-means-for-reliance-industries-stock/70428571",
+    "titel": "Jio Platforms lists after 16.52 times subscription",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "name": "KI- und Daten-Infrastruktur in Indien",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Reliance Industries und Jio",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-03",
+   "aktion": "unklar",
+   "text": "Reliance und Jio kündigten an, in sieben Jahren rund 109,8 Milliarden Dollar in KI und Daten-Infrastruktur zu stecken. Das ist ein Plan der Firmen, noch keine fertige Ausgabe.",
+   "quelle": {
+    "url": "https://www.inventiva.co.in/trends/adani-is-seeking-1-5-billion-for-data-centres-reliances-110-billion-ai-push-and-indias-race-for-digital-infrastructure/",
+    "titel": "Adani Is Seeking $1.5 Billion For Data Centres, Reliance's $110 Billion AI Push",
+    "datum": "2026-11-03"
+   }
+  },
+  {
+   "name": "Rechenzentrum in Jamnagar für Meta",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Reliance Industries",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-03",
+   "aktion": "unklar",
+   "text": "Reliance baut in Jamnagar ein KI-Rechenzentrum. Meta (Facebook) will es mieten.",
+   "quelle": {
+    "url": "https://www.inventiva.co.in/trends/adani-is-seeking-1-5-billion-for-data-centres-reliances-110-billion-ai-push-and-indias-race-for-digital-infrastructure/",
+    "titel": "Adani Is Seeking $1.5 Billion For Data Centres, Reliance's $110 Billion AI Push",
+    "datum": "2026-11-03"
+   }
+  },
+  {
+   "name": "Fabriken für Solarmodule und Batterien in Jamnagar",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Reliance Industries",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-19",
+   "aktion": "unklar",
+   "text": "Reliance baut in Jamnagar große Fabriken für grüne Energie. Dort wurden schon Solarmodule mit fast 1 Gigawatt Leistung hergestellt.",
+   "quelle": {
+    "url": "https://www.livemint.com/market/stock-market-news/reliance-agm-2026-live-updates-mukesh-ambani-speech-jio-ipo-reliance-retail-ai-new-energy-ril-share-price-19-june-2026-11781844327221.html",
+    "titel": "Reliance AGM 2026 Highlights",
+    "datum": "2026-06-19"
+   }
+  },
+  {
+   "name": "Network18 (Nachrichten und TV)",
+   "ticker": "NETWORK18.NS",
+   "bereich": "medien",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Reliance Industries",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-23",
+   "aktion": "gehalten",
+   "text": "Reliance übernahm am 23. Dezember 2026 die 50,94 % am Medienhaus Network18 direkt. Vorher lagen sie bei sechs Firmen der gleichen Gruppe.",
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/reliance-industries-directlyacquires50-94-stake-in-network18-through-rs-1779-crore-block-deal/articleshow/136987832.cms",
+    "titel": "Promoter entities transfer 50.94% stake in Network18 to Reliance Industries",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Jio Financial Services (Finanzfirma)",
+   "ticker": "JIOFIN.NS",
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Gründerfamilie und ihre Firmen (Promoter-Gruppe)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 50.98,
+   "stichtag": "2026-10-30",
+   "aktion": "aufgestockt",
+   "text": "Zwei Firmen der Promoter-Gruppe bekamen am 30. Oktober 2026 je 125 Millionen neue Aktien. Dadurch stieg der Anteil der ganzen Gruppe von 49,13 % auf 50,98 %.",
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/markets/jio-financial-services-promoter-holding-rises-to-5098-after-25-crore-share-allotment/article71644488.ece",
+    "titel": "Jio Financial Services allots 25 crore shares; promoter holding rises to 50.98%",
+    "datum": "2026-10-30"
+   }
+  },
+  {
+   "name": "Spenden über die Reliance Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Mukesh Ambani und Familie, Reliance Foundation",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Laut Hurun-Liste gab die Familie im Geschäftsjahr bis März 2026 über die Reliance Foundation 6,2 Milliarden Rupien (620 Crore). Am meisten ging in Umwelt (283 Crore). Das ist eine Schätzung aus der Presse. Wie viel davon Geld der Firma ist, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.livemint.com/companies/people/top-10-names-edelgive-hurun-india-philanthropy-list-2026-from-shiv-nadar-family-gautam-adani-to-bajaj-11795685535304.html",
+    "titel": "Top 10 names: EdelGive Hurun India Philanthropy List 2026",
+    "datum": "2026-11-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Reliance will bis 2035 klimaneutral werden (netto null CO2).",
+   "bereich": "klima",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://www.ril.com/",
+    "titel": "Reliance Industries Limited – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Reliance will im KI-Geschäft in Indien führend sein und KI für jeden Inder anbieten.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.livemint.com/market/stock-market-news/reliance-agm-2026-highlights-jio-ipo-roadmap-ai-vision-new-energy-and-other-key-announcements-from-rils-49th-agm-11781858079175.html",
+    "titel": "Reliance AGM 2026: Jio IPO roadmap, AI vision and other key announcements from RIL's 49th AGM",
+    "datum": "2026-06-19"
+   }
+  },
+  {
+   "was": "Reliance will bis 2032 Waren für 125 bis 150 Milliarden Dollar exportieren.",
+   "bereich": "industrie",
+   "jahr": 2032,
+   "quelle": {
+    "url": "https://www.livemint.com/market/stock-market-news/reliance-agm-2026-highlights-jio-ipo-roadmap-ai-vision-new-energy-and-other-key-announcements-from-rils-49th-agm-11781858079175.html",
+    "titel": "Reliance AGM 2026: Jio IPO roadmap, AI vision and other key announcements from RIL's 49th AGM",
+    "datum": "2026-06-19"
+   }
+  },
+  {
+   "was": "Die Batteriefabrik soll auf 120 Gigawattstunden pro Jahr wachsen.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.livemint.com/market/stock-market-news/reliance-agm-2026-live-updates-mukesh-ambani-speech-jio-ipo-reliance-retail-ai-new-energy-ril-share-price-19-june-2026-11781844327221.html",
+    "titel": "Reliance AGM 2026 Highlights",
+    "datum": "2026-06-19"
+   }
+  },
+  {
+   "was": "Bis 2030 sollen alle Kunden von Jio das schnelle 5G-Netz nutzen.",
+   "bereich": "technik",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.financialexpress.com/business/industry-reliance-agm-2026-live-updates-mukesh-ambani-jio-ipo-ai-strategy-reliance-listing-plan-latest-update-4271350/",
+    "titel": "Reliance AGM 2026 Live Updates",
+    "datum": "2026-06-19"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Ambani baut große Netze und Fabriken selbst auf und bietet dann sehr günstige Preise für viele Kunden an. Nach dem Mobilfunk soll das jetzt mit KI klappen.",
+  "quelle": {
+   "url": "https://www.inventiva.co.in/trends/adani-is-seeking-1-5-billion-for-data-centres-reliances-110-billion-ai-push-and-indias-race-for-digital-infrastructure/",
+   "titel": "Adani Is Seeking $1.5 Billion For Data Centres, Reliance's $110 Billion AI Push",
+   "datum": "2026-11-03"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die 6 Investitionen, 4 Ziele und die Strategie aus der Personen-Datei von Mukesh Ambani stimmen mit ihr und mit den Quellen überein. Einzige Änderung: Die 64,48 % an Jio und 50,94 % an Network18 hält die Firma Reliance, nicht die Familie; sie stehen nur noch im Text. Jio Financial: 50,98 % nach 49,13 %, neue Aktien am 30.10.2026 zugeteilt, bestätigt. 5G-Ziel bis 2030 bestätigt. 50,44 % und 50,98 % sind Anteile der ganzen Gründergruppe, nicht einzelner Personen.",
+  "gestrichen": [
+   "Jio Platforms und Network18: Prozentzahl als Anteil der Familie",
+   "Spenden: 6,2 Milliarden Rupien als eigener Betrag der Familie (Schätzung, Geld der Firma nicht getrennt)"
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "albrecht_nord",
+ "name": "Albrecht (Aldi Nord)",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Aldi Nord. Sie ist sehr verschwiegen und zeigt fast nichts von ihrem Geld.",
+ "land": "DE",
+ "firma": "Aldi Nord",
+ "investitionen": [
+  {
+   "name": "Aldi Nord (Supermärkte)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Familien Albrecht (Aldi Nord)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Nach der Trennung 1961 übernahm Theo Albrecht den Norden, daraus wurde Aldi Nord. Wie die Anteile heute verteilt sind, ist hier nicht belegt.",
+   "quelle": {
+    "url": "https://www.businessinsider.de/wirtschaft/aldi-nord-und-aldi-sued-das-steckt-hinter-der-legendaeren-trennung/",
+    "titel": "Aldi Nord und Aldi Süd: Das steckt hinter der legendären Trennung",
+    "datum": "2026-10-23"
+   }
+  },
+  {
+   "name": "Trader Joe's (Supermärkte, USA)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Aldi Nord",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-23",
+   "aktion": "unklar",
+   "text": "Die US-Kette Trader Joe's gehört zu Aldi Nord. Die Aldi-Läden in den USA gehören dagegen Aldi Süd.",
+   "quelle": {
+    "url": "https://www.supermarketnews.com/grocery-operations/trader-joe-s-aldi-have-different-ways-to-bring-in-traffic",
+    "titel": "Trader Joe's, Aldi have different ways to bring in traffic",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "name": "Aldi Spanien (Ausbau)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "Aldi Nord",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-23",
+   "aktion": "aufgestockt",
+   "text": "Aldi Nord hat in Spanien jetzt 520 Läden, in vier Jahren kamen fast 150 dazu. Auch das Lager in Pinto wurde vergrößert. Die Firma zahlt.",
+   "quelle": {
+    "url": "https://www.esmmagazine.com/retail/aldi-nord-closes-out-the-year-with-520-stores-9000-employees-in-spain-328723",
+    "titel": "Aldi Nord Closes 2026 With 520 Stores, 9,000+ Jobs In Spain",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Aldi Frankreich",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Aldi Nord",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-15",
+   "aktion": "gehalten",
+   "text": "Aldi Nord bestreitet Berichte über einen Verkauf der 1.300 Läden in Frankreich. 2020 kaufte die Firma dort 547 Leader-Price-Läden für über 700 Mio. €.",
+   "quelle": {
+    "url": "https://www.bfmtv.com/economie/entreprises/aldi-va-t-il-se-separer-de-ses-1-300-magasins-en-france-le-distributeur-allemand-dement-et-evoque-des-informations-fausses_AD-202601150477.html",
+    "titel": "Aldi va-t-il se séparer de ses 1.300 magasins en France?",
+    "datum": "2026-01-15"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Aldi Nord will langfristig in Frankreich bleiben und dort besser werden und wachsen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.bfmtv.com/economie/entreprises/aldi-va-t-il-se-separer-de-ses-1-300-magasins-en-france-le-distributeur-allemand-dement-et-evoque-des-informations-fausses_AD-202601150477.html",
+    "titel": "Aldi va-t-il se séparer de ses 1.300 magasins en France?",
+    "datum": "2026-01-15"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen stimmen. Aldi Nord veröffentlicht keine Anteile der Familie; darum steht nirgends ein Prozentwert. Ausbau und Käufe zahlt die Firma. Verwechslung mit Aldi Süd ausgeschlossen: Trader Joe’s gehört zu Aldi Nord, die Aldi-Läden in den USA zu Aldi Süd.",
+  "gestrichen": []
+ }
+}

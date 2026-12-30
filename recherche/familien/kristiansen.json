@@ -1,0 +1,248 @@
+{
+ "id": "kristiansen",
+ "name": "Kirk Kristiansen",
+ "stand": "2026-12-30",
+ "rolle": "Gründer-Familie von LEGO in vierter Generation. Thomas Kirk Kristiansen führt den Verwaltungsrat der Familien-Holding KIRKBI.",
+ "land": "DK",
+ "firma": "KIRKBI A/S",
+ "investitionen": [
+  {
+   "name": "LEGO Group",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DK",
+   "art": "firma",
+   "ueber": "KIRKBI (Familie Kirk Kristiansen)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 75,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "KIRKBI besitzt 75 % von LEGO, die LEGO-Stiftung 25 %. Der Umsatz lag 2025 bei 83,5 Milliarden Kronen.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/media/gswo5piy/kirkbi_annual-report_2025.pdf",
+    "titel": "KIRKBI Annual Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Merlin Entertainments (LEGOLAND-Parks)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "KIRKBI (Familie Kirk Kristiansen)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 47.5,
+   "stichtag": "2026-12-11",
+   "aktion": "gehalten",
+   "text": "KIRKBI hält 47,5 %. Im Dezember 2026 vereinbarte die LEGO Holding von KIRKBI den Kauf der übrigen 52,5 %. Behörden müssen noch zustimmen, der Abschluss ist für das erste Halbjahr 2027 geplant. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/press-releases/2026/lego-brand-owner-announces-agreement-to-acquire-merlin-entertainments/",
+    "titel": "LEGO brand owner announces agreement to acquire Merlin Entertainments",
+    "datum": "2026-12-11"
+   }
+  },
+  {
+   "name": "Weltweites Anlage-Vermögen",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "DK",
+   "art": "fonds",
+   "ueber": "KIRKBI Investment Management",
+   "betrag": 81000000000,
+   "waehrung": "DKK",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "So viel waren die Geldanlagen von KIRKBI Ende 2025 wert: 81 Milliarden Kronen in Firmen-Anteilen, Anleihen und Immobilien. KIRKBI gehört der Familie. LEGO, Merlin und die Klima-Firmen sind hier nicht dabei.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/media/gswo5piy/kirkbi_annual-report_2025.pdf",
+    "titel": "KIRKBI Annual Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "KIRKBI Climate (Klima-Firmen)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "DK",
+   "art": "fonds",
+   "ueber": "KIRKBI Climate",
+   "betrag": 10300000000,
+   "waehrung": "DKK",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "So viel waren die Klima-Beteiligungen von KIRKBI Ende 2025 wert: 10,3 Milliarden Kronen, zum Beispiel sauberer Strom und Plastik-Kreislauf. Es ist der Wert der Anteile, keine neue Zahlung.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/media/gswo5piy/kirkbi_annual-report_2025.pdf",
+    "titel": "KIRKBI Annual Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Adapture Renewables (Solar und Speicher)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "KIRKBI Climate",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 100,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die US-Firma gehört ganz KIRKBI. Anlagen mit 364 Megawatt laufen, weitere 441 Megawatt sind im Bau.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/media/gswo5piy/kirkbi_annual-report_2025.pdf",
+    "titel": "KIRKBI Annual Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Burbo Bank Extension (Windpark im Meer)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "KIRKBI Climate",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 25,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "KIRKBI hält 25 % an dem britischen Windpark mit 258 Megawatt.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/media/gswo5piy/kirkbi_annual-report_2025.pdf",
+    "titel": "KIRKBI Annual Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Highview (Strom-Speicher)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "GB",
+   "art": "startup",
+   "ueber": "KIRKBI Climate",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "aufgestockt",
+   "text": "KIRKBI gab 2025 weiteres Geld für die Firma, die Strom mit flüssiger Luft speichert. Sie baut eine Anlage in Schottland.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/media/gswo5piy/kirkbi_annual-report_2025.pdf",
+    "titel": "KIRKBI Annual Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Tidal Vision (Ersatz für harte Chemie)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "startup",
+   "ueber": "KIRKBI Climate",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "KIRKBI hält einen kleineren Anteil an der US-Firma. Sie ersetzt schädliche Chemikalien, etwa bei der Wasser-Reinigung.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/kirkbi-climate/",
+    "titel": "KIRKBI Climate",
+    "datum": ""
+   }
+  },
+  {
+   "name": "BrainPOP (Lern-Plattform)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "firma",
+   "ueber": "KIRKBI Education",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 100,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Lern-Plattform für Schulen gehört ganz KIRKBI.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/kirkbi-education/",
+    "titel": "KIRKBI Education",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Epic Games (Computerspiele)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "KIRKBI (Familie Kirk Kristiansen)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "KIRKBI ist an Epic Games beteiligt, dem Hersteller des Spiels Fortnite. Die Höhe der Beteiligung ist hier nicht genannt.",
+   "quelle": {
+    "url": "https://www.kirkbi.com/media/gswo5piy/kirkbi_annual-report_2025.pdf",
+    "titel": "KIRKBI Annual Report 2025",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "KIRKBI will bis 2030 bis zu 10 Milliarden Kronen zusätzlich in Lösungen für das Klima stecken.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.kirkbi.com/kirkbi-climate/",
+    "titel": "KIRKBI Climate",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Merlin mit den LEGOLAND-Parks soll in der ersten Hälfte 2027 ganz zu LEGO Holding gehören, wenn die Behörden zustimmen.",
+   "bereich": "konsum",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.kirkbi.com/press-releases/2026/lego-brand-owner-announces-agreement-to-acquire-merlin-entertainments/",
+    "titel": "LEGO brand owner announces agreement to acquire Merlin Entertainments",
+    "datum": "2026-12-11"
+   }
+  },
+  {
+   "was": "Kinder sollen durch bessere Lern-Angebote gern lernen und sich gut entwickeln.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kirkbi.com/kirkbi-education/",
+    "titel": "KIRKBI Education",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "KIRKBI legt Geld langfristig und breit gestreut an. Das soll sichern, dass LEGO auch für kommende Generationen in der Familie bleibt.",
+  "quelle": {
+   "url": "https://www.kirkbi.com/about-us/kirkbi-investment-management/",
+   "titel": "KIRKBI Investment Management",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 81 Milliarden Kronen sind der Wert der Geldanlagen Ende 2025, 10,3 Milliarden der Wert der Klima-Sparte; beide gehören zu KIRKBI, und KIRKBI gehört der Familie (Geschäftsbericht 2025). LEGO: 75 % KIRKBI, 25 % LEGO-Stiftung. Merlin: Kauf der 52,5 % nur vereinbart, Abschluss im ersten Halbjahr 2027 erwartet. Die 10 Milliarden Kronen bis 2030 sind ein Plan. Der Anteil an Epic Games ist nicht genannt.",
+  "gestrichen": [
+   "Keine Zeile gestrichen; Stichtag und Bedeutung der 81 und 10,3 Milliarden Kronen ergänzt"
+  ]
+ }
+}

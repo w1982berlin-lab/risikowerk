@@ -1,0 +1,162 @@
+{
+ "id": "mellon",
+ "name": "Mellon",
+ "stand": "2026-12-30",
+ "rolle": "Alte Banker-Familie aus Pittsburgh. Ihr Geld half früher beim Aufbau von Alcoa und Gulf Oil. Richard A. Mellon leitet heute die Richard King Mellon Foundation",
+ "land": "US",
+ "firma": "Richard King Mellon Foundation",
+ "investitionen": [
+  {
+   "name": "Rare Ventures (Hilfe gegen seltene Krankheiten)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Richard King Mellon Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-12",
+   "aktion": "neu",
+   "text": "Die Stiftung investiert bis zu 25 Millionen Dollar. Alles gibt es nur, wenn Rare Ventures in drei Jahren feste Ziele erreicht. Wie viel schon gezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://triblive.com/news/health-now/pittsburgh-based-start-up-targets-rare-diseases-with-mellon-foundation-grant-that-could-hit-25m/",
+    "titel": "Pittsburgh-based start-up targets rare diseases with RK Mellon Foundation grant that could hit $25M",
+    "datum": "2026-08-12"
+   }
+  },
+  {
+   "name": "InnSight Technology (Augen-Test mit Tränen)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Richard King Mellon Foundation",
+   "betrag": 515000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-30",
+   "aktion": "neu",
+   "text": "Die Stiftung investierte 515.000 Dollar. Der Test soll trockene Augen und später auch Diabetes erkennen helfen.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/richard-king-mellon-foundation-awards-130000867.html",
+    "titel": "Richard King Mellon Foundation Awards $515,000 Social Impact Investment to InnSight Technology",
+    "datum": "2026-07-30"
+   }
+  },
+  {
+   "name": "HeadStrait Labs (sicherer Transport im Krankenwagen)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Richard King Mellon Foundation",
+   "betrag": 350000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-16",
+   "aktion": "neu",
+   "text": "Die Stiftung investierte 350.000 Dollar. Die Firma baut Geräte für Menschen mit Verletzungen an Kopf und Rücken.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/headstrait-labs-secures-investment-richard-130000087.html",
+    "titel": "HeadStrait Labs Secures Investment from Richard King Mellon Foundation",
+    "datum": "2026-07-16"
+   }
+  },
+  {
+   "name": "LadderUp Housing (erst mieten, dann kaufen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Richard King Mellon Foundation",
+   "betrag": 250000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-30",
+   "aktion": "neu",
+   "text": "Die Stiftung investierte 250.000 Dollar. Mieter in der Gegend um Pittsburgh sollen so ihr Haus später kaufen können.",
+   "quelle": {
+    "url": "https://pulse2.com/ladderup-richard-king-mellon-foundation-investment-to-expand-rent-to-homeownership-model-in-western-pennsylvania/",
+    "titel": "LadderUp: Richard King Mellon Foundation Investment To Expand Rent-To-Homeownership Model In Western Pennsylvania",
+    "datum": "2026-05-30"
+   }
+  },
+  {
+   "name": "BioForge der Universität Pittsburgh",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Richard King Mellon Foundation",
+   "betrag": 100000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2021-11-17",
+   "aktion": "unklar",
+   "text": "2021 gab die Stiftung 100 Millionen Dollar für eine Anlage, in der neue Arten von Medizin hergestellt werden sollen.",
+   "quelle": {
+    "url": "https://nextpittsburgh.com/city-design/r-k-mellon-foundation-donates-100-million-to-pitt-to-create-life-sciences-bioforge-at-hazelwood-green/",
+    "titel": "R.K. Mellon Foundation donates $100 million to Pitt to create life sciences BioForge at Hazelwood Green",
+    "datum": "2021-11-17"
+   }
+  },
+  {
+   "name": "Pan Am Railways (Güter-Bahn in Neuengland)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Timothy Mellon und andere Investoren (bis zum Verkauf)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-06-01",
+   "aktion": "verkauft",
+   "text": "Die Bahn ist verkauft: CSX übernahm sie am 1. Juni 2022 für 600 Millionen Dollar, davon 422 Millionen in CSX-Aktien. Das Geld ging an alle Besitzer zusammen. Der Teil von Timothy Mellon ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794823000006/csx-20221231.htm",
+    "titel": "CSX: Jahresbericht 2022 (Form 10-K)",
+    "datum": "2023-02-15"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will bis 2030 Natur in den USA schützen und die Wirtschaft im Südwesten von Pennsylvania stärken. Mehr als 1 Milliarde Dollar hat sie dafür schon vergeben, drei Jahre früher als geplant.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/1-billion-for-conservation-and-regional-opportunity-awarded-ahead-of-schedule-under-mellon-family-stewardship/",
+    "titel": "$1 billion for conservation and regional opportunity awarded ahead of schedule under Mellon family stewardship",
+    "datum": "2026-07-09"
+   }
+  },
+  {
+   "was": "Mit Rare Ventures will die Stiftung schneller Mittel gegen seltene Krankheiten finden. Gewinne sollen wieder in die Forschung fließen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://triblive.com/news/health-now/pittsburgh-based-start-up-targets-rare-diseases-with-mellon-foundation-grant-that-could-hit-25m/",
+    "titel": "Pittsburgh-based start-up targets rare diseases with RK Mellon Foundation grant that could hit $25M",
+    "datum": "2026-08-12"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Heute ist die Familie vor allem über ihre Stiftung sichtbar. Diese spendet und beteiligt sich auch an jungen Firmen.",
+  "quelle": {
+   "url": "https://lifestylesmagazine.com/latest-news/1-billion-for-conservation-and-regional-opportunity-awarded-ahead-of-schedule-under-mellon-family-stewardship/",
+   "titel": "$1 billion for conservation and regional opportunity awarded ahead of schedule under Mellon family stewardship",
+   "datum": "2026-07-09"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. InnSight, HeadStrait und LadderUp sind echte Investitionen in Firmen (Social-Impact Investment Program), keine Spenden; alle drei Beträge stimmen. Rare Ventures: „bis zu“ 25 Millionen Dollar, an Ziele gebunden, darum kein Betrag. Pan Am Railways ist seit 1. Juni 2022 bei CSX, jetzt als verkauft markiert; dass Timothy Mellon Mitbesitzer war, steht bei nhbr.com (30.06.2020). Die Stiftung wird weiter von der Familie geführt.",
+  "gestrichen": [
+   "Pan Am Railways: „steht zum Verkauf“ (veraltet, seit 2022 verkauft)"
+  ]
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "id": "chearavanont",
+ "name": "Chearavanont",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter der CP Group aus Thailand (Lebensmittel, Handel, Telekom). Suphachai Chearavanont steht öffentlich für die Gruppe und kaufte mit einer eigenen Firma Anteile an True.",
+ "land": "TH",
+ "firma": "Charoen Pokphand Group (CP Group)",
+ "investitionen": [
+  {
+   "name": "Charoen Pokphand Foods (CP Foods)",
+   "ticker": "CPF.BK",
+   "bereich": "konsum",
+   "land": "TH",
+   "art": "aktie",
+   "ueber": "CP Group und verbundene Firmen",
+   "betrag": null,
+   "waehrung": "THB",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-01",
+   "aktion": "unklar",
+   "text": "Die CP Group hält mit ihren Firmen zusammen 52,71 % von CP Foods. Das ist der Anteil der Gruppe; wie viel davon rechnerisch der Familie gehört, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.cpfworldwide.com/en/investors/services/shareholders-structure",
+    "titel": "CP Foods: Shareholders Structure",
+    "datum": ""
+   }
+  },
+  {
+   "name": "True Corporation (Mobilfunk)",
+   "ticker": "TRUE.BK",
+   "bereich": "technik",
+   "land": "TH",
+   "art": "aktie",
+   "ueber": "Arise Digital Technology (Firma von Suphachai Chearavanont)",
+   "betrag": null,
+   "waehrung": "THB",
+   "anteil_prozent": 24.95,
+   "stichtag": "2026-03-13",
+   "aktion": "neu",
+   "text": "Arise gehört Suphachai Chearavanont. Die Firma kaufte 24,95 % von True vom norwegischen Telekom-Konzern Telenor. Der Kauf wurde im März 2026 fertig.",
+   "quelle": {
+    "url": "https://www.telecompaper.com/news/arise-completes-acquisition-of-telenors-2495-stake-in-true--1565167",
+    "titel": "Arise completes acquisition of Telenor's 24.95% stake in True",
+    "datum": "2026-03-13"
+   }
+  },
+  {
+   "name": "CP Axtra (Großmärkte Makro und Lotus's)",
+   "ticker": "CPAXT.BK",
+   "bereich": "konsum",
+   "land": "TH",
+   "art": "aktie",
+   "ueber": "CP Group",
+   "betrag": null,
+   "waehrung": "THB",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-27",
+   "aktion": "unklar",
+   "text": "CP Axtra will 2026 rund 18 Milliarden Baht ausgeben und 110 neue Läden öffnen. Das ist ein Plan der Firma.",
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/billionaires/billionaire-chearavanont-s-company-to-expand-retail-footprint-in-southeast-asia-with-580m-plan-5044379.html",
+    "titel": "Billionaire Chearavanont's company to expand retail footprint in Southeast Asia with $580M plan",
+    "datum": "2026-02-27"
+   }
+  },
+  {
+   "name": "C.P. Pokphand (Tierfutter und Lebensmittel)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "CN",
+   "art": "firma",
+   "ueber": "Charoen Pokphand Foods (CP Foods)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "aufgestockt",
+   "text": "CP Foods kaufte im April 2025 die letzten 23,76 % vom Partner Itochu für 1,1 Milliarden Dollar. Seitdem gehört C.P. Pokphand ganz zur Gruppe von CP Foods. Es ist Geld der Firma.",
+   "quelle": {
+    "url": "https://www.cpfworldwide.com/storage/annual_review/pdf_en_CPF56-1%20Onereport%20ENG_1774936655.pdf",
+    "titel": "CP Foods: Form 56-1 One Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "True IDC (Rechenzentren)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "TH",
+   "art": "firma",
+   "ueber": "CP Group mit Global Infrastructure Partners",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-05-16",
+   "aktion": "unklar",
+   "text": "True IDC will in drei bis fünf Jahren mehr als 1 Milliarde Dollar in Rechenzentren stecken. Der Investor Global Infrastructure Partners hilft dabei. Das ist ein Plan vom Mai 2025.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/cp-group-global-infrastructure-partners-090600926.html",
+    "titel": "CP Group and Global Infrastructure Partners",
+    "datum": "2025-05-16"
+   }
+  },
+  {
+   "name": "CP Boonrawd Beverages Trading (Getränke in China)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "CN",
+   "art": "firma",
+   "ueber": "CP Group mit Boonrawd (Singha-Bier)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-23",
+   "aktion": "neu",
+   "text": "Die CP Group gründete mit dem Hersteller von Singha-Bier eine gemeinsame Firma. Sie soll dessen Getränke in China verkaufen.",
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/companies/thailand-s-richest-family-s-cp-group-partners-with-singha-beer-maker-to-expand-in-china-5159367.html",
+    "titel": "Thailand's richest family's CP Group partners with Singha beer maker to expand in China",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Ascend Bank (Bank ohne Filialen)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "TH",
+   "art": "firma",
+   "ueber": "CP Group über Ascend Money",
+   "betrag": null,
+   "waehrung": "THB",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-18",
+   "aktion": "unklar",
+   "text": "Die Gruppe baut in Thailand eine Bank nur für das Internet auf. Die Erlaubnis wurde im Dezember 2026 noch geprüft.",
+   "quelle": {
+    "url": "https://fintechnews.sg/144209/thailand/cp-group-ascend-bank/",
+    "titel": "CP Group: Ascend Bank",
+    "datum": "2026-12-18"
+   }
+  },
+  {
+   "name": "Amity (Firma für KI-Programme)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "TH",
+   "art": "startup",
+   "ueber": "Korawad Chearavanont (Gründer und Chairman)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-29",
+   "aktion": "unklar",
+   "text": "Amity bekam 100 Millionen Dollar von Investoren unter Führung von EDBI. Das ist Geld der Investoren, nicht der Familie. Wie viel der Gründer hält, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://sg.finance.yahoo.com/news/amity-opens-ai-hub-singapore-001743525.html",
+    "titel": "Amity opens AI hub in Singapore",
+    "datum": "2026-06-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die CP Group will bis 2030 CO2-neutral sein und bis 2050 netto null erreichen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.cpgroupglobal.com/en/sustainability/sustainability-at-cp-group/cp-group-2030-sustainability-framework-and-goals",
+    "titel": "C.P. Group 2030 Sustainability Framework and Goals",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die CP Group will bis 2030 keinen Müll mehr verursachen („Zero Waste“).",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.cpgroupglobal.com/en/sustainability/sustainability-at-cp-group/cp-group-2030-sustainability-framework-and-goals",
+    "titel": "C.P. Group 2030 Sustainability Framework and Goals",
+    "datum": ""
+   }
+  },
+  {
+   "was": "CP Foods will bis 2030 in allen Betrieben weltweit keine Kohle mehr nutzen.",
+   "bereich": "energie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.foodnavigator.com/Article/2025/07/15/cp-foods-net-zero-strategies/",
+    "titel": "CP Foods net zero strategies",
+    "datum": "2025-07-15"
+   }
+  },
+  {
+   "was": "Die Ascend Bank soll 2027 starten, wenn die Erlaubnis kommt.",
+   "bereich": "finanzen",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://fintechnews.sg/144209/thailand/cp-group-ascend-bank/",
+    "titel": "CP Group: Ascend Bank",
+    "datum": "2026-12-18"
+   }
+  },
+  {
+   "was": "Die KI-Firma Amity plant 2027 einen Börsengang.",
+   "bereich": "ki",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://sg.finance.yahoo.com/news/amity-opens-ai-hub-singapore-001743525.html",
+    "titel": "Amity opens AI hub in Singapore",
+    "datum": "2026-06-29"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Gruppe baut ihr Geschäft mit Lebensmitteln und Läden in Südostasien aus. Allein CP Axtra öffnete im Jahr davor 131 Läden und plant 110 weitere.",
+  "quelle": {
+   "url": "https://e.vnexpress.net/news/business/billionaires/billionaire-chearavanont-s-company-to-expand-retail-footprint-in-southeast-asia-with-580m-plan-5044379.html",
+   "titel": "Billionaire Chearavanont's company to expand retail footprint in Southeast Asia with $580M plan",
+   "datum": "2026-02-27"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. True: Telenor meldete im Januar 2026 den Vertrag über 24,95 % mit Arise, einer Firma von Suphachai Chearavanont; Telecompaper meldet am 13.03.2026 den Abschluss (nur der Anfang des Artikels ist frei lesbar). „25 %“ bei Light Reading ist gerundet. Der Preis von 100,9 Milliarden Baht steht in der Meldung von Telenor. C.P. Pokphand: Der Kauf ist fertig, das steht im Jahresbericht von CP Foods; Käufer war CP Foods. Ascend Bank: Erlaubnis war am 18.12.2026 noch offen. 52,71 % an CP Foods ist der Anteil der ganzen Gruppe. Die CP Group selbst verkaufte 2026 laut Light Reading 10 % von True an die Bank UBS und hielt danach etwa 19,72 %; die letzten 5,35 % von Telenor können zwei Jahre nach dem Abschluss folgen.",
+  "gestrichen": [
+   "True: 25 % und 3,2 Milliarden Dollar (gerundet) ersetzt durch 24,95 % und 100,9 Milliarden Baht",
+   "C.P. Pokphand: Status „angekündigt“ (der Kauf ist fertig)"
+  ]
+ }
+}

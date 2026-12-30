@@ -1,0 +1,236 @@
+{
+ "id": "pinault",
+ "name": "Pinault",
+ "stand": "2026-12-30",
+ "rolle": "Luxus-Familie (Kering mit Gucci und Saint Laurent, Christie's). François und François-Henri Pinault leiten die Holding Artémis.",
+ "land": "FR",
+ "firma": "Artémis / Kering",
+ "investitionen": [
+  {
+   "name": "Kering (Gucci, Saint Laurent)",
+   "ticker": "KER.PA",
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Artémis (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 42.34,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Artémis hält 42,34 % der Aktien und 59,07 % der theoretischen Stimmrechte am Luxus-Konzern Kering.",
+   "quelle": {
+    "url": "https://www.kering.com/api/download-file/?path=02_Universal_Registration_Document_2025_EN_216d1c494b.pdf",
+    "titel": "Kering: Universal Registration Document 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Puma (Sport)",
+   "ticker": "PUM.DE",
+   "bereich": "sport",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 29.06,
+   "stichtag": "2026-10-07",
+   "aktion": "verkauft",
+   "text": "Artémis hat 29,06 % von Puma für 1,5055 Mrd. € an Anta Sports aus China verkauft. Der Verkauf ist abgeschlossen.",
+   "quelle": {
+    "url": "https://pulse2.com/anta-sports-completes-e1-51-billion-acquisition-of-29-06-puma-stake/",
+    "titel": "ANTA Sports Completes €1.51 Billion Acquisition Of 29.06% Puma Stake",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Creative Artists Agency (CAA)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Artémis kaufte im September 2023 die Mehrheit an CAA. Die Agentur vertritt Stars aus Film und Sport.",
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/our-investments/creative-artists-agency",
+    "titel": "Groupe Artémis - Creative Artists Agency",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Christie's (Auktionshaus)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Das Auktionshaus Christie's gehört seit 1998 zu Artémis.",
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/our-investments/christies",
+    "titel": "Groupe Artémis - Christie's",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Artémis Domaines (Weingüter)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Artémis besitzt Weingüter wie Château Latour und Clos de Tart. Fast alle arbeiten mit Bio-Siegel.",
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/our-investments/artemis-domaines",
+    "titel": "Groupe Artémis - Artémis Domaines",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Ponant (Kreuzfahrten)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Reederei Ponant gehört seit 2015 zu Artémis und fährt mit 13 Schiffen.",
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/our-investments/ponant",
+    "titel": "Groupe Artémis - Ponant",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Courrèges (Mode)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Artémis hält seit 2018 die Mehrheit an der Modemarke Courrèges.",
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/our-investments/courreges",
+    "titel": "Groupe Artémis - Courrèges",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Le Point und weitere Presse",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Artémis besitzt Presse und Verlage, darunter seit 1992 das Magazin Le Point.",
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/our-investments/press-and-publishing-division",
+    "titel": "Groupe Artémis - Press and publishing division",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Stade Rennais (Fußballclub)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Der französische Fußballclub Stade Rennais gehört seit 1998 zu Artémis.",
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/presentation/stade-rennais-football-club",
+    "titel": "Groupe Artémis - Stade Rennais Football Club",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Giambattista Valli (Mode)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Artémis",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-20",
+   "aktion": "verkauft",
+   "text": "Artémis hat seinen Anteil an der Modemarke an den Designer zurückverkauft. Der Preis ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.vogue.com/article/giambattista-valli-acquires-full-ownership-of-his-brand-from-artemis",
+    "titel": "Giambattista Valli Acquires Full Ownership of His Brand From Artémis",
+    "datum": "2026-05-20"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Kering will das Schmuck-Geschäft bis 2030 verdoppeln. Die Rentabilität soll sich in fünf Jahren mehr als verdoppeln.",
+   "bereich": "luxus",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/kering-aims-double-profitability-mid-053700687.html",
+    "titel": "Inside Luca de Meo's Kering Turnaround Plan",
+    "datum": "2026-04-16"
+   }
+  },
+  {
+   "was": "Artémis will Firmen mit starkem Wachstum lange begleiten, auch in schwierigen Zeiten.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.groupeartemis.com/en/presentation/our-vision",
+    "titel": "Groupe Artémis - Our vision",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Artémis kauft am liebsten eine Mehrheit und bestimmt die Richtung mit. Kleinere Anteile sind möglich, vor allem bei Technik.",
+  "quelle": {
+   "url": "https://www.groupeartemis.com/en/presentation/our-vision",
+   "titel": "Groupe Artémis - Our vision",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Puma: Verkäufer war Artémis, nicht Kering. Der Abschluss ist auch von Puma selbst bestätigt (about.puma.com, 7.10.2026). Kering: 42,34 % des Kapitals und 59,07 % der Stimmen, Stand Ende 2025. Artémis gehört ganz der Firma Financière Pinault der Familie. Die Seiten von Artémis haben kein Datum. Ziel 2030: Das ist ein Plan von Kering, nicht der Familie selbst.",
+  "gestrichen": []
+ }
+}

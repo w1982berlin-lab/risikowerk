@@ -13,6 +13,7 @@ import time
 import daten
 import ergebnis as eg
 import firmen_plan as fp
+import forschung
 import firmen_seite as fs
 
 ORDNER = os.path.dirname(os.path.abspath(__file__))
@@ -42,6 +43,9 @@ GEMEINSAM = (
     ("Medien + Sport", {"Spiele + Unterhaltung"}, {"medien", "sport"}),
 )
 MIN_PERSONEN = 20
+# Wörter der Seite; familien_seite.py nutzt dieselben Funktionen mit eigenen Wörtern.
+WORTE = {"radar": "Personen-Radar", "datei": "personen.html", "titel": "Wo bekannte Menschen investieren.", "ein": "Person", "viele": "Personen",
+         "menschen": "Menschen", "denkt": "So denkt die Person", "selbst": "nicht die Person selbst", "jede": "Jede Person genau", "farbe": forschung.MENSCHEN}
 GEGEN = re.compile(r"wette gegen|verkaufs-?option|\bputs?\b|leerverkauf", re.IGNORECASE)   # im NAMEN der Zeile
 GLEICH = {"GOOGL": "GOOG", "BRK.A": "BRK.B", "BRK-A": "BRK.B", "BRK-B": "BRK.B"}         # zwei Aktien-Arten, eine Firma
 
@@ -97,7 +101,7 @@ def lade(liste_pfad=LISTE, ordner=RECHERCHE):
     with open(liste_pfad, encoding="utf-8") as f:
         liste = json.load(f)
     personen = []
-    for p in liste["personen"]:
+    for p in liste.get("personen") or liste["familien"]:
         rec, pfad = None, os.path.join(ordner, p["id"] + ".json")
         if os.path.exists(pfad):
             try:
@@ -130,6 +134,8 @@ def zusammen(personen):
             ber[z["bereich"]].add(p["name"])
             if z["land"]:
                 land[z["land"]].add(p["name"])
+            if z["art"] == "spende":
+                continue                        # Spenden sind keine gemeinsame Firma
             k = GLEICH.get(z["ticker"].upper(), z["ticker"].upper()) or z["name"].lower()
             wer[k].add(p["name"])
             namen.setdefault(k, z["name"])
@@ -173,15 +179,12 @@ def lade_firmen(ordner=None):
     return aus
 
 
-def grafik_interessen(liste):
+def grafik_interessen(liste, w=WORTE):
     if not liste:
-        return f'<p class="leer">Wird berechnet, sobald mindestens {MIN_PERSONEN} Personen recherchiert sind.</p>'
-    return ('<div class="ip-leg"><span><i class="p"></i>Menschen</span><span><i class="f"></i>Firmen</span></div>' + "".join(
-        f'<div class="ip"><b>{n}. {e(x["name"])}</b><div>' + "".join(
-            f'<span class="ip-z"><i class="{k}" style="width:{x[w] * 0.85:.0f}%"></i>{x[w]:.0f} %</span>' for k, w in (("p", "personen"), ("f", "firmen")))
-        + f'</div><strong>{x["punkte"]:.0f}</strong></div>' for n, x in enumerate(liste, 1))
-        + '<p class="klein">Punkte = Mittelwert aus „so viel Prozent der Menschen“ und „so viel Prozent der Firmen“. '
-          'Viel Interesse heißt nicht, dass es sich lohnt.</p>')
+        return f'<p class="leer">Wird berechnet, sobald mindestens {MIN_PERSONEN} {w["viele"]} recherchiert sind.</p>'
+    return (forschung.rangliste([(x["name"], [x["personen"], x["firmen"]], x["punkte"]) for x in liste],
+                                [(w["menschen"], w["farbe"]), ("Firmen", forschung.FIRMEN)])
+            + f'<p class="klein">Große Zahl = Mitte zwischen {w["menschen"]} und Firmen, gerundet. Viel Interesse heißt nicht, dass es sich lohnt.</p>')
 
 
 def betrag_text(z):
@@ -209,29 +212,40 @@ def aktion(a):
     return f'<span class="pa {k}">{zeichen}{e(AKTION[a])}</span>'
 
 
-def uebersicht(gruppen, personen):
+def vermoegen_text(p):
+    """Schätzung aus familien/liste.json, z. B. „90–100 Mrd. $“; ohne Angabe leer."""
+    v = p.get("vermoegen_mrd_usd")
+    return "–".join(f"{x:g}".replace(".", ",") for x in v) + " Mrd. $" if v else ""
+
+
+def vermoegen(p):
+    t = vermoegen_text(p)
+    return f'<br><span class="klein">ca. {e(t)}</span>' if t else ""
+
+
+def uebersicht(gruppen, personen, w=WORTE):
     teile = []
     for g, titel in gruppen.items():
         zeilen = []
         for p in (p for p in personen if p["gruppe"] == g):
             r = p["rec"]
             if not r:
-                zeilen.append(f'<tr><th>{e(p["name"])}</th><td colspan="4" class="leer">Recherche läuft</td></tr>')
+                zeilen.append(f'<tr><th>{e(p["name"])}{vermoegen(p)}</th><td colspan="4" class="leer">Recherche läuft</td></tr>')
                 continue
             aktiv = [z for z in r["investitionen"] if dafuer(z)]
             bereiche = collections.Counter(z["bereich"] for z in aktiv).most_common(3)
             zeilen.append(
-                f'<tr><th><a href="#{e(p["id"])}">{e(p["name"])}</a></th><td>{e(r["rolle"])}</td>'
+                f'<tr><th><a href="#{e(p["id"])}">{e(p["name"])}</a>{vermoegen(p)}</th><td>{e(r["rolle"])}</td>'
                 f'<td>{e(", ".join(BEREICH[b] for b, _ in bereiche)) or "–"}</td>'
                 f'<td>{e(", ".join(z["name"] for z in aktiv[:3])) or "–"}</td>'
                 f'<td>{e(r["ziele"][0]["was"]) if r["ziele"] else "–"}</td></tr>')
-        teile.append(f'<h3>{e(titel)}</h3><div class="tabelle-box"><table class="ptab"><thead><tr><th>Person</th><th>Wer ist das?</th>'
+        teile.append(f'<h3>{e(titel)}</h3><div class="tabelle-box"><table class="ptab"><thead><tr><th>{w["ein"]}</th><th>Wer ist das?</th>'
                      f'<th>Bereiche</th><th>Investiert zum Beispiel in</th><th>Wichtigstes Ziel</th></tr></thead>'
                      f'<tbody>{"".join(zeilen)}</tbody></table></div>')
     return "".join(teile)
 
 
-def person_html(p):
+def person_html(p, w=WORTE):
     r = p["rec"]
     inv = "".join(
         f'<tr><th>{e(z["name"])}</th><td>{e(BEREICH[z["bereich"]])}</td><td>{e(ART[z["art"]])}</td><td>{e(z["ueber"]) or "–"}</td>'
@@ -243,7 +257,7 @@ def person_html(p):
     s = r["strategie"]
     return (f'<details class="card pers" id="{e(p["id"])}"><summary><b>{e(p["name"])}</b> <span class="klein">{e(r["rolle"])} · '
             f'{len(r["investitionen"])} Investitionen · {len(r["ziele"])} Ziele · {"geprüft" if r["geprueft"] else "noch nicht geprüft"}</span></summary>'
-            + (f'<p><b>So denkt die Person:</b> {e(s["text"])} {quelle(s["quelle"])}</p>' if s else "")
+            + (f'<p><b>{w["denkt"]}:</b> {e(s["text"])} {quelle(s["quelle"])}</p>' if s else "")
             + '<h4>Wo investiert</h4>'
             + (f'<div class="tabelle-box"><table class="ptab"><thead><tr><th>Name</th><th>Bereich</th><th>Art</th><th>Über</th><th>Betrag / Anteil</th>'
                f'<th>Stand</th><th>Zuletzt</th><th>Einfach gesagt</th></tr></thead><tbody>{inv}</tbody></table></div>' if inv else '<p class="leer">Nichts Belegtes gefunden.</p>')
@@ -252,7 +266,7 @@ def person_html(p):
                if ziele else '<p class="leer">Kein öffentliches Ziel belegt.</p>') + "</details>")
 
 
-def _balken(paare, name, einheit="Personen", n=12):
+def _balken(paare, name, einheit, n=12):
     zeilen = [(name(k), len(v), f"{name(k)}: {len(v)} {einheit} – {', '.join(v)}") for k, v in paare[:n]]
     return fp._hbalken(zeilen, lambda w: f"{w}") or '<p class="leer">Noch keine Daten.</p>'
 
@@ -270,16 +284,17 @@ def grafik_kauf(z):
             f'<span class="kv-r">▲ neu oder aufgestockt</span></div>{zeilen}')
 
 
-def grafiken(z, interesse=()):
+def grafiken(z, interesse=(), w=WORTE, extra=""):
     def karte(titel, unter, inhalt):
         return f'<div class="card pg"><h3>{titel} <small>{unter}</small></h3>{inhalt}</div>'
-    return ('<div class="card pg ip-karte"><h3>Gemeinsame Interessen: Menschen und Firmen <small>Interessen-Punkte 0–100</small></h3>'
-            + grafik_interessen(interesse) + '</div><div class="card pg ip-karte"><h3>Diese Firmen haben mehrere gemeinsam <small>Zahl = Personen, mindestens 2</small></h3>'
-            + _balken(z["gemeinsam"], str) + '</div><div class="p-gitter">'
-            + karte("Wo investieren sie?", "Zahl = Personen", _balken(z["bereiche"], BEREICH.get))
-            + karte("Welche Ziele haben sie?", "Zahl = Personen", _balken(z["ziele"], BEREICH.get))
+    v = w["viele"]
+    return (f'<div class="card pg ip-karte"><h3>Gemeinsame Interessen: {w["menschen"]} und Firmen <small>Wie viele von 10 interessieren sich dafür?</small></h3>'
+            + grafik_interessen(interesse, w) + f'</div><div class="card pg ip-karte"><h3>Diese Firmen haben mehrere gemeinsam <small>Zahl = {v}, mindestens 2</small></h3>'
+            + _balken(z["gemeinsam"], str, v) + '</div>' + extra + '<div class="p-gitter">'
+            + karte("Wo investieren sie?", f"Zahl = {v}", _balken(z["bereiche"], BEREICH.get, v))
+            + karte("Welche Ziele haben sie?", f"Zahl = {v}", _balken(z["ziele"], BEREICH.get, v))
             + karte("Kaufen oder verkaufen?", "gemeldete Änderungen je Bereich", grafik_kauf(z))
-            + karte("In welchen Ländern?", "Zahl = Personen", _balken(z["laender"], lambda i: fp.LAND_NAME.get(i, i))) + "</div>")
+            + karte("In welchen Ländern?", f"Zahl = {v}", _balken(z["laender"], lambda i: fp.LAND_NAME.get(i, i), v)) + "</div>")
 
 
 CSS = """
@@ -291,54 +306,63 @@ CSS = """
 .kv{display:grid;grid-template-columns:1fr 150px 1fr;align-items:center;gap:8px;font-size:13px;margin:7px 0}.kv-n{text-align:center}
 .kv span{min-width:0}.kv-l,.kv-r{display:flex;align-items:center;gap:6px}.kv-l{justify-content:flex-end}.kv i{height:10px;border-radius:4px;display:block}
 .kv-l i{background:var(--rot)}.kv-r i{background:var(--gruen)}.kv.kopf{color:var(--text2)}
-.ip-karte{padding:24px 26px;margin-bottom:20px;text-align:left}.ip{display:grid;grid-template-columns:200px 1fr 44px;gap:12px;align-items:center;margin:12px 0}
-.ip strong{font-size:22px;text-align:right}.ip-z{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text2);margin:3px 0}
-.ip-z i{height:10px;border-radius:4px;display:block}.ip i.p,.ip-leg i.p{background:var(--blau)}.ip i.f,.ip-leg i.f{background:var(--orange)}
-.ip-leg{display:flex;gap:16px;font-size:13px}.ip-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
-@media(max-width:600px){.ip{grid-template-columns:1fr 40px}.ip>b{grid-column:1/-1}.kv{grid-template-columns:1fr 100px 1fr}}
+.ip-karte{padding:24px 26px;margin-bottom:20px;text-align:left}
+@media(max-width:600px){.kv{grid-template-columns:1fr 100px 1fr}}
 """
 
 
-def baue_seite(gruppen, personen, heute=None, firmen=()):
+AKTIV = ' aria-current="page"'
+
+
+def baue_seite(gruppen, personen, heute=None, firmen=(), w=WORTE, extra="", hinweis=""):
     heute = heute or dt.date.today()
     da = [p for p in personen if p["rec"]]
     z = zusammen(personen)
+    nav = "".join(f'<a href="{d}"{AKTIV if d == w["datei"] else ""}>{n}</a>'
+                  for d, n in (("personen.html", "Personen-Radar"), ("familien.html", "Familien-Radar")))
     n_inv, n_ziele = (sum(len(p["rec"][k]) for p in da) for k in ("investitionen", "ziele"))
     return f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RisikoWerk · Personen-Radar</title><style>{eg.CSS}{fp.CSS}{CSS}</style></head><body>
+<title>RisikoWerk · {w["radar"]}</title><style>{eg.CSS}{fp.CSS}{CSS}{forschung.STIL}</style></head><body>
 <header class="kopfleiste"><div class="in"><a class="marke" href="start.html">RisikoWerk</a>
-<nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html" aria-current="page">Personen-Radar</a><a href="../erklaerung.html">So funktioniert's</a></nav></div></header>
-<section class="hero"><div class="wrap"><p class="eyebrow">RisikoWerk · Personen-Radar</p><h1>Wo bekannte Menschen investieren.</h1>
+<nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a>{nav}<a href="../agenten/zentrale.html">Agenten-Zentrale</a><a href="../erklaerung.html">So funktioniert's</a></nav></div></header>
+<section class="hero"><div class="wrap"><p class="eyebrow">RisikoWerk · {w["radar"]}</p><h1>{w["titel"]}</h1>
 <p class="satz">Und welche Ziele sie öffentlich nennen. Jede Zeile mit Quelle.</p>
-<div class="status"><span>Personen <b>{len(da)}</b>/{len(personen)} · geprüft <b>{sum(p["rec"]["geprueft"] for p in da)}</b></span><span><b>{n_inv}</b> Investitionen</span><span><b>{n_ziele}</b> Ziele</span><span>Seite gebaut <b>{heute.strftime("%d.%m.%Y")}</b></span></div>
+<div class="status"><span>{w["viele"]} <b>{len(da)}</b>/{len(personen)} · geprüft <b>{sum(p["rec"]["geprueft"] for p in da)}</b></span><span><b>{n_inv}</b> Investitionen</span><span><b>{n_ziele}</b> Ziele</span><span>Seite gebaut <b>{heute.strftime("%d.%m.%Y")}</b></span></div>
 <p class="hinweis-pille">Analyse, keine Anlageberatung, keine Garantie</p></div></section>
-<section class="sektion" id="grafiken"><div class="wrap"><h2>Zusammenfassung in Grafiken <small>aus den Tabellen unten gezählt</small></h2>{grafiken(z, interessen(personen, firmen))}
-<p class="klein">Gezählt werden Personen, nicht Geld: Die Beträge haben verschiedene Stichtage und Währungen. Die Auswahl der {len(personen)} Personen ist nicht repräsentativ.</p></div></section>
-<section class="sektion weiss" id="uebersicht"><div class="wrap"><h2>Alle auf einen Blick <small>Klick auf einen Namen zeigt die ganze Tabelle</small></h2>{uebersicht(gruppen, personen)}</div></section>
-<section class="sektion" id="personen"><div class="wrap"><h2>Jede Person genau <small>zum Aufklappen</small></h2>{"".join(person_html(p) for p in da)}
-<p class="klein">„Über“ zeigt, wer wirklich gekauft hat: oft ein Fonds oder eine Firma, nicht die Person selbst. US-Fonds melden ihre Aktien bis zu 45 Tage später; Leerverkäufe stehen dort nicht. Nachkaufen ist deshalb riskant.</p>
+<section class="sektion" id="grafiken"><div class="wrap"><h2>Zusammenfassung in Grafiken <small>aus den Tabellen unten gezählt</small></h2>{grafiken(z, interessen(personen, firmen), w, extra)}
+<p class="klein">Gezählt werden {w["viele"]}, nicht Geld: Die Beträge haben verschiedene Stichtage und Währungen. Die Auswahl der {len(personen)} {w["viele"]} ist nicht repräsentativ.</p></div></section>
+<section class="sektion weiss" id="uebersicht"><div class="wrap"><h2>Alle auf einen Blick <small>Klick auf einen Namen zeigt die ganze Tabelle</small></h2>{hinweis}{uebersicht(gruppen, personen, w)}</div></section>
+<section class="sektion" id="personen"><div class="wrap"><h2>{w["jede"]} <small>zum Aufklappen</small></h2>{"".join(person_html(p, w) for p in da)}
+<p class="klein">„Über“ zeigt, wer wirklich gekauft hat: oft ein Fonds oder eine Firma, {w["selbst"]}. US-Fonds melden ihre Aktien bis zu 45 Tage später; Leerverkäufe stehen dort nicht. Nachkaufen ist deshalb riskant.</p>
 <div class="disclaimer">Analyse, keine Anlageberatung, keine Garantie</div></div></section>
 <script>function auf(){{var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){{d.open=true;d.scrollIntoView()}}}}addEventListener("hashchange",auf);auf()</script>
 </body></html>"""
 
 
-def main(argv=None):
-    gruppen, personen = lade()
-    seite = baue_seite(gruppen, personen, firmen=lade_firmen())
+def speichere(seite, datei):
     os.makedirs(daten.AUSGABE, exist_ok=True)
-    with open(DATEI + ".tmp", "w", encoding="utf-8") as f:
+    with open(datei + ".tmp", "w", encoding="utf-8") as f:
         f.write(seite)
     for versuch in range(10):
         try:
-            os.replace(DATEI + ".tmp", DATEI)
+            os.replace(datei + ".tmp", datei)
             break
         except PermissionError:                 # Browser oder Virenscanner hält die Datei kurz fest
             if versuch == 9:
                 raise
             time.sleep(1 + versuch)
+
+
+def melde(personen, w=WORTE):
     da = [p for p in personen if p["rec"]]
-    print(f"Personen-Radar: {len(da)} von {len(personen)} Personen, verworfen {sum(p['rec']['verworfen'] for p in da)} -> ausgabe/personen.html")
+    print(f"{w['radar']}: {len(da)} von {len(personen)} {w['viele']}, verworfen {sum(p['rec']['verworfen'] for p in da)} -> ausgabe/{w['datei']}")
+
+
+def main(argv=None):
+    gruppen, personen = lade()
+    speichere(baue_seite(gruppen, personen, firmen=lade_firmen()), DATEI)
+    melde(personen)
 
 
 if __name__ == "__main__":

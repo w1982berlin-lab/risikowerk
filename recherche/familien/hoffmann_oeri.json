@@ -1,0 +1,153 @@
+{
+ "id": "hoffmann_oeri",
+ "name": "Hoffmann / Oeri",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für den Pharma-Konzern Roche in Basel. André Hoffmann (Vizepräsident) und Jörg Duschmalé sitzen für die Familien im Verwaltungsrat.",
+ "land": "CH",
+ "firma": "Roche",
+ "investitionen": [
+  {
+   "name": "Roche (Pharma und Diagnostik)",
+   "ticker": "RO.SW",
+   "bereich": "gesundheit",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "Aktionärs-Pool der Familien Hoffmann und Oeri",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": 64.97,
+   "stichtag": "2025-12-31",
+   "aktion": "gehalten",
+   "text": "Der Pool der Familie hält 64,97 % der Inhaberaktien mit Stimmrecht. Die Genussscheine ohne Stimmrecht zählen hier nicht mit; am ganzen Kapital ist der Anteil also kleiner.",
+   "quelle": {
+    "url": "https://assets.roche.com/f/176343/x/fca190f63e/fb25e.pdf",
+    "titel": "Roche: Finance Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Roche (Anteil von Maja Oeri)",
+   "ticker": "RO.SW",
+   "bereich": "gesundheit",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "Maja Oeri, außerhalb des Pools",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": 3.79,
+   "stichtag": "2025-12-31",
+   "aktion": "reduziert",
+   "text": "Maja Oeri hält 3,79 % der Aktien mit Stimmrecht, unabhängig vom Familien-Pool. Ein Jahr davor waren es 7,58 %. Gleich viele Aktien, wie sie jetzt noch hat, liegen nun bei einem anderen Aktionär namens Oeri, auch außerhalb des Pools.",
+   "quelle": {
+    "url": "https://assets.roche.com/f/176343/x/fca190f63e/fb25e.pdf",
+    "titel": "Roche: Finance Report 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "LUMA Arles (Kunst-Zentrum)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "FR",
+   "art": "spende",
+   "ueber": "LUMA Foundation von Maja Hoffmann",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2023-10-26",
+   "aktion": "unklar",
+   "text": "Maja Hoffmann hat mit ihrer Stiftung ein Kunst-Zentrum in Arles gebaut. Laut Guardian kostete es vorsichtig geschätzt 150 Millionen Euro; amtliche Zahlen gibt es nicht.",
+   "quelle": {
+    "url": "https://www.theguardian.com/artanddesign/2023/oct/26/arles-luma-foundation-frank-gehry-culture-poverty-france",
+    "titel": "Arles or nothing … can shiny culture bridge a serious French social divide?",
+    "datum": "2023-10-26"
+   }
+  },
+  {
+   "name": "Nachwuchs-Campus des FC Basel",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "CH",
+   "art": "spende",
+   "ueber": "Stiftung Nachwuchs-Campus Basel (gegründet von Gigi Oeri)",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-15",
+   "aktion": "unklar",
+   "text": "Die Stiftung von Gigi Oeri stellt der Jugend des FC Basel Gebäude und Wohnraum kostenlos bereit. Die Presse nennt 2,6 Millionen Franken im Jahr. Unklar ist, ob das heute noch gilt oder nur früher so war.",
+   "quelle": {
+    "url": "https://www.bluewin.ch/de/sport/fussball/super-league/geldhahn-bald-zu-gigi-oeri-macht-dem-fcb-eine-klare-ansage-li.3711963",
+    "titel": "Geldhahn bald zu? Gigi Oeri macht dem FCB eine klare Ansage",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "name": "Jan-Michalski-Stiftung (Literatur)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "CH",
+   "art": "spende",
+   "ueber": "Vera Michalski-Hoffmann",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Vera Michalski-Hoffmann gründete 2004 diese Stiftung. Sie hilft Schriftstellern mit Geld, einem Preis und einer großen Bibliothek.",
+   "quelle": {
+    "url": "https://fondation-janmichalski.com/en/fondation",
+    "titel": "The Foundation: Fondation Jan Michalski",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "André Hoffmann fordert, dass Firmen die Natur in ihr Geschäft einrechnen und langfristig denken, statt nur auf schnellen Gewinn zu achten.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.bernama.com/en/news.php?id=2620492",
+    "titel": "Businesses Must Account For Nature, Long-term Impact - WEF's Hoffmann",
+    "datum": "2026-10-14"
+   }
+  },
+  {
+   "was": "Roche will bis 2045 Netto-Null bei Treibhausgasen erreichen.",
+   "bereich": "klima",
+   "jahr": 2045,
+   "quelle": {
+    "url": "https://www.roche.com/about/sustainability/environment",
+    "titel": "Roche: Sustainability, Environment",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Jan-Michalski-Stiftung will Literatur und das Lesen fördern.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://fondation-janmichalski.com/en/fondation",
+    "titel": "The Foundation: Fondation Jan Michalski",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie sieht sich als langfristiger Aktionär von Roche. Ihre Aktien stimmen gemeinsam in einem Pool ab, in dem auch die fünfte Generation sitzt.",
+  "quelle": {
+   "url": "https://www.watson.ch/wirtschaft/interview/422015663-roche-erben-andre-hoffmann-und-jo-rg-duschmale-im-interview",
+   "titel": "Roche-Erben André Hoffmann und Jörg Duschmalé im Interview",
+   "datum": "2019-12-08"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 64,97 % gilt nur für die Aktien mit Stimmrecht, das steht so im Finanzbericht von Roche. Maja Oeri: Der Anteil hat sich 2025 halbiert; wie die Aktien wechselten, sagt der Bericht nicht. FC Basel: Bluewin schreibt 2,6 Millionen Franken jährlich, 20 Minuten schreibt „in der Vergangenheit“. LUMA: 150 Millionen Euro ist nur eine Schätzung.",
+  "gestrichen": [
+   "FC Basel: Betrag 2,6 Millionen Franken, weil sich die Quellen widersprechen; er steht nur noch im Text."
+  ]
+ }
+}

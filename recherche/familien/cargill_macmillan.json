@@ -1,0 +1,163 @@
+{
+ "id": "cargill_macmillan",
+ "name": "Cargill / MacMillan",
+ "stand": "2026-12-30",
+ "rolle": "Familien Cargill und MacMillan hinter Cargill, einem der größten Agrar-Händler der Welt. Chef der Firma ist Brian Sikes.",
+ "land": "US",
+ "firma": "Cargill, Incorporated",
+ "investitionen": [
+  {
+   "name": "Cargill (Getreide, Fleisch, Lebensmittel)",
+   "ticker": null,
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familien Cargill und MacMillan",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-28",
+   "aktion": "unklar",
+   "text": "Cargill nennt sich seit 160 Jahren Familien-Firma und hat 155.000 Mitarbeiter. Die genauen Anteile der Familie veröffentlicht Cargill nicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/commodities/articles/cargill-invests-usd-130-million-164900720.html",
+    "titel": "Cargill Invests USD 130 Million To Expand Poultry Operations in Asia",
+    "datum": "2026-09-28"
+   }
+  },
+  {
+   "name": "Geflügel-Werke in Thailand und auf den Philippinen",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "TH",
+   "art": "firma",
+   "ueber": "Cargill",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-28",
+   "aktion": "unklar",
+   "text": "Cargill will in zwei Jahren über 130 Millionen Dollar in seine Geflügel-Werke in Asien stecken. Das ist ein Plan der Firma, kein Geld der Familie direkt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/commodities/articles/cargill-invests-usd-130-million-164900720.html",
+    "titel": "Cargill Invests USD 130 Million To Expand Poultry Operations in Asia",
+    "datum": "2026-09-28"
+   }
+  },
+  {
+   "name": "Teys (Rindfleisch)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "AU",
+   "art": "firma",
+   "ueber": "Cargill",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "aufgestockt",
+   "text": "Der australische Fleisch-Hersteller Teys gehört jetzt zu Cargill. Die Gründer-Familie Teys hatte 2025 zugestimmt, ihren Teil zu verkaufen. Der Preis ist nicht genannt; Cargill zahlte als Firma.",
+   "quelle": {
+    "url": "https://www.teysaust.com.au/",
+    "titel": "Teys Australia: Startseite („A Cargill Company“)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Sanderson Farms (Hähnchen)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Gemeinschafts-Firma von Cargill und Continental Grain",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-07-22",
+   "aktion": "unklar",
+   "text": "Eine gemeinsame Firma von Cargill und Continental Grain kaufte den Hähnchen-Hersteller Sanderson Farms für 203 Dollar je Aktie. Der Kauf war am 22. Juli 2022 fertig. Die Firmen zahlten, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/812128/000119312522200042/d382821d8k.htm",
+    "titel": "Sanderson Farms: Form 8-K, Abschluss der Übernahme",
+    "datum": "2022-07-22"
+   }
+  },
+  {
+   "name": "Stiftungen von Margaret A. Cargill",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Margaret A. Cargill Foundation und Anne Ray Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die beiden Stiftungen aus dem Erbe von Margaret A. Cargill hatten 2025 etwa 3,5 und 5,4 Milliarden Dollar. Das Geld ist für gute Zwecke gebunden und gehört nicht der Familie. Sie fördern Kunst, Umwelt, Tiere und Hilfe nach Katastrophen.",
+   "quelle": {
+    "url": "https://www.macphilanthropies.org/about/",
+    "titel": "Margaret A. Cargill Philanthropies: About",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Cargill will den Klima-Ausstoß in der Lieferkette bis 2030 um 30 % je Tonne Ware senken.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.dutchnews.nl/businesswire/cargill-sets-a-new-global-benchmark-for-more-sustainable-cocoa-supply-chains/",
+    "titel": "Cargill Sets a New Global Benchmark for More Sustainable Cocoa Supply Chains",
+    "datum": "2025-07-01"
+   }
+  },
+  {
+   "was": "Cargill und PepsiCo wollen bis 2030 auf 240.000 Acres in Iowa bodenschonender anbauen lassen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.webwire.com/ViewPressRel.asp?aId=341218",
+    "titel": "PepsiCo and Cargill Partner to Empower Farmers by Advancing Sustainable Agriculture",
+    "datum": "2025-07-15"
+   }
+  },
+  {
+   "was": "Cargill will in Asien mehr gekochtes Geflügel herstellen, weil weltweit mehr Eiweiß gefragt ist.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/commodities/articles/cargill-invests-usd-130-million-164900720.html",
+    "titel": "Cargill Invests USD 130 Million To Expand Poultry Operations in Asia",
+    "datum": "2026-09-28"
+   }
+  },
+  {
+   "was": "Die Stiftungen wollen Menschen, Umwelt, Kunst und Tieren helfen und dabei oft übersehene Themen fördern.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.macphilanthropies.org/about/",
+    "titel": "Margaret A. Cargill Philanthropies: About",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Cargill sieht sich als Familien-Firma, die an kommende Generationen denkt. Neues Geld fließt unter anderem in Geflügel, weil die Nachfrage nach Eiweiß weltweit wächst.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/markets/commodities/articles/cargill-invests-usd-130-million-164900720.html",
+   "titel": "Cargill Invests USD 130 Million To Expand Poultry Operations in Asia",
+   "datum": "2026-09-28"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Teys: Der Kauf ist fertig, Teys nennt sich 2026 „A Cargill Company“; der genaue Tag wurde nicht gefunden. Sanderson Farms: Der Kauf wurde am 22.07.2022 abgeschlossen (SEC-Meldung); der Preis von 4,53 Milliarden Dollar stand in der Ankündigung von 2021. Die Stiftungen sind gemeinnützig und zählen nicht zum Vermögen der Familie. Die Anteile der Familie an Cargill veröffentlicht die Firma nicht.",
+  "gestrichen": [
+   "Teys und Sanderson Farms: alte Stände „vereinbart“ (2025 und 2021), ersetzt durch den Abschluss"
+  ]
+ }
+}

@@ -33,6 +33,7 @@ import empfehlung
 import ergebnis
 import firmen
 import firmen_seite
+import familien_seite
 import personen_seite
 import laender
 import lernen
@@ -200,11 +201,12 @@ def main():
         ("Firmen-Zahlen", lambda: firmen_zahlen(schnell)),
         ("Firmen-Radar", firmen_seite.main),          # ausgabe/firmen.html
         ("Personen-Radar", personen_seite.main),      # ausgabe/personen.html
+        ("Familien-Radar", familien_seite.main),      # ausgabe/familien.html
         ("Ergebnisse", ergebnis.main),                # erste Seite: ausgabe/start.html – immer zuletzt
     ]
     # Ohne diese Schritte geht es trotzdem weiter (der Bericht zeigt dann einen Hinweis)
     freiwillig = {"Prüf-Abteilung", "Lern-Abteilung", "Länder-Radar", "Investition 23", "Lebensqualität 23",
-                  "Zukunft 23", "Firmen-Zahlen", "Firmen-Radar", "Personen-Radar", "Ergebnisse"}
+                  "Zukunft 23", "Firmen-Zahlen", "Firmen-Radar", "Personen-Radar", "Familien-Radar", "Ergebnisse"}
     fs = Fortschritt([name for name, _ in schritte], schnell)
     i = 0
     try:

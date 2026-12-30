@@ -1,0 +1,135 @@
+{
+ "id": "stryker",
+ "name": "Stryker",
+ "stand": "2026-12-30",
+ "rolle": "Enkel von Homer Stryker, dem Gründer der Medizintechnik-Firma Stryker: Ronda, Jon und Pat Stryker. Ronda Stryker sitzt seit 1984 im Verwaltungsrat, Chef ist Kevin Lobo",
+ "land": "US",
+ "firma": "Stryker Corporation",
+ "investitionen": [
+  {
+   "name": "Stryker (Medizintechnik)",
+   "ticker": "SYK",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Ronda Stryker (den größten Teil gemeinsam mit anderen)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 4.0,
+   "stichtag": "2026-02-28",
+   "aktion": "unklar",
+   "text": "Ronda Stryker hält 4,0 % oder 15,4 Millionen Aktien. Für Jon und Pat Stryker nennt der Bericht keine Zahlen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000013/syk-20260323.htm",
+    "titel": "Stryker Corporation: Proxy Statement 2026",
+    "datum": "2026-03-23"
+   }
+  },
+  {
+   "name": "Greenleaf Hospitality (Hotels und Restaurants in Kalamazoo)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "William Johnston (gehört zur Familie)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": "2026-03-23",
+   "aktion": "unklar",
+   "text": "Die Hotel-Firma gehört zu 100 % einem Mitglied der Familie. Zu ihr gehört das Radisson Plaza Hotel in Kalamazoo.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000013/syk-20260323.htm",
+    "titel": "Stryker Corporation: Proxy Statement 2026",
+    "datum": "2026-03-23"
+   }
+  },
+  {
+   "name": "Spelman College (Frauen-Universität in Atlanta)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Ronda Stryker und William Johnston",
+   "betrag": 100000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-01-18",
+   "aktion": "unklar",
+   "text": "2024 spendeten sie 100 Millionen Dollar. Das Geld soll vor allem helfen, dass mehr Frauen dort studieren können.",
+   "quelle": {
+    "url": "https://www.kgun9.com/100-million-donation-to-spelman-college-is-largest-ever-to-hbcu",
+    "titel": "$100 million donation to Spelman College is largest ever to HBCU",
+    "datum": "2024-01-18"
+   }
+  },
+  {
+   "name": "Energie-Forschung und Preise an der Colorado State University",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Bohemian Foundation (gegründet von Pat Stryker)",
+   "betrag": 5000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-05",
+   "aktion": "neu",
+   "text": "Die Stiftung gibt der Universität 5 Millionen Dollar: 3,8 Millionen für Energie-Technik und 1,2 Millionen für zwei Studenten-Preise.",
+   "quelle": {
+    "url": "https://source.colostate.edu/bohemian-foundation-invests-5-million-in-csu-energy-innovation-democracy-and-the-arts/",
+    "titel": "Bohemian Foundation invests $5 million in CSU energy innovation, democracy and the arts",
+    "datum": "2026-10-05"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Jon Stryker will mit seiner Arcus Foundation Menschenaffen schützen und die Rechte von LGBTQ-Menschen stärken.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://smileymovement.org/news/jon-stryker-saving-great-apes-lgbtq-rights",
+    "titel": "Why Jon Stryker Believes In Saving Great Apes and Fighting for LGBTQ+ Rights",
+    "datum": "2026-08-07"
+   }
+  },
+  {
+   "was": "Die Bohemian Foundation will starke Gemeinden aufbauen, vor Ort, im Land und weltweit.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://source.colostate.edu/bohemian-foundation-invests-5-million-in-csu-energy-innovation-democracy-and-the-arts/",
+    "titel": "Bohemian Foundation invests $5 million in CSU energy innovation, democracy and the arts",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "was": "Ronda Stryker will Frauen durch gute Bildung stärken und mehr Chancen für benachteiligte Gruppen schaffen, so das College.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kgun9.com/100-million-donation-to-spelman-college-is-largest-ever-to-hbcu",
+    "titel": "$100 million donation to Spelman College is largest ever to HBCU",
+    "datum": "2024-01-18"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie erbte Anteile an der Medizintechnik-Firma. Mitglieder geben über eigene Stiftungen Geld weiter, zum Beispiel für Kalamazoo, Naturschutz, Kunst und Bildung.",
+  "quelle": {
+   "url": "https://www.forbes.com/profile/stryker/",
+   "titel": "Forbes: Stryker family",
+   "datum": "2026-06-29"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Stryker: 15.355.273 Aktien, 4,0 %; bei 13,1 Millionen davon teilt sich Ronda Stryker die Rechte mit anderen. Forbes schätzt alle drei Enkel zusammen auf 8 %. Greenleaf Hospitality: 100 % stimmt, so steht es im Proxy-Bericht (dort ohne Namen; der Name steht in der Spelman-Meldung). Bohemian Foundation: Die Universität nennt Pat Stryker nicht, aber Forbes bestätigt sie als Gründerin und Leiterin. Die Seite der Stiftung selbst war gesperrt.",
+  "gestrichen": [
+   "Greenleaf Trust: Ronda Stryker ist dort nur im Vorstand. Eigentümer ist laut Firma die Greenleaf Financial Holding; ein Anteil der Familie ist nicht belegt",
+   "Strategie: „Vermögen steckt vor allem in der Firma“ stand nicht in der Quelle"
+  ]
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "id": "slim",
+ "name": "Slim",
+ "stand": "2026-12-30",
+ "rolle": "Mexikanische Familie hinter América Móvil und Grupo Carso. Carlos Slim ist Ehrenpräsident; seine Söhne führen die Firmen, Carlos Slim Domit leitet die Aufsichtsräte",
+ "land": "MX",
+ "firma": "América Móvil / Grupo Carso",
+ "investitionen": [
+  {
+   "name": "América Móvil (Telcel, Claro)",
+   "ticker": "AMX",
+   "bereich": "technik",
+   "land": "MX",
+   "art": "aktie",
+   "ueber": "Familien-Trust, Familien-Holding und Carlos Slim persönlich",
+   "betrag": null,
+   "waehrung": "MXN",
+   "anteil_prozent": 29.5,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Der Familien-Trust hält 29,5 % von América Móvil, die Familien-Holding weitere 18,1 % und Carlos Slim selbst 8,6 %. Die Familie kann die Firma damit kontrollieren.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1129137/000114036126017486/ef20060642_20f.htm",
+    "titel": "América Móvil, Form 20-F für 2025",
+    "datum": "2026-04-28"
+   }
+  },
+  {
+   "name": "Fieldwood Mexiko (Ölfelder Ichalkil und Pokoch)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "Grupo Carso",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-10",
+   "aktion": "neu",
+   "text": "Grupo Carso kaufte im Dezember 2026 Fieldwood Mexiko vom russischen Konzern Lukoil: 525 Millionen Dollar sofort, 75 Millionen folgen in einem Jahr. Damit kontrolliert Carso die Ölfelder Ichalkil und Pokoch.",
+   "quelle": {
+    "url": "https://www.milenio.com/negocios/grupo-carso-concreta-adquisicion-de-fieldwood-mexico-a-lukoil",
+    "titel": "Carlos Slim toma control total de dos campos petroleros en Campeche",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "name": "Ölfeld Zama",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "Zamajal (Grupo Carso)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-15",
+   "aktion": "aufgestockt",
+   "text": "Die Carso-Tochter Zamajal kaufte im Dezember 2026 einen weiteren Anteil am Ölfeld Zama für 75,25 Millionen Dollar. Jetzt hat sie 17,84 %.",
+   "quelle": {
+    "url": "https://larevista.com.mx/nota/grupo-carso-de-carlos-slim-concentra-en-2026-sus-compras-en-petroleo-y-gas-con-o-1798202428303",
+    "titel": "Grupo Carso de Carlos Slim concentra en 2026 sus compras en petróleo y gas",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "name": "Talos Energy",
+   "ticker": "TALO",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Control Empresarial de Capitales (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-10",
+   "aktion": "reduziert",
+   "text": "Die Familien-Holding verkaufte im Dezember 2026 weitere 800.000 Talos-Aktien zu rund 15 Dollar. Danach blieben 16.353.143 Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1273693/000114036126048025/xslF345X06/form4.xml",
+    "titel": "SEC Form 4, Talos Energy",
+    "datum": "2026-12-14"
+   }
+  },
+  {
+   "name": "ProKidney",
+   "ticker": "PROK",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Control Empresarial de Capitales (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 27.6,
+   "stichtag": "2026-12-11",
+   "aktion": "aufgestockt",
+   "text": "Die Familien-Holding kaufte im Dezember 2026 für rund 10 Millionen Dollar neue Aktien der Biotech-Firma ProKidney. Sie hält jetzt 27,6 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1273693/000114036126048199/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "titel": "SEC Schedule 13D/A, ProKidney Corp.",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "name": "FCC (Bau, Wasser, Abfall)",
+   "ticker": "FCC.MC",
+   "bereich": "industrie",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Control Empresarial de Capitales (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 69.62,
+   "stichtag": "2026-09-16",
+   "aktion": "unklar",
+   "text": "Die Familie Slim kontrolliert 69,62 % des spanischen Baukonzerns FCC.",
+   "quelle": {
+    "url": "https://expansion.mx/empresas/2026/09/16/carlos-slim-inversiones-millonarias-en-espana",
+    "titel": "Carlos Slim lleva su fortuna de México a España con inversiones millonarias",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Realia (Immobilien)",
+   "ticker": "RLIA.MC",
+   "bereich": "immobilien",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Control Empresarial de Capitales (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 91.06,
+   "stichtag": "2026-09-16",
+   "aktion": "unklar",
+   "text": "Die Familie Slim kontrolliert über Zwischenfirmen 91,06 % der spanischen Immobilienfirma Realia.",
+   "quelle": {
+    "url": "https://expansion.mx/empresas/2026/09/16/carlos-slim-inversiones-millonarias-en-espana",
+    "titel": "Carlos Slim lleva su fortuna de México a España con inversiones millonarias",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Braskem (Chemie, Kunststoff)",
+   "ticker": "BAK",
+   "bereich": "industrie",
+   "land": "BR",
+   "art": "aktie",
+   "ueber": "Control Empresarial de Capitales und zwei Stiftungen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-23",
+   "aktion": "aufgestockt",
+   "text": "Familien-Holding, Fundación Carlos Slim und Fundación Telmex halten zusammen 7,4 % der Vorzugs-Aktien (Klasse A) von Braskem. Die Slim-Stiftung zahlte rund 9 Millionen Dollar, die Holding rund 7,1 Millionen, Telmex rund 2,3 Millionen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1071438/000092189526003386/primary_doc.xml",
+    "titel": "SEC Schedule 13D/A, Braskem S.A.",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Turkcell (Mobilfunk)",
+   "ticker": "TKC",
+   "bereich": "technik",
+   "land": "TR",
+   "art": "aktie",
+   "ueber": "Familie Slim über Control Empresarial und Inbursa",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 5.5,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Familie Slim meldete Ende September 2026 einen Anteil von 5,5 % am türkischen Mobilfunk-Anbieter Turkcell, das sind rund 122 Millionen Aktien. Mit den Stiftungen sind es 9,7 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1071321/000114036126044253/primary_doc.xml",
+    "titel": "SEC Schedule 13G/A, Turkcell",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "PBF Energy (Raffinerien)",
+   "ticker": "PBF",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familie Slim über Control Empresarial",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 11.0,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Familie Slim meldete Ende September 2026 einen Anteil von 11,0 % an der US-Raffinerie-Firma PBF Energy, das sind rund 13,3 Millionen Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1534504/000114036126044255/primary_doc.xml",
+    "titel": "SEC Schedule 13G/A, PBF Energy",
+    "datum": "2026-11-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Grupo Carso kündigte für 2026 Investitionen von 5 Milliarden Dollar in Mexiko an: Energie, Infrastruktur, Telekom und Verkehr.",
+   "bereich": "industrie",
+   "jahr": 2026,
+   "quelle": {
+    "url": "https://www.cronista.com/mexico/finanzas-economia/a-sus-86-anos-carlos-slim-anuncia-una-inversion-de-5000-millones-de-dolares-en-mexico-para-2026-quiere-apoderarse-de-la-proxima-planta-geotermica-del-pais/",
+    "titel": "A sus 86 años, Carlos Slim anuncia una inversión de 5,000 millones de dólares en México para 2026",
+    "datum": "2026-08-31"
+   }
+  },
+  {
+   "was": "Slim will mehr Öl fördern, mit neuen Bohrungen im flachen Meer und an Land.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://expansion.mx/empresas/2026/10/29/slim-mas-pozos-petroleros-aumentar-produccion-grupo-cardo",
+    "titel": "Carlos Slim va por más pozos petroleros para aumentar la producción de Grupo Carso",
+    "datum": "2026-10-29"
+   }
+  },
+  {
+   "was": "Slim schlägt vor: drei Arbeitstage pro Woche mit je 12 Stunden und Rente erst mit 75 Jahren.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.cronista.com/mexico/finanzas-economia/carlos-slim-empresario-mexicano-se-debe-trabajar-12-horas-al-dia-3-dias-a-la-semana-y-jubilarse-a-los-75-anos/",
+    "titel": "Carlos Slim: “Se debe trabajar 12 horas al día, 3 días a la semana y jubilarse a los 75 años”",
+    "datum": "2026-11-11"
+   }
+  },
+  {
+   "was": "Seine Stiftung will Fachleute im Gesundheitswesen ausbilden, zum Beispiel für digitale Medizin.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.ambito.com/mexico/economia/carlos-slim-helu-impulsa-la-formacion-salud-digital-becas-diplomados-y-capacitacion-especializada-n6329360",
+    "titel": "Carlos Slim Helú impulsa la formación en salud digital",
+    "datum": "2026-10-05"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Carlos Slim sagt, Mexiko braucht vor allem „mehr und mehr Investition“, damit die Löhne steigen können.",
+  "quelle": {
+   "url": "https://www.jornada.com.mx/noticia/2026/12/08/economia/mas-inversion-es-clave-para-mantener-alza-salarial-en-mexico-afirma-slim",
+   "titel": "Carlos Slim respalda aumento al salario mínimo y pide más inversión en México",
+   "datum": "2026-12-08"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Sieben Investitionen und alle vier Ziele stimmen mit der geprüften Datei carlos_slim.json (29.12.2026) überein und wurden nicht neu geprüft. Neu geöffnet und bestätigt (SEC-Meldungen): Braskem 7,4 % der Vorzugs-Aktien, Turkcell 5,5 %, PBF Energy 11,0 %.",
+  "gestrichen": [
+   "Fieldwood 100 % und Zama 17,84 % als Familien-Anteil: Das sind Anteile von Grupo Carso; die Zama-Zahl steht im Text",
+   "Strategie: „Telekom, Bau und immer mehr Öl und Gas“ steht nicht in der genannten Quelle"
+  ]
+ }
+}

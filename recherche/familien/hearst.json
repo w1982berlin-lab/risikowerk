@@ -1,0 +1,193 @@
+{
+ "id": "hearst",
+ "name": "Hearst",
+ "stand": "2026-12-30",
+ "rolle": "Nachkommen des Zeitungs-Verlegers William Randolph Hearst. Der private Konzern Hearst wird vom Hearst Family Trust kontrolliert. Die Geschäfte führt Steven Swartz.",
+ "land": "US",
+ "firma": "Hearst Corporation",
+ "investitionen": [
+  {
+   "name": "Fitch Group (Bewertung von Krediten)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Hearst Corporation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-17",
+   "aktion": "unklar",
+   "text": "Fitch bewertet, wie sicher Kredite und Anleihen sind. Laut Hearst-Chef Swartz ist Fitch die größte Gewinn-Quelle des Konzerns.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/hearst-corp-houston-chronicle-parent-170100195.html",
+    "titel": "Hearst Corp., Houston Chronicle parent company, achieved record revenue and profits in 2025",
+    "datum": "2026-02-17"
+   }
+  },
+  {
+   "name": "A+E Global Media (History, Lifetime)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Hearst Corporation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Hearst besaß schon die Hälfte. Am 30. September 2026 kaufte der Konzern auch die Hälfte von Disney, für rund 1,3 Milliarden Dollar. Der Kauf ist abgeschlossen, A+E gehört jetzt ganz zu Hearst. Gezahlt hat die Firma, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+    "titel": "Walt Disney: Jahresbericht 2026 (Form 10-K)",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "ESPN (Sport-Fernsehen)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Hearst Corporation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 18,
+   "stichtag": "2026-10-03",
+   "aktion": "unklar",
+   "text": "Hearst hält 18 % am Sport-Sender ESPN. Den größten Teil besitzt Disney mit 72 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+    "titel": "Walt Disney: Jahresbericht 2026 (Form 10-K)",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "Zeitungen Dallas Morning News und Austin American-Statesman",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Hearst Corporation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "neu",
+   "text": "Hearst kaufte 2025 zwei weitere Zeitungen in Texas. Der Konzern besitzt schon viele große Tageszeitungen, etwa in San Francisco und Houston.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/hearst-corp-houston-chronicle-parent-170100195.html",
+    "titel": "Hearst Corp., Houston Chronicle parent company, achieved record revenue and profits in 2025",
+    "datum": "2026-02-17"
+   }
+  },
+  {
+   "name": "QGenda und CAMP Systems (Software)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Hearst Corporation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-17",
+   "aktion": "unklar",
+   "text": "Hearst besitzt Software-Firmen für Kliniken (QGenda) und für Flugzeug-Daten (CAMP Systems). Sie halfen 2025, die Erwartungen zu übertreffen.",
+   "quelle": {
+    "url": "https://www.hollywoodreporter.com/business/business-news/hearst-deals-local-tv-ae-global-media-ai-disruption-1236507755/",
+    "titel": "Hearst CEO Is “On the Lookout” for Deals to Give Its TV Businesses More Scale",
+    "datum": "2026-02-17"
+   }
+  },
+  {
+   "name": "William Randolph Hearst Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "William Randolph Hearst Foundation",
+   "betrag": 51915708,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung gab 2025 rund 51,9 Millionen Dollar für ihre Zwecke aus und besaß rund 1,03 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/136019226",
+    "titel": "William Randolph Hearst Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Hearst Foundation Inc.",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Hearst Foundation Inc.",
+   "betrag": 21139794,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die zweite Hearst-Stiftung gab 2025 rund 21,1 Millionen Dollar für ihre Zwecke aus und besaß rund 472 Millionen Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/136161746",
+    "titel": "Hearst Foundation Inc – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Hearst sucht Käufe oder Partner, damit seine Fernseh-Sender groß genug sind, um mit YouTube, Amazon, Apple und Netflix mitzuhalten.",
+   "bereich": "medien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/hearst-corp-ceo-steven-swartz-164253578.html",
+    "titel": "Hearst Corp. CEO Steven Swartz Expects “Strong Year” For TV Division",
+    "datum": "2026-02-17"
+   }
+  },
+  {
+   "was": "Die Mitarbeiter sollen schnell lernen, mit künstlicher Intelligenz zu arbeiten. Der Chef sagt aber auch, dass das nicht so einfach ist, wie manche sagen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.hollywoodreporter.com/business/business-news/hearst-deals-local-tv-ae-global-media-ai-disruption-1236507755/",
+    "titel": "Hearst CEO Is “On the Lookout” for Deals to Give Its TV Businesses More Scale",
+    "datum": "2026-02-17"
+   }
+  },
+  {
+   "was": "Hearst will seinen Zeitungen, Sendern und Zeitschriften treu bleiben und weiter in sie investieren.",
+   "bereich": "medien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/hearst-corp-houston-chronicle-parent-170100195.html",
+    "titel": "Hearst Corp., Houston Chronicle parent company, achieved record revenue and profits in 2025",
+    "datum": "2026-02-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Hearst mischt Medien mit Daten und Software für Firmen. Dieser Teil brachte 2025 rund 60 % des Gewinns, vor 15 Jahren waren es weniger als 10 %.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/hearst-corp-houston-chronicle-parent-170100195.html",
+   "titel": "Hearst Corp., Houston Chronicle parent company, achieved record revenue and profits in 2025",
+   "datum": "2026-02-17"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. A+E: Der Kauf ist am 30.09.2026 abgeschlossen, Preis rund 1,3 statt der angekündigten 1,2 Milliarden Dollar (Jahresbericht von Disney). ESPN 18 % jetzt mit demselben Bericht belegt. Trust: Eine SEC-Meldung vom 14.08.2026 (Schedule 13G/A zu Diginex, sec.gov, Nr. 0001140361-26-033235) nennt den Hearst Family Trust als kontrollierenden Aktionär der Hearst Corporation. Wer genau Geld aus dem Trust bekommt, steht dort nicht. Beide Stiftungen stimmen; in ihrer Leitung sitzen Familie und Manager gemeinsam.",
+  "gestrichen": [
+   "A+E: „Abschluss für September geplant“ und Preis 1,2 Mrd. (überholt)",
+   "Rolle: „gehört der Familie“ (belegt ist nur die Kontrolle durch den Trust)",
+   "ESPN: Einstieg 1990 (steht nicht in der neuen Quelle)"
+  ]
+ }
+}

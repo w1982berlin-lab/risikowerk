@@ -1,0 +1,151 @@
+{
+ "id": "taylor",
+ "name": "Taylor",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie der Autovermietung Enterprise in St. Louis. Chrissy Taylor ist Chefin (CEO), Andrew Taylor war 2022 Executive Chairman. Zum Konzern gehören auch Alamo und National.",
+ "land": "US",
+ "firma": "Enterprise Mobility",
+ "investitionen": [
+  {
+   "name": "Enterprise Mobility (Autovermietung)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Taylor",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-10-09",
+   "aktion": "unklar",
+   "text": "Der Familie gehört der größte Autovermieter der USA mit den Marken Enterprise, Alamo und National. Der Umsatz lag 2023 bei 35 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/enterprise-ceo-said-only-11-161127179.html",
+    "titel": "Enterprise CEO said only 11% of consumers know the company does more than just car rentals",
+    "datum": "2024-10-09"
+   }
+  },
+  {
+   "name": "Hogan (Lastwagen und Transporte)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Enterprise Mobility",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-08",
+   "aktion": "neu",
+   "text": "Enterprise schloss im Dezember 2025 den Kauf der Transport-Firma Hogan aus St. Louis ab. Damit kommen schwere Lastwagen dazu. Der Preis ist geheim. Gezahlt hat die Firma, nicht die Familie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/enterprise-mobility-announces-acquisition-expanding-174900691.html",
+    "titel": "Enterprise Mobility Announces Acquisition Expanding Mobility Portfolio",
+    "datum": "2025-12-08"
+   }
+  },
+  {
+   "name": "St. Louis City SC (Fußball)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Carolyn Kindle und Familie Taylor, mit Familie Kavanaugh",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Der Fußball-Club gehört einer Gruppe aus den Familien Taylor und Kavanaugh. Carolyn Kindle führt sie. Die Mehrheit gehört Frauen. Genaue Anteile nennt der Club nicht.",
+   "quelle": {
+    "url": "https://www.stlcitysc.com/ownership/",
+    "titel": "St. Louis CITY SC – Ownership",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Taylor Geospatial Institute (Karten- und Satelliten-Daten)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Andrew Taylor",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-04-21",
+   "aktion": "unklar",
+   "text": "Andrew Taylor bezahlte den Start eines Forschungs-Instituts für Geo-Daten in St. Louis. Acht Forschungs-Einrichtungen machen mit. Die Summe nennt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.newswise.com/articles/st-louis-comes-together-to-announce-the-taylor-geospatial-institute",
+    "titel": "St. Louis Comes Together to Announce the Taylor Geospatial Institute",
+    "datum": "2022-04-21"
+   }
+  },
+  {
+   "name": "Crawford Taylor Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Crawford Taylor Foundation",
+   "betrag": 53592021,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Stiftung gab 2025 rund 53,6 Millionen Dollar für ihre Zwecke aus und besaß rund 772 Millionen Dollar. Jo Ann Kindle und Andrew Taylor sitzen in der Leitung.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/431790817",
+    "titel": "Crawford Taylor Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Enterprise will mehr sein als eine Autovermietung und wächst bei Carsharing, Lastwagen, Gebrauchtwagen und Firmen-Flotten.",
+   "bereich": "verkehr",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/enterprise-ceo-said-only-11-161127179.html",
+    "titel": "Enterprise CEO said only 11% of consumers know the company does more than just car rentals",
+    "datum": "2024-10-09"
+   }
+  },
+  {
+   "was": "Andrew Taylor sagte 2022, St. Louis solle in den nächsten zehn Jahren das weltweite Zentrum für Geo-Daten werden.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.newswise.com/articles/st-louis-comes-together-to-announce-the-taylor-geospatial-institute",
+    "titel": "St. Louis Comes Together to Announce the Taylor Geospatial Institute",
+    "datum": "2022-04-21"
+   }
+  },
+  {
+   "was": "Taylor Geospatial will mit künstlicher Intelligenz offene Daten aus Satelliten-Bildern für die ganze Welt machen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://taylorgeospatial.org/",
+    "titel": "Taylor Geospatial – Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Chrissy Taylor baut die Familien-Firma Schritt für Schritt um. Sie sieht vor allem im Geschäft mit anderen Firmen eine große Chance.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/enterprise-ceo-said-only-11-161127179.html",
+   "titel": "Enterprise CEO said only 11% of consumers know the company does more than just car rentals",
+   "datum": "2024-10-09"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. St. Louis City SC hing nur an Wikipedia; jetzt belegt die Seite des Clubs selbst die Besitzer. Hogan: Kauf abgeschlossen, Geld der Firma, Preis nicht veröffentlicht, kein Betrag. Die Zahlen der Stiftung stimmen, Jo Ann Kindle und Andrew Taylor sitzen dort in der Leitung. Umsatz 35 Milliarden Dollar gilt für 2023.",
+  "gestrichen": []
+ }
+}

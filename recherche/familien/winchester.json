@@ -1,0 +1,182 @@
+{
+ "id": "winchester",
+ "name": "Winchester",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Quikrete (Beton im Sack, Atlanta). Die Brüder Jim, Jack und Dennis Winchester sitzen im Verwaltungsrat; Chef ist Will Magill, der nicht zur Familie gehört",
+ "land": "US",
+ "firma": "Quikrete Holdings",
+ "investitionen": [
+  {
+   "name": "Quikrete (Beton und Baustoffe)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Winchester",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-29",
+   "aktion": "gehalten",
+   "text": "Quikrete gehört laut Forbes der Familie Winchester. Die Firma nennt sich selbst ein privates Familien-Unternehmen. Wie viel Prozent die Familie hält, sagt sie nicht offiziell.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/winchester/",
+    "titel": "Forbes: Winchester family",
+    "datum": "2026-06-29"
+   }
+  },
+  {
+   "name": "Summit Materials (Kies, Zement, Beton)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Quikrete Holdings",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-02-10",
+   "aktion": "neu",
+   "text": "Am 10. Februar 2025 schloss Quikrete den Kauf des Konkurrenten Summit ab. Der Wert war rund 11,5 Milliarden Dollar, Schulden mitgezählt. Es zahlte die Firma, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1621563/000095010325001807/dp224739_ex9901.htm",
+    "titel": "Summit Materials: Abschluss des Verkaufs an Quikrete (Form 8-K)",
+    "datum": "2025-02-10"
+   }
+  },
+  {
+   "name": "Zementwerk Midlothian in Texas",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Quikrete Holdings (Tausch mit Martin Marietta)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-23",
+   "aktion": "neu",
+   "text": "Quikrete bekam im Tausch das Zementwerk Midlothian mit Verteil-Lagern und Beton-Werke in Texas. Dafür gab die Firma Kieswerke ab und zahlte 450 Millionen Dollar. Der Tausch ist seit 23. Februar 2026 fertig.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/mlm-20260930.htm",
+    "titel": "Martin Marietta: Form 10-Q zum 30. September 2026",
+    "datum": "2026-11-04"
+   }
+  },
+  {
+   "name": "Forterra (Rohre für Wasser und Abwasser)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Quikrete Holdings",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-03-18",
+   "aktion": "unklar",
+   "text": "Quikrete schloss den Kauf des Rohr-Herstellers im März 2022 ab und zahlte 24 Dollar je Aktie. Es zahlte die Firma.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1678463/000119312522079690/d260816dex991.htm",
+    "titel": "Forterra: Quikrete schließt Übernahme ab (Form 8-K)",
+    "datum": "2022-03-21"
+   }
+  },
+  {
+   "name": "Contech Engineered Solutions (Brücken, Regenwasser)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Quikrete Holdings",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Contech gehört zu den Marken von Quikrete. Die Firma baut Brücken und Anlagen für Regenwasser. Den Kaufpreis nennt Quikrete nicht.",
+   "quelle": {
+    "url": "https://www.quikrete.com/media/corporate-fact-sheet.asp",
+    "titel": "Quikrete: Corporate Fact Sheet",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Betonrohr-Geschäft von Cemex in den USA",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Quikrete Holdings",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2017-01-31",
+   "aktion": "unklar",
+   "text": "Quikrete kaufte dieses Geschäft für rund 500 Millionen Dollar. Später konnten noch bis zu 40 Millionen dazukommen. Der Kauf war am 31. Januar 2017 fertig. Es zahlte die Firma.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1076378/000119312517035302/d345713dex992.htm",
+    "titel": "Cemex: Finanzbericht 2016 (Form 6-K)",
+    "datum": "2017-02-09"
+   }
+  },
+  {
+   "name": "Stipendien an der John Carroll University",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Brüder Jim, Jack und Dennis Winchester",
+   "betrag": 1000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "2014 gaben die drei Brüder ihrer früheren Universität 1 Million Dollar für Stipendien.",
+   "quelle": {
+    "url": "https://www.europesays.com/ie/485387/",
+    "titel": "How The Quikrete Family Made Billions Selling Concrete In A Bag (Forbes-Text)",
+    "datum": "2026-05-15"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Quikrete will fast alles für einen Bau aus einer Hand liefern und kauft dafür gezielt passende Marken.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.quikrete.com/media/corporate-fact-sheet.asp",
+    "titel": "Quikrete: Corporate Fact Sheet",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Brüder wollen mit Spenden weitergeben, was sie selbst an Bildung bekommen haben, sagte Jack Winchester 2014.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.europesays.com/ie/485387/",
+    "titel": "How The Quikrete Family Made Billions Selling Concrete In A Bag (Forbes-Text)",
+    "datum": "2026-05-15"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Firma wächst durch Zukäufe: Sie kauft passende Baustoff-Marken, um fast alles aus einer Hand zu liefern.",
+  "quelle": {
+   "url": "https://www.quikrete.com/media/corporate-fact-sheet.asp",
+   "titel": "Quikrete: Corporate Fact Sheet",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Den Nachdruck bei europesays.com fast überall durch Originale ersetzt: SEC-Meldungen von Summit, Forterra, Cemex und Martin Marietta, das Forbes-Profil und die Firmen-Seite. 100 % Familien-Besitz ist nur eine Schätzung von Forbes. In den Meldungen nennt sich Quikrete „privately owned family business“, ohne Namen und Prozent. Forterra: 2021 war der Preis mit rund 2,74 Milliarden Dollar samt Schulden angekündigt. Nicht besser belegbar: die Spende von 1 Million Dollar (2014) und das Zitat von Jack Winchester stehen nur im Nachdruck des Forbes-Textes.",
+  "gestrichen": [
+   "Contech: Preis 1,1 Milliarden Dollar und Jahr 2016 (nur im Nachdruck, kein Original gefunden)",
+   "Ziel „beste Qualität zu fairen Preisen“: Das ist ein Werbe-Satz von 2015, kein Ziel"
+  ]
+ }
+}

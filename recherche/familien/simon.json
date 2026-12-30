@@ -1,0 +1,201 @@
+{
+ "id": "simon",
+ "name": "Simon",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter den Einkaufszentren der Simon Property Group und dem Basketball-Team Indiana Pacers. Eli Simon ist seit März 2026 Chef der Firma, Herb Simon ist Besitzer der Pacers",
+ "land": "US",
+ "firma": "Simon Property Group / Melvin Simon & Associates",
+ "investitionen": [
+  {
+   "name": "Simon Property Group (Einkaufszentren)",
+   "ticker": "SPG",
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "MSA-Gruppe: Melvin Simon & Associates, David, Eli und Herbert Simon, Trusts",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 8.29,
+   "stichtag": "2026-03-16",
+   "aktion": "unklar",
+   "text": "Die Gruppe um die Familie hält 8,29 %, das sind 29,2 Millionen Aktien. 26,9 Millionen davon sind Anteile, die sich erst noch in Aktien tauschen lassen. Weitere 4,2 Millionen Anteile der Familie sind hier nicht mitgezählt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm",
+    "titel": "Simon Property Group: Proxy Statement 2026",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "Melvin Simon & Associates (Familien-Firma)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Trusts für Herbert Simon und David Simon, weitere Anteilseigner",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die private Firma hält einen Teil der Simon-Aktien. 30,94 % gehörten 2025 Trusts für Herbert Simon, 3,04 % einem Trust für David Simon.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm",
+    "titel": "Simon Property Group: Proxy Statement 2026",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "Zwei eigene Einkaufszentren der Familie",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Firmen, an denen Mitglieder der Familie Simon beteiligt sind",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Zwei Einkaufszentren gehören Firmen mit Beteiligung der Familie. Simon Property verwaltet sie und bekam dafür 2025 rund 4,7 Millionen Dollar.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm",
+    "titel": "Simon Property Group: Proxy Statement 2026",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "Indiana Pacers (Basketball, NBA)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Herb Simon und Familie über Pacers Sports & Entertainment",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 80,
+   "stichtag": "2026-09-15",
+   "aktion": "reduziert",
+   "text": "Herb Simon kaufte das Team mit seinem Bruder und besitzt laut Forbes heute 80 % davon. Den Wert des Teams schätzt Forbes auf mehr als 3 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/herb-simon/",
+    "titel": "Forbes: Herbert Simon",
+    "datum": "2026-09-15"
+   }
+  },
+  {
+   "name": "Indiana Fever (Frauen-Basketball, WNBA)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Herb Simon und Familie über Pacers Sports & Entertainment",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-05",
+   "aktion": "gehalten",
+   "text": "Das Frauen-Team gehört zur selben Firma wie die Pacers. Ein neues Trainings-Zentrum soll 2027 öffnen.",
+   "quelle": {
+    "url": "https://sg.news.yahoo.com/fever-owners-green-light-500-140800625.html",
+    "titel": "Fever owners get green light for $500 million-plus development as new practice facility nears",
+    "datum": "2026-12-05"
+   }
+  },
+  {
+   "name": "Fieldhouse District (Stadtviertel in Indianapolis)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Firmen der Familie Simon, z. B. Boxcar Development",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-02",
+   "aktion": "unklar",
+   "text": "Die Familie hat mehr als 500 Millionen Dollar private Investitionen angekündigt: Hotel, Konzert-Halle, Restaurants und Wohnungen. Ein Teil wird schon gebaut.",
+   "quelle": {
+    "url": "https://www.ticketnews.com/2026/12/pacers-indianapolis-fieldhouse-district/",
+    "titel": "Pacers Owners Detail Indianapolis Fieldhouse District Plans",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "name": "Glaukom-Forschung (Augenkrankheit)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Herbert Simon Family Foundation",
+   "betrag": 2500000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-06-24",
+   "aktion": "neu",
+   "text": "Die Stiftung gab 2,5 Millionen Dollar für eine Forschungs-Stelle bei der Glaucoma Foundation.",
+   "quelle": {
+    "url": "https://www.visionmonday.com/eyecare/article/the-glaucoma-foundation-receives-25-million-gift-from-the-herbert-simon-family-foundation-to-establish-a-chair-in-glaucoma-research-and-innovation/",
+    "titel": "The Glaucoma Foundation Receives $2.5 Million Gift From the Herbert Simon Family Foundation",
+    "datum": "2025-06-24"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familie will das Viertel um die Halle der Pacers zu einem Ort für Sport und Unterhaltung machen, der das ganze Jahr besucht wird.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.ticketnews.com/2026/12/pacers-indianapolis-fieldhouse-district/",
+    "titel": "Pacers Owners Detail Indianapolis Fieldhouse District Plans",
+    "datum": "2026-12-04"
+   }
+  },
+  {
+   "was": "Herb Simon will die Pacers auf Dauer in Indianapolis halten.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://frontofficesports.com/article/new-indiana-pacers-investor-could-offer-succession-option/",
+    "titel": "New Indiana Pacers Investor Could Offer Succession Option",
+    "datum": "2023-12-01"
+   }
+  },
+  {
+   "was": "2027 soll das neue Trainings-Zentrum der Indiana Fever öffnen.",
+   "bereich": "sport",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://sg.news.yahoo.com/fever-owners-green-light-500-140800625.html",
+    "titel": "Fever owners get green light for $500 million-plus development as new practice facility nears",
+    "datum": "2026-12-05"
+   }
+  },
+  {
+   "was": "Die Herbert Simon Family Foundation will gerechte und nachhaltige Gemeinden unterstützen.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.visionmonday.com/eyecare/article/the-glaucoma-foundation-receives-25-million-gift-from-the-herbert-simon-family-foundation-to-establish-a-chair-in-glaucoma-research-and-innovation/",
+    "titel": "The Glaucoma Foundation Receives $2.5 Million Gift From the Herbert Simon Family Foundation",
+    "datum": "2025-06-24"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie setzt auf Orte, an denen viele Menschen einkaufen und feiern. Um die Arena in Indianapolis kaufen ihre Firmen seit Jahren Grundstücke.",
+  "quelle": {
+   "url": "https://sg.news.yahoo.com/fever-owners-green-light-500-140800625.html",
+   "titel": "Fever owners get green light for $500 million-plus development as new practice facility nears",
+   "datum": "2026-12-05"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 8,29 %: Der Proxy-Bericht rechnet so, als hätte nur diese Gruppe ihre Anteile in Aktien getauscht; direkt sind es 2,2 Millionen Aktien. Pacers: Beide Zahlen stimmen. Steven Rales kaufte 2023 weitere 15 % und hat jetzt zusammen 20 % (Forbes-Profil Steven Rales). Herb Simon hat laut Forbes noch 80 %. Fieldhouse District: Die mehr als 500 Millionen Dollar sind angekündigt, nicht alles ist schon bezahlt.",
+  "gestrichen": [
+   "Zeile „Minderheits-Anteil an den Indiana Pacers“: Das ist der verkaufte Teil, er steht jetzt in der Zeile zu den Pacers"
+  ]
+ }
+}

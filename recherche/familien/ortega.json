@@ -1,0 +1,266 @@
+{
+ "id": "ortega",
+ "name": "Ortega",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Zara (Inditex). Amancio Ortega investiert über Pontegadea, Sandra Ortega über Rosp Corunna. Marta Ortega ist Präsidentin von Inditex ohne Aufgaben im Tagesgeschäft.",
+ "land": "ES",
+ "firma": "Inditex / Pontegadea / Rosp Corunna",
+ "investitionen": [
+  {
+   "name": "Inditex (Zara)",
+   "ticker": "ITX.MC",
+   "bereich": "konsum",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Pontegadea Inversiones und Partler 2006",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 59.294,
+   "stichtag": "2026-12-24",
+   "aktion": "gehalten",
+   "text": "Ortega kontrolliert 59,294 % von Inditex. 2026 bekam er daraus 3.234 Millionen Euro Dividende.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/gl/empresas-gl/amancio-ortega-supera-111-000-millons-no-ibex-mais-blackrock-vanguard-capital-group-xuntos.html",
+    "titel": "Amancio Ortega supera os 111.000 millóns no Ibex",
+    "datum": "2026-12-25"
+   }
+  },
+  {
+   "name": "Inditex (Anteil von Sandra Ortega)",
+   "ticker": "ITX.MC",
+   "bereich": "konsum",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Rosp Corunna (Holding von Sandra Ortega)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 5.05,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Holding von Sandra Ortega hält 5,05 % von Inditex. Das ist ihr wichtigster Besitz und kommt zum Anteil von Amancio Ortega dazu.",
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-rosp-corunna-sociedad-sandra-ortega-gana-228-mas-2025-eleva-patrimonio-11194-millones-20260813141508.html",
+    "titel": "Rosp Corunna, sociedad de Sandra Ortega, gana un 2,28% más en 2025",
+    "datum": "2026-08-13"
+   }
+  },
+  {
+   "name": "Bürokomplex in Paris",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "FR",
+   "art": "immobilie",
+   "ueber": "Pontegadea",
+   "betrag": 850000000,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "neu",
+   "text": "Pontegadea kaufte 2026 einen Bürokomplex in Paris, bewertet mit 850 Millionen Euro. Laut Presse war es der größte Kauf eines einzelnen Bürohauses in Kontinentaleuropa seit 2022.",
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-mapa-propiedades-amancio-ortega-2026-torres-chicago-complejo-londres-zara-lisboa-oficinas-paris-20261207092954.html",
+    "titel": "Mapa: Propiedades de Amancio Ortega 2026",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "Büroturm in Chicago",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Pontegadea",
+   "betrag": 490000000,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "neu",
+   "text": "Pontegadea kaufte 2026 einen Büroturm in Chicago, bewertet mit 490 Millionen Euro.",
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-mapa-propiedades-amancio-ortega-2026-torres-chicago-complejo-londres-zara-lisboa-oficinas-paris-20261207092954.html",
+    "titel": "Mapa: Propiedades de Amancio Ortega 2026",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "Qube Holdings (Häfen und Logistik)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "AU",
+   "art": "firma",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 15,
+   "stichtag": "2026-09-05",
+   "aktion": "neu",
+   "text": "Pontegadea übernahm 2026 rund 15 % der australischen Hafen- und Logistikfirma Qube. Laut Presse war das Geschäft knapp 1 Milliarde Euro wert.",
+   "quelle": {
+    "url": "https://www.infobae.com/espana/2026/09/05/amancio-ortega-bate-record-de-beneficios-con-pontegadea-y-multiplica-sus-apuestas-en-ladrillo-puertos-y-logistica/",
+    "titel": "Amancio Ortega bate récord de beneficios con Pontegadea",
+    "datum": "2026-09-05"
+   }
+  },
+  {
+   "name": "PD Ports (britischer Hafenbetreiber)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 49,
+   "stichtag": "2026-09-05",
+   "aktion": "unklar",
+   "text": "Pontegadea stieg 2025 mit 49 % beim britischen Hafenbetreiber PD Ports ein.",
+   "quelle": {
+    "url": "https://www.infobae.com/espana/2026/09/05/amancio-ortega-bate-record-de-beneficios-con-pontegadea-y-multiplica-sus-apuestas-en-ladrillo-puertos-y-logistica/",
+    "titel": "Amancio Ortega bate récord de beneficios con Pontegadea",
+    "datum": "2026-09-05"
+   }
+  },
+  {
+   "name": "Redeia (Stromnetz)",
+   "ticker": "RED.MC",
+   "bereich": "energie",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 5,
+   "stichtag": "2026-12-24",
+   "aktion": "gehalten",
+   "text": "Pontegadea kaufte 2021 rund 5 % des spanischen Stromnetz-Betreibers Redeia und hält sie weiter.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/gl/empresas-gl/amancio-ortega-supera-111-000-millons-no-ibex-mais-blackrock-vanguard-capital-group-xuntos.html",
+    "titel": "Amancio Ortega supera os 111.000 millóns no Ibex",
+    "datum": "2026-12-25"
+   }
+  },
+  {
+   "name": "Enagás (Gasnetz)",
+   "ticker": "ENG.MC",
+   "bereich": "energie",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 5,
+   "stichtag": "2026-12-24",
+   "aktion": "gehalten",
+   "text": "Pontegadea kaufte 2019 rund 5 % des spanischen Gasnetz-Betreibers Enagás für 281,6 Millionen Euro und hält sie weiter.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/gl/empresas-gl/amancio-ortega-supera-111-000-millons-no-ibex-mais-blackrock-vanguard-capital-group-xuntos.html",
+    "titel": "Amancio Ortega supera os 111.000 millóns no Ibex",
+    "datum": "2026-12-25"
+   }
+  },
+  {
+   "name": "Wind- und Solarparks mit Repsol",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "Pontegadea",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 49,
+   "stichtag": "2026-12-19",
+   "aktion": "unklar",
+   "text": "Pontegadea besitzt 49 % an mehreren Wind- und Solarparks von Repsol. Zwei der Käufe kosteten 245 und 363 Millionen Euro.",
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/empresas/amancio-ortega-cierra-circulo-energia-exolum-eolica-gas-solar-electricidad-hidrocarburos.html",
+    "titel": "Amancio Ortega cierra el círculo de la energía con Exolum",
+    "datum": "2026-12-19"
+   }
+  },
+  {
+   "name": "PharmaMar (Krebsmedikamente)",
+   "ticker": "PHM.MC",
+   "bereich": "gesundheit",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "Rosp Corunna (Holding von Sandra Ortega)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 5.15,
+   "stichtag": "2025-12-31",
+   "aktion": "aufgestockt",
+   "text": "Rosp Corunna hat den Anteil an der spanischen Biotech-Firma PharmaMar leicht erhöht, auf 5,15 % Ende 2025.",
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-rosp-corunna-sociedad-sandra-ortega-gana-228-mas-2025-eleva-patrimonio-11194-millones-20260813141508.html",
+    "titel": "Rosp Corunna, sociedad de Sandra Ortega, gana un 2,28% más en 2025",
+    "datum": "2026-08-13"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Seine Stiftung will zu einer Gesellschaft beitragen, in der alle die gleichen Chancen haben. Sie arbeitet für Bildung und soziale Hilfe.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.faortega.org/en/",
+    "titel": "Fundación Amancio Ortega – Home",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung vergibt 500 Stipendien, damit Jugendliche im Schuljahr 2027/2028 in Kanada oder den USA lernen können.",
+   "bereich": "bildung",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.elespanol.com/quincemil/cultura/educacion/20260901/fundacion-amancio-ortega-convoca-becas-estudiar-bachillerato-canada-unidos/1003744369304_0.html",
+    "titel": "La Fundación Amancio Ortega convoca 500 becas",
+    "datum": "2026-09-01"
+   }
+  },
+  {
+   "was": "Ein von der Stiftung bezahltes Gerät zur Protonentherapie gegen Krebs soll in Galicien ab Februar 2027 Patienten behandeln.",
+   "bereich": "gesundheit",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.economiadigital.es/galicia/actualidad/equipo-protonterapia-donado-amancio-ortega-empezara-tratar-pacientes-febrero.html",
+    "titel": "El equipo de protonterapia donado por Amancio Ortega empezará a tratar pacientes en febrero",
+    "datum": "2026-12-27"
+   }
+  },
+  {
+   "was": "Rosp Corunna will den ganzen Gewinn von 2025 (307 Millionen Euro) wieder anlegen und dabei auf verschiedene Länder und Branchen verteilen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.europapress.es/economia/noticia-rosp-corunna-sociedad-sandra-ortega-gana-228-mas-2025-eleva-patrimonio-11194-millones-20260813141508.html",
+    "titel": "Rosp Corunna, sociedad de Sandra Ortega, gana un 2,28% más en 2025",
+    "datum": "2026-08-13"
+   }
+  },
+  {
+   "was": "Inditex will bis 2040 Netto-Null bei Treibhausgasen erreichen und den Ausstoß um mindestens 90 % gegenüber 2018 senken.",
+   "bereich": "klima",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://www.inditex.com/itxcomweb/api/media/f8d28973-3e94-45a5-9b0f-9e4d4b1c14b3/SustainabilityReport.pdf?t=1773650992554",
+    "titel": "Inditex: Consolidated Statement of Non-Financial Information 2025",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Pontegadea kauft teure Gebäude in großen Städten und kleine Anteile an Netz- und Hafenfirmen. Bei Energiefirmen will sie laut Presse langfristig dabei bleiben.",
+  "quelle": {
+   "url": "https://www.economiadigital.es/galicia/empresas/amancio-ortega-cierra-circulo-energia-exolum-eolica-gas-solar-electricidad-hidrocarburos.html",
+   "titel": "Amancio Ortega cierra el círculo de la energía con Exolum",
+   "datum": "2026-12-19"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Die Zeilen aus der Personen-Datei von Amancio Ortega sind gleich und wurden dort am 29.12.2026 geprüft. Neu geöffnet: Rosp Corunna (Inditex 5,05 %, PharmaMar 5,15 %, 307 Millionen Euro Gewinn) und das Klima-Ziel von Inditex; alles stimmt. Die 850 und 490 Millionen Euro für Paris und Chicago sind Bewertungen aus der Presse. Amancio und Sandra Ortega haben getrennte Firmen.",
+  "gestrichen": []
+ }
+}

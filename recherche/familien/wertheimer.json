@@ -1,0 +1,181 @@
+{
+ "id": "wertheimer",
+ "name": "Wertheimer",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Chanel. Die Firma gehört Alain und Gérard Wertheimer; Leena Nair führt sie als CEO. Das Family Office Mousse Partners wurde von Charles Heilbronn gegründet.",
+ "land": "FR",
+ "firma": "Chanel / Mousse Partners",
+ "investitionen": [
+  {
+   "name": "Chanel",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Alain und Gérard Wertheimer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-10-14",
+   "aktion": "unklar",
+   "text": "Alain und Gérard Wertheimer sind die Eigentümer von Chanel. Die Firma ist nicht an der Börse; genaue Anteile sind nicht veröffentlicht.",
+   "quelle": {
+    "url": "https://www.cnbc.com/2025/10/14/rockefeller-capital-mousse-partners-greg-fleming-expansion.html",
+    "titel": "Rockefeller Capital secures backing from Mousse Partners",
+    "datum": "2025-10-14"
+   }
+  },
+  {
+   "name": "Rockefeller Capital Management (Vermögensverwaltung)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Mousse Partners (Family Office)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-10-14",
+   "aktion": "neu",
+   "text": "Mousse Partners führte 2025 mit zwei anderen Investoren eine Geldrunde bei Rockefeller Capital an. Die Firma wurde dabei mit 6,6 Milliarden Dollar bewertet. Der Abschluss war bis Ende 2025 geplant, eine Bestätigung fanden wir nicht. Der Anteil ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.cnbc.com/2025/10/14/rockefeller-capital-mousse-partners-greg-fleming-expansion.html",
+    "titel": "Rockefeller Capital secures backing from Mousse Partners",
+    "datum": "2025-10-14"
+   }
+  },
+  {
+   "name": "The Row (Luxusmode)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Mousse Partners (Family Office)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-09-13",
+   "aktion": "unklar",
+   "text": "Mousse Partners kaufte 2024 einen kleinen Anteil an der US-Modemarke The Row.",
+   "quelle": {
+    "url": "https://hypebeast.com/2024/9/chanel-owners-loreal-heiress-the-row-olsen-sisters-investment-news",
+    "titel": "Chanel Owners and L'Oréal Heiress Have Invested in The Row",
+    "datum": "2024-09-13"
+   }
+  },
+  {
+   "name": "Rothschild & Co (Bank)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Mousse Partners (Family Office)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-10-14",
+   "aktion": "unklar",
+   "text": "Mousse Partners half, die Bank Rothschild & Co von der Börse zu nehmen. Mit dabei waren auch die Familien hinter Peugeot und Dassault.",
+   "quelle": {
+    "url": "https://www.cnbc.com/2025/10/14/rockefeller-capital-mousse-partners-greg-fleming-expansion.html",
+    "titel": "Rockefeller Capital secures backing from Mousse Partners",
+    "datum": "2025-10-14"
+   }
+  },
+  {
+   "name": "Charvet (Hemden)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Chanel",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-02",
+   "aktion": "neu",
+   "text": "Chanel hat 2026 den alten Pariser Hemden-Macher Charvet ganz gekauft. Es zahlt die Firma, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/media-advertising/articles/chanel-buys-historic-french-shirtmaker-050000016.html",
+    "titel": "Chanel Buys Historic French Shirtmaker Charvet",
+    "datum": "2026-07-02"
+   }
+  },
+  {
+   "name": "MB&F (Uhren)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "Chanel",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": 25,
+   "stichtag": "2024-08-26",
+   "aktion": "unklar",
+   "text": "Chanel kaufte 2024 einen Anteil von 25 % am Schweizer Uhrenhersteller MB&F. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://www.journalduluxe.fr/fr/montres-joaillerie/chanel-investissement-mbf-horlogerie-suisse",
+    "titel": "Chanel officialise sa prise de participation dans l'horloger MB&F",
+    "datum": "2024-08-26"
+   }
+  },
+  {
+   "name": "Lieferanten von Chanel",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "FR",
+   "art": "sonstiges",
+   "ueber": "Chanel",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "neu",
+   "text": "Chanel steckte 2025 rund 700 Millionen Dollar in die eigene Lieferkette. So will die Firma mehr selbst herstellen. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://www.vogue.com/article/chanel-global-ceo-we-are-on-track-and-confident",
+    "titel": "Leena Nair on the 2025 Rebound, Chanel-Mania and Menswear",
+    "datum": "2026-05-19"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Chanel will bis 2040 Netto-Null bei Treibhausgasen in der ganzen Lieferkette erreichen.",
+   "bereich": "klima",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/chanel-unveils-first-climate-transition-123549505.html",
+    "titel": "Chanel unveils first climate transition plan, outlines net-zero strategy",
+    "datum": "2026-03-17"
+   }
+  },
+  {
+   "was": "Chanel will weiter in Marke, Kunden, Handwerk und Umwelt investieren und plant dabei auf lange Sicht.",
+   "bereich": "luxus",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.vogue.com/article/chanel-global-ceo-we-are-on-track-and-confident",
+    "titel": "Leena Nair on the 2025 Rebound, Chanel-Mania and Menswear",
+    "datum": "2026-05-19"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Mousse Partners verteilt das Geld der Familie auf viele Anlagen: Aktien, Immobilien, Kredite und private Firmen. Das Family Office ist sehr verschwiegen.",
+  "quelle": {
+   "url": "https://www.fa-mag.com/news/cio-of-family-office-investing-chanel-fortune-to-step-down-85532.html",
+   "titel": "CIO Of Family Office Investing Chanel Fortune To Step Down (Bloomberg)",
+   "datum": "2026-01-16"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, die übrigen Zeilen stimmen. Rockefeller Capital: Laut CNBC sollte das Geschäft bis Ende 2025 fertig sein; einen Beleg für den Abschluss gab es nicht. The Row und Rothschild & Co: Der heutige Anteil ist nicht veröffentlicht. Käufe von Chanel zahlt die Firma, deshalb ohne Betrag.",
+  "gestrichen": [
+   "Beautycounter: Der Einstieg war 2018. Die Firma musste 2024 schließen, die Gründerin kaufte die Reste mit privaten Investoren. Ein heutiger Anteil von Mousse Partners ist nicht belegt."
+  ]
+ }
+}

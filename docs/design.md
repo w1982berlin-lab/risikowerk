@@ -1,4 +1,18 @@
-# RisikoWerk – Design-Regeln („Apple-Stil“)
+# RisikoWerk – Design-Regeln („Modernes Dashboard“)
+
+Entscheidung des Nutzers am 30.12.2026: Aus drei Mustern hat er **C** gewählt: hell, professionell, Menü links.
+Vorher abgelehnt: Fachartikel, Karten mit 10 Figuren und Emojis, gezeichnete Insel-Welt. Nicht wieder einführen.
+
+- **Ein Stil für alle Seiten:** `forschung.py` → `STIL`, steht als LETZTES im `<style>` jeder Seite. Aussehen nur dort ändern.
+  Danach `python forschung.py` starten: Das kopiert den Stil in `erklaerung.html` und `agenten/zentrale.html`.
+- Menü links (220 px), unter 1000 px Breite oben. Eine neue Seite muss im Menü aller 8 Seiten stehen.
+- Farben: Hintergrund `#f5f6f8`, Karten weiß mit dünner Linie, Akzent `#0f766e` (Links, Balken, aktive Seite).
+  Fest: Firmen `#b25000`, Menschen `#1f5fa8`, Familien `#a8327a`; der Name steht immer daneben. Neue Farben zuerst mit dem Farbprüfer testen.
+- Erste Seite: „Was will die Welt?“ (`welt.py`): 4 Kennzahlen, Balken, Jahres-Tabelle, Beispiele mit Quelle. Danach der Rest.
+- **„6 von 10“ statt Prozent und Punkte.** Kurze Sätze, keine Fachwörter (Scope, EBITDA, Marge …), wenn es andere gibt.
+
+---
+# Früher: Apple-Stil (Farben und Formen sind ersetzt, „Was gleich bleiben MUSS“ gilt weiter)
 
 Entscheidung des Nutzers am 28.12.2026: Der frühere Gaming-Look (dunkel, Neon, Leuchten, schräge Ecken) wird
 **komplett ersetzt** durch einen ruhigen, hellen Stil, angelehnt an die Apple-Webseite. Es gibt keinen Umschalter.

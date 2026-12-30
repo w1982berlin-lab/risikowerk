@@ -76,6 +76,14 @@ plus Land-Auswahl (Deutschland vorgewählt) mit allen Werten, Jahr, Punkten und 
 die Pläne geprüft; was nicht belegt war, wurde gestrichen. Das **Firmen-Signal** auf der Ergebnis-Seite ist nur eine Anzeige
 und ändert keine Empfehlung. Regeln und Quellen: `docs/firmen_radar.md`.
 
+### 👤 Personen-Radar und 👨‍👩‍👧 Familien-Radar – `ausgabe/personen.html`, `ausgabe/familien.html`
+48 bekannte Menschen und 123 reiche Familien: wo sie investieren und welche Ziele sie öffentlich nennen, jede Zeile mit Quelle.
+Neu bauen: `python personen_seite.py`, `python familien_seite.py`. Regeln: `docs/familien_radar.md`.
+
+### 🌍 „Was will die Welt?“ – oben auf der ersten Seite
+`welt.py` zählt alle Abteilungen zusammen: gemeinsame Interessen und Ziele der nächsten 5 Jahre. Neue Abteilung = eine Zeile in `ABTEILUNGEN`.
+Das Aussehen aller Seiten steht in `forschung.py` (Regeln: `docs/design.md`).
+
 ### 📊 Dashboard – `ausgabe/bericht.html`
 Oben „Einfach erklärt“ (siehe Bild ganz oben), darunter die Abteilungen, die Zeitmaschine, Bilanz, „Gelernt“ und Profi-Details.
 

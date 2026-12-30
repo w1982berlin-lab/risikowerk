@@ -1,0 +1,230 @@
+{
+ "id": "olayan",
+ "name": "Olayan",
+ "stand": "2026-12-30",
+ "rolle": "Saudische Familie mit einer weltweiten privaten Investment-Gruppe. Hutham Olayan leitet das Gremium der Eigentümer (Shareholders Board), Konzernchef ist Hani Lazkani",
+ "land": "SA",
+ "firma": "The Olayan Group",
+ "investitionen": [
+  {
+   "name": "Saudi Awwal Bank (SAB)",
+   "ticker": "1060.SR",
+   "bereich": "finanzen",
+   "land": "SA",
+   "art": "aktie",
+   "ueber": "Olayan for Strategic Investment Co.",
+   "betrag": null,
+   "waehrung": "SAR",
+   "anteil_prozent": 20,
+   "stichtag": "2026-12-27",
+   "aktion": "gehalten",
+   "text": "Olayan hält 20 % der Bank SAB. Im Dezember 2026 gingen die 411 Millionen Aktien nur von einer Olayan-Firma zur anderen; die Besitzer dahinter blieben gleich. Die alte Firma behält noch 0,547 %.",
+   "quelle": {
+    "url": "https://www.argaam.com/en/article/articledetail/id/1963876",
+    "titel": "SAB: 20% stake transferred between Olayan-affiliated companies",
+    "datum": "2026-12-27"
+   }
+  },
+  {
+   "name": "MS Pharma (Medikamente)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "JO",
+   "art": "firma",
+   "ueber": "Olayan Financing Company",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-18",
+   "aktion": "neu",
+   "text": "Olayan kaufte einen kleineren Anteil am Medikamenten-Hersteller MS Pharma, über neue Aktien. Der Preis wurde nicht genannt.",
+   "quelle": {
+    "url": "https://www.prnewswire.co.uk/news-releases/ms-pharma-announces-strategic-growth-investment-from-olayan-financing-company-302774636.html",
+    "titel": "MS Pharma Announces Strategic Growth Investment from Olayan Financing Company",
+    "datum": "2026-05-18"
+   }
+  },
+  {
+   "name": "550 Madison Avenue, New York (Bürohaus)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "The Olayan Group",
+   "betrag": 1400000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-05-05",
+   "aktion": "gehalten",
+   "text": "Olayan kaufte das Hochhaus 2016, laut Presse für 1,4 Milliarden Dollar, und baute es um.",
+   "quelle": {
+    "url": "https://commercialobserver.com/2025/05/aquarian-lease-550-madison-avenue/",
+    "titel": "Global Finance Firm Aquarian Inks 75K-SF Lease at 550 Madison Avenue",
+    "datum": "2025-05-05"
+   }
+  },
+  {
+   "name": "Mietwohnungen in den USA",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "The Olayan Group, mit Partnern",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Olayan ist an mehr als 40.000 Mietwohnungen in 18 US-Bundesstaaten beteiligt. Die Angabe der Gruppe hat kein Datum.",
+   "quelle": {
+    "url": "https://olayan.com/our-business/real-estate/",
+    "titel": "The Olayan Group: Real Estate",
+    "datum": null
+   }
+  },
+  {
+   "name": "Knightsbridge Estate, London",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "GB",
+   "art": "immobilie",
+   "ueber": "The Olayan Group",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Olayan nennt das Londoner Laden- und Büroviertel Knightsbridge Estate als eine seiner wichtigen Immobilien.",
+   "quelle": {
+    "url": "https://olayan.com/our-business/real-estate/",
+    "titel": "The Olayan Group: Real Estate",
+    "datum": null
+   }
+  },
+  {
+   "name": "TEMES (Hotels in Griechenland)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "GR",
+   "art": "firma",
+   "ueber": "The Olayan Group",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Olayan ist seit 2014 an TEMES beteiligt. Die Firma baut Hotels und Ferienorte in Griechenland. Die Höhe des Anteils ist nicht genannt.",
+   "quelle": {
+    "url": "https://olayan.com/our-business/real-estate/",
+    "titel": "The Olayan Group: Real Estate",
+    "datum": null
+   }
+  },
+  {
+   "name": "PurposeBuilt Brands (Reinigungsmittel)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "The Olayan Group, mit Rock Mountain Capital",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-02-02",
+   "aktion": "unklar",
+   "text": "2022 kaufte eine Gruppe um Rock Mountain Capital und Olayan 48 % des Herstellers PurposeBuilt Brands. Olayan führt die Firma weiter auf seiner Webseite (ohne Datum). Der eigene Anteil von Olayan ist nicht genannt.",
+   "quelle": {
+    "url": "https://olayan.com/our-business/private-equity/",
+    "titel": "The Olayan Group: Private Equity",
+    "datum": null
+   }
+  },
+  {
+   "name": "Private-Equity-Fonds",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": null,
+   "art": "fonds",
+   "ueber": "The Olayan Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Olayan steckt seit mehr als 30 Jahren Geld in Fonds, die Firmen kaufen. Die Gruppe arbeitet mit über 30 Fonds-Häusern.",
+   "quelle": {
+    "url": "https://olayan.com/our-business/private-equity/",
+    "titel": "The Olayan Group: Private Equity",
+    "datum": null
+   }
+  },
+  {
+   "name": "Krebs-Impfstoffe am Memorial Sloan Kettering",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Olayan Charitable Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-09-25",
+   "aktion": "neu",
+   "text": "Die Stiftung der Gruppe sagte 2024 eine Spende für ein neues Zentrum für Krebs-Impfstoffe in New York zu. Die Höhe wurde nicht genannt.",
+   "quelle": {
+    "url": "https://olayan.com/impact-news/announcing-the-olayan-center-for-cancer-vaccines-at-msk/",
+    "titel": "Announcing The Olayan Center for Cancer Vaccines at MSK",
+    "datum": "2024-09-25"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der Büropark Al Bustan in Riad mit der neuen Olayan-Zentrale soll im zweiten Quartal 2027 fertig sein.",
+   "bereich": "immobilien",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/jll-appointed-as-exclusive-leasing-agent-for-olayan-financing-companys-al-bustan-business-park-330504",
+    "titel": "JLL appointed as exclusive leasing agent for Olayan Financing Company's Al Bustan Business Park",
+    "datum": "2026-06-29"
+   }
+  },
+  {
+   "was": "Olayan und die britische Firma Weir gründen eine gemeinsame Firma für Bergbau-Technik in Saudi-Arabien. Der Vertrag wurde im Januar 2026 unterschrieben.",
+   "bereich": "rohstoffe",
+   "jahr": null,
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/full?dockey=1323-17414126-734B5UUSUISESURBB42SHHGD6S",
+    "titel": "Weir and Olayan announce key milestone",
+    "datum": "2026-01-14"
+   }
+  },
+  {
+   "was": "Mit dem Geld der Olayan-Stiftung sollen Ärzte in New York Impfstoffe gegen Krebs selbst entwickeln, herstellen und geben können.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://olayan.com/impact-news/announcing-the-olayan-center-for-cancer-vaccines-at-msk/",
+    "titel": "Announcing The Olayan Center for Cancer Vaccines at MSK",
+    "datum": "2024-09-25"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Olayan denkt nach eigenen Worten sehr langfristig: Das Vermögen soll über mehrere Generationen wachsen, oft zusammen mit festen Partnern.",
+  "quelle": {
+   "url": "https://olayan.com/about-us/our-approach/",
+   "titel": "The Olayan Group: Our Approach",
+   "datum": null
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet außer The Real Deal (Seite gesperrt); für 550 Madison ist jetzt Commercial Observer die Quelle. SAB: 20 % wurden nur in der Gruppe umgebucht, kein Kauf. PurposeBuilt: 48 % kaufte eine ganze Gruppe. Der Kaufpreis von 550 Madison stammt aus der Presse. Die Spende für die Krebs-Impfstoffe ist eine Zusage.",
+  "gestrichen": [
+   "Rolle: „Lubna Olayan leitet den Aufsichtsrat“ und „seit 2024“; die Firmen-Seite nennt Hutham Olayan als Vorsitzende der Eigentümer",
+   "550 Madison: Kredit über 800 Millionen Dollar und 96 % vermietet; die Quelle ließ sich nicht öffnen"
+  ]
+ }
+}

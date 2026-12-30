@@ -1,0 +1,164 @@
+{
+ "id": "glazer",
+ "name": "Glazer",
+ "stand": "2026-12-30",
+ "rolle": "Mehrheitseigner der Stimmen bei Manchester United und Eigentümer der Tampa Bay Buccaneers. Öffentlich tätig sind Avram, Joel, Bryan, Edward und Kevin Glazer sowie Darcie Glazer Kassewitz.",
+ "land": "US",
+ "firma": "Manchester United, Tampa Bay Buccaneers",
+ "investitionen": [
+  {
+   "name": "Manchester United plc",
+   "ticker": "MANU",
+   "bereich": "sport",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Trusts und Firmen der sechs Geschwister Glazer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-15",
+   "aktion": "gehalten",
+   "text": "Die Familie hält 3,03 Prozent der A-Aktien und 71,06 Prozent der B-Aktien. Das ergibt 67,91 Prozent der Stimmen. Das ist Stimmrecht, nicht der Anteil am ganzen Klub.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1549107/000110465926110384/manu-20260630x20f.htm",
+    "titel": "Manchester United plc: Jahresbericht 2026, Form 20-F (SEC)",
+    "datum": "2026-09-24"
+   }
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Glazer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Das Football-Team gehört seit 1995 der Familie. Mehrere Geschwister führen es als Eigentümer. Ein Anteil in Prozent wird nicht genannt.",
+   "quelle": {
+    "url": "https://www.buccaneers.com/team/front-office-roster/bryan-glazer",
+    "titel": "Tampa Bay Buccaneers: Bryan Glazer",
+    "datum": ""
+   }
+  },
+  {
+   "name": "INNOVATE Corp.",
+   "ticker": "VATE",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Avram Glazer mit Lancer Capital LLC und verbundenen Trusts",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 49.9,
+   "stichtag": "2026-04-28",
+   "aktion": "gehalten",
+   "text": "Avram Glazer und den Trusts werden 6.833.175 Stammaktien zugerechnet, das sind 49,9 Prozent. Darin sind 54.338 Aktien aus einer Wandel-Anleihe. Rechnet man Vorzugsaktien mit, sind es 48,6 Prozent. Er leitet dort seit Mai 2020 den Verwaltungsrat.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000027/vate-20260428.htm",
+    "titel": "INNOVATE Corp.: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-04-28"
+   }
+  },
+  {
+   "name": "Desert Vipers",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "AE",
+   "art": "firma",
+   "ueber": "Avram Glazer über Lancer Capital",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-14",
+   "aktion": "unklar",
+   "text": "Das Cricket-Team in den Vereinigten Arabischen Emiraten gehörte im Juli 2026 Lancer Capital. Cricbuzz schrieb damals, ein Ausstieg aus der Liga sei wahrscheinlich. Ein Verkauf ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.cricbuzz.com/cricket-news/139548/desert-vipers-may-leave-ilt20-back-up-may-come-from-saudi-kuwait-cricbuzzcom",
+    "titel": "Desert Vipers may leave ILT20 (Cricbuzz)",
+    "datum": "2026-07-14"
+   }
+  },
+  {
+   "name": "First Allied Corporation (Stand 2017)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Edward und Kevin Glazer als gemeinsame Vorsitzende",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2017-09-17",
+   "aktion": "unklar",
+   "text": "Die Familienfirma besaß 2017 Einkaufszentren mit mehr als 6 Millionen Quadratfuß Fläche. Der heutige Stand ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.bisnow.com/news/national/commercial-real-estate/glazer-family-78739",
+    "titel": "Glazer family (Bisnow)",
+    "datum": "2017-09-17"
+   }
+  },
+  {
+   "name": "Glazer Children's Museum in Tampa",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Glazer Family Foundation (Familienstiftung)",
+   "betrag": 5000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung gab 5 Millionen Dollar für das Kindermuseum in Tampa. Es wurde 2010 eröffnet.",
+   "quelle": {
+    "url": "https://www.buccaneers.com/team/front-office-roster/bryan-glazer",
+    "titel": "Tampa Bay Buccaneers: Bryan Glazer",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Manchester United will ein neues Stadion bauen. Der Klub kaufte dafür im Geschäftsjahr 2026 Land und Gebäude für 64,0 Millionen Pfund. Das Geld kam vom Klub, nicht von der Familie.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1549107/000110465926110384/manu-20260630x20f.htm",
+    "titel": "Manchester United plc: Jahresbericht 2026, Form 20-F (SEC)",
+    "datum": "2026-09-24"
+   }
+  },
+  {
+   "was": "Die Buccaneers wollen ihr Stadion in Tampa umbauen lassen. Das Team bietet an, ein Drittel der Kosten zu tragen. Eine endgültige Einigung gibt es noch nicht. Bis Ende Januar 2027 steht eine Entscheidung zum Mietvertrag an.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sports.yahoo.com/sports-business/articles/raymond-james-stadium-renovations-taxpayers-130510067.html",
+    "titel": "Raymond James Stadium renovations (Yahoo Sports)",
+    "datum": "2026-12-01"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Avram Glazer sagte 2026, die wirtschaftliche Stärke eines Klubs wie Manchester United hänge nicht vom Erfolg auf dem Platz ab. Laut Quellen der Zeitung ist er offen für neue Geldanlagen.",
+  "quelle": {
+   "url": "https://www.nytimes.com/athletic/7753722/2026/11/05/avram-glazer-manchester-united-commercial-power/",
+   "titel": "Avram Glazer on Manchester United's commercial power (The Athletic)",
+   "datum": "2026-11-05"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Manchester United: 67,91 % sind Stimmen; der Anteil an allen Aktien ist nicht genannt, das Feld bleibt leer. INNOVATE: 49,9 % sind fast nur echte Aktien von Avram Glazer, Lancer Capital und Familien-Trusts, der Wert bleibt. Desert Vipers: Das Team spielt laut Presse auch in der Saison ab November 2026; ein Ausstieg oder Verkauf ist nicht bestätigt, der heutige Besitzer aber auch nicht. First Allied: nur ein Bericht von 2017, die Firmenseite war nicht erreichbar.",
+  "gestrichen": [
+   "Desert Vipers: „Lancer Capital kaufte 2021 dieses Team“ steht nicht in der Quelle",
+   "Strategie: „zeigte er sich offen für neue Geldgeber“ – das sagte er nicht selbst",
+   "Ziel Buccaneers: Jahr 2027 ist nur die Frist für den Mietvertrag, nicht für den Umbau"
+  ]
+ }
+}

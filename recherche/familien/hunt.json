@@ -1,0 +1,218 @@
+{
+ "id": "hunt",
+ "name": "Hunt",
+ "stand": "2026-12-30",
+ "rolle": "Nachkommen des Öl-Unternehmers H. L. Hunt, in getrennten Zweigen. Zweig Ray L. Hunt: Hunt Consolidated, Hunter Hunt führt Hunt Oil. Zweig Lamar Hunt: Clark Hunt führt die Kansas City Chiefs. Zweig William Herbert Hunt: Petro-Hunt.",
+ "land": "US",
+ "firma": "Hunt Consolidated / Kansas City Chiefs",
+ "investitionen": [
+  {
+   "name": "Kansas City Chiefs (Football)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Zweig Lamar Hunt (vier Geschwister)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-31",
+   "aktion": "unklar",
+   "text": "Der Football-Club gehört vier Geschwistern Hunt. Clark Hunt ist Chairman und Chef.",
+   "quelle": {
+    "url": "https://www.businessinsider.com/who-are-hunt-family-net-worth-kansas-city-chiefs-owners",
+    "titel": "Meet the Hunt family, the billionaires behind the Kansas City Chiefs",
+    "datum": "2026-07-31"
+   }
+  },
+  {
+   "name": "FC Dallas (Fußball) und Anteil an den Chicago Bulls",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Zweig Lamar Hunt",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-31",
+   "aktion": "unklar",
+   "text": "Dem gleichen Zweig gehören der Fußball-Club FC Dallas und ein kleiner Anteil am Basketball-Club Chicago Bulls.",
+   "quelle": {
+    "url": "https://www.businessinsider.com/who-are-hunt-family-net-worth-kansas-city-chiefs-owners",
+    "titel": "Meet the Hunt family, the billionaires behind the Kansas City Chiefs",
+    "datum": "2026-07-31"
+   }
+  },
+  {
+   "name": "Hunt Oil: Gas aus Camisea (Peru)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "PE",
+   "art": "firma",
+   "ueber": "Zweig Ray L. Hunt: Hunt Oil (Hunt Consolidated)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 25.2,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Hunt Oil hält 25,2 % an den Gasfeldern Camisea in Peru, führt sie aber nicht selbst. In den USA fördert die Firma in North Dakota.",
+   "quelle": {
+    "url": "https://www.huntconsolidated.com/areas-of-business/",
+    "titel": "Hunt Consolidated – Areas of Business",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Peru LNG (Flüssiggas)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "PE",
+   "art": "firma",
+   "ueber": "Zweig Ray L. Hunt: Hunt Oil",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-10-25",
+   "aktion": "reduziert",
+   "text": "Hunt Oil verkaufte im Oktober 2024 einen Anteil von 15 % an der Gas-Anlage Peru LNG an MidOcean Energy, der Verkauf ist abgeschlossen. Hunt betreibt die Anlage weiter. Wie viel Hunt heute noch besitzt, ist nicht sicher belegt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/midocean-energy-acquires-additional-15-094604338.html",
+    "titel": "MidOcean Energy acquires additional 15% stake in Peru LNG from Hunt Oil",
+    "datum": "2024-10-25"
+   }
+  },
+  {
+   "name": "Hunt Energy Network (Batterie-Speicher)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Zweig Ray L. Hunt: Hunt Energy Network",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-24",
+   "aktion": "aufgestockt",
+   "text": "Hunt Energy Network kaufte im Februar 2026 einen großen Batterie-Speicher in Texas. Die Firma und ihre Partner haben jetzt 33 Speicher mit 420 Megawatt. Geld kommt auch von Manulife.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/hunt-energy-network-acquires-100mw-120000127.html",
+    "titel": "Hunt Energy Network acquires 100MW battery from Recurrent Energy",
+    "datum": "2026-02-24"
+   }
+  },
+  {
+   "name": "Fields in Frisco (neuer Stadtteil bei Dallas)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Zweig Ray L. Hunt: Hunt Realty Investments",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-07-09",
+   "aktion": "unklar",
+   "text": "Hunt Realty baut mit einem Partner am Projekt Fields West. Dafür gab es 2025 einen Bau-Kredit von 425 Millionen Dollar von Banken.",
+   "quelle": {
+    "url": "https://www.bisnow.com/news/dallas-ft-worth/retail/fields-west-is-70-leased-and-ready-to-go-vertical-in-frisco-130079",
+    "titel": "Developers Land $500M To Go Vertical With Frisco Megaproject",
+    "datum": "2025-07-09"
+   }
+  },
+  {
+   "name": "Hunt Midwest (Immobilien in Kansas City)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Zweig Lamar Hunt",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-31",
+   "aktion": "unklar",
+   "text": "Die Immobilien-Firma der Familie baut Wohnungen, Senioren-Anlagen und Gebäude für die Industrie. Nach eigenen Angaben hat sie Projekte für mehr als 3 Milliarden Dollar entwickelt.",
+   "quelle": {
+    "url": "https://www.businessinsider.com/who-are-hunt-family-net-worth-kansas-city-chiefs-owners",
+    "titel": "Meet the Hunt family, the billionaires behind the Kansas City Chiefs",
+    "datum": "2026-07-31"
+   }
+  },
+  {
+   "name": "Petro-Hunt (Öl und Gas)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Zweig William Herbert Hunt (Familien Bruce, David und Doug Hunt)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Petro-Hunt gehört drei Familien Hunt. Die Firma fördert Öl, besitzt einen Teil einer Raffinerie und investiert auch in Immobilien und private Firmen.",
+   "quelle": {
+    "url": "https://www.petrohunt.com/about/",
+    "titel": "Petro-Hunt – About",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Das neue Stadion der Chiefs in Kansas soll 2031 öffnen.",
+   "bereich": "sport",
+   "jahr": 2031,
+   "quelle": {
+    "url": "https://finance.yahoo.com/real-estate/articles/chiefs-name-clark-aecom-construction-190500669.html",
+    "titel": "Chiefs Name Clark | AECOM to Construction Team for New Stadium Set to Open in 2031 (GlobeNewswire)",
+    "datum": "2026-11-11"
+   }
+  },
+  {
+   "was": "Die Chiefs und Hunt Midwest wollen rund um das neue Stadion und das Trainings-Zentrum zwei neue Viertel zum Leben und Ausgehen bauen.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/chiefs-hunt-midwest-create-entertainment-205304681.html",
+    "titel": "Chiefs, Hunt Midwest to create entertainment districts for new stadium, headquarters",
+    "datum": "2026-08-31"
+   }
+  },
+  {
+   "was": "Hunt Energy Network will in Texas stark wachsen und weitere Batterie-Speicher und Kraftwerke kaufen.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/hunt-energy-network-acquires-100mw-120000127.html",
+    "titel": "Hunt Energy Network acquires 100MW battery from Recurrent Energy",
+    "datum": "2026-02-24"
+   }
+  },
+  {
+   "was": "Hunt Oil will mit dem Staatskonzern PDVSA helfen, die Öl- und Gas-Förderung in Venezuela zu steigern.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.huntconsolidated.com/hunt-oil-company-becomes-one-of-first-u-s-companies-to-partner-with-venezuelas-pdvsa/",
+    "titel": "Hunt Oil Company Becomes One of First U.S. Companies to Partner with Venezuela's PDVSA",
+    "datum": "2026-08-20"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Hunt Realty sagt: Wir wollen Wert auf lange Sicht schaffen. Mit dem Geld aus dem Ölgeschäft ging die Familie auch in Immobilien und Wagniskapital.",
+  "quelle": {
+   "url": "https://huntrealty.com/",
+   "titel": "Hunt Realty Investments – Startseite",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, die Zeilen sind jetzt nach Familien-Zweig getrennt. Peru LNG: Der Verkauf von 15 % ist abgeschlossen. Die Hunt-Seite nennt noch 50 %, das passt nicht zu diesem Verkauf; ein aktueller Anteil wurde nicht gefunden und nicht ausgerechnet. Camisea 25,2 % steht auf der Hunt-Seite, die kein Datum trägt. Stadion 2031 ist mit der Meldung der Chiefs vom 11.11.2026 bestätigt.",
+  "gestrichen": []
+ }
+}

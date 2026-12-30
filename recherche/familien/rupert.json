@@ -1,0 +1,249 @@
+{
+ "id": "rupert",
+ "name": "Rupert",
+ "stand": "2026-12-30",
+ "rolle": "Südafrikanische Familie hinter Richemont (Cartier), Remgro und Reinet. Johann Rupert ist Chairman von Richemont, Anton Rupert seit September 2026 einer der Stellvertreter",
+ "land": "ZA",
+ "firma": "Richemont / Remgro / Reinet",
+ "investitionen": [
+  {
+   "name": "Richemont (Cartier, Van Cleef & Arpels)",
+   "ticker": "CFR.SW",
+   "bereich": "luxus",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "Compagnie Financière Rupert",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": 10.18,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Firma hält 10,18 % des Kapitals von Richemont, aber 50,60 % der Stimmen. So bestimmt die Familie über den Luxus-Konzern.",
+   "quelle": {
+    "url": "https://www.richemont.com/media/gctab55l/richemont-corporate-governance-fy26-annual-report-en.pdf",
+    "titel": "Richemont: Corporate Governance, Annual Report FY26",
+    "datum": "2026-03-31"
+   }
+  },
+  {
+   "name": "Reinet Investments",
+   "ticker": "REINA.AS",
+   "bereich": "finanzen",
+   "land": "LU",
+   "art": "aktie",
+   "ueber": "Anton Rupert Trust und verbundene Familien-Trusts",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 24.93,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Trusts der Familie und verbundene Parteien halten 24,93 % der Investment-Firma Reinet, das sind rund 48,8 Millionen Aktien.",
+   "quelle": {
+    "url": "https://www.reinet.com/images/investor_relations/reports/annual_report/2026/ar2026_aror83j178fnsds64i67sdt2w.pdf",
+    "titel": "Reinet Investments: Annual Report at 31 March 2026",
+    "datum": "2026-03-31"
+   }
+  },
+  {
+   "name": "Remgro (Beteiligungs-Firma)",
+   "ticker": "REM.JO",
+   "bereich": "finanzen",
+   "land": "ZA",
+   "art": "aktie",
+   "ueber": "Rupert Beleggings",
+   "betrag": null,
+   "waehrung": "ZAR",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Rupert Beleggings besitzt alle B-Aktien von Remgro und damit 43,00 % der Stimmen. Der Anteil am Kapital ist kleiner und hier nicht beziffert.",
+   "quelle": {
+    "url": "https://www.remgro.com/pdf/reporting-suite/2026/integrated-annual-report-of-remgro-limited-2026.pdf",
+    "titel": "Remgro: Integrated Annual Report 2026",
+    "datum": "2026-06-30"
+   }
+  },
+  {
+   "name": "Mediclinic (Krankenhäuser)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "ZA",
+   "art": "firma",
+   "ueber": "Remgro",
+   "betrag": null,
+   "waehrung": "ZAR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-01",
+   "aktion": "aufgestockt",
+   "text": "Remgro gehört seit einem Tausch am 1. Juli 2026 das Klinik-Geschäft Mediclinic im südlichen Afrika ganz. Der Anteil an den Schweizer Hirslanden-Kliniken ging dafür an den Partner MSC.",
+   "quelle": {
+    "url": "https://www.remgro.com/pdf/reporting-suite/2026/integrated-annual-report-of-remgro-limited-2026.pdf",
+    "titel": "Remgro: Integrated Annual Report 2026",
+    "datum": "2026-06-30"
+   }
+  },
+  {
+   "name": "Glasfaser-Netze (CIVH, Maziv)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "ZA",
+   "art": "firma",
+   "ueber": "Remgro",
+   "betrag": null,
+   "waehrung": "ZAR",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Remgro hält 57,0 % der Firma CIVH. Ihr gehören 70 % der Glasfaser-Gruppe Maziv.",
+   "quelle": {
+    "url": "https://www.remgro.com/pdf/reporting-suite/2026/integrated-annual-report-of-remgro-limited-2026.pdf",
+    "titel": "Remgro: Integrated Annual Report 2026",
+    "datum": "2026-06-30"
+   }
+  },
+  {
+   "name": "OUTsurance (Versicherung)",
+   "ticker": "OUT.JO",
+   "bereich": "finanzen",
+   "land": "ZA",
+   "art": "aktie",
+   "ueber": "Remgro",
+   "betrag": null,
+   "waehrung": "ZAR",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Remgro hält 30,5 % des Versicherers OUTsurance.",
+   "quelle": {
+    "url": "https://www.remgro.com/pdf/reporting-suite/2026/integrated-annual-report-of-remgro-limited-2026.pdf",
+    "titel": "Remgro: Integrated Annual Report 2026",
+    "datum": "2026-06-30"
+   }
+  },
+  {
+   "name": "Pension Insurance Corporation",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Reinet",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-27",
+   "aktion": "verkauft",
+   "text": "Reinet verkaufte seinen ganzen Anteil am britischen Renten-Versicherer an Athora. Der Verkauf war am 27. März 2026 fertig und brachte rund 3,3 Milliarden Euro.",
+   "quelle": {
+    "url": "https://www.reinet.com/images/investor_relations/reports/annual_report/2026/ar2026_aror83j178fnsds64i67sdt2w.pdf",
+    "titel": "Reinet Investments: Annual Report at 31 March 2026",
+    "datum": "2026-03-31"
+   }
+  },
+  {
+   "name": "Gold (SPDR Gold Shares)",
+   "ticker": "GLD",
+   "bereich": "rohstoffe",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Reinet",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Reinet hält 230.000 Anteile eines Gold-Fonds. Sie waren im Herbst 2026 rund 77 Millionen Euro wert.",
+   "quelle": {
+    "url": "https://www.reinet.com/files/press/company_announcement_ir_18112026_ir8e72mf0d9ij2nd9dwnas762je03983.pdf",
+    "titel": "Reinet Investments: Interim Results",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "Twist Bioscience (künstliche DNA)",
+   "ticker": "TWST",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Reinet",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Reinet hält 444.497 Aktien der Biotech-Firma Twist Bioscience. Sie waren im Herbst 2026 rund 76 Millionen Euro wert.",
+   "quelle": {
+    "url": "https://www.reinet.com/files/press/company_announcement_ir_18112026_ir8e72mf0d9ij2nd9dwnas762je03983.pdf",
+    "titel": "Reinet Investments: Interim Results",
+    "datum": "2026-11-18"
+   }
+  },
+  {
+   "name": "Stitch (Bezahl-Technik)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "ZA",
+   "art": "startup",
+   "ueber": "Invenfin (gehört zu Remgro)",
+   "betrag": null,
+   "waehrung": "ZAR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "neu",
+   "text": "Remgros Fonds für junge Firmen, Invenfin, stieg im Dezember 2026 bei der Bezahl-Firma Stitch ein. Der Betrag wurde nicht genannt.",
+   "quelle": {
+    "url": "https://www.bizcommunity.com/article/remgro-invests-in-sa-fintech-stitch-through-invenfin-417299a",
+    "titel": "Remgro invests in SA fintech Stitch through Invenfin",
+    "datum": "2026-12-07"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Richemont will bis 2030 aus eigenen Anlagen und Strom 46 % weniger Treibhausgase ausstoßen als 2019.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.richemont.com/media/cskglbj3/richemont-non-financial-report-2026.pdf",
+    "titel": "Richemont: Non-Financial Report 2026",
+    "datum": "2026-03-31"
+   }
+  },
+  {
+   "was": "Heineken Beverages, an der Remgro beteiligt ist, will bis 2030 klimaneutral produzieren und bis 2040 in der ganzen Liefer-Kette.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.remgro.com/pdf/reporting-suite/2026/climate-report-2026.pdf",
+    "titel": "Remgro: Climate Report 2026",
+    "datum": "2026-06-30"
+   }
+  },
+  {
+   "was": "Richemont will weiter in Menschen, Kreativität und Handwerk investieren.",
+   "bereich": "luxus",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.richemont.com/media/w0abjnh4/richemont-fy27-interim-report-en.pdf",
+    "titel": "Richemont: Interim Report FY27",
+    "datum": "2026-11-13"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Nach dem großen Verkauf 2026 hält Reinet viel Geld bereit: Ende September 2026 waren es 5.149 Millionen Euro, das sind 80,8 % des Werts. Reinet hält Bargeld in unsicheren Zeiten für wichtig.",
+  "quelle": {
+   "url": "https://www.reinet.com/files/press/company_announcement_ir_18112026_ir8e72mf0d9ij2nd9dwnas762je03983.pdf",
+   "titel": "Reinet Investments: Interim Results",
+   "datum": "2026-11-18"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Richemont: 10,18 % des Kapitals und 50,60 % der Stimmen stimmen. Verkauf der Pension Insurance Corporation ist abgeschlossen (27.03.2026, Reinet-Jahresbericht). Remgro: 43,00 % der Stimmen stimmen; der Anteil am Kapital ist nicht beziffert. Beteiligungen von Remgro und Reinet gehören den Firmen, nicht der Familie direkt.",
+  "gestrichen": [
+   "Pension Insurance Corporation: Presse-Quelle (IOL) durch den Jahresbericht ersetzt, Stichtag korrigiert",
+   "Strategie: Satz über die drei Firmen stand nicht in der Quelle; Quelle ideal-investisseur.fr durch den Reinet-Bericht ersetzt"
+  ]
+ }
+}

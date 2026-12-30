@@ -1,0 +1,199 @@
+{
+ "id": "tata",
+ "name": "Tata",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie der indischen Tata-Gruppe. Der größte Teil gehört nicht der Familie privat, sondern gemeinnützigen Stiftungen. Noel Tata führt die Tata Trusts, N. Chandrasekaran die Holding Tata Sons.",
+ "land": "IN",
+ "firma": "Tata Sons / Tata Trusts",
+ "investitionen": [
+  {
+   "name": "Tata Sons (Holding der Tata-Gruppe)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Tata Trusts (gemeinnützige Stiftungen)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "66 % der Holding Tata Sons gehören gemeinnützigen Stiftungen, nicht der Familie privat. Tata Sons ist die Haupt-Holding der 31 Tata-Firmen.",
+   "quelle": {
+    "url": "https://www.tata.com/investors",
+    "titel": "Tata group: Investors",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Air India (Fluglinie)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Tata Sons",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-01",
+   "aktion": "unklar",
+   "text": "Tata Sons genehmigte 23.000 Crore Rupien neues Geld für Air India, verteilt auf zwei Geschäftsjahre. Es zahlt die Holding; das Geld ist zugesagt, aber noch nicht ganz geflossen.",
+   "quelle": {
+    "url": "https://www.financialexpress.com/business/industry-tata-sons-approves-rs-29200-crore-infusion-into-four-group-companies-4398412/",
+    "titel": "Tata Sons approves Rs 29,200 crore infusion into four group companies",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "name": "Agratas (Batterien für E-Autos)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Tata Sons",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-23",
+   "aktion": "unklar",
+   "text": "Agratas baut in England eine Batterie-Fabrik für 5,2 Milliarden Pfund. Im November 2026 ging die zweite Baufirma. Der Start war für 2026 geplant, zuletzt für Januar 2028.",
+   "quelle": {
+    "url": "https://www.theguardian.com/business/2026/nov/23/flagship-uk-gigafactory-turmoil-loses-second-builder",
+    "titel": "Flagship UK gigafactory plan in turmoil after it loses second builder in five months",
+    "datum": "2026-11-23"
+   }
+  },
+  {
+   "name": "Tata Electronics (Chip-Fabrik Dholera)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Tata-Gruppe",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-21",
+   "aktion": "unklar",
+   "text": "Tata Electronics baut im indischen Dholera eine Chip-Fabrik. Der Maschinen-Hersteller ASML hilft seit Mai 2026 beim Aufbau.",
+   "quelle": {
+    "url": "https://www.livemint.com/companies/news/asml-enters-india-what-does-its-tata-partnership-mean-for-country-s-semiconductor-ambitions-11789960666419.html",
+    "titel": "ASML enters India: What does its Tata partnership mean?",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "Tejas Networks (Telekom-Technik)",
+   "ticker": "TEJASNET.NS",
+   "bereich": "technik",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Tata Sons",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-01",
+   "aktion": "unklar",
+   "text": "Tata Sons genehmigte 1.800 Crore Rupien für die Telekom-Firma Tejas Networks. Es zahlt die Holding.",
+   "quelle": {
+    "url": "https://www.financialexpress.com/business/industry-tata-sons-approves-rs-29200-crore-infusion-into-four-group-companies-4398412/",
+    "titel": "Tata Sons approves Rs 29,200 crore infusion into four group companies",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "name": "Tata AIG (Versicherung)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Tata Sons",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-01",
+   "aktion": "unklar",
+   "text": "Tata Sons genehmigte 400 Crore Rupien für den Versicherer Tata AIG. Es zahlt die Holding.",
+   "quelle": {
+    "url": "https://www.financialexpress.com/business/industry-tata-sons-approves-rs-29200-crore-infusion-into-four-group-companies-4398412/",
+    "titel": "Tata Sons approves Rs 29,200 crore infusion into four group companies",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "name": "Neue Hochschule mit dem IIM Bangalore",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Tata Trusts",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-21",
+   "aktion": "neu",
+   "text": "Die Stiftungen und das IIM Bangalore vereinbarten im August 2026 eine neue Hochschule für das erste Studium. Sie trägt den Namen Dorabji Tata.",
+   "quelle": {
+    "url": "https://www.tatatrusts.org/follow-updates/press-releases/iim-bangalore-and-tata-trusts-sign-historic-mou-to-establish-the-indian-institute-of-management-bangalore",
+    "titel": "IIM Bangalore and Tata Trusts sign historic MoU",
+    "datum": "2026-08-21"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Tata Trusts wollen 40 bis 50 gemeinnützige Krankenhäuser in Indien aufbauen. Patienten mit mehr Geld sollen die Behandlung ärmerer Menschen mitbezahlen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.tatatrusts.org/follow-updates/features/tata-trusts-is-moving-towards-building-institutions-from-just-funding-projects-says-its-chairman-noel-tata",
+    "titel": "Tata Trusts is moving towards building institutions, says its Chairman, Noel Tata",
+    "datum": "2026-08-02"
+   }
+  },
+  {
+   "was": "Die Stiftungen wollen eigene Einrichtungen für Gesundheit und Bildung aufbauen und nicht mehr nur einzelne Projekte bezahlen.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.tatatrusts.org/follow-updates/features/tata-trusts-is-moving-towards-building-institutions-from-just-funding-projects-says-its-chairman-noel-tata",
+    "titel": "Tata Trusts is moving towards building institutions, says its Chairman, Noel Tata",
+    "datum": "2026-08-02"
+   }
+  },
+  {
+   "was": "Gute Krebs-Behandlung soll an mehr Orten in Indien erreichbar sein.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.tatatrusts.org/explore-our-work/enabling-human-potential/healthcare",
+    "titel": "Tata Trusts: Healthcare",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Der Vorstand von Tata Sons stimmte einem Börsengang der Holding zu. Fertig ist das noch nicht.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.newindianexpress.com/business/2026/Dec/02/tata-group-shares-surge-up-to-12-on-tata-sons-listing-hopes",
+    "titel": "Tata group shares surge up to 12% on Tata Sons listing hopes",
+    "datum": "2026-12-02"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Noel Tata sagt: Die Gründer gaben ihre Aktien den Stiftungen, um Indien Gutes zu tun, nicht um die größte Firma zu werden.",
+  "quelle": {
+   "url": "https://www.tatatrusts.org/follow-updates/features/tata-trusts-is-moving-towards-building-institutions-from-just-funding-projects-says-its-chairman-noel-tata",
+   "titel": "Tata Trusts is moving towards building institutions, says its Chairman, Noel Tata",
+   "datum": "2026-08-02"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die 66 % von Tata Sons gehören gemeinnützigen Stiftungen, nicht der Familie; die Zahl steht darum nur noch im Text. Agratas: letztes Ziel für den Start ist Januar 2028, nicht 2027. Einen Anteil der Familie selbst nennt keine der Quellen. Das Geld für Air India, Tejas und Tata AIG ist genehmigt, nicht sicher schon geflossen.",
+  "gestrichen": []
+ }
+}

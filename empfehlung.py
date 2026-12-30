@@ -18,11 +18,12 @@ import numpy as np
 
 import bewertung
 import daten
+import forschung
 import risiko
 import szenarien
 
 KLASSEN_INFO = {
-    "aktien": {"name": "Aktien & ETFs", "farbe": "#0071e3", "form": "kreis"},
+    "aktien": {"name": "Aktien & ETFs", "farbe": "#1f5fa8", "form": "kreis"},
     "krypto": {"name": "Krypto", "farbe": "#d4520c", "form": "raute"},
     "immobilien": {"name": "Immobilien", "farbe": "#1d8a3a", "form": "quadrat"},
     "anleihen": {"name": "Anleihen", "farbe": "#5e5ce6", "form": "dreieck"},
@@ -580,7 +581,7 @@ def svg_faecher(mc, start, jahre):
     o.append(f'<line x1="{L}" x2="{W-R}" y1="{fy(start):.1f}" y2="{fy(start):.1f}" class="base"/>'
              f'<text x="{L+6}" y="{fy(start)+16:.1f}" class="ax">Einsatz {euro(start)}</text>')
     med = " ".join(f"{fx(x):.1f},{fy(v):.1f}" for x, v in zip(xs, werte["p50"]))
-    o.append(f'<polyline points="{med}" fill="none" stroke="#0071e3" stroke-width="2"/>')
+    o.append(f'<polyline points="{med}" fill="none" stroke="#1f5fa8" stroke-width="2"/>')
     labels = [[fy(werte["p95"][-1]), "Gut (95 %)", werte["p95"][-1]],
               [fy(werte["p50"][-1]), "Mitte", werte["p50"][-1]],
               [fy(werte["p5"][-1]), "Schlecht (5 %)", werte["p5"][-1]]]
@@ -838,7 +839,7 @@ def svg_muenzen(start, rest):
 
 def svg_zukunft(start, m):
     werte = [("schlecht", m["p5"], ROT, "Nur 1 von 20 simulierten Zukünften war noch schlechter."),
-             ("normal", m["p50"], "#0071e3", "Die Mitte: die Hälfte der Zukünfte lag darüber, die Hälfte darunter."),
+             ("normal", m["p50"], "#1f5fa8", "Die Mitte: die Hälfte der Zukünfte lag darüber, die Hälfte darunter."),
              ("gut", m["p95"], GRUEN, "Nur 1 von 20 simulierten Zukünften war noch besser.")]
     oben, unten = 26, 150
     hoch = max(max(v for _, v, _, _ in werte), 1.0) * 1.12
@@ -1218,7 +1219,7 @@ def pruefung_html(pr, profil, herkunft=None):
 
 # ================================================================ Fach-Abteilungen
 
-ABTEILUNG_FARBE = {"aktien": "#0071e3", "krypto": "#d4520c", "immobilien": "#1d8a3a", "anleihen_gold": "#5e5ce6"}
+ABTEILUNG_FARBE = {"aktien": "#1f5fa8", "krypto": "#d4520c", "immobilien": "#1d8a3a", "anleihen_gold": "#5e5ce6"}
 FIRMA_SVG = ('<svg viewBox="0 0 64 64" class="kopfbild" aria-hidden="true"><rect x="10" y="14" width="26" height="44" fill="none" '
              'stroke="currentColor" stroke-width="3.5"/><rect x="36" y="28" width="18" height="30" fill="none" stroke="currentColor" '
              'stroke-width="3.5"/><path d="M16 22h4M26 22h4M16 31h4M26 31h4M16 40h4M26 40h4M42 36h6M42 45h6M20 58v-8h6v8" '
@@ -1695,7 +1696,7 @@ def naechster_tag(tag, tage):
 # ================================================================ HTML
 
 CSS = """
-:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#0071e3;--gruen:#1d8a3a;--rot:#d70015;--orange:#b25000;
+:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#1f5fa8;--gruen:#1d8a3a;--rot:#d70015;--orange:#b25000;
 --gruen-t:#187a33;--fein:#e8e8ed;--feld:#f5f5f7;--panel:#ffffff;--line:var(--linie);--muted:#6e6e73;
 --cyan:var(--blau);--magenta:#af52de;--lime:var(--gruen);--amber:var(--orange);--violet:#5e5ce6;--red:var(--rot);--green:var(--gruen);
 --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Arial,sans-serif;
@@ -1797,8 +1798,8 @@ h3.titel.unter{margin-top:32px}
 .chart .hit{fill:transparent;cursor:crosshair}
 .chart .xhair{stroke:rgba(0,0,0,.3);stroke-width:1;opacity:0;pointer-events:none}
 .chart .zone{fill:rgba(212,82,12,.04);stroke:rgba(212,82,12,.3);stroke-dasharray:4 4}
-.chart .band1{fill:rgba(0,113,227,.09);stroke:rgba(0,113,227,.22)}
-.chart .band2{fill:rgba(0,113,227,.18)}
+.chart .band1{fill:rgba(31,95,168,.09);stroke:rgba(31,95,168,.22)}
+.chart .band2{fill:rgba(31,95,168,.18)}
 .chart .punkt,.chart .zelle{cursor:pointer}
 .chart .zelle:hover,.chart .punkt:hover{stroke:var(--text);stroke-width:1.5}
 .chart .rahmen{fill:none;stroke:var(--text);stroke-width:1;pointer-events:none}
@@ -1937,7 +1938,7 @@ background:repeating-linear-gradient(135deg,var(--orange) 0 2px,transparent 2px 
 .offline{margin:24px 0 0;padding:14px 18px;border-radius:14px;background:rgba(178,80,0,.08);color:var(--orange);font:600 15px/1.45 var(--sans)}
 .offline b{font-weight:700}
 .offline span{display:block;font:400 14px var(--sans);color:var(--text2)}
-.offline.schnell{background:rgba(0,113,227,.07);color:var(--blau)}
+.offline.schnell{background:rgba(31,95,168,.07);color:var(--blau)}
 .bigtext{font-size:17px;color:var(--text);margin:8px 0 16px}
 .kachel.leer b{color:var(--text2)}
 .tbkarte{background:var(--feld);border-radius:14px;padding:16px 18px;margin-top:8px}
@@ -2002,7 +2003,7 @@ table.tagebuch .chips{min-width:230px}
 .lj.besser{background:var(--gruen)}.lj.gleich{background:#aeaeb2}.lj.schlechter{background:var(--rot)}
 .badge{font:600 11px/1.6 var(--sans);padding:1px 8px;border-radius:980px;border:1px solid currentColor;white-space:nowrap}
 .kb{display:inline-flex;align-items:center;gap:4px;font:600 11px/1.6 var(--sans);padding:0 7px;border-radius:980px;white-space:nowrap;vertical-align:middle}
-.kb.ja{color:#0058b0;background:rgba(0,113,227,.09)}
+.kb.ja{color:#0058b0;background:rgba(31,95,168,.09)}
 .kb.nein{color:var(--text2);border:1px dashed #aeaeb2}
 .kb .euf{width:16px;height:11px;flex:none}
 .stufe .kb{margin:1px 0 2px;font-size:9.5px;padding:0 4px}
@@ -2460,10 +2461,10 @@ def bericht(gewaehlt, w, final, paket, kz, bw, sz, profil, status, kurse, hinwei
 
     return f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RisikoWerk – Bericht {jetzt:%d.%m.%Y}</title><style>{CSS}</style></head>
+<title>RisikoWerk – Bericht {jetzt:%d.%m.%Y}</title><style>{CSS}{forschung.STIL}</style></head>
 <body><div id="tip" role="tooltip"></div>
 <nav class="topbar" aria-label="Seiten"><div class="tb-in"><a class="tb-logo" href="start.html">RisikoWerk</a>
- <div class="tb-links"><a class="zentrale" href="start.html">Ergebnisse</a><a href="bericht.html" aria-current="page">Dashboard</a><a class="zentrale" href="laender.html">Länder-Radar</a><a class="zentrale" href="firmen.html">Firmen-Radar</a><a class="zentrale" href="personen.html">Personen-Radar</a><a class="zentrale" href="../agenten/zentrale.html">Agenten-Zentrale</a><a class="zentrale" href="../erklaerung.html">So funktioniert's</a></div></div></nav>
+ <div class="tb-links"><a class="zentrale" href="start.html">Ergebnisse</a><a href="bericht.html" aria-current="page">Dashboard</a><a class="zentrale" href="laender.html">Länder-Radar</a><a class="zentrale" href="firmen.html">Firmen-Radar</a><a class="zentrale" href="personen.html">Personen-Radar</a><a class="zentrale" href="familien.html">Familien-Radar</a><a class="zentrale" href="../agenten/zentrale.html">Agenten-Zentrale</a><a class="zentrale" href="../erklaerung.html">So funktioniert's</a></div></div></nav>
 <div class="wrap">
  {offline_banner(status)}
  <header class="hero">

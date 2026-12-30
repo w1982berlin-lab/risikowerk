@@ -1,0 +1,122 @@
+{
+ "id": "henkel",
+ "name": "Henkel",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter dem Konsum- und Klebstoff-Konzern Henkel (Persil, Schwarzkopf, Loctite). Simone Bagel-Trah führt den Aufsichtsrat.",
+ "land": "DE",
+ "firma": "Henkel AG & Co. KGaA",
+ "investitionen": [
+  {
+   "name": "Henkel (Stammaktien)",
+   "ticker": "HEN.DE",
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Familie Henkel (gebündelte Stammaktien)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-13",
+   "aktion": "unklar",
+   "text": "Die Familie ist Ankeraktionär, bindet ihre Stammaktien und stimmt mit einer Stimme ab. Ein aktueller Prozentwert ist hier nicht belegt.",
+   "quelle": {
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/firma-vor-familie-henkel-chef-knobel-und-aufsichtsratschefin-bagel-trah-im-interview-accg-201762236.html",
+    "titel": "„Firma vor Familie aus tiefer Überzeugung“: Henkel-Spitze im Interview (FAZ)",
+    "datum": "2026-12-13"
+   }
+  },
+  {
+   "name": "Stahl (Beschichtungen)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "NL",
+   "art": "firma",
+   "ueber": "Henkel",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-01",
+   "aktion": "neu",
+   "text": "Henkel hat den Kauf von Stahl für 2,1 Mrd. € am 1.10.2026 abgeschlossen. Die Firma Henkel zahlt, nicht die Familie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/henkel-completes-2-1bn-acquisition-084152063.html",
+    "titel": "Henkel completes €2.1bn acquisition of Stahl",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "name": "Olaplex (Haarpflege)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Henkel",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-07",
+   "aktion": "neu",
+   "text": "Henkel hat den Kauf der Haarpflege-Marke Olaplex im Juli 2026 abgeschlossen. Die Firma Henkel zahlt, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.webwire.com/ViewPressRel.asp?aId=357263",
+    "titel": "Henkel successfully closes acquisition of premium hair care brand OLAPLEX",
+    "datum": "2026-07-07"
+   }
+  },
+  {
+   "name": "Not Your Mother's (Haarpflege)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Henkel",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-27",
+   "aktion": "neu",
+   "text": "Henkel hat den Kauf der US-Marke am 27.4.2026 abgeschlossen. Die Firma Henkel zahlt, nicht die Familie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/henkel-completes-acquisition-not-mothers-133600718.html",
+    "titel": "Henkel completes acquisition of Not Your Mother's",
+    "datum": "2026-04-27"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Henkel will bis 2045 klimaneutral sein. Bis 2030 soll der eigene Ausstoß um 42 % sinken (Vergleich 2021).",
+   "bereich": "klima",
+   "jahr": 2045,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/henkel-defines-net-zero-targets-210000655.html",
+    "titel": "Henkel defines net-zero targets",
+    "datum": "2024-11-04"
+   }
+  },
+  {
+   "was": "Die Familie will einig bleiben und die Firma vor eigene Interessen stellen.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/firma-vor-familie-henkel-chef-knobel-und-aufsichtsratschefin-bagel-trah-im-interview-accg-201762236.html",
+    "titel": "„Firma vor Familie aus tiefer Überzeugung“: Henkel-Spitze im Interview (FAZ)",
+    "datum": "2026-12-13"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Firma vor Familie: Erst kommt das Unternehmen, dann die Interessen der Familie. Die Familie bindet ihre Aktien und stimmt gemeinsam ab.",
+  "quelle": {
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/firma-vor-familie-henkel-chef-knobel-und-aufsichtsratschefin-bagel-trah-im-interview-accg-201762236.html",
+   "titel": "„Firma vor Familie aus tiefer Überzeugung“: Henkel-Spitze im Interview (FAZ)",
+   "datum": "2026-12-13"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, MSN-Seiten ersetzt. Das Interview steht jetzt mit der FAZ-Seite in der Liste; dort ist nur der Anfang frei. Die Sätze zu gebundenen Aktien, gemeinsamer Stimme und Einigkeit wurden in der frei verbreiteten vollen Fassung geprüft. Alle drei Käufe sind abgeschlossen, es zahlt die Firma. Nicht prüfbar: der Prozent-Anteil der Familie, weil henkel.com automatische Abfragen sperrt.",
+  "gestrichen": []
+ }
+}

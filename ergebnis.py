@@ -26,6 +26,7 @@ import os
 import sys
 
 import daten
+import forschung
 import bereich_investition as bi
 from daten import lies_json
 
@@ -45,7 +46,7 @@ GRUPPEN_INV = ("Ertrag", "Risiko", "Krisen", "Aufbau")
 GRUPPEN_INV_TEXT = {"Ertrag": "Wie viel kam heraus?", "Risiko": "Wie unruhig und wie tief ging es?",
                     "Krisen": "Wie lief es in echten Krisen?", "Aufbau": "Wie ist das Paket gebaut?"}
 ZEITMASCHINE_IDS = (3, 4, 5, 6)
-KLASSE_FARBE = {"aktien": "#0071e3", "anleihen": "#5e5ce6", "gold": "#c69026", "immobilien": "#1d8a3a",
+KLASSE_FARBE = {"aktien": "#1f5fa8", "anleihen": "#5e5ce6", "gold": "#c69026", "immobilien": "#1d8a3a",
                 "krypto": "#d4520c"}
 KLASSE_NAME = {"aktien": "Aktien", "anleihen": "Anleihen", "gold": "Gold", "immobilien": "Immobilien",
                "krypto": "Krypto"}
@@ -933,8 +934,8 @@ def hilfe_daten(lq, zk):
     return h
 
 
-def baue_seite(inv, lq, zk, emp, heute=None, firmen=None):
-    """firmen = firmen_seite.kurzfassung(...) oder None (dann Hinweis „Firmenliste fehlt“)."""
+def baue_seite(inv, lq, zk, emp, heute=None, firmen=None, welt=""):
+    """firmen = firmen_seite.kurzfassung(...) oder None (dann Hinweis „Firmenliste fehlt“); welt = fertiger Block aus welt.py."""
     heute = heute or dt.date.today()
     bereiche = invest_bereiche(inv)
     zahl_amp = zaehle(bereiche)
@@ -947,17 +948,18 @@ def baue_seite(inv, lq, zk, emp, heute=None, firmen=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RisikoWerk · Ergebnisse</title>
-<style>{CSS}</style>
+<style>{CSS}{forschung.STIL}</style>
 </head>
 <body>
 <header class="kopfleiste"><div class="in">
  <a class="marke" href="start.html">RisikoWerk</a>
- <nav class="nav" aria-label="Seiten"><a href="start.html" aria-current="page">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="../erklaerung.html">So funktioniert's</a><a class="klein-link" href="../agenten/zentrale.html">Agenten-Zentrale</a></nav>
+ <nav class="nav" aria-label="Seiten"><a href="start.html" aria-current="page">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="familien.html">Familien-Radar</a><a href="../erklaerung.html">So funktioniert's</a><a class="klein-link" href="../agenten/zentrale.html">Agenten-Zentrale</a></nav>
 </div></header>
 
+{welt}
 <section class="hero"><div class="wrap">
  <p class="eyebrow">RisikoWerk · Ergebnisse</p>
- <h1>Drei Fragen, je 23 Bereiche.</h1>
+ {"<h2 class=titel2>" if welt else "<h1>"}Drei Fragen, je 23 Bereiche.{"</h2>" if welt else "</h1>"}
  <p class="satz">{e(satz(inv, zahl_amp, lq, zk))}</p>
  {status_html(inv, lq, zk, emp, heute)}
  <p class="hinweis-pille">Analyse, keine Anlageberatung, keine Garantie</p>
@@ -984,7 +986,7 @@ def baue_seite(inv, lq, zk, emp, heute=None, firmen=None):
 
 
 CSS = r"""
-:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#0071e3;--blau-hover:#0077ed;
+:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#1f5fa8;--blau-hover:#0077ed;
 --gruen:#1d8a3a;--rot:#d70015;--orange:#b25000;--zart:#f0f0f2;--gruen-text:#17762f;--link-grau:#0066cc;--grau:#8e8e93;
 --schatten:0 2px 12px rgba(0,0,0,.06);
 --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Arial,sans-serif}
@@ -1140,8 +1142,8 @@ padding:2px 8px;border-radius:980px;margin:8px 0 0;line-height:1.5;letter-spacin
 .rangliste{list-style:none;margin:12px 0 0;padding:0}
 .rr button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:22px minmax(0,1fr) minmax(40px,90px) 72px;gap:8px;
 align-items:center;padding:4px 6px;border-radius:8px;cursor:pointer;font-size:14px}
-.rr button:hover,.rr button:focus-visible{background:rgba(0,113,227,.08)}
-.rr.aktiv button{background:rgba(0,113,227,.12)}
+.rr button:hover,.rr button:focus-visible{background:rgba(31,95,168,.08)}
+.rr.aktiv button{background:rgba(31,95,168,.12)}
 .rr.de .ln{font-weight:700}
 .rr.leer .ln{color:var(--text2)}
 .spalte-detail{padding:22px 24px;min-width:0}
@@ -1335,6 +1337,16 @@ def lade_firmen():
         return None
 
 
+def lade_welt():
+    """Welt-Grafik über alle Abteilungen (welt.py) – Fehler stoppen die Seite nie."""
+    try:
+        import welt
+        return welt.sektion_html(welt.lade())
+    except Exception as ex:                      # noqa: BLE001 – die erste Seite soll immer entstehen
+        print(f"   !   Welt-Grafik fehlt ({type(ex).__name__}: {ex})")
+        return ""
+
+
 def main(argv=None):
     """Baut ausgabe/start.html aus den gespeicherten Ergebnissen (kein Internet, keine Rechnung)."""
     inv, lq, zk, emp = lade(INVEST_DATEI), lade(LQ_DATEI), lade(ZUKUNFT_DATEI), lade(EMP_DATEI)
@@ -1344,7 +1356,7 @@ def main(argv=None):
         if not d:
             print(f"   !   {name} fehlt – diese Säule zeigt „noch keine Daten“")
     firmen = lade_firmen()
-    seite = baue_seite(inv, lq, zk, emp, firmen=firmen)
+    seite = baue_seite(inv, lq, zk, emp, firmen=firmen, welt=lade_welt())
     os.makedirs(os.path.dirname(DATEI), exist_ok=True)
     tmp = DATEI + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:

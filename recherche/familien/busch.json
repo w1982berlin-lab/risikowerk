@@ -1,0 +1,59 @@
+{
+ "id": "busch",
+ "name": "Busch",
+ "stand": "2026-12-30",
+ "rolle": "Früher die Brauer-Familie von Anheuser-Busch (Budweiser). Die Firma gehört seit 2008 zum Konzern InBev. Eine gemeinsame Familien-Holding ist öffentlich nicht bekannt.",
+ "land": "US",
+ "firma": "Grant's Farm (früher Anheuser-Busch)",
+ "investitionen": [
+  {
+   "name": "Grant's Farm (Tierpark in St. Louis)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Familie Busch",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-03-07",
+   "aktion": "unklar",
+   "text": "Der Tierpark gehört laut einem Bericht von 2024 der Familie Busch. Der Eintritt ist frei. Welche Mitglieder wie viel besitzen, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://fox2now.com/news/missouri/grants-farm-will-open-much-earlier-for-spring-break-and-easter/",
+    "titel": "Grant's Farm will open much earlier in 2024 (FOX 2 St. Louis)",
+    "datum": "2024-03-07"
+   }
+  },
+  {
+   "name": "August A. Busch III Charitable Trust",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "August A. Busch III Charitable Trust",
+   "betrag": 1754246,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung gab 2025 rund 1,75 Millionen Dollar für gute Zwecke aus. Sie besaß am Ende rund 5,7 Millionen Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/431435400",
+    "titel": "August A Busch III Charitable Trust – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Grant's Farm hing nur an Wikipedia; jetzt belegt ein Bericht von FOX 2 (2024), dass die Familie Busch den Park besitzt. Ob der Kauf durch fünf Mitglieder von 2017 so abgeschlossen wurde, ist nicht belegt und steht nicht mehr da. Die Zahlen der Stiftung stimmen mit der Steuer-Meldung überein.",
+  "gestrichen": [
+   "Grant's Farm: Kauf durch fünf Mitglieder 2017 (nur Wikipedia, Abschluss nicht belegt)",
+   "Ziel „Grant's Farm offen und kostenlos halten“ (nur Wikipedia)"
+  ]
+ }
+}

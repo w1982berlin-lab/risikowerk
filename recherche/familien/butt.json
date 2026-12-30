@@ -1,0 +1,195 @@
+{
+ "id": "butt",
+ "name": "Butt",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter der Supermarkt-Kette H-E-B in Texas. Charles Butt ist Chairman, sein Neffe Howard Butt III ist Chef (CEO), Steven Butt leitet die Marke Central Market.",
+ "land": "US",
+ "firma": "H-E-B",
+ "investitionen": [
+  {
+   "name": "H-E-B (Supermärkte in Texas)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Butt",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-12",
+   "aktion": "unklar",
+   "text": "Die Familie führt die private Kette H-E-B. Charles Butt ist Chairman, Howard Butt III ist Chef. Genaue Anteile veröffentlicht die Firma nicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/h-e-bs-charles-butt-151625152.html",
+    "titel": "H-E-B's Charles Butt makes Forbes' 2026 list of the world's billionaires",
+    "datum": "2026-03-12"
+   }
+  },
+  {
+   "name": "Lager und Produktion von H-E-B in San Antonio",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "H-E-B",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-20",
+   "aktion": "unklar",
+   "text": "H-E-B kündigte im Mai 2026 an, 700 Millionen Dollar in Lager und Produktion in Texas zu stecken. Geplant sind vor allem Gebäude in San Antonio. Die Pläne sind noch nicht endgültig. Das Geld käme von der Firma.",
+   "quelle": {
+    "url": "https://www.supermarketnews.com/company-news/h-e-b-makes-largest-investment-in-supply-chain",
+    "titel": "H-E-B makes largest investment in supply chain (Supermarket News)",
+    "datum": "2026-05-20"
+   }
+  },
+  {
+   "name": "The Holdsworth Center (Schulung von Schulleitern)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Charles Butt",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Laut Presse startete das Holdsworth Center mit 100 Millionen Dollar von Charles Butt. Dort lernen Schulleiter aus Texas. Ob alles schon gezahlt ist, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.houstonchronicle.com/news/houston-texas/education/article/The-Holdsworth-Center-hopes-better-principals-13435411.php",
+    "titel": "The Holdsworth Center hopes better principals produce better Texas academic results",
+    "datum": "2018-12-01"
+   }
+  },
+  {
+   "name": "Tafeln (Food Banks) in Texas",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Charles Butt",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-06-06",
+   "aktion": "unklar",
+   "text": "Charles Butt kündigte 2024 an, 20 Millionen Dollar aus eigenem Geld an 20 Lebensmittel-Tafeln in Texas zu geben. Ob alles schon gezahlt ist, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/charles-butt-makes-20-million-154600283.html",
+    "titel": "Charles Butt makes $20 million donation to support Texas food banks",
+    "datum": "2024-06-06"
+   }
+  },
+  {
+   "name": "Charles Butt Foundation (Lehrer und Schulen)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Charles Butt Foundation",
+   "betrag": 15296435,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung gab 2025 rund 15,3 Millionen Dollar für ihre Zwecke aus.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/901548640",
+    "titel": "Charles Butt Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "H. E. Butt Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "H. E. Butt Foundation",
+   "betrag": 28861871,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die ältere Familien-Stiftung gab 2025 rund 28,9 Millionen Dollar für ihre Zwecke aus und besaß rund 773 Millionen Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/741239819",
+    "titel": "H E Butt Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Eleanor Crook Foundation (gegen Hunger)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Eleanor Crook Foundation",
+   "betrag": 17306333,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung von Eleanor Butt Crook aus der Familie Butt gab 2025 rund 17,3 Millionen Dollar für ihre Zwecke aus.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/742857866",
+    "titel": "Eleanor Crook Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Das Holdsworth Center will die öffentlichen Schulen für alle Kinder in Texas besser machen, indem es Schulleiter fördert.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://holdsworthcenter.org/about-us/",
+    "titel": "The Holdsworth Center – About",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Lehrer soll für die besten Talente in Texas der begehrteste Beruf werden. Die Kosten der Ausbildung sollen niemanden abhalten.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://charlesbuttfdn.org/what-we-do/statewide-programs/raising-texas-teachers-program/charles-butt-scholarship/",
+    "titel": "Charles Butt Foundation – Charles Butt Scholarship",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Eleanor Crook Foundation will, dass kein Kind mehr an Mangel-Ernährung stirbt.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://eleanorcrookfoundation.org/",
+    "titel": "Eleanor Crook Foundation – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "H-E-B will weiter neue Läden in Texas öffnen und dafür sein Netz aus Lagern und Fabriken ausbauen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.cronista.com/en/today/confirmed-a-supermarket-chain-will-invest-700-million-in-its-texas-supply-chain-and-open-new-stores/",
+    "titel": "A supermarket chain will invest $700 million in its Texas supply chain and open new stores",
+    "datum": "2026-12-04"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die Zahlen der drei Stiftungen stimmen mit den Steuer-Meldungen überein; in allen drei sitzen Familien-Mitglieder. Die Spenden über 100 und 20 Millionen Dollar sind nur als Zusage oder Ankündigung belegt, nicht als Zahlung; darum steht dort kein Betrag mehr. Das 700-Millionen-Projekt ist ein Plan von H-E-B und hat jetzt eine bessere Quelle.",
+  "gestrichen": [
+   "Holdsworth Center: Betrag 100 Mio. USD (Zahlung nicht belegt)",
+   "Tafeln in Texas: Betrag 20 Mio. USD (Zahlung nicht belegt)"
+  ]
+ }
+}

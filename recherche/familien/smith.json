@@ -1,0 +1,44 @@
+{
+ "id": "smith",
+ "name": "Smith",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie des Maschinen- und Werkzeug-Konzerns Illinois Tool Works (ITW). Ihre Aktien verwaltet die Firma Briar Hall Management. Die Familie tritt kaum öffentlich auf.",
+ "land": "US",
+ "firma": "Illinois Tool Works / Briar Hall Management",
+ "investitionen": [
+  {
+   "name": "Illinois Tool Works (Maschinen, Werkzeuge)",
+   "ticker": "ITW",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Briar Hall Management (Verwalter für die Familie)",
+   "betrag": 6395213334,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Briar Hall meldet 24.857.017 Aktien, Ende September 2026 rund 6,4 Milliarden Dollar wert. Laut ITW gehören diese Aktien der Gründerfamilie Smith. Ein zweiter Posten mit 951.090 Aktien kommt dazu. Die Zahl der Aktien blieb fast gleich.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1728354/000110465926125676/infotable.xml",
+    "titel": "Briar Hall Management: Form 13F, 3. Quartal 2026",
+    "datum": "2026-11-12"
+   }
+  }
+ ],
+ "ziele": [],
+ "strategie": {
+  "text": "Die Familie bleibt sichtbar bei einer einzigen Firma: Briar Hall verwaltet laut ITW Aktien der Gründerfamilie und meldet 8,9 % an ITW. Eigene öffentliche Ziele der Familie wurden nicht gefunden.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/49826/000119312526127599/itw-20260325.htm",
+   "titel": "Illinois Tool Works: Proxy Statement 2026 (DEF 14A)",
+   "datum": "2026-03-27"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Beide SEC-Dokumente geöffnet. Briar Hall ist keine Bank, die für fremde Kunden verwaltet: ITW schreibt, dass Briar Hall Aktien hält, die der Familie Smith, den Gründern von ITW, gehören. Der Betrag 6.395.213.334 Dollar und die Zahl der Aktien stimmen. Im Quartal davor waren es 24.860.129 Aktien. Ob einzelne Aktien davon anderen gehören, sagen die Dokumente nicht.",
+  "gestrichen": []
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "arnault",
+ "name": "Arnault",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für den Luxuskonzern LVMH. Bernard Arnault ist Chairman und CEO und führt auch die Familien-Holding Agache. Antoine Arnault ist Präsident des Fußballklubs Paris FC.",
+ "land": "FR",
+ "firma": "LVMH / Agache",
+ "investitionen": [
+  {
+   "name": "LVMH",
+   "ticker": "MC.PA",
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Familiengruppe Arnault (Agache, Christian Dior)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 50.33,
+   "stichtag": "2026-09-23",
+   "aktion": "unklar",
+   "text": "Die Familie Arnault hält zusammen 50,33 % der Aktien und 66,27 % der Stimmrechte von LVMH (Louis Vuitton, Dior, Tiffany).",
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001274260en-6J1AUB13R9D96C7INRUQI49P4J",
+    "titel": "Christian Dior: The Arnault family group pursues the simplification of its corporate structures",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "name": "Christian Dior SE",
+   "ticker": "CDI.PA",
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Agache (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 96.0,
+   "stichtag": "2026-09-23",
+   "aktion": "unklar",
+   "text": "Christian Dior SE ist die börsennotierte Holding über LVMH. Die Familien-Holding besaß im September 2026 davon 96,00 % der Aktien.",
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001274260en-6J1AUB13R9D96C7INRUQI49P4J",
+    "titel": "Christian Dior: The Arnault family group pursues the simplification of its corporate structures",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "name": "Paris FC",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Agache Sport",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-09",
+   "aktion": "gehalten",
+   "text": "Agache Sport hat 2024 zusammen mit Red Bull die Mehrheit am Fußballklub Paris FC gekauft. Sohn Antoine Arnault ist seit November 2026 Präsident des Klubs.",
+   "quelle": {
+    "url": "https://www.straitstimes.com/sport/football/arnault-appointed-paris-fc-president-as-ferracci-resigns-after-14-years",
+    "titel": "Arnault appointed Paris FC president as Ferracci resigns after 14 years",
+    "datum": "2026-11-09"
+   }
+  },
+  {
+   "name": "Le Parisien und Paris Match",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "LVMH",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Laut Guardian gehören Arnault fast die ganze Wirtschaftspresse Frankreichs, die Zeitung Le Parisien und das Magazin Paris Match.",
+   "quelle": {
+    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+    "titel": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+    "datum": "2026-11-28"
+   }
+  },
+  {
+   "name": "Challenges, Sciences et Avenir, La Recherche",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "LVMH",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-30",
+   "aktion": "aufgestockt",
+   "text": "LVMH kaufte Ende 2025 die Magazine Challenges, Sciences et Avenir und La Recherche ganz, für einen symbolischen Euro. Schon seit 2020 hielt der Konzern 40 % am Verlag. Käufer ist der Konzern, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://www.challenges.fr/entreprise/medias/lvmh-rachete-challenges-sciences-et-avenir-et-la-recherche_635245",
+    "titel": "LVMH rachète Challenges, Sciences et Avenir et La Recherche",
+    "datum": "2025-12-30"
+   }
+  },
+  {
+   "name": "KI-Start-ups (H, Lamini, Proxima, Borderless AI, Photoroom)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "FR",
+   "art": "startup",
+   "ueber": "Aglaé Ventures (Family Office)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2024-08-19",
+   "aktion": "unklar",
+   "text": "Aglaé Ventures steckte 2024 Geld in fünf KI-Firmen. Wie viel, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.pymnts.com/news/investment-tracker/2024/lvmh-founder-bernard-arnaults-family-firm-invests-in-ai-companies/",
+    "titel": "LVMH Founder Bernard Arnault's Family Firm Invests in AI Companies",
+    "datum": "2024-08-19"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familie will ihre Holdings vereinfachen. Christian Dior soll eine neue Rechtsform bekommen; darüber stimmen die Aktionäre am 30. Dezember 2026 ab. Danach will die Familie für die restlichen Aktien 426 Euro je Stück bieten, geplant Anfang 2027.",
+   "bereich": "finanzen",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://fr.finance.yahoo.com/actualites/christian-dior-projet-d-offre-184000344.html",
+    "titel": "Christian Dior: Projet d'offre publique du groupe familial Arnault (Firmenmeldung)",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "was": "LVMH will bis 2030 fünf Millionen Hektar natürlichen Lebensraum schützen oder wiederherstellen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.lvmh.com/en/commitment-in-action/for-the-environment",
+    "titel": "Our commitment for Environment – LVMH (Programm LIFE 360)",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie will die Kontrolle über LVMH dauerhaft in einer Hand behalten. Dafür nutzt sie eine Rechtsform, bei der Bernard Arnault als Geschäftsführer der Holding die Leitung behält.",
+  "quelle": {
+   "url": "https://www.modaes.com/global/companies/the-arnaults-clear-the-final-regulatory-hurdle-to-restructure-lvmh-without-resorting-to-takeover-bids",
+   "titel": "LVMH Reorganization Moves Ahead as Arnaults Sidestep Final Regulatory Hurdle",
+   "datum": "2026-12-21"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Die Zeilen aus der Personen-Datei von Bernard Arnault sind gleich und wurden dort am 29.12.2026 geprüft. Die neuen Zeilen wurden geöffnet. Christian Dior und Agache: Die Abstimmung ist erst am 30.12.2026 um 15 Uhr; bei dieser Prüfung in der Nacht davor gab es noch kein Ergebnis. KI-Start-ups: Stand August 2024, ob die Anteile noch bestehen, ist nicht belegt.",
+  "gestrichen": [
+   "Hyrox: Käufer ist eine Gruppe um die Beteiligungsfirma L Catterton. Das ist Geld aus Fonds und von Partnern; ein eigener Anteil der Familie ist nicht belegt."
+  ]
+ }
+}

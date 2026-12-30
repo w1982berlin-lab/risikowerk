@@ -1,0 +1,181 @@
+{
+ "id": "ferrero",
+ "name": "Ferrero",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Nutella, Kinder und Ferrero Rocher. Giovanni Ferrero ist Präsident und alleiniger Eigentümer der Holding 3F's. Seit September 2026 führt Alessandro Nervegna das Kerngeschäft, Lapo Civiletti leitet Eis und WK Kellogg.",
+ "land": "IT",
+ "firma": "3F's Holding / Ferrero Gruppe",
+ "investitionen": [
+  {
+   "name": "Ferrero Gruppe (Nutella, Kinder, Rocher)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "IT",
+   "art": "firma",
+   "ueber": "3F's Holding (Giovanni Ferrero)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 100,
+   "stichtag": "2025-02-24",
+   "aktion": "unklar",
+   "text": "Seit Februar 2025 liegen Ferrero und die Keksfirma CTH Invest unter der Holding 3F's. Sie gehört ganz Giovanni Ferrero.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3fs-holding-reports-consolidated-financial-080000738.html",
+    "titel": "3F's Holding S.A. reports Consolidated Financial Statements for 2024/2025 (Firmenmeldung)",
+    "datum": "2026-03-30"
+   }
+  },
+  {
+   "name": "CTH Invest (Kekse: Delacre, Fox's Burton's, Nonni's)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "BE",
+   "art": "firma",
+   "ueber": "3F's Holding (Giovanni Ferrero)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-30",
+   "aktion": "unklar",
+   "text": "CTH Invest gehört zur Holding 3F's und kauft Keks- und Süßwaren-Marken. Der Kauf von Nonni's (USA) war am 1. Oktober 2024 fertig, der von CPK (Frankreich) am 31. Oktober 2025. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3fs-holding-reports-consolidated-financial-080000738.html",
+    "titel": "3F's Holding S.A. reports Consolidated Financial Statements for 2024/2025 (Firmenmeldung)",
+    "datum": "2026-03-30"
+   }
+  },
+  {
+   "name": "WK Kellogg (Frühstücks-Flocken)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Ferrero Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-09-26",
+   "aktion": "neu",
+   "text": "Ferrero hat im September 2025 die US-Firma WK Kellogg ganz übernommen und von der Börse genommen. Aktionäre bekamen 23 Dollar je Aktie. Es zahlte die Firma.",
+   "quelle": {
+    "url": "https://wwmt.com/news/local/ferrero-wk-kellogg-sale-rocher-nutella-battle-creek-cereal-city-shareholders-economy-purchase-acquisition-calhoun-county-west-michigan",
+    "titel": "Ferrero completes acquisition of WK Kellogg Co, shareholders to receive $23 per share",
+    "datum": "2025-09-26"
+   }
+  },
+  {
+   "name": "Purely Elizabeth (Müsli)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Ferrero Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-14",
+   "aktion": "unklar",
+   "text": "Ferrero vereinbarte im August 2026 den Kauf der US-Müslimarke Purely Elizabeth. Ob der Kauf schon abgeschlossen ist, ist nicht belegt. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/ferrero-group-acquire-purely-elizabeth-150000227.html",
+    "titel": "Ferrero Group to acquire Purely Elizabeth (Firmenmeldung)",
+    "datum": "2026-08-14"
+   }
+  },
+  {
+   "name": "Teseo Capital (Fonds der Familie)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "LU",
+   "art": "fonds",
+   "ueber": "Teseo Capital (Luxemburg)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2024-12-31",
+   "aktion": "unklar",
+   "text": "Der Fonds verwaltet einen Teil des Geldes aus dem Süßwaren-Geschäft. Ende 2024 waren es 2,2 Milliarden Euro. Worin er investiert, sagt er fast nie.",
+   "quelle": {
+    "url": "https://www.corriere.it/economia/finanza/25_dicembre_20/benetton-agnelli-ferrero-le-dinastie-italiane-investono-in-proprio-da-paramount-a-flixbus-ecco-su-cosa-puntano-178e1f72-f81d-4e40-a197-678bc8146xlk.shtml",
+    "titel": "Benetton, Agnelli, Ferrero: le dinastie italiane investono in proprio",
+    "datum": "2025-12-20"
+   }
+  },
+  {
+   "name": "Maia Ventures (Fonds für Landwirtschafts-Technik)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "IT",
+   "art": "fonds",
+   "ueber": "Teseo Capital (Luxemburg)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-20",
+   "aktion": "unklar",
+   "text": "Teseo Capital gab Geld in den Fonds Maia Ventures, der neue Technik für die Landwirtschaft fördert. Der Betrag ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.corriere.it/economia/finanza/25_dicembre_20/benetton-agnelli-ferrero-le-dinastie-italiane-investono-in-proprio-da-paramount-a-flixbus-ecco-su-cosa-puntano-178e1f72-f81d-4e40-a197-678bc8146xlk.shtml",
+    "titel": "Benetton, Agnelli, Ferrero: le dinastie italiane investono in proprio",
+    "datum": "2025-12-20"
+   }
+  },
+  {
+   "name": "Fabriken in Italien",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "IT",
+   "art": "sonstiges",
+   "ueber": "Ferrero Industriale Italia",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-31",
+   "aktion": "neu",
+   "text": "Ferrero steckte im Geschäftsjahr 2025/26 rund 125 Millionen Euro in seine vier Fabriken in Italien. In zehn Jahren waren es 1,4 Milliarden Euro. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://www.sbircialanotizia.it/articoli/2026/12/26/ferrero-italia-bilanci-2026-fatturato-investimenti-p6m3v/",
+    "titel": "Ferrero Italia sale a 1,93 miliardi con 125 milioni di investimenti",
+    "datum": "2026-12-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Ferrero will mit neuen Produkten und gezielten Zukäufen wachsen und dabei langfristig denken.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3fs-holding-reports-consolidated-financial-080000738.html",
+    "titel": "3F's Holding S.A. reports Consolidated Financial Statements for 2024/2025 (Firmenmeldung)",
+    "datum": "2026-03-30"
+   }
+  },
+  {
+   "was": "Ferrero will den Ausstoß im eigenen Betrieb bis 2030 um 50,4 % gegenüber 2018 senken.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.ferrero.com/int/en/people-planet/protect-the-environment/climate-action",
+    "titel": "Ferrero: Our Climate Action plans",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Ein Teil des Geldes aus dem Süßwaren-Geschäft liegt im Fonds Teseo Capital. Er hat drei Töpfe: Geld erhalten, langfristig wachsen und besondere Chancen nutzen.",
+  "quelle": {
+   "url": "https://www.corriere.it/economia/finanza/25_dicembre_20/benetton-agnelli-ferrero-le-dinastie-italiane-investono-in-proprio-da-paramount-a-flixbus-ecco-su-cosa-puntano-178e1f72-f81d-4e40-a197-678bc8146xlk.shtml",
+   "titel": "Benetton, Agnelli, Ferrero: le dinastie italiane investono in proprio",
+   "datum": "2025-12-20"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 3F's Holding gehört laut Firmenmeldung ganz Giovanni Ferrero. Nonni's ist abgeschlossen, nicht nur geplant. Purely Elizabeth: nur der Vertrag vom August 2026 ist belegt, kein Abschluss. Die neue Führung seit September 2026 steht im Corriere vom 31.08.2026. Teseo Capital: 2,2 Milliarden Euro ist das Vermögen des Fonds Ende 2024, deshalb ohne Betrag.",
+  "gestrichen": [
+   "CTH Invest: Der Satz vom „Kaufplan“ für Nonni's war überholt."
+  ]
+ }
+}

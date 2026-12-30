@@ -1,0 +1,248 @@
+{
+ "id": "van_damme_spoelberch_mevius",
+ "name": "Van Damme, de Spoelberch, de Mévius",
+ "stand": "2026-12-30",
+ "rolle": "Drei belgische Familien, bekannt für den Bierkonzern AB InBev. Alexandre Van Damme und Grégoire de Spoelberch sitzen im Verwaltungsrat. Ihre gemeinsame Holding heißt Eugénie Patri Sébastien.",
+ "land": "BE",
+ "firma": "AB InBev / Eugénie Patri Sébastien / Verlinvest",
+ "investitionen": [
+  {
+   "name": "AB InBev (gemeinsam mit Partnern aus Brasilien)",
+   "ticker": "ABI.BR",
+   "bereich": "konsum",
+   "land": "BE",
+   "art": "aktie",
+   "ueber": "Stichting Anheuser-Busch InBev",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 33.99,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stichting hat 33,99 % der Stimmrechte. Sie wird zu gleichen Teilen von den belgischen Familien und von brasilianischen Partnern gelenkt, gehört also nicht nur den drei Familien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "titel": "Anheuser-Busch InBev: Form 20-F 2025",
+    "datum": "2026-03-03"
+   }
+  },
+  {
+   "name": "AB InBev (eigener Anteil der Familien-Holding)",
+   "ticker": "ABI.BR",
+   "bereich": "konsum",
+   "land": "BE",
+   "art": "aktie",
+   "ueber": "EPS Participations (Eugénie Patri Sébastien)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 3.45,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Holding hielt Ende 2025 selbst 3,45 % der Stimmrechte. Das war vor dem Verkauf von Aktien im August 2026. Eine neue Zahl ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1668717/000119312526088105/d65314d20f.htm",
+    "titel": "Anheuser-Busch InBev: Form 20-F 2025",
+    "datum": "2026-03-03"
+   }
+  },
+  {
+   "name": "AB InBev (Aktienverkauf 2026)",
+   "ticker": "ABI.BR",
+   "bereich": "konsum",
+   "land": "BE",
+   "art": "aktie",
+   "ueber": "Eugénie Patri Sébastien",
+   "betrag": 731000000,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-03",
+   "aktion": "reduziert",
+   "text": "Die Familien-Holding verkaufte am 3. August 2026 rund 10 Millionen Aktien von AB InBev für 731 Millionen Euro. Der Betrag ist der Verkaufspreis.",
+   "quelle": {
+    "url": "https://www.ttnews.com/articles/beer-dynasties-stake-ab-inbev",
+    "titel": "Beer dynasties sell $843 million stake in AB InBev (Bloomberg)",
+    "datum": "2026-08-03"
+   }
+  },
+  {
+   "name": "Oatly (Hafer-Drinks)",
+   "ticker": "OTLY",
+   "bereich": "konsum",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Verlinvest (Holding aus Familien-Besitz)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-20",
+   "aktion": "unklar",
+   "text": "Verlinvest ist seit 2016 beteiligt und will nun auch den Anteil von China Resources an Oatly kaufen. Erst danach käme Verlinvest auf rund 42,6 %. Der Kauf ist vereinbart, aber noch nicht fertig.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/verlinvest-facilitate-china-resources-full-213000231.html",
+    "titel": "Verlinvest to Facilitate China Resources' Full Exit From Oatly (Firmenmeldung)",
+    "datum": "2026-11-20"
+   }
+  },
+  {
+   "name": "Vita Coco (Kokoswasser)",
+   "ticker": "COCO",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Verlinvest Beverages",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 1.9,
+   "stichtag": "2026-06-30",
+   "aktion": "reduziert",
+   "text": "Verlinvest hielt Ende Juni 2026 nur noch 1,9 % an Vita Coco. Ende 2025 waren es laut der Meldung davor 5,4 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1889193/000110465926093350/primary_doc.xml",
+    "titel": "Verlinvest Beverages: Schedule 13G/A zu The Vita Coco Company",
+    "datum": "2026-08-10"
+   }
+  },
+  {
+   "name": "Traya (Mittel gegen Haarausfall)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "IN",
+   "art": "startup",
+   "ueber": "Verlinvest",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "neu",
+   "text": "Verlinvest gab im Dezember 2026 als einziger Investor 500 Crore Rupien. 30 % davon sind neues Geld für die Firma, mit dem Rest kaufte Verlinvest alte Anteile.",
+   "quelle": {
+    "url": "https://www.thehindubusinessline.com/markets/traya-raises-500-crore-from-verlinvest-to-drive-offline-expansion/article71843968.ece",
+    "titel": "Traya raises ₹500 crore from Verlinvest to drive offline expansion",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "name": "HomeExchange (Wohnungs-Tausch im Urlaub)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "FR",
+   "art": "startup",
+   "ueber": "Verlinvest",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-15",
+   "aktion": "neu",
+   "text": "Verlinvest investierte im September 2026 in die Tausch-Plattform HomeExchange. Der Betrag ist nicht bekannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/homeexchange-secures-investment-verlinvest-accelerate-124700469.html",
+    "titel": "HomeExchange Secures Investment from Verlinvest (Firmenmeldung)",
+    "datum": "2026-09-15"
+   }
+  },
+  {
+   "name": "Cobehold / Cobepa (Beteiligungsfirma)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "BE",
+   "art": "firma",
+   "ueber": "Familie de Spoelberch",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 52,
+   "stichtag": "2025-06-26",
+   "aktion": "unklar",
+   "text": "Die Familie de Spoelberch kontrolliert laut Presse rund 52 % von Cobehold. Diese Holding kontrolliert die Beteiligungsfirma Cobepa. Van Damme und de Mévius werden dort nicht als Eigentümer genannt.",
+   "quelle": {
+    "url": "https://derijkstebelgen.be/nieuws/cobepa-kapitaalverhoging-familie-de-spoelberch-loopt-gelijk-met-dividenden",
+    "titel": "COBEPA: kapitaalverhoging familie de Spoelberch loopt gelijk met dividenden",
+    "datum": "2025-06-26"
+   }
+  },
+  {
+   "name": "Prosol (Lebensmittel-Läden)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Cobepa (Mehrheit: Familie de Spoelberch)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-18",
+   "aktion": "neu",
+   "text": "Cobepa beteiligte sich 2026 am Lebensmittel-Händler Prosol (Grand Frais), zusammen mit Fonds von Apollo. Es zahlt Cobepa, nicht die Familie direkt. Die Höhe des Anteils ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.lemondedudroit.fr/deals/104282-white-case-conseil-de-cobepa-dans-le-cadre-de-son-partenariat-avec-prosol.html",
+    "titel": "White & Case, conseil de Cobepa dans le cadre de son partenariat avec Prosol",
+    "datum": "2026-05-18"
+   }
+  },
+  {
+   "name": "SAX (Buchprüfung und Beratung)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Cobepa (Mehrheit: Familie de Spoelberch)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-07-23",
+   "aktion": "unklar",
+   "text": "Cobepa kaufte 2025 einen Minderheits-Anteil an der US-Beratungsfirma SAX. Es zahlt Cobepa, nicht die Familie direkt. Der Betrag wurde nicht genannt.",
+   "quelle": {
+    "url": "https://www.cpapracticeadvisor.com/2025/07/23/sax-secures-outside-investment-from-cobepa/165388/",
+    "titel": "Sax Secures Outside Investment From Cobepa",
+    "datum": "2025-07-23"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Verlinvest will den Kauf des Oatly-Anteils von China Resources abschließen. Im Dezember 2026 fehlten noch Freigaben der Kartellbehörden in China und der EU. Das Angebot läuft bis zum 13. Januar 2027.",
+   "bereich": "konsum",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.lelezard.com/en/news-verlinvest-extends-expiration-of-technical-tender-offer-to-obtain-remaining-regulatory-approvals-22475466.html",
+    "titel": "Verlinvest Extends Expiration of Technical Tender Offer (Firmenmeldung)",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "was": "Verlinvest will Gründern langfristig Geld geben und so lange dabeibleiben, wie es nötig ist.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.verlinvest.com/approach/",
+    "titel": "Verlinvest: Approach",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Cobepa will Firmen helfen, ihre langfristigen Ziele zu erreichen. Pro Geschäft gibt sie 100 bis 400 Millionen Euro.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.cobepa.com/en/About/p/strategy",
+    "titel": "Cobepa: Our strategy",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Neben dem Bier-Anteil steckt Familien-Geld in der Beteiligungsfirma Verlinvest. Sie investiert seit fast 30 Jahren ohne festes Enddatum, manchmal vom Start einer Firma bis nach dem Börsengang.",
+  "quelle": {
+   "url": "https://www.verlinvest.com/approach/",
+   "titel": "Verlinvest: Approach",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 33,99 % hält die Stichting, die Belgier und Brasilianer gemeinsam lenken. 3,45 % ist der Stand vor dem Verkauf im August 2026. Der Verkauf (731 Millionen Euro, 3. August 2026) stimmt laut Bloomberg. Oatly: 42,6 % ist nur erwartet. Cobepa gehört mehrheitlich der Familie de Spoelberch, belegt nur durch eine belgische Fachseite.",
+  "gestrichen": [
+   "Cobepa: Der Satz „gehört mehreren Familien“ hatte keine Quelle; ersetzt durch eine eigene Zeile mit Beleg."
+  ]
+ }
+}

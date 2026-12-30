@@ -1,0 +1,127 @@
+{
+ "id": "johnson_jj",
+ "name": "Johnson (Jets)",
+ "stand": "2026-12-30",
+ "rolle": "Nachkommen der Gründer von Johnson & Johnson. Bekannt ist vor allem Woody Johnson (Robert Wood Johnson), Besitzer und Chairman des Football-Clubs New York Jets.",
+ "land": "US",
+ "firma": "New York Jets",
+ "investitionen": [
+  {
+   "name": "New York Jets (Football)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Woody Johnson",
+   "betrag": 635000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Woody Johnson kaufte den Football-Club im Jahr 2000 für 635 Millionen Dollar. Das ist der damalige Kaufpreis, nicht der heutige Wert.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/woody-johnson-buys-stake-aston-184318113.html",
+    "titel": "Woody Johnson Buys Stake in Aston Martin F1 Team (Sportico)",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Crystal Palace (Fußball, London)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Woody Johnson",
+   "betrag": 190000000,
+   "waehrung": "GBP",
+   "anteil_prozent": 43,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Johnson kaufte 2025 für 190 Millionen Pfund 43 % am englischen Fußball-Club Crystal Palace. Der Kauf wurde im Juli 2025 abgeschlossen. Der Club gehört ihm zusammen mit anderen.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/woody-johnson-buys-stake-aston-184318113.html",
+    "titel": "Woody Johnson Buys Stake in Aston Martin F1 Team (Sportico)",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Aston Martin (Formel-1-Team)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Woody Johnson",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-20",
+   "aktion": "neu",
+   "text": "Johnson kaufte im August 2026 einen kleineren Anteil am Formel-1-Team und wurde Vize-Chef im Verwaltungsrat. Das Team meldete den Kauf als erledigt. Preis und Größe des Anteils sind geheim.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/york-jets-owner-woody-johnson-204157813.html",
+    "titel": "New York Jets owner Woody Johnson acquires stake in F1 team Aston Martin (AP)",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Betty Wold Johnson Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Betty Wold Johnson Foundation",
+   "betrag": 42893099,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Stiftung gab 2025 rund 42,9 Millionen Dollar für ihre Zwecke aus und besaß rund 873 Millionen Dollar. Woody Johnson ist dort Co-Präsident.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/834428102",
+    "titel": "Betty Wold Johnson Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Bei Aston Martin will Johnson vor allem das Geschäft in den USA ausbauen.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/york-jets-owner-woody-johnson-204157813.html",
+    "titel": "New York Jets owner Woody Johnson acquires stake in F1 team Aston Martin (AP)",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "was": "Der Club Crystal Palace, der Johnson und anderen gehört, sucht neue Geldgeber, vor allem für den Umbau des Stadions. Er wird dabei mit 900 Millionen Pfund bewertet. Ob Johnson selbst verkaufen will, ist nicht belegt.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.nytimes.com/athletic/7663395/2026/10/05/crystal-palace-investment-raine-group/",
+    "titel": "Crystal Palace hire Raine Group as club seeks investment at £900m valuation",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "was": "Mit Stiftungen fördert Johnson Mädchen-Football, Naturschutz, Bildung und die Forschung zur Krankheit Lupus.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.newyorkjets.com/team/front-office-roster/woody-johnson",
+    "titel": "New York Jets – Robert Wood Johnson, Chairman",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Jets: 635 Millionen Dollar ist der Kaufpreis von 2000, im Text klar gesagt. Crystal Palace: 43 % und 190 Millionen Pfund laut Sportico; The Athletic bestätigt den Abschluss im Juli 2025, eine Meldung des Clubs mit dem Preis wurde nicht gefunden. Aston Martin: AP und die Jets melden den Kauf als erfolgt, der Preis ist geheim. Stiftung: Johnson ist Co-Präsident, nicht nur Direktor.",
+  "gestrichen": [
+   "Jets: Satz „Er hat dort die Kontrolle“ (steht so nicht in der Quelle)"
+  ]
+ }
+}

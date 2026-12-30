@@ -1,0 +1,182 @@
+{
+ "id": "kwok",
+ "name": "Kwok",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Sun Hung Kai Properties, einem großen Immobilienkonzern in Hongkong. Raymond Kwok ist Chairman.",
+ "land": "HK",
+ "firma": "Sun Hung Kai Properties",
+ "investitionen": [
+  {
+   "name": "Sun Hung Kai Properties (Immobilien)",
+   "ticker": "0016.HK",
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "HSBC Trustee (C.I.) als Verwalter mehrerer Trusts",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Verwalter mehrerer Trusts hält zusammen 46,12 % der Aktien. Raymond Kwok werden 20,76 % und Adam Kwok 20,03 % zugerechnet. Diese Zahlen überschneiden sich und dürfen nicht addiert werden. Einen Gesamtanteil der Familie nennt der Bericht nicht.",
+   "quelle": {
+    "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2025_26.pdf",
+    "titel": "Sun Hung Kai Properties: Annual Report 2025/26",
+    "datum": ""
+   }
+  },
+  {
+   "name": "SUNeVision (Rechenzentren)",
+   "ticker": "1686.HK",
+   "bereich": "technik",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Sun Hung Kai Properties",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Sun Hung Kai hält 73,2 % der Firma SUNeVision, die Rechenzentren betreibt. Das ist der Anteil der Firma, nicht der Familie.",
+   "quelle": {
+    "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2025_26.pdf",
+    "titel": "Sun Hung Kai Properties: Annual Report 2025/26",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Transport International (Busse in Hongkong)",
+   "ticker": "0062.HK",
+   "bereich": "verkehr",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Sun Hung Kai Properties",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Sun Hung Kai hält 45,24 % von Transport International, der Mutterfirma der Busfirma KMB. Das ist der Anteil der Firma, nicht der Familie.",
+   "quelle": {
+    "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2025_26.pdf",
+    "titel": "Sun Hung Kai Properties: Annual Report 2025/26",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Büros und Läden am Bahnhof West Kowloon (IGC)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "immobilie",
+   "ueber": "Sun Hung Kai Properties",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Sun Hung Kai besitzt alle Läden und rund 44,6 % der Büros in diesem großen Neubau. Den Rest der Büros halten zwei Partner.",
+   "quelle": {
+    "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2025_26.pdf",
+    "titel": "Sun Hung Kai Properties: Annual Report 2025/26",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Artist Square Towers (Büros in West Kowloon)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "immobilie",
+   "ueber": "Sun Hung Kai Properties",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Drei Türme mit etwa 672.000 Quadratfuß Bürofläche neben dem Museum M+. Sie sollen in der ersten Hälfte 2027 fertig sein.",
+   "quelle": {
+    "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2025_26.pdf",
+    "titel": "Sun Hung Kai Properties: Annual Report 2025/26",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Hochbahn im Stadtteil Kai Tak",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "HK",
+   "art": "firma",
+   "ueber": "Sun Hung Kai Properties mit Transport International",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-16",
+   "aktion": "neu",
+   "text": "Die beiden Firmen gewannen im Dezember 2026 den Auftrag über 3,3 Milliarden Hongkong-Dollar. Sie bauen, bezahlen und betreiben eine 3,5 Kilometer lange Bahn mit sechs Stationen. Dafür bekommen sie Baurechte für drei Grundstücke. Der Vertrag ist noch vorläufig.",
+   "quelle": {
+    "url": "https://news.rthk.hk/rthk/en/component/k2/1881780-20261216.htm",
+    "titel": "HK$3.3b Kai Tak transit system tender awarded",
+    "datum": "2026-12-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Hochbahn in Kai Tak soll 2031 fahren.",
+   "bereich": "verkehr",
+   "jahr": 2031,
+   "quelle": {
+    "url": "https://news.rthk.hk/rthk/en/component/k2/1881780-20261216.htm",
+    "titel": "HK$3.3b Kai Tak transit system tender awarded",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "was": "Das große Bauprojekt in Mong Kok soll 2030 fertig sein.",
+   "bereich": "immobilien",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2025_26.pdf",
+    "titel": "Sun Hung Kai Properties: Annual Report 2025/26",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bis Ende 2027 sollen rund 25.000 Solarmodule laufen. Heute sind es 23.000.",
+   "bereich": "energie",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.shkp.com/Html/CSR/SHKP_SR_2026_EN.pdf",
+    "titel": "Sun Hung Kai Properties: Sustainability Report 2025/26",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bis zum Geschäftsjahr 2029/30 sollen die Gebäude je Fläche 35 % weniger Treibhausgase verursachen als 2019/20. Laut Bericht ist das derzeit schon übertroffen.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.shkp.com/Html/CSR/SHKP_SR_2026_EN.pdf",
+    "titel": "Sun Hung Kai Properties: Sustainability Report 2025/26",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Der Konzern behält große Gebäude an guten Bahn-Standorten und vermietet sie langfristig. Bei großen Büroprojekten holt er feste Partner dazu.",
+  "quelle": {
+   "url": "https://www.shkp.com/Content/Uploads/FinReports/SHKPAR_EN_2025_26.pdf",
+   "titel": "Sun Hung Kai Properties: Annual Report 2025/26",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle drei Quellen geöffnet (Geschäftsbericht, Nachhaltigkeitsbericht, RTHK). 46,12 % ist die Summe des Verwalters HSBC Trustee über mehrere Trusts, keine eigene Zahl der Familie; sie steht nur noch im Text. 73,2 % SUNeVision, 45,24 % Transport International, 44,6 % der IGC-Büros, Mong Kok 2030 und die Solarmodule sind bestätigt. Kai Tak: Zuschlag und vorläufiger Vertrag vom 16.12.2026, noch nicht gebaut.",
+  "gestrichen": [
+   "Sun Hung Kai Properties: 46,12 % als Anteil der Familie"
+  ]
+ }
+}

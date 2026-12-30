@@ -1,0 +1,183 @@
+{
+ "id": "nadar",
+ "name": "Nadar",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter dem IT-Konzern HCLTech. Shiv Nadar gründete HCL, Roshni Nadar Malhotra ist heute Chairperson von HCLTech.",
+ "land": "IN",
+ "firma": "HCL Group / HCLTech",
+ "investitionen": [
+  {
+   "name": "HCLTech (IT-Dienste)",
+   "ticker": "HCLTECH.NS",
+   "bereich": "technik",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Vama Sundari Investments (Delhi)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 44.21,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Die Familienfirma Vama Sundari hält 44,21 % von HCLTech. HCL Holdings hält weitere 16,46 %. Die ganze Gründergruppe kommt auf 61,02 %.",
+   "quelle": {
+    "url": "https://www.hcltech.com/sites/default/files/document/open/annual-report/2026-09/annual-report-2025-26.pdf",
+    "titel": "HCLTech: Annual Report 2025-26",
+    "datum": ""
+   }
+  },
+  {
+   "name": "India Chip (Chipfabrik in Jewar)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "HCL Group mit Foxconn",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-14",
+   "aktion": "unklar",
+   "text": "Die HCL Group hält 60 %, Foxconn 40 %. Die Fabrik kostet zusammen 37 Milliarden Rupien (3.700 Crore) und ist noch im Bau. Shikhar Malhotra ist Chairman.",
+   "quelle": {
+    "url": "https://telecom.economictimes.indiatimes.com/news/devices/hcl-foxconn-jv-names-shikhar-malhotra-as-chairman/133240789",
+    "titel": "HCL-Foxconn JV names Shikhar Malhotra as chairman",
+    "datum": "2026-08-14"
+   }
+  },
+  {
+   "name": "Prudential HCL Health (Krankenversicherung)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Vama Sundari Investments (Delhi)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 30,
+   "stichtag": "2026-07-01",
+   "aktion": "neu",
+   "text": "Die Familienfirma Vama soll 30 % halten, der britische Versicherer Prudential 70 %. Die Erlaubnis für den Start in Indien kam im Sommer 2026.",
+   "quelle": {
+    "url": "https://www.financialexpress.com/business/news/prudential-hcl-health-insurance-gets-irdai-nod-to-commence-insurance-operations/4281246/",
+    "titel": "Prudential HCL Health Insurance gets Irdai nod to commence insurance operations",
+    "datum": "2026-07-01"
+   }
+  },
+  {
+   "name": "HCL IT City in Lucknow",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "IN",
+   "art": "immobilie",
+   "ueber": "HCL Group",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-06",
+   "aktion": "unklar",
+   "text": "Die HCL Group will 5 Milliarden Rupien (500 Crore) in den Ausbau ihres Technik-Geländes in Lucknow stecken. Das ist ein Plan der Firma.",
+   "quelle": {
+    "url": "https://www.businessworld.in/article/hcl-group-to-invest-rs-500-crore-to-expand-lucknow-it-city-627219",
+    "titel": "HCL Group to invest Rs 500 crore to expand Lucknow IT City",
+    "datum": "2026-10-06"
+   }
+  },
+  {
+   "name": "Schulen, Universitäten und Kunst",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Shiv Nadar Foundation",
+   "betrag": 1850000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung hat bisher über 1,85 Milliarden Dollar in sieben Einrichtungen für Bildung und Kunst gesteckt.",
+   "quelle": {
+    "url": "https://www.shivnadarfoundation.org/",
+    "titel": "Shiv Nadar Foundation – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Spenden im Geschäftsjahr bis März 2026",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Shiv Nadar und Familie, Shiv Nadar Foundation",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Laut Hurun-Liste gab die Familie 25,93 Milliarden Rupien (2.593 Crore), 93 % davon als persönliches Geld über die Stiftung. Das ist eine Schätzung aus der Presse. Die Summe kann schon in den 1,85 Milliarden Dollar der Stiftung stecken. Bitte nicht addieren.",
+   "quelle": {
+    "url": "https://www.livemint.com/companies/people/top-10-names-edelgive-hurun-india-philanthropy-list-2026-from-shiv-nadar-family-gautam-adani-to-bajaj-11795685535304.html",
+    "titel": "Top 10 names: EdelGive Hurun India Philanthropy List 2026",
+    "datum": "2026-11-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Chipfabrik mit Foxconn soll bis 2028 laufen.",
+   "bereich": "technik",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://telecom.economictimes.indiatimes.com/news/devices/hcl-foxconn-jv-names-shikhar-malhotra-as-chairman/133240789",
+    "titel": "HCL-Foxconn JV names Shikhar Malhotra as chairman",
+    "datum": "2026-08-14"
+   }
+  },
+  {
+   "was": "HCLTech will bis 2030 zu 80 % Strom aus erneuerbaren Quellen nutzen. Zuletzt waren es 49,79 %.",
+   "bereich": "energie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2026/07/17/sustainability-report-fy26.pdf",
+    "titel": "HCLTech: Sustainability Report FY26",
+    "datum": "2026-07-17"
+   }
+  },
+  {
+   "was": "HCLTech will bis 2030 die Treibhausgase bei Lieferanten und Reisen (Scope 3) um 42 % senken.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2026/07/17/sustainability-report-fy26.pdf",
+    "titel": "HCLTech: Sustainability Report FY26",
+    "datum": "2026-07-17"
+   }
+  },
+  {
+   "was": "HCLTech will bis 2040 klimaneutral sein (netto null CO2).",
+   "bereich": "klima",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2026/07/17/sustainability-report-fy26.pdf",
+    "titel": "HCLTech: Sustainability Report FY26",
+    "datum": "2026-07-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie hält die Mehrheit am IT-Konzern und steckt viel Geld in ihre Stiftung. Diese baut eigene Schulen, Universitäten und Kunst-Einrichtungen auf.",
+  "quelle": {
+   "url": "https://www.shivnadarfoundation.org/",
+   "titel": "Shiv Nadar Foundation – Startseite",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. HCLTech: 44,21 %, 16,46 % und 61,02 % am 31.03.2026 bestätigt. India Chip: 60 % gehören der HCL Group, der eigene Anteil der Familie steht dort nicht; Start 2028 und 3.700 Crore bestätigt. Prudential HCL Health: Erlaubnis da, die Quelle schreibt „will own“ 30 %. Stiftung: „über 1,85 Milliarden Dollar“ bisher, bestätigt. Die 2.593 Crore sind eine Jahreszahl von Hurun und laufen vor allem über dieselbe Stiftung; ob sie in den 1,85 Milliarden enthalten sind, lässt sich nicht klären. Deshalb hat nur die Stiftung einen Betrag.",
+  "gestrichen": [
+   "India Chip: 60 % als Anteil der Familie",
+   "Spenden: 25,93 Milliarden Rupien als zusätzlicher Betrag (Gefahr der doppelten Zählung, Schätzung)"
+  ]
+ }
+}

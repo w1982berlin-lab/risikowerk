@@ -1,0 +1,151 @@
+{
+ "id": "merck",
+ "name": "Merck",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Merck KGaA in Darmstadt (nicht die US-Firma Merck & Co.). Johannes Baillou leitet seit 2024 den Familienrat; Kai Beckmann führt den Konzern.",
+ "land": "DE",
+ "firma": "Merck KGaA / E. Merck KG",
+ "investitionen": [
+  {
+   "name": "Merck KGaA (Pharma, Labor, Chip-Materialien)",
+   "ticker": "MRK.DE",
+   "bereich": "gesundheit",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "E. Merck KG (Eigentümergesellschaft der Familie)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 70,
+   "stichtag": "2024-01-29",
+   "aktion": "unklar",
+   "text": "Die Familie hält über die E. Merck KG rund 70 % an Merck KGaA. Der Rest ist an der Börse.",
+   "quelle": {
+    "url": "https://de.finance.yahoo.com/nachrichten/neue-f%C3%BChrungsspitze-merck-eigent%C3%BCmer-143421107.html",
+    "titel": "Neue Führungsspitze bei Merck-Eigentümer (dpa)",
+    "datum": "2024-01-29"
+   }
+  },
+  {
+   "name": "Bio-Techne (Geräte und Mittel für Labore)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Merck KGaA",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-02",
+   "aktion": "neu",
+   "text": "Merck hat im Dezember 2026 die US-Firma Bio-Techne für rund 11,3 Milliarden Dollar übernommen. Es zahlt der Konzern, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://markets.businessinsider.com/news-release/2026/12/02/3414173/0/en/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne",
+    "titel": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne (Firmenmeldung)",
+    "datum": "2026-12-02"
+   }
+  },
+  {
+   "name": "Silence Therapeutics (Mittel gegen seltene Krankheiten)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Merck KGaA",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-19",
+   "aktion": "unklar",
+   "text": "Merck will die britische Biotech-Firma Silence kaufen. Der Preis für alle Aktien ist rund 1,3 Milliarden Dollar. Der Kauf ist vereinbart und soll Anfang 2027 abgeschlossen werden. Es zahlt der Konzern.",
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=600-202610190800BIZWIRE_USPRX____20261019_BW777870-1",
+    "titel": "Merck KGaA to Acquire Silence Therapeutics (Firmenmeldung)",
+    "datum": "2026-10-19"
+   }
+  },
+  {
+   "name": "Fabrik für Filter in Cork",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "IE",
+   "art": "sonstiges",
+   "ueber": "Merck KGaA",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-09-22",
+   "aktion": "neu",
+   "text": "Merck eröffnete 2025 in Irland eine Fabrik für Filter. Sie kostete 150 Millionen Euro und soll klimaneutral arbeiten. Es zahlt der Konzern.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/design-impact-milliporesigmas-first-climate-150000690.html",
+    "titel": "From Design to Impact: MilliporeSigma's First Climate-Neutral Manufacturing Facility (Firmenmeldung)",
+    "datum": "2025-09-22"
+   }
+  },
+  {
+   "name": "Hilfsprojekte in Afrika und Asien",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "DE",
+   "art": "spende",
+   "ueber": "Merck Family Foundation",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-11",
+   "aktion": "unklar",
+   "text": "Diese gemeinnützige Firma der Familie gibt laut Presse jedes Jahr sieben Millionen für Hilfsprojekte; die Währung nennt der Artikel nicht. Die Ideen kommen von Merck-Mitarbeitern.",
+   "quelle": {
+    "url": "https://www.echo-online.de/lokales/darmstadt/so-bekommen-merck-mitarbeiter-extra-geld-fuer-hilfsprojekte-5485026",
+    "titel": "So bekommen Merck-Mitarbeiter extra Geld für Hilfsprojekte",
+    "datum": "2026-05-11"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Merck will bis 2040 klimaneutral sein.",
+   "bereich": "klima",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/design-impact-milliporesigmas-first-climate-150000690.html",
+    "titel": "From Design to Impact: MilliporeSigma's First Climate-Neutral Manufacturing Facility (Firmenmeldung)",
+    "datum": "2025-09-22"
+   }
+  },
+  {
+   "was": "Merck will bei Mitteln gegen seltene Krankheiten wachsen und dafür auch Firmen kaufen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://pulse2.com/merck-to-acquire-silence-therapeutics-for-about-1-3-billion/",
+    "titel": "Merck To Acquire Silence Therapeutics For About $1.3 Billion",
+    "datum": "2026-10-19"
+   }
+  },
+  {
+   "was": "Die Merck Family Foundation will Hilfsprojekte in Afrika und Asien unterstützen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.echo-online.de/lokales/darmstadt/so-bekommen-merck-mitarbeiter-extra-geld-fuer-hilfsprojekte-5485026",
+    "titel": "So bekommen Merck-Mitarbeiter extra Geld für Hilfsprojekte",
+    "datum": "2026-05-11"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie bleibt Mehrheits-Eigentümer, obwohl der Konzern an der Börse ist. Ein Familienrat vertritt ihre Interessen in der Firma.",
+  "quelle": {
+   "url": "https://de.finance.yahoo.com/nachrichten/neue-f%C3%BChrungsspitze-merck-eigent%C3%BCmer-143421107.html",
+   "titel": "Neue Führungsspitze bei Merck-Eigentümer (dpa)",
+   "datum": "2024-01-29"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Bio-Techne: Kauf laut Firmenmeldung vom 2.12.2026 abgeschlossen; 11,3 Milliarden Dollar ist der Wert der Firma mit Schulden. Silence: nur vereinbart, Abschluss für Anfang 2027 erwartet. Die 70 % sind von Januar 2024; dass die Familie die Mehrheit hat, bestätigt die Meldung vom Dezember 2026. Nicht prüfbar: ein neuerer genauer Anteil und die Währung der sieben Millionen, die Seiten von Merck waren gesperrt oder nicht erreichbar.",
+  "gestrichen": []
+ }
+}

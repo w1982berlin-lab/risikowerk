@@ -1,0 +1,155 @@
+{
+ "id": "koc",
+ "name": "Koç",
+ "stand": "2026-12-30",
+ "rolle": "Türkische Unternehmer-Familie hinter der Koç Holding (Autos, Energie, Hausgeräte, Banken). Ömer Koç führt den Aufsichtsrat",
+ "land": "TR",
+ "firma": "Koç Holding",
+ "investitionen": [
+  {
+   "name": "Koç Holding",
+   "ticker": "KCHOL.IS",
+   "bereich": "industrie",
+   "land": "TR",
+   "art": "aktie",
+   "ueber": "Familie Koç und Familien-Firmen",
+   "betrag": null,
+   "waehrung": "TRY",
+   "anteil_prozent": 63.4,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familie und ihre Firmen halten zusammen 63,4 % der Koç Holding. Die Vehbi-Koç-Stiftung hat weitere 7,3 %. Die Angabe der Firma hat kein Datum.",
+   "quelle": {
+    "url": "https://www.koc.com.tr/investor-relations/about-koc-holding",
+    "titel": "Koç Holding: About Koç Holding",
+    "datum": null
+   }
+  },
+  {
+   "name": "Güntner (Kühlung für Rechenzentren)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Koç Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-07",
+   "aktion": "unklar",
+   "text": "Koç Holding will 75 % der Güntner-Gruppe kaufen. Die ganze Gruppe wird dabei mit 1,685 Milliarden Euro bewertet. Der Vertrag ist unterschrieben, der Abschluss wird für die erste Hälfte 2027 erwartet. Die Firma zahlt.",
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612070445CANADANWCANADAPR_C9337-1",
+    "titel": "Koç Holding signs agreement to acquire a majority stake in Güntner Group",
+    "datum": "2026-12-07"
+   }
+  },
+  {
+   "name": "Otokar (Busse, Militär-Fahrzeuge)",
+   "ticker": "OTKAR.IS",
+   "bereich": "industrie",
+   "land": "TR",
+   "art": "aktie",
+   "ueber": "Koç Holding",
+   "betrag": null,
+   "waehrung": "TRY",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-29",
+   "aktion": "aufgestockt",
+   "text": "Koç Holding erhöhte im Dezember 2026 ihren direkten Anteil an Otokar von 47,38 % auf 49,40 %. Die Firma zahlte dafür 1,428 Milliarden Lira.",
+   "quelle": {
+    "url": "https://www.patronlardunyasi.com/koc-holdingden-savunma-sanayiine-4-1-milyar-liralik-hamle-otokar-ve-rmk-marinede-ortaklik-payini-artirdi",
+    "titel": "Koç Holding'den savunma sanayiine 4,1 milyar liralık hamle",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "name": "RMK Marine (Werft)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "TR",
+   "art": "firma",
+   "ueber": "Koç Holding",
+   "betrag": null,
+   "waehrung": "TRY",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Koç Holding erhöhte im Jahr 2026 ihren Anteil an der Werft RMK Marine von 83,73 % auf 88,37 %. Die Firma zahlte dafür 2,698 Milliarden Lira.",
+   "quelle": {
+    "url": "https://www.ekonomim.com/sektorler/savunma-sanayi/koc-holding-savunma-sanayiinde-vites-yukseltti-41-milyar-tllik-hamle-haberi-940553",
+    "titel": "Koç Holding savunma sanayiinde vites yükseltti",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "name": "Energie-Geschäft der Koç-Gruppe",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "TR",
+   "art": "firma",
+   "ueber": "Koç Holding",
+   "betrag": null,
+   "waehrung": "TRY",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Energie-Firmen der Gruppe investierten im dritten Quartal 2026 rund 15,4 Milliarden Lira, 79,3 % mehr als im Vorjahr. Das ist Geld der Firmen.",
+   "quelle": {
+    "url": "https://www.patronlardunyasi.com/koc-holdingin-enerji-yatirimlari-ucuncu-ceyrekte-yuzde-79-artti",
+    "titel": "Koç Holding'in enerji yatırımları üçüncü çeyrekte yüzde 79 arttı",
+    "datum": "2026-12-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Koç-Gruppe will bis 2030 27 % und bis 2040 49 % weniger Treibhausgase ausstoßen als 2017.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://bigpara.hurriyet.com.tr/haberler/kap-haberleri/kchol-koc-holding-as-surdurulebilirlik-uyum-raporu_ID3449879/",
+    "titel": "Koç Holding A.Ş.: Sürdürülebilirlik Uyum Raporu",
+    "datum": "2026-02-24"
+   }
+  },
+  {
+   "was": "Die Koç-Gruppe will bis 2050 klimaneutral sein.",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://bigpara.hurriyet.com.tr/haberler/kap-haberleri/kchol-koc-holding-as-surdurulebilirlik-uyum-raporu_ID3449879/",
+    "titel": "Koç Holding A.Ş.: Sürdürülebilirlik Uyum Raporu",
+    "datum": "2026-02-24"
+   }
+  },
+  {
+   "was": "Koç und die Vehbi-Koç-Stiftung wollen im Schuljahr 2026/2027 mit dem Bildungs-Ministerium 5,2 Millionen Mittelschülern Unterricht über künstliche Intelligenz geben. Das Programm hat begonnen.",
+   "bereich": "ki",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.dunya.com/sirketler/koctan-52-milyon-ogrenciye-mit-yapay-zeka-egitimi-haberi-851774",
+    "titel": "Koç'tan 5,2 milyon öğrenciye MIT yapay zekâ eğitimi (Dünya)",
+    "datum": "2026-12-22"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Koç-Gruppe steckte in fünf Jahren 17,5 Milliarden Dollar in ihre Firmen, davon 2,7 Milliarden in den ersten neun Monaten 2026. Schwerpunkte sind Autos, Energie und Industrie.",
+  "quelle": {
+   "url": "https://www.dunya.com/ekonomi/koc-holdingin-9-aylik-bilancosu-aciklandi-576-milyar-dolar-gelir-27-milyar-dolar-yatirim-haberi-847005",
+   "titel": "Koç Holding'in 9 aylık bilançosu açıklandı: 57,6 milyar dolar gelir, 2,7 milyar dolar yatırım",
+   "datum": "2026-11-09"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 63,4 % der Koç Holding stimmen. Güntner: 75 % sind nur vereinbart, nicht abgeschlossen. KI-Unterricht: Die alte Quelle war eine bezahlte Anzeige; die Zeitung Dünya berichtet dasselbe, wohl auf Grundlage der Firmen-Mitteilung. Otokar-Kauf am 29.12.2026 gemeldet. Alles außer der Koç Holding selbst ist Geld der Firma.",
+  "gestrichen": [
+   "RMK Marine: „im Dezember 2026“; der Kauf stand schon im Neun-Monats-Bericht",
+   "KI-Unterricht: bezahlte Anzeige in Marketing Türkiye als Quelle",
+   "Strategie: „Die Familie investiert fast alles über die Koç Holding“ stand nicht in der Quelle"
+  ]
+ }
+}

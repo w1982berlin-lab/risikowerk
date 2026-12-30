@@ -1,0 +1,124 @@
+{
+ "id": "thomson",
+ "name": "Thomson",
+ "stand": "2026-12-30",
+ "rolle": "Kanadische Familie hinter Thomson Reuters. Ihre Holding heißt Woodbridge; David Thomson ist dort Co-Vorsitzender, Michael Medline führt sie seit Januar 2026.",
+ "land": "CA",
+ "firma": "The Woodbridge Company Limited",
+ "investitionen": [
+  {
+   "name": "Thomson Reuters (Daten und Nachrichten)",
+   "ticker": "TRI",
+   "bereich": "medien",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Woodbridge und weitere Firmen der Familie",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 70.34,
+   "stichtag": "2026-11-13",
+   "aktion": "unklar",
+   "text": "Der Familie werden 70,34 % der Aktien zugerechnet, das sind 304.903.283 Stück. Die Holding Woodbridge allein hält 68,21 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1075124/000114036126043900/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "titel": "Woodbridge: Schedule 13D/A zu Thomson Reuters",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Thomvest Ventures (Start-ups)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Peter J. Thomson und Familie",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-01-16",
+   "aktion": "unklar",
+   "text": "Der Fonds von Peter Thomson startete 2024 mit 250 Millionen Dollar neu. Er kauft Anteile an jungen Firmen für Finanz-Technik, Sicherheit und KI. Das ist die Größe des Fonds.",
+   "quelle": {
+    "url": "https://techcrunch.com/2024/01/16/thomvest-ventures-250m-fund-venture-capital-fintech-cybersecurity-ai/",
+    "titel": "Thomvest Ventures closes $250M fund to invest across fintech, cybersecurity, AI",
+    "datum": "2024-01-16"
+   }
+  },
+  {
+   "name": "Einkaufszentrum Grant Park, Winnipeg",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "CA",
+   "art": "immobilie",
+   "ueber": "Osmington Inc. (von David Thomson kontrolliert) mit Crofton Moore",
+   "betrag": null,
+   "waehrung": "CAD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "neu",
+   "text": "Osmington und Crofton Moore meldeten im Dezember 2026 den Kauf des Einkaufszentrums mit über 60 Mietern. Der Verkäufer Primaris hatte für seine Hälfte 44,4 Millionen Dollar vereinbart. Wie viel Osmington selbst zahlte, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.connectcre.ca/stories/osmington-crofton-moore-revealed-as-buyers-of-winnipeg-mall/",
+    "titel": "Osmington, Crofton Moore Revealed as Buyers of Winnipeg Mall",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Umbau der Union Station, Toronto",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "CA",
+   "art": "immobilie",
+   "ueber": "Osmington Inc. (von David Thomson kontrolliert)",
+   "betrag": null,
+   "waehrung": "CAD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-27",
+   "aktion": "unklar",
+   "text": "Osmington nennt den Umbau des Bahnhofs Union Station eines seiner wichtigsten Projekte. Ob die Firma dort heute noch Anteile oder Rechte hat, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/osmington-inc-appoints-david-chaikof-145000141.html",
+    "titel": "Osmington Inc. appoints David Chaikof, John Tory and Phillip Crawley as Senior Strategic Advisors",
+    "datum": "2026-01-27"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Woodbridge will auf lange Sicht Wert schaffen. So begründet David Thomson die Wahl des neuen Chefs.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/woodbridge-company-limited-appoints-michael-140000289.html",
+    "titel": "The Woodbridge Company Limited Appoints Michael Medline as President and CEO",
+    "datum": "2025-11-12"
+   }
+  },
+  {
+   "was": "Thomvest will aus dem neuen Fonds 25 bis 30 junge Firmen unterstützen.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://techcrunch.com/2024/01/16/thomvest-ventures-250m-fund-venture-capital-fintech-cybersecurity-ai/",
+    "titel": "Thomvest Ventures closes $250M fund to invest across fintech, cybersecurity, AI",
+    "datum": "2024-01-16"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Woodbridge ist die wichtigste Investment-Firma der Familie. Sie hält die Mehrheit an Thomson Reuters und dazu weitere Beteiligungen, die sie nicht einzeln nennt.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-medline-president-ceo-woodbridge-234200850.html",
+   "titel": "Michael Medline … to stand for election to the Thomson Reuters’ Board of Directors at AGM",
+   "datum": "2026-04-15"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Osmington: Die Firma schreibt selbst (27.01.2026), dass David Thomson sie gegründet hat und kontrolliert; die alte Quelle von 2017 ist ersetzt. Grant Park: 44,4 Millionen Dollar ist der vereinbarte Preis, den der Verkäufer Primaris für seine 50 % nannte, nicht die Zahlung von Osmington. Ob Osmington heute noch Rechte an Union Station hat, ist nicht belegt.",
+  "gestrichen": [
+   "Union Station: „Läden und Restaurants“ nach dem Artikel von 2017, ersetzt durch die Firmenmeldung von 2026"
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "id": "rockefeller",
+ "name": "Rockefeller",
+ "stand": "2026-12-30",
+ "rolle": "Nachkommen des Ölunternehmers John D. Rockefeller. Mitglieder der fünften Generation sitzen im Vorstand der Familienstiftung Rockefeller Brothers Fund, Joseph Pierson leitet ihn. Bekannt ist auch Rockefeller Capital Management.",
+ "land": "US",
+ "firma": "Rockefeller Brothers Fund, Rockefeller Capital Management",
+ "investitionen": [
+  {
+   "name": "Rockefeller Capital Management",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Rockefeller (Minderheitsanteil)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-10-14",
+   "aktion": "gehalten",
+   "text": "Die Familie hält noch einen kleineren Anteil, seine Größe ist nicht genannt. Die ganze Firma wurde im Oktober 2025 mit 6,6 Milliarden Dollar bewertet. Größter Geldgeber ist Viking Global.",
+   "quelle": {
+    "url": "https://www.advisorhub.com/rockefeller-valued-at-6-6-billion-in-latest-fundraise/",
+    "titel": "Rockefeller valued at $6.6 billion in latest fundraise (AdvisorHub)",
+    "datum": "2025-10-14"
+   }
+  },
+  {
+   "name": "Vermögen des Rockefeller Brothers Fund",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Rockefeller Brothers Fund (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Die Stiftung legt rund 1,4 Milliarden Dollar an. Mit dem Geld finanziert sie ihre Zuschüsse. Es gehört der Stiftung, nicht einzelnen Familienmitgliedern.",
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/finance",
+    "titel": "Rockefeller Brothers Fund: Finance",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Ember Infrastructure Fund II (Zusage)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Rockefeller Brothers Fund (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung sagte dem Fonds im Februar 2025 15.000.000 Dollar zu. Er baut Klima-Infrastruktur in den USA auf. Wie viel schon eingezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/impact-investments",
+    "titel": "Rockefeller Brothers Fund: Impact Investments (Stand Oktober 2026)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Vision Ridge Sustainable Asset Fund IV (Zusage)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": null,
+   "art": "fonds",
+   "ueber": "Rockefeller Brothers Fund (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung sagte dem Fonds im Februar 2024 15.000.000 Dollar zu. Er investiert umweltfreundlich in Energie, Landwirtschaft und Verkehr, in Nordamerika und Europa. Wie viel schon eingezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/impact-investments",
+    "titel": "Rockefeller Brothers Fund: Impact Investments (Stand Oktober 2026)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "ARCH Venture Fund XIII (Zusage)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": null,
+   "art": "fonds",
+   "ueber": "Rockefeller Brothers Fund (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung sagte dem Fonds im April 2024 10.000.000 Dollar zu. Er steigt früh bei Firmen aus Biologie und Technik ein. Wie viel schon eingezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/impact-investments",
+    "titel": "Rockefeller Brothers Fund: Impact Investments (Stand Oktober 2026)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Aiga Climate Fund (Zusage)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": null,
+   "art": "fonds",
+   "ueber": "Rockefeller Brothers Fund (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung sagte dem Fonds im Dezember 2023 15.000.000 Dollar zu. Er investiert in erneuerbare Energie, Speicher und Ladenetze in Nordamerika. Wie viel schon eingezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/impact-investments",
+    "titel": "Rockefeller Brothers Fund: Impact Investments (Stand Oktober 2026)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Blue Bear Capital Partners III (Zusage)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": null,
+   "art": "fonds",
+   "ueber": "Rockefeller Brothers Fund (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung sagte dem Fonds im September 2022 12.000.000 Dollar zu. Er investiert in digitale Technik für Wind, Sonne, Speicher und Stromnetze. Wie viel schon eingezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/impact-investments",
+    "titel": "Rockefeller Brothers Fund: Impact Investments (Stand Oktober 2026)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Aqua Capital (Zusage)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "BR",
+   "art": "fonds",
+   "ueber": "Rockefeller Brothers Fund (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung sagte dem Fonds im Mai 2022 15.000.000 Dollar zu. Er investiert in Landwirtschaft und Lebensmittel in Südamerika. Wie viel schon eingezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/impact-investments",
+    "titel": "Rockefeller Brothers Fund: Impact Investments (Stand Oktober 2026)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will 20 Prozent ihrer Geldanlagen in Vorhaben stecken, die Umwelt und Gesellschaft nützen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/impact-investments",
+    "titel": "Rockefeller Brothers Fund: Impact Investments (Stand Oktober 2026)",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung will ganz aus Kohle, Öl und Gas aussteigen. Am 30. September 2026 steckten noch 0,2 Prozent des Geldes darin, im April 2014 waren es 6,6 Prozent.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.rbf.org/mission-aligned-investing/fossil-fuel-divestment",
+    "titel": "Rockefeller Brothers Fund: Fossil fuel divestment",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung beschloss im November 2022, über zehn Jahre zusätzlich 100 Millionen Dollar gegen die Klimakrise und ihre politischen und wirtschaftlichen Ursachen einzusetzen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.rbf.org/beyond-divestment-decarbonizing-our-investment-portfolio",
+    "titel": "Rockefeller Brothers Fund: Beyond divestment",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Der von der Familie geführte Rockefeller Family Fund will eine nachhaltige, gerechte, freie und mitbestimmte Gesellschaft fördern.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.rffund.org/",
+    "titel": "Rockefeller Family Fund",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familienstiftung richtet ihre Geldanlagen an ihren Zielen aus. Sie steigt aus Kohle, Öl und Gas aus und will 20 Prozent des Geldes so anlegen, dass es Umwelt und Gesellschaft nützt.",
+  "quelle": {
+   "url": "https://www.rbf.org/mission-aligned-investing/finance",
+   "titel": "Rockefeller Brothers Fund: Finance & Investing",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Der Rockefeller Brothers Fund zählt: Vorsitzender Joseph Pierson sowie Justin und Valerie Rockefeller und Michael Quattrone sind laut Stiftung Familienmitglieder der fünften Generation; daneben gibt es Mitglieder von außen. Ob die Familie die Mehrheit im Vorstand hat, ist nicht belegt. Die sechs Fonds sind Zusagen („Amount Committed“), kein bezahlter Betrag; alle Monate und Summen stimmen. Rockefeller Capital Management: Die Familie hält nur eine Minderheit ohne Prozentzahl.",
+  "gestrichen": [
+   "Land US bei Vision Ridge, ARCH, Aiga und Blue Bear: die Quelle nennt nur Nordamerika oder Nordamerika und Europa",
+   "„Größter Eigentümer ist Viking Global“: die Quelle sagt „größter Geldgeber“"
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "id": "lockton",
+ "name": "Lockton",
+ "stand": "2026-12-30",
+ "rolle": "Eigentümerfamilie des privaten Versicherungsmaklers Lockton aus Kansas City. Ron Lockton leitet die Firma als Vorsitzender und Chef.",
+ "land": "US",
+ "firma": "Lockton Companies",
+ "investitionen": [
+  {
+   "name": "Lockton Companies",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Lockton",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-30",
+   "aktion": "gehalten",
+   "text": "Der private Versicherungsmakler meldete für das Geschäftsjahr bis 30. April 2026 rund 4,5 Milliarden Dollar Umsatz, 12 Prozent mehr als im Vorjahr. Wie viel Prozent die Familie genau hält, ist nicht veröffentlicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lockton-fiscal-2026-revenue-increases-120000795.html",
+    "titel": "Lockton fiscal 2026 revenue increases",
+    "datum": "2026-06-11"
+   }
+  },
+  {
+   "name": "Benefits Communication Insourcing (BCI)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Lockton Companies (von der Familie geführt)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-08-08",
+   "aktion": "aufgestockt",
+   "text": "Lockton war an BCI schon beteiligt und meldete 2025 die Übernahme der ganzen Firma. BCI hilft Firmen, ihre Mitarbeiter über Zusatzleistungen zu informieren. Lockton zahlt, nicht die Familie selbst.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/lockton-announces-acquisition-employee-experience-130000901.html",
+    "titel": "Lockton announces acquisition of BCI",
+    "datum": "2025-08-08"
+   }
+  },
+  {
+   "name": "THB Brasil",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "BR",
+   "art": "firma",
+   "ueber": "Lockton Companies (von der Familie geführt)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2023-05-05",
+   "aktion": "neu",
+   "text": "Lockton meldete 2023 den Kauf des Versicherungsmaklers THB Brasil von der Firma Amwins. Der Preis blieb geheim. Lockton zahlte, nicht die Familie selbst.",
+   "quelle": {
+    "url": "https://global.lockton.com/us/en/news-insights/lockton-announces-acquisition-of-thb-brazil",
+    "titel": "Lockton announces acquisition of THB Brazil",
+    "datum": "2023-05-05"
+   }
+  },
+  {
+   "name": "Lockton Family Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Lockton Family Foundation (Familienstiftung)",
+   "betrag": 34937,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung gab 2025 für wohltätige Zwecke 34.937 Dollar aus. Ihr Vermögen betrug 3.333.015 Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/481135485",
+    "titel": "Lockton Family Foundation: Steuererklärungen (ProPublica)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familie will die Firma über Generationen in privatem Besitz halten.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://global.lockton.com/us/en/news-insights/private-ownership-long-term-strategy-drives-double-digit-growth-for-lockton",
+    "titel": "Private ownership, long-term strategy drives double-digit growth for Lockton",
+    "datum": "2023-06-29"
+   }
+  },
+  {
+   "was": "Lockton will 2030 einen neuen Hauptsitz in Leawood in Kansas eröffnen. Geplant sind 12 Stockwerke mit 444.000 Quadratfuß. Bauherr ist die Firma VanTrust.",
+   "bereich": "immobilien",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://global.lockton.com/us/en/news-insights/lockton-unveils-vision-for-world-class-global-headquarters-in-leawood",
+    "titel": "Lockton unveils vision for global headquarters in Leawood",
+    "datum": "2025-12-19"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie nimmt nach eigenen Worten niedrigere Gewinne in Kauf und steckt Geld zurück in die Firma. Sie sieht den privaten Besitz als Vorteil für langfristiges Wachstum.",
+  "quelle": {
+   "url": "https://global.lockton.com/us/en/news-insights/private-ownership-long-term-strategy-drives-double-digit-growth-for-lockton",
+   "titel": "Private ownership, long-term strategy drives double-digit growth for Lockton",
+   "datum": "2023-06-29"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Umsatz, Ausgaben der Stiftung (Geschäftsjahr bis Dezember 2025) und Pläne für den Hauptsitz stimmen. THB Brasil: Die Meldung vom Mai 2023 war die Ankündigung; im Juni 2023 nannte Lockton den Kauf „recent acquisition“, ein genaues Abschluss-Datum fehlt. Wie viel die Familie an Lockton hält, ist nirgends belegt.",
+  "gestrichen": []
+ }
+}

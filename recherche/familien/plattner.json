@@ -1,0 +1,172 @@
+{
+ "id": "plattner",
+ "name": "Plattner",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt durch SAP. Mitgründer Hasso Plattner leitete den Aufsichtsrat bis Mai 2024. Heute wirkt er vor allem über die Hasso Plattner Foundation in Potsdam.",
+ "land": "DE",
+ "firma": "SAP / Hasso Plattner Foundation",
+ "investitionen": [
+  {
+   "name": "SAP (Anteil von Hasso Plattner, Stand Februar 2024)",
+   "ticker": "SAP",
+   "bereich": "technik",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Hasso Plattner, u. a. über Hasso Plattner Single Asset GmbH & Co. KG",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 3.012,
+   "stichtag": "2024-02-09",
+   "aktion": "unklar",
+   "text": "Alter Stand vom 9. Februar 2024: Hasso Plattner wurden 37.007.518 SAP-Aktien zugerechnet, das waren 3,012 %. Seit er 2024 den Aufsichtsrat verließ, nennt der SAP-Bericht seinen Anteil nicht mehr. Der heutige Anteil ist also nicht bekannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924029038/sap-20231231x20f.htm",
+    "titel": "SAP SE: Annual Report 2023 on Form 20-F (SEC)",
+    "datum": "2024-02-29"
+   }
+  },
+  {
+   "name": "SAP (Anteil der Stiftung, Stand Februar 2024)",
+   "ticker": "SAP",
+   "bereich": "technik",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Hasso Plattner Foundation",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2024-02-09",
+   "aktion": "unklar",
+   "text": "Alter Stand vom Februar 2024: Die Stiftung hielt direkt oder indirekt 39.807.809 SAP-Aktien. Laut ihrer Internet-Seite ist SAP heute noch ihr größter Vermögenswert; eine neuere Zahl nennt sie nicht.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465924029038/sap-20231231x20f.htm",
+    "titel": "SAP SE: Annual Report 2023 on Form 20-F (SEC)",
+    "datum": "2024-02-29"
+   }
+  },
+  {
+   "name": "Weltweit gestreutes Stiftungsvermögen",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "DE",
+   "art": "fonds",
+   "ueber": "Investment Office der Hasso Plattner Foundation",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Plattner gab der Stiftung ein Vermögen in zweistelliger Milliardenhöhe (Euro). 20 Fachleute in Potsdam legen es weltweit an, meist über fremde Fondsmanager. Die genaue Größe ist geheim.",
+   "quelle": {
+    "url": "https://plattnerfoundation.org/en/endowment",
+    "titel": "Hasso Plattner Foundation: Endowment",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Hasso-Plattner-Institut (HPI)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "DE",
+   "art": "spende",
+   "ueber": "Hasso Plattner Foundation",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung bezahlt das Informatik-Institut HPI in Potsdam. Es betreibt mit der Universität Potsdam eine privat bezahlte Fakultät für Digital Engineering.",
+   "quelle": {
+    "url": "https://plattnerfoundation.org/en/projects/campus-brauhausberg",
+    "titel": "Hasso Plattner Foundation: Brauhausberg & Griebnitzsee Campi",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Neuer Uni-Campus Brauhausberg in Potsdam",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "DE",
+   "art": "spende",
+   "ueber": "Hasso Plattner Foundation",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-10-27",
+   "aktion": "unklar",
+   "text": "Geplant: Die Stiftung wird Eigentümerin des Grundstücks, baut den Campus und schenkt ihn dann dem Land Brandenburg. Im Oktober 2026 gab es eine Vereinbarung, die Verträge standen noch aus.",
+   "quelle": {
+    "url": "https://www.n-tv.de/regionales/berlin-und-brandenburg/Plaene-fuer-Potsdamer-Campus-am-Brauhausberg-werden-konkreter-id31465040.html",
+    "titel": "Pläne für Potsdamer Campus am Brauhausberg werden konkreter",
+    "datum": "2026-10-27"
+   }
+  },
+  {
+   "name": "Museum Barberini (Kunst)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "DE",
+   "art": "spende",
+   "ueber": "Hasso Plattner Foundation",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung trägt das Kunstmuseum Barberini in Potsdam, das seit 2017 zum Programm gehört. Es zeigt Bilder aus der Sammlung Hasso Plattner.",
+   "quelle": {
+    "url": "https://plattnerfoundation.org/en/projects/museum-barberini",
+    "titel": "Hasso Plattner Foundation: Museum Barberini",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Bis 2035 will die Stiftung einen neuen Campus für die Universität Potsdam auf dem Brauhausberg bezahlen.",
+   "bereich": "bildung",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://plattnerfoundation.org/en/projects/campus-brauhausberg",
+    "titel": "Hasso Plattner Foundation: Brauhausberg & Griebnitzsee Campi",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bis 2035 soll das Hasso-Plattner-Institut wachsen. Deutschland soll bei der Forschung zu Künstlicher Intelligenz stärker mithalten.",
+   "bereich": "ki",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://www.n-tv.de/regionales/berlin-und-brandenburg/Plaene-fuer-Potsdamer-Campus-am-Brauhausberg-werden-konkreter-id31465040.html",
+    "titel": "Pläne für Potsdamer Campus am Brauhausberg werden konkreter",
+    "datum": "2026-10-27"
+   }
+  },
+  {
+   "was": "Das HPI holt im September 2027 die Internationale Informatik-Olympiade nach Potsdam. Rund 400 junge Talente aus fast 100 Ländern sollen kommen.",
+   "bereich": "bildung",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://plattnerfoundation.org/en/",
+    "titel": "Hasso Plattner Foundation: Startseite, News",
+    "datum": "2026-09-18"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Stiftung legt ihr Geld langfristig und weltweit gestreut an. Sie will gute Firmen und Werte besitzen, das Vermögen erhalten und aus den Erträgen Bildung, Natur und Kunst fördern.",
+  "quelle": {
+   "url": "https://plattnerfoundation.org/en/endowment",
+   "titel": "Hasso Plattner Foundation: Endowment",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Neuere SAP-Jahresberichte an die US-Börsenaufsicht geprüft (27.02.2025 und 26.02.2026, Aktien-Tabelle vom 05.02.2026): Hasso Plattner steht dort nicht mehr, weil er nicht mehr im Aufsichtsrat ist. Darum bleibt der Stand Februar 2024 und das Jahr steht jetzt im Namen. Campus Brauhausberg: Eigentum, Bau und Schenkung sind nur vereinbart; ob die Verträge 2026 noch unterschrieben wurden, war nicht zu finden.",
+  "gestrichen": [
+   "Korrigiert: Jahr 2024 steht jetzt im Namen der beiden SAP-Zeilen; genaue Aktienzahl statt „rund 37 Millionen“"
+  ]
+ }
+}

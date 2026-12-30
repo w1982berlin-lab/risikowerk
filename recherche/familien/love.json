@@ -1,0 +1,162 @@
+{
+ "id": "love",
+ "name": "Love",
+ "stand": "2026-12-30",
+ "rolle": "Eigentümerfamilie der Raststätten-Kette Love's aus Oklahoma. Die 1964 gegründete Firma gehört der Familie und wird von ihr geführt. Präsident ist Shane Wharton.",
+ "land": "US",
+ "firma": "Love's Travel Stops & Country Stores",
+ "investitionen": [
+  {
+   "name": "Love's Travel Stops & Country Stores",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Love",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Die Kette gehört der Familie und wird von ihr geführt. Sie hat mehr als 670 Standorte und rund 40.000 Beschäftigte. Ein Anteil in Prozent ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.loves.com/about-us",
+    "titel": "Love's: About us",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Neue und erneuerte Raststätten 2026",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Love's Travel Stops (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-16",
+   "aktion": "aufgestockt",
+   "text": "Love's steckte 2026 rund 700 Millionen Dollar in sein Netz. Es entstanden 16 neue Standorte, 44 wurden erneuert, und 1.511 Lkw-Parkplätze kamen dazu. Das ist Geld der Firma.",
+   "quelle": {
+    "url": "https://www.convenience.org/stay-current/News/2026/December/16/17",
+    "titel": "NACS News: Love's 2026",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "TBS Factoring, Saint John Capital und Financial Carrier Services",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Love's Travel Stops (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-23",
+   "aktion": "neu",
+   "text": "Love's kaufte im Dezember 2025 drei Firmen, die Speditionen offene Rechnungen abkaufen. Love's zahlte, der Preis blieb geheim.",
+   "quelle": {
+    "url": "https://www.freightwaves.com/news/loves-factoring-business-gets-bigger-buying-trio-of-companies",
+    "titel": "Love's factoring business gets bigger (FreightWaves)",
+    "datum": "2025-12-23"
+   }
+  },
+  {
+   "name": "Erdgas-Tankstellen von U.S. Energy",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Trillium / Love's Alternative Energy (Teil der Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-04-25",
+   "aktion": "neu",
+   "text": "Die Tochterfirma Trillium kaufte 2025 das Netz der Erdgas-Tankstellen von U.S. Energy. Love's zahlte, der Preis blieb geheim.",
+   "quelle": {
+    "url": "https://csnews.com/trillium-acquires-cng-network-us-energy",
+    "titel": "Trillium acquires CNG network from U.S. Energy (Convenience Store News)",
+    "datum": "2025-04-25"
+   }
+  },
+  {
+   "name": "Heartwell Renewables in Hastings, Nebraska",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Love's Travel Stops (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Eine Tochterfirma von Love's baut dieses Werk für Diesel aus erneuerbaren Rohstoffen. Es soll bis zu 80 Millionen Gallonen im Jahr herstellen. Der Start war für die zweite Hälfte 2026 geplant. Laut der eigenen Seite wird noch gebaut.",
+   "quelle": {
+    "url": "https://www.heartwellrenewables.com/",
+    "titel": "Heartwell Renewables: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "SSM Health St. Anthony Hospital in Oklahoma City",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Judy Love im Namen der Familie",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-03-04",
+   "aktion": "unklar",
+   "text": "Judy Love sagte 2023 im Namen der Familie 5 Millionen Dollar für einen neuen Eingang des Krankenhauses zu. Wie viel schon bezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.ssmhealth.com/newsroom/2025/3/ssm-health-st-anthony-hospital-breaks-ground-on-new-love-family-entrance",
+    "titel": "SSM Health St. Anthony breaks ground on new Love Family Entrance",
+    "datum": "2025-03-04"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Love's will in den nächsten Jahren rund 150 Standorte mit Schnellladern für Elektroautos ausstatten.",
+   "bereich": "verkehr",
+   "jahr": null,
+   "quelle": {
+    "url": "https://massmarketretailers.com/loves-outlines-700m-investment-plan-for-2026/",
+    "titel": "Love's outlines $700M investment plan for 2026 (Mass Market Retailers)",
+    "datum": "2026-02-05"
+   }
+  },
+  {
+   "was": "Love's will im Geschäft mit dem Ankauf von Speditions-Rechnungen weiter wachsen. Anfang 2026 stand aber kein neuer Kauf kurz bevor.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/no-deals-imminent-love-eyeing-130000070.html",
+    "titel": "No deals imminent, but Love's eyeing more growth in factoring",
+    "datum": "2026-02-05"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familienfirma steckt jedes Jahr viel Geld in neue und erneuerte Raststätten. Dazu baut sie Dienste für Lkw-Fahrer, Finanzdienste und andere Kraftstoffe aus.",
+  "quelle": {
+   "url": "https://massmarketretailers.com/loves-outlines-700m-investment-plan-for-2026/",
+   "titel": "Love's outlines $700M investment plan for 2026 (Mass Market Retailers)",
+   "datum": "2026-02-05"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die 700 Millionen Dollar für 2026 sind Geld der Firma und stehen nur im Text. Heartwell Renewables: Keine Quelle meldet eine Eröffnung, die eigene Seite schreibt noch „is constructing“ (abgerufen am 30.12.2026, Seite ohne Datum). Die Meldung, dass Love's das Werk seit Juli 2025 allein besitzt, war nur als Kurztext lesbar und ist nicht eingetragen. Die 5 Millionen Dollar für das Krankenhaus sind eine Zusage.",
+  "gestrichen": [
+   "Rolle: „Kinder und Enkel leiten die Firma“ und Jenny Love Meyer – in den Quellen dieser Datei nicht belegt"
+  ]
+ }
+}

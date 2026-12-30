@@ -1,0 +1,134 @@
+{
+ "id": "kohler",
+ "name": "Kohler",
+ "stand": "2026-12-30",
+ "rolle": "Eigentümerfamilie des Bad- und Küchenherstellers Kohler aus Wisconsin. David Kohler leitet die Firma als Vorsitzender und Chef, Nina Kohler führt seit Oktober 2026 das Hotelgeschäft.",
+ "land": "US",
+ "firma": "Kohler Co.",
+ "investitionen": [
+  {
+   "name": "Kohler Co.",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Kohler",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Die Firma ist nach eigenen Angaben von der Familie geführt und in privatem Besitz. Sie stellt Bäder und Küchen her und betreibt Hotels. Wie viel Prozent wer hält, ist nicht veröffentlicht.",
+   "quelle": {
+    "url": "https://www.kohlercompany.com/who-we-are/",
+    "titel": "Kohler Co.: Who we are",
+    "datum": ""
+   }
+  },
+  {
+   "name": "KLAFS",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Kohler Co. (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-01-18",
+   "aktion": "neu",
+   "text": "Kohler übernahm den deutschen Hersteller von Saunen und Dampfbädern. Die Übernahme wurde im Januar 2024 als abgeschlossen gemeldet. Kohler zahlte, nicht die Familie selbst. Der Preis steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.theautochannel.com/news/2024/01/18/1329995-kohler-completes-acquisition-klafs-expanding-innovation-and-design-leadership-luxury.html",
+    "titel": "Kohler completes acquisition of KLAFS",
+    "datum": "2024-01-18"
+   }
+  },
+  {
+   "name": "Rehlko (früher Kohler Energy)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Kohler Co. (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-09-17",
+   "aktion": "reduziert",
+   "text": "Kohler gab im Mai 2024 die Mehrheit an dem Hersteller von Stromaggregaten an Platinum Equity ab. Kohler blieb als Partner beteiligt (Stand September 2024). Die Höhe des Rests ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/article/22920631/rehlko-formerly-kohler-company-kohler-energy-rebrands-as-rehlko",
+    "titel": "Kohler Energy rebrands as Rehlko (ForConstructionPros)",
+    "datum": "2024-09-17"
+   }
+  },
+  {
+   "name": "Ferienanlage in Kohler, Wisconsin",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Kohler Co. (Familienfirma)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-10-27",
+   "aktion": "aufgestockt",
+   "text": "Kohler baut die Anlage über mehrere Jahre aus. Der Golfplatz Purebred Farm mit 14 Löchern soll im Herbst 2027 öffnen. Für die Schlägersport-Anlage The Serve begann der Bau im Oktober 2025. Kohler zahlt, eine Summe ist nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/kohler-wisconsin-resort-announces-additions-153800674.html",
+    "titel": "Kohler, Wisconsin resort announces additions",
+    "datum": "2025-10-27"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Kohler will bis 2035 unter dem Strich keine Treibhausgase mehr ausstoßen.",
+   "bereich": "klima",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://www.kohlercompany.com/who-we-are/",
+    "titel": "Kohler Co.: Who we are",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Kohler will weiter in den USA, China, Indien, Südostasien, Europa, dem Nahen Osten und Afrika investieren und mehr Produkte für Wohlbefinden anbieten.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.yahoo.com/lifestyle/articles/ceo-talks-david-kohler-elevating-155046866.html",
+    "titel": "CEO Talks: David Kohler (WWD)",
+    "datum": "2026-05-07"
+   }
+  },
+  {
+   "was": "Kohler will sein Reiseziel in Wisconsin ausbauen, mit mehr Zimmern, Wellness, Golf, Restaurants und Freizeitangeboten.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/kohler-co-names-nina-kohler-150000988.html",
+    "titel": "Kohler Co. names Nina Kohler Chief Executive Officer - Hospitality",
+    "datum": "2026-10-13"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Kohler gab die Mehrheit am Energiegeschäft ab, um sich auf Küche, Bad und Hotels zu konzentrieren.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/kohler-co-planning-sell-majority-172727213.html",
+   "titel": "Kohler Co. planning to sell majority of energy business",
+   "datum": "2023-11-06"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. KLAFS: Kauf am 18.01.2024 als abgeschlossen gemeldet, vom Chef im Mai 2026 bestätigt. Rehlko: Platinum Equity ist seit Mai 2024 Mehrheitseigner; ob Kohler heute noch beteiligt ist, ließ sich nicht prüfen. Golfplatz und The Serve waren in der Quelle erst angekündigt oder im Bau, nicht fertig.",
+  "gestrichen": [
+   "Ferienanlage: „Neu sind …“ – beide Anlagen waren noch nicht eröffnet"
+  ]
+ }
+}

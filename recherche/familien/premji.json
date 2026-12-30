@@ -1,0 +1,247 @@
+{
+ "id": "premji",
+ "name": "Premji",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie des indischen IT-Konzerns Wipro. Rishad Premji ist Executive Chairman. Das Geld der Stiftung legt die Firma Premji Invest an.",
+ "land": "IN",
+ "firma": "Wipro / Premji Invest",
+ "investitionen": [
+  {
+   "name": "Wipro (IT-Dienste)",
+   "ticker": "WIPRO.NS",
+   "bereich": "technik",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Azim Premji, Familien-Firmen und Azim Premji Trust",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Gründergruppe hält 72,58 % von Wipro. Darin stecken 6,48 % des Azim Premji Trust und 0,26 % einer Stiftungs-Firma; diese Aktien sieht Azim Premji nicht als sein Eigentum an.",
+   "quelle": {
+    "url": "https://www.wipro.com/content/dam/nexus/en/investor/shareholding-pattern/2026/september-30-2026.pdf",
+    "titel": "Wipro: Shareholding Pattern, 30 September 2026",
+    "datum": "2026-10"
+   }
+  },
+  {
+   "name": "National Stock Exchange (indische Börse)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "PI Opportunities Fund I (Premji Invest)",
+   "betrag": 103887000000,
+   "waehrung": "INR",
+   "anteil_prozent": 2.35,
+   "stichtag": "2026-09-23",
+   "aktion": "gehalten",
+   "text": "Der Fonds hält 2,35 % der indischen Börse NSE. Zum Ausgabepreis beim Börsengang waren die Aktien 10.388,70 Crore Rupien wert, also rund 104 Milliarden Rupien.",
+   "quelle": {
+    "url": "https://www.financialexpress.com/market/nse-ipo-damani-to-premji-top-investors-hold-stake-over-rs-26500-cr-and-none-are-selling-4345473/",
+    "titel": "NSE IPO: Damani to Premji, top investors hold stake over Rs 26,500 cr",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "name": "Databricks (Daten und KI)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Premji Invest",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-16",
+   "aktion": "unklar",
+   "text": "Premji Invest machte im Dezember 2026 bei einer Finanzierung über 4 Milliarden Dollar mit. Wie viel davon von Premji kam, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.analyticsinsight.net/press-release/databricks-hits-8-billion-revenue-run-rate-secures-4-billion-funding-at-236",
+    "titel": "Databricks (Pressemitteilung): $8 Billion Revenue Run-Rate, $4 Billion Funding",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "Anthropic, CrowdStrike und Hugging Face",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Premji Invest",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Premji Invest führt diese KI- und Sicherheits-Firmen in der Liste seiner Beteiligungen. Wie hoch die Anteile sind und ob noch alle Aktien da sind, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.premjiinvest.com/portfolio",
+    "titel": "Premji Invest: Portfolio",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Genesis AI (Roboter)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "FR",
+   "art": "startup",
+   "ueber": "Premji Invest",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-17",
+   "aktion": "neu",
+   "text": "Premji Invest führte im November 2026 mit zwei anderen Geldgebern eine Finanzierung über 500 Millionen Dollar für die Roboter-Firma aus Paris an. Der eigene Anteil ist nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/technology/ai/articles/genesis-ai-raises-500m-series-140000887.html",
+    "titel": "Genesis AI Raises $500M Series A (PR Newswire)",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "Akasa Air (Fluglinie)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Premji Invest",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-02",
+   "aktion": "aufgestockt",
+   "text": "Premji Invest ist schon beteiligt und sagte im Dezember 2026 der indischen Fluglinie weiteres Geld zu. Die Höhe ist nicht genannt.",
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jhunjhunwala-family-premji-invest-back-akasa-air-again-as-mit-amansa-join-investor-list/articleshow/136381774.cms",
+    "titel": "Economic Times: Jhunjhunwala family, Premji Invest back Akasa Air again",
+    "datum": "2026-12-02"
+   }
+  },
+  {
+   "name": "Lenskart (Brillen)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "Premji Invest",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Premji Invest führt die Brillen-Kette in der Liste seiner Beteiligungen. Sie ist heute an der Börse. Die Höhe des Anteils steht dort nicht.",
+   "quelle": {
+    "url": "https://www.premjiinvest.com/portfolio",
+    "titel": "Premji Invest: Portfolio",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Vegafin (Kredite für kleine Firmen)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "startup",
+   "ueber": "Premji Invest, mit Norwest und Lok Capital",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-21",
+   "aktion": "unklar",
+   "text": "Die drei Geldgeber wollen zusammen bis zu 1.000 Crore Rupien geben. Vegafin nutzt KI, um Kredite an kleine Firmen zu prüfen.",
+   "quelle": {
+    "url": "https://www.livemint.com/companies/news/vegafin-raises-rs-1000-crore-premji-invest-norwest-lok-capital-11792581414623.html",
+    "titel": "Premji Invest, Norwest and Lok Capital back Vegafin",
+    "datum": "2026-10-21"
+   }
+  },
+  {
+   "name": "Azim Premji Foundation (Stiftung)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "IN",
+   "art": "spende",
+   "ueber": "Azim Premji",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Azim Premji gab einen großen Teil seines Vermögens in ein Stiftungs-Vermögen. Es war im Januar 2023 rund 29 Milliarden Dollar wert. Damit fördert die Stiftung Schulen, Gesundheit und Einkommen.",
+   "quelle": {
+    "url": "https://azimpremjifoundation.org/who-we-are/history-and-timeline/",
+    "titel": "Azim Premji Foundation: History and Timeline",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der neue Fonds V hat 1,5 Milliarden Dollar. Er soll in KI-Technik, Chips, Roboter und KI in der Biologie investieren.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.premjiinvest.com/blog/premji-invest-fund-v-announcement",
+    "titel": "Premji Invest: Earned, Not Raised – Fund V",
+    "datum": "2026-12-02"
+   }
+  },
+  {
+   "was": "Die Stiftung will jedes Jahr 500.000 Mädchen ein Stipendium für das Studium geben.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://azimpremjifoundation.org/what-we-do/education/azim-premji-scholarship-programme/",
+    "titel": "Azim Premji Foundation: Azim Premji Scholarship",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Premji Invest prüft direkte Anlagen in Infrastruktur, etwa Straßen, Stromleitungen und grünen Strom, um regelmäßigere Erträge zu bekommen.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://timesofindia.indiatimes.com/business/india-business/premji-invest-looks-to-diversify-eyes-infra-play-commits-rs-1000-crore-to-deeptech/articleshow/136711221.cms",
+    "titel": "Times of India: Premji Invest looks to diversify, eyes infra play",
+    "datum": "2026-12-14"
+   }
+  },
+  {
+   "was": "Premji Invest hat vor etwa 18 Monaten zugesagt, über drei Jahre mindestens 1.000 Crore Rupien in junge indische Technik-Firmen zu stecken.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://timesofindia.indiatimes.com/business/india-business/premji-invest-looks-to-diversify-eyes-infra-play-commits-rs-1000-crore-to-deeptech/articleshow/136711221.cms",
+    "titel": "Times of India: Premji Invest looks to diversify, eyes infra play",
+    "datum": "2026-12-14"
+   }
+  },
+  {
+   "was": "Die Stiftung will das Lernen in staatlichen Schulen verbessern und die Gesundheit armer Menschen stärken.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://azimpremjifoundation.org/",
+    "titel": "Azim Premji Foundation: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Premji Invest legt nur das Geld der Stiftung an und kann lange warten. Die Firma will Gründer vom Start bis nach dem Börsengang begleiten.",
+  "quelle": {
+   "url": "https://www.premjiinvest.com/blog/premji-invest-fund-v-announcement",
+   "titel": "Premji Invest: Earned, Not Raised – Fund V",
+   "datum": "2026-12-02"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. billionaires.africa überall durch Firmen-Meldungen, die Liste von Premji Invest oder große indische Zeitungen ersetzt. Genesis AI war im November, nicht im Dezember 2026. Die 72,58 % von Wipro sind eine Gruppen-Summe mit Stiftungs-Aktien und stehen jetzt nur im Text. Bei Lenskart, Anthropic, CrowdStrike und Hugging Face ist die heutige Höhe der Anteile nicht belegt.",
+  "gestrichen": []
+ }
+}

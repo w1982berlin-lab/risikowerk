@@ -1,0 +1,203 @@
+{
+ "id": "aponte",
+ "name": "Aponte",
+ "stand": "2026-12-30",
+ "rolle": "Reederei-Familie (MSC, größte Container-Reederei der Welt). Gründer Gianluigi Aponte ist Chairman, Diego Aponte Präsident und Alexa Aponte Finanzchefin der Gruppe.",
+ "land": "CH",
+ "firma": "MSC Mediterranean Shipping Company",
+ "investitionen": [
+  {
+   "name": "MSC (Container-Schiffe)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "Familie Aponte (Diego und Alexa Aponte)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": "2026-04-13",
+   "aktion": "unklar",
+   "text": "Gründer Gianluigi Aponte hat die Firma an seine Kinder Diego und Alexa übergeben, sie bleibt ganz in der Familie. Die Reederei hat rund 1.000 Schiffe, mehr als 120 neue sind bestellt.",
+   "quelle": {
+    "url": "https://maritime-executive.com/article/gianluigi-aponte-transfers-world-s-largest-container-line-to-his-children",
+    "titel": "Gianluigi Aponte Transfers World's Largest Container Line to His Children",
+    "datum": "2026-04-13"
+   }
+  },
+  {
+   "name": "Sinokor (Öltanker, Südkorea)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "KR",
+   "art": "firma",
+   "ueber": "MSC über SAS Shipping Agencies Services",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-12",
+   "aktion": "unklar",
+   "text": "Noch nicht abgeschlossen: MSC will 50 % an der Öltanker-Reederei Sinokor Maritime kaufen. Im November 2026 gehörte die Firma laut Presse noch ganz dem bisherigen Eigentümer.",
+   "quelle": {
+    "url": "https://news.tf.co.kr/read/economy/2387891.htm",
+    "titel": "The Fact: Sinokor Maritime verdoppelt Tanker-Flotte in einem Jahr (Koreanisch)",
+    "datum": "2026-11-12"
+   }
+  },
+  {
+   "name": "HHLA (Hafen Hamburg)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "MSC",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 49.9,
+   "stichtag": "2026-11-26",
+   "aktion": "unklar",
+   "text": "MSC hält 49,9 %, die Stadt Hamburg 50,1 % am Hafenbetreiber HHLA. Die übrigen Aktionäre wurden abgefunden, die Aktie wird von der Börse genommen.",
+   "quelle": {
+    "url": "https://markets.businessinsider.com/news/stocks/eqs-news-hhla-terminates-stock-exchange-listing-following-completion-of-squeeze-out-1036803403",
+    "titel": "EQS-News: HHLA terminates stock exchange listing following completion of squeeze-out",
+    "datum": "2026-11-26"
+   }
+  },
+  {
+   "name": "Hafen Vizhinjam (Indien)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "MSC-Hafenfirma Terminal Investment Limited (TiL)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-01",
+   "aktion": "unklar",
+   "text": "Nur vereinbart, nicht abgeschlossen: Die MSC-Hafenfirma TiL will für 1,397 Mrd. $ 49 % des Hafens Vizhinjam von Adani Ports übernehmen.",
+   "quelle": {
+    "url": "https://www.hellenicshippingnews.com/adani-ports-says-mscs-til-to-invest-1-4-billion-for-49-stake-in-vizhinjam-port-shares-gain-over-1/",
+    "titel": "Adani Ports says MSC's TiL to invest $1.4 billion for 49% stake in Vizhinjam port",
+    "datum": "2026-07-01"
+   }
+  },
+  {
+   "name": "Hirslanden (Kliniken, Schweiz)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "MSC über die Tochter Investment Holding Limited (IHL)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": "2026-07-01",
+   "aktion": "aufgestockt",
+   "text": "Seit 1. Juli 2026 gehört Hirslanden ganz zu MSC, vorher zur Hälfte. Der Wert von 1,077 Mrd. $ wurde mit dem Partner Remgro verrechnet, der dafür die Kliniken in Südafrika bekam. Am Klinik-Geschäft im Nahen Osten sind beide weiter beteiligt.",
+   "quelle": {
+    "url": "https://www.remgro.com/pdf/reporting-suite/2026/integrated-annual-report-of-remgro-limited-2026.pdf",
+    "titel": "Remgro: Integrated Annual Report 2026",
+    "datum": "2026-09-18"
+   }
+  },
+  {
+   "name": "Wilson Sons (Häfen und Schlepper, Brasilien)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "BR",
+   "art": "firma",
+   "ueber": "MSC",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-23",
+   "aktion": "unklar",
+   "text": "MSC gehört die Mehrheit an Wilson Sons. Die Firma betreibt Schlepper und Häfen in Brasilien und bekommt neue Schlepper.",
+   "quelle": {
+    "url": "https://www.rivieramm.com/news-content-hub/wilson-sons-newbuild-tugboat-destined-for-brazilian-port-90948",
+    "titel": "Wilson Sons newbuild tugboat destined for Brazilian port",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Gram Car Carriers (Auto-Schiffe)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "NO",
+   "art": "firma",
+   "ueber": "MSC über SAS Shipping Agencies Services",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-19",
+   "aktion": "unklar",
+   "text": "MSC kaufte 2024 über die Tochter SAS die Reederei Gram Car Carriers, die Autos transportiert. Die Firma zahlt.",
+   "quelle": {
+    "url": "https://maritime-executive.com/article/filing-confirms-msc-is-buying-into-sinokor-and-behind-tanker-buying-spree",
+    "titel": "Filing Confirms MSC is Buying into Sinokor and Behind Tanker Buying Spree",
+    "datum": "2026-03-19"
+   }
+  },
+  {
+   "name": "Vier neue Kreuzfahrtschiffe",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "sonstiges",
+   "ueber": "MSC Cruises",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-21",
+   "aktion": "neu",
+   "text": "MSC Cruises hat vier Schiffe bei der Meyer Werft bestellt. Sie sollen von 2030 bis 2033 kommen. Die Firma zahlt.",
+   "quelle": {
+    "url": "https://www.cruisehive.com/msc-cruises-orders-four-smaller-new-frontier-class-ships/228614",
+    "titel": "MSC Cruises Orders Four Smaller New Frontier-Class Ships",
+    "datum": "2026-12-21"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Kreuzfahrt-Sparte von MSC will bis 2050 beim Betrieb der Schiffe klimaneutral sein.",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://maritime-executive.com/corporate/msc-group-s-cruise-division-reports-sustained-progress-on-energy-transition",
+    "titel": "MSC Group’s Cruise Division Reports Sustained Progress on Energy Transition (Firmenmeldung)",
+    "datum": "2026-06-21"
+   }
+  },
+  {
+   "was": "Die MSC-Stiftung hilft, ein neues Krankenhaus-Schiff für Mercy Ships zu bauen. Es soll in Afrika eingesetzt werden.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.hellenicshippingnews.com/the-msc-foundation-the-msc-group-and-mercy-ships-international-join-forces-to-build-a-new-hospital-ship/",
+    "titel": "The MSC Foundation, the MSC Group and Mercy Ships International join forces to build a new hospital ship",
+    "datum": "2024-04-23"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Auch nach der Übergabe an die nächste Generation bleibt die Fracht auf See das Kerngeschäft.",
+  "quelle": {
+   "url": "https://www.rivieramm.com/executive-moves/msc-founder-and-chairman-hands-over-company-to-his-son-and-daughter-88447",
+   "titel": "MSC founder and chairman hands over company to his son and daughter",
+   "datum": "2026-04-13"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, MSN-Seite ersetzt. Abgeschlossen: Hirslanden (Remgro-Jahresbericht: umgesetzt am 1. Juli 2026) und HHLA (Meldung vom 26.11.2026). Nicht abgeschlossen: Sinokor (The Fact, 12.11.2026) und Vizhinjam; dort prüfte die Regierung von Kerala im Oktober 2026 noch die nötige Erlaubnis (deccanherald.com, 22.10.2026). Darum steht bei beiden kein Anteil. Käufe zahlt immer die Firma MSC. Das Klima-Ziel stammt aus einer Firmenmeldung statt aus bezahlter Werbung.",
+  "gestrichen": [
+   "Sinokor: Anteil 50 % (nur geplant)",
+   "Vizhinjam: Anteil 49 % (nur vereinbart)",
+   "MSC Cruises 2050: bezahlter Text bei Skift als Quelle",
+   "Gram Car Carriers: Preis 728 Mio. $ (stand nur im Angebot)"
+  ]
+ }
+}

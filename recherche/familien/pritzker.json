@@ -1,0 +1,182 @@
+{
+ "id": "pritzker",
+ "name": "Pritzker",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter den Hyatt-Hotels. Thomas Pritzker gab den Vorsitz im Februar 2026 ab. Tony Pritzker (PPC) und Penny Pritzker (PSP) führen eigene Investment-Firmen.",
+ "land": "US",
+ "firma": "Hyatt Hotels / mehrere Familien-Firmen",
+ "investitionen": [
+  {
+   "name": "Hyatt Hotels",
+   "ticker": "H",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familien-Gruppe Pritzker (viele Trusts)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 54.3,
+   "stichtag": "2026-11-06",
+   "aktion": "unklar",
+   "text": "Der Familien-Gruppe werden 54,3 % aller Hyatt-Aktien und 88,8 % der Stimmen zugerechnet. Ihre B-Aktien haben mehr Stimmen als normale Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1468174/000119312526452128/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "titel": "Pritzker-Familie: Schedule 13D/A zu Hyatt",
+    "datum": "2026-11-06"
+   }
+  },
+  {
+   "name": "StormTrap (Regenwasser-Technik)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "PSP Capital (Penny Pritzker)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-12",
+   "aktion": "verkauft",
+   "text": "PSP Capital besaß StormTrap, eine Firma für Regenwasser-Speicher. Im November 2026 wurde sie an Advanced Drainage Systems verkauft.",
+   "quelle": {
+    "url": "https://uk.finance.yahoo.com/news/advanced-drainage-systems-closes-acquisition-213000428.html",
+    "titel": "Advanced Drainage Systems Closes Acquisition of StormTrap Investments LLC From PSP Capital",
+    "datum": "2026-11-12"
+   }
+  },
+  {
+   "name": "Energy Distribution Partners (Propan-Gas)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Pritzker Private Capital (Tony Pritzker)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-01",
+   "aktion": "unklar",
+   "text": "PPC stieg 2020 bei dem Gas-Händler ein. Laut Bloomberg prüft PPC jetzt einen Verkauf für mehr als 1 Milliarde Dollar mit Schulden. Verkauft ist noch nichts.",
+   "quelle": {
+    "url": "https://uk.finance.yahoo.com/news/pritzker-private-capital-weighs-sale-203224108.html",
+    "titel": "Pritzker Private Capital weighs sale of propane distributor EDP – Bloomberg",
+    "datum": "2026-10-01"
+   }
+  },
+  {
+   "name": "Pritzker PAS Fund (Beteiligungs-Fonds)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Pritzker Alternative Strategies (Familie Anthony Pritzker)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-15",
+   "aktion": "unklar",
+   "text": "Der erste Fonds hat fast 385 Millionen Dollar von mehreren Anlegern. Er gibt Geld an kleinere Beteiligungs-Fonds in den USA und Europa. Das ist die Größe des Fonds.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pritzker-alternative-strategies-announces-promotions-130000739.html",
+    "titel": "Pritzker Alternative Strategies Announces Promotions",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "name": "Pritzker Group (Firmen-Beteiligungen)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Pritzker Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Investment-Firma der Familie hat nach eigenen Angaben schon mehr als 100 Firmen gekauft oder Anteile daran erworben.",
+   "quelle": {
+    "url": "https://www.pritzkergroup.com/",
+    "titel": "Pritzker Group: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Bezahlbare Wohnungen in Chicago",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Pritzker Traubert Foundation (Penny Pritzker)",
+   "betrag": 10000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-16",
+   "aktion": "neu",
+   "text": "Die Stiftung gab 10 Millionen Dollar an eine Initiative, die 2.000 neue Wohnungen im Süden und Westen von Chicago bauen will.",
+   "quelle": {
+    "url": "https://chicago.suntimes.com/real-estate/2025/12/16/reclaiming-chicago-pritzker-traubert-foundation-10-million-affordable-housing-south-west-sides",
+    "titel": "Reclaiming Chicago awarded $10 million to build more affordable homes",
+    "datum": "2025-12-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "PPC will Familien-Firmen und Gründern als langfristiger Partner helfen, vor allem in Industrie und Dienstleistung.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.ppcpartners.com/",
+    "titel": "PPC (Pritzker Private Capital): Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Penny Pritzkers Stiftung will mehr bezahlbare Wohnungen in Chicago möglich machen.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://chicago.suntimes.com/real-estate/2025/12/16/reclaiming-chicago-pritzker-traubert-foundation-10-million-affordable-housing-south-west-sides",
+    "titel": "Reclaiming Chicago awarded $10 million to build more affordable homes",
+    "datum": "2025-12-16"
+   }
+  },
+  {
+   "was": "Penny Pritzkers Stiftung unterstützt „RAISE US“. Das soll Arbeitskräfte in den USA auf KI vorbereiten.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://news.microsoft.com/microsoft-signal/magazine/issue/06/penny-pritzker-interview-psp-partners-ai-economy/",
+    "titel": "Penny Pritzker interview (Microsoft Signal)",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "was": "Der Fonds von Tony Pritzkers Familie will vor allem neue, kleinere Fonds-Manager fördern.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pritzker-alternative-strategies-announces-promotions-130000739.html",
+    "titel": "Pritzker Alternative Strategies Announces Promotions",
+    "datum": "2026-12-15"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Pritzker Group arbeitet mit Geld, das auf Dauer angelegt ist. Sie will Partner für Firmen sein, die Gründern oder Familien gehören, und sie lange begleiten.",
+  "quelle": {
+   "url": "https://www.pritzkergroup.com/",
+   "titel": "Pritzker Group: Startseite",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Hyatt: 54,3 % ist der Anteil an allen Aktien, 88,8 % sind Stimmen und stehen nur im Text. StormTrap: Der Verkauf durch PSP Capital war am 12.11.2026 fertig, ein Preis steht nicht in der Meldung. Der Gas-Händler EDP ist nicht verkauft. Der Wechsel im Vorsitz von Hyatt (Februar 2026) ist belegt.",
+  "gestrichen": [
+   "Strategie: „Die Familie arbeitet nicht mehr aus einer Hand“ stand nicht in der Quelle"
+  ]
+ }
+}

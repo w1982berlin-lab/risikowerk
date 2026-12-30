@@ -1,0 +1,230 @@
+{
+ "id": "al_thani",
+ "name": "Al Thani",
+ "stand": "2026-12-30",
+ "rolle": "Herrscherfamilie von Katar. Private Anleger sind zum Beispiel Scheich Hamad bin Jassim und Scheich Faisal bin Qassim (Al Faisal Holding). Der Staatsfonds QIA gehört dem Staat und steht hier nicht.",
+ "land": "QA",
+ "firma": "Al Faisal Holding / Al Mirqab Capital",
+ "investitionen": [
+  {
+   "name": "Maybourne (Luxus-Hotels)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Regis Maybourne (UK) Ltd; im Register Scheich Hamad bin Khalifa Al Thani",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-30",
+   "aktion": "unklar",
+   "text": "Das britische Firmen-Register nennt noch den früheren Emir Hamad bin Khalifa persönlich mit 75 % oder mehr an der Mutter-Firma, nicht den Staat. Scheich Hamad bin Jassim (25 bis 50 %) ist seit Juli 2026 nicht mehr eingetragen.",
+   "quelle": {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/12567611/persons-with-significant-control",
+    "titel": "Companies House: Regis Maybourne (UK) Ltd, persons with significant control",
+    "datum": ""
+   }
+  },
+  {
+   "name": "El Corte Inglés (Kaufhäuser, Spanien)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "ES",
+   "art": "firma",
+   "ueber": "Primefin (Firma von Scheich Hamad bin Jassim)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 5.53,
+   "stichtag": "2026-11-25",
+   "aktion": "unklar",
+   "text": "Primefin, laut Presse die Firma von Scheich Hamad bin Jassim, hält 5,53 % der spanischen Kaufhaus-Kette. Die Kette kaufte 2022 die Hälfte des früheren Anteils für 387 Millionen Euro zurück.",
+   "quelle": {
+    "url": "https://www.merca2.es/2026/11/25/corte-ingles-2028-mutua-primefin-2515592/",
+    "titel": "El Corte Inglés ante el reto de 2028",
+    "datum": "2026-11-25"
+   }
+  },
+  {
+   "name": "Valentino (Mode)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "IT",
+   "art": "firma",
+   "ueber": "Mayhoola (laut Presse mit der Herrscherfamilie verbunden)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-09",
+   "aktion": "unklar",
+   "text": "Mayhoola aus Katar besitzt 70 % der Mode-Marke Valentino, Kering 30 %. Die Presse verbindet Mayhoola mit der Herrscherfamilie. Ob das Geld privat oder vom Staat ist, ist nicht amtlich belegt.",
+   "quelle": {
+    "url": "https://www.tgcom24.mediaset.it/lifestyle/moda/valentino-alessandro-michele-qatar_119942431-202602k.shtml",
+    "titel": "TGcom24: Alessandro Michele via da Valentino? Non piace ai reali del Qatar",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "name": "Al Mirqab Living (Luxus-Wohnungen, Doha)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "QA",
+   "art": "immobilie",
+   "ueber": "Al Mirqab Capital (laut Presse Scheich Hamad bin Jassim)",
+   "betrag": null,
+   "waehrung": "QAR",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-13",
+   "aktion": "neu",
+   "text": "Die Firma startete im Februar 2026 eine neue Marke für teure Wohnungen. Das erste Haus hat neun Stockwerke. Dass Al Mirqab zu Scheich Hamad bin Jassim gehört, steht in der Presse (Manchester Evening News, Oktober 2026), nicht in dieser Quelle.",
+   "quelle": {
+    "url": "https://www.zawya.com/en/business/real-estate/al-mirqab-real-estate-unveils-new-luxury-brand-in-qatar-362202",
+    "titel": "Al Mirqab Real Estate unveils new luxury brand in Qatar",
+    "datum": "2026-02-13"
+   }
+  },
+  {
+   "name": "Al Rayyan Tourism Investment / ARTIC (Hotels)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "QA",
+   "art": "firma",
+   "ueber": "Al Faisal Holding (Scheich Faisal bin Qassim)",
+   "betrag": null,
+   "waehrung": "QAR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "ARTIC gehört ganz der Al Faisal Holding. Die Firma hat mehr als 35 Häuser im Nahen Osten, in Nordafrika, Europa und den USA.",
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/hospitality",
+    "titel": "Al Faisal Holding: Hospitality",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Aamal Company",
+   "ticker": "AHCS.QA",
+   "bereich": "industrie",
+   "land": "QA",
+   "art": "aktie",
+   "ueber": "Al Faisal Holding (Scheich Faisal bin Qassim)",
+   "betrag": null,
+   "waehrung": "QAR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Al Faisal Holding ist ein großer Aktionär von Aamal. Die Firma hat 32 Geschäfts-Bereiche, etwa Immobilien, Industrie und Handel.",
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/aamal-company",
+    "titel": "Al Faisal Holding: Aamal Company",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Al Jazi Real Estate (Wohnungen und Büros)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "QA",
+   "art": "firma",
+   "ueber": "Al Faisal Holding (Scheich Faisal bin Qassim)",
+   "betrag": null,
+   "waehrung": "QAR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Al Jazi ist eine Tochter der Al Faisal Holding und baut Wohnungen und Büros in Katar.",
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/realestate",
+    "titel": "Al Faisal Holding: Real Estate",
+    "datum": ""
+   }
+  },
+  {
+   "name": "AFH FINTEQ (Finanz-Technik)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "QA",
+   "art": "firma",
+   "ueber": "Al Faisal Holding (Scheich Faisal bin Qassim)",
+   "betrag": null,
+   "waehrung": "QAR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Mit AFH FINTEQ baut die Al Faisal Holding digitale Finanz-Dienste auf, auch mit KI.",
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/investments",
+    "titel": "Al Faisal Holding: Investments",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Museum und Stiftung von Scheich Faisal",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "QA",
+   "art": "spende",
+   "ueber": "Scheich Faisal bin Qassim Al Thani",
+   "betrag": null,
+   "waehrung": "QAR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Scheich Faisal gründete ein Museum mit mehr als 100.000 Stücken. Seine Stiftung Al Faisal Without Borders fördert Bildung in der arabischen Welt.",
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/philanthropy",
+    "titel": "Al Faisal Holding: Philanthropy",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Al Faisal Holding will in jeder Region und Branche ein beweglicher Marktführer sein.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/about-us",
+    "titel": "Al Faisal Holding: About Us",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Al Faisal Holding will mit AFH FINTEQ das digitale Bank-Geschäft in Katar und am Golf voranbringen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/investments",
+    "titel": "Al Faisal Holding: Investments",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Al Mirqab will im Markt für Luxus-Wohnungen in Katar wachsen.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.zawya.com/en/business/real-estate/al-mirqab-real-estate-unveils-new-luxury-brand-in-qatar-362202",
+    "titel": "Al Mirqab Real Estate unveils new luxury brand in Qatar",
+    "datum": "2026-02-13"
+   }
+  },
+  {
+   "was": "Die Stiftung von Scheich Faisal will die Bildung in der arabischen Welt verbessern.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.alfaisalholding.com/philanthropy",
+    "titel": "Al Faisal Holding: Philanthropy",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Maybourne: im britischen Register stehen Personen, nicht der Staat (Hotel-Firma 03669284, Mutter 12567611). Der eingetragene frühere Emir ist im Juli 2026 gestorben; ein Nachfolger steht dort noch nicht. El Corte Inglés: die Quelle nennt Primefin als Firma von Hamad bin Jassim. Valentino: Verbindung zur Familie nur aus der Presse, 70 % steht nur im Text. Al Mirqab: Verbindung nur aus der Presse. Bei Aamal und den anderen Firmen der Al Faisal Holding nennt die Quelle keinen Anteil.",
+  "gestrichen": []
+ }
+}

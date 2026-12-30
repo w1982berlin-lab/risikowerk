@@ -1,0 +1,86 @@
+{
+ "id": "persson",
+ "name": "Persson",
+ "stand": "2026-12-30",
+ "rolle": "Mode-Familie (H&M). Stefan Persson ist Haupteigentümer, Karl-Johan Persson führt den Verwaltungsrat von H&M.",
+ "land": "SE",
+ "firma": "H&M / Ramsbury Invest",
+ "investitionen": [
+  {
+   "name": "H&M (Mode)",
+   "ticker": "HM-B.ST",
+   "bereich": "konsum",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Stefan Persson, Familie und ihre Firmen",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": 69.65,
+   "stichtag": "2026-11-30",
+   "aktion": "aufgestockt",
+   "text": "Die Familie hält 1.113.545.045 Aktien: 69,65 % der Aktien und 85,57 % der Stimmen. 2026 kaufte ihre Firma Ramsbury Invest bis Mitte Dezember 59,2 Mio. Aktien dazu, laut Dagens PS für rund 10 Mrd. SEK.",
+   "quelle": {
+    "url": "https://hmgroup.com/investors/shareholders/",
+    "titel": "H&M Group: Shareholders",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "H&M Foundation (Stiftung)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "SE",
+   "art": "spende",
+   "ueber": "Familie Persson (privates Geld)",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familie bezahlt die Stiftung aus eigenem Geld, seit 2013 zusammen 2,1 Mrd. SEK. Sie hilft der Textil-Branche, sauberer und fairer zu werden.",
+   "quelle": {
+    "url": "https://hmfoundation.com/our-story/",
+    "titel": "H&M Foundation: Our story",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die H&M Foundation will helfen, dass die Textil-Branche bis 2050 klimaneutral wird und die Menschen dabei fair behandelt werden.",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://hmfoundation.com/",
+    "titel": "H&M Foundation",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Familie sieht sich als langfristigen Eigentümer von H&M. Ob sie H&M ganz von der Börse nehmen will, sagt sie nicht.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://live.euronext.com/en/financial-news/hm-founding-family-builds-stake-turnaround-struggles-gain-traction",
+    "titel": "H&M founding family builds stake as turnaround struggles to gain traction (Reuters)",
+    "datum": "2026-09-23"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie glaubt an H&M und baut ihren Anteil seit Jahren aus.",
+  "quelle": {
+   "url": "https://live.euronext.com/en/financial-news/hm-founding-family-builds-stake-turnaround-struggles-gain-traction",
+   "titel": "H&M founding family builds stake as turnaround struggles to gain traction (Reuters)",
+   "datum": "2026-09-23"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, MSN-Seiten durch den Reuters-Text bei Euronext ersetzt. H&M: Zwei Zeilen für denselben Anteil zu einer Zeile gemacht. Der Kauf von 59,2 Mio. Aktien steht bei Dagens PS (dagensps.se, 17.12.2026), der Anteil bei H&M selbst (30.11.2026). Die 85,57 % sind Stimmen ohne die eigenen Aktien von H&M. Die Aktien von Lottie Tham sind nicht dabei.",
+  "gestrichen": [
+   "H&M (Aktienkäufe 2026): doppelte Zeile, der Inhalt steht jetzt bei „H&M (Mode)“"
+  ]
+ }
+}

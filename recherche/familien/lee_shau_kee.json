@@ -1,0 +1,201 @@
+{
+ "id": "lee_shau_kee",
+ "name": "Lee Shau-kee",
+ "stand": "2026-12-30",
+ "rolle": "Familie des 2025 verstorbenen Gründers von Henderson Land (Hongkong). Seine Söhne Peter Lee Ka-kit und Martin Lee Ka-shing führen die Gruppe gemeinsam als Chairmen.",
+ "land": "HK",
+ "firma": "Henderson Land",
+ "investitionen": [
+  {
+   "name": "Henderson Land (Immobilien)",
+   "ticker": "0012.HK",
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Familien-Trusts",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 72.5,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Den Trusts der Familie werden 72,50 % von Henderson Land zugerechnet.",
+   "quelle": {
+    "url": "https://prod-web-s3.s3.ap-east-1.amazonaws.com/2026/09/cd1ea3073a53e28abaddeb53dcbdeeac/Henderson-Land-Interim-Report-2026-English-Version-1.pdf",
+    "titel": "Henderson Land: Interim Report 2026",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Hong Kong and China Gas / Towngas",
+   "ticker": "0003.HK",
+   "bereich": "energie",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Henderson Land und Familien-Trusts",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 41.53,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Familie werden 41,53 % des Gas-Versorgers zugerechnet. Er verkauft Gas in Hongkong und China und baut auch Solar-Anlagen.",
+   "quelle": {
+    "url": "https://prod-web-s3.s3.ap-east-1.amazonaws.com/2026/09/cd1ea3073a53e28abaddeb53dcbdeeac/Henderson-Land-Interim-Report-2026-English-Version-1.pdf",
+    "titel": "Henderson Land: Interim Report 2026",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Miramar Hotel and Investment",
+   "ticker": "0071.HK",
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Henderson Land und Familien-Trusts",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 50.08,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Familie werden 50,08 % der Hotel- und Immobilien-Firma zugerechnet.",
+   "quelle": {
+    "url": "https://prod-web-s3.s3.ap-east-1.amazonaws.com/2026/09/cd1ea3073a53e28abaddeb53dcbdeeac/Henderson-Land-Interim-Report-2026-English-Version-1.pdf",
+    "titel": "Henderson Land: Interim Report 2026",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Sunlight REIT (Büros und Läden)",
+   "ticker": "0435.HK",
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "fonds",
+   "ueber": "Henderson Land und Familien-Firmen",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 45.31,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Familie werden 45,31 % dieses börsennotierten Immobilien-Fonds zugerechnet.",
+   "quelle": {
+    "url": "https://prod-web-s3.s3.ap-east-1.amazonaws.com/2026/09/cd1ea3073a53e28abaddeb53dcbdeeac/Henderson-Land-Interim-Report-2026-English-Version-1.pdf",
+    "titel": "Henderson Land: Interim Report 2026",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Hong Kong Ferry (Holdings)",
+   "ticker": "0050.HK",
+   "bereich": "verkehr",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Henderson Land und Familien-Trusts",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 33.91,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Familie werden 33,91 % der Firma Hong Kong Ferry zugerechnet.",
+   "quelle": {
+    "url": "https://prod-web-s3.s3.ap-east-1.amazonaws.com/2026/09/cd1ea3073a53e28abaddeb53dcbdeeac/Henderson-Land-Interim-Report-2026-English-Version-1.pdf",
+    "titel": "Henderson Land: Interim Report 2026",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Central Yards (Büros und Läden am Hafen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "immobilie",
+   "ueber": "Henderson Land",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-20",
+   "aktion": "unklar",
+   "text": "Henderson Land baut am Hafen von Hongkong ein Zentrum mit 1,6 Millionen Quadratfuß. Der erste Teil soll 2027 öffnen.",
+   "quelle": {
+    "url": "https://prod-web-s3.s3.ap-east-1.amazonaws.com/2026/09/cd1ea3073a53e28abaddeb53dcbdeeac/Henderson-Land-Interim-Report-2026-English-Version-1.pdf",
+    "titel": "Henderson Land: Interim Report 2026",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "EcoCeres, EnerVenue und Luquos (saubere Energie)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "HK",
+   "art": "startup",
+   "ueber": "Full Vision Capital (Family Office von Peter Lee)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-27",
+   "aktion": "unklar",
+   "text": "Das Family Office hat diese drei Firmen mit aufgebaut. Sie machen Flug-Treibstoff aus Abfall und Speicher für Strom.",
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/tech/tech-news/hong-kong-s-second-richest-billionaire-peter-lee-s-family-office-fast-tracks-1b-central-asia-green-energy-push-5101722.html",
+    "titel": "Peter Lee's family office fast-tracks $1B Central Asia green energy push",
+    "datum": "2026-07-27"
+   }
+  },
+  {
+   "name": "Land für ein Pflegeheim (Lam Tei)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "HK",
+   "art": "spende",
+   "ueber": "Lee Shau-kee / Lee Shau Kee Foundation",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Lee Shau-kee gab 2013 ein Grundstück an das Pok Oi Hospital. Dort soll Anfang 2027 ein Heim mit 1.434 Plätzen für alte Menschen öffnen.",
+   "quelle": {
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3377888/hong-kongs-biggest-home-elderly-1434-places-gears-launch",
+    "titel": "South China Morning Post: Hong Kong’s biggest home for the elderly with 1,434 places gears for launch",
+    "datum": "2026-12-14"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Das Family Office von Peter Lee will mehr als 1 Milliarde Dollar in saubere Energie in Kasachstan stecken, vor allem in Flug-Treibstoff aus Pflanzen-Resten.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/tech/tech-news/hong-kong-s-second-richest-billionaire-peter-lee-s-family-office-fast-tracks-1b-central-asia-green-energy-push-5101722.html",
+    "titel": "Peter Lee's family office fast-tracks $1B Central Asia green energy push",
+    "datum": "2026-07-27"
+   }
+  },
+  {
+   "was": "Towngas will in Hongkong grünen Wasserstoff aus Müll-Gas herstellen. Die Bank DBS will dafür Kredite geben.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/tech/tech-news/southeast-asia-s-largest-bank-backs-hong-kong-s-second-richest-billionaire-lee-family-s-green-hydrogen-projects-5139803.html",
+    "titel": "Southeast Asia's largest bank backs Lee family's green hydrogen projects",
+    "datum": "2026-11-02"
+   }
+  },
+  {
+   "was": "Der erste Teil von Central Yards soll 2027 öffnen und den Hafen zu einem Ort für Kultur und große Feste machen.",
+   "bereich": "immobilien",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://prod-web-s3.s3.ap-east-1.amazonaws.com/2026/09/cd1ea3073a53e28abaddeb53dcbdeeac/Henderson-Land-Interim-Report-2026-English-Version-1.pdf",
+    "titel": "Henderson Land: Interim Report 2026",
+    "datum": "2026-08-20"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Anteile stehen im Halbjahresbericht von Henderson Land (30.06.2026). Es sind zugerechnete Anteile der Familien-Trusts. billionaires.africa durch die South China Morning Post ersetzt. Die Projekte in Kasachstan sind ein Plan, für den Wasserstoff gibt es nur eine Absichts-Erklärung der Bank.",
+  "gestrichen": []
+ }
+}

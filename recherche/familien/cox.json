@@ -1,0 +1,183 @@
+{
+ "id": "cox",
+ "name": "Cox",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Cox Enterprises in Atlanta (Kabel-Netze, Auto-Dienste, Medien). Alex Taylor aus der Gründer-Familie ist Vorsitzender und Chef.",
+ "land": "US",
+ "firma": "Cox Enterprises",
+ "investitionen": [
+  {
+   "name": "Charter Communications (Kabel und Internet)",
+   "ticker": "CHTR",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Cox Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 26,
+   "stichtag": "2026-08-20",
+   "aktion": "neu",
+   "text": "Cox gab 2026 seine Kabel-Firma an Charter und bekam dafür Anteile. Wären alle Papiere umgetauscht, gehörten Cox etwa 26 % des ganzen Konzerns. In der eigenen Börsen-Meldung nennt Cox 28,7 %; dort zählen nur die A-Aktien und der Umtausch durch Cox.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000114036126033909/ef20080687_ex99-1.htm",
+    "titel": "Charter and Cox Communications Complete Transaction (Form 8-K, Exhibit 99.1)",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Saubere Technik (Recycling, Gewächshäuser)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Cox Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-21",
+   "aktion": "aufgestockt",
+   "text": "Cox hat nach eigenen Angaben mehr als 3 Milliarden Dollar in saubere Technik gesteckt, zum Beispiel in Plastik-Recycling mit Nexus Circular. Das ist Geld der Firma.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/sectors/energy/articles/cox-enterprises-reaches-3-billion-140000556.html",
+    "titel": "Cox Enterprises Reaches $3 Billion in Cleantech Investments",
+    "datum": "2026-05-21"
+   }
+  },
+  {
+   "name": "Cox Farms (Gemüse aus Gewächshäusern)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Cox Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-21",
+   "aktion": "unklar",
+   "text": "Cox Farms ist nach eigenen Angaben der größte Betreiber von Gewächshäusern in Nordamerika. Die Marken heißen BrightFarms und Mucci Farms.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/sectors/energy/articles/cox-enterprises-reaches-3-billion-140000556.html",
+    "titel": "Cox Enterprises Reaches $3 Billion in Cleantech Investments",
+    "datum": "2026-05-21"
+   }
+  },
+  {
+   "name": "OpenGov (Software für Städte)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Cox Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-01",
+   "aktion": "unklar",
+   "text": "Cox kaufte 2024 die Mehrheit an OpenGov. Die Software hilft Städten und Behörden. Der Preis steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://uk.finance.yahoo.com/news/opengov-names-thiago-freire-ceo-200000173.html",
+    "titel": "OpenGov Names Thiago Sá Freire as CEO",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "Axios (Nachrichten)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Cox Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-08-08",
+   "aktion": "unklar",
+   "text": "Cox führt die Nachrichten-Seite Axios auf seiner Internet-Seite als eine seiner Firmen. Die Firma hält sie, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://www.coxenterprises.com/businesses",
+    "titel": "Cox Enterprises: Our Businesses",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Kinder-Krankenhaus in Arkansas",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "James M. Cox Foundation",
+   "betrag": 500000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-16",
+   "aktion": "neu",
+   "text": "Die Stiftung gab 2026 eine Spende von 500.000 Dollar für den Ausbau eines Kinder-Krankenhauses in Springdale.",
+   "quelle": {
+    "url": "https://talkbusiness.net/2026/12/cox-foundation-gives-500000-to-arkansas-childrens-project/",
+    "titel": "Cox Foundation gives $500,000 to Arkansas Children’s project",
+    "datum": "2026-12-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Cox will bis 2034 insgesamt 34 Millionen Menschen zu einem besseren Leben verhelfen.",
+   "bereich": "bildung",
+   "jahr": 2034,
+   "quelle": {
+    "url": "https://www.coxenterprises.com/our-impact/social-and-environmental-goals",
+    "titel": "Cox Enterprises: Social and Environmental Goals",
+    "datum": "2026-10-20"
+   }
+  },
+  {
+   "was": "Cox will bis 2034 eine Million Tonnen Klima-Gase einsparen und 80 % des Stroms aus erneuerbaren Quellen holen.",
+   "bereich": "klima",
+   "jahr": 2034,
+   "quelle": {
+    "url": "https://finance.yahoo.com/sectors/energy/articles/cox-enterprises-reaches-3-billion-140000556.html",
+    "titel": "Cox Enterprises Reaches $3 Billion in Cleantech Investments",
+    "datum": "2026-05-21"
+   }
+  },
+  {
+   "was": "Cox will bis 2034 eine Milliarde Gallonen Wasser zurückgeben und eine Milliarde Pfund Material wiederverwenden.",
+   "bereich": "klima",
+   "jahr": 2034,
+   "quelle": {
+    "url": "https://finance.yahoo.com/sectors/energy/articles/cox-enterprises-reaches-3-billion-140000556.html",
+    "titel": "Cox Enterprises Reaches $3 Billion in Cleantech Investments",
+    "datum": "2026-05-21"
+   }
+  },
+  {
+   "was": "Alex Taylor will das Geld der Firma gezielt für Wachstum und neue Branchen einsetzen.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/cox-enterprises-announces-executive-leadership-changes-302771034.html",
+    "titel": "Cox Enterprises Announces Executive Leadership Changes",
+    "datum": "2026-05-13"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Nach dem Kabel-Geschäft sucht Cox neue Standbeine. Chef Alex Taylor will Kapital sehr bewusst in Wachstum und in verschiedene Branchen stecken.",
+  "quelle": {
+   "url": "https://www.prnewswire.com/news-releases/cox-enterprises-announces-executive-leadership-changes-302771034.html",
+   "titel": "Cox Enterprises Announces Executive Leadership Changes",
+   "datum": "2026-05-13"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Charter: Beide Zahlen stimmen, sie rechnen nur anders. Charter nennt etwa 26 % aller Aktien, wenn alle Papiere umgetauscht sind. Cox meldet der SEC 28,7 % der A-Aktien (13D/A vom 30.09.2026), wenn nur Cox umtauscht. 26 % passt besser als Anteil am ganzen Konzern. Axios gehört heute noch zu Cox (eigene Internet-Seite); der Preis von 525 Millionen Dollar stand 2022 in der Presse.",
+  "gestrichen": [
+   "Charter: 28,7 als Anteil (gilt nur für A-Aktien nach Umtausch allein durch Cox)",
+   "Axios: alter Stand „vereinbarte 2022 den Kauf“"
+  ]
+ }
+}

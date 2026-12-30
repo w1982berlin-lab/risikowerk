@@ -1,0 +1,229 @@
+{
+ "id": "quandt_klatten",
+ "name": "Quandt / Klatten",
+ "stand": "2026-12-30",
+ "rolle": "Großaktionäre von BMW. Stefan Quandt führt seine Firmen über DELTON und AQTON, Susanne Klatten über SKion.",
+ "land": "DE",
+ "firma": "BMW / SKion / DELTON",
+ "investitionen": [
+  {
+   "name": "BMW (Anteil Stefan Quandt)",
+   "ticker": "BMW.DE",
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Stefan Quandt, direkt und über AQTON",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Stefan Quandt meldete zuletzt 2018 25,83 % der Stimmrechte; so steht es noch im Abschluss 2025. Damals gab es auch Aktien ohne Stimmrecht. Seit 30. Juni 2026 haben alle BMW-Aktien Stimmrecht, der Anteil hat sich dadurch verändert. Eine neue Zahl ist hier nicht belegt.",
+   "quelle": {
+    "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/bericht/BMW-AG-Financial-Statements-2025-en.pdf",
+    "titel": "BMW AG Financial Statements 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "BMW (Anteil Susanne Klatten)",
+   "ticker": "BMW.DE",
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Susanne Klatten, direkt und über Firmen",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Susanne Klatten meldete zuletzt 2018 20,94 % der Stimmrechte; so steht es noch im Abschluss 2025. Damals gab es auch Aktien ohne Stimmrecht. Seit 30. Juni 2026 haben alle BMW-Aktien Stimmrecht, der Anteil hat sich dadurch verändert. Eine neue Zahl ist hier nicht belegt.",
+   "quelle": {
+    "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/bericht/BMW-AG-Financial-Statements-2025-en.pdf",
+    "titel": "BMW AG Financial Statements 2025",
+    "datum": ""
+   }
+  },
+  {
+   "name": "ALTANA (Spezialchemie)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "SKion (Susanne Klatten)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 100,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Chemiefirma ALTANA gehört ganz zu SKion.",
+   "quelle": {
+    "url": "https://www.skion.de/en/",
+    "titel": "SKion GmbH: Portfolio and strategy",
+    "datum": ""
+   }
+  },
+  {
+   "name": "SKion Water (Wassertechnik)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "SKion (Susanne Klatten)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 100,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "SKion Water gehört ganz zu SKion. Die Gruppe baut Technik für sauberes Wasser und Abwasser.",
+   "quelle": {
+    "url": "https://www.skion.de/en/",
+    "titel": "SKion GmbH: Portfolio and strategy",
+    "datum": ""
+   }
+  },
+  {
+   "name": "SGL Carbon (Kohlenstoff)",
+   "ticker": "SGL.DE",
+   "bereich": "industrie",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "SKion (Susanne Klatten)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "SKion ist seit 2009 mit einer großen Minderheit an SGL Carbon beteiligt. SKion nennt keinen Prozentwert.",
+   "quelle": {
+    "url": "https://www.skion.de/en/",
+    "titel": "SKion GmbH: Portfolio and strategy",
+    "datum": ""
+   }
+  },
+  {
+   "name": "BMZ Battery Solutions (Akkus)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "SKion (Susanne Klatten)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 100,
+   "stichtag": null,
+   "aktion": "aufgestockt",
+   "text": "Seit 2026 ist SKion alleiniger Eigentümer wichtiger Teile der früheren BMZ-Gruppe, die Akkus herstellt.",
+   "quelle": {
+    "url": "https://www.skion.de/en/",
+    "titel": "SKion GmbH: Portfolio and strategy",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Nordex (Windräder)",
+   "ticker": "NDX1.DE",
+   "bereich": "energie",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "SKion (Susanne Klatten)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 2.96,
+   "stichtag": "2026-01-30",
+   "aktion": "verkauft",
+   "text": "SKion verkaufte im Januar 2026 die letzten 7 Mio. Aktien, das waren 2,96 % von Nordex, für rund 225 Mio. €. SKion nennt den Verkauf der restlichen Aktien auch auf der eigenen Seite.",
+   "quelle": {
+    "url": "https://www.manager-magazin.de/unternehmen/susanne-klatten-reichste-frau-deutschlands-verkauft-nordex-aktien-a-4832d07b-9eeb-48d1-b3b4-11d67de62bdd",
+    "titel": "Susanne Klatten: Reichste Frau Deutschlands verkauft Nordex-Aktien (manager magazin)",
+    "datum": "2026-01-30"
+   }
+  },
+  {
+   "name": "Logwin (Logistik)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "LU",
+   "art": "aktie",
+   "ueber": "DELTON Logistics (Stefan Quandt)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "DELTON Logistics hält die Mehrheit an Logwin. Alleiniger Eigentümer von DELTON Logistics ist Stefan Quandt.",
+   "quelle": {
+    "url": "https://www.logwin-logistics.com/company/investors/share/shareholders-structure",
+    "titel": "Logwin: Shareholders structure",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Heel (Arzneimittel aus Naturstoffen)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "DELTON Health (Stefan Quandt)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Heel in Baden-Baden stellt Arzneimittel aus natürlichen Stoffen her und gehört zu DELTON Health von Stefan Quandt.",
+   "quelle": {
+    "url": "https://www.delton-health.de/health-mainmenu/delton-health/",
+    "titel": "DELTON Health",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "SKion will deutsche und europäische Firmen als Motor für neue Ideen stärken und zum Fortschritt der Gesellschaft beitragen.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.skion.de/en/",
+    "titel": "SKion GmbH: Portfolio and strategy",
+    "datum": ""
+   }
+  },
+  {
+   "was": "DELTON Technology will Mehrheiten an technischen Firmen kaufen, z. B. in Kreislaufwirtschaft, Landwirtschaft, Automation und Robotik.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.delton-technology.de/mainmenu/delton-technology/",
+    "titel": "DELTON Technology SE",
+    "datum": ""
+   }
+  },
+  {
+   "was": "SKion Water will helfen, den Zugang zu sauberem Wasser zu sichern.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.skionwater.com/en/",
+    "titel": "SKion Water",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "SKion bleibt oft zehn Jahre und länger dabei und nimmt am liebsten mehr als 25 % der Stimmrechte. Im Blick sind Wachstum und Nachfolge in Firmen.",
+  "quelle": {
+   "url": "https://www.skion.de/en/",
+   "titel": "SKion GmbH: Portfolio and strategy",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, MSN-Seite ersetzt. BMW: 25,83 % und 20,94 % sind Stimmrechte aus Meldungen von Februar 2018, kein Anteil am Kapital. Am 30. Juni 2026 wurden alle Vorzugsaktien in Stammaktien umgewandelt (BMW-Pressemeldung). Dadurch sind die alten Werte überholt. Die 28 % und 22 % von t-online (Februar 2026) waren nicht auffindbar; eine neue Meldung oder eine Zahl von BMW auch nicht. Das manager magazin schrieb im Mai 2026: zusammen „etwa die Hälfte“. Nordex: 225 Mio. € entsprechen dem Preis, den die Bank vor der Zuteilung erwartete; ohne Betrag, da nur im Text.",
+  "gestrichen": [
+   "BMW: 25,83 % und 20,94 % als Anteil (sind alte Stimmrechte)"
+  ]
+ }
+}

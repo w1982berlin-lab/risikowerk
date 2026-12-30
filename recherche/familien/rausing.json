@@ -1,0 +1,186 @@
+{
+ "id": "rausing",
+ "name": "Rausing",
+ "stand": "2026-12-30",
+ "rolle": "Verpackungs-Familie (Tetra Pak). Finn und Jörn Rausing sitzen im Verwaltungsrat von Tetra Laval; andere Zweige führen große Stiftungen.",
+ "land": "SE",
+ "firma": "Tetra Laval",
+ "investitionen": [
+  {
+   "name": "Tetra Laval (Tetra Pak, Sidel, DeLaval)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "Kirsten, Finn und Jörn Rausing",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2018-10-24",
+   "aktion": "unklar",
+   "text": "Kirsten, Finn und Jörn Rausing kontrollieren Tetra Laval; diese Angabe stammt von 2018. Neuer belegt ist nur, dass Finn und Jörn Rausing im obersten Gremium sitzen. Zur Gruppe gehört Tetra Pak mit seinen Getränke-Kartons.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/exclusive-billionaire-family-behind-tetra-051627386.html",
+    "titel": "Exclusive: Billionaire family behind Tetra Pak revealed as mystery IFF shareholder (Reuters)",
+    "datum": "2018-10-24"
+   }
+  },
+  {
+   "name": "IFF (Aromen und Düfte)",
+   "ticker": "IFF",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Winder Pte. Ltd. (gehört der Haldor Foundation)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-03",
+   "aktion": "gehalten",
+   "text": "Winder hält 25.356.381 Aktien, das sind seit November 2026 mehr als 10 % des Aroma-Herstellers. Gekauft wurde nichts: Es gibt nur weniger IFF-Aktien. Im März waren es 9,90 %. Dass die Haldor-Stiftung zur Familie gehört, berichtete Reuters 2018.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/51253/000123191926001570/xslF345X06/form3-11122026_091139.xml",
+    "titel": "IFF: Form 3 von Winder Pte. Ltd. und Haldor Foundation",
+    "datum": "2026-11-12"
+   }
+  },
+  {
+   "name": "HETWIN (Fütterungs-Technik)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "AT",
+   "art": "firma",
+   "ueber": "DeLaval (Teil von Tetra Laval)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-01",
+   "aktion": "neu",
+   "text": "DeLaval hat die Firma HETWIN aus Tirol gekauft, Abschluss am 1. Dezember 2026. Sie baut Technik zum Füttern von Kühen. Die Firma zahlt, kein Preis genannt.",
+   "quelle": {
+    "url": "https://www.profi.de/aktuell/aktuelle-meldungen/delaval-kauft-tiroler-hersteller-hetwin-20031835.html",
+    "titel": "DeLaval kauft Tiroler Hersteller Hetwin",
+    "datum": "2026-12-03"
+   }
+  },
+  {
+   "name": "Arcadia (Kultur, Natur, freies Wissen)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "GB",
+   "art": "spende",
+   "ueber": "Arcadia (Lisbet Rausing und Peter Baldwin)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Arcadia hat von 2002 bis heute zusammen 1,3 Mrd. $ bewilligt. Das Geld geht an Kultur, Natur und frei zugängliches Wissen.",
+   "quelle": {
+    "url": "https://arcadiafund.org.uk/",
+    "titel": "Arcadia",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Julia Rausing Trust (Spenden, UK)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "GB",
+   "art": "spende",
+   "ueber": "Julia Rausing Trust (Hans Rausing)",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung hat über die Jahre mehr als 2.000 Zuschüsse von zusammen über 500 Mio. £ bewilligt.",
+   "quelle": {
+    "url": "https://www.juliarausingtrust.org/",
+    "titel": "Julia Rausing Trust",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Hilfe gegen Obdachlosigkeit junger Menschen",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "GB",
+   "art": "spende",
+   "ueber": "Julia Rausing Trust",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-30",
+   "aktion": "neu",
+   "text": "Die Stiftung hat fast 10 Mio. £ an 31 Organisationen bewilligt, damit junge Menschen nicht obdachlos werden. Ob schon alles gezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://fundraising.co.uk/2026/10/30/rausing-trust-awards-10mn-to-prevent-youth-homelessness/",
+    "titel": "Julia Rausing Trust Youth Homelessness Grant Details",
+    "datum": "2026-10-30"
+   }
+  },
+  {
+   "name": "Sigrid Rausing Trust (Menschenrechte)",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "GB",
+   "art": "spende",
+   "ueber": "Sigrid Rausing Trust",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung hat seit 1995 591 Mio. £ zugesagt, für Menschenrechte, offene Gesellschaften und Umwelt.",
+   "quelle": {
+    "url": "https://www.sigrid-rausing-trust.org/",
+    "titel": "Sigrid Rausing Trust",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Tetra Pak will im eigenen Betrieb bis 2030 klimaneutral sein, in der ganzen Lieferkette bis 2050.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/tetra-pak-launches-25th-sustainability-161900167.html",
+    "titel": "Tetra Pak launches 25th Sustainability Report",
+    "datum": "2024-06-05"
+   }
+  },
+  {
+   "was": "Arcadia will bedrohte Kultur festhalten, Natur wiederherstellen und Wissen frei zugänglich machen.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://arcadiafund.org.uk/",
+    "titel": "Arcadia",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Der Julia Rausing Trust will jedes Jahr 100 Mio. £ spenden.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.juliarausingtrust.org/",
+    "titel": "Julia Rausing Trust",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. IFF: neuere Meldung vom 12.11.2026 eingesetzt; der Bestand ist seit Februar 2025 gleich, jetzt mehr als 10 %. Wert Ende September 2026: 2.116.750.686 $ (13F von Freemont Capital, das zur selben Gruppe gehört). Tetra Laval: Die Kontrolle ist nur für 2018 belegt; die Firma nennt ihre Eigentümer nicht. Finn und Jörn Rausing stehen heute im Group Board (tetralaval.com). Spenden: Arcadia und Julia Rausing Trust nennen Summen über viele Jahre und bewilligtes, nicht sicher gezahltes Geld; darum ohne Betrag.",
+  "gestrichen": [
+   "IFF: Anteil 9,90 % (Stand März 2026, überholt)",
+   "Arcadia: Betrag 1,3 Mrd. $ (Summe seit 2002)",
+   "Julia Rausing Trust: Beträge 500 Mio. £ und 10 Mio. £ (bewilligt, Zahlung nicht belegt)"
+  ]
+ }
+}

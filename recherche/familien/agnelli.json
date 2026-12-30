@@ -1,0 +1,268 @@
+{
+ "id": "agnelli",
+ "name": "Agnelli",
+ "stand": "2026-12-30",
+ "rolle": "Industrie-Familie (Fiat, Ferrari, Juventus). John Elkann führt die Holding Exor, die der Familie mehrheitlich gehört.",
+ "land": "IT",
+ "firma": "Exor",
+ "investitionen": [
+  {
+   "name": "Ferrari",
+   "ticker": "RACE.MI",
+   "bereich": "luxus",
+   "land": "IT",
+   "art": "aktie",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 19.5,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 19,5 % und 32,5 % der Stimmen an Ferrari. Der Anteil ist rund 12,3 Mrd. € wert und der größte Posten von Exor.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/ferrari",
+    "titel": "Ferrari | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Philips (Medizintechnik)",
+   "ticker": "PHIA.AS",
+   "bereich": "gesundheit",
+   "land": "NL",
+   "art": "aktie",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 18.9,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 18,9 % an Philips. Der Anteil ist rund 4,4 Mrd. € wert.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/philips",
+    "titel": "Philips | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "CNH (Landmaschinen)",
+   "ticker": "CNH",
+   "bereich": "industrie",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 26.9,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 26,9 % an CNH, einem Hersteller von Traktoren und Landmaschinen. Der Anteil ist rund 3,6 Mrd. € wert.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/cnh",
+    "titel": "CNH | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Stellantis (Autos)",
+   "ticker": "STLAM.MI",
+   "bereich": "verkehr",
+   "land": "NL",
+   "art": "aktie",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 15.5,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 15,5 % am Autokonzern Stellantis (Fiat, Peugeot, Jeep). Der Anteil ist rund 2,2 Mrd. € wert.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/stellantis",
+    "titel": "Stellantis | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Institut Mérieux (Gesundheit)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 10.0,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hielt Mitte 2026 10 % am Institut Mérieux, Wert rund 0,7 Mrd. €. Zum Institut gehört auch die Firma bioMérieux.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/institut-merieux",
+    "titel": "Institut Mérieux | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "bioMérieux (Diagnose-Tests)",
+   "ticker": "BIM.PA",
+   "bereich": "gesundheit",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 3.87,
+   "stichtag": "2026-11-19",
+   "aktion": "unklar",
+   "text": "Exor hielt im November 2026 direkt 3,87 %. Geplant sind 8,53 %: Exor tauscht dafür einen Teil seiner Aktien vom Institut Mérieux. Der Abschluss war für Dezember 2026 erwartet und ist hier nicht sicher belegt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/exor-institut-m-rieux-biom-070000615.html",
+    "titel": "Exor-Institut Mérieux-bioMérieux Press Release",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "name": "Juventus Turin (Fußball)",
+   "ticker": "JUVE.MI",
+   "bereich": "sport",
+   "land": "IT",
+   "art": "aktie",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 65.4,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 65,4 % am Fußballclub Juventus. Der Anteil ist rund 0,6 Mrd. € wert.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/juventus-football-club",
+    "titel": "Juventus Football Club | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Christian Louboutin (Schuhe)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 24.1,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 24,1 % an der Schuhmarke. Der Anteil ist rund 0,6 Mrd. € wert.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/christian-louboutin",
+    "titel": "Christian Louboutin | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "The Economist Group (Presse)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 34.7,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 34,7 % am Verlag des Economist. Der Anteil ist rund 0,4 Mrd. € wert.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/economist-group",
+    "titel": "The Economist Group | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "TagEnergy (Ökostrom)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "",
+   "art": "firma",
+   "ueber": "Exor (Holding der Familie Agnelli)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 20.0,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Exor hält 20 % an TagEnergy, einer Firma für sauberen Strom. Der Anteil ist rund 0,2 Mrd. € wert.",
+   "quelle": {
+    "url": "https://www.exor.com/pages/companies/tagenergy",
+    "titel": "TagEnergy | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "name": "GEDI (Zeitungen, Italien)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "IT",
+   "art": "firma",
+   "ueber": "Exor",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-22",
+   "aktion": "verkauft",
+   "text": "Exor hat 2026 den Zeitungs-Verlag GEDI verkauft, dazu die Beteiligungen Lifenet und NUO.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/exor-press-release-h1-2026-161200146.html",
+    "titel": "EXOR Press Release - H1 2026 Results",
+    "datum": "2026-09-22"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Exor will große Firmen aufbauen, die lange Bestand haben.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.exor.com/pages/exor/profile",
+    "titel": "Profile | EXOR",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Exor will bis März 2027 eigene Aktien für bis zu 500 Mio. € zurückkaufen.",
+   "bereich": "finanzen",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/exor-press-release-h1-2026-161200146.html",
+    "titel": "EXOR Press Release - H1 2026 Results",
+    "datum": "2026-09-22"
+   }
+  },
+  {
+   "was": "Exor sieht sich gut aufgestellt, um große neue Investitionen zu machen. Ein festes Ziel ist nicht genannt.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/exor-press-release-fy2025-results-203300654.html",
+    "titel": "EXOR Press Release - FY2025 Results",
+    "datum": "2026-03-23"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie denkt langfristig: Unternehmergeist und Disziplin beim Geld gehören zusammen. Die Firmen arbeiten selbstständig.",
+  "quelle": {
+   "url": "https://www.exor.com/pages/exor/profile",
+   "titel": "Profile | EXOR",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen stimmen (Stand 30. Juni 2026). Exor gehört der Familie nur mehrheitlich, ein Teil gehört anderen Aktionären. Darum stehen die Werte der Beteiligungen nur im Text; die Prozente sind Anteile von Exor. Tausch Institut Mérieux gegen bioMérieux: für Dezember 2026 geplant. Ein Anriss bei boursier.com meldet, dass Exor am 18.12.2026 die Schwelle von 5 % bei bioMérieux überschritten hat. Das spricht für den Abschluss, die Seite selbst war aber gesperrt. Neue Zeile bioMérieux ergänzt.",
+  "gestrichen": [
+   "Alle Beträge (Werte gehören Exor, nicht allein der Familie)",
+   "Institut Mérieux: Satz zum Tausch (steht jetzt mit eigener Quelle bei bioMérieux)"
+  ]
+ }
+}

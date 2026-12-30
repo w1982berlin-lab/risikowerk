@@ -1,0 +1,134 @@
+{
+ "id": "hermes",
+ "name": "Hermès (Dumas u. a.)",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für die Luxusmarke Hermès. Axel Dumas führt den Konzern (Executive Chairman). Die Familie bündelt ihre Aktien in der Holding H51, privates Geld im Family Office Krefeld.",
+ "land": "FR",
+ "firma": "Hermès International / H51 / Krefeld",
+ "investitionen": [
+  {
+   "name": "Hermès International",
+   "ticker": "RMS.PA",
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "H51, H2 und weitere Mitglieder der Familie",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 66.7,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familie hält zusammen 66,7 % der Aktien von Hermès. Allein die Holding H51 hat 54,3 %.",
+   "quelle": {
+    "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf",
+    "titel": "Hermès International: 2025 Universal Registration Document",
+    "datum": "2026-03-20"
+   }
+  },
+  {
+   "name": "Krefeld (Family Office der Familie)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Mitglieder der Familie Hermès",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2024-12-12",
+   "aktion": "unklar",
+   "text": "Krefeld entstand 2022 aus acht Family Offices und Anlagefirmen verschiedener Familienzweige. Es legt das private Geld seiner Geldgeber an und sagt wenig über seine Pläne.",
+   "quelle": {
+    "url": "https://www.insurancejournal.com/news/international/2024/12/12/804525.htm",
+    "titel": "Hermes Family in Talks to Invest in French Insurer Albingia",
+    "datum": "2024-12-12"
+   }
+  },
+  {
+   "name": "Albingia (Versicherung für Firmen)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Krefeld Invest (Family Office)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-05-13",
+   "aktion": "unklar",
+   "text": "Krefeld gehörte im Dezember 2024 zur Käufergruppe für den Versicherer Albingia, geführt von der Familie Chamoin. Laut Reuters war der Verkauf an die Gruppe im Mai 2025 fertig; Krefeld wird dort nicht extra genannt. Wie viel Krefeld hält, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.insurancejournal.com/news/international/2024/12/12/804525.htm",
+    "titel": "Hermes Family in Talks to Invest in French Insurer Albingia",
+    "datum": "2024-12-12"
+   }
+  },
+  {
+   "name": "Neue Werkstätten und Läden von Hermès",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "sonstiges",
+   "ueber": "Hermès International",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "neu",
+   "text": "Die Firma Hermès (nicht die Familie selbst) investierte 2025 rund 1,2 Milliarden Euro, davon 769 Millionen in Standorte und Läden und 226 Millionen in die Produktion.",
+   "quelle": {
+    "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf",
+    "titel": "Hermès International: 2025 Universal Registration Document",
+    "datum": "2026-03-20"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Hermès will im Schnitt jedes Jahr einen neuen Standort für die Produktion öffnen. Bis 2030 soll einer in Les Andelys in Frankreich dazukommen.",
+   "bereich": "luxus",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf",
+    "titel": "Hermès International: 2025 Universal Registration Document",
+    "datum": "2026-03-20"
+   }
+  },
+  {
+   "was": "Hermès will den eigenen Ausstoß an Treibhausgasen bis 2030 um 50,4 % gegenüber 2018 senken.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf",
+    "titel": "Hermès International: 2025 Universal Registration Document",
+    "datum": "2026-03-20"
+   }
+  },
+  {
+   "was": "Hermès will im eigenen Betrieb bis 2030 nur noch erneuerbare Energie nutzen.",
+   "bereich": "energie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf",
+    "titel": "Hermès International: 2025 Universal Registration Document",
+    "datum": "2026-03-20"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Hermès will unabhängig bleiben. Grundlage dafür ist laut Jahresbericht der starke Anteil der Familie. Der größte Teil der Produktion soll in Frankreich bleiben.",
+  "quelle": {
+   "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf",
+   "titel": "Hermès International: 2025 Universal Registration Document",
+   "datum": "2026-03-20"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die Anteile (66,7 % und 54,3 %) sind Anteile am Kapital und stehen im Jahresbericht. Albingia: Der Abschluss ist mit einer Reuters-Meldung vom 14.05.2025 (Boursorama) belegt, sie nennt Krefeld aber nicht einzeln. Beim Werkstatt-Ziel steht im Bericht nicht „in Frankreich“. Die Strategie ist jetzt mit dem Jahresbericht belegt.",
+  "gestrichen": [
+   "Strategie: Der Satz zur Unabhängigkeit stand nicht im angegebenen Artikel; neu geschrieben mit dem Jahresbericht."
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "scripps",
+ "name": "Scripps",
+ "stand": "2026-12-30",
+ "rolle": "Nachkommen des Zeitungsgründers E.W. Scripps. Sie kontrollieren gemeinsam den Fernsehkonzern E.W. Scripps Company über einen Stimmrechtsvertrag. Mitglieder der Familie sitzen im Verwaltungsrat.",
+ "land": "US",
+ "firma": "The E.W. Scripps Company",
+ "investitionen": [
+  {
+   "name": "E.W. Scripps Company, stimmberechtigte Aktien",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familienmitglieder mit gemeinsamem Stimmrechtsvertrag",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-31",
+   "aktion": "gehalten",
+   "text": "Die Familie hält 11.130.723 stimmberechtigte Stammaktien, das sind 93,3 Prozent dieser Klasse. Damit kontrolliert sie den Fernsehkonzern. Das ist nicht ihr Anteil am ganzen Unternehmen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/832428/000119312526116733/ssp-20260319.htm",
+    "titel": "The E.W. Scripps Company: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-20"
+   }
+  },
+  {
+   "name": "E.W. Scripps Company, Klasse-A-Aktien",
+   "ticker": "SSP",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familienmitglieder mit gemeinsamem Stimmrechtsvertrag",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-31",
+   "aktion": "gehalten",
+   "text": "Die Familie hält 11.420.808 Klasse-A-Aktien, das sind 14,8 Prozent dieser an der Börse gehandelten Klasse.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/832428/000119312526116733/ssp-20260319.htm",
+    "titel": "The E.W. Scripps Company: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-20"
+   }
+  },
+  {
+   "name": "Fernsehsender WFTX in Fort Myers",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "E.W. Scripps Company (von der Familie kontrolliert)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-02",
+   "aktion": "verkauft",
+   "text": "Der Konzern verkaufte den Sender für 40 Millionen Dollar an Sun Broadcasting. Das Geld bekam der Konzern, nicht die Familie.",
+   "quelle": {
+    "url": "https://scripps.com/press-releases/scripps-completes-sale-of-wftx-in-fort-myers-naples-to-sun-broadcasting/",
+    "titel": "Scripps completes sale of WFTX to Sun Broadcasting",
+    "datum": "2026-03-02"
+   }
+  },
+  {
+   "name": "Adam R. Scripps Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Adam R. Scripps Foundation (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die von der Familie geführte Stiftung hat nach eigenen Angaben 943 Zuschüsse mit zusammen 105.900.000 Dollar vergeben. Das ist die Summe über alle Jahre, kein Betrag für ein Jahr.",
+   "quelle": {
+    "url": "https://adamrscrippsfoundation.org/",
+    "titel": "Adam R. Scripps Foundation",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Scripps Family Impact Fund",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Scripps Family Impact Fund (Fonds von Nachkommen des Gründers)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2020-05-21",
+   "aktion": "unklar",
+   "text": "Nachkommen des Gründers haben diesen privaten Spendenfonds 2018 gestartet. Im Mai 2020 kündigte er 1,6 Millionen Dollar an: für Beschäftigte des Konzerns, Tafeln und medizinische Forschung.",
+   "quelle": {
+    "url": "https://scripps.com/press-releases/scripps-family-fund-donation/",
+    "titel": "Scripps Family Impact Fund donation (E.W. Scripps)",
+    "datum": "2020-05-21"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der von der Familie kontrollierte Konzern will seinen jährlichen Betriebsgewinn (EBITDA) bis 2028 um 125 bis 150 Millionen Dollar steigern.",
+   "bereich": "medien",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://finance.yahoo.com/media-advertising/articles/scripps-reports-q3-2026-financial-211500975.html",
+    "titel": "Scripps reports Q3 2026 financial results",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "was": "Die Familienstiftung will Tierschutz, Bildung, Gesundheit, die Gemeinschaft vor Ort und Hilfe zur Selbsthilfe fördern.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://adamrscrippsfoundation.org/",
+    "titel": "Adam R. Scripps Foundation",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie stimmt als Gruppe ab und behält so die Kontrolle über den Konzern. Der Vertrag dafür gilt bis Oktober 2032 und kann um zehn Jahre verlängert werden.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/832428/000119312526116733/ssp-20260319.htm",
+   "titel": "The E.W. Scripps Company: Einladung zur Hauptversammlung 2026 (SEC)",
+   "datum": "2026-03-20"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Aktienzahlen stimmen. 93,3 % gelten nur für die stimmberechtigten Aktien, 14,8 % nur für die Klasse A; ein Anteil am ganzen Konzern ist nicht genannt, das Feld bleibt leer. Der Verkauf von WFTX ist abgeschlossen (02.03.2026). Adam R. Scripps Foundation: 105,9 Millionen sind die Summe über alle Jahre. Der Jahresbericht 2025 nennt 41 Millionen Dollar Förderung, daneben 24 Millionen für berichtende Vereine; was davon bezahlt ist, bleibt unklar.",
+  "gestrichen": [
+   "Betrag 105.900.000 Dollar: Summe über alle Jahre, jetzt nur im Text",
+   "Betrag 1.600.000 Dollar (Impact Fund): angekündigt, ein Teil sollte erst später fließen",
+   "Impact Fund: Bereich Medien, das Geld ging an Hilfe und Forschung"
+  ]
+ }
+}

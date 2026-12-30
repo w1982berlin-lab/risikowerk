@@ -1,0 +1,269 @@
+{
+ "id": "luksic",
+ "name": "Luksic",
+ "stand": "2026-12-30",
+ "rolle": "Chilenische Familie mit Kupfer, Banken, Bier und Schiffen. Jean-Paul Luksic leitet den Kupfer-Konzern Antofagasta; die übrigen Firmen liegen in der Holding Quiñenco",
+ "land": "CL",
+ "firma": "Quiñenco / Antofagasta plc",
+ "investitionen": [
+  {
+   "name": "Quiñenco (Familien-Holding)",
+   "ticker": "QUINENCO.SN",
+   "bereich": "finanzen",
+   "land": "CL",
+   "art": "aktie",
+   "ueber": "Familie Luksic",
+   "betrag": null,
+   "waehrung": "CLP",
+   "anteil_prozent": 82.9,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familie Luksic hält 82,9 % der Holding Quiñenco. Darin liegen Banken, Bier, Schiffe, Häfen und Tankstellen.",
+   "quelle": {
+    "url": "https://www.quinenco.cl/wp-content/uploads/2026/08/Quinenco-2025-Integrated-Annual-Report.pdf",
+    "titel": "Quiñenco: Integrated Annual Report 2025",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "name": "Antofagasta plc (Kupfer)",
+   "ticker": "ANTO.L",
+   "bereich": "rohstoffe",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Metalinvest und Kupferberg (E. Abaroa Foundation)",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": 60.66,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Zwei Firmen der E. Abaroa Stiftung, an der Mitglieder der Familie Luksic beteiligt sind, halten zusammen rund 60,66 % der Stamm-Aktien des Kupfer-Konzerns Antofagasta.",
+   "quelle": {
+    "url": "https://www.antofagasta.co.uk/media/4905/49913-antofagasta-ar25-web-ready.pdf",
+    "titel": "Antofagasta plc: Annual Report 2025",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "name": "Banco de Chile",
+   "ticker": "BCH",
+   "bereich": "finanzen",
+   "land": "CL",
+   "art": "aktie",
+   "ueber": "Quiñenco und Citigroup über LQIF",
+   "betrag": null,
+   "waehrung": "CLP",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-30",
+   "aktion": "unklar",
+   "text": "Die gemeinsame Firma LQIF hat rund 51 % der Stimmen bei der Banco de Chile. LQIF gehört je zur Hälfte Quiñenco und Citigroup.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1161125/000121390026050243/ea0283244-20f_bancode.htm",
+    "titel": "Banco de Chile: Form 20-F für 2025",
+    "datum": "2026-04-30"
+   }
+  },
+  {
+   "name": "CCU (Bier und Getränke)",
+   "ticker": "CCU",
+   "bereich": "konsum",
+   "land": "CL",
+   "art": "aktie",
+   "ueber": "Quiñenco und Heineken über IRSA",
+   "betrag": null,
+   "waehrung": "CLP",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-29",
+   "aktion": "unklar",
+   "text": "Die gemeinsame Firma IRSA hält 65,87 % des Getränke-Konzerns CCU. IRSA gehört je zur Hälfte Quiñenco und Heineken.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/888746/000129281426002680/ccuform20f_2025.htm",
+    "titel": "CCU: Form 20-F für 2025",
+    "datum": "2026-04-29"
+   }
+  },
+  {
+   "name": "Hapag-Lloyd (Container-Schiffe)",
+   "ticker": "HLAG.DE",
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "CSAV (gehört zu Quiñenco)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Reederei-Holding CSAV, die Quiñenco kontrolliert, hält 30,0 % der deutschen Reederei Hapag-Lloyd.",
+   "quelle": {
+    "url": "https://www.quinenco.cl/wp-content/uploads/2026/11/Quinenco-Presentation-November-2026.pdf",
+    "titel": "Quiñenco: Presentation November 2026",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "SM SAAM (Schlepper, Luftfracht)",
+   "ticker": "SMSAAM.SN",
+   "bereich": "verkehr",
+   "land": "CL",
+   "art": "aktie",
+   "ueber": "Quiñenco",
+   "betrag": null,
+   "waehrung": "CLP",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Quiñenco hält 66,0 % von SM SAAM. Die Firma arbeitet mit Hafen-Schleppern und Luftfracht.",
+   "quelle": {
+    "url": "https://www.quinenco.cl/wp-content/uploads/2026/11/Quinenco-Presentation-November-2026.pdf",
+    "titel": "Quiñenco: Presentation November 2026",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "Enex (Tankstellen)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "CL",
+   "art": "firma",
+   "ueber": "Quiñenco",
+   "betrag": null,
+   "waehrung": "CLP",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Die Tankstellen-Firma Enex gehört Quiñenco zu 100 %.",
+   "quelle": {
+    "url": "https://www.quinenco.cl/wp-content/uploads/2026/11/Quinenco-Presentation-November-2026.pdf",
+    "titel": "Quiñenco: Presentation November 2026",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "Nexans (Kabel)",
+   "ticker": "NEX.PA",
+   "bereich": "industrie",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Quiñenco",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-24",
+   "aktion": "reduziert",
+   "text": "Quiñenco senkte den Anteil am Kabel-Hersteller Nexans seit 2023 in vier Schritten von 28,8 % auf rund 4 %. Der letzte Verkauf im Februar 2026 brachte 310 Millionen Dollar.",
+   "quelle": {
+    "url": "https://www.latercera.com/pulso/noticia/tras-ventas-en-nexans-que-trama-luksic-con-tanto-dinero-en-caja/",
+    "titel": "Tras ventas en Nexans: ¿qué trama Luksic con tanto dinero en caja?",
+    "datum": "2026-03-01"
+   }
+  },
+  {
+   "name": "Buenaventura (Gold, Silber, Kupfer in Peru)",
+   "ticker": "BVN",
+   "bereich": "rohstoffe",
+   "land": "PE",
+   "art": "aktie",
+   "ueber": "Antofagasta plc",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Antofagasta hält 18,94 % der peruanischen Bergbau-Firma Buenaventura.",
+   "quelle": {
+    "url": "https://www.antofagasta.co.uk/media/4905/49913-antofagasta-ar25-web-ready.pdf",
+    "titel": "Antofagasta plc: Annual Report 2025",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "name": "Teletón (Hilfe für Kinder mit Behinderung)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "CL",
+   "art": "spende",
+   "ueber": "Stiftung der Familie Luksic",
+   "betrag": 2000000000,
+   "waehrung": "CLP",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-07",
+   "aktion": "neu",
+   "text": "Die Familie Luksic spendete über ihre Stiftung im November 2026 2 Milliarden chilenische Pesos an die Spenden-Aktion Teletón.",
+   "quelle": {
+    "url": "https://www.24horas.cl/tendencias/espectaculos/millonaria-donacion-luksic-don-francisco-teleton",
+    "titel": "La millonaria donación de los Luksic que emocionó a Don Francisco en Teletón 2026",
+    "datum": "2026-11-07"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der Ausbau der Kupfer-Mine Centinela für 4,4 Milliarden Dollar soll 2027 fertig sein und 144.000 Tonnen Kupfer im Jahr mehr bringen.",
+   "bereich": "rohstoffe",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.antofagasta.co.uk/media/4905/49913-antofagasta-ar25-web-ready.pdf",
+    "titel": "Antofagasta plc: Annual Report 2025",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "was": "Antofagasta will bis 2028 kein Wasser mehr aus dem Salzsee in der Wüste holen.",
+   "bereich": "klima",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.antofagasta.co.uk/media/4903/antofagasta-sustainability-report-2025.pdf",
+    "titel": "Antofagasta plc: Sustainability Report 2025",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "was": "Antofagasta will bis 2035 halb so viele Treibhausgase ausstoßen wie 2020 und bis 2050 klimaneutral sein.",
+   "bereich": "klima",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://www.antofagasta.co.uk/media/4905/49913-antofagasta-ar25-web-ready.pdf",
+    "titel": "Antofagasta plc: Annual Report 2025",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "was": "In Los Volcanes (Chile) plant Antofagasta Probe-Bohrungen nach Kupfer für 250 Millionen Dollar. Sie könnten im Januar 2028 beginnen; die Umwelt-Behörde prüft noch.",
+   "bereich": "rohstoffe",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.riotimesonline.com/antofagasta-minerals-los-volcanes-copper-drilling-plan/",
+    "titel": "Chile Copper Miner Plans US$250M Drilling",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "was": "Hapag-Lloyd will bis 2030 ein Drittel weniger Treibhausgase ausstoßen und 2045 klimaneutral sein.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.quinenco.cl/wp-content/uploads/2026/08/Quinenco-2025-Integrated-Annual-Report.pdf",
+    "titel": "Quiñenco: Integrated Annual Report 2025",
+    "datum": "2025-12-31"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Quiñenco verkaufte fast alle Nexans-Aktien und sammelte viel Geld an: Im September 2025 lagen mehr als 2 Milliarden Dollar in der Kasse.",
+  "quelle": {
+   "url": "https://www.latercera.com/pulso/noticia/tras-ventas-en-nexans-que-trama-luksic-con-tanto-dinero-en-caja/",
+   "titel": "Tras ventas en Nexans: ¿qué trama Luksic con tanto dinero en caja?",
+   "datum": "2026-03-01"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet außer Mining.com (Seite gesperrt, durch den Jahresbericht von Antofagasta ersetzt). Nexans: von 28,8 % auf rund 4 % stimmt (die Zeitung nennt 4,1 %). Antofagasta: 60,66 % der Stamm-Aktien liegen bei zwei Firmen einer Stiftung, nicht direkt bei der Familie. Banco de Chile, CCU, Hapag-Lloyd, SM SAAM und Buenaventura sind Anteile der Firmen.",
+  "gestrichen": [
+   "Strategie: „Anfang 2026“ für die 2 Milliarden Dollar; richtig ist September 2025",
+   "Strategie: „teilt sich Firmen gern mit starken Partnern“ stand nicht in der Quelle"
+  ]
+ }
+}

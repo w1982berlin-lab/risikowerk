@@ -28,6 +28,7 @@ import urllib.error
 import urllib.request
 
 import daten
+import forschung
 from daten import lies_json, schreib_json
 
 ORDNER = daten.ORDNER
@@ -1407,7 +1408,7 @@ def _karte_svg(karte):
 
 
 CSS = r"""
-:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#0071e3;--blau-hover:#0077ed;
+:root{--bg:#f5f5f7;--flaeche:#ffffff;--text:#1d1d1f;--text2:#6e6e73;--linie:#d2d2d7;--blau:#1f5fa8;--blau-hover:#0077ed;
 --gruen:#1d8a3a;--rot:#d70015;--orange:#b25000;--zart:#f0f0f2;
 --gruen-text:#17762f;--link-grau:#0066cc;
 --schatten:0 2px 12px rgba(0,0,0,.06);
@@ -1547,7 +1548,7 @@ stroke-linejoin:round;pointer-events:none}
 .rr{display:grid;grid-template-columns:24px minmax(0,210px) minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:13px;padding:4px 8px;cursor:pointer;
 border-radius:8px;transition:background .2s;font-variant-numeric:tabular-nums}
 .rr:hover{background:var(--bg)}
-.rr.sel{background:rgba(0,113,227,.07)}
+.rr.sel{background:rgba(31,95,168,.07)}
 .rr .rn{font-size:12px;color:var(--text2);text-align:right}
 .rr .rl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rr .rb{height:8px;background:var(--zart);position:relative;border-radius:4px}
@@ -1579,7 +1580,7 @@ table.laender td.leer{color:var(--text2)}
 table.laender td.ungeprueft{color:var(--orange);font-style:italic}
 table.laender tbody tr:hover td{background:#fafafc}
 table.laender tr.eu td{background:var(--bg);color:var(--text);font-weight:600}
-table.laender tr.sel td{background:rgba(0,113,227,.07)}
+table.laender tr.sel td{background:rgba(31,95,168,.07)}
 .landlink{color:var(--text);text-decoration:none}
 .landlink:hover{color:var(--blau)}
 .fussnote{font-size:13px;color:var(--text2);margin:16px 4px 0;line-height:1.6;max-width:900px}
@@ -1628,7 +1629,7 @@ const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll
 const tip=$('#tip'), LEER='url(#leer)';
 const LEER_K='repeating-linear-gradient(45deg,#e8e8ed 0 3px,#aeaeb2 3px 4px)', UNGEPR_K='repeating-linear-gradient(45deg,#fbeee3 0 3px,#d9a37a 3px 5px)';
 // Mitte/Anfang etwas dunkler als #e8e8ed (Länder ohne Abdeckung), damit jedes erfasste Land erkennbar bleibt
-const DIV=['#d70015','#d2d2d7','#1d8a3a'], SEQ=['#d3dfee','#0071e3'];
+const DIV=['#d70015','#d2d2d7','#1d8a3a'], SEQ=['#d3dfee','#1f5fa8'];
 function hex(c){return [1,3,5].map(i=>parseInt(c.substr(i,2),16));}
 function mix(a,b,t){const x=hex(a),y=hex(b);return '#'+x.map((v,i)=>Math.round(v+(y[i]-v)*t).toString(16).padStart(2,'0')).join('');}
 function skala(st,t){t=Math.max(0,Math.min(1,t));const n=st.length-1,i=Math.min(n-1,Math.floor(t*n));return mix(st[i],st[i+1],t*n-i);}
@@ -1697,7 +1698,7 @@ karte.addEventListener('mousemove',ev=>{const p=ev.target.closest('.land');if(!p
   if(!w)t+='keine Daten';else{t+=`<b>${esc(w.t)}</b> ${esc(ebene.einheit)}`;
     if(w.u)t+='\n⚠ ungeprüft – zählt noch nicht';else if(r[i])t+=`\nPlatz ${r[i]} von ${n}`;
     if(ebene.eu)t+=` · EU ${esc(ebene.eu.t)}`;t+=`\n<span style="color:#6e6e73">${esc(w.q)}${w.p?' · '+esc(w.p):''}</span>`;}
-  zeigeTip(t+'\n<span style="color:#0071e3">Klick = Steckbrief</span>',ev);});
+  zeigeTip(t+'\n<span style="color:#1f5fa8">Klick = Steckbrief</span>',ev);});
 karte.addEventListener('mouseleave',versteckeTip);
 karte.addEventListener('click',ev=>{const p=ev.target.closest('.land');if(p)waehle(p.dataset.iso,false);});
 $('#rangliste').addEventListener('click',ev=>{const r=ev.target.closest('.rr[data-iso]');if(r)waehle(r.dataset.iso,false);});
@@ -1773,12 +1774,12 @@ def baue_seite(statistik, recherche, karte, warnungen=None, heute=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RisikoWerk · Länder-Radar Europa</title>
-<style>{CSS}</style>
+<style>{CSS}{forschung.STIL}</style>
 </head>
 <body>
 <header class="kopfleiste"><div class="in">
  <a class="marke" href="start.html">RisikoWerk</a>
- <nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html" aria-current="page">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="../agenten/zentrale.html">Agenten-Zentrale</a><a href="../erklaerung.html">So funktioniert's</a></nav>
+ <nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html" aria-current="page">Länder-Radar</a><a href="firmen.html">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="familien.html">Familien-Radar</a><a href="../agenten/zentrale.html">Agenten-Zentrale</a><a href="../erklaerung.html">So funktioniert's</a></nav>
 </div></header>
 <div class="wrap">
 <div class="top">

@@ -1,0 +1,164 @@
+{
+ "id": "mittal",
+ "name": "Mittal",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter dem Stahlkonzern ArcelorMittal. Lakshmi N. Mittal ist Executive Chairman, Aditya Mittal ist Vorstandschef (CEO).",
+ "land": "IN",
+ "firma": "ArcelorMittal",
+ "investitionen": [
+  {
+   "name": "ArcelorMittal (Stahl)",
+   "ticker": "MT",
+   "bereich": "industrie",
+   "land": "LU",
+   "art": "aktie",
+   "ueber": "Familien-Trust (HSBC Trustee) über Nuavam und Lumen Investments",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 43.03,
+   "stichtag": "2026-11-30",
+   "aktion": "unklar",
+   "text": "Der Familien-Trust hält 43,03 % der Aktien und 44,55 % der Stimmen. Direkt gehaltene Aktien von Lakshmi und Usha Mittal sind darin nicht enthalten.",
+   "quelle": {
+    "url": "https://corporate.arcelormittal.com/investors/corporate-governance/shareholding-structure",
+    "titel": "ArcelorMittal: Shareholding structure",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Rajasthan Royals (Kricket)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Familie Mittal über Westview (Aditya Mittal)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 78,
+   "stichtag": "2026-12-23",
+   "aktion": "neu",
+   "text": "Der Kauf wurde am 23. Dezember 2026 als fertig gemeldet. Alle drei Teams (Indien, Südafrika, Karibik) wurden mit 1,65 Milliarden Dollar bewertet. Laut Economic Times hält die Familie Mittal 78 % am Klub. Westview wollte diese Zahl nicht bestätigen.",
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/news/sports/cricket/aditya-mittal-led-westview-to-hold-78-stake-in-rajasthan-royals/articleshow/137004093.cms",
+    "titel": "Aditya Mittal-led Westview to hold 78% stake in Rajasthan Royals",
+    "datum": "2026-12-24"
+   }
+  },
+  {
+   "name": "HMEL (Raffinerie in Bathinda)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "Mittal Energy Investments (Lakshmi N. Mittal)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Mittal Energy Investments und der Staatskonzern Hindustan Petroleum halten je knapp 49 % an der Raffinerie-Firma HMEL.",
+   "quelle": {
+    "url": "https://www.hmel.in/about-us",
+    "titel": "About HMEL",
+    "datum": "2025-07-11"
+   }
+  },
+  {
+   "name": "Elektro-Stahlofen in Dünkirchen",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "ArcelorMittal",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-10",
+   "aktion": "unklar",
+   "text": "ArcelorMittal baut für 1,3 Milliarden Euro einen Elektro-Ofen für 2 Millionen Tonnen Stahl im Jahr. Die Hälfte wird über staatlich geregelte Energiespar-Zertifikate gefördert. Den Rest zahlt die Firma, nicht die Familie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/arcelormittal-confirms-construction-electric-arc-112300099.html",
+    "titel": "ArcelorMittal confirms construction of electric arc furnace in Dunkirk",
+    "datum": "2026-02-10"
+   }
+  },
+  {
+   "name": "Ausbau des Stahlwerks Hazira",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "IN",
+   "art": "firma",
+   "ueber": "AM/NS India (ArcelorMittal mit Nippon Steel)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-21",
+   "aktion": "unklar",
+   "text": "Die gemeinsame Firma mit Nippon Steel baut das Werk Hazira von 9 auf 15 Millionen Tonnen aus und gibt dafür 600 Milliarden Rupien (60.000 Crore) aus. Es ist Geld der Firma.",
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/arcelormittal-nippon-steel-target-25-30-of-indias-automotive-steel-market-by-2030/articleshow/136911591.cms",
+    "titel": "ArcelorMittal Nippon Steel target 25-30% of India's automotive steel market by 2030",
+    "datum": "2026-12-21"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der neue Elektro-Ofen in Dünkirchen soll 2029 starten.",
+   "bereich": "klima",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/arcelormittal-confirms-construction-electric-arc-112300099.html",
+    "titel": "ArcelorMittal confirms construction of electric arc furnace in Dunkirk",
+    "datum": "2026-02-10"
+   }
+  },
+  {
+   "was": "AM/NS India will bis 2030 rund 25 bis 30 % des Auto-Stahls in Indien liefern.",
+   "bereich": "industrie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/arcelormittal-nippon-steel-target-25-30-of-indias-automotive-steel-market-by-2030/articleshow/136911591.cms",
+    "titel": "ArcelorMittal Nippon Steel target 25-30% of India's automotive steel market by 2030",
+    "datum": "2026-12-21"
+   }
+  },
+  {
+   "was": "ArcelorMittal will bis 2030 je Tonne Stahl bis zu 10 % weniger CO2 ausstoßen als 2018.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.steelorbis.com/steel-news/latest-news/arcelormittal-maintains-net-zero-2050-target-despite-cost-challenges-1450746.htm",
+    "titel": "ArcelorMittal maintains net-zero 2050 target despite cost challenges",
+    "datum": "2026-04-29"
+   }
+  },
+  {
+   "was": "ArcelorMittal will bis 2050 klimaneutral sein (netto null CO2).",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://www.steelorbis.com/steel-news/latest-news/arcelormittal-maintains-net-zero-2050-target-despite-cost-challenges-1450746.htm",
+    "titel": "ArcelorMittal maintains net-zero 2050 target despite cost challenges",
+    "datum": "2026-04-29"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "ArcelorMittal baut mehr Elektro-Öfen und eigene erneuerbare Energie, gibt für den Umbau aber nur vorsichtig Geld aus. 1,6 Gigawatt grüner Strom laufen schon.",
+  "quelle": {
+   "url": "https://www.steelorbis.com/steel-news/latest-news/arcelormittal-maintains-net-zero-2050-target-despite-cost-challenges-1450746.htm",
+   "titel": "ArcelorMittal maintains net-zero 2050 target despite cost challenges",
+   "datum": "2026-04-29"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. ArcelorMittal: 43,03 % der Aktien und 44,55 % der Stimmen am 30.11.2026 bestätigt. Rajasthan Royals: Der Kauf ist fertig. Die 78 % beziehen sich auf den Klub, nicht auf Westview; Economic Times beruft sich auf informierte Personen, im Mai waren rund 75 % geplant. Käufer waren laut Presse zwei getrennte Firmen: Westview Cricket (Mittal) und Poonawalla Sports and Fitness. HMEL: Die Firma schreibt nur „close to a 49% stake“, deshalb keine genaue Prozentzahl. Dünkirchen: 50 % Förderung ergänzt.",
+  "gestrichen": [
+   "HMEL: 49 % als genaue Zahl",
+   "Dünkirchen: „Das zahlt die Firma“ (die Hälfte ist gefördert)"
+  ]
+ }
+}

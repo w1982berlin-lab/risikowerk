@@ -1,0 +1,161 @@
+{
+ "id": "cathy",
+ "name": "Cathy",
+ "stand": "2026-12-30",
+ "rolle": "Gründer-Familie der Restaurant-Kette Chick-fil-A. Andrew Cathy, Enkel des Gründers, ist seit etwa fünf Jahren der Chef.",
+ "land": "US",
+ "firma": "Chick-fil-A",
+ "investitionen": [
+  {
+   "name": "Chick-fil-A (Hähnchen-Restaurants)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Cathy",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-05",
+   "aktion": "unklar",
+   "text": "Die Kette gehört der Familie. 2025 nahm sie 10,3 Milliarden Dollar ein und verdiente 1,05 Milliarden. Sie hat etwa 3.000 Restaurants.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+    "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "name": "Neue Restaurants in Kanada, Singapur und Großbritannien",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Chick-fil-A",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-05",
+   "aktion": "unklar",
+   "text": "Chick-fil-A öffnete 2025 insgesamt 179 Restaurants und ist auch in Kanada, Singapur und Großbritannien. Eine Summe für das Ausland nennt die Quelle nicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+    "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "name": "Red Wagon Ventures (neue Geschäfts-Ideen)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Chick-fil-A",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-05",
+   "aktion": "unklar",
+   "text": "Hier probiert die Firma Neues aus: das Getränke-Café Daybright und den Handwerker-Dienst Acrew. Auch Käufe von Familien-Firmen ohne Nachfolger sind möglich.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+    "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "name": "Trilith (Film-Studios und Stadt bei Atlanta)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "River’s Rock Trust (Dan Cathy und Familie)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-03-11",
+   "aktion": "unklar",
+   "text": "Der Trust der Familie kaufte 2020 den Anteil von Pinewood an den Studios und der Stadt daneben. Dort dreht Marvel Filme. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://variety.com/2022/film/news/marvel-trilith-town-georgia-1235194027/",
+    "titel": "Is Trilith, a ‘Company Town’ for Marvel’s Georgia Production Workers, the Template for Future Cities?",
+    "datum": "2022-03-11"
+   }
+  },
+  {
+   "name": "WinShape Foundation",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Familie Cathy",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die christliche Stiftung wurde 1984 vom Gründer-Paar geschaffen und lebt von Spenden der Familie. Sie hilft Studenten, Kindern und Pflege-Familien. Eine Summe nennt sie nicht.",
+   "quelle": {
+    "url": "https://winshape.org/about/",
+    "titel": "WinShape Foundation: About WinShape",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Chick-fil-A soll in Familien-Hand bleiben. Ein Börsengang ist nicht geplant.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+    "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "was": "Die Kette will im Ausland weiter wachsen, aber vorsichtig und gut geplant.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+    "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "was": "Red Wagon Ventures ist offen dafür, Familien-Firmen ohne Nachfolger zu kaufen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+    "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "was": "Chick-fil-A will im Drive-in keine KI-Stimme einsetzen, weil Gastfreundschaft von Menschen kommen soll.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+    "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+    "datum": "2026-10-05"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Andrew Cathy sagt, die Familie könne für ein Vierteljahrhundert planen statt nur für ein Quartal. Sie will kein fremdes Geld und wächst vorsichtig.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/small-business/articles/chick-fil-ceo-andrew-cathy-111909319.html",
+   "titel": "Chick-fil-A CEO Andrew Cathy rules out IPO, eyes global growth",
+   "datum": "2026-10-05"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen gefunden. Viele Zeilen stützen sich auf einen einzigen Bericht (Quartz nach einem CNBC-Gespräch, 05.10.2026). Trilith: Die Quelle ist von 2022, ein neuerer Stand wurde nicht geprüft.",
+  "gestrichen": []
+ }
+}

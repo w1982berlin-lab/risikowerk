@@ -1,0 +1,221 @@
+{
+ "id": "rothschild",
+ "name": "Rothschild",
+ "stand": "2026-12-30",
+ "rolle": "Alte Banken-Familie mit mehreren getrennten Zweigen, die nicht gemeinsam anlegen. Ariane de Rothschild steht für Edmond de Rothschild, Hannah Rothschild sitzt im Verwaltungsrat von RIT.",
+ "land": "FR",
+ "firma": "Rothschild & Co / Edmond de Rothschild / RIT Capital Partners (getrennt)",
+ "investitionen": [
+  {
+   "name": "Rothschild & Co (Bank)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Zweig Paris/London, mit Partnern und weiteren Anlegern",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2023-09-12",
+   "aktion": "unklar",
+   "text": "Im September 2023 hielten die Holding Concordia und ihre Partner 88,74 % des Kapitals; danach ging die Bank von der Börse. Dazu gehören Familie, leitende Partner und befreundete Anleger. Der Anteil der Familie allein ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.rothschildandco.com/siteassets/publications/concordia/2023/en_pr_result_of_the_simplified_tender_offer_for_randcos_shares.pdf",
+    "titel": "Result of the simplified tender offer for Rothschild & Co's shares",
+    "datum": "2023-09-12"
+   }
+  },
+  {
+   "name": "Marcard, Stein & Co (Privatbank Hamburg, Kauf vereinbart)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Rothschild & Co (Zweig Paris/London)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-06-15",
+   "aktion": "unklar",
+   "text": "Rothschild & Co unterschrieb im Juni 2026 den Kauf von 100 % der Hamburger Bank. Behörden mussten noch zustimmen; der Abschluss ist nicht belegt, der Preis nicht genannt. Es zahlt die Bank, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.rothschildandco.com/en/newsroom/press-releases/2026/06/randco-to-acquire-marcard-steinandco-strengthening-growth-in-german-wealth-management/",
+    "titel": "Rothschild & Co to acquire Marcard, Stein & Co",
+    "datum": "2026-06-15"
+   }
+  },
+  {
+   "name": "Five Arrows (Beteiligungs-Fonds)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "FR",
+   "art": "fonds",
+   "ueber": "Rothschild & Co (Zweig Paris/London)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Five Arrows verwaltet mehr als 35 Milliarden Euro in Fonds für Firmen-Beteiligungen und Kredite. Das sind Fonds für viele Anleger; ein Anteil der Familie ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.rothschildandco.com/en/five-arrows/",
+    "titel": "Rothschild & Co: Five Arrows",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Edmond de Rothschild (Privatbank)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "Zweig Edmond de Rothschild (Genf)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 100,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Bank gehört zu 100 % der Familie. Ende 2025 verwaltete sie 198 Milliarden Franken. Das ist verwaltetes Geld, vor allem von Kunden, und nicht das Vermögen der Familie.",
+   "quelle": {
+    "url": "https://www.edmond-de-rothschild.com/en/who-we-are",
+    "titel": "Edmond de Rothschild: Who we are",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Caron (Parfüm)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Zweig Edmond de Rothschild (Genf)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-10",
+   "aktion": "unklar",
+   "text": "Die Parfüm-Marke von 1904 gehört seit 2018 diesem Familien-Zweig. 2026 eröffnete sie ihren ersten Laden in Monaco.",
+   "quelle": {
+    "url": "https://tribuca.net/a-monaco-edmond-de-rothschild-soffre-un-siege-entre-finance-et-art-de-vivre/",
+    "titel": "À Monaco, Edmond de Rothschild s'offre un siège entre finance et art de vivre",
+    "datum": "2026-09-10"
+   }
+  },
+  {
+   "name": "Weingüter der Gruppe Edmond de Rothschild",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Zweig Edmond de Rothschild (Genf)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-10",
+   "aktion": "unklar",
+   "text": "Die Gruppe macht Wein in Frankreich, Spanien, Neuseeland, Argentinien und Südafrika.",
+   "quelle": {
+    "url": "https://tribuca.net/a-monaco-edmond-de-rothschild-soffre-un-siege-entre-finance-et-art-de-vivre/",
+    "titel": "À Monaco, Edmond de Rothschild s'offre un siège entre finance et art de vivre",
+    "datum": "2026-09-10"
+   }
+  },
+  {
+   "name": "Domaine William Fèvre (Wein, Chablis, Kauf 2024)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Domaines Barons de Rothschild Lafite (Zweig Lafite)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2024-01-10",
+   "aktion": "unklar",
+   "text": "Der Lafite-Zweig kaufte im Januar 2024 das Weingut mit 70 Hektar von der Familie Pinault. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.bienpublic.com/economie/2024/01/10/bourgogne-le-domaine-fevre-passe-de-pinault-a-barons-de-rothschild-lafite",
+    "titel": "Le Domaine Fèvre passe de Pinault à Barons de Rothschild Lafite",
+    "datum": "2024-01-10"
+   }
+  },
+  {
+   "name": "Champagne Barons de Rothschild",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Drei Familien-Zweige gemeinsam",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-07-11",
+   "aktion": "unklar",
+   "text": "Drei Zweige der Familie gründeten die Champagner-Marke vor rund 20 Jahren zusammen. 2025 eröffneten sie einen neuen Wein-Keller in Vertus.",
+   "quelle": {
+    "url": "https://www.terredevins.com/actualites/regards-croises-sur-le-nouveau-chai-de-barons-de-rothschild-a-vertus",
+    "titel": "Regards croisés sur le nouveau chai de Barons de Rothschild à Vertus",
+    "datum": "2025-07-11"
+   }
+  },
+  {
+   "name": "RIT Capital Partners (Anlage-Firma)",
+   "ticker": "RCP.L",
+   "bereich": "finanzen",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Britischer Zweig (Gründer Lord Jacob Rothschild)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Die Familie Rothschild ist weiter der größte Aktionär der börsennotierten Anlage-Firma. Die Höhe ihres Anteils nennt der Bericht nicht.",
+   "quelle": {
+    "url": "https://www.ritcap.com/wp-content/uploads/2026/08/Half-Yearly-Report-to-June-2026.pdf",
+    "titel": "RIT Capital Partners: Half-Yearly Report to June 2026",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Rothschild & Co will das Geschäft mit reichen Kunden in Deutschland ausbauen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.rothschildandco.com/en/newsroom/press-releases/2026/06/randco-to-acquire-marcard-steinandco-strengthening-growth-in-german-wealth-management/",
+    "titel": "Rothschild & Co to acquire Marcard, Stein & Co",
+    "datum": "2026-06-15"
+   }
+  },
+  {
+   "was": "Rothschild & Co will mit seinen offenen Fonds helfen, dass die Welt bis 2050 klimaneutral wird.",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://www.rothschildandco.com/en/about-us/corporate-sustainability/",
+    "titel": "Rothschild & Co: Corporate Sustainability",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Es gibt keinen gemeinsamen Plan der ganzen Familie. Der Zweig Paris/London beschreibt für seine Bank ein langfristiges Denken und enge Bindung an die Eigentümer.",
+  "quelle": {
+   "url": "https://www.rothschildandco.com/en/about-us/corporate-governance/",
+   "titel": "Rothschild & Co: Governance",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Rothschild & Co: neuere Zahl gefunden, September 2023 statt Dezember 2022; eine noch neuere Zahl war nicht zu finden, weil die Bank nicht mehr an der Börse ist. Concordia und Partner sind nicht nur Familie. Marcard Stein: Vertrag vom 15. Juni 2026, im Juli beim Kartellamt angemeldet, keine Meldung über den Abschluss gefunden. William Fèvre: Kauf im Januar 2024 abgeschlossen, keine neuere Quelle; die Seite von Lafite war gesperrt. RIT: Halbjahres-Bericht 2026 bestätigt die Familie als größten Aktionär.",
+  "gestrichen": [
+   "Champagne Barons de Rothschild: „aufgestockt“ entfernt, ein neuer Keller ist kein höherer Anteil",
+   "Marcard Stein: „neu“ in „unklar“ geändert, weil der Abschluss nicht belegt ist",
+   "Rothschild & Co: alter Stand Dezember 2022 ersetzt"
+  ]
+ }
+}

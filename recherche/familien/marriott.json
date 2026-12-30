@@ -1,0 +1,158 @@
+{
+ "id": "marriott",
+ "name": "Marriott",
+ "stand": "2026-12-30",
+ "rolle": "Gründerfamilie des Hotel-Konzerns Marriott. David Marriott ist heute Chairman, sein Vater Bill Marriott ist Ehren-Chairman. Die Firma leitet ein Manager von außen.",
+ "land": "US",
+ "firma": "Marriott International",
+ "investitionen": [
+  {
+   "name": "Marriott International (Hotels)",
+   "ticker": "MAR",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familie Marriott und JWM Family Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 17.57,
+   "stichtag": "2026-03-01",
+   "aktion": "unklar",
+   "text": "Die Familie und ihre Firmen halten zusammen 17,57 % von Marriott. Doppelt gezählte Aktien sind schon abgezogen. Auch Aktien der Familien-Stiftung sind mitgezählt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm",
+    "titel": "Marriott International: Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Marriott-Hotels in Familien-Besitz",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "JWM Family Enterprises und Firmen einzelner Mitglieder",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familien-Firma JWM Family Enterprises hält (oder hielt 2025) Anteile an 18 Hotels, die der Konzern führt. Firmen von zwei weiteren Mitgliedern halten (oder hielten 2025) Mehrheiten an 13 Hotels der Marke Marriott.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm",
+    "titel": "Marriott International: Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-03-27"
+   }
+  },
+  {
+   "name": "Mayo Clinic (Krankenhaus in Rochester)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Zwei Marriott-Stiftungen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-06",
+   "aktion": "unklar",
+   "text": "Zwei Stiftungen der Familie geben der Mayo Clinic 100 Millionen Dollar für den Ausbau in Rochester. Das wurde im Februar 2026 gemeldet. Ob schon alles gezahlt ist, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.newswise.com/articles/marriott-foundations-give-100-million-to-mayo-clinic-for-healthcare-transformation",
+    "titel": "Marriott Foundations Give $100 Million to Mayo Clinic for Healthcare Transformation (Mayo Clinic)",
+    "datum": "2026-02-06"
+   }
+  },
+  {
+   "name": "J.W. Marriott, Jr. Institute (Universität Utah)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "J. Willard and Alice S. Marriott Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-04-18",
+   "aktion": "unklar",
+   "text": "Die Stiftung kündigte 2025 an, der Universität Utah 25 Millionen Dollar für ein neues Institut zu geben. Dort lernen Studenten Führung und Gastfreundschaft. Ob schon alles gezahlt ist, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/university-utah-announces-25-million-190000044.html",
+    "titel": "University of Utah Announces $25 Million Gift from The J. Willard and Alice S. Marriott Foundation",
+    "datum": "2025-04-18"
+   }
+  },
+  {
+   "name": "Children’s National (Kinder-Krankenhaus)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "J. Willard and Alice S. Marriott Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-19",
+   "aktion": "unklar",
+   "text": "Die Stiftung gibt 4 Millionen Dollar, damit Kinder und Jugendliche rund um Washington leichter seelische Hilfe bekommen. Das wurde im Oktober 2026 gemeldet. Ob schon alles gezahlt ist, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/marriott-foundation-invests-4-million-192500145.html",
+    "titel": "Marriott Foundation invests $4 million in Children’s National mental healthcare",
+    "datum": "2026-10-19"
+   }
+  },
+  {
+   "name": "Marriott-Stiftung: alle Ausgaben 2025",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "J. Willard and Alice S. Marriott Foundation",
+   "betrag": 61480281,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung gab 2025 insgesamt rund 61,5 Millionen Dollar für ihre Zwecke aus und besaß rund 442 Millionen Dollar. Teile der Spenden oben können darin enthalten sein.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/526068678",
+    "titel": "J Willard and Alice S Marriott Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will die Region Washington stärken und die Ursachen großer Probleme angehen.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.jwasmarriottfoundation.org/",
+    "titel": "The J. Willard and Alice S. Marriott Foundation – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Mit der Spende an das Kinder-Krankenhaus sollen mehr Kinder schneller seelische Hilfe bekommen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/marriott-foundation-invests-4-million-192500145.html",
+    "titel": "Marriott Foundation invests $4 million in Children’s National mental healthcare",
+    "datum": "2026-10-19"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 17,57 % und die Hotels stehen im Dokument der SEC; die 18 Hotels der Familien-Firma fehlten und sind ergänzt. Die drei Spenden (100, 25 und 4 Millionen Dollar) sind als Geschenk gemeldet, eine Zahlung ist nicht belegt; darum kein Betrag. Die Liste der gezahlten Spenden in der Steuer-Meldung 2025 war nicht lesbar.",
+  "gestrichen": [
+   "Mayo Clinic: Betrag 100 Mio. USD (Zahlung nicht belegt)",
+   "Universität Utah: Betrag 25 Mio. USD (Zahlung nicht belegt)",
+   "Children’s National: Betrag 4 Mio. USD (Zahlung nicht belegt)",
+   "Ziel „Neubau der Mayo Clinic 2030“ (Ziel der Klinik, nicht der Familie)"
+  ]
+ }
+}

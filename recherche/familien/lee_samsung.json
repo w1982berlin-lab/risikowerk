@@ -1,0 +1,181 @@
+{
+ "id": "lee_samsung",
+ "name": "Lee (Samsung-Erben)",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Samsung (Chips, Handys, Versicherung, Bau). Lee Jae-yong ist Chairman von Samsung Electronics, Lee Boo-jin leitet das Hotel Shilla.",
+ "land": "KR",
+ "firma": "Samsung",
+ "investitionen": [
+  {
+   "name": "Samsung Electronics",
+   "ticker": "005930.KS",
+   "bereich": "technik",
+   "land": "KR",
+   "art": "aktie",
+   "ueber": "Lee Jae-yong direkt",
+   "betrag": null,
+   "waehrung": "KRW",
+   "anteil_prozent": 1.58,
+   "stichtag": "2026-10-13",
+   "aktion": "aufgestockt",
+   "text": "Lee Jae-yong hielt am 13. Oktober 2026 direkt 1,58 % (105,22 Millionen Aktien). Kurz vorher hatte er 7,19 Millionen Aktien für etwa 1,92 Billionen Won gekauft.",
+   "quelle": {
+    "url": "https://www.koreaherald.com/article/10901482",
+    "titel": "Samsung chief to receive W2.6tr stake",
+    "datum": "2026-10-13"
+   }
+  },
+  {
+   "name": "Samsung C&T (Bau und Handel)",
+   "ticker": "028260.KS",
+   "bereich": "industrie",
+   "land": "KR",
+   "art": "aktie",
+   "ueber": "Lee Jae-yong",
+   "betrag": null,
+   "waehrung": "KRW",
+   "anteil_prozent": 22.01,
+   "stichtag": "2026-05-04",
+   "aktion": "unklar",
+   "text": "Lee Jae-yong hält 22,01 % von Samsung C&T.",
+   "quelle": {
+    "url": "https://www.dawn.com/news/1997352",
+    "titel": "Samsung family pays record $8bn in inheritance taxes",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "name": "Samsung Life Insurance (Versicherung)",
+   "ticker": "032830.KS",
+   "bereich": "finanzen",
+   "land": "KR",
+   "art": "aktie",
+   "ueber": "Lee Jae-yong",
+   "betrag": null,
+   "waehrung": "KRW",
+   "anteil_prozent": 10.44,
+   "stichtag": "2026-05-04",
+   "aktion": "unklar",
+   "text": "Lee Jae-yong hält 10,44 % der Versicherung Samsung Life.",
+   "quelle": {
+    "url": "https://www.dawn.com/news/1997352",
+    "titel": "Samsung family pays record $8bn in inheritance taxes",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "name": "Kinder-Krebshilfe an der Universitätsklinik Seoul",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "KR",
+   "art": "spende",
+   "ueber": "Familie Lee",
+   "betrag": 300000000000,
+   "waehrung": "KRW",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familie spendete 300 Milliarden Won für Kinder mit Krebs und seltenen Krankheiten. Bis Ende 2025 half das etwa 28.000 Patienten.",
+   "quelle": {
+    "url": "https://www.dawn.com/news/1997352",
+    "titel": "Samsung family pays record $8bn in inheritance taxes",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "name": "Kunstsammlung für den Staat",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "KR",
+   "art": "spende",
+   "ueber": "Familie Lee",
+   "betrag": null,
+   "waehrung": "KRW",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familie schenkte dem Staat mehr als 23.000 Kunstwerke, darunter nationale Schätze. Von 2021 bis 2024 kamen 3,5 Millionen Besucher zu den Ausstellungen.",
+   "quelle": {
+    "url": "https://www.dawn.com/news/1997352",
+    "titel": "Samsung family pays record $8bn in inheritance taxes",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "name": "Chipfabriken in Taylor, Texas",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Samsung Electronics",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-16",
+   "aktion": "unklar",
+   "text": "Samsung will in Texas bis zu 133 Milliarden Dollar statt 37 Milliarden ausgeben und drei weitere Chipfabriken bauen. Das ist ein Plan und Geld der Firma.",
+   "quelle": {
+    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "titel": "Samsung ups Texas investment and will build three more chip fabs",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "Neue Chipfabriken bei Gwangju",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "KR",
+   "art": "firma",
+   "ueber": "Samsung Electronics",
+   "betrag": null,
+   "waehrung": "KRW",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-29",
+   "aktion": "unklar",
+   "text": "Samsung und SK Hynix wollen mit Zulieferern zusammen 800 Billionen Won für je zwei neue Chipfabriken im Südwesten Koreas ausgeben. Samsung wählte dafür Gwangju. Das ist ein Plan der Firmen.",
+   "quelle": {
+    "url": "https://www.straitstimes.com/business/companies-markets/samsung-sk-group-reportedly-to-invest-1-3-trillion-over-10-years",
+    "titel": "South Korea taps Samsung, SK Hynix in $745 billion plan to cement global AI chip lead",
+    "datum": "2026-06-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "In Seoul soll bis 2030 eine Klinik für ansteckende Krankheiten mit 150 Betten entstehen. Die Familie sagte dafür 700 Milliarden Won zu.",
+   "bereich": "gesundheit",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.dawn.com/news/1997352",
+    "titel": "Samsung family pays record $8bn in inheritance taxes",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "was": "Die zweite Chipfabrik von Samsung in Taylor (Texas) soll bis 2030 mit der Produktion beginnen.",
+   "bereich": "technik",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "titel": "Samsung ups Texas investment and will build three more chip fabs",
+    "datum": "2026-12-16"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Samsung setzt auf modernste Chips und baut dafür Fabriken in den USA und in Südkorea. In Texas sollen Chips mit 2 Nanometern oder noch feiner entstehen.",
+  "quelle": {
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "titel": "Samsung ups Texas investment and will build three more chip fabs",
+   "datum": "2026-12-16"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle vier Quellen geöffnet. 1,58 % ist die neuere Zahl vom 13.10.2026 und stammt aus einer Börsenmeldung. Die 1,67 % vom Mai 2026 beziehen sich laut Dawn nur auf Stammaktien; die beiden Zahlen darf man nicht direkt vergleichen. Eine neuere Meldung nach November 2026 wurde nicht gefunden, der Anteil kann heute anders sein. Texas (133 Milliarden Dollar) und Gwangju sind Pläne und Geld der Firmen. 300 Milliarden Won für kranke Kinder sind gespendet; 700 Milliarden Won für die Klinik sind eine Zusage und stehen nur beim Ziel.",
+  "gestrichen": [
+   "Samsung Electronics: Hinweise auf Vorgänge innerhalb der Familie"
+  ]
+ }
+}

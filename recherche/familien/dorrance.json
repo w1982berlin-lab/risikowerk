@@ -1,0 +1,192 @@
+{
+ "id": "dorrance",
+ "name": "Dorrance",
+ "stand": "2026-12-30",
+ "rolle": "Nachkommen von John T. Dorrance, Gründer der Suppenfirma Campbell’s. Bennett Dorrance Jr., Mary Alice D. Malone Jr. und Archbold van Beuren sitzen im Verwaltungsrat",
+ "land": "US",
+ "firma": "The Campbell’s Company",
+ "investitionen": [
+  {
+   "name": "Campbell’s (Suppen, Snacks) – Bennett Dorrance",
+   "ticker": "CPB",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Bennett Dorrance über eigene Firmen (ABD Investments, Guillermo Investments)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 15.06,
+   "stichtag": "2026-09-23",
+   "aktion": "unklar",
+   "text": "Bennett Dorrance, Enkel des Gründers, hält 15,06 % von Campbell’s. Das sind 44,9 Millionen Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000031/cpb-20261007.htm",
+    "titel": "The Campbell’s Company: Proxy Statement 2026",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Campbell’s – Zweig der Familie Malone",
+   "ticker": "CPB",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Mary Alice D. Malone Jr. über Trusts und Firmen, z. B. Contango Limited LP",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 18.03,
+   "stichtag": "2026-09-23",
+   "aktion": "unklar",
+   "text": "Ihr werden 18,03 % oder 53,8 Millionen Aktien zugerechnet. Darin steckt schon alles: 18,4 Millionen bei Contango, 17,3 Millionen bei Consul FL und 13,2 Millionen im Malone-Trust. Vieles davon verwaltet sie nur mit; es gehört ihr nicht allein.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000031/cpb-20261007.htm",
+    "titel": "The Campbell’s Company: Proxy Statement 2026",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "DMB Associates (Wohn- und Stadtviertel in Arizona)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Bennett Dorrance (Mitgründer und Chairman)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Bennett Dorrance hat die Immobilien-Firma mitgegründet und leitet den Verwaltungsrat. Wie viel ihm gehört, ist nicht genannt.",
+   "quelle": {
+    "url": "https://dmbinc.com/our-people/",
+    "titel": "DMB Associates: Our People",
+    "datum": ""
+   }
+  },
+  {
+   "name": "One Scottsdale (Stadtviertel in Arizona)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "DMB Associates",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "DMB entwickelt ein Gebiet von 120 Acres mit Wohnungen, Läden, Büros und Hotels. Es ist noch nicht fertig.",
+   "quelle": {
+    "url": "https://dmbinc.com/portfolio-item/one-scottsdale/",
+    "titel": "DMB Associates: One Scottsdale",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Malone Souliers (Luxus-Schuhe)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Mary Alice Dorrance Malone Jr. (Gründerin)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "unklar",
+   "text": "Sie gründete die Schuhmarke 2014 und verkauft weltweit. Wie viel ihr heute gehört, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000031/cpb-20261007.htm",
+    "titel": "The Campbell’s Company: Proxy Statement 2026",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Duo Boots (Stiefel)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Mary Alice Dorrance Malone Jr.",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "unklar",
+   "text": "Sie kaufte die Marke 2020 aus der Insolvenz und brachte sie neu an den Start.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000031/cpb-20261007.htm",
+    "titel": "The Campbell’s Company: Proxy Statement 2026",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Korallen-Projekt auf Hawaii",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Familie Dorrance und Dorrance Family Foundation",
+   "betrag": 25000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2023-06-16",
+   "aktion": "unklar",
+   "text": "Familie und Stiftung gaben zusammen 25 Millionen Dollar, um Korallen-Riffe vor Hawaii zu retten.",
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/25-million-donation-from-dorrance-family-launches-coral-restoration-project-in-hawaii/",
+    "titel": "$25 million donation from Dorrance family launches coral restoration project in Hawaii",
+    "datum": "2023-06-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will das Meer gesünder machen und vor allem Korallen- und Tang-Wälder schützen und wieder aufbauen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://dorrancefamilyfoundation.org/",
+    "titel": "Dorrance Family Foundation – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Stiftung will Projekte auf Hawaii und in Kalifornien fördern, deren Erfolg man messen kann.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://dorrancefamilyfoundation.org/",
+    "titel": "Dorrance Family Foundation – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Weitere Themen der Stiftung sind Kinder-Gesundheit, Tierschutz und nachhaltige Landwirtschaft.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://dorrancefamilyfoundation.org/",
+    "titel": "Dorrance Family Foundation – Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie hält seit Generationen große Pakete an Campbell’s und sitzt selbst im Verwaltungsrat. Daneben investieren Mitglieder in Immobilien und eigene Marken.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000031/cpb-20261007.htm",
+   "titel": "The Campbell’s Company: Proxy Statement 2026",
+   "datum": "2026-10-07"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Contango (6,18 %) und Malone-Trust (10,22 %) gehören beide zum Malone-Zweig der Familie und überschneiden sich nicht. Die 10,22 % waren aber der Stand vom 31. März 2026. Am 23. September hielt der Trust nur noch 13,2 Millionen Aktien; 17,3 Millionen liegen bei Consul FL. Der Proxy-Bericht zählt alles bei Mary Alice D. Malone Jr. zusammen: 18,03 %. Diese Zahl ersetzt jetzt beide Zeilen. Bennett Dorrance (15,06 %) ist getrennt davon. Archbold van Beuren kommt mit 2,10 % noch dazu.",
+  "gestrichen": [
+   "Zeile Malone-Trust 10,22 % (Stand März 2026, überholt)",
+   "Zeile Contango 6,18 % (steckt in den 18,03 %)"
+  ]
+ }
+}

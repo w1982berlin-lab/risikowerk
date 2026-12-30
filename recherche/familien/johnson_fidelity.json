@@ -1,0 +1,105 @@
+{
+ "id": "johnson_fidelity",
+ "name": "Johnson (Fidelity)",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter dem Finanz-Konzern Fidelity (Boston), nicht SC Johnson. Abigail Johnson ist Vorsitzende und Chefin der Mutterfirma FMR LLC.",
+ "land": "US",
+ "firma": "FMR LLC (Fidelity Investments)",
+ "investitionen": [
+  {
+   "name": "FMR LLC (Fidelity Investments)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Johnson direkt und über Trusts",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-08",
+   "aktion": "unklar",
+   "text": "Der Familie gehört der größte Teil der B-Aktien. Diese haben 49 % der Stimmen bei FMR, darum gilt die Familie als Gruppe, die Fidelity kontrollieren kann. Wie viel ihr vom Wert der Firma gehört, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1847590/000031506626002291/exhibit99.txt",
+    "titel": "FMR LLC: Anhang 99 zu Schedule 13G/A",
+    "datum": "2026-09-08"
+   }
+  },
+  {
+   "name": "Fidelity Digital Assets und Digital-Dollar FIDD",
+   "ticker": null,
+   "bereich": "krypto",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Fidelity Investments",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-28",
+   "aktion": "unklar",
+   "text": "Fidelity brachte im Januar 2026 einen eigenen digitalen Dollar heraus. Jede Münze soll einen echten Dollar wert sein. Das ist ein Produkt der Firma, keine Geldanlage der Familie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/fidelity-launches-fidd-stablecoin-ethereum-163255761.html",
+    "titel": "Fidelity Launches FIDD Stablecoin on Ethereum",
+    "datum": "2026-01-28"
+   }
+  },
+  {
+   "name": "Structure Therapeutics (Medikamente)",
+   "ticker": "GPCR",
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "F-Prime-Fonds, gemeldet von FMR LLC",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-22",
+   "aktion": "reduziert",
+   "text": "Fonds von F-Prime verkauften im Juli 2026 einen Teil ihrer Papiere dieser Medikamenten-Firma für rund 50 Dollar je Stück. FMR, die Firma der Familie, meldete das der Börsen-Aufsicht.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/315066/000119312526315240/ownership.xml",
+    "titel": "FMR LLC: Form 4 zu Structure Therapeutics",
+    "datum": "2026-07-24"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Abigail Johnson glaubt langfristig an Krypto und will gerade in schwachen Zeiten mehr tun (gesagt 2022).",
+   "bereich": "krypto",
+   "jahr": null,
+   "quelle": {
+    "url": "https://uk.sports.yahoo.com/news/fidelity-abigail-johnson-reaffirms-crypto-004235909.html",
+    "titel": "Fidelity’s Abby Johnson Reaffirms Crypto Commitment in Bear Market (CoinDesk)",
+    "datum": "2022-06-10"
+   }
+  },
+  {
+   "was": "Fidelity will mit FIDD einen digitalen Dollar anbieten, der mit Bargeld und kurzen US-Staatsanleihen gedeckt ist.",
+   "bereich": "krypto",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/fidelity-launches-fidd-stablecoin-ethereum-163255761.html",
+    "titel": "Fidelity Launches FIDD Stablecoin on Ethereum",
+    "datum": "2026-01-28"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Abigail Johnson sagte 2022 zu Krypto, sie sei zum Denken gegen den Strom erzogen: Wenn die Gründe langfristig stimmen, will sie in der Krise mehr tun. Eine neuere Aussage liegt nicht vor.",
+  "quelle": {
+   "url": "https://uk.sports.yahoo.com/news/fidelity-abigail-johnson-reaffirms-crypto-004235909.html",
+   "titel": "Fidelity’s Abby Johnson Reaffirms Crypto Commitment in Bear Market (CoinDesk)",
+   "datum": "2022-06-10"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die 49 % sind Stimmen aus Aktien der Serie B, kein Besitz-Anteil; das Feld ist jetzt leer. Wie viel von FMR der Familie gehört, steht in keiner geöffneten Quelle. Die Aussagen zu Krypto sind von 2022; eine neuere eigene Aussage liegt nicht vor.",
+  "gestrichen": [
+   "FMR: 49 als Besitz-Anteil (es sind Stimmen)"
+  ]
+ }
+}

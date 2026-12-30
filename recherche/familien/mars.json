@@ -1,0 +1,218 @@
+{
+ "id": "mars",
+ "name": "Mars",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter Mars (Snickers, M&M’s, Whiskas, Royal Canin). Die Firma gehört der Familie, wird aber seit 2001 von Managern geführt, die nicht zur Familie gehören.",
+ "land": "US",
+ "firma": "Mars, Incorporated",
+ "investitionen": [
+  {
+   "name": "Mars, Incorporated (Süßes, Snacks, Tiere)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Mars",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Mars gehört seit über 100 Jahren der Familie und machte 2025 mehr als 65 Milliarden Dollar Umsatz (mit Kellanova). Wie viel einzelne Mitglieder halten, ist nicht veröffentlicht.",
+   "quelle": {
+    "url": "https://www.mars.com/about/history",
+    "titel": "Mars: Our History",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Kellanova (Pringles, Cheez-It)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Mars, Incorporated",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "neu",
+   "text": "Mars kaufte im Dezember 2025 den Snack-Hersteller Kellanova für 35,9 Milliarden Dollar. Die Firma zahlte, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://www.foodnavigator.com/Article/2026/11/16/mars-taps-joao-belo-for-global-corporate-affairs-role-in-snacking/",
+    "titel": "Mars Snacking builds out leadership after Kellanova acquisition",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Fabriken und Tierkliniken in den USA",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Mars, Incorporated",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-10",
+   "aktion": "unklar",
+   "text": "Mars will 2027 rund 1,4 Milliarden Dollar in den USA ausgeben, so viel wie nie in einem Jahr. Mehr als 34 Millionen davon sind für vier neue Tierkliniken. Das ist ein Plan der Firma.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/economy/policy/articles/mars-invest-1-4-billion-130000033.html",
+    "titel": "Mars Will Invest $1.4 Billion In U.S. Manufacturing and Operations in 2027",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "name": "Royal Canin (Tierfutter)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Mars, Incorporated",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Mars kaufte 2002 den französischen Futter-Hersteller Royal Canin und baute damit das Geschäft mit Haustieren aus.",
+   "quelle": {
+    "url": "https://www.mars.com/about/history",
+    "titel": "Mars: Our History",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Banfield und BluePearl (Tierkliniken)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Mars, Incorporated",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Mars übernahm 2015 die Klinik-Kette Banfield ganz und kaufte BluePearl dazu.",
+   "quelle": {
+    "url": "https://www.mars.com/about/history",
+    "titel": "Mars: Our History",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Hotel Chocolat (britische Schokolade)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Mars, Incorporated",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Mars kaufte die britische Marke Hotel Chocolat; der Kauf war 2024 fertig. 2025 öffneten die ersten Läden in den USA.",
+   "quelle": {
+    "url": "https://www.mars.com/about/history",
+    "titel": "Mars: Our History",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Companion Fund II (Start-ups für Haustiere)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Mars, Incorporated mit Digitalis Ventures",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2023-10-03",
+   "aktion": "unklar",
+   "text": "Mars startete 2023 mit Digitalis Ventures einen Fonds über 300 Millionen Dollar für junge Firmen rund um Haustiere. Das ist die Größe des Fonds.",
+   "quelle": {
+    "url": "https://www.mars.com/en-in/news-and-stories/press-releases-statements/mars-and-digitalis-ventures-launch-300m-dollar-companion-fund-ii",
+    "titel": "Mars and Digitalis Ventures launch $300m Fund",
+    "datum": "2023-10-03"
+   }
+  },
+  {
+   "name": "Zuschüsse des Mars Impact Fund",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Mars Impact Fund (Mars, Incorporated)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-01",
+   "aktion": "unklar",
+   "text": "Der Fonds vergab im September 2026 mehr als 13 Millionen Dollar an sechs Partner, zum Beispiel für Kakao-Bauern, Jugend und Tiere. Das Geld kommt von der Firma.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/mars-impact-fund-awards-more-than-13m-in-new-grants-to-advance-community-resilience-science-pipelines-and-companion-animal-wellbeing-302866143.html",
+    "titel": "Mars Impact Fund Awards More Than $13M in New Grants",
+    "datum": "2026-09-01"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Mars will bis 2050 unterm Strich keine Klima-Gase mehr verursachen.",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://finance.yahoo.com/economy/policy/articles/mars-danone-usa-launch-regenerative-140000646.html",
+    "titel": "Mars and Danone USA Launch Regenerative Agriculture Partnership",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "was": "Mars will 2027 rund 1,4 Milliarden Dollar in seine Werke und Standorte in den USA stecken.",
+   "bereich": "industrie",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://finance.yahoo.com/economy/policy/articles/mars-invest-1-4-billion-130000033.html",
+    "titel": "Mars Will Invest $1.4 Billion In U.S. Manufacturing and Operations in 2027",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "was": "Der Mars Impact Fund will Bauern, Jugendlichen und Haustieren über viele Jahre helfen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/mars-impact-fund-awards-more-than-13m-in-new-grants-to-advance-community-resilience-science-pipelines-and-companion-animal-wellbeing-302866143.html",
+    "titel": "Mars Impact Fund Awards More Than $13M in New Grants",
+    "datum": "2026-09-01"
+   }
+  },
+  {
+   "was": "Mars will mit dem Companion Fund neue Ideen für Haustiere, Besitzer und Tierärzte fördern.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.mars.com/en-in/news-and-stories/press-releases-statements/mars-and-digitalis-ventures-launch-300m-dollar-companion-fund-ii",
+    "titel": "Mars and Digitalis Ventures launch $300m Fund",
+    "datum": "2023-10-03"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Als Familien-Firma will Mars in Generationen denken und nicht in Quartalen. Große Käufe gehen in Snacks und in alles rund ums Haustier.",
+  "quelle": {
+   "url": "https://www.mars.com/about",
+   "titel": "All About Mars",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen gefunden. Kellanova (35,9 Milliarden Dollar) und alle anderen Käufe sind Geld der Firma, darum steht nirgends ein Betrag. Die 1,4 Milliarden Dollar für 2027 sind ein Plan, die 300 Millionen Dollar die Größe des Fonds.",
+  "gestrichen": []
+ }
+}

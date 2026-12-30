@@ -1,0 +1,127 @@
+{
+ "id": "albrecht_sued",
+ "name": "Albrecht (Aldi Süd)",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Aldi Süd (auch Aldi in den USA und Großbritannien). Zu Aldi Süd gehören die Familien Albrecht und Heister. Nicht verwechseln mit Aldi Nord.",
+ "land": "DE",
+ "firma": "Aldi Süd",
+ "investitionen": [
+  {
+   "name": "Aldi Süd (Discounter)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Familienstiftung (laut Handelsblatt Siepmann-Stiftung)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-21",
+   "aktion": "unklar",
+   "text": "Aldi Süd gehört laut Presse einer Familienstiftung. Das Handelsblatt nennt die Siepmann-Stiftung als Eigentümerin. Aldi Nord ist rechtlich getrennt und gehört anderen Stiftungen.",
+   "quelle": {
+    "url": "https://www.derwesten.de/verbraucher/aldi/aldi-geheimhaltung-familie-stiftungen-strategie-erklaert-verbirgt-id302158153.html",
+    "titel": "Warum ist Aldi so obsessiv geheim – und was verbirgt sich dahinter?",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "Neue Läden und Lager in Großbritannien",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "sonstiges",
+   "ueber": "Aldi UK (Aldi Süd)",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-29",
+   "aktion": "unklar",
+   "text": "Aldi will 2027 in Großbritannien 900 Millionen Pfund ausgeben, so viel wie nie. Geplant sind 40 neue Läden und Lager. Es zahlt die Firma, nicht die Familie direkt.",
+   "quelle": {
+    "url": "https://www.express.co.uk/news/uk/2252670/aldi-open-40-stores-investment",
+    "titel": "Aldi to open another 40 stores in 2027 as part of record £900m investment plan",
+    "datum": "2026-09-29"
+   }
+  },
+  {
+   "name": "Lager in Aurora (Colorado)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Aldi US (Aldi Süd)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-23",
+   "aktion": "unklar",
+   "text": "Aldi will 110 Millionen Dollar in ein großes Lager in Colorado stecken. Im Dezember 2026 war eine Mehrheit im Stadtrat vorläufig für einen Steuer-Rabatt; die Abstimmung kommt wohl im Januar. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://sentinelcolorado.com/metro/lawmakers-give-tentative-ok-to-tax-rebate-deal-for-aurora-aldi-stores-and-distribution-center/",
+    "titel": "Lawmakers give tentative OK to tax rebate deal for Aurora ALDI stores and distribution center",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Southeastern Grocers (Winn-Dixie, Harveys)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Aldi US (Aldi Süd)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "verkauft",
+   "text": "Aldi kaufte die US-Kette im März 2024 und verkaufte sie im Februar 2025 an private Investoren. Ein Teil der Läden wird zu Aldi-Läden umgebaut.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/articles/florida-aldi-grocery-stores-converting-090259270.html",
+    "titel": "Florida Aldi grocery stores converting from old Winn-Dixie stores",
+    "datum": "2026-04-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Aldi will in den USA bis Ende 2028 auf 3.200 Läden kommen.",
+   "bereich": "konsum",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.wfla.com/news/national/aldi-planned-180-new-stores-for-2026-the-newest-are-about-to-open/",
+    "titel": "Aldi planned 180 new stores for 2026. The newest are about to open",
+    "datum": "2026-10-16"
+   }
+  },
+  {
+   "was": "Aldi will 2027 in Großbritannien 40 neue Läden öffnen.",
+   "bereich": "konsum",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.express.co.uk/news/uk/2252670/aldi-open-40-stores-investment",
+    "titel": "Aldi to open another 40 stores in 2027 as part of record £900m investment plan",
+    "datum": "2026-09-29"
+   }
+  },
+  {
+   "was": "Aldi Süd will Geld in Projekte stecken, die Klima, Natur und Menschen helfen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sustainability.aldisouthgroup.com/",
+    "titel": "ALDI SÜD Group: Sustainability",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Eigentum: Jetzt nennen zwei Presse-Artikel Stiftungen (Der Westen und WDR); ein Original-Dokument fanden wir nicht. Der WDR schreibt, dass die Familie Heister Aldi Süd über Stiftungen lenkt, nicht dass sie es besitzt. Colorado: Der Steuer-Rabatt ist noch nicht beschlossen.",
+  "gestrichen": [
+   "Aldi Süd: „Die Familie Heister hält Aldi Süd“ stand so nicht in der Quelle."
+  ]
+ }
+}

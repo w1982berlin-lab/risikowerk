@@ -1,0 +1,183 @@
+{
+ "id": "moreira_salles",
+ "name": "Moreira Salles",
+ "stand": "2026-12-30",
+ "rolle": "Brasilianische Familie hinter der Bank Itaú Unibanco und dem Niob-Bergbau CBMM. Pedro und João Moreira Salles vertreten sie in den Firmen",
+ "land": "BR",
+ "firma": "Brasil Warrant / Cia. E. Johnston",
+ "investitionen": [
+  {
+   "name": "Itaú Unibanco (Bank)",
+   "ticker": "ITUB",
+   "bereich": "finanzen",
+   "land": "BR",
+   "art": "aktie",
+   "ueber": "Cia. E. Johnston über IUPAR, mit Itaúsa",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-30",
+   "aktion": "unklar",
+   "text": "Die Familie führt über Cia. E. Johnston gemeinsam mit Itaúsa die Firma IUPAR. IUPAR hält 51,71 % der Stamm-Aktien und 26,35 % des ganzen Kapitals der Bank.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1132597/000113259726000132/itub-20251231.htm",
+    "titel": "Itaú Unibanco: Form 20-F für 2025",
+    "datum": "2026-04-30"
+   }
+  },
+  {
+   "name": "CBMM (Niob-Bergbau)",
+   "ticker": null,
+   "bereich": "rohstoffe",
+   "land": "BR",
+   "art": "firma",
+   "ueber": "Familie Moreira Salles",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": 70,
+   "stichtag": "2025-02-27",
+   "aktion": "unklar",
+   "text": "CBMM fördert Niob, ein Metall für festen Stahl. Laut Presse von 2025 hält die Familie 70 %; 30 % gehören seit 2011 Firmen-Gruppen aus Japan, Korea und China.",
+   "quelle": {
+    "url": "https://g1.globo.com/pop-arte/cinema/noticia/2025/02/27/banco-niobio-laranjas-e-havaianas-de-onde-vem-a-fortuna-da-familia-de-walter-salles-diretor-de-ainda-estou-aqui.ghtml",
+    "titel": "Banco, nióbio, laranjas e Havaianas: de onde vem a fortuna da família de Walter Salles",
+    "datum": "2025-02-27"
+   }
+  },
+  {
+   "name": "Verallia (Glasflaschen)",
+   "ticker": "VRLA.PA",
+   "bereich": "industrie",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Fonds von BWGI (Investment-Firma der Familie)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-28",
+   "aktion": "unklar",
+   "text": "BWGI hielt im August 2025 nach einem Kauf-Angebot 77,05 % des französischen Glas-Herstellers Verallia, im Mai 2026 waren es 77,17 %. Die Aktien liegen in einem Fonds, den BWGI verwaltet.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/verallia-result-option-receive-2025-163000053.html",
+    "titel": "Verallia: Result of the Option to Receive the 2025 Dividend Payment in New Shares",
+    "datum": "2026-05-28"
+   }
+  },
+  {
+   "name": "Alpargatas (Havaianas-Schuhe)",
+   "ticker": "ALPA4.SA",
+   "bereich": "konsum",
+   "land": "BR",
+   "art": "aktie",
+   "ueber": "Familie Moreira Salles",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": null,
+   "stichtag": "2025-02-27",
+   "aktion": "unklar",
+   "text": "2017 übernahmen die Familie und Itaúsa zusammen die Kontrolle über Alpargatas mit der Marke Havaianas. Wie groß der Anteil der Familie heute ist, ist hier nicht belegt.",
+   "quelle": {
+    "url": "https://g1.globo.com/pop-arte/cinema/noticia/2025/02/27/banco-niobio-laranjas-e-havaianas-de-onde-vem-a-fortuna-da-familia-de-walter-salles-diretor-de-ainda-estou-aqui.ghtml",
+    "titel": "Banco, nióbio, laranjas e Havaianas: de onde vem a fortuna da família de Walter Salles",
+    "datum": "2025-02-27"
+   }
+  },
+  {
+   "name": "Eneva (Gas und Strom)",
+   "ticker": "ENEV3.SA",
+   "bereich": "energie",
+   "land": "BR",
+   "art": "aktie",
+   "ueber": "Cambuhy (Investment-Firma der Familie)",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-19",
+   "aktion": "verkauft",
+   "text": "Cambuhy verkaufte im Januar 2026 die letzten 3,4 % am Energie-Konzern Eneva für 1,4 Milliarden Reais.",
+   "quelle": {
+    "url": "https://braziljournal.com/cambuhy-zera-participacao-na-eneva",
+    "titel": "Cambuhy zera participação na Eneva",
+    "datum": "2026-01-19"
+   }
+  },
+  {
+   "name": "Fazenda Cambuhy (Orangen)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "BR",
+   "art": "firma",
+   "ueber": "Familie Moreira Salles",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": null,
+   "stichtag": "2025-02-27",
+   "aktion": "unklar",
+   "text": "Der Familie gehört auch der große Landwirtschafts-Betrieb Cambuhy. Dort wachsen vor allem Orangen.",
+   "quelle": {
+    "url": "https://g1.globo.com/pop-arte/cinema/noticia/2025/02/27/banco-niobio-laranjas-e-havaianas-de-onde-vem-a-fortuna-da-familia-de-walter-salles-diretor-de-ainda-estou-aqui.ghtml",
+    "titel": "Banco, nióbio, laranjas e Havaianas: de onde vem a fortuna da família de Walter Salles",
+    "datum": "2025-02-27"
+   }
+  },
+  {
+   "name": "Elis (Wäsche-Dienst)",
+   "ticker": "ELIS.PA",
+   "bereich": "industrie",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Fonds von BWGI",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2023-10-11",
+   "aktion": "unklar",
+   "text": "Ein Fonds von BWGI kaufte im Oktober 2023 6,2 % der französischen Wäsche-Firma Elis. Der heutige Stand ist nicht belegt.",
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/full?dockey=1330-1000904940en-3LBTDIQCLCGT87DC7P8G4S90NB",
+    "titel": "Elis: Appointment of BW Gestão de Investimentos as member of Elis Supervisory Board",
+    "datum": "2023-12-18"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "CBMM will von 2026 bis 2031 13 Milliarden Reais investieren.",
+   "bereich": "rohstoffe",
+   "jahr": 2031,
+   "quelle": {
+    "url": "https://diariodocomercio.com.br/economia/cbmm-niobio-investimentos/",
+    "titel": "Nióbio: CBMM planeja investimentos de R$ 13 bilhões até 2031",
+    "datum": "2026-09-18"
+   }
+  },
+  {
+   "was": "Itaú will bis 2030 1 Billion Reais für nachhaltige Projekte bereitstellen. Ende 2025 waren 565 Milliarden erreicht.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1132597/000113259726000132/itub-20251231.htm",
+    "titel": "Itaú Unibanco: Form 20-F für 2025",
+    "datum": "2026-04-30"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie trennt ihr Geld: E. Johnston hält den Finanz-Teil, also die Bank. Brasil Warrant hält die Firmen außerhalb der Finanz-Welt.",
+  "quelle": {
+   "url": "https://g1.globo.com/pop-arte/cinema/noticia/2025/02/27/banco-niobio-laranjas-e-havaianas-de-onde-vem-a-fortuna-da-familia-de-walter-salles-diretor-de-ainda-estou-aqui.ghtml",
+   "titel": "Banco, nióbio, laranjas e Havaianas: de onde vem a fortuna da família de Walter Salles",
+   "datum": "2025-02-27"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. CBMM 70 % stammt aus der Presse (BBC/G1, 2025); CBMM selbst bestätigt das hier nicht. Verallia: 77,05 % im August 2025 stimmen, neuer Stand 77,17 % (Mai 2026). Elis: Kauf 2023 belegt, der heutige Anteil war nicht prüfbar. Eneva: Ausstieg im Januar 2026 bestätigt. Alpargatas: Anteil der Familie nicht prüfbar (Firmen-Seite gesperrt).",
+  "gestrichen": [
+   "Eneva: Betrag 1,4 Milliarden Reais als Familien-Geld und 3,4 % als heutiger Anteil; Cambuhy ist ein Fonds-Verwalter und hat alles verkauft",
+   "Verallia: 77,05 % als Familien-Anteil; die Aktien hält ein Fonds, den BWGI verwaltet",
+   "Alpargatas: Die alte Quelle nennt nur João Moreira Salles als neuen Vorsitzenden (Januar 2026), keinen Anteil der Familie; durch BBC/G1 ersetzt"
+  ]
+ }
+}

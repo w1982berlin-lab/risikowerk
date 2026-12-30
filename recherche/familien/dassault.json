@@ -1,0 +1,169 @@
+{
+ "id": "dassault",
+ "name": "Dassault",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Kampfjets und Geschäfts-Flugzeuge. Die Familie hält ihre Firmen über die Holding GIMD, die Éric Trappier leitet. Er ist auch Chef von Dassault Aviation.",
+ "land": "FR",
+ "firma": "Groupe Industriel Marcel Dassault (GIMD)",
+ "investitionen": [
+  {
+   "name": "Dassault Aviation (Flugzeuge)",
+   "ticker": "AM.PA",
+   "bereich": "industrie",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Groupe Industriel Marcel Dassault (GIMD)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 67.05,
+   "stichtag": "2026-03-06",
+   "aktion": "unklar",
+   "text": "Die Familien-Holding besitzt 67,05 % des Kapitals und 80,01 % der Stimmrechte. Der Anteil stieg im März 2026, weil die Firma ihr Kapital verkleinerte.",
+   "quelle": {
+    "url": "https://www.boursorama.com/bourse/actualites/gimd-depasse-les-deux-tiers-du-capital-de-dassault-aviation-3e44e07617d23488ee52179ad27070f6",
+    "titel": "GIMD dépasse les deux tiers du capital de Dassault Aviation",
+    "datum": "2026-03-13"
+   }
+  },
+  {
+   "name": "Dassault Systèmes (Software)",
+   "ticker": "DSY.PA",
+   "bereich": "technik",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Groupe Industriel Marcel Dassault (GIMD)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 40,
+   "stichtag": "2026-02-23",
+   "aktion": "unklar",
+   "text": "Die Familien-Holding hält rund 40 % der Software-Firma. Damit werden Autos, Flugzeuge und Medikamente am Computer entwickelt.",
+   "quelle": {
+    "url": "https://www.bfmtv.com/economie/entreprises/les-dividendes-des-nouveaux-heritiers-dassault-ont-double-depuis-cinq-ans-et-vont-depasser-les-250-millions-d-euros-pour-2025_AN-202602230046.html",
+    "titel": "Les dividendes des nouveaux héritiers Dassault ont doublé depuis cinq ans",
+    "datum": "2026-02-23"
+   }
+  },
+  {
+   "name": "Immobilière Dassault (Büros und Läden in Paris)",
+   "ticker": "IMDA.PA",
+   "bereich": "immobilien",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Groupe Dassault (GIMD und Familien-Mitglieder)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 79.45,
+   "stichtag": "2026-06-30",
+   "aktion": "aufgestockt",
+   "text": "Die Familien-Gruppe hält seit Juni 2026 79,45 % der Immobilien-Firma. Deren Häuser in Paris waren Mitte 2026 zusammen 986,2 Millionen Euro wert.",
+   "quelle": {
+    "url": "https://immobiliere-dassault.com/images/communiques_fr/2026/IMDA_CP_HYR-2026_final_d7c4a.pdf",
+    "titel": "Immobilière Dassault: Halbjahres-Ergebnis 2026",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Groupe Figaro (Zeitung und Medien)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Groupe Dassault",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Zur Familien-Gruppe gehört die Zeitung Le Figaro. Seit April 2023 gibt es auch den Fernseh-Sender Le Figaro TV.",
+   "quelle": {
+    "url": "https://dassault.fr/filiale/groupe-figaro",
+    "titel": "Groupe Dassault: Groupe Figaro",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Artcurial (Auktionen)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Groupe Dassault",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Das Auktionshaus verkauft Kunst, Luxus-Häuser und Pferde. Die Marken der Gruppe kommen zusammen auf 1,75 Milliarden Euro Verkäufe.",
+   "quelle": {
+    "url": "https://dassault.fr/filiale/artcurial",
+    "titel": "Groupe Dassault: Artcurial",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Dassault Wine Estates (Weingüter)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Groupe Dassault",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Gruppe besitzt Weingüter in Saint-Émilion bei Bordeaux. Das erste kaufte Marcel Dassault 1955, 2013 kam Château Faurie de Souchard dazu.",
+   "quelle": {
+    "url": "https://dassault.fr/filiale/dassault-wine-estates",
+    "titel": "Groupe Dassault: Dassault Wine Estates",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Taittinger (Champagner)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Groupe Dassault",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Gruppe nennt sich einen der wichtigsten Aktionäre des Champagner-Hauses Taittinger. Der genaue Anteil ist nicht genannt.",
+   "quelle": {
+    "url": "https://dassault.fr/filiale/dassault-wine-estates",
+    "titel": "Groupe Dassault: Dassault Wine Estates",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Dassault Systèmes will 2029 mehr als 8 Milliarden Euro Umsatz machen. Helfen sollen Abos und Künstliche Intelligenz für die Industrie.",
+   "bereich": "ki",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=1330-1001303981fr-4VCB3KGA1FI6MT2ME5RUQKE1GV",
+    "titel": "Journée investisseurs 2026 de Dassault Systèmes (Mitteilung)",
+    "datum": "2026-11-17"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Holding behält die Mehrheit an Dassault Aviation und einen großen Teil von Dassault Systèmes. Einen Teil der Dividenden gibt sie der Familie, den anderen nutzt sie für eigene Investitionen.",
+  "quelle": {
+   "url": "https://www.bfmtv.com/economie/entreprises/les-dividendes-des-nouveaux-heritiers-dassault-ont-double-depuis-cinq-ans-et-vont-depasser-les-250-millions-d-euros-pour-2025_AN-202602230046.html",
+   "titel": "Les dividendes des nouveaux héritiers Dassault ont doublé depuis cinq ans",
+   "datum": "2026-02-23"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, keine Zeile musste geändert werden. Dassault Aviation: 67,05 % des Kapitals und 80,01 % der Stimmen am 6. März 2026, der Anstieg kam nur durch weniger Aktien, nicht durch einen Kauf. Das Ziel von Dassault Systèmes (über 8 Milliarden Euro Umsatz im Jahr 2029) ist aktuell, es wurde am 17. November 2026 neu gesetzt. Die 40 % an Dassault Systèmes sind eine gerundete Zahl aus der Presse; die Aktionärs-Seite der Firma war gesperrt. Der Anteil an Taittinger ist nicht genannt.",
+  "gestrichen": []
+ }
+}

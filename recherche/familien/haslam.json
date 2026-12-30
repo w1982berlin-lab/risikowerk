@@ -1,0 +1,240 @@
+{
+ "id": "haslam",
+ "name": "Haslam",
+ "stand": "2026-12-30",
+ "rolle": "Familie aus Tennessee, die mit den Raststätten Pilot reich wurde und sie an Berkshire Hathaway verkaufte. Dee und Jimmy Haslam führen heute die Haslam Sports Group",
+ "land": "US",
+ "firma": "Haslam Sports Group",
+ "investitionen": [
+  {
+   "name": "Cleveland Browns (Football, NFL)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Dee und Jimmy Haslam / Haslam Sports Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-19",
+   "aktion": "reduziert",
+   "text": "Im Mai 2026 genehmigte die NFL den Verkauf eines kleinen Anteils an die Finanzfirma Arctos, laut Insidern 3,2 %. Dee und Jimmy Haslam behalten die Kontrolle. Weitere Verkäufe an Arctos können folgen.",
+   "quelle": {
+    "url": "https://www.sportsbusinessjournal.com/Articles/2026/05/19/arctos-continues-to-spread-its-bets-in-nfl-takes-stake-in-browns/",
+    "titel": "Arctos continues to spread its bets in NFL, takes stake in Browns",
+    "datum": "2026-05-19"
+   }
+  },
+  {
+   "name": "Nashville Predators (Eishockey, NHL)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Bill Haslam",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Bill Haslam übernahm 2025 die Mehrheit am Eishockey-Klub, nach einem Kauf über drei Jahre. Wie viel Prozent er hat, steht dort nicht.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/bill-haslam/",
+    "titel": "Forbes: Profil von Bill Haslam",
+    "datum": null
+   }
+  },
+  {
+   "name": "Milwaukee Bucks (Basketball, NBA)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Dee und Jimmy Haslam / Haslam Sports Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2023-04-14",
+   "aktion": "unklar",
+   "text": "Die NBA genehmigte 2023, dass die Haslams den Anteil von Marc Lasry kaufen. Seitdem sind sie Mitbesitzer neben Wes Edens und Jamie Dinan. Wie viel ihnen gehört, nennt die NBA nicht.",
+   "quelle": {
+    "url": "https://www.nba.com/news/nba-board-of-governors-approve-bucks-ownership-share-purchase-by-haslam-sports-group",
+    "titel": "NBA Board of Governors approve Bucks ownership share purchase by Haslam Sports Group",
+    "datum": "2023-04-14"
+   }
+  },
+  {
+   "name": "Columbus Crew (Fußball, MLS)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Haslam Sports Group, mit Familie Edwards und Nationwide",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-25",
+   "aktion": "unklar",
+   "text": "Im Juni 2026 stieg die Versicherung Nationwide als kleinerer Partner ein. Haslam und die Familie Edwards bleiben Mitbesitzer.",
+   "quelle": {
+    "url": "https://news.nationwide.com/nationwide-joins-columbus-crew-ownership-group/",
+    "titel": "Nationwide joins Columbus Crew ownership group",
+    "datum": "2026-06-25"
+   }
+  },
+  {
+   "name": "Columbus Flight (Frauen-Fußball, NWSL)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Haslam Sports Group, mit Nationwide und Familie Edwards",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-21",
+   "aktion": "neu",
+   "text": "Das neue Frauen-Team wurde im April 2026 vergeben und soll 2028 zum ersten Mal spielen.",
+   "quelle": {
+    "url": "https://haslamsports.com/teams/columbus-flight/",
+    "titel": "Haslam Sports Group: Columbus Flight",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Neues Stadion der Browns in Brook Park",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Haslam Sports Group",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-11",
+   "aktion": "unklar",
+   "text": "Das Stadion soll 2,6 Milliarden Dollar kosten und 2029 öffnen. Die Gruppe will mehr als 1,75 Milliarden selbst zahlen, der Rest soll öffentliches Geld sein.",
+   "quelle": {
+    "url": "https://www.clevelandbrowns.com/news/haslam-sports-group-continues-its-investment-in-northeast-ohio-and-columbus",
+    "titel": "Haslam Sports Group continues its investment in Northeast Ohio and Columbus",
+    "datum": "2026-11-11"
+   }
+  },
+  {
+   "name": "Sport-Firmen über HSG Ventures (z. B. TMRW Sports)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Haslam Sports Group (HSG Ventures)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Gruppe nennt viele kleinere Beteiligungen, zum Beispiel TMRW Sports, Aston Martin Racing, Dude Perfect und die Frauen-Liga WNBA. Beträge nennt sie nicht.",
+   "quelle": {
+    "url": "https://haslamsports.com/ventures/",
+    "titel": "Haslam Sports Group: Ventures",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Pilot (Raststätten und Tankstellen)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Haslam",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2024-01-17",
+   "aktion": "verkauft",
+   "text": "Die Familie verkaufte ihre letzten 20 % im Januar 2024 für 2,6 Milliarden Dollar an Berkshire Hathaway. Davor hatte sie 2017 und 2023 schon große Teile verkauft.",
+   "quelle": {
+    "url": "https://www.cspdailynews.com/mergers-acquisitions/final-20-pilot-travel-centers-cost-berkshire-hathaway-26-billion",
+    "titel": "Final 20% of Pilot Travel Centers Cost Berkshire Hathaway $2.6 Billion",
+    "datum": "2024-02-26"
+   }
+  },
+  {
+   "name": "University of Tennessee",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Dee und Jimmy Haslam",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-05",
+   "aktion": "neu",
+   "text": "Im Juni 2026 sagten sie der Universität 130 Millionen Dollar zu, die größte Spende ihrer Geschichte. 100 Millionen davon gehen an die Wirtschafts-Fakultät.",
+   "quelle": {
+    "url": "https://poetsandquants.com/2026/06/05/haslam-college-of-business-to-receive-bulk-of-the-largest-gift-in-u-of-tennessee-history/",
+    "titel": "Haslam College Of Business To Receive Bulk Of The Largest Gift In U Of Tennessee History",
+    "datum": "2026-06-05"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Das neue Stadion in Brook Park soll 2029 öffnen. Ein Gericht hat im Dezember 2026 aber 600 Millionen Dollar vom Staat gestoppt, das könnte alles verzögern.",
+   "bereich": "sport",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://www.statenews.org/government-politics/2026-12-22/transfer-of-unclaimed-funds-for-browns-stadium-project-on-hold-again-at-order-of-appeals-court",
+    "titel": "Transfer of unclaimed funds for Browns' stadium project on hold again at order of appeals court",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "was": "Die Gruppe will mehr als 4 Milliarden Dollar in Berea, Brook Park, Cleveland und Columbus investieren.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.clevelandbrowns.com/news/haslam-sports-group-continues-its-investment-in-northeast-ohio-and-columbus",
+    "titel": "Haslam Sports Group continues its investment in Northeast Ohio and Columbus",
+    "datum": "2026-11-11"
+   }
+  },
+  {
+   "was": "Neben dem Stadion soll für 1 Milliarde Dollar ein Viertel mit Hotels, Wohnungen und Musik-Halle entstehen. Der erste Teil soll 2029 öffnen.",
+   "bereich": "immobilien",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://www.clevelandbrowns.com/news/haslam-sports-group-continues-its-investment-in-northeast-ohio-and-columbus",
+    "titel": "Haslam Sports Group continues its investment in Northeast Ohio and Columbus",
+    "datum": "2026-11-11"
+   }
+  },
+  {
+   "was": "Das Frauen-Fußballteam Columbus Flight soll 2028 starten und ein eigenes Trainings-Zentrum bekommen.",
+   "bereich": "sport",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://haslamsports.com/teams/columbus-flight/",
+    "titel": "Haslam Sports Group: Columbus Flight",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Gruppe sucht gezielt Beteiligungen an Sport und Unterhaltung und baut rund um ihre Teams auch Stadien und Stadtviertel.",
+  "quelle": {
+   "url": "https://haslamsports.com/about/",
+   "titel": "Haslam Sports Group: About",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Browns: Fan-Seite durch das Sports Business Journal ersetzt. Dort stehen 3,2 % (aus Insider-Kreisen); andere Medien schreiben gerundet 3 %. Das Team bestätigt Arctos als Partner, nennt aber keine Zahl. Bucks: Anteil gilt als Minderheit (Forbes), im Dezember 2026 nennt die Presse die Haslams weiter als Mitbesitzer. Pilot: ganz verkauft, darum kein Anteil mehr. Columbus Crew: Laut Presse gab Haslam einen Teil an Nationwide ab; der Artikel ist hinter einer Bezahl-Schranke und nicht prüfbar. Lücke: Laut Forbes hält Bill Haslam die Mehrheit am Eishockey-Team Nashville Predators; das fehlt hier noch. Nashville Predators nachgetragen und im Forbes-Profil gelesen (einzige Quelle).",
+  "gestrichen": [
+   "Browns: Quelle clevelandbrownscommunity.com (Fan-Seite) und Kaufpreis von 2012",
+   "Pilot: 20 % als heutiger Anteil (seit Januar 2024 verkauft)"
+  ]
+ }
+}

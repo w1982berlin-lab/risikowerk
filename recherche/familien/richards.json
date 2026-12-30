@@ -1,0 +1,170 @@
+{
+ "id": "richards",
+ "name": "Richards",
+ "stand": "2026-12-30",
+ "rolle": "Familie von Roy Richards Sr. († 1985), Gründer des Kabel-Herstellers Southwire in Georgia. Sein Sohn Roy Richards Jr. leitet den Verwaltungsrat, Chef der Firma ist Ganesh Ramaswamy",
+ "land": "US",
+ "firma": "Southwire",
+ "investitionen": [
+  {
+   "name": "Southwire (Kabel und Drähte für Strom)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Richards",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100.0,
+   "stichtag": "2026-06-29",
+   "aktion": "gehalten",
+   "text": "Laut Forbes gehört die Firma zu 100 % der Familie. Sie macht die Hälfte der Kabel, die in den USA Strom transportieren und verteilen.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/richards/",
+    "titel": "Forbes: Richards family",
+    "datum": "2026-06-29"
+   }
+  },
+  {
+   "name": "Größeres Werk in Starkville, Mississippi",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Southwire",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-10",
+   "aktion": "aufgestockt",
+   "text": "Southwire steckt mehr als 256 Millionen Dollar in das Werk. 128 neue Stellen sind geplant. Das Geld kommt von der Firma.",
+   "quelle": {
+    "url": "https://magnoliatribune.com/2026/08/10/southwire-investing-256-million-in-starkville-expansion/",
+    "titel": "Southwire investing $256 million in Starkville expansion",
+    "datum": "2026-08-10"
+   }
+  },
+  {
+   "name": "Größeres Werk in Heflin, Alabama",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Southwire",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-11-25",
+   "aktion": "aufgestockt",
+   "text": "Southwire baut das Werk für 176 Millionen Dollar aus. Dort sollen mehr Mittelspannungs-Kabel entstehen. Das Geld kommt von der Firma.",
+   "quelle": {
+    "url": "https://www.madeinalabama.com/2025/11/wire-manufacturer-plans-176-million-expansion-in-cleburne-county/",
+    "titel": "Wire manufacturer plans $176 million expansion in Cleburne County",
+    "datum": "2025-11-25"
+   }
+  },
+  {
+   "name": "Verdigris Technologies (KI misst Strom in Rechenzentren)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Southwire",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-04",
+   "aktion": "neu",
+   "text": "Southwire beteiligte sich im März 2026. Sensoren und KI überwachen den Strom in Rechenzentren. Der Betrag ist nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/southwire-announces-strategic-investment-verdigris-170500204.html",
+    "titel": "Southwire Announces Strategic Investment in Verdigris",
+    "datum": "2026-03-04"
+   }
+  },
+  {
+   "name": "Novinium (macht alte Stromkabel wieder fit)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Southwire",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-03-28",
+   "aktion": "unklar",
+   "text": "Southwire meldete den Kauf im März 2022. Novinium arbeitet vor allem für Strom-Versorger. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/southwire-announces-acquisition-of-novinium-inc-301512008.html",
+    "titel": "Southwire Announces Acquisition of Novinium, Inc.",
+    "datum": "2022-03-28"
+   }
+  },
+  {
+   "name": "Topaz Lighting (feste Lampen)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Southwire",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-22",
+   "aktion": "reduziert",
+   "text": "Southwire kaufte Topaz 2021 und gab die festen Lampen im Dezember 2025 an Halco ab. Andere Teile von Topaz behält die Firma.",
+   "quelle": {
+    "url": "https://inside.lighting/news/25-12/halco-acquires-topaz-lighting-southwire",
+    "titel": "Halco Acquires Topaz Lighting from Southwire",
+    "datum": "2025-12-22"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familie will Southwire auf Dauer behalten. Auch die nächste Generation soll Eigentümer sein.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.southwire.com/family-owned",
+    "titel": "Southwire: Family Owned",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Southwire will die Strom-Technik für neue Rechenzentren und KI voranbringen.",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/southwire-announces-strategic-investment-verdigris-170500204.html",
+    "titel": "Southwire Announces Strategic Investment in Verdigris",
+    "datum": "2026-03-04"
+   }
+  },
+  {
+   "was": "Southwire will wachsen und dabei die Umwelt weniger belasten.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.southwire.com/sustainability",
+    "titel": "Southwire: Sustainability",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie sieht sich als Eigentümer für lange Zeit. Wichtig sind ihr nach eigenen Worten harte Arbeit, Verantwortung für andere und neue Ideen.",
+  "quelle": {
+   "url": "https://www.southwire.com/family-owned",
+   "titel": "Southwire: Family Owned",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen stimmen. Die 100 % stehen nur bei Forbes. Southwire bestätigt auf der eigenen Seite, dass die Firma seit 1950 der Familie gehört, nennt aber keine Prozente; einen besseren Beleg gibt es nicht. Verdigris ist eine echte Beteiligung, ohne Betrag. Topaz: Nur die festen Lampen gingen an Halco (Übergabe 18.12.2025). Alle Werke und Käufe bezahlt die Firma, nicht die Familie.",
+  "gestrichen": []
+ }
+}

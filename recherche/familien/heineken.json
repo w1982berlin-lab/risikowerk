@@ -1,0 +1,163 @@
+{
+ "id": "heineken",
+ "name": "de Carvalho-Heineken",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter dem Bierkonzern Heineken. Charlene de Carvalho-Heineken und Michel de Carvalho sitzen im Vorstand der Holding, Alexander de Carvalho im Board.",
+ "land": "NL",
+ "firma": "Heineken Holding / Heineken",
+ "investitionen": [
+  {
+   "name": "Heineken Holding N.V.",
+   "ticker": "HEIO.AS",
+   "bereich": "konsum",
+   "land": "NL",
+   "art": "aktie",
+   "ueber": "L'Arche Green N.V. (88,98 % Familie Heineken, 11,02 % Familie Hoyer)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Firma L'Arche Green hält 53,171 % der Heineken Holding. L'Arche Green gehört zu 88,98 % der Familie Heineken und zu 11,02 % der Familie Hoyer. Charlene de Carvalho-Heineken hält direkt weitere 0,03 %.",
+   "quelle": {
+    "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025-pdf.pdf",
+    "titel": "Heineken Holding N.V.: Annual Report 2025",
+    "datum": "2026-02-11"
+   }
+  },
+  {
+   "name": "Heineken N.V. (Bierkonzern)",
+   "ticker": "HEIA.AS",
+   "bereich": "konsum",
+   "land": "NL",
+   "art": "aktie",
+   "ueber": "Heineken Holding N.V.",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Heineken Holding besitzt 50,005 % der ausgegebenen Aktien von Heineken. So behält die Familie die Kontrolle über den Bierkonzern. Der eigene Anteil der Familie ist kleiner, weil es in der Holding weitere Aktionäre gibt.",
+   "quelle": {
+    "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025-pdf.pdf",
+    "titel": "Heineken Holding N.V.: Annual Report 2025",
+    "datum": "2026-02-11"
+   }
+  },
+  {
+   "name": "FIFCO (Getränke und Läden in Mittelamerika)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "CR",
+   "art": "firma",
+   "ueber": "Heineken N.V.",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-30",
+   "aktion": "neu",
+   "text": "Heineken kaufte das Getränke- und Ladengeschäft von FIFCO in Mittelamerika für rund 3,2 Milliarden Dollar. Der Abschluss wurde am 30. Januar 2026 gemeldet. Das Geld kommt von der Firma, nicht von der Familie.",
+   "quelle": {
+    "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025-pdf.pdf",
+    "titel": "Heineken Holding N.V.: Annual Report 2025",
+    "datum": "2026-02-11"
+   }
+  },
+  {
+   "name": "304 Pubs in Großbritannien (von Stonegate)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Heineken UK (Star Pubs)",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-23",
+   "aktion": "neu",
+   "text": "Heineken kaufte 304 Pubs von Stonegate, laut Berichten für rund 300 Millionen Pfund. Vorher hatte die Tochter Star Pubs etwa 2.300 Pubs. Es ist Geld der Firma.",
+   "quelle": {
+    "url": "https://www.dailyecho.co.uk/news/national/26754010.heineken-snaps-300-uk-pubs-rival-stonegate/",
+    "titel": "Heineken snaps up more than 300 UK pubs from rival Stonegate",
+    "datum": "2026-11-23"
+   }
+  },
+  {
+   "name": "Compañía Cervecera de Nicaragua (Brauerei)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "NI",
+   "art": "firma",
+   "ueber": "Heineken N.V. (über Nicaragua Brewing Holding)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-30",
+   "aktion": "aufgestockt",
+   "text": "Durch den FIFCO-Kauf stieg der indirekte Anteil von Heineken an der Brauerei in Nicaragua von 12,45 % auf 49,85 %. Das ist der Anteil der Firma, nicht der Familie.",
+   "quelle": {
+    "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025-pdf.pdf",
+    "titel": "Heineken Holding N.V.: Annual Report 2025",
+    "datum": "2026-02-11"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Heineken will bis 2030 nur noch Gerste und Hopfen aus nachhaltigem Anbau verwenden (100 %).",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025-pdf.pdf",
+    "titel": "Heineken Holding N.V.: Annual Report 2025",
+    "datum": "2026-02-11"
+   }
+  },
+  {
+   "was": "Heineken will bis 2030 weltweit nur noch 2,6 Liter Wasser je Liter Bier verbrauchen (2,6 hl/hl).",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-04/heineken-holding-nv-annual-report-2025-pdf.pdf",
+    "titel": "Heineken Holding N.V.: Annual Report 2025",
+    "datum": "2026-02-11"
+   }
+  },
+  {
+   "was": "Mit dem Plan „EverGreen 2030“ will Heineken beim Umsatz aus eigener Kraft jedes Jahr im mittleren einstelligen Prozentbereich wachsen.",
+   "bereich": "konsum",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/future-beer-ever-green-050000385.html",
+    "titel": "The Future of Beer is (Ever)Green!",
+    "datum": "2025-10-23"
+   }
+  },
+  {
+   "was": "Heineken will bis 2040 in der ganzen Lieferkette klimaneutral sein (netto null CO2).",
+   "bereich": "klima",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://news.europawire.eu/heinekens-brazilian-forest-project-offers-a-test-of-carbon-removal-inside-supply-chains/2026/12/20/13/08/03/196041/",
+    "titel": "Heineken's Brazilian forest project offers a test of carbon removal inside supply chains",
+    "datum": "2026-12-20"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie hält über eine Holding fest die Mehrheit am Bierkonzern. Heineken selbst folgt dem Fünf-Jahres-Plan „EverGreen 2030“ und will damit stetig wachsen.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/future-beer-ever-green-050000385.html",
+   "titel": "The Future of Beer is (Ever)Green!",
+   "datum": "2025-10-23"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle vier Quellen geöffnet. Die 53,171 % gehören der Firma L'Arche Green; daran hält die Familie Hoyer 11,02 %. Deshalb steht die Zahl nur noch im Text und nicht mehr als Anteil der Familie. FIFCO: Abschluss am 30.01.2026 und Preis von rund 3,2 Milliarden Dollar stehen im Jahresbericht (Punkt 13.5). Nicaragua gehört zum selben Kauf. 304 Pubs: Presse meldet den Kauf als erfolgt; der Preis von rund 300 Millionen Pfund ist nur ein Pressebericht.",
+  "gestrichen": [
+   "Heineken Holding: 53,171 % als Anteil der Familie (enthält die Familie Hoyer)"
+  ]
+ }
+}

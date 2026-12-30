@@ -1,0 +1,256 @@
+{
+ "id": "al_saud",
+ "name": "Al Saud",
+ "stand": "2026-12-30",
+ "rolle": "Herrscherfamilie von Saudi-Arabien. Bekannt als Anleger ist Prinz Al-Walid bin Talal mit Kingdom Holding, dazu Prinz Khaled bin Alwaleed mit KBW Ventures. Der Staatsfonds PIF gehört dem Staat.",
+ "land": "SA",
+ "firma": "Kingdom Holding",
+ "investitionen": [
+  {
+   "name": "Kingdom Holding",
+   "ticker": "4280.SR",
+   "bereich": "finanzen",
+   "land": "SA",
+   "art": "aktie",
+   "ueber": "Prinz Al-Walid bin Talal persönlich",
+   "betrag": null,
+   "waehrung": "SAR",
+   "anteil_prozent": 78.13,
+   "stichtag": "2026-12-29",
+   "aktion": "unklar",
+   "text": "Prinz Al-Walid bin Talal gehören 78,13 % von Kingdom Holding, dem Staatsfonds PIF 16,87 %. Viele Käufe unten macht diese Firma.",
+   "quelle": {
+    "url": "https://www.billionaires.africa/2026/12/29/saudi-billionaire-alwaleed-bin-talal-sells-2-billion-of-meta-and-citi-shares/",
+    "titel": "Saudi billionaire Alwaleed bin Talal sells $2 billion of Meta and Citi shares",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "name": "SpaceX",
+   "ticker": null,
+   "bereich": "raumfahrt",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Kingdom Holding (Prinz Al-Walid bin Talal)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-12",
+   "aktion": "unklar",
+   "text": "Kingdom Holding meldete 42,4 Millionen SpaceX-Aktien. Zum Schlusskurs am ersten Börsentag (12. Juni 2026) waren sie 6,8 Milliarden Dollar wert. Der heutige Wert kann anders sein.",
+   "quelle": {
+    "url": "https://www.livemint.com/companies/people/spacex-ipo-prince-alwaleed-kingdom-holding-saudi-arabia-11781532291948.html",
+    "titel": "SpaceX surged 19% on stock market debut, lifting Prince Alwaleed bin Talal's stake to nearly $7 bn",
+    "datum": "2026-06-15"
+   }
+  },
+  {
+   "name": "Four Seasons (Hotels)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "CA",
+   "art": "firma",
+   "ueber": "Kingdom Holding (Prinz Al-Walid bin Talal)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 20.1,
+   "stichtag": "2026-12-09",
+   "aktion": "reduziert",
+   "text": "Kingdom Holding verkaufte rund 4 % der Hotelkette für etwa 470 Millionen Dollar an eine Firma von Bill Gates. Es bleiben 20,1 %.",
+   "quelle": {
+    "url": "https://www.zawya.com/en/capital-markets/saudi-arabias-kingdom-holding-trims-stake-in-four-seasons-in-470mln-deal-2884586",
+    "titel": "Saudi Arabia's Kingdom Holding trims stake in Four Seasons in $470mln deal",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "name": "12 Auslandsaktien (Citigroup, Meta, Uber, Alibaba und andere)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Kingdom Holding (Prinz Al-Walid bin Talal)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-28",
+   "aktion": "reduziert",
+   "text": "Kingdom Holding verkaufte zwischen 18. November und 28. Dezember 2026 Teile seiner Aktien von 12 Firmen für rund 2,07 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://www.arabnews.pk/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3011360",
+    "titel": "Kingdom Holding sells $2.07bn in stakes across 12 global companies",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "name": "Banque Saudi Fransi",
+   "ticker": "1050.SR",
+   "bereich": "finanzen",
+   "land": "SA",
+   "art": "aktie",
+   "ueber": "Kingdom Holding (Prinz Al-Walid bin Talal)",
+   "betrag": null,
+   "waehrung": "SAR",
+   "anteil_prozent": 16.2,
+   "stichtag": "2026-12-17",
+   "aktion": "unklar",
+   "text": "Kingdom Holding hält 16,2 % der Banque Saudi Fransi.",
+   "quelle": {
+    "url": "https://www.edisongroup.com/research/potential-addition-to-its-saudi-banking-exposure/BM-4517/",
+    "titel": "Edison: Kingdom Holding Company – Potential addition to its Saudi banking exposure",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "Al Hilal (Fußballklub)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "SA",
+   "art": "firma",
+   "ueber": "Kingdom Holding (Prinz Al-Walid bin Talal)",
+   "betrag": null,
+   "waehrung": "SAR",
+   "anteil_prozent": 70,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Kingdom Holding kaufte 70 % des Fußballklubs Al Hilal für 840 Millionen Riyal. Der Kauf war im September 2026 fertig.",
+   "quelle": {
+    "url": "https://www.edisongroup.com/research/potential-addition-to-its-saudi-banking-exposure/BM-4517/",
+    "titel": "Edison: Kingdom Holding Company – Potential addition to its Saudi banking exposure",
+    "datum": "2026-12-17"
+   }
+  },
+  {
+   "name": "Lucid (Elektroautos)",
+   "ticker": "LCID",
+   "bereich": "verkehr",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Prinz Al-Walid bin Talal persönlich",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 4.95,
+   "stichtag": "2026-07-29",
+   "aktion": "neu",
+   "text": "Al-Walid meldete im Sommer 2026 selbst 19.513.000 Aktien des Elektroauto-Herstellers Lucid. Erst waren das 5 %, nach neuen Aktien der Firma 4,95 %.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1811210/000112329226001096/xslSCHEDULE_13G_X01/primary_doc.xml",
+    "titel": "SEC Schedule 13G/A: Lucid Group",
+    "datum": "2026-08-13"
+   }
+  },
+  {
+   "name": "Jeddah Tower",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "SA",
+   "art": "immobilie",
+   "ueber": "Kingdom Holding (Prinz Al-Walid bin Talal)",
+   "betrag": null,
+   "waehrung": "SAR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-30",
+   "aktion": "unklar",
+   "text": "Kingdom Holding ist an der Firma beteiligt, die den Jeddah Tower baut. Er soll mehr als 1.000 Meter hoch werden und ist noch nicht fertig.",
+   "quelle": {
+    "url": "https://tradearabia.com/News/490740/Jeddah-Tower-on-track-for-two-major-milestones",
+    "titel": "TradeArabia: Jeddah Tower on track for two major milestones",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "Astromech (KI für Biologie)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "KBW Ventures (Prinz Khaled bin Alwaleed)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-24",
+   "aktion": "neu",
+   "text": "KBW Ventures machte bei einer Finanzierung über 20 Millionen Dollar mit. Der eigene Anteil ist nicht genannt.",
+   "quelle": {
+    "url": "https://kbw-ventures.com/astromech-raises-new-capital-to-further-advance-predictive-ai-models-of-biological-evolutionary-change/",
+    "titel": "KBW Ventures: Astromech Raises New Capital",
+    "datum": "2026-09-24"
+   }
+  },
+  {
+   "name": "Colossal Biosciences (Gen-Technik)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "startup",
+   "ueber": "KBW Ventures (Prinz Khaled bin Alwaleed)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-24",
+   "aktion": "unklar",
+   "text": "KBW Ventures ist an der Gen-Technik-Firma beteiligt. Wie viel Geld das ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://kbw-ventures.com/astromech-raises-new-capital-to-further-advance-predictive-ai-models-of-biological-evolutionary-change/",
+    "titel": "KBW Ventures: Astromech Raises New Capital",
+    "datum": "2026-09-24"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der Jeddah Tower soll das höchste Gebäude der Welt werden und 2028 fertig sein.",
+   "bereich": "immobilien",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.yahoo.com/news/science/articles/future-world-tallest-tower-faces-093000512.html",
+    "titel": "Newsweek (über Yahoo): Future world’s tallest tower faces El Niño challenge",
+    "datum": "2026-11-07"
+   }
+  },
+  {
+   "was": "Kingdom Holding will ausgewählte alte Beteiligungen verkaufen und das Geld in Anlagen stecken, die wachsen und laufend Ertrag bringen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.arabnews.pk/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3011360",
+    "titel": "Kingdom Holding sells $2.07bn in stakes across 12 global companies",
+    "datum": "2026-12-29"
+   }
+  },
+  {
+   "was": "Seine Stiftung will Forschung und neue Technik in Saudi-Arabien fördern.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.prnewswire.co.uk/news-releases/alwaleed-philanthropies-and-the-research-development-and-innovation-authority-sign-strategic-partnership-valued-at-sar-10-million-to-advance-innovation-and-technology-solutions-302939339.html",
+    "titel": "Alwaleed Philanthropies and RDIA sign strategic partnership",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "was": "KBW Ventures will in Technik investieren, die das Leben verändert, und in nachhaltige Lösungen.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.kbw-ventures.com/",
+    "titel": "KBW Ventures: Startseite",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Kingdom Holding verkauft Teile alter Beteiligungen und steckt das Geld in neue Anlagen. Ein Teil dient auch dazu, Schulden zu senken.",
+  "quelle": {
+   "url": "https://www.zawya.com/en/capital-markets/saudi-arabias-kingdom-holding-trims-stake-in-four-seasons-in-470mln-deal-2884586",
+   "titel": "Saudi Arabia's Kingdom Holding trims stake in Four Seasons in $470mln deal",
+   "datum": "2026-12-09"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Die übernommenen Zeilen stimmen mit der geprüften Datei zu Al-Walid bin Talal überein; Quellen trotzdem kurz geöffnet. Neue Zeilen (KBW Ventures: Astromech, Colossal) bestätigt. Jeddah Tower jetzt mit TradeArabia und Newsweek belegt. Für 78,13 % an Kingdom Holding wurde keine stärkere Quelle als billionaires.africa gefunden. Staatsfonds PIF ist getrennt.",
+  "gestrichen": []
+ }
+}

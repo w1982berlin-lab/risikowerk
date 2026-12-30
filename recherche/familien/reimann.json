@@ -1,0 +1,230 @@
+{
+ "id": "reimann",
+ "name": "Reimann",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter der Holding JAB (Marken wie Coty, Krispy Kreme, Pret A Manger). Die Familie tritt kaum öffentlich auf; Manager führen JAB.",
+ "land": "DE",
+ "firma": "JAB Holding",
+ "investitionen": [
+  {
+   "name": "Coty (Parfüm und Kosmetik)",
+   "ticker": "COTY",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "JAB-Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-10",
+   "aktion": "unklar",
+   "text": "Der JAB-Gruppe werden rund 54 % der Coty-Aktien zugerechnet. Darin sind auch Stimmen des früheren Coty-Chairmans Peter Harf und seiner Firma HFS enthalten. Den eigenen Anteil von JAB nennt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1024305/000102430526000060/coty-20260924.htm",
+    "titel": "Coty Inc.: Proxy Statement 2026",
+    "datum": "2026-09-24"
+   }
+  },
+  {
+   "name": "Krispy Kreme (Donuts)",
+   "ticker": "DNUT",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "JAB-Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 43.03,
+   "stichtag": "2026-06-16",
+   "aktion": "unklar",
+   "text": "JAB meldet 74.190.990 Aktien, das sind 43,03 % von Krispy Kreme. Die Aktien hält die Tochter JAB Indulgence.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1857154/000110465926074587/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "titel": "Krispy Kreme: Schedule 13D/A",
+    "datum": "2026-06-16"
+   }
+  },
+  {
+   "name": "Keurig Dr Pepper (Getränke)",
+   "ticker": "KDP",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "JAB Holding",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 4.3,
+   "stichtag": "2026-06-11",
+   "aktion": "verkauft",
+   "text": "JAB verkaufte im Juni 2026 die letzten 4,3 % für 31 $ je Aktie, zusammen 1,8 Mrd. $. Damit hat JAB das Geschäft mit Kaffee-Marken und Getränken beendet. Kaffeehäuser wie Espresso House und Caribou Coffee gehören weiter zu JAB.",
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "JDE Peet's (Kaffee)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "NL",
+   "art": "aktie",
+   "ueber": "JAB Holding",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-01",
+   "aktion": "verkauft",
+   "text": "Keurig Dr Pepper übernahm JDE Peet's am 1.4.2026 für 31,85 € je Aktie. JAB gab dabei seine Beteiligung ab.",
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Pret A Manger (Imbiss-Läden)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "JAB Holding",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Pret A Manger hat rund 750 Läden in 21 Märkten und gehört zu den Beteiligungen von JAB. Die Kette verkauft Sandwiches und Kaffee.",
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Panera (Bäckerei-Restaurants)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "JAB Holding",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Panera gehört zu den Beteiligungen von JAB. Die Kette wird gerade umgebaut, um wieder besser zu laufen.",
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "NVA (Tierkliniken)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "firma",
+   "ueber": "JAB Holding",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "NVA betreibt rund 1.300 Standorte für Tiermedizin und gehört zu den Beteiligungen von JAB.",
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Columbian Financial Group (Lebensversicherung)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "JAB Versicherungs-Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-03",
+   "aktion": "neu",
+   "text": "Der Kauf des US-Versicherers wurde am 3.9.2026 abgeschlossen. JAB baut damit sein Geschäft mit Lebensversicherungen aus.",
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "name": "Utmost Life and Pensions (Renten, UK)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "JAB Insurance",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-28",
+   "aktion": "neu",
+   "text": "JAB schloss den Kauf am 28.10.2026 ab. Der Versicherer hat rund 300.000 Kunden und heißt jetzt JAB Pensions.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/jab-insurance-completes-acquisition-utmost-160000606.html",
+    "titel": "JAB Insurance completes acquisition of Utmost Life and Pensions",
+    "datum": "2026-10-28"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "JAB will eine weltweit führende Gruppe für Lebensversicherung und Altersvorsorge aufbauen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "was": "JAB will in den nächsten 18 bis 24 Monaten den Anteil von Börsen-Beteiligungen erhöhen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/10/JAB_Holding_Company_S.ar_.l-Half-Year_Report-2026.pdf",
+    "titel": "JAB Holding Company: Half-Year Report 2026",
+    "datum": "2026-09-16"
+   }
+  },
+  {
+   "was": "JAB will den eigenen Ausstoß von Treibhausgas bis 2030 um 46,2 % senken (Vergleich 2020).",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.jabholco.com/wp-content/uploads/2026/05/JAB-SLB-progress-report-2025_final.pdf",
+    "titel": "JAB: SLB progress report 2025",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "JAB will mit geduldigem Geld Firmen aufbauen, die lange halten und Krisen gut überstehen.",
+  "quelle": {
+   "url": "https://www.jabholco.com/",
+   "titel": "JAB Holding Company",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Coty: Die 54 % sind mit fremden Stimmen gerechnet, darum nur im Text. Kaffee: JAB nennt den Verkauf von JDE Peet’s und Keurig Dr Pepper selbst den Ausstieg aus „Coffee & Beverages“. Ganz weg vom Kaffee ist JAB aber nicht: Espresso House, Caribou Coffee und Pret A Manger bleiben. An JAB sind neben der Familie auch Manager beteiligt; die Anteile von JAB sind darum nicht ganz Eigentum der Familie. Dass die Familie Reimann hinter JAB steht, nennen die geöffneten JAB-Berichte nicht mit Namen. Utmost und Columbian: Abschluss belegt.",
+  "gestrichen": [
+   "Coty: Anteil 54 % (enthält Stimmen aus Vollmachten)",
+   "Keurig Dr Pepper: Aussage, JAB sei ganz aus dem Kaffee-Geschäft ausgestiegen"
+  ]
+ }
+}

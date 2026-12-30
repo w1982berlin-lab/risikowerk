@@ -1,0 +1,201 @@
+{
+ "id": "rollins",
+ "name": "Rollins",
+ "stand": "2026-12-30",
+ "rolle": "Großaktionäre des Schädlingsbekämpfers Rollins (Marke Orkin). Öffentlich tätig sind Gary W. Rollins, Timothy C. Rollins, Amy R. Kreisler und Pamela R. Rollins. Die private Familienholding heißt LOR, Inc.",
+ "land": "US",
+ "firma": "LOR, Inc.",
+ "investitionen": [
+  {
+   "name": "Rollins, Inc.",
+   "ticker": "ROL",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familiengruppe mit LOR, Inc. und weiteren Familienfirmen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-17",
+   "aktion": "gehalten",
+   "text": "Die Familiengruppe meldet zusammen 182.430.847 Aktien, das sind 37,9 Prozent. Gezählt sind auch Aktien in Stiftungen und Trusts, die Mitglieder nur mitverwalten. Rollins bekämpft Schädlinge, die bekannteste Marke ist Orkin.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/84839/000110465926109332/primary_doc.xml",
+    "titel": "Schedule 13D/A Nr. 19 zu Rollins, Inc. (SEC)",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "Rollins, Inc. (Verkauf im November 2025)",
+   "ticker": "ROL",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "LOR, Inc. und Rollins Holding Company",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-11-12",
+   "aktion": "reduziert",
+   "text": "Die beiden Familienfirmen verkauften 17.391.305 Aktien zu 57,50 Dollar je Aktie und dazu 2.608.695 Aktien aus einer Option der Bank. 3.478.260 Aktien davon kaufte Rollins selbst zurück. Der Verkauf wurde am 12. November 2025 abgeschlossen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/84839/000008483926000014/rol-20260317.htm",
+    "titel": "Rollins, Inc.: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-03-17"
+   }
+  },
+  {
+   "name": "RPC, Inc.",
+   "ticker": "RES",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familiengruppe mit LOR, Inc. und weiteren Familienfirmen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-17",
+   "aktion": "gehalten",
+   "text": "Die Familiengruppe meldet zusammen 125.470.221 Aktien, das sind 56,6 Prozent. Gezählt sind auch Aktien in Stiftungen und Trusts, die Mitglieder nur mitverwalten. RPC ist ein Dienstleister für Öl- und Gasfelder.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/742278/000110465926109328/primary_doc.xml",
+    "titel": "Schedule 13D/A zu RPC, Inc. (SEC)",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "MasterCraft Boat Holdings",
+   "ticker": "MCFT",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familiengruppe mit LOR, Inc. und weiteren Familienfirmen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-17",
+   "aktion": "gehalten",
+   "text": "Die Familiengruppe meldet zusammen 5.665.995 Aktien des Bootsbauers, das sind 23,2 Prozent. Die Aktien bekam sie, als MasterCraft im Mai 2026 den Bootsbauer Marine Products übernahm.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1638290/000110465926109327/primary_doc.xml",
+    "titel": "Schedule 13D/A zu MasterCraft Boat Holdings (SEC)",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "Marine Products Corporation",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familiengruppe mit LOR, Inc. und weiteren Familienfirmen",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-15",
+   "aktion": "verkauft",
+   "text": "Die Firma ging am 15. Mai 2026 in MasterCraft auf. Je Aktie gab es 0,232 MasterCraft-Aktien und 2,43 Dollar in bar.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1638290/000110465926065757/primary_doc.xml",
+    "titel": "Schedule 13D zu MasterCraft Boat Holdings (SEC)",
+    "datum": "2026-05-22"
+   }
+  },
+  {
+   "name": "O. Wayne Rollins Foundation: Spenden im Jahr 2025",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "O. Wayne Rollins Foundation (Familienstiftung)",
+   "betrag": 72104568,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Stiftung gab im Geschäftsjahr bis Dezember 2025 für wohltätige Zwecke 72.104.568 Dollar aus. Ihr Vermögen betrug 556.465.409 Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/586066677",
+    "titel": "O. Wayne Rollins Foundation: Steuererklärungen (ProPublica)",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Emory University, Candler School of Theology",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "O. Wayne Rollins Foundation (Familienstiftung)",
+   "betrag": 20000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Im November 2024 schenkte die Stiftung der theologischen Schule 20 Millionen Dollar für Stipendien.",
+   "quelle": {
+    "url": "https://saportareport.com/rollins-family-honors-roots-with-20-million-gift-for-theological-education/",
+    "titel": "Rollins family honors roots with $20 million gift for theological education (SaportaReport)",
+    "datum": "2025-02-20"
+   }
+  },
+  {
+   "name": "Emory University, Rollins School of Public Health",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "O. Wayne Rollins Foundation (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2019-02-13",
+   "aktion": "unklar",
+   "text": "2019 sagte die Stiftung 65 Millionen Dollar für ein neues Gebäude der Schule für öffentliche Gesundheit zu. Das ist die Zusage von damals. Wie viel schon bezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://news.emory.edu/stories/2019/02/rollins-foundation-gift-emory-advances-public-health",
+    "titel": "Rollins Foundation gift to Emory advances public health (Emory University)",
+    "datum": "2019-02-13"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Familienstiftung will die Ausbildung und Forschung für öffentliche Gesundheit an der Emory University voranbringen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://news.emory.edu/stories/2019/02/rollins-foundation-gift-emory-advances-public-health",
+    "titel": "Rollins Foundation gift to Emory advances public health (Emory University)",
+    "datum": "2019-02-13"
+   }
+  },
+  {
+   "was": "Die Familie will mit Stipendien angehenden Theologen das Studium an der Emory University erleichtern.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://saportareport.com/rollins-family-honors-roots-with-20-million-gift-for-theological-education/",
+    "titel": "Rollins family honors roots with $20 million gift for theological education (SaportaReport)",
+    "datum": "2025-02-20"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie hält große Anteile an wenigen Börsenfirmen gemeinsam als Gruppe. Bei der Holding LOR betreut Timothy Rollins die Geldanlagen und die Rinderzucht.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/84839/000008483926000014/rol-20260317.htm",
+   "titel": "Rollins, Inc.: Einladung zur Hauptversammlung 2026 (SEC)",
+   "datum": "2026-03-17"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Aktienzahlen stimmen. 37,9 %, 56,6 % und 23,2 % sind Summen einer gemeldeten Gruppe (vier Familienmitglieder, ihre Firmen und Trusts, auch gemeinnützige Trusts); sie stehen deshalb nur im Text. LOR, Inc. selbst hält 145.284.066 Rollins-Aktien. Verkauf im November 2025: Die Zusatz-Aktien wurden wirklich verkauft, nicht nur angeboten. Die Meldungen vom 21.09.2026 betreffen eine Umverteilung innerhalb der Familie am 17.09.2026, keinen Verkauf. 20 Millionen für Candler: Der Artikel stammt von der Universität selbst („gave“).",
+  "gestrichen": [
+   "Anteil 37,9 / 56,6 / 23,2 Prozent als Familien-Anteil: Gruppensummen, jetzt nur im Text",
+   "Stichtag 21.09.2026 bei RPC und MasterCraft: richtig ist der 17.09.2026"
+  ]
+ }
+}

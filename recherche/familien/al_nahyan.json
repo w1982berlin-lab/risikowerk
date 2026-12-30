@@ -1,0 +1,204 @@
+{
+ "id": "al_nahyan",
+ "name": "Al Nahyan",
+ "stand": "2026-12-30",
+ "rolle": "Herrscherfamilie von Abu Dhabi. Bekannt sind Scheich Mansour (Manchester City) und Scheich Tahnoon (Chairman von IHC und G42). Staatsfonds wie ADIA und Mubadala gehören dem Staat und stehen hier nicht.",
+ "land": "AE",
+ "firma": "Royal Group / Fount Trust",
+ "investitionen": [
+  {
+   "name": "City Football Group (Manchester City)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Newton Investment and Development (Scheich Mansour)",
+   "betrag": 100000000,
+   "waehrung": "GBP",
+   "anteil_prozent": 81,
+   "stichtag": "2026-10-14",
+   "aktion": "aufgestockt",
+   "text": "Mansour kaufte im Oktober 2026 über seine Firma Newton neue Anteile für 100 Millionen Pfund. Er hält nun rund 81 %. Das britische Firmen-Register nennt ihn mit 75 % oder mehr.",
+   "quelle": {
+    "url": "https://www.cityam.com/sheikh-mansour-doubles-down-on-manchester-city-with-100m-injection-despite-legal-row/",
+    "titel": "City AM: Sheikh Mansour doubles down on Manchester City with £100m injection",
+    "datum": "2026-10-26"
+   }
+  },
+  {
+   "name": "Manchester Life (Mietwohnungen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "GB",
+   "art": "immobilie",
+   "ueber": "Abu Dhabi United Group (Scheich Mansour)",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-21",
+   "aktion": "unklar",
+   "text": "Mansours Firma und die Stadt Manchester bauten gemeinsam 1.800 Wohnungen. Das ganze Projekt umfasst 1 Milliarde Pfund; ein Teil kam aus öffentlichen Krediten.",
+   "quelle": {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+    "titel": "The Guardian: Manchester City owners received £120m in taxpayer-funded property loans",
+    "datum": "2026-12-21"
+   }
+  },
+  {
+   "name": "International Holding Company (IHC)",
+   "ticker": "IHC.AD",
+   "bereich": "finanzen",
+   "land": "AE",
+   "art": "aktie",
+   "ueber": "Fount Trust / Royal Group (laut Presse Scheich Tahnoon)",
+   "betrag": null,
+   "waehrung": "AED",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-21",
+   "aktion": "unklar",
+   "text": "Oben steht der Fount Trust, darunter Royal Group und Pal Group als Mehrheits-Aktionär. The National nennt Scheich Tahnoon als letzten Eigentümer des Trusts. IHC selbst nennt keinen Namen. Privat und Staat sind schwer zu trennen.",
+   "quelle": {
+    "url": "https://www.thenationalnews.com/business/2026/09/21/ihc-confirms-fount-trust-as-ultimate-parent-after-ownership-restructure/",
+    "titel": "The National: IHC confirms Fount Trust as ultimate parent",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "OpenAI, Anthropic und Cerebras",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "firma",
+   "ueber": "IHC (Firma; laut Presse über Fount Trust bei Scheich Tahnoon)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "IHC baute 2026 seine Beteiligung an KI-Firmen aus, darunter OpenAI, Anthropic und Cerebras. Es zahlt die Firma. Die Höhe ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/ihc-delivers-aed-100.5bln-revenue-and-aed-32.5bln-profit-after-tax-in-9m-2026-supported-by-global-expansion-and-portfolio-growth-2021863",
+    "titel": "IHC: results for the first nine months of 2026",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "name": "SpaceX",
+   "ticker": null,
+   "bereich": "raumfahrt",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "IHC (Firma; laut Presse über Fount Trust bei Scheich Tahnoon)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "IHC war ein früher Geldgeber von SpaceX. Nach dem Börsengang machte die Firma einen Teil davon zu Geld. Es ist Geld der Firma, nicht der Familie.",
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/ihc-delivers-aed-100.5bln-revenue-and-aed-32.5bln-profit-after-tax-in-9m-2026-supported-by-global-expansion-and-portfolio-growth-2021863",
+    "titel": "IHC: results for the first nine months of 2026",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "name": "Sammaan Capital (Kredite, Indien)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "IN",
+   "art": "aktie",
+   "ueber": "IHC (Firma; laut Presse über Fount Trust bei Scheich Tahnoon)",
+   "betrag": null,
+   "waehrung": "INR",
+   "anteil_prozent": 26.67,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "IHC hält 26,67 % der indischen Kredit-Firma. Das gehört zu einem Plan über 1 Milliarde Dollar. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/ihc-delivers-aed-100.5bln-revenue-and-aed-32.5bln-profit-after-tax-in-9m-2026-supported-by-global-expansion-and-portfolio-growth-2021863",
+    "titel": "IHC: results for the first nine months of 2026",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "name": "Traverse Midstream (Gas-Leitungen, USA)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "ePointZero (IHC-Gruppe)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "neu",
+   "text": "Eine Firma der IHC-Gruppe kaufte im Juli 2026 den US-Betreiber von Gas-Anlagen für 2,25 Milliarden Dollar. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/ihc-delivers-aed-100.5bln-revenue-and-aed-32.5bln-profit-after-tax-in-9m-2026-supported-by-global-expansion-and-portfolio-growth-2021863",
+    "titel": "IHC: results for the first nine months of 2026",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "name": "Alpha Wave Global (Geld-Anlage)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Judan Financial (IHC-Gruppe)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 50.1,
+   "stichtag": "2026-09-30",
+   "aktion": "neu",
+   "text": "Die IHC-Gruppe kaufte 50,1 % dieser Anlage-Firma. Sie verwaltet mehr als 35 Milliarden Dollar. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/ihc-delivers-aed-100.5bln-revenue-and-aed-32.5bln-profit-after-tax-in-9m-2026-supported-by-global-expansion-and-portfolio-growth-2021863",
+    "titel": "IHC: results for the first nine months of 2026",
+    "datum": "2026-11-05"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die City Football Group will die neuen 100 Millionen Pfund für laufende Aufgaben und geplante Investitionen in der ganzen Gruppe nutzen.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.cityam.com/sheikh-mansour-doubles-down-on-manchester-city-with-100m-injection-despite-legal-row/",
+    "titel": "City AM: Sheikh Mansour doubles down on Manchester City with £100m injection",
+    "datum": "2026-10-26"
+   }
+  },
+  {
+   "was": "IHC will mit Marlan Space in die Raumfahrt einsteigen und 80 % der Firma kaufen. Die Behörden müssen noch zustimmen.",
+   "bereich": "raumfahrt",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/ihc-delivers-aed-100.5bln-revenue-and-aed-32.5bln-profit-after-tax-in-9m-2026-supported-by-global-expansion-and-portfolio-growth-2021863",
+    "titel": "IHC: results for the first nine months of 2026",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "was": "Der Fount Trust soll IHC über Generationen hinweg stabil halten.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.zawya.com/en/press-release/companies-news/ihc-confirms-fount-trust-as-ultimate-parent-and-outlines-long-term-stewardship-rationale-1021320",
+    "titel": "IHC: Fount Trust as ultimate parent (Pressemitteilung)",
+    "datum": "2026-09-21"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, nur MENAFN war gesperrt und wurde ersetzt. City Football Group: 100 Millionen Pfund und rund 81 % mit City AM belegt, dazu das britische Firmen-Register (Mansour 75 % oder mehr). IHC: The National nennt Scheich Tahnoon als letzten Eigentümer des Fount Trust, IHC selbst nennt keinen Namen; alle IHC-Zeilen sind als Geld der Firma markiert. billionaires.africa ersetzt.",
+  "gestrichen": [
+   "World Liberty Financial: Der Anteil wurde im Dezember 2026 verschenkt und gehört nicht mehr dazu.",
+   "Ziel „Marlan Space baut Satelliten“: Die Firma gehört noch nicht zu IHC, die Behörden müssen erst zustimmen."
+  ]
+ }
+}

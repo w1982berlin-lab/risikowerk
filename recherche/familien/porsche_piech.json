@@ -1,0 +1,230 @@
+{
+ "id": "porsche_piech",
+ "name": "Porsche / Piëch",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für VW und Porsche. Die Familien halten ihre Anteile über die Holding Porsche SE. Wolfgang Porsche führt dort den Aufsichtsrat, Hans Dieter Pötsch den Vorstand.",
+ "land": "DE",
+ "firma": "Porsche Automobil Holding SE",
+ "investitionen": [
+  {
+   "name": "Volkswagen",
+   "ticker": "VOW3.DE",
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Porsche SE hält 31,9 % des Kapitals von Volkswagen und 53,3 % der Stamm-Aktien, die Stimmrechte haben. Den Familien gehören alle Stamm-Aktien der Porsche SE; die gleich vielen Vorzugs-Aktien gehören anderen Anlegern.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/fileadmin/downloads/investorrelations/Equity_Story/Porsche_SE_EquityStory.pdf",
+    "titel": "Porsche SE: Equity Story, Dezember 2026",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Porsche AG (Sportwagen)",
+   "ticker": "P911.DE",
+   "bereich": "luxus",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Porsche SE besitzt 25 % plus eine Aktie der Stamm-Aktien des Sportwagen-Bauers. Das sind 12,5 % des ganzen Kapitals. Es ist der Anteil der Holding, nicht der Familien allein.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/fileadmin/downloads/investorrelations/Equity_Story/Porsche_SE_EquityStory.pdf",
+    "titel": "Porsche SE: Equity Story, Dezember 2026",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Quantum Systems (Drohnen)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "startup",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Die Holding ist am Drohnen-Bauer beteiligt und gab 2026 noch einmal Geld. Die Höhe nennt sie nicht.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/difficult-conditions-in-the-automotive-industry-impact-porsche-ses-earnings-figures",
+    "titel": "Porsche SE: Ergebnis der ersten neun Monate 2026",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "name": "Isar Aerospace (Raketen)",
+   "ticker": null,
+   "bereich": "raumfahrt",
+   "land": "DE",
+   "art": "startup",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Die Holding ist am deutschen Raketen-Bauer beteiligt und gab 2026 noch einmal Geld.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/difficult-conditions-in-the-automotive-industry-impact-porsche-ses-earnings-figures",
+    "titel": "Porsche SE: Ergebnis der ersten neun Monate 2026",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "name": "Stoke Space (Raketen)",
+   "ticker": null,
+   "bereich": "raumfahrt",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-08",
+   "aktion": "neu",
+   "text": "Neu seit September 2026: Die Holding gab einen niedrigen zweistelligen Millionen-Betrag in Dollar. Stoke Space baut Raketen, die man ganz wiederverwenden kann.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-acquires-a-stake-in-us-space-company-stoke-space",
+    "titel": "Porsche SE acquires a stake in U.S. space company Stoke Space",
+    "datum": "2026-09-08"
+   }
+  },
+  {
+   "name": "DTCP Defence Fund (Verteidigung)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "fonds",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-03-26",
+   "aktion": "neu",
+   "text": "Die Holding zeichnete Anfang 2026 Anteile für 100 Millionen Euro an diesem Fonds für Verteidigungs-Technik. Wie viel davon schon gezahlt ist, steht nicht in der Quelle. Im Fonds liegt auch Geld anderer Anleger.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-continues-to-drive-forward-its-development-into-a-diversified-investment-platform",
+    "titel": "Porsche SE: Six portfolio investments achieve unicorn status",
+    "datum": "2026-03-26"
+   }
+  },
+  {
+   "name": "Quantum Motion (Quanten-Computer)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "GB",
+   "art": "startup",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Die Holding ist an der Firma beteiligt und gab 2026 noch einmal Geld.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/difficult-conditions-in-the-automotive-industry-impact-porsche-ses-earnings-figures",
+    "titel": "Porsche SE: Ergebnis der ersten neun Monate 2026",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "name": "Waabi (selbstfahrende Lastwagen)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "CA",
+   "art": "startup",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Die Holding ist an der Firma beteiligt und gab 2026 noch einmal Geld.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/difficult-conditions-in-the-automotive-industry-impact-porsche-ses-earnings-figures",
+    "titel": "Porsche SE: Ergebnis der ersten neun Monate 2026",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "name": "Flix (Fernbusse und Züge)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "startup",
+   "ueber": "Porsche Automobil Holding SE",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Holding ist seit 2024 an Flix beteiligt. Die Firma bietet Fernreisen mit Bus und Bahn an und ist in mehr als 40 Ländern aktiv.",
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/investments",
+    "titel": "Porsche SE: Investments",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Plan von 2025: Die Porsche SE will mehr in Verteidigung und Sicherheit investieren. Der Schwerpunkt bleibt bei Mobilität und Industrie-Technik.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-strengthens-financing-profile-and-sees-potential-in-the-defense-and-security-sector",
+    "titel": "Porsche SE: 1st half of 2025",
+    "datum": "2025-08-13"
+   }
+  },
+  {
+   "was": "Die Familien-Holding unterstützt den Zukunftsplan 2030 von Volkswagen: weniger Kosten, mehr Gewinn und gezielte Investitionen in neue Technik.",
+   "bereich": "verkehr",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-welcomes-volkswagen-group-supervisory-boards-decision-on-comprehensive-future-plan-2030",
+    "titel": "Porsche SE welcomes decision on comprehensive Future Plan 2030",
+    "datum": "2026-09-03"
+   }
+  },
+  {
+   "was": "Die Porsche SE will sich zu einer breit gestreuten, weltweiten Investment-Plattform entwickeln.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.porsche-se.com/en/media/press-releases/detail/porsche-se-continues-to-drive-forward-its-development-into-a-diversified-investment-platform",
+    "titel": "Porsche SE: Six portfolio investments achieve unicorn status",
+    "datum": "2026-03-26"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Holding hält VW und Porsche langfristig. Dazu kauft sie kleine Anteile an Technik-Firmen mit viel Wachstum, die sie meist nur auf Zeit behält.",
+  "quelle": {
+   "url": "https://www.porsche-se.com/en/company",
+   "titel": "Porsche SE: Company",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Kapital und Stimmen getrennt: Die Porsche SE hält 31,9 % des VW-Kapitals und 53,3 % der VW-Stamm-Aktien. An der Porsche SE besitzen die Familien alle 153.125.000 Stamm-Aktien, die ebenso vielen Vorzugs-Aktien ohne Stimmrecht sind frei gehandelt (Porsche SE, Dezember 2026). Nachkäufe bei Quantum Systems, Isar, Quantum Motion und Waabi sind bestätigt, die Höhe ist nicht genannt. Keine der genannten Firmen steht in der Dezember-Liste als verkauft. Alle Käufe zahlt die Porsche SE.",
+  "gestrichen": [
+   "Volkswagen: 31,9 % als Anteil entfernt, weil es der Anteil der Porsche SE ist und nicht der Familien allein",
+   "DTCP-Fonds: „noch keine Zahlung“ stand nicht in der Quelle"
+  ]
+ }
+}

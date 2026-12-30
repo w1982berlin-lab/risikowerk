@@ -1,0 +1,261 @@
+{
+ "id": "ofer",
+ "name": "Ofer",
+ "stand": "2026-12-30",
+ "rolle": "Israelische Familie, bekannt für Schiffe und Immobilien. Zwei getrennte Zweige: Idan Ofer (Eastern Pacific, Quantum Pacific, Kenon) und Eyal Ofer (Ofer Global, Zodiac)",
+ "land": "IL",
+ "firma": "Eastern Pacific Shipping (Idan) / Ofer Global (Eyal)",
+ "investitionen": [
+  {
+   "name": "Kenon Holdings (Kraftwerke)",
+   "ticker": "KEN",
+   "bereich": "energie",
+   "land": "SG",
+   "art": "aktie",
+   "ueber": "Idan Ofer über Ansonia Holdings",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 62,
+   "stichtag": "2026-03-30",
+   "aktion": "unklar",
+   "text": "Idan Ofer hält über Ansonia rund 62 % von Kenon. Kenon besitzt rund 46 % des Stromversorgers OPC Energy mit Kraftwerken in Israel und den USA.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326001842/zk2634883.htm",
+    "titel": "Kenon Holdings: Form 20-F für 2025",
+    "datum": "2026-03-30"
+   }
+  },
+  {
+   "name": "ICL Group (Dünger, Mineralien)",
+   "ticker": "ICL",
+   "bereich": "rohstoffe",
+   "land": "IL",
+   "art": "aktie",
+   "ueber": "Israel Corp; Idan Ofer über Millenium",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-29",
+   "aktion": "unklar",
+   "text": "Israel Corp hält rund 43 % von ICL. Millenium, dessen Trust Idan Ofer begünstigt, hält rund 38 % von Israel Corp; eine zweite Firma aus einem solchen Trust hält rund 9 %. ICL macht Dünger und Mineralien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326003707/zk2635802.htm",
+    "titel": "ICL Group: Form 6-K, Einladung zur Hauptversammlung 2026",
+    "datum": "2026-07-30"
+   }
+  },
+  {
+   "name": "Cool Company (Flüssiggas-Schiffe)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "BM",
+   "art": "firma",
+   "ueber": "Idan Ofer über EPS Ventures (Eastern Pacific)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 100,
+   "stichtag": "2026-01-09",
+   "aktion": "aufgestockt",
+   "text": "Die Reederei Cool Company gehört seit Januar 2026 ganz zu EPS Ventures. Vorher war sie an der Börse. Ihre Schiffe fahren Flüssiggas.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1944057/000194405726000007/exhibit991-pressreleased.htm",
+    "titel": "Cool Company: Completion of Merger with Wholly Owned Subsidiary of EPS Ventures",
+    "datum": "2026-01-09"
+   }
+  },
+  {
+   "name": "DHT Holdings (Öltanker)",
+   "ticker": "DHT",
+   "bereich": "verkehr",
+   "land": "BM",
+   "art": "aktie",
+   "ueber": "Quantum Crude Tankers (gehört zu Eastern Pacific, Idan Ofer)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 9.5,
+   "stichtag": "2026-12-08",
+   "aktion": "neu",
+   "text": "Eine Schwesterfirma von Eastern Pacific gab DHT zehn Firmen mit Bau-Verträgen für neue Öltanker und bekam dafür im Dezember 2026 rund 16,9 Millionen Aktien. Das sind etwa 9,5 % von DHT.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/ex99-1.htm",
+    "titel": "DHT Holdings: Form 6-K, Presse-Mitteilung",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "name": "845 Third Avenue, New York (Umbau zu Wohnungen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Immobilien-Firma von Idan Ofer, mit Metro Loft",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-14",
+   "aktion": "unklar",
+   "text": "Idan Ofers Immobilien-Firma und der Partner Metro Loft bauen ein Bürohaus in New York zu 529 Mietwohnungen um. Dafür gibt es einen Kredit über 88 Millionen Dollar.",
+   "quelle": {
+    "url": "https://www.jpost.com/business-and-innovation/banking-and-finance/article-892943",
+    "titel": "BHI extends $88m bridge loan for Midtown Manhattan tower acquisition",
+    "datum": "2026-04-14"
+   }
+  },
+  {
+   "name": "101 Greenwich Street, New York (Umbau zu Wohnungen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Quantum Pacific (Idan Ofer), mit Metro Loft",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-29",
+   "aktion": "neu",
+   "text": "Quantum Pacific und Metro Loft kauften im Februar 2025 ein Bürohaus in New York. Geplant sind dort 614 Wohnungen.",
+   "quelle": {
+    "url": "https://commercialobserver.com/2025/12/quantum-pacific-metro-loft-600-unit-conversion-101-greenwich-street/",
+    "titel": "Quantum Pacific, Metro Loft Plan 600-Unit Conversion at 101 Greenwich Street",
+    "datum": "2025-12-29"
+   }
+  },
+  {
+   "name": "Mizrahi Tefahot Bank",
+   "ticker": "MZTF.TA",
+   "bereich": "finanzen",
+   "land": "IL",
+   "art": "aktie",
+   "ueber": "Eyal Ofer über L.I.N. (Holdings), die einem Trust gehört",
+   "betrag": null,
+   "waehrung": "ILS",
+   "anteil_prozent": 20.95,
+   "stichtag": "2026-09-30",
+   "aktion": "aufgestockt",
+   "text": "Die Ofer-Gruppe hält 20,95 % der israelischen Bank. Haupt-Begünstigter des Trusts ist Eyal Ofer. Er kontrolliert die Bank zusammen mit der Familie Wertheim. Im Juni 2026 kamen 98.281 Aktien dazu.",
+   "quelle": {
+    "url": "https://www.mizrahi-tefahot.co.il/media/w41cq22i/200012632en.pdf",
+    "titel": "Mizrahi Tefahot: Condensed Financial Statements, 30 September 2026",
+    "datum": "2026-11-17"
+   }
+  },
+  {
+   "name": "Global Holdings (Immobilien)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Eyal Ofer über Ofer Global",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-17",
+   "aktion": "unklar",
+   "text": "Eyal Ofers Immobilien-Gruppe Global Holdings hat mehr als 12 Millionen Quadratfuß Fläche.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm",
+    "titel": "Royal Caribbean Group: Proxy Statement 2026",
+    "datum": "2026-04-17"
+   }
+  },
+  {
+   "name": "O.G. Venture Partners (Startup-Fonds)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": null,
+   "art": "fonds",
+   "ueber": "Eyal Ofer (Gründer)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-17",
+   "aktion": "unklar",
+   "text": "Eyal Ofer startete 2017 diesen Fonds für junge Firmen. Der Fonds hat nur einen Geldgeber und verwaltet mehr als 2 Milliarden Dollar.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm",
+    "titel": "Royal Caribbean Group: Proxy Statement 2026",
+    "datum": "2026-04-17"
+   }
+  },
+  {
+   "name": "O.G. Energy (Gas, Wind, Sonne)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": null,
+   "art": "firma",
+   "ueber": "Eyal Ofer über Ofer Global",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-17",
+   "aktion": "unklar",
+   "text": "O.G. Energy gehört zu Eyal Ofers Gruppe. Sie ist an Projekten für Wind, Sonne und Wald beteiligt und stellt schwimmende Anlagen für Öl bereit.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm",
+    "titel": "Royal Caribbean Group: Proxy Statement 2026",
+    "datum": "2026-04-17"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Kenon (Idan Ofer) will 25 % des US-Fernwärme-Anbieters Vicinity für rund 450 Millionen Dollar kaufen. Das ist nur vereinbart; der Abschluss wird für die erste Hälfte 2027 erwartet.",
+   "bereich": "energie",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612100632PR_NEWS_USPRX____IO16831-1",
+    "titel": "Kenon Holdings Reports Q3 2026 Results and Additional Updates",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "was": "Zehn neue große Öltanker aus der Gruppe von Eastern Pacific sollen von Ende 2027 bis Ende 2028 an DHT geliefert werden.",
+   "bereich": "verkehr",
+   "jahr": 2028,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/ex99-1.htm",
+    "titel": "DHT Holdings: Form 6-K, Presse-Mitteilung",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "was": "ICL will bis 2030 30 % weniger Treibhausgase ausstoßen als 2018 (ein älteres Ziel) und bis 2050 klimaneutral sein.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326000817/zk2634483.htm",
+    "titel": "ICL Group: Form 20-F für 2025",
+    "datum": "2026-03-11"
+   }
+  },
+  {
+   "was": "Eyal Ofers O.G. Energy will bis 2030 je Einheit Energie 30 % weniger Treibhausgase ausstoßen und bis 2050 klimaneutral sein.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.oferglobal.com/sustainability-roadmap/",
+    "titel": "Ofer Global: Sustainability Roadmap",
+    "datum": null
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Eyal Ofers Gruppe steckt ihr Geld vor allem in Schiffe, Häuser, Energie, Technik, Banken und große Börsen-Firmen.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm",
+   "titel": "Royal Caribbean Group: Proxy Statement 2026",
+   "datum": "2026-04-17"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Idan und Eyal Ofer sind getrennt. DHT 9,5 % stimmt; das Geschäft ist fertig. Vicinity: 25 % nur vereinbart, Abschluss erwartet für die erste Hälfte 2027. Neu dazu: Mizrahi Tefahot 20,95 % aus dem Quartals-Bericht der Bank. Dass Eastern Pacific hinter Cool Company Idan Ofer gehört, steht in der Fach-Presse (Splash247), nicht in der Cool-Company-Meldung.",
+  "gestrichen": [
+   "Zwei Gas-Schiffe für 156 Millionen Dollar: Die Werft bestätigte am 16.12.2026 einen Auftrag, nannte den Käufer aber nicht. Eastern Pacific steht nur in Makler- und Presse-Berichten.",
+   "O.G. Venture: „Eyal Ofer ist einziger Geldgeber“; die Quelle nennt nur einen Geldgeber ohne Namen",
+   "O.G. Energy: Datum der Klima-Seite (2022-12-05) steht nicht auf der Seite",
+   "Strategie: Aussage über beide Zweige und das DHT-Zitat des Reederei-Chefs"
+  ]
+ }
+}

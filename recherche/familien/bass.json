@@ -1,0 +1,146 @@
+{
+ "id": "bass",
+ "name": "Bass",
+ "stand": "2026-12-30",
+ "rolle": "Die Brüder Sid, Edward, Robert und Lee Bass aus Fort Worth, Texas. Sie erbten Geld aus dem Öl-Geschäft ihres Onkels Sid Richardson und legten es breit an",
+ "land": "US",
+ "firma": "Private Beteiligungen der vier Brüder",
+ "investitionen": [
+  {
+   "name": "ExxonMobil (Öl und Gas)",
+   "ticker": "XOM",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Familie Bass",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2017-02-28",
+   "aktion": "unklar",
+   "text": "2017 übernahm Exxon Firmen der Familie Bass mit Öl- und Gas-Feldern im Permian-Becken. Dafür bekam die Familie 68 Millionen Exxon-Aktien im Wert von 5,5 Milliarden Dollar. Wie viele sie heute noch hat, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408818000015/xom10k2017.htm",
+    "titel": "ExxonMobil: Jahresbericht 2017 (Form 10-K)",
+    "datum": "2018-02-28"
+   }
+  },
+  {
+   "name": "Blue Bell (Eis-Hersteller aus Texas)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Bass",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-29",
+   "aktion": "unklar",
+   "text": "Laut Forbes hält die Familie einen Anteil an der Eis-Firma aus Texas. Die Höhe ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/bass/",
+    "titel": "Forbes: Bass family",
+    "datum": "2026-06-29"
+   }
+  },
+  {
+   "name": "Sundance Square (Innenstadt von Fort Worth)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Edward und Sasha Bass",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-20",
+   "aktion": "gehalten",
+   "text": "Dem Paar gehört das Viertel mit 37 Häuser-Blocks seit 2019 allein. Früher entwickelten es die Brüder gemeinsam.",
+   "quelle": {
+    "url": "https://www.yahoo.com/news/us/articles/fort-worth-sundance-square-names-181036154.html",
+    "titel": "Fort Worth’s Sundance Square names new CEO as Sasha Bass steps aside",
+    "datum": "2026-07-20"
+   }
+  },
+  {
+   "name": "Oak Hill Capital (kauft und verkauft Firmen)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Robert Bass",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-15",
+   "aktion": "unklar",
+   "text": "Er ist laut Forbes der wichtigste Geldgeber bei den Firmen-Beteiligungen von Oak Hill Capital. Den Betrag nennt die Quelle nicht.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/robert-bass/",
+    "titel": "Forbes: Robert Bass",
+    "datum": "2026-09-15"
+   }
+  },
+  {
+   "name": "Peabody Museum der Universität Yale",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Edward Bass",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-10",
+   "aktion": "unklar",
+   "text": "2018 sagte er 160 Millionen Dollar für die Erneuerung des Natur-Museums zu.",
+   "quelle": {
+    "url": "https://www.forbes.com/profile/edward-bass/",
+    "titel": "Forbes: Edward Bass",
+    "datum": "2026-03-10"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung der Familie hilft Vereinen in Texas bei Bildung, Gesundheit, sozialer Hilfe und Kultur. Sie gibt nur Geld innerhalb von Texas.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sidrichardson.org/",
+    "titel": "Sid W. Richardson Foundation",
+    "datum": ""
+   }
+  },
+  {
+   "was": "In der Innenstadt von Fort Worth will die Familie alte Häuser erhalten und das Zusammenleben stärken.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.forbes.com/profile/edward-bass/",
+    "titel": "Forbes: Edward Bass",
+    "datum": "2026-03-10"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Brüder halten das meiste Geld in privaten Anlagen, von Hedge-Fonds bis zu einzelnen Firmen. Genaue Zahlen dazu sind selten öffentlich.",
+  "quelle": {
+   "url": "https://www.forbes.com/profile/bass/",
+   "titel": "Forbes: Bass family",
+   "datum": "2026-06-29"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Exxon: Original eingesetzt. Der Jahresbericht 2017 nennt 6,2 Milliarden Dollar Gesamtpreis, davon Aktien für 5,5 Milliarden; Forbes schreibt 5,6 Milliarden. Der heutige Bestand ist nicht prüfbar. Blue Bell: Die Forbes-Seite nennt im gleichen Satz noch Aerion, das es nicht mehr gibt; der Anteil kann also veraltet sein. Oak Hill und Peabody Museum stehen nur bei Forbes.",
+  "gestrichen": [
+   "Aerion: Die Firma ist 2021 zusammengebrochen",
+   "Biosphere 2: gehört seit Juli 2011 der University of Arizona (biosphere2.org), also keine Anlage der Familie mehr",
+   "Ziel von Sasha Bass für Sundance Square: veraltet, sie gab die Leitung im September 2026 ab",
+   "Blue Bell: „hält weiter“ und Hilfe 2015 (stand nicht auf der genannten Seite)"
+  ]
+ }
+}

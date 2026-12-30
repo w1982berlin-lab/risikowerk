@@ -1,0 +1,134 @@
+{
+ "id": "schaeffler",
+ "name": "Schaeffler",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Kugellager und Auto-Technik. Georg F. W. Schaeffler ist Gesellschafter der Familien-Holding und führt den Aufsichtsrat der Schaeffler AG.",
+ "land": "DE",
+ "firma": "IHO Holding / Schaeffler AG",
+ "investitionen": [
+  {
+   "name": "Schaeffler AG",
+   "ticker": "SHA0.DE",
+   "bereich": "industrie",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "IHO Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 79.2,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familien-Holding IHO besitzt 79,2 % der Schaeffler AG und genauso viele Stimmrechte. Die Firma baut Lager, Antriebe und Technik für Elektro-Autos.",
+   "quelle": {
+    "url": "https://www.iho-group.com/en/group",
+    "titel": "IHO Holding: Group",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Continental (Reifen)",
+   "ticker": "CON.DE",
+   "bereich": "verkehr",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "IHO Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 46.0,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Holding hält 46 % des Reifen-Herstellers Continental. Das reicht in der Praxis für die Kontrolle.",
+   "quelle": {
+    "url": "https://www.continental.com/en/investors/shares/shareholder-structure/",
+    "titel": "Continental: Shareholder Structure",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Aumovio (Auto-Elektronik)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "aktie",
+   "ueber": "IHO Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 46,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Aumovio ist die frühere Auto-Sparte von Continental und seit 2025 eine eigene Firma. Die Familien-Holding besitzt 46 % und hat damit in der Praxis die Kontrolle.",
+   "quelle": {
+    "url": "https://www.iho-group.com/de/unternehmensgruppe",
+    "titel": "IHO Holding: Unternehmensgruppe",
+    "datum": ""
+   }
+  },
+  {
+   "name": "ContiTech (Kunststoff-Technik, Verkauf vereinbart)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Continental AG",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-04",
+   "aktion": "unklar",
+   "text": "Continental vereinbarte im Sommer 2026 den Verkauf an den Finanzinvestor Lone Star. Im November wurde der Abschluss zum Jahreswechsel erwartet; belegt ist er noch nicht. Das Geld geht an Continental, nicht an die Familie.",
+   "quelle": {
+    "url": "https://www.boersen-zeitung.de/unternehmen-branchen/continental-ist-mit-contitech-verkauf-auf-der-zielgeraden",
+    "titel": "Continental ist mit Contitech-Verkauf auf der Zielgeraden",
+    "datum": "2026-11-04"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Neue Felder wie Roboter in Menschenform, Verteidigung und Raumfahrt sollen bis 2035 zehn Prozent des Umsatzes der Schaeffler AG bringen. Heute ist es etwa ein Prozent.",
+   "bereich": "technik",
+   "jahr": 2035,
+   "quelle": {
+    "url": "https://www.br.de/nachrichten/bayern/schaeffler-rueckenwind-durch-ruestung-raumfahrt-und-humanoide,VHd4fPo",
+    "titel": "Schaeffler: Rückenwind durch Rüstung, Raumfahrt und Humanoide",
+    "datum": "2026-04-23"
+   }
+  },
+  {
+   "was": "Die Schaeffler AG will ab 2030 rund 300 Millionen Euro im Jahr sparen. Dafür sollen in Deutschland bis 2028 2.660 Stellen wegfallen.",
+   "bereich": "industrie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.onvista.de/news/2026/11-03-eqs-news-schaeffler-kuendigt-weiteres-ergebnisverbesserungsprogramm-an-0-37-26571565",
+    "titel": "EQS-News: Schaeffler kündigt weiteres Ergebnisverbesserungsprogramm an",
+    "datum": "2026-11-03"
+   }
+  },
+  {
+   "was": "Der Schaeffler-Konzern soll seine eigenen Treibhausgase (Scope 1 und 2) bis 2030 auf höchstens 104.300 Tonnen CO2 im Jahr senken. Daran hängen Zinsen von Anleihen der Familien-Holding IHO.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.iho-group.com/api/files/file/iho_verwaltungs_gmbh_kpi_report_2025.pdf",
+    "titel": "IHO Verwaltungs GmbH: Key Performance Indicator Report 2025",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie steuert über ihre Holding drei große Beteiligungen: Schaeffler, Continental und Aumovio. Sie will Gewinn, Umwelt und Verantwortung für kommende Generationen verbinden.",
+  "quelle": {
+   "url": "https://www.iho-group.com/de/unternehmensgruppe",
+   "titel": "IHO Holding: Unternehmensgruppe",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Schaeffler: Die IHO-Seite nennt 79,2 % als Anteil und als Stimmrechte. Continental und Aumovio: je 46 % der Aktien; das reicht auf der Hauptversammlung für die Mehrheit. ContiTech: Vertrag vom 4. Juli 2026, EU-Freigabe am 13. Oktober 2026, bis 30.12.2026 keine Meldung über den Abschluss gefunden. Die Seite von Schaeffler selbst war gesperrt, der Anteil steht deshalb nur nach IHO.",
+  "gestrichen": [
+   "Klima-Ziel: Es gilt nur für den Schaeffler-Konzern, nicht für die ganze IHO-Gruppe (korrigiert)"
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "mohn",
+ "name": "Mohn",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt durch den Medien-Konzern Bertelsmann. Christoph Mohn führt den Aufsichtsrat. Thomas Coesfeld wird am 1. Januar 2027 Chef.",
+ "land": "DE",
+ "firma": "Bertelsmann",
+ "investitionen": [
+  {
+   "name": "Bertelsmann",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Familie Mohn (19,1 %) und Stiftungen (80,9 %)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": 19.1,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Der Familie Mohn gehören indirekt 19,1 % des Kapitals, 80,9 % liegen bei Stiftungen. Alle Stimmrechte in der Hauptversammlung steuert die Bertelsmann Verwaltungsgesellschaft.",
+   "quelle": {
+    "url": "https://www.bertelsmann.com/en/company/",
+    "titel": "Bertelsmann: Company Overview",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Sky Deutschland / RTL (Fernsehen, Streaming)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Bertelsmann über RTL Group",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-08",
+   "aktion": "neu",
+   "text": "RTL übernahm 2026 Sky Deutschland. Zusammen haben beide 12,6 Millionen Abonnenten. Gezahlt hat die Firma, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70329871-bertelsmann-schliesst-boost-strategie-mit-investitionen-von-ueber-10-mrd-euro-ab-007.htm",
+    "titel": "Bertelsmann schließt Boost+-Strategie mit Investitionen von über 10 Mrd. Euro ab",
+    "datum": "2026-12-08"
+   }
+  },
+  {
+   "name": "BMG / Concord (Musik-Rechte)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Bertelsmann",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-01",
+   "aktion": "neu",
+   "text": "BMG und die US-Firma Concord schlossen sich im September 2026 zusammen. Bertelsmann besitzt 67 % der neuen Musik-Firma. Das ist der Anteil des Konzerns, nicht der Familie.",
+   "quelle": {
+    "url": "https://www.musicweek.com/public_html/index.php/labels/read/bmg-and-concord-complete-merger-as-executive-leadership-team-confirmed/094872",
+    "titel": "BMG and Concord complete merger",
+    "datum": "2026-09-01"
+   }
+  },
+  {
+   "name": "Afya (Hochschulen für Ärzte)",
+   "ticker": "AFYA",
+   "bereich": "bildung",
+   "land": "BR",
+   "art": "aktie",
+   "ueber": "Bertelsmann",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-27",
+   "aktion": "unklar",
+   "text": "Bertelsmann kontrolliert die brasilianische Hochschul-Gruppe Afya. Sie will sich mit YDUQS zusammenschließen: Die Aktionäre stimmten im November 2026 zu, das Kartellamt noch nicht. Bezahlt wird nur mit Aktien.",
+   "quelle": {
+    "url": "https://www.vcpost.com/articles/131136/20261127/afya-yduqs-shareholders-approve-medical-education-merger-brazil-await-cade-clearance.htm",
+    "titel": "Afya and Yduqs Shareholders Approve Medical Education Merger in Brazil, Await Cade Clearance",
+    "datum": "2026-11-27"
+   }
+  },
+  {
+   "name": "Ekol Logistics (Lager und Versand, Kauf vereinbart)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "TR",
+   "art": "firma",
+   "ueber": "Bertelsmann über Arvato",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-11-19",
+   "aktion": "unklar",
+   "text": "Arvato will die türkische Logistik-Firma Ekol für einen mittleren dreistelligen Millionenbetrag kaufen. Der Kauf ist vereinbart, Behörden müssen noch zustimmen. Es zahlt der Konzern, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70176729-bertelsmann-erwirbt-mit-ekol-eines-der-fuehrenden-tuerkischen-logistikunternehmen-und-baut-globale-aufstellung-weiter-aus-007.htm",
+    "titel": "Bertelsmann erwirbt Ekol",
+    "datum": "2026-11-19"
+   }
+  },
+  {
+   "name": "Bertelsmann Investments (Startups)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "fonds",
+   "ueber": "Bertelsmann",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Startup-Bereich hatte Mitte 2026 weltweit 328 Beteiligungen. Im ersten Halbjahr 2026 flossen mehr als 100 Millionen Euro in 41 neue und laufende Beteiligungen. Das ist Geld des Konzerns.",
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-08/69434193-bertelsmann-investments-beschleunigt-organisches-umsatzwachstum-im-ersten-halbjahr-2026-weiter-auf-45-prozent-007.htm",
+    "titel": "Bertelsmann Investments: erstes Halbjahr 2026",
+    "datum": "2026-08-28"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Durch vier große Geschäfte (Sky, Concord, YDUQS, Ekol) soll der Umsatz von Bertelsmann auf 23 bis 24 Milliarden Euro steigen. YDUQS und Ekol sind noch nicht abgeschlossen. Ein Jahr ist nicht genannt.",
+   "bereich": "medien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70329871-bertelsmann-schliesst-boost-strategie-mit-investitionen-von-ueber-10-mrd-euro-ab-007.htm",
+    "titel": "Bertelsmann schließt Boost+-Strategie mit Investitionen von über 10 Mrd. Euro ab",
+    "datum": "2026-12-08"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Bertelsmann steht auf fünf Säulen: Fernsehen und Streaming, Bücher, Musik, Dienstleistungen und Bildung. Seit 2021 flossen über 10 Milliarden Euro in Ausbau und Zukäufe.",
+  "quelle": {
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70329871-bertelsmann-schliesst-boost-strategie-mit-investitionen-von-ueber-10-mrd-euro-ab-007.htm",
+   "titel": "Bertelsmann schließt Boost+-Strategie mit Investitionen von über 10 Mrd. Euro ab",
+   "datum": "2026-12-08"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. 19,1 % Familie und 80,9 % Stiftungen bestätigt. Abgeschlossen sind Sky (Juni 2026) und BMG/Concord (1. September 2026). Offen sind Ekol (vereinbart am 19. November 2026) und Afya/YDUQS (Aktionäre stimmten am 25. November 2026 zu, Freigabe der Behörde Cade fehlt, kein Termin). Alle Käufe zahlt der Konzern. Thomas Coesfeld wird laut Meldungen am 1. Januar 2027 Chef.",
+  "gestrichen": [
+   "BMG: 67 % als Anteil entfernt, das ist der Anteil des Konzerns und nicht der Familie",
+   "Ekol: „neu“ in „unklar“ geändert, weil der Kauf nicht abgeschlossen ist"
+  ]
+ }
+}

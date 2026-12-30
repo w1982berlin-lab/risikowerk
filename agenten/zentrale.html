@@ -7,7 +7,7 @@
 <style>
   :root {
     --bg: #f5f5f7; --flaeche: #ffffff; --text: #1d1d1f; --text2: #6e6e73; --linie: #d2d2d7;
-    --blau: #0071e3; --gruen: #1d8a3a; --rot: #d70015; --orange: #b25000;
+    --blau: #1f5fa8; --gruen: #1d8a3a; --rot: #d70015; --orange: #b25000;
     --schatten: 0 2px 12px rgba(0,0,0,.06);
     --schrift: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
   }
@@ -155,6 +155,45 @@
     .notice { margin-top: 48px; padding: 20px 16px 40px; }
   }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+/* FORSCHUNG-STIL ANFANG (aus forschung.py, nicht hier ändern) */
+:root{--bg:#f5f6f8;--flaeche:#fff;--feld:#f5f6f8;--panel:#fff;--text:#1b1f27;--text2:#5b6473;--linie:#d9dde4;--zart:#e4e7ec;--fein:#e4e7ec;
+--blau:#0f766e;--blau-hover:#0b5a54;--link-grau:#0f766e;--schatten:none;--spur:#e9ecf0}
+body{background:var(--bg);letter-spacing:0}
+h1,h2,h3,.marke,.tb-logo,.logo{font-family:"Segoe UI",system-ui,sans-serif!important;letter-spacing:-.01em!important}
+/* Menü: links, auf schmalen Bildschirmen oben */
+.kopfleiste,.topbar{background:#fff!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom:1px solid var(--zart)!important}
+.marke,.tb-logo{color:var(--text)!important;font-weight:700}
+.nav,.tb-links,.seitenlinks{display:flex!important;gap:4px!important;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap}
+.nav a,.tb-links a,.seitenlinks a{color:var(--text)!important;opacity:1!important;font-size:14px!important;padding:7px 11px!important;margin:0!important;border:0!important;border-radius:8px;text-decoration:none!important}
+.nav a:hover,.tb-links a:hover,.seitenlinks a:hover{background:var(--feld)}
+.nav a[aria-current],.tb-links a[aria-current],.seitenlinks a[aria-current]{background:#e3f2f0!important;color:#0b5a54!important;font-weight:600}
+.nav a[href$="zentrale.html"],.tb-links a[href$="zentrale.html"],.seitenlinks a[href$="zentrale.html"]{order:8}
+.nav a[href$="erklaerung.html"],.tb-links a[href$="erklaerung.html"],.seitenlinks a[href$="erklaerung.html"]{order:9}
+@media(min-width:1000px){body{padding-left:220px}
+.kopfleiste,.topbar{position:fixed!important;left:0;top:0;bottom:0;width:220px;height:auto!important;border-bottom:0!important;border-right:1px solid var(--zart)!important;overflow-y:auto}
+.kopfleiste>div,.topbar>div{display:block!important;height:auto!important;padding:24px 14px!important;margin:0!important;max-width:none!important}
+.marke,.tb-logo{display:block;font-size:19px!important;padding:0 11px;margin:0 0 22px!important}
+.nav,.tb-links,.seitenlinks{flex-direction:column;align-items:stretch!important;margin:0!important}.nav a,.tb-links a,.seitenlinks a{font-size:15px!important;padding:9px 11px!important}
+.wrap,main,header.titel{max-width:1240px!important;padding-left:32px!important;padding-right:32px!important}}
+/* Titel und Abstände */
+.top,.hero,header.hero,header.titel{text-align:left!important}.hero,header.hero,header.titel,.wrap>.top{padding-top:32px!important;padding-bottom:20px!important}
+.top{align-items:flex-start;margin-bottom:14px}
+.hero h1,.logo,header.titel h1,.hero .titel2{font-size:30px!important;line-height:1.2!important;font-weight:650!important}
+.top .mission,.hero .satz,.hero .lead,header.titel .sub{margin-left:0!important;margin-right:0;max-width:760px;font-size:17px!important}
+.hero .status,.status,.sprung{justify-content:flex-start!important;margin-left:0!important}
+.sektion{padding:26px 0}.sektion.weiss{background:transparent}.sektion h2{font-size:23px!important}
+.card,.kachel,.saeule,.frame,.panel:not([role="dialog"]){border-radius:12px}.card,.kachel,.saeule,.frame{border:1px solid var(--zart);box-shadow:none}
+/* Rangliste mit Balken */
+.zr{display:grid;grid-template-columns:minmax(150px,260px) minmax(0,1fr) 84px;gap:4px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--zart);text-align:left}
+.zr:first-child{border-top:0}.zr b.n{font-size:16px;display:block;font-weight:600}.zr small{color:var(--text2);font-size:13px;font-weight:400}
+.zr .bahn{height:12px;background:var(--spur);border-radius:3px;overflow:hidden}.zr .bahn i{display:block;height:100%;background:var(--blau);border-radius:0 3px 3px 0}
+.zr .wert{font-size:15px;white-space:nowrap;text-align:right}.zr .wert b{font-size:19px}
+.zr .wer{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:2px 18px;font-size:13px;color:var(--text2)}.zr .wer i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+/* Jahres-Tabelle: kräftiger = mehr */
+.jt{overflow-x:auto}.jt table{border-collapse:separate;border-spacing:3px;width:100%;font-size:15px}.jt th{font-size:13px;color:var(--text2);font-weight:600;padding:4px}.jt th:first-child,.jt tbody th{text-align:left;white-space:nowrap}
+.jt tbody th{color:var(--text);font-weight:400;font-size:15px}.jt td{text-align:center;padding:8px 6px;border-radius:4px;font-variant-numeric:tabular-nums;min-width:46px}
+@media(max-width:760px){.jt table{border-spacing:2px;font-size:13px}.jt tbody th{font-size:13px;white-space:normal}.jt td{min-width:0;padding:7px 2px}.hero h1,.logo,header.titel h1,.hero .titel2{font-size:26px!important}.zr{grid-template-columns:minmax(0,1fr) auto}.zr .bahn{grid-column:1/-1;grid-row:2}.zr .wer{grid-column:1/-1}}
+/* FORSCHUNG-STIL ENDE */
 </style>
 </head>
 <body>
@@ -165,7 +204,7 @@
       <a href="../ausgabe/start.html">Ergebnisse</a>
       <a href="../ausgabe/bericht.html">Dashboard</a>
       <a href="../ausgabe/laender.html">Länder-Radar</a>
-      <a href="../ausgabe/firmen.html">Firmen-Radar</a><a href="../ausgabe/personen.html">Personen-Radar</a>
+      <a href="../ausgabe/firmen.html">Firmen-Radar</a><a href="../ausgabe/personen.html">Personen-Radar</a><a href="../ausgabe/familien.html">Familien-Radar</a>
       <a href="zentrale.html" aria-current="page">Agenten-Zentrale</a>
       <a href="../erklaerung.html">So funktioniert's</a>
     </div>
@@ -204,7 +243,7 @@
 <div class="notice mono">SYSTEMHINWEIS · Die Agenten erstellen Analysen, keine Anlageberatung. Keine Garantie für zukünftige Entwicklungen.</div>
 
 <script>
-const FARBEN = ["#0071e3", "#5e5ce6", "#1d8a3a", "#b25000", "#a3307d", "#007a8a", "#8944ab", "#6e6e73"];
+const FARBEN = ["#1f5fa8", "#5e5ce6", "#1d8a3a", "#b25000", "#a3307d", "#007a8a", "#8944ab", "#6e6e73"];
 let filter = null, letzteAnzahl = -1, daten = [];
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -293,7 +332,7 @@ async function plan() {
       `<div class="gesamt"><span>Gesamt-Fortschritt</span><span><b>${Math.round(fertig / Math.max(1, alle) * 100)} %</b> · ${fertig}/${alle} Aufgaben</span></div>` +
       phasen.map(p => {
         const pz = Math.round(p.x / Math.max(1, p.n) * 100);
-        const c = pz === 100 ? "#1d8a3a" : p.l ? "#0071e3" : "#6e6e73";
+        const c = pz === 100 ? "#1d8a3a" : p.l ? "#1f5fa8" : "#6e6e73";
         return `<div class="ph ${p.l ? "laeuft" : ""}" style="--pc:${c};--c:${c}"><span class="nr">${esc(p.nr)}</span>
           <span class="ti" title="${esc(p.titel)}">${pz === 100 ? "✔ " : p.l ? "● " : ""}${esc(p.titel)}</span><span class="pz">${pz} %</span>
           <div class="bar"><i style="width:${pz}%"></i></div></div>`;
@@ -305,7 +344,7 @@ plan(); setInterval(plan, 10000);
 // ---------- Programmlauf: ausgabe/fortschritt.json (schreibt start.py während des Laufs) ----------
 const LSTATUS = {
   wartet:        { c: "#6e6e73", t: "WARTET",       i: "○" },
-  laeuft:        { c: "#0071e3", t: "LÄUFT",        i: "●" },
+  laeuft:        { c: "#1f5fa8", t: "LÄUFT",        i: "●" },
   fertig:        { c: "#1d8a3a", t: "FERTIG",       i: "✔" },
   uebersprungen: { c: "#b25000", t: "ÜBERSPRUNGEN", i: "»" },
   fehler:        { c: "#d70015", t: "FEHLER",       i: "✖" },
@@ -339,7 +378,7 @@ function laufRender(fs) {
   const sch = Array.isArray(fs.schritte) ? fs.schritte : [];
   const fertig = !!fs.fertig, ok = fs.ergebnis === "ok";
   const haengt = !fertig && seit(fs.aktualisiert || fs.start) > 2 * 3600;
-  const kopf = fertig ? (ok ? ["#1d8a3a", "✔ FERTIG"] : ["#d70015", "✖ ABBRUCH"]) : haengt ? ["#b25000", "? UNTERBROCHEN"] : ["#0071e3", "● LÄUFT"];
+  const kopf = fertig ? (ok ? ["#1d8a3a", "✔ FERTIG"] : ["#d70015", "✖ ABBRUCH"]) : haengt ? ["#b25000", "? UNTERBROCHEN"] : ["#1f5fa8", "● LÄUFT"];
   const nFertig = sch.filter(s => s.status === "fertig" || s.status === "uebersprungen").length;
   const zeitInfo = fertig
     ? `Letzter Lauf <b data-vor="${esc(fs.ende || fs.start)}">${esc(vor(fs.ende || fs.start))}</b> · ${esc(uhr(fs.ende || fs.start))}<br>Gesamtdauer <b>${esc(sek(fs.gesamt_s))}</b>`

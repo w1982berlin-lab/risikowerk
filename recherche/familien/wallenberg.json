@@ -1,0 +1,250 @@
+{
+ "id": "wallenberg",
+ "name": "Wallenberg",
+ "stand": "2026-12-30",
+ "rolle": "Schwedens bekannteste Industrie-Familie. Das Geld gehört Stiftungen; Jacob Wallenberg führt Investor AB, Marcus Wallenberg führt Wallenberg Investments.",
+ "land": "SE",
+ "firma": "Investor AB / Wallenberg-Stiftungen",
+ "investitionen": [
+  {
+   "name": "Investor AB",
+   "ticker": "INVE-B.ST",
+   "bereich": "finanzen",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Die drei größten Wallenberg-Stiftungen",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die drei größten Wallenberg-Stiftungen halten 23,3 % der Aktien und 50 % der Stimmen. Das ist Geld der Stiftungen, kein privates Vermögen der Familie. Investor besitzt große Anteile an schwedischen Konzernen.",
+   "quelle": {
+    "url": "https://www.wallenberg.com/en/ecosystem",
+    "titel": "The Ecosystem | Wallenberg.com",
+    "datum": ""
+   }
+  },
+  {
+   "name": "ABB (Strom und Automation)",
+   "ticker": "ABBN.SW",
+   "bereich": "industrie",
+   "land": "CH",
+   "art": "aktie",
+   "ueber": "Investor AB",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Investor AB hält 14,6 % an ABB, das ist rund ein Fünftel des Vermögens von Investor. Investor gehört nur zum Teil den Wallenberg-Stiftungen.",
+   "quelle": {
+    "url": "https://www.investorab.com/our-companies",
+    "titel": "Our companies | Investor AB",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Atlas Copco (Kompressoren)",
+   "ticker": "ATCO-A.ST",
+   "bereich": "industrie",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Investor AB",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Investor AB hält 17,1 % der Aktien und 22,3 % der Stimmen an Atlas Copco.",
+   "quelle": {
+    "url": "https://www.investorab.com/our-companies",
+    "titel": "Our companies | Investor AB",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Saab (Rüstung)",
+   "ticker": "SAAB-B.ST",
+   "bereich": "industrie",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Investor AB",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Investor AB hält 30,2 % der Aktien und 39,7 % der Stimmen am Rüstungs-Konzern Saab.",
+   "quelle": {
+    "url": "https://www.investorab.com/our-companies",
+    "titel": "Our companies | Investor AB",
+    "datum": ""
+   }
+  },
+  {
+   "name": "EQT (Finanz-Investor)",
+   "ticker": "EQT.ST",
+   "bereich": "finanzen",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Investor AB",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-16",
+   "aktion": "gehalten",
+   "text": "Investor AB hält 14,98 % an EQT. Im Oktober 2026 kaufte Investor 12,5 Mio. Aktien für rund 3,5 Mrd. SEK von Wallenberg Investments. Das war ein Tausch innerhalb der Wallenberg-Gruppe, kein neuer Kauf von außen.",
+   "quelle": {
+    "url": "https://news.cision.com/investor/r/investor-acquires-shares-in-eqt-from-wallenberg-investments,c4409702",
+    "titel": "Investor acquires shares in EQT from Wallenberg Investments",
+    "datum": "2026-10-16"
+   }
+  },
+  {
+   "name": "SKF (Kugellager)",
+   "ticker": "SKF-B.ST",
+   "bereich": "industrie",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Wallenberg Investments (gehört den Stiftungen)",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Wallenberg Investments hält 15,2 % der Aktien und 29,2 % der Stimmen, Wert 17,0 Mrd. SEK. Das Geld gehört den Stiftungen, nicht der Familie privat.",
+   "quelle": {
+    "url": "https://wallenberginvestments.com/investeringsenheter/industrials",
+    "titel": "Industrials | Wallenberg Investments",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Stora Enso (Holz und Papier)",
+   "ticker": "STERV.HE",
+   "bereich": "rohstoffe",
+   "land": "FI",
+   "art": "aktie",
+   "ueber": "Wallenberg Investments (gehört den Stiftungen)",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Wallenberg Investments hält 10,2 % der Aktien und 27,4 % der Stimmen, Wert 9,2 Mrd. SEK. Das Geld gehört den Stiftungen, nicht der Familie privat.",
+   "quelle": {
+    "url": "https://wallenberginvestments.com/investeringsenheter/industrials",
+    "titel": "Industrials | Wallenberg Investments",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Munters (Klima- und Kühltechnik)",
+   "ticker": "MTRS.ST",
+   "bereich": "industrie",
+   "land": "SE",
+   "art": "aktie",
+   "ueber": "Wallenberg Investments (gehört den Stiftungen)",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Wallenberg Investments hält 28,3 % an Munters, Wert 8,9 Mrd. SEK. Das Geld gehört den Stiftungen, nicht der Familie privat.",
+   "quelle": {
+    "url": "https://wallenberginvestments.com/investeringsenheter/industrials",
+    "titel": "Industrials | Wallenberg Investments",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Stegra (grüner Stahl)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "SE",
+   "art": "firma",
+   "ueber": "Wallenberg Investments (gehört den Stiftungen)",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-24",
+   "aktion": "unklar",
+   "text": "Stegra bekam 1,4 Mrd. € von mehreren Geldgebern, die Runde ist abgeschlossen. Wallenberg Investments führt die Gruppe an und hält rund 18,8 % des Kapitals und 38,5 % der Stimmen der Dachfirma.",
+   "quelle": {
+    "url": "https://wallenberginvestments.com/nyheter/stegra-slutfor-finansieringsrunda-och-det-av-wallenberg-investments-ledda-konsortiet-blir",
+    "titel": "Stegra slutför finansieringsrunda",
+    "datum": "2026-06-24"
+   }
+  },
+  {
+   "name": "Sferical AI (KI-Rechner)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "SE",
+   "art": "firma",
+   "ueber": "Wallenberg Investments mit vier Konzernen",
+   "betrag": null,
+   "waehrung": "SEK",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-15",
+   "aktion": "neu",
+   "text": "Der Superrechner mit 1.152 Grafik-Chips startete im Oktober 2026. Er gehört gemeinsam AstraZeneca, Ericsson, Saab, SEB und Wallenberg Investments.",
+   "quelle": {
+    "url": "https://www.techtimes.com/articles/329133/20261016/sferical-one-goes-live-swedish-industry-coalition-shares-1152-blackwell-ultra-gpus.htm",
+    "titel": "Sferical One Goes Live",
+    "datum": "2026-10-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftungen wollen Forschung und Bildung in Schweden fördern. 2025 gaben sie dafür 3,1 Mrd. SEK.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.wallenberg.com/en/ecosystem",
+    "titel": "The Ecosystem | Wallenberg.com",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Mit dem Bündnis Nordic Compass soll der Norden stärker werden: bei Kapitalmarkt, neuer Technik, Verteidigung und Energie.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://wallenberginvestments.com/nyheter/nordic-compass-ny-industriallians-ska-starka-nordisk-konkurrenskraft",
+    "titel": "Nordic Compass: Ny industriallians ska stärka nordisk konkurrenskraft",
+    "datum": "2026-05-12"
+   }
+  },
+  {
+   "was": "Wallenberg Investments beteiligt sich früh an neuen Technik-Firmen, z. B. 2026 an Algoryx (Simulation für Roboter).",
+   "bereich": "ki",
+   "jahr": null,
+   "quelle": {
+    "url": "https://wallenberginvestments.com/investeringsenheter/ventures",
+    "titel": "Ventures | Wallenberg Investments",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Firmen sollen lange gehalten werden. Ihr Erfolg bezahlt die Forschungs-Gelder der Stiftungen.",
+  "quelle": {
+   "url": "https://www.wallenberg.com/en/ecosystem",
+   "titel": "The Ecosystem | Wallenberg.com",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, alle Zahlen stimmen. Wichtig: Die Anteile gehören den Wallenberg-Stiftungen, direkt, über Wallenberg Investments oder zum Teil über Investor AB. Es ist kein privates Vermögen der Familie. Darum stehen Prozentwerte und Werte in SEK nur im Text. EQT: Der Kauf war ein Tausch innerhalb der Gruppe. Die Seiten mit den Anteilen haben kein Datum.",
+  "gestrichen": [
+   "Alle Prozentwerte als Anteil der Familie (gehören den Stiftungen)",
+   "Werte von SKF, Stora Enso und Munters als Betrag (gehören den Stiftungen)",
+   "EQT: „aufgestockt“ (nur Tausch in der eigenen Gruppe)"
+  ]
+ }
+}

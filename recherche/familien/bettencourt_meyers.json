@@ -1,0 +1,210 @@
+{
+ "id": "bettencourt_meyers",
+ "name": "Bettencourt Meyers",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für den Kosmetik-Konzern L'Oréal. Françoise Bettencourt Meyers leitet die Holding Téthys; Jean-Victor und Nicolas Meyers sitzen im Verwaltungsrat von L'Oréal.",
+ "land": "FR",
+ "firma": "L'Oréal / Téthys",
+ "investitionen": [
+  {
+   "name": "L'Oréal",
+   "ticker": "OR.PA",
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "aktie",
+   "ueber": "Françoise Bettencourt Meyers und Familie, Téthys",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 34.79,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familie hält zusammen mit ihrer Holding Téthys 34,79 % von L'Oréal und ist der größte Aktionär.",
+   "quelle": {
+    "url": "https://www.loreal-finance.com/sites/default/files/2026-03/LOREAL_DEU_2025_EN.pdf",
+    "titel": "L'Oréal: 2025 Universal Registration Document",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Ceva Santé Animale (Tiermedizin)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Téthys Invest",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2025-03-31",
+   "aktion": "aufgestockt",
+   "text": "Téthys Invest hat seinen Anteil am Tiermedizin-Hersteller Ceva im März 2025 erhöht. Die Höhe wurde nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/ceva-animal-health-renews-shareholding-061200894.html",
+    "titel": "Ceva Animal Health renews its shareholding structure (Firmenmeldung)",
+    "datum": "2025-03-31"
+   }
+  },
+  {
+   "name": "Septeo (Software)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Téthys Invest",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2024-11-28",
+   "aktion": "unklar",
+   "text": "Téthys Invest ist an der französischen Software-Firma Septeo beteiligt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/l-al-heiress-europe-richest-094516491.html",
+    "titel": "L'Oréal heiress Francoise Bettencourt Meyers keeps investing (Fortune)",
+    "datum": "2024-11-28"
+   }
+  },
+  {
+   "name": "Galileo Global Education (private Hochschulen)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Téthys Invest",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2024-11-28",
+   "aktion": "unklar",
+   "text": "Téthys Invest war laut Presse im November 2024 an der privaten Hochschul-Gruppe Galileo beteiligt. Wie hoch der Anteil ist und ob er heute noch besteht, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/l-al-heiress-europe-richest-094516491.html",
+    "titel": "L'Oréal heiress Francoise Bettencourt Meyers keeps investing (Fortune)",
+    "datum": "2024-11-28"
+   }
+  },
+  {
+   "name": "Elsan (private Kliniken)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Téthys Invest",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2017-06-29",
+   "aktion": "unklar",
+   "text": "Elsan war 2017 die erste Beteiligung von Téthys Invest, ein kleiner Anteil an der Klinik-Gruppe. Ob er heute noch besteht, ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.latribune.fr/depeches/reuters/KBN19K1VU/la-famille-bettencourt-investit-dans-les-cliniques-privees-elsan.html",
+    "titel": "La famille Bettencourt investit dans les cliniques privées Elsan (Reuters)",
+    "datum": "2017-06-29"
+   }
+  },
+  {
+   "name": "Sézane (Mode)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "FR",
+   "art": "firma",
+   "ueber": "Téthys Invest",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2024-11-28",
+   "aktion": "unklar",
+   "text": "Téthys Invest war laut Presse im November 2024 an der Modemarke Sézane beteiligt. Wie hoch der Anteil ist und ob er heute noch besteht, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/l-al-heiress-europe-richest-094516491.html",
+    "titel": "L'Oréal heiress Francoise Bettencourt Meyers keeps investing (Fortune)",
+    "datum": "2024-11-28"
+   }
+  },
+  {
+   "name": "The Row (Luxusmode)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Téthys Invest",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2024-09-13",
+   "aktion": "unklar",
+   "text": "Téthys Invest kaufte 2024 einen Anteil an der US-Modemarke The Row. Auch die Familie Wertheimer (Chanel) stieg ein.",
+   "quelle": {
+    "url": "https://hypebeast.com/2024/9/chanel-owners-loreal-heiress-the-row-olsen-sisters-investment-news",
+    "titel": "Chanel Owners and L'Oréal Heiress Have Invested in The Row",
+    "datum": "2024-09-13"
+   }
+  },
+  {
+   "name": "Förderung von Forschung, Kultur und Sozialem",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "FR",
+   "art": "spende",
+   "ueber": "Fondation Bettencourt Schueller",
+   "betrag": 68600000,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2023-12-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Stiftung gab 2023 insgesamt 68,6 Millionen Euro für 79 Projekte. Laut Presse ist sie die größte private Stiftung in Frankreich.",
+   "quelle": {
+    "url": "https://www.challenges.fr/entreprise/la-fondation-bettencourt-schueller-met-le-turbo-sur-les-sciences_895168",
+    "titel": "La fondation Bettencourt Schueller met le turbo sur les sciences",
+    "datum": "2024-06-03"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung der Familie will Talente fördern, damit Frankreich Erfolg hat und in der Welt gesehen wird.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.fondationbs.org/",
+    "titel": "Fondation Bettencourt Schueller: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Téthys Invest will direkt und für lange Zeit in Projekte von Unternehmern investieren.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://be.fashionnetwork.com/news/Qui-est-tethys-invest-le-nouvel-actionnaire-de-sezane-,1435347.html",
+    "titel": "Qui est Téthys Invest, le nouvel actionnaire de Sézane ?",
+    "datum": "2022-09-05"
+   }
+  },
+  {
+   "was": "L'Oréal will bis 2050 Netto-Null bei Treibhausgasen erreichen und den Ausstoß um 90 % gegenüber 2019 senken.",
+   "bereich": "klima",
+   "jahr": 2050,
+   "quelle": {
+    "url": "https://www.loreal-finance.com/sites/default/files/2026-03/LOREAL_DEU_2025_EN.pdf",
+    "titel": "L'Oréal: 2025 Universal Registration Document",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie bleibt größter Aktionär von L'Oréal. Mit einem Teil der Dividenden kauft Téthys Invest Anteile an Firmen aus Gesundheit, Bildung, Software und Mode.",
+  "quelle": {
+   "url": "https://finance.yahoo.com/news/l-al-heiress-europe-richest-094516491.html",
+   "titel": "L'Oréal heiress Francoise Bettencourt Meyers keeps investing (Fortune)",
+   "datum": "2024-11-28"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Der Anteil an L'Oréal steht im Jahresbericht. Galileo und Sézane sind jetzt mit einem neueren Artikel (November 2024) belegt. Nicht prüfbar: der heutige Anteil an Elsan; die Zeile zeigt nur den Einstieg 2017. Die Internet-Seite von Téthys Invest war nicht erreichbar.",
+  "gestrichen": [
+   "Galileo: Der Anteil von 20 % ist von 2018 und wird nicht mehr genannt."
+  ]
+ }
+}

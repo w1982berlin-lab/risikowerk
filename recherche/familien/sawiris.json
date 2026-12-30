@@ -1,0 +1,263 @@
+{
+ "id": "sawiris",
+ "name": "Sawiris",
+ "stand": "2026-12-30",
+ "rolle": "Ägyptische Unternehmer-Familie. Die Brüder investieren getrennt: Nassef (OCI, Orascom Construction), Naguib (Ora Developers, La Mancha) und Samih (Orascom Development)",
+ "land": "EG",
+ "firma": "Orascom / NNS Group",
+ "investitionen": [
+  {
+   "name": "OCI Global",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "NL",
+   "art": "firma",
+   "ueber": "NNS und Nassef Sawiris",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": 68.77,
+   "stichtag": "2026-11-27",
+   "aktion": "aufgestockt",
+   "text": "Nassef Sawiris und seine Firma NNS halten nach einem Kauf-Angebot zusammen 68,77 % von OCI. Sie boten 4,10 Euro je Aktie. OCI hat sein Geschäft inzwischen an Orascom verkauft und ist nicht mehr an der Börse.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nns-results-post-closing-acceptance-184800436.html",
+    "titel": "NNS: Results of the Post-Closing Acceptance Period for the cash offer for OCI",
+    "datum": "2026-11-24"
+   }
+  },
+  {
+   "name": "Orascom Construction (Bau)",
+   "ticker": "ORAS",
+   "bereich": "industrie",
+   "land": "AE",
+   "art": "aktie",
+   "ueber": "Nassef Sawiris und Familie, auch über Aktien aus OCI",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-08",
+   "aktion": "aufgestockt",
+   "text": "Orascom übernahm im November 2026 das restliche Geschäft von OCI und zahlte mit 97,2 Millionen neuen Aktien. Sie gingen am 8. Dezember an die Aktionäre von OCI; Nassef Sawiris hatte dort die Mehrheit. Der neue Anteil der Familie steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.dailynewsegypt.com/2026/12/10/efg-hermes-advises-orascom-construction-on-completed-oci-combination/",
+    "titel": "EFG Hermes advises Orascom Construction on completed OCI combination",
+    "datum": "2026-12-10"
+   }
+  },
+  {
+   "name": "Aston Villa (Fußball)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Nassef Sawiris, mit Wes Edens und Atairos",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2024-10-09",
+   "aktion": "unklar",
+   "text": "Nassef Sawiris ist Mitbesitzer des englischen Fußballclubs Aston Villa. Partner sind Wes Edens und die Firma Atairos. Laut Presse von 2024 hatten Sawiris und Edens je knapp 40 %, danach etwas weniger.",
+   "quelle": {
+    "url": "https://www.birminghammail.co.uk/sport/football/football-news/atairos-slowly-increase-stake-aston-30102230",
+    "titel": "Birmingham Mail: Atairos slowly increase stake as Aston Villa ownership influence grows",
+    "datum": "2024-10-09"
+   }
+  },
+  {
+   "name": "Ora Developers: Bayn in Ghantoot",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "AE",
+   "art": "immobilie",
+   "ueber": "Naguib Sawiris über Ora Developers",
+   "betrag": null,
+   "waehrung": "AED",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-16",
+   "aktion": "aufgestockt",
+   "text": "Ora Developers kaufte im April 2026 noch einmal 4,8 Millionen Quadratmeter Land in Ghantoot. Alle Projekte dort sollen am Ende 30 Milliarden Dirham kosten; das ist ein Plan.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/ae/news-releases/ora-developers-expands-uae-footprint-through-new-land-acquisition-from-modon-holding-total-project-investment-to-reach-aed-30-billion-302744929.html",
+    "titel": "ORA Developers Expands UAE Footprint Through New Land Acquisition from Modon Holding",
+    "datum": "2026-04-16"
+   }
+  },
+  {
+   "name": "Endeavour Mining (Gold)",
+   "ticker": "EDV.L",
+   "bereich": "rohstoffe",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "La Mancha (Fonds, von der Familie gegründet)",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-30",
+   "aktion": "unklar",
+   "text": "Der Fonds La Mancha hält 10,09 % des Gold-Konzerns Endeavour. La Mancha kommt aus der Familie Sawiris, hat aber auch andere Geldgeber.",
+   "quelle": {
+    "url": "https://lamancharesourcecapital.com/investments/endeavour-mining/",
+    "titel": "La Mancha Resource Capital: Endeavour Mining",
+    "datum": "2025-12-30"
+   }
+  },
+  {
+   "name": "G Mining Ventures (Gold)",
+   "ticker": "GMIN.TO",
+   "bereich": "rohstoffe",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "La Mancha (Fonds, von der Familie gegründet)",
+   "betrag": null,
+   "waehrung": "CAD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-09",
+   "aktion": "unklar",
+   "text": "La Mancha hält rund 17,12 % der Gold-Firma G Mining Ventures und ist ihr größter Aktionär. Das ist der Anteil des Fonds, nicht der Familie allein.",
+   "quelle": {
+    "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/globenewswire/g-mining-ventures-appoints-jake-klein-to-board-of-directors-and-announces-retirement-of-naguib-sawiris/2486639",
+    "titel": "G Mining Ventures: Presse-Mitteilung zum Verwaltungsrat",
+    "datum": "2026-12-09"
+   }
+  },
+  {
+   "name": "Belo Sun Mining (Gold)",
+   "ticker": "BSX.TO",
+   "bereich": "rohstoffe",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "La Mancha (Fonds, von der Familie gegründet)",
+   "betrag": null,
+   "waehrung": "CAD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-08",
+   "aktion": "reduziert",
+   "text": "La Mancha hatte 24,9 % der Gold-Firma Belo Sun; ein Partner hatte aber ein Kauf-Recht auf einen Teil davon. Im September 2026 nutzte er es. Danach bleiben La Mancha 19,9 %, jetzt ohne fremdes Kauf-Recht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/la-mancha-investments-r-l-102600564.html",
+    "titel": "La Mancha Investments S. à r. l. to File Early Warning Report",
+    "datum": "2026-09-08"
+   }
+  },
+  {
+   "name": "Orascom Development (Ferienorte El Gouna, Andermatt)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "Familie von Samih Sawiris über LPSO Holding",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": null,
+   "stichtag": "2025-02-25",
+   "aktion": "aufgestockt",
+   "text": "Die Holding der Familie nahm die Firma 2025 von der Börse. Danach hatte sie mit verbundenen Parteien 97,34 % der Aktien; darin sind auch eigene Aktien der Firma.",
+   "quelle": {
+    "url": "https://assets.orascomdh.com/ODH_2025_Final_Financial_Statements_incl_Audit_Opinion_signed_be9628f129.pdf",
+    "titel": "Orascom Development Holding: Financial Statements 2025",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "name": "Essaouira Mogador (Ferienort in Marokko)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "MA",
+   "art": "immobilie",
+   "ueber": "Samih Sawiris mit zwei Partnern",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-15",
+   "aktion": "neu",
+   "text": "Samih Sawiris baut mit Partnern einen Ferienort in Marokko aus. Das Projekt soll 197 Millionen Dollar kosten; die Hotels führen Club Med, Chedi und Rotana.",
+   "quelle": {
+    "url": "https://africa.businessinsider.com/local/lifestyle/egyptian-billionaire-behind-one-of-africas-most-exclusive-resort-towns-joins-forces/chh9czm",
+    "titel": "Egyptian billionaire joins forces with Arab investors for $197 million Moroccan luxury project",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "name": "Sawiris Foundation (Hilfe gegen Armut)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "EG",
+   "art": "spende",
+   "ueber": "Sawiris Foundation (Stiftung der Familie)",
+   "betrag": null,
+   "waehrung": "EGP",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung der Familie nennt für die Zeit seit 2001 Investitionen von 4,4 Milliarden ägyptischen Pfund und 500 Projekte. Ob darin auch Geld von Partnern steckt, sagt sie nicht.",
+   "quelle": {
+    "url": "https://sawirisfoundation.org/",
+    "titel": "Sawiris Foundation: Startseite",
+    "datum": null
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Nassef Sawiris will aus Orascom ein großes Haus für Infrastruktur und Investitionen machen. Geplant sind bis zu 50 Milliarden Dollar in den USA, auch für Rechenzentren.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://enterpriseam.com/egypt/2026/11/26/nassef-sawiris-gets-his-infrastructure-investment-giant-as-orascom-closes-oci-deal/",
+    "titel": "Nassef Sawiris gets his infrastructure, investment giant as Orascom closes OCI deal",
+    "datum": "2026-11-26"
+   }
+  },
+  {
+   "was": "Das Stadion von Aston Villa soll im August 2027 mehr als 50.000 Plätze haben.",
+   "bereich": "sport",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.birminghammail.co.uk/sport/football/football-news/inside-north-stand-redevelopment-major-34891364",
+    "titel": "Birmingham Mail: Inside £100m North Stand redevelopment at Villa Park",
+    "datum": "2026-11-10"
+   }
+  },
+  {
+   "was": "In Hawana Salalah (Oman) sollen die ersten neuen Häuser von Orascom Development im ersten Quartal 2027 übergeben werden.",
+   "bereich": "immobilien",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://finance.yahoo.com/real-estate/articles/moving-forward-oman-orascom-samih-111300480.html",
+    "titel": "Moving Forward in Oman: Orascom, Samih Sawiris and Muriya Keep Building (Business Wire)",
+    "datum": "2026-09-02"
+   }
+  },
+  {
+   "was": "Die Stiftung der Familie will Armut in Ägypten verringern und Menschen helfen, ihr Leben selbst zu verbessern.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sawirisfoundation.org/",
+    "titel": "Sawiris Foundation: Startseite",
+    "datum": null
+   }
+  }
+ ],
+ "strategie": {
+  "text": "NNS, die Firma von Nassef Sawiris, verteilt das Geld der Familie auf Börsen-Firmen, private Firmen, Kredite und Immobilien. In gemeinsamen Firmen arbeitet sie auch mit anderen Geldgebern.",
+  "quelle": {
+   "url": "https://www.prnewswire.co.uk/news-releases/nns-declares-offer-for-oci-unconditional-302942640.html",
+   "titel": "NNS declares offer for OCI unconditional",
+   "datum": "2026-11-17"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet außer The Athletic und AFP (Seiten gesperrt); beide sind ersetzt. 68,77 % von OCI stimmen (NNS und Nassef Sawiris zusammen). Bis zu 50 Milliarden Dollar für Orascom in den USA sind ein Plan. Orascom Development: 97,34 % enthalten auch eigene Aktien der Firma, darum kein Familien-Anteil. Ora: 30 Milliarden Dirham stimmen (Firmen-Mitteilung); die 30 Milliarden Dollar in der Presse-Überschrift passen nicht dazu. Endeavour: Stand ist ein Jahr alt.",
+  "gestrichen": [
+   "Sawiris-Stiftung: Betrag 4,4 Milliarden Pfund als eigene Zahlung (nicht klar belegt)",
+   "Ora: „verdoppelt nach eigenen Worten“ mit der Dollar-Zahl aus der Presse",
+   "Orascom: „OCI hält 47 %“ (überholt, Aktien am 08.12.2026 verteilt)",
+   "Belo Sun: „mit Kauf-Rechten 24,9 %“ war falsch herum: Das Kauf-Recht hatte ein anderer",
+   "G Mining: 17,08 % (alt) durch 17,12 % ersetzt",
+   "Strategie: Satz über die drei Brüder stand nicht in der Quelle"
+  ]
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "id": "tisch",
+ "name": "Tisch",
+ "stand": "2026-12-30",
+ "rolle": "Familie aus New York. Sie prägt den Konzern Loews (Versicherung, Gas-Leitungen, Hotels). Ben Tisch ist dort seit 2025 Chef, James Tisch leitet den Verwaltungsrat",
+ "land": "US",
+ "firma": "Loews",
+ "investitionen": [
+  {
+   "name": "Loews – Anteil von James Tisch",
+   "ticker": "L",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "James S. Tisch",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 7.8,
+   "stichtag": "2026-03-17",
+   "aktion": "unklar",
+   "text": "Ihm werden 7,8 % zugerechnet, das sind 16.075.050 Aktien. Darin stecken auch Trusts und eine Stiftung; nicht alles gehört ihm selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000023/l-20260331.htm",
+    "titel": "Loews Corporation: Proxy Statement 2026",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "Loews – Anteil von Andrew Tisch",
+   "ticker": "L",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Andrew H. Tisch",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 6.9,
+   "stichtag": "2026-03-17",
+   "aktion": "unklar",
+   "text": "Ihm werden 6,9 % zugerechnet, das sind 14.100.959 Aktien. Das meiste liegt in Trusts, die er verwaltet; ein Teil gehört einer Stiftung.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000023/l-20260331.htm",
+    "titel": "Loews Corporation: Proxy Statement 2026",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "Loews – Anteil von Jonathan Tisch",
+   "ticker": "L",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Jonathan M. Tisch",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 3.8,
+   "stichtag": "2026-03-17",
+   "aktion": "unklar",
+   "text": "Ihm werden 3,8 % zugerechnet, das sind 7.812.797 Aktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000023/l-20260331.htm",
+    "titel": "Loews Corporation: Proxy Statement 2026",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "CNA Financial (Versicherung)",
+   "ticker": "CNA",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Loews",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Loews besitzt rund 92 % der Versicherung. Das ist der Anteil der Firma Loews, nicht der Familie selbst.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000056/l-20260930.htm",
+    "titel": "Loews Corporation: Quartalsbericht (10-Q) zum 30. September 2026",
+    "datum": "2026-11-02"
+   }
+  },
+  {
+   "name": "Neues Hotel in Arlington, Texas",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Loews Hotels & Co (gehört Loews)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-22",
+   "aktion": "neu",
+   "text": "Loews plant dort sein drittes Hotel. Es heißt Americana und ersetzt ein altes Sheraton. Die Firma zahlt, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/loews-hotels--co-announces-americana-by-loews-hotels-in-arlington-texas-302667330.html",
+    "titel": "Loews Hotels & Co announces Americana by Loews Hotels in Arlington, Texas",
+    "datum": "2026-01-22"
+   }
+  },
+  {
+   "name": "New York Giants (American Football, NFL)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Trusts der Familie Tisch",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-11",
+   "aktion": "gehalten",
+   "text": "Steve, Laurie und Jonathan Tisch wollten im März 2026 ihre letzten 23,1 % an Trusts der Familie geben. Laut Front Office Sports (September 2026) ist das geschehen. Der ganze Familien-Anteil steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://abc7ny.com/post/tisch-family-looks-transfer-giants-stake-childrens-trusts/18703867/",
+    "titel": "Tisch family looks to transfer Giants stake to children's trusts",
+    "datum": "2026-03-11"
+   }
+  },
+  {
+   "name": "Gotham FC (Frauen-Fußball, NWSL)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Carolyn Tisch Blodgett und Familie",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-06",
+   "aktion": "gehalten",
+   "text": "Sie stieg 2023 mit ihrer Familie ein und ist die wichtigste Eigentümerin. Die Höhe des Anteils ist nicht genannt.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/carolyn-tisch-blodgett-focused-gotham-120000742.html",
+    "titel": "Carolyn Tisch Blodgett Is Focused on Gotham FC. But Giants Await",
+    "datum": "2026-09-06"
+   }
+  },
+  {
+   "name": "Next Three Ventures (Sport und Fans)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Carolyn Tisch Blodgett",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-06",
+   "aktion": "unklar",
+   "text": "Ihre Firma investiert in junge Sport-Firmen und Ligen, zum Beispiel League One Volleyball, TMRW Sports und das US-Team bei SailGP.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/carolyn-tisch-blodgett-focused-gotham-120000742.html",
+    "titel": "Carolyn Tisch Blodgett Is Focused on Gotham FC. But Giants Await",
+    "datum": "2026-09-06"
+   }
+  },
+  {
+   "name": "Cursor (KI-Hilfe zum Programmieren)",
+   "ticker": null,
+   "bereich": "ki",
+   "land": "US",
+   "art": "startup",
+   "ueber": "BoxGroup (Fonds von David Tisch)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-08-26",
+   "aktion": "verkauft",
+   "text": "Der Fonds gab früh 750.000 Dollar und später noch zweimal Geld. Im August 2026 kaufte SpaceX die Firma für 60 Milliarden Dollar. Es ist Geld des Fonds, nicht nur der Familie.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/small-business/articles/david-tisch-boxgroup-turned-750k-174950437.html",
+    "titel": "How David Tisch’s BoxGroup turned a $750K bet on Cursor into a $1 billion exit",
+    "datum": "2026-08-26"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung von Laurie Tisch will allen New Yorkern bessere Chancen geben und gesunde, lebendige Stadtteile fördern.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://thelmtif.org/",
+    "titel": "Laurie M. Tisch Illumination Fund",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Carolyn Tisch Blodgett will verstehen, wie Sport und Fans in Zukunft aussehen. So will die Familie die Giants besser führen.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/carolyn-tisch-blodgett-focused-gotham-120000742.html",
+    "titel": "Carolyn Tisch Blodgett Is Focused on Gotham FC. But Giants Await",
+    "datum": "2026-09-06"
+   }
+  },
+  {
+   "was": "Loews will in Arlington (Texas) weiter wachsen und glaubt langfristig an den Ort als Ziel für Treffen und Veranstaltungen.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/loews-hotels--co-announces-americana-by-loews-hotels-in-arlington-texas-302667330.html",
+    "titel": "Loews Hotels & Co announces Americana by Loews Hotels in Arlington, Texas",
+    "datum": "2026-01-22"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Loews will sein Geld so verteilen, dass der Wert für die Aktionäre auf lange Sicht steigt. Dazu kauft die Firma Beteiligungen und auch eigene Aktien zurück.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000023/l-20260331.htm",
+   "titel": "Loews Corporation: Proxy Statement 2026",
+   "datum": "2026-04-01"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Loews: Die drei Prozent-Zahlen stimmen, es sind aber zugerechnete Aktien (mit Trusts und Stiftungen) und kein reines Eigentum. Alle Direktoren und Chefs zusammen: 19,0 %. CNA: Die 92 % gehören Loews, nicht der Familie, darum nur im Text. Giants: Übergabe erledigt. Der Antrag ist vom 11.3.2026; Front Office Sports schreibt am 6.9.2026, dass die Anteile übertragen sind. Eine offizielle NFL-Meldung dazu fand ich nicht. USA Today nennt 45 % für die Familie, die Seite war aber gesperrt; die Zahl steht deshalb nicht hier.",
+  "gestrichen": [
+   "CNA: 92 % als Anteil der Familie (Anteil von Loews)"
+  ]
+ }
+}

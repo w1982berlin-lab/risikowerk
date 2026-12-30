@@ -1,0 +1,163 @@
+{
+ "id": "wuerth",
+ "name": "Würth",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt für Schrauben und Montage-Material. Benjamin Würth führt seit 2025 den Stiftungsaufsichtsrat, Reinhold Würth ist Ehrenvorsitzender. Sprecher der Konzernführung ist Robert Friedmann.",
+ "land": "DE",
+ "firma": "Würth-Gruppe",
+ "investitionen": [
+  {
+   "name": "Würth-Gruppe",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Familien-Stiftungen der Familie Würth",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-07-08",
+   "aktion": "unklar",
+   "text": "Der Handelskonzern für Schrauben, Werkzeug und Elektronik hat über 400 Gesellschaften in 80 Ländern. Der Umsatz lag 2025 bei 20,7 Milliarden Euro.",
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-07/68976526-wuerth-weiter-auf-wachstumskurs-007.htm",
+    "titel": "Würth weiter auf Wachstumskurs (Pressemitteilung)",
+    "datum": "2026-07-08"
+   }
+  },
+  {
+   "name": "Johann Maier (Spezialschrauben, Kauf vereinbart)",
+   "ticker": null,
+   "bereich": "raumfahrt",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Adolf Würth GmbH & Co. KG",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-18",
+   "aktion": "unklar",
+   "text": "Die Firma Würth unterschrieb im Dezember 2026 den Kauf aller Anteile. Johann Maier macht Schrauben für Luft- und Raumfahrt, Verteidigung und Motorsport. Der Wechsel ist zum 1. Januar 2027 geplant; eine Freigabe aus Italien fehlte noch. Würth zahlt, nicht die Familie.",
+   "quelle": {
+    "url": "https://www.unternehmeredition.de/wuerth-uebernimmt-stuttgarter-spezialisten-johann-maier/",
+    "titel": "Würth übernimmt Stuttgarter Spezialisten Johann Maier",
+    "datum": "2026-12-18"
+   }
+  },
+  {
+   "name": "MRS Electronic (Fahrzeug-Elektronik, Kauf vereinbart)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Würth Elektronik ICS",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-03-24",
+   "aktion": "unklar",
+   "text": "Die Firma Würth Elektronik ICS unterschrieb im März 2026 den Kauf der MRS Holding aus Rottweil. Am Hauptsitz arbeiten rund 250 Menschen. Das Kartellamt musste noch zustimmen; der Abschluss ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.nrwz.de/wirtschaft/wuerth-uebernimmt-rottweiler-elektronik-spezialisten-mrs-electronic-wird-teil-der-gruppe-554761.html",
+    "titel": "Würth übernimmt Rottweiler Elektronik-Spezialisten",
+    "datum": "2026-03-24"
+   }
+  },
+  {
+   "name": "targItron (Funk-Etiketten RFID)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Würth-Gruppe",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "neu",
+   "text": "Der Konzern kaufte Anfang 2026 den RFID-Spezialisten targItron aus Salzkotten.",
+   "quelle": {
+    "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/wuerth-leasing-kerngeschaeft-verkauf-raumfahrt-schrauben-100.html",
+    "titel": "Warum Würth auf Raumfahrt statt Leasing setzt",
+    "datum": "2026-12-26"
+   }
+  },
+  {
+   "name": "Würth Leasing Deutschland (Verkauf vereinbart)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "DE",
+   "art": "firma",
+   "ueber": "Würth-Gruppe",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-15",
+   "aktion": "unklar",
+   "text": "Würth will sein deutsches Leasing-Geschäft an die französische Bank Crédit Agricole verkaufen. Der Vertrag ist unterschrieben, die rechtliche Prüfung stand im Dezember 2026 noch aus.",
+   "quelle": {
+    "url": "https://www.stuttgarter-zeitung.de/wirtschaft/neuer-deal-aus-hohenlohe-wuerth-verkauft-tochterunternehmen-an-franzoesische-grossbank-79861936.html",
+    "titel": "Würth verkauft Tochterunternehmen an französische Großbank",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "name": "Kunst-Sammlung Würth",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "DE",
+   "art": "sonstiges",
+   "ueber": "Reinhold Würth / Sammlung Würth",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-09-16",
+   "aktion": "unklar",
+   "text": "Reinhold Würth hat mehr als 20.000 Kunstwerke gesammelt. Sie werden in Museen im Südwesten und in Ausstellungs-Häusern im Ausland gezeigt.",
+   "quelle": {
+    "url": "https://www.schwaebische.de/kultur/kunst-fuer-alle-wie-ein-unternehmen-seine-schaetze-fuer-jedermann-zugaenglich-macht-3915441",
+    "titel": "Kunst für alle: Reinhold Würth macht seine Schätze für jedermann zugänglich",
+    "datum": "2025-09-16"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "2027 soll der Umsatz der Würth-Gruppe um 5 bis 10 % wachsen, sagt Reinhold Würth.",
+   "bereich": "industrie",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.boersen-zeitung.de/unternehmen-branchen/wuerth-steuert-auf-rekordumsatz-von-fast-22-mrd-euro-zu",
+    "titel": "Würth steuert auf Rekordumsatz von fast 22 Mrd. Euro zu",
+    "datum": "2026-12-27"
+   }
+  },
+  {
+   "was": "Würth will mit dem Kauf von Johann Maier in den Markt für Luft- und Raumfahrt vordringen und sein Kerngeschäft mit Schrauben stärken.",
+   "bereich": "raumfahrt",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/wuerth-leasing-kerngeschaeft-verkauf-raumfahrt-schrauben-100.html",
+    "titel": "Warum Würth auf Raumfahrt statt Leasing setzt",
+    "datum": "2026-12-26"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Würth stärkt das Kerngeschäft mit Schrauben und Elektronik durch kleine, spezielle Zukäufe. Geschäfte, die nicht dazu passen, werden abgegeben, zum Beispiel das Leasing in Deutschland.",
+  "quelle": {
+   "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/heilbronn/wuerth-leasing-kerngeschaeft-verkauf-raumfahrt-schrauben-100.html",
+   "titel": "Warum Würth auf Raumfahrt statt Leasing setzt",
+   "datum": "2026-12-26"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Johann Maier: Vertrag unterschrieben, Abschluss noch offen (auch CMS, 21.12.2026). MRS: unterschrieben am 24.03.2026, beim Kartellamt angemeldet, kein Bericht über den Abschluss gefunden. Würth Leasing: Verkauf nur unterschrieben. Der Konzern gehört Familien-Stiftungen (Business Insider, 2024); dort ist auch angekündigt, dass Benjamin Würth ab 1. Januar 2025 den Stiftungsaufsichtsrat führt. Der SWR schreibt über Johann Maier „gekauft“; genauer ist: Vertrag unterschrieben.",
+  "gestrichen": [
+   "Johann Maier: 100 % als Anteil entfernt, weil der Kauf noch nicht abgeschlossen ist",
+   "Johann Maier und MRS: „neu“ in „unklar“ geändert, weil der Abschluss nicht belegt ist"
+  ]
+ }
+}

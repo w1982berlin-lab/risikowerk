@@ -1,0 +1,132 @@
+{
+ "id": "sc_johnson",
+ "name": "S.C. Johnson",
+ "stand": "2026-12-30",
+ "rolle": "Familie hinter SC Johnson in Racine, Wisconsin (nicht Fidelity, nicht Johnson & Johnson). Fisk Johnson führt SC Johnson, Helen Johnson-Leipold führt Johnson Outdoors.",
+ "land": "US",
+ "firma": "S.C. Johnson & Son",
+ "investitionen": [
+  {
+   "name": "SC Johnson (Haushalts-Mittel)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Johnson (Racine)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-08-13",
+   "aktion": "unklar",
+   "text": "Die Firma stellt Marken wie Raid, OFF! und Baygon her. Fisk Johnson ist Vorsitzender und Chef. Genaue Anteile der Familie sind nicht veröffentlicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/sc-johnson-secures-world-health-142700995.html",
+    "titel": "SC Johnson Secures World Health Organization Policy Recommendation",
+    "datum": "2025-08-13"
+   }
+  },
+  {
+   "name": "Johnson Outdoors (Angeln, Tauchen, Camping)",
+   "ticker": "JOUT",
+   "bereich": "sport",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Helen Johnson-Leipold, Familie und Trusts",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 39.8,
+   "stichtag": "2025-10-03",
+   "aktion": "unklar",
+   "text": "Der Familie gehören 39,8 % der normalen A-Aktien und 99,9 % der B-Aktien. B-Aktien haben mehr Stimmen, darum bestimmt die Familie.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/788329/000114036126000787/ny20056883x1_def14a.htm",
+    "titel": "Johnson Outdoors: Proxy Statement (DEF 14A)",
+    "datum": "2026-01-09"
+   }
+  },
+  {
+   "name": "Johnson Bank / Johnson Financial Group",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Johnson (Vorsitz Helen Johnson-Leipold)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-09",
+   "aktion": "unklar",
+   "text": "Helen Johnson-Leipold ist Vorsitzende der Bank. Die Bank hält auch Aktien von Johnson Outdoors. Wie viel der Familie gehört, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/788329/000114036126000787/ny20056883x1_def14a.htm",
+    "titel": "Johnson Outdoors: Proxy Statement (DEF 14A)",
+    "datum": "2026-01-09"
+   }
+  },
+  {
+   "name": "Malaria-Schutz „Guardian“ (Werk in Nairobi)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "KE",
+   "art": "firma",
+   "ueber": "SC Johnson",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-05-13",
+   "aktion": "unklar",
+   "text": "SC Johnson baute 2025 in Kenia zwei neue Maschinen-Linien für ein Mittel gegen Mücken. Sie schaffen bis zu 20 Millionen Stück im Jahr. Das Projekt soll keinen Gewinn machen.",
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/new-partnership-between-sc-johnson-us-department-of-state-and-the-global-fund-could-help-protect-60-million-people-from-malaria-302771232.html",
+    "titel": "New Partnership between SC Johnson, U.S. Department of State and the Global Fund",
+    "datum": "2026-05-13"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "SC Johnson will bis 2030 bei Verpackungen 55 % weniger neues Plastik nutzen als 2018.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://finance.yahoo.com/economy/policy/articles/sc-johnson-cuts-virgin-plastic-150000828.html",
+    "titel": "SC Johnson Cuts Virgin Plastic Use by 36% Since 2018, Exceeding Original Goal",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "was": "SC Johnson will mit einem günstigen Mücken-Mittel Millionen Menschen vor Malaria schützen.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.prnewswire.com/news-releases/new-partnership-between-sc-johnson-us-department-of-state-and-the-global-fund-could-help-protect-60-million-people-from-malaria-302771232.html",
+    "titel": "New Partnership between SC Johnson, U.S. Department of State and the Global Fund",
+    "datum": "2026-05-13"
+   }
+  },
+  {
+   "was": "Fisk Johnson fordert strengere Regeln: Hersteller sollen für ihren Plastik-Müll mit verantwortlich sein.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/economy/policy/articles/sc-johnson-cuts-virgin-plastic-150000828.html",
+    "titel": "SC Johnson Cuts Virgin Plastic Use by 36% Since 2018, Exceeding Original Goal",
+    "datum": "2026-12-01"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie hält ihre Firmen selbst und kontrolliert auch die börsennotierte Johnson Outdoors, mit etwa 75 % der Stimmen.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/788329/000078832926000021/jout-20261002.htm",
+   "titel": "Johnson Outdoors: Jahresbericht 10-K 2026",
+   "datum": "2026-12-11"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Johnson Outdoors: 39,8 % gilt nur für die A-Aktien, 99,9 % nur für die B-Aktien; ein Anteil an allen Aktien zusammen ist nicht genannt. Rund 75 % der Stimmen (02.10.2026) stehen im Jahresbericht. Für SC Johnson und die Johnson Bank gibt es keine veröffentlichten Anteile der Familie.",
+  "gestrichen": []
+ }
+}

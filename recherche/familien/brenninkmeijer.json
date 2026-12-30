@@ -1,0 +1,211 @@
+{
+ "id": "brenninkmeijer",
+ "name": "Brenninkmeijer",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt durch die Mode-Kette C&A. Die Holding COFRA gehört der Familie. Martijn Brenninkmeijer führt den Verwaltungsrat; im April 2027 übernimmt Florian Brenninkmeyer. Chef ist Boudewijn Beerkens, ab April 2027 Georg Wunderlin.",
+ "land": "NL",
+ "firma": "COFRA Holding",
+ "investitionen": [
+  {
+   "name": "C&A (Mode)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "NL",
+   "art": "firma",
+   "ueber": "COFRA Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familien-Holding besitzt Geschäfte und Beteiligungen im Handel, vor allem die Mode-Kette C&A. Umsatz oder Wert nennt die Seite nicht.",
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/portfolio/businesses/",
+    "titel": "COFRA Holding: Businesses",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Bregal (Beteiligungen an Fonds)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "COFRA Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Bregal legt Geld der Familien-Holding und Geld anderer Anleger in Fonds und Firmen an. Zusammen mit Partner-Firmen sind es 24 Milliarden Euro, auch schon zugesagtes Geld. Wie viel davon der Familie gehört, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/portfolio/bregal/",
+    "titel": "COFRA Holding: Bregal",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Redevco (Immobilien)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "NL",
+   "art": "immobilie",
+   "ueber": "COFRA Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Redevco verwaltet Immobilien in Europa für rund 10,5 Milliarden Euro, auch für fremde Anleger. Dazu gehören zum Beispiel Fachmarkt-Zentren und Lager.",
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/portfolio/redevco/",
+    "titel": "COFRA Holding: Redevco",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Fonds für Fachmarkt-Zentren (RERP Evergreen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "GB",
+   "art": "fonds",
+   "ueber": "Redevco",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-10-01",
+   "aktion": "neu",
+   "text": "Der neue Fonds startete im Oktober 2026 mit fast 500 Millionen Euro an Zusagen, vor allem von anderen Anlegern. Redevco sagte selbst auch Geld zu, die Höhe ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/newsroom/latest-news/2026/redevco-launches-european-retail-parks-evergreen-fund-with-first-close-of-c-500m-in-cornerstone-commitments/",
+    "titel": "Redevco launches European Retail Parks Evergreen fund",
+    "datum": "2026-10-01"
+   }
+  },
+  {
+   "name": "Lager- und Gewerbefläche Reginawerk bei München",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "DE",
+   "art": "immobilie",
+   "ueber": "Redevco",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-16",
+   "aktion": "neu",
+   "text": "Redevco kaufte im Dezember 2026 eine voll vermietete Fläche von 82.000 Quadratmetern. Der Preis ist nicht genannt, die Gebäude sollen modernisiert werden. Ob dabei auch Geld anderer Anleger steckt, steht nicht da.",
+   "quelle": {
+    "url": "https://realassets.ipe.com/news/redevco-acquires-munich-industrial-outdoor-storage-asset-from-aam2core/10139799.article",
+    "titel": "Redevco acquires Munich industrial outdoor storage asset from aam2core",
+    "datum": "2026-12-16"
+   }
+  },
+  {
+   "name": "Sunrock (Solar-Dächer)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "NL",
+   "art": "firma",
+   "ueber": "COFRA Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Sunrock baut große Solar-Anlagen für Firmen. Die Familien-Holding führt sie als eigenes Geschäft neben C&A.",
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/portfolio/businesses/",
+    "titel": "COFRA Holding: Businesses",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Anthos (Vermögensverwaltung)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "NL",
+   "art": "firma",
+   "ueber": "COFRA Holding",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Anthos verwaltet Geld für Familien, Stiftungen und kirchliche Anleger und achtet dabei auf Werte wie Umwelt und Soziales.",
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/portfolio/anthos-fund-asset-management/",
+    "titel": "COFRA Holding: Anthos Fund & Asset Management",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Laudes Foundation",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "CH",
+   "art": "spende",
+   "ueber": "Stiftung der Familien-Eigentümer",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die 2020 gegründete Stiftung gibt Zuschüsse gegen Klimawandel und Ungleichheit, zum Beispiel in Mode, Bau, Finanzen und Ernährung.",
+   "quelle": {
+    "url": "https://www.laudesfoundation.org/who-we-are/",
+    "titel": "Laudes Foundation: Who we are",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Holding selbst will ihre direkten Treibhausgase bis 2030 um 50 % senken, verglichen mit 2019.",
+   "bereich": "klima",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/ethos/impact/",
+    "titel": "COFRA Holding: Impact",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Redevco will alle seine Immobilien bis 2040 klimaneutral machen.",
+   "bereich": "immobilien",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://www.redevco.com/sustainability/",
+    "titel": "Redevco: Sustainability",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bregal, Redevco und Anthos sollen schneller wachsen. Dafür legt COFRA eigenes Geld zusammen mit dem Geld von Kunden an.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.cofraholding.com/en/newsroom/latest-news/2026/georg-wunderlin-to-succeed-boudewijn-beerkens-as-ceo-of-cofra-holding-ag/",
+    "titel": "Georg Wunderlin to succeed Boudewijn Beerkens as CEO of COFRA Holding AG",
+    "datum": "2026-11-10"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie legt ihr Geld gemeinsam und langfristig an. Gewinn ist nötig, soll aber nicht auf Kosten von Menschen oder Umwelt gehen.",
+  "quelle": {
+   "url": "https://www.cofraholding.com/",
+   "titel": "COFRA Holding: Startseite",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Vorsitz: Florian Brenninkmeyer wurde am 7. Oktober 2026 nur ernannt; er übernimmt erst im April 2027 (COFRA-Mitteilung). Bis dahin ist Martijn Brenninkmeijer Vorsitzender. Bei Bregal, Redevco und Anthos liegt auch Geld von Kunden, darum kein Betrag. Klima-Ziel: COFRA meldete im November 2026 schon 82 % weniger eigene Abgase (Scope 1 und 2) in der Gruppe; das Ziel für 2030 steht noch auf der Seite.",
+  "gestrichen": [
+   "Rolle: Florian Brenninkmeyer ist noch nicht Vorsitzender (korrigiert)",
+   "Rolle: „gehört ganz den Nachkommen der Gründer“ stand so nicht in der Quelle"
+  ]
+ }
+}

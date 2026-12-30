@@ -1,0 +1,250 @@
+{
+ "id": "moeller_maersk",
+ "name": "Mærsk Mc-Kinney Møller",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt durch die Reederei Maersk. Die Holding gehört einer Stiftung, nicht einzelnen Personen. Robert M. Uggla leitet die Holding.",
+ "land": "DK",
+ "firma": "A.P. Moller Holding",
+ "investitionen": [
+  {
+   "name": "A.P. Moller - Maersk (Schifffahrt)",
+   "ticker": "MAERSK-B.CO",
+   "bereich": "verkehr",
+   "land": "DK",
+   "art": "aktie",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Holding hält 45,32 % des Kapitals und 52,5 % der Stimmen an der Reederei. Sie bestimmt dort also. Die Holding gehört der A.P. Møller-Stiftung, nicht einzelnen Mitgliedern der Familie.",
+   "quelle": {
+    "url": "https://apmoller.com/portfolio/a-p-moller-maersk/",
+    "titel": "A.P. Moller Holding: A.P. Moller - Maersk",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Danske Bank",
+   "ticker": "DANSKE.CO",
+   "bereich": "finanzen",
+   "land": "DK",
+   "art": "aktie",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Holding besitzt 21,26 % der dänischen Bank. Dieser Anteil gehört über die Holding der Stiftung.",
+   "quelle": {
+    "url": "https://apmoller.com/portfolio/danske-bank/",
+    "titel": "A.P. Moller Holding: Danske Bank",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Noble (Bohr-Schiffe für Öl und Gas)",
+   "ticker": "NE",
+   "bereich": "energie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Holding hält 20 % an der Firma, die im Meer nach Öl und Gas bohrt. Dieser Anteil gehört über die Holding der Stiftung.",
+   "quelle": {
+    "url": "https://apmoller.com/portfolio/noble/",
+    "titel": "A.P. Moller Holding: Noble",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Ocean Yield (Schiffs-Vermietung)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "NO",
+   "art": "firma",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-08-21",
+   "aktion": "neu",
+   "text": "Die Holding kaufte 100 % der Firma vom Finanzinvestor KKR. Vereinbart war es im Juli 2026, im August war der Kauf abgeschlossen. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://apmoller.com/about-us/",
+    "titel": "A.P. Moller Holding: About us, News",
+    "datum": "2026-08-21"
+   }
+  },
+  {
+   "name": "Unilabs (Labor-Medizin)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Unilabs untersucht Proben und Röntgenbilder für Kliniken und Ärzte in Europa. Der Umsatz liegt bei 1,7 Milliarden Euro.",
+   "quelle": {
+    "url": "https://apmoller.com/portfolio/unilabs/",
+    "titel": "A.P. Moller Holding: Unilabs",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Faerch (Lebensmittel-Verpackung)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "DK",
+   "art": "firma",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Faerch macht Verpackungen für Lebensmittel, die im Kreislauf bleiben sollen. Der Umsatz liegt bei 1,2 Milliarden Euro.",
+   "quelle": {
+    "url": "https://apmoller.com/portfolio/faerch/",
+    "titel": "A.P. Moller Holding: Faerch",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Innargi (Erdwärme)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "DK",
+   "art": "startup",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Innargi holt Wärme aus der Tiefe der Erde und heizt damit Häuser über Fernwärme-Netze.",
+   "quelle": {
+    "url": "https://apmoller.com/portfolio/innargi/",
+    "titel": "A.P. Moller Holding: Innargi",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Börsen-Wertpapiere",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "DK",
+   "art": "fonds",
+   "ueber": "A.P. Moller Holding (gehört der A.P. Møller-Stiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Holding hielt Ende 2025 leicht verkäufliche Wertpapiere im Wert von 52 Milliarden Kronen. Das Geld gehört über die Holding der Stiftung, nicht der Familie.",
+   "quelle": {
+    "url": "https://apmoller.com/news/letter-from-the-ceo-2/",
+    "titel": "A.P. Moller Holding: Letter from the CEO",
+    "datum": "2026-04-01"
+   }
+  },
+  {
+   "name": "Euroports (Häfen, Kauf vereinbart)",
+   "ticker": null,
+   "bereich": "verkehr",
+   "land": "BE",
+   "art": "fonds",
+   "ueber": "A.P. Moller Capital (Fonds, auch mit fremdem Geld)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-09-28",
+   "aktion": "unklar",
+   "text": "Die Fonds-Firma A.P. Moller Capital vereinbarte im September 2026 den Kauf der Mehrheit, über einen eigenen Fonds. Darin liegt auch Geld anderer Anleger. Der Abschluss ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-09/69689428-a-p-moller-capital-gp-aps-a-p-moller-capital-agrees-to-acquire-a-majority-stake-in-euroports-group-399.htm",
+    "titel": "A.P. Moller Capital agrees to acquire a majority stake in Euroports Group",
+    "datum": "2026-09-28"
+   }
+  },
+  {
+   "name": "Museum Glyptotek in Kopenhagen",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "DK",
+   "art": "spende",
+   "ueber": "A.P. Møller-Stiftung",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-06-23",
+   "aktion": "neu",
+   "text": "Die A.P. Møller-Stiftung gibt 150 Millionen Kronen für die Renovierung von Wintergarten und Kuppel. Die Arbeiten beginnen erst 2028; ob das Geld schon gezahlt ist, steht nicht da.",
+   "quelle": {
+    "url": "https://politiken.dk/kultur/art10892263/M%C3%A6rsk-fond-st%C3%B8tter-Glyptotek-renovering-med-150-millioner",
+    "titel": "Mærsk-fond støtter Glyptotek-renovering med 150 millioner",
+    "datum": "2026-06-23"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Maersk will bis 2040 klimaneutral sein. Schon 2030 soll der eigene Ausstoß (Scope 1) um 34,7 % niedriger sein als 2022.",
+   "bereich": "klima",
+   "jahr": 2040,
+   "quelle": {
+    "url": "https://www.maersk.com/sustainability/our-esg-priorities/climate-change",
+    "titel": "Maersk: Climate change",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Bis 2030 will Maersk nur noch Strom aus erneuerbaren Quellen nutzen.",
+   "bereich": "energie",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.maersk.com/sustainability/our-esg-priorities/climate-change",
+    "titel": "Maersk: Climate change",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Innargi will 2029 in Aarhus drei Erdwärme-Anlagen fertig haben. Sie sollen 20 % der Fernwärme der Stadt liefern.",
+   "bereich": "energie",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://timesofindia.indiatimes.com/world/europe/denmarks-aarhus-is-building-a-110-mw-geothermal-heating-system-with-three-facilities-expected-to-meet-20-of-the-citys-district-heating-demand/articleshow/135710763.cms",
+    "titel": "Denmark's Aarhus is building a 110 MW geothermal heating system",
+    "datum": "2026-11-11"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Holding sucht Firmen, die lange wachsen und der Gesellschaft nützen. Ihre vier Themen reichen vom Welthandel über neue Energie und Kreislauf-Wirtschaft bis zum Wandel der Gesellschaft.",
+  "quelle": {
+   "url": "https://apmoller.com/investment-approach/",
+   "titel": "A.P. Moller Holding: Investment approach",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Die Holding gehört der A.P. Møller-Stiftung (apmoller.com, About us). Darum stehen ihre Anteile nur im Text und nicht als Anteil der Familie. 52 Milliarden Kronen sind der Wert der Börsen-Wertpapiere der Holding Ende 2025. Ocean Yield ist abgeschlossen, Euroports nur vereinbart. Glyptotek: Die Stiftung hat 150 Millionen Kronen gespendet (Politiken, DR), eine Zahlung ist nicht belegt.",
+  "gestrichen": [
+   "Maersk 45,32 %, Danske Bank 21,26 %, Noble 20 %, Ocean Yield 100 %: als Familien-Anteil entfernt, sie gehören der Stiftung",
+   "52 Milliarden Kronen und 150 Millionen Kronen als Betrag entfernt",
+   "Maersk-Ziel: 34,7 % statt gerundet 35 %"
+  ]
+ }
+}

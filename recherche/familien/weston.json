@@ -1,0 +1,261 @@
+{
+ "id": "weston",
+ "name": "Weston",
+ "stand": "2026-12-30",
+ "rolle": "Händlerfamilie mit zwei Zweigen. In Kanada leitet Galen Weston die Holding Wittington (Loblaw, Shoppers Drug Mart). In Großbritannien leitet George Weston den Konzern ABF, zu dem Primark gehört.",
+ "land": "CA",
+ "firma": "Wittington Investments",
+ "investitionen": [
+  {
+   "name": "George Weston Limited",
+   "ticker": "WN.TO",
+   "bereich": "konsum",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Wittington Investments, Limited (Holding der Familie in Kanada)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "gehalten",
+   "text": "Wittington ist der bestimmende Aktionär. Über George Weston gehören dazu die Supermarktkette Loblaw mit mehr als 2.800 Standorten und die Immobilienfirma Choice Properties. Der Anteil in Prozent steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.newswire.ca/news-releases/wittington-investments-signs-agreement-to-acquire-boots-857887709.html",
+    "titel": "Wittington Investments signs agreement to acquire Boots",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Boots (Kauf nur angekündigt)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Wittington Investments, Limited (Holding der Familie in Kanada)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "unklar",
+   "text": "Wittington will die Drogerie- und Apothekenkette mit dem Partner Fairfax kaufen. Der Preis ist rund 8,9 Milliarden US-Dollar mit Schulden. Fairfax soll danach 50 Prozent halten, Wittington die Führung haben. Der Abschluss ist für Anfang 2027 geplant.",
+   "quelle": {
+    "url": "https://markets.ft.com/data/announce/full?dockey=1330-9841412en-168L2UTKPCJHUOPBVE90S4CR3R",
+    "titel": "Fairfax Partners With Wittington Investments in Acquisition of Boots (Pflichtmeldung)",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Associated British Foods (ABF) mit Primark",
+   "ticker": "ABF.L",
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Wittington Investments (britische Holding, mehrheitlich Garfield Weston Foundation)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-21",
+   "aktion": "gehalten",
+   "text": "Die britische Holding der Familie besitzt die Mehrheit an ABF. Zu ABF gehören die Modekette Primark und Marken wie Twinings und Patak’s. Eine genaue Prozentzahl steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://wwd.com/business-news/business-features/primark-become-standalone-retailer-separation-abf-2027-1238922852/",
+    "titel": "Primark will become a stand-alone retailer after ABF demerger (WWD)",
+    "datum": "2026-04-21"
+   }
+  },
+  {
+   "name": "Fortnum & Mason",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "Wittington Investments (Holding der Familie in Großbritannien)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Der britischen Holding gehört dieses bekannte Londoner Geschäft für feine Lebensmittel.",
+   "quelle": {
+    "url": "https://wittington-investments.co.uk/activities/luxury/",
+    "titel": "Wittington Investments: Luxury Retail",
+    "datum": "2026-03-16"
+   }
+  },
+  {
+   "name": "Richmond Hill Hotel",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "GB",
+   "art": "immobilie",
+   "ueber": "Wittington Investments (Holding der Familie in Großbritannien)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Der britischen Holding gehört dieses Hotel bei London.",
+   "quelle": {
+    "url": "https://www.wittington-investments.co.uk/activities/hotels/",
+    "titel": "Wittington Investments: Hotels",
+    "datum": "2026-03-16"
+   }
+  },
+  {
+   "name": "EQB (Bank)",
+   "ticker": "EQB.TO",
+   "bereich": "finanzen",
+   "land": "CA",
+   "art": "aktie",
+   "ueber": "Loblaw (von der Familie kontrolliert)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-01",
+   "aktion": "aufgestockt",
+   "text": "Loblaw gab seine Bank PC Financial an EQB ab und hält seit Juli 2026 rund 19,89 Prozent an EQB. Der Anteil soll auf höchstens 25 Prozent steigen können. Er gehört Loblaw, nicht der Familie direkt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/eqb-completes-acquisition-pc-financial-123500960.html",
+    "titel": "EQB completes acquisition of PC Financial",
+    "datum": "2026-07-01"
+   }
+  },
+  {
+   "name": "Wittington Ventures Fund III",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "CA",
+   "art": "fonds",
+   "ueber": "Wittington Investments, Limited (Holding der Familie in Kanada)",
+   "betrag": null,
+   "waehrung": "CAD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-10",
+   "aktion": "neu",
+   "text": "Wittington gehört zu den Geldgebern dieses Fonds für junge Firmen aus Klima, Handel, Gesundheit und Lebensmitteln. Der ganze Fonds hat 180 Millionen kanadische Dollar. Der Anteil der Familie ist nicht genannt.",
+   "quelle": {
+    "url": "https://betakit.com/wittington-ventures-closes-third-180-million-vc-fund/",
+    "titel": "Wittington Ventures closes third, $180-million VC fund (BetaKit)",
+    "datum": "2026-09-10"
+   }
+  },
+  {
+   "name": "Schutz der Prärie in Kanada",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "CA",
+   "art": "spende",
+   "ueber": "Weston Family Foundation (Familienstiftung)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-06-16",
+   "aktion": "aufgestockt",
+   "text": "Die Stiftung gibt weitere 37 Millionen Dollar für den Schutz der Prärie-Graslandschaft. Zusammen sind es 70 Millionen Dollar über zehn Jahre. Das ist eine Zusage. Ob kanadische Dollar gemeint sind, sagt die Quelle nicht.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/energy/articles/weston-family-foundation-invests-additional-100000939.html",
+    "titel": "Weston Family Foundation invests an additional $37 million",
+    "datum": "2026-06-16"
+   }
+  },
+  {
+   "name": "Förderung von Sportlern in Kanada",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "CA",
+   "art": "spende",
+   "ueber": "Familie Weston",
+   "betrag": null,
+   "waehrung": "CAD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-15",
+   "aktion": "neu",
+   "text": "Die Familie sagte 122,7 Millionen Dollar über acht Jahre zu. Davon sind 83,1 Millionen für Wintersport, 22 Millionen für Rugby und 17,6 Millionen für Basketball. Das ist eine Zusage, noch keine Zahlung.",
+   "quelle": {
+    "url": "https://www.cbc.ca/lite/story/9.7462015",
+    "titel": "Weston family pledges $122M to help Canadian athletes win more medals (CBC)",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "name": "Garfield Weston Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "GB",
+   "art": "spende",
+   "ueber": "Garfield Weston Foundation (britische Familienstiftung)",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Stiftung spendet nach eigenen Angaben jedes Jahr mehr als 150 Millionen Pfund. Ihr Geld kommt aus Anteilen an der britischen Holding Wittington.",
+   "quelle": {
+    "url": "https://garfieldweston.org/",
+    "titel": "Garfield Weston Foundation",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Wittington will den Kauf von Boots Anfang 2027 abschließen. Danach soll Galen Weston dort Vorsitzender werden. Geplant sind bessere Läden, ein besserer Online-Handel und mehr Gesundheitsdienste.",
+   "bereich": "gesundheit",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.newswire.ca/news-releases/wittington-investments-signs-agreement-to-acquire-boots-857887709.html",
+    "titel": "Wittington Investments signs agreement to acquire Boots",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "was": "ABF will Primark bis Ende 2027 als eigene Firma abspalten. Die Familie unterstützt das und will an beiden Firmen die Mehrheit behalten.",
+   "bereich": "konsum",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://wwd.com/business-news/business-features/primark-become-standalone-retailer-separation-abf-2027-1238922852/",
+    "titel": "Primark will become a stand-alone retailer after ABF demerger (WWD)",
+    "datum": "2026-04-21"
+   }
+  },
+  {
+   "was": "Die Familie will Kanada helfen, bei den Winterspielen 2030 und spätestens 2034 wieder zu den besten Wintersport-Nationen zu gehören.",
+   "bereich": "sport",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://www.cbc.ca/lite/story/9.7462015",
+    "titel": "Weston family pledges $122M to help Canadian athletes win more medals (CBC)",
+    "datum": "2026-12-15"
+   }
+  },
+  {
+   "was": "Die kanadische Familienstiftung will das bedrohte Grasland der Prärie schützen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://finance.yahoo.com/energy/articles/weston-family-foundation-invests-additional-100000939.html",
+    "titel": "Weston Family Foundation invests an additional $37 million",
+    "datum": "2026-06-16"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie kauft und hält Handelsfirmen auf lange Sicht. Mit Boots will sie ihr Wissen aus Supermärkten, Apotheken und Schönheit nach Großbritannien bringen.",
+  "quelle": {
+   "url": "https://www.newswire.ca/news-releases/wittington-investments-signs-agreement-to-acquire-boots-857887709.html",
+   "titel": "Wittington Investments signs agreement to acquire Boots",
+   "datum": "2026-10-07"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Boots: Vertrag vom 07.10.2026, noch nicht abgeschlossen; Fairfax soll 50 % halten, die Familie bekommt also nicht die ganze Firma. ABF: Primark soll vor Ende 2027 abgespalten werden, nur geplant. Britische Holding: 79,2 % gehören der Garfield Weston Foundation (eigene Seite, März 2026), deren Vorstand laut Stiftung nur aus Nachkommen des Gründers besteht. Prärie: Die Meldung nennt keine Währung; die Stiftung und alle Projekte sind in Kanada. Auch bei der Sport-Zusage schreibt CBC nur „Dollar“. Anteile an George Weston und ABF in Prozent waren nicht zu finden, die Seiten von ABF und weston.ca waren gesperrt.",
+  "gestrichen": [
+   "EQB: 19,89 % gehören Loblaw, nicht der Familie; jetzt nur im Text",
+   "Sport-Zusage: Quelle EssentiallySports durch CBC ersetzt",
+   "ABF: Ovaltine steht nicht in der Quelle",
+   "Prärie: Währung CAD war nicht belegt"
+  ]
+ }
+}

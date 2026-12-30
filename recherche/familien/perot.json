@@ -1,0 +1,260 @@
+{
+ "id": "perot",
+ "name": "Perot",
+ "stand": "2026-12-30",
+ "rolle": "Texanische Unternehmerfamilie. Ross Perot Jr. leitet die Immobilienfirma Hillwood, Hill Perot ist Vize-Vorsitzender von Hillwood Energy, Carolyn Perot Rathjen führt die Perot Foundation.",
+ "land": "US",
+ "firma": "Hillwood",
+ "investitionen": [
+  {
+   "name": "AllianceTexas bei Fort Worth",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Hillwood (Firma der Familie Perot)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Hillwood entwickelt dieses Gebiet mit 27.000 Acres Fläche. Dort gibt es Lager, Büros, Luftfahrt und Wohnhäuser. Mehr als 73.000 Arbeitsplätze sind dort entstanden.",
+   "quelle": {
+    "url": "https://www.hillwood.com/",
+    "titel": "Hillwood, a Perot Company",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Landmark in Denton, Texas",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "Hillwood (Firma der Familie Perot)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-11-14",
+   "aktion": "gehalten",
+   "text": "Auf 3.200 Acres plant Hillwood 6.000 Häuser und 3.000 Wohnungen. Fertig gebaut soll das Gebiet 10 Milliarden Dollar wert sein. Das ist eine Erwartung, kein heutiger Wert.",
+   "quelle": {
+    "url": "https://www.bisnow.com/news/dallas-ft-worth/mixed-use/hillwood-unveils-vision-for-3200-acre-mpc-with-an-h-e-b-in-denton-131901",
+    "titel": "Hillwood unveils vision for 3,200-acre community in Denton (Bisnow)",
+    "datum": "2025-11-14"
+   }
+  },
+  {
+   "name": "Hillwood Park Crewe",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "GB",
+   "art": "immobilie",
+   "ueber": "Hillwood (Firma der Familie Perot)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-01-06",
+   "aktion": "neu",
+   "text": "Hillwood kaufte rund 35 Acres Land in England für Lager und Industrie. Insgesamt sollen dort mehr als 100 Millionen Pfund investiert werden. Das ist ein Plan der Firma.",
+   "quelle": {
+    "url": "https://www.hillwood.com/newsroom/press-releases/hillwood-purchase-major-crewe-development-site/",
+    "titel": "Hillwood purchases major Crewe development site",
+    "datum": "2026-01-06"
+   }
+  },
+  {
+   "name": "Hexivon",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Hillwood (Firma der Familie Perot)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-14",
+   "aktion": "neu",
+   "text": "Hillwood beteiligte sich an dieser Firma aus Dallas. Ihre Technik soll schwer abbaubare Schadstoffe (PFAS) im Wasser zerstören. Die Summe ist nicht genannt.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/hillwood-invests-dallas-based-hexivon-123000893.html",
+    "titel": "Hillwood invests in Dallas-based Hexivon",
+    "datum": "2026-07-14"
+   }
+  },
+  {
+   "name": "Hillwood Energy",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Familie Perot",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "gehalten",
+   "text": "Die Firma der Familie sucht Öl- und Gasprojekte in den USA. Die Familie nennt sich dort auch wichtigsten Geldgeber der Ölfirma Merit Energy. Zahlen dazu gibt es nicht.",
+   "quelle": {
+    "url": "https://www.hillwoodenergy.com/",
+    "titel": "Hillwood Energy",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Cricut",
+   "ticker": "CRCT",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "HWGAA, L.P. und Petrus Trust Company (Investment-Firma der Familie Perot)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-06",
+   "aktion": "unklar",
+   "text": "Petrus und verbundene Firmen halten 120.882.351 Klasse-B-Aktien des Herstellers von Schneidemaschinen zum Basteln. Das sind 78,05 Prozent dieser Klasse und 72,87 Prozent der Stimmen, nicht der Anteil an der ganzen Firma.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1828962/000182896226000030/crct-20260421.htm",
+    "titel": "Cricut, Inc.: Einladung zur Hauptversammlung 2026 (SEC)",
+    "datum": "2026-04-21"
+   }
+  },
+  {
+   "name": "HKN Energy",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "IQ",
+   "art": "firma",
+   "ueber": "Hillwood Energy (Firma der Familie Perot)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-21",
+   "aktion": "gehalten",
+   "text": "HKN Energy fördert Öl im Nordirak. Laut einer Meldung an die US-Börsenaufsicht ist sie eine Tochterfirma von Hillwood Energy. Ein Anteil der Familie in Prozent ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1828962/000182896226000030/crct-20260421.htm",
+    "titel": "Cricut, Inc.: Einladung zur Hauptversammlung 2026 (SEC), Angaben zu Russell Freeman",
+    "datum": "2026-04-21"
+   }
+  },
+  {
+   "name": "Perot Jain",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Perot Jain, gegründet von Ross Perot Jr. und Anurag Jain",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Ross Perot Jr. und Anurag Jain gründeten die Firma 2014. Sie gibt jungen Technikfirmen früh Geld. Wem heute wie viel gehört, steht nicht auf der Seite. Die Seite ist von 2023.",
+   "quelle": {
+    "url": "https://www.perotjain.com/about/",
+    "titel": "About Perot Jain",
+    "datum": "2023-01-10"
+   }
+  },
+  {
+   "name": "Harold Simmons Park in Dallas",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "The Perot Foundation (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-25",
+   "aktion": "unklar",
+   "text": "Im September 2026 wurde ein Geschenk der Stiftung über 25 Millionen Dollar für den Bau eines großen Parks am Fluss Trinity bekannt gegeben. Ob das Geld schon bezahlt ist, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://oakcliff.advocatemag.com/2026/09/trinity-park-conservancy-receives-25-million-gift-from-the-perot-foundation/",
+    "titel": "Trinity Park Conservancy receives $25 million gift from The Perot Foundation",
+    "datum": "2026-09-25"
+   }
+  },
+  {
+   "name": "United Way of Metropolitan Dallas",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "The Perot Foundation (Familienstiftung)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2022-11-29",
+   "aktion": "unklar",
+   "text": "Im November 2022 wurde ein Geschenk der Stiftung über 15 Millionen Dollar an die Hilfsorganisation angekündigt. Es war damals die größte Einzelspende in deren Geschichte. Eine Zahlung ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.nbcdfw.com/news/local/united-way-dallas-gets-historic-15-million-gift-from-perot-foundation/3135527/",
+    "titel": "United Way Dallas gets historic $15 million gift (NBC 5)",
+    "datum": "2022-11-29"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Ross Perot Jr. erwartet für AllianceTexas und Fort Worth zwei starke Jahrzehnte. Das Filmstudio dort hat 450.000 Quadratfuß und soll etwa doppelt so groß werden.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.hillwood.com/newsroom/news-articles/ross-perot-jr-sees-shiny-couple-of-decades-ahead-for-alliance-rest-of-fort-worth/",
+    "titel": "Ross Perot Jr. sees 'shiny couple of decades' ahead for Alliance (Fort Worth Business Journal)",
+    "datum": "2026-10-05"
+   }
+  },
+  {
+   "was": "Die Familie will mit ihrer Stiftung die Stadtteile von Dallas beiderseits des Flusses Trinity besser verbinden.",
+   "bereich": "sonstiges",
+   "jahr": null,
+   "quelle": {
+    "url": "https://oakcliff.advocatemag.com/2026/09/trinity-park-conservancy-receives-25-million-gift-from-the-perot-foundation/",
+    "titel": "Trinity Park Conservancy receives $25 million gift from The Perot Foundation",
+    "datum": "2026-09-25"
+   }
+  },
+  {
+   "was": "Hillwood Energy will weiter Wachstumschancen bei Öl und Gas in den USA nutzen.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.hillwoodenergy.com/",
+    "titel": "Hillwood Energy",
+    "datum": ""
+   }
+  },
+  {
+   "was": "HKN Energy will die Förderung auf den syrischen Ölfeldern verdoppeln.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.al-monitor.com/originals/2026/10/us-oil-firm-hkn-aims-double-output-syrias-formerly-kurdish-run-fields",
+    "titel": "US oil firm HKN aims to double output (Al-Monitor)",
+    "datum": "2026-10-29"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie entwickelt mit Hillwood große Flächen über Jahrzehnte. Das Gebiet AllianceTexas begann mit ein paar hundert Acres und wuchs auf 27.000 Acres.",
+  "quelle": {
+   "url": "https://www.hillwood.com/newsroom/news-articles/ross-perot-jr-sees-shiny-couple-of-decades-ahead-for-alliance-rest-of-fort-worth/",
+   "titel": "Ross Perot Jr. sees 'shiny couple of decades' ahead for Alliance (Fort Worth Business Journal)",
+   "datum": "2026-10-05"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Cricut neu: perot.com nennt Petrus Asset Management (auch „Perot Investments“) eine Investment-Firma der Familie und zitiert den Cricut-Chef als Partner; laut SEC-Meldung hält Petrus die Mehrheit der Stimmen. Die 68,72 % aus der Meldung 13G/A vom 10.04.2026 sind eine Rechengröße mit umgewandelten Aktien, kein Firmenanteil. HKN Energy: zweite, bessere Quelle gefunden (SEC-Meldung von Cricut). Perot Foundation: Die Steuererklärungen (ProPublica) zeigen 2022 bis 2025 Spenden-Ausgaben von höchstens rund 2,5 Millionen Dollar im Jahr; die Geschenke über 15 und 25 Millionen sind deshalb nicht als bezahlt eingetragen. Perot Jain ist laut Presse im September 2026 noch tätig. Der Artikel von Al-Monitor ist nur im ersten Teil frei lesbar; das Ziel steht dort.",
+  "gestrichen": [
+   "Betrag 25.000.000 Dollar (Harold Simmons Park): nur bekannt gegeben, Zahlung nicht belegt",
+   "Betrag 15.000.000 Dollar (United Way): nur angekündigt, Zahlung nicht belegt",
+   "HKN Energy: Quelle Enab Baladi durch SEC-Meldung ersetzt; Syrien-Vertrag steht nur noch beim Ziel"
+  ]
+ }
+}

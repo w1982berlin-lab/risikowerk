@@ -1,0 +1,212 @@
+{
+ "id": "newhouse",
+ "name": "Newhouse",
+ "stand": "2026-12-30",
+ "rolle": "Medienfamilie, bekannt für Condé Nast. Ihre private Holding Advance führen heute Mitglieder der Familie, darunter Co-Präsident Steven Newhouse.",
+ "land": "US",
+ "firma": "Advance Publications",
+ "investitionen": [
+  {
+   "name": "Reddit",
+   "ticker": "RDDT",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Advance Magazine Publishers",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-31",
+   "aktion": "unklar",
+   "text": "Advance hält 42.191.092 besondere Klasse-B-Aktien von Reddit. Daran hängen 65,2 % der Stimmen (das ist nicht der Anteil an der Firma). Durch einen Vertrag stimmt aber Reddit-Chef Huffman für diese Aktien ab.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000060/rddt-20260423.htm",
+    "titel": "Reddit: Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-04-23"
+   }
+  },
+  {
+   "name": "Charter Communications (Kabelnetz)",
+   "ticker": "CHTR",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Advance/Newhouse Partnership",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 14.35,
+   "stichtag": "2026-08-20",
+   "aktion": "unklar",
+   "text": "Die Familie hält über ihre Partnerschaft rund 14,35 % am US-Kabelkonzern Charter (umtauschbare Anteile mitgezählt). Auch nach dem Zusammenschluss mit Cox im August 2026 darf sie Kandidaten für den Verwaltungsrat vorschlagen.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1091667/000095014226002396/primary_doc.xml",
+    "titel": "Charter Communications: Schedule 13D/A (Advance/Newhouse)",
+    "datum": "2026-08-20"
+   }
+  },
+  {
+   "name": "Lindblad Expeditions (Kreuzfahrten)",
+   "ticker": "LIND",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Advance",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "unklar",
+   "text": "Advance will die Reisefirma Lindblad kaufen, für 41 Dollar je Aktie. Der Kauf ist angekündigt, aber noch nicht fertig: Aktionäre und Behörden müssen zustimmen. Zahlen würde die Firma Advance.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926140173/tm2632075-1_prem14a.htm",
+    "titel": "Lindblad Expeditions: vorläufige Einladung zur Hauptversammlung (PREM14A)",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "name": "Warner Bros. Discovery",
+   "ticker": "WBD",
+   "bereich": "medien",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Advance/Newhouse (A/NPP Diversified Holdings)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-06",
+   "aktion": "verkauft",
+   "text": "Warner Bros. Discovery wurde am 6. Oktober 2026 übernommen. Jede Aktie wurde in rund 31,02 Dollar Bargeld umgetauscht. Die Familie hatte im Juni 2025 noch 98.181.749 Aktien gemeldet. Wie viele es am Ende waren, ist nicht belegt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1437107/000119312526415055/d200872d8k.htm",
+    "titel": "Warner Bros. Discovery: Form 8-K zum Abschluss der Übernahme",
+    "datum": "2026-10-06"
+   }
+  },
+  {
+   "name": "Condé Nast (Vogue, The New Yorker) und Advance Local",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Advance",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Advance besitzt den Zeitschriften-Verlag Condé Nast und die Lokalzeitungen von Advance Local.",
+   "quelle": {
+    "url": "https://www.advance.com/",
+    "titel": "Advance – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "IRONMAN Group und Stage Entertainment",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Advance",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Advance besitzt auch die Triathlon-Marke IRONMAN und die Musical-Firma Stage Entertainment.",
+   "quelle": {
+    "url": "https://www.advance.com/",
+    "titel": "Advance – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Turnitin (Prüf-Software für Schulen)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Advance",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Advance besitzt Turnitin. Die Software prüft Texte von Schülern und Studenten.",
+   "quelle": {
+    "url": "https://www.advance.com/",
+    "titel": "Advance – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Samuel I. Newhouse Foundation",
+   "ticker": null,
+   "bereich": "sonstiges",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Samuel I. Newhouse Foundation",
+   "betrag": 13215335,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-10-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Stiftung gab im Geschäftsjahr 2025 rund 13,2 Millionen Dollar für gute Zwecke aus. Sie besaß am Ende rund 212 Millionen Dollar.",
+   "quelle": {
+    "url": "https://projects.propublica.org/nonprofits/organizations/116006296",
+    "titel": "Samuel I Newhouse Foundation – Form 990-PF (ProPublica Nonprofit Explorer)",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Advance will den Wert der Firma auf lange Sicht steigern und in viele Bereiche investieren: Medien, Unterhaltung, Kommunikation, Technik und Bildung.",
+   "bereich": "medien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.advance.com/",
+    "titel": "Advance – Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Der Kauf der Kreuzfahrt-Firma Lindblad soll im Frühjahr 2027 fertig sein.",
+   "bereich": "konsum",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926140173/tm2632075-1_prem14a.htm",
+    "titel": "Lindblad Expeditions: vorläufige Einladung zur Hauptversammlung (PREM14A)",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "was": "Mit dem Geld aus dem Verkauf von Warner-Aktien im Juni 2025 wollte die Familie unter anderem neue Investitionen bezahlen.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1437107/000095014225001750/primary_doc.xml",
+    "titel": "Warner Bros. Discovery: Schedule 13D/A (Advance/Newhouse)",
+    "datum": "2025-07-01"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Advance gibt „geduldiges Kapital“: Die Holding behält Firmen lange, lässt die Chefs selbst arbeiten und sucht Firmen, die Gewinn machen können und eine sinnvolle Arbeit tun.",
+  "quelle": {
+   "url": "https://www.advance.com/",
+   "titel": "Advance – Startseite",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Reddit: 65,2 % sind Stimmen; Huffman meldete im Mai 2026 weiter dieselbe Zahl an Aktien von Advance. Charter 14,35 % steht in der Meldung vom 20.08.2026. Lindblad: am 22.12.2026 noch nicht abgeschlossen, jetzt mit SEC-Dokument belegt. Warner Bros. Discovery: Die 3,97 % vom Juni 2025 waren veraltet, die Firma ist seit 06.10.2026 übernommen und die Aktien gibt es nicht mehr; Zeile auf „verkauft“ geändert. Stiftung und Firmenliste von Advance bestätigt.",
+  "gestrichen": [
+   "Warner Bros. Discovery: Anteil 3,97 % (veraltet)",
+   "Lindblad: Firmenwert 3,2 Mrd. Dollar aus dem Text genommen (steht nur im Pressebericht)",
+   "Ziel zu Warner-Geld: Hinweis auf Nachlass-Planung (privat)"
+  ]
+ }
+}

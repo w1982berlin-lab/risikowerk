@@ -21,6 +21,7 @@ import sys
 import time
 
 import daten
+import forschung
 import firmen_plan
 import firmen_signal
 import ergebnis as eg
@@ -32,7 +33,7 @@ RECHERCHE_ORDNER = os.path.join(daten.ORDNER, "recherche", "firmen")
 DATEI = os.path.join(daten.AUSGABE, "firmen.html")
 
 REGIONEN = ("USA", "Europa", "Asien-Pazifik", "Rest der Welt")
-REGION_FARBE = {"USA": "#0071e3", "Europa": "#5e5ce6", "Asien-Pazifik": "#c69026", "Rest der Welt": "#1d8a3a"}
+REGION_FARBE = {"USA": "#1f5fa8", "Europa": "#5e5ce6", "Asien-Pazifik": "#c69026", "Rest der Welt": "#1d8a3a"}
 
 # Recherche-Bereiche 9–23 (docs/firmen_radar.md): (Gruppe, ((key, nr, name), …))
 GRUPPEN_R = (
@@ -790,12 +791,12 @@ def baue_seite(d, heute=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RisikoWerk · Firmen-Radar</title>
-<style>{eg.CSS}{CSS}{firmen_plan.CSS}</style>
+<style>{eg.CSS}{CSS}{firmen_plan.CSS}{forschung.STIL}</style>
 </head>
 <body>
 <header class="kopfleiste"><div class="in">
  <a class="marke" href="start.html">RisikoWerk</a>
- <nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html" aria-current="page">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="../erklaerung.html">So funktioniert's</a><a class="klein-link" href="../agenten/zentrale.html">Agenten-Zentrale</a></nav>
+ <nav class="nav" aria-label="Seiten"><a href="start.html">Ergebnisse</a><a href="bericht.html">Dashboard</a><a href="laender.html">Länder-Radar</a><a href="firmen.html" aria-current="page">Firmen-Radar</a><a href="personen.html">Personen-Radar</a><a href="familien.html">Familien-Radar</a><a href="../erklaerung.html">So funktioniert's</a><a class="klein-link" href="../agenten/zentrale.html">Agenten-Zentrale</a></nav>
 </div></header>
 
 <section class="hero fr-hero"><div class="wrap">

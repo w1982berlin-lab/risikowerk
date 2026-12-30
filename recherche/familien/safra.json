@@ -1,0 +1,242 @@
+{
+ "id": "safra",
+ "name": "Safra",
+ "stand": "2026-12-30",
+ "rolle": "Brasilianische Banken-Familie. Zwei getrennte Zweige: die J. Safra Gruppe um Vicky und Jacob J. Safra und die Finanz-Firma ASA von Alberto Safra",
+ "land": "BR",
+ "firma": "J. Safra Group",
+ "investitionen": [
+  {
+   "name": "Banco Safra (Bank in Brasilien)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "BR",
+   "art": "firma",
+   "ueber": "J. Safra Gruppe",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": null,
+   "stichtag": "2026-03-09",
+   "aktion": "unklar",
+   "text": "Die Bank gehört zur J. Safra Gruppe. Sie zahlte 2025 11 Milliarden Reais an die Besitzer ihrer Mutter-Firma aus, vor einer Steuer-Erhöhung.",
+   "quelle": {
+    "url": "https://www.thestar.com.my/business/business-news/2026/03/09/safra-pays-us2bil-dividend-to-its-owners-ahead-of-tax-hike",
+    "titel": "Safra pays US$2bil dividend to its owners ahead of tax hike",
+    "datum": "2026-03-09"
+   }
+  },
+  {
+   "name": "J. Safra Sarasin (Privatbank)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "J. Safra Gruppe",
+   "betrag": null,
+   "waehrung": "CHF",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-23",
+   "aktion": "unklar",
+   "text": "Die Schweizer Privatbank gehört zur J. Safra Gruppe. Seit 2026 gehört ihr auch die Saxo Bank.",
+   "quelle": {
+    "url": "https://www.businesstimes.com.sg/companies-markets/185-years-private-banking-heritage-legacy-forward-thinking-stewardship-bank-j-safra-sarasin",
+    "titel": "185 years of private banking heritage: Bank J. Safra Sarasin (Beitrag der Bank)",
+    "datum": "2026-09-23"
+   }
+  },
+  {
+   "name": "Safra National Bank of New York",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "firma",
+   "ueber": "J. Safra Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die New Yorker Bank gehört zur J. Safra Gruppe. Die ganze Gruppe betreut mehr als 590 Milliarden Dollar für Kunden.",
+   "quelle": {
+    "url": "https://www.safra.com/",
+    "titel": "Safra National Bank: Startseite",
+    "datum": "2025-12-31"
+   }
+  },
+  {
+   "name": "Saxo Bank (Börsen-Handel im Internet)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "DK",
+   "art": "firma",
+   "ueber": "J. Safra Sarasin",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-30",
+   "aktion": "aufgestockt",
+   "text": "Die dänische Saxo Bank gehört J. Safra Sarasin laut Saxo jetzt ganz. Die Mehrheit kam im März 2026 dazu, den Rest vom Gründer kaufte die Bank danach.",
+   "quelle": {
+    "url": "https://www.home.saxo/en-gb/about-us",
+    "titel": "Saxo Bank: About us",
+    "datum": null
+   }
+  },
+  {
+   "name": "Árima (Bürohäuser in Spanien)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "ES",
+   "art": "aktie",
+   "ueber": "J. Safra Sarasin",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-02",
+   "aktion": "unklar",
+   "text": "Die Bank J. Safra Sarasin hält 97,5 % der spanischen Immobilien-Firma Árima. Wie viel davon der Familie und wie viel Kunden gehört, steht nicht in der Quelle.",
+   "quelle": {
+    "url": "https://www.democrata.es/pt/economia/arima-salta-mais-de-12-na-bolsa-apos-anunciar-o-primeiro-dividendo-de-sua-historia/",
+    "titel": "Árima salta mais de 12% na bolsa após anunciar o primeiro dividendo de sua história",
+    "datum": "2026-09-02"
+   }
+  },
+  {
+   "name": "The Gherkin, London (Bürohaus)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "GB",
+   "art": "immobilie",
+   "ueber": "J. Safra Gruppe",
+   "betrag": null,
+   "waehrung": "GBP",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Gruppe kaufte das bekannte Londoner Hochhaus 2014. Den Preis nennt sie nicht.",
+   "quelle": {
+    "url": "https://www.safra.com/company/history",
+    "titel": "Safra National Bank: Our History",
+    "datum": null
+   }
+  },
+  {
+   "name": "660 Madison Avenue, New York (Bürohaus)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "J. Safra Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Gruppe kaufte den Büroturm in New York im Jahr 2011. Ob er ihr heute noch gehört, steht in der Quelle nicht.",
+   "quelle": {
+    "url": "https://www.safra.com/company/history",
+    "titel": "Safra National Bank: Our History",
+    "datum": null
+   }
+  },
+  {
+   "name": "Faneuil Hall Marketplace, Boston (Pacht)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "immobilie",
+   "ueber": "J. Safra Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-04-17",
+   "aktion": "unklar",
+   "text": "J. Safra übernahm Anfang 2024 den langen Pacht-Vertrag für den bekannten Marktplatz Faneuil Hall in Boston. Vorher war die Gruppe der Kredit-Geber des alten Pächters.",
+   "quelle": {
+    "url": "https://www.bostonglobe.com/2026/04/17/newsletters/faneuil-hall-marketplace-struggles-power-play/",
+    "titel": "The Boston Globe: What if the problem with Faneuil Hall is the company that runs it?",
+    "datum": "2026-04-17"
+   }
+  },
+  {
+   "name": "Chiquita (Bananen)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "CH",
+   "art": "firma",
+   "ueber": "J. Safra Gruppe",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Gruppe kaufte 2014 die Hälfte der Bananen-Marke Chiquita. Der heutige Anteil steht in der Quelle nicht.",
+   "quelle": {
+    "url": "https://www.safra.com/company/history",
+    "titel": "Safra National Bank: Our History",
+    "datum": null
+   }
+  },
+  {
+   "name": "ASA (Geld-Verwaltung)",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "BR",
+   "art": "firma",
+   "ueber": "Alberto Safra",
+   "betrag": null,
+   "waehrung": "BRL",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-10",
+   "aktion": "unklar",
+   "text": "Alberto Safra gründete die Finanz-Firma ASA, getrennt von der übrigen Familie. Sie betreut und verwaltet zusammen 27,8 Milliarden Reais.",
+   "quelle": {
+    "url": "https://valorinternational.globo.com/markets/news/2026/07/10/safra-founded-asa-reshapes-investment-business.ghtml",
+    "titel": "Safra-founded ASA reshapes investment business",
+    "datum": "2026-07-10"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "J. Safra Sarasin will, dass die Saxo Bank schneller wächst und beim Geld-Anlegen im Internet zu den führenden Anbietern gehört. Saxo soll eine eigene Firma bleiben.",
+   "bereich": "finanzen",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.home.saxo/content/commentaries/pr/press-release/j-safra-sarasin-group-to-acquire-remaining-stake-in-saxo-bank-with-kim-fournais-remaining-chairman-of-the-board-of-directors-06072026",
+    "titel": "J. Safra Sarasin Group to acquire remaining stake in Saxo Bank",
+    "datum": "2026-07-06"
+   }
+  },
+  {
+   "was": "Alberto Safras Firma ASA will 2026 50 weitere Leute in den USA einstellen und dort reiche Kunden gewinnen.",
+   "bereich": "finanzen",
+   "jahr": 2026,
+   "quelle": {
+    "url": "https://oglobo.globo.com/economia/noticia/2026/08/10/asa-de-alberto-safra-quer-contratar-mais-50-pessoas-nos-eua.ghtml",
+    "titel": "ASA, de Alberto Safra, quer contratar mais 50 pessoas nos EUA",
+    "datum": "2026-08-10"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die J. Safra Gruppe denkt über Generationen und will ihr Bank-Geschäft für reiche Kunden mit moderner Technik verbinden, zum Beispiel mit der Saxo Bank.",
+  "quelle": {
+   "url": "https://www.businesstimes.com.sg/companies-markets/185-years-private-banking-heritage-legacy-forward-thinking-stewardship-bank-j-safra-sarasin",
+   "titel": "185 years of private banking heritage: Bank J. Safra Sarasin (Beitrag der Bank)",
+   "datum": "2026-09-23"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Saxo: Rund 71 % im März 2026, dann auch der Rest von rund 28,69 %; Vertrag am 06.07.2026, laut Saxo jetzt „full ownership“ (die Seite hat kein Datum). ASA von Alberto Safra ist getrennt. Nicht prüfbar: ob das Bürohaus 660 Madison und die Hälfte von Chiquita heute noch der Gruppe gehören; belegt sind nur die Käufe 2011 und 2014. Beim Gherkin ist auch nur der Kauf 2014 klar belegt; ein Beitrag der Bank von 2026 zeigt ihn noch im Bild. Nicht zu öffnen waren Cinco Días und The Real Deal (Seiten gesperrt); beide sind ersetzt.",
+  "gestrichen": [
+   "Gherkin: Betrag 900 Millionen Euro (Presse-Zahl, Quelle nicht zu öffnen)",
+   "Árima: Aufteilung 46,5 % Familie und 51 % Kunden-Fonds (Quelle nicht zu öffnen); belegt sind nur 97,5 % für die Bank",
+   "Ziel: Árima prüft Käufe in Madrid, Barcelona und London (Quelle nicht zu öffnen)",
+   "Faneuil Hall: „gehört“ war falsch, es ist ein Pacht-Vertrag",
+   "Strategie: Satz stand nicht in der Quelle"
+  ]
+ }
+}

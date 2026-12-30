@@ -1,0 +1,193 @@
+{
+ "id": "kamprad",
+ "name": "Kamprad-Erben",
+ "stand": "2026-12-30",
+ "rolle": "Bekannt durch IKEA-Gründer Ingvar Kamprad. IKEA selbst gehört Stiftungen. Der Familie gehört die Ikano Group; Jonas Kamprad führt dort den Aufsichtsrat, Lars Thorsén ist Chef.",
+ "land": "SE",
+ "firma": "Ikano Group",
+ "investitionen": [
+  {
+   "name": "Ikano Retail (IKEA-Häuser in Asien und Mexiko)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "SG",
+   "art": "firma",
+   "ueber": "Ikano Group (Familie Kamprad)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Ikano ist der einzige IKEA-Betreiber, der der Familie Kamprad gehört. 2025 waren es 17 Läden und 1,11 Milliarden Euro Umsatz.",
+   "quelle": {
+    "url": "https://group.ikano/stories/retail-2025/",
+    "titel": "Ikano: Retail 2025",
+    "datum": "2026-05-11"
+   }
+  },
+  {
+   "name": "Ikano Bostad (Wohnungen)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "SE",
+   "art": "immobilie",
+   "ueber": "Ikano Group (Familie Kamprad)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Firma baut und vermietet Wohnungen in Schweden und bei Kopenhagen. Ihre Häuser und ihr Bauland waren 2025 zusammen 2,233 Milliarden Euro wert. Das ist der Wert in der Firma ohne Abzug von Schulden, keine Zahlung der Familie.",
+   "quelle": {
+    "url": "https://group.ikano/stories/real-estate-2025/",
+    "titel": "Ikano: Real estate 2025",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "name": "300 Mietwohnungen in Göteborg",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "SE",
+   "art": "immobilie",
+   "ueber": "Ikano Bostad",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "neu",
+   "text": "Ikano Bostad kaufte 2025 in Göteborg 300 Mietwohnungen, um mehr eigene Wohnungen zu vermieten. Der Preis ist nicht genannt.",
+   "quelle": {
+    "url": "https://group.ikano/stories/real-estate-2025/",
+    "titel": "Ikano: Real estate 2025",
+    "datum": "2026-05-04"
+   }
+  },
+  {
+   "name": "Ikano Industry (Matratzen)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "MX",
+   "art": "firma",
+   "ueber": "Ikano Group (Familie Kamprad)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Firma stellt Matratzen und Polster her, vor allem für IKEA. 2025 verkaufte sie 3,3 Millionen Matratzen und machte 195 Millionen Euro Umsatz.",
+   "quelle": {
+    "url": "https://group.ikano/stories/production-2025/",
+    "titel": "Ikano: Production 2025",
+    "datum": "2026-05-12"
+   }
+  },
+  {
+   "name": "Matratzen-Recycling mit RetourMatras",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "NL",
+   "art": "firma",
+   "ueber": "Ikano Industry",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "In einem gemeinsamen Projekt mit der Firma RetourMatras wurden 2025 über 1,8 Millionen Matratzen wiederverwertet. RetourMatras eröffnete auch eine Anlage in Frankreich. Ein Anteil von Ikano an RetourMatras ist nicht genannt.",
+   "quelle": {
+    "url": "https://group.ikano/stories/production-2025/",
+    "titel": "Ikano: Production 2025",
+    "datum": "2026-05-12"
+   }
+  },
+  {
+   "name": "Ikano Bank",
+   "ticker": null,
+   "bereich": "finanzen",
+   "land": "SE",
+   "art": "firma",
+   "ueber": "Ikano Group (Familie Kamprad)",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2024-10-17",
+   "aktion": "verkauft",
+   "text": "Die Ikano Group gab ihre letzten 51 % der Bank ab. Seit Oktober 2024 gehört die Bank ganz der Ingka Group, dem größten IKEA-Betreiber. Ingka gehört einer Stiftung.",
+   "quelle": {
+    "url": "https://group.ikano/strengthening-the-ikea-financial-services-offer-ingka-investments-to-acquire-full-ownership-of-ikano-bank/",
+    "titel": "Ingka Investments to acquire full ownership of Ikano Bank",
+    "datum": "2024-10-17"
+   }
+  },
+  {
+   "name": "Familjen Kamprads stiftelse (Familien-Stiftung)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "SE",
+   "art": "spende",
+   "ueber": "Familjen Kamprads stiftelse",
+   "betrag": null,
+   "waehrung": null,
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "neu",
+   "text": "Die Stiftung beschloss 2026, 300 Millionen Kronen für Forschung, Bildung und Projekte für ältere Menschen zu vergeben. Das ist beschlossen; ob schon alles gezahlt ist, steht nicht da.",
+   "quelle": {
+    "url": "https://www.familjenkampradsstiftelse.se/nyheter/julhalsning-fran-stiftelsen",
+    "titel": "Julhälsning från Familjen Kamprads stiftelse",
+    "datum": "2026-12-22"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Alle Ikano-Firmen arbeiten auf gemeinsame Ziele für 2027 hin. Sie verbinden Geschäft und Umweltschutz; genaue Zahlen nennt die Seite nicht.",
+   "bereich": "klima",
+   "jahr": 2027,
+   "quelle": {
+    "url": "https://group.ikano/stories/hej-from-our-ceo-lars-thorsen/",
+    "titel": "Hej from our CEO, Lars Thorsén",
+    "datum": "2026-05-19"
+   }
+  },
+  {
+   "was": "Ikano Bostad will in Schweden und Dänemark mehr eigene Mietwohnungen besitzen.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://group.ikano/stories/hej-from-our-ceo-lars-thorsen/",
+    "titel": "Hej from our CEO, Lars Thorsén",
+    "datum": "2026-05-19"
+   }
+  },
+  {
+   "was": "Ikano Retail will in den nächsten Jahren weitere Länder mit IKEA-Häusern eröffnen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://group.ikano/businesses/",
+    "titel": "Ikano Group: Businesses",
+    "datum": ""
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie will einen großen Teil der Gewinne wieder in die eigene Firmen-Gruppe stecken. Die Manager dürfen dabei viel selbst entscheiden.",
+  "quelle": {
+   "url": "https://group.ikano/organisation/",
+   "titel": "Ikano Group: Organisation",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Eigentum getrennt: Ikano gehört seit 1988 der Familie Kamprad (Ikano-Seite). IKEA gehört Stiftungen: Die Ingka Group gehört der INGKA-Stiftung (ingka.com), die Inter IKEA Group der Inter IKEA Foundation (inter.ikea.com). Keine Zeile zählt IKEA als Besitz der Familie; Ikano Retail betreibt nur IKEA-Häuser mit Lizenz. Die 300 Millionen Kronen sind beschlossen, eine Zahlung ist nicht belegt.",
+  "gestrichen": [
+   "Ikano Bostad: 2,233 Milliarden Euro als Betrag entfernt, das ist der Wert der Häuser in der Firma",
+   "Familien-Stiftung: 300 Millionen Kronen als Betrag entfernt, weil nur beschlossen",
+   "RetourMatras: Die Firma ist ein Partner, eine Beteiligung ist nicht belegt"
+  ]
+ }
+}

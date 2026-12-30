@@ -1,0 +1,154 @@
+{
+ "id": "farmer",
+ "name": "Farmer",
+ "stand": "2026-12-30",
+ "rolle": "Familie des Cintas-Gründers Dick Farmer (Berufskleidung, Cincinnati). Scott Farmer ist Executive Chairman, Chef der Firma ist Todd Schneider",
+ "land": "US",
+ "firma": "Cintas",
+ "investitionen": [
+  {
+   "name": "Cintas (Berufskleidung und Reinigung)",
+   "ticker": "CTAS",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Scott D. Farmer",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 14.0,
+   "stichtag": "2026-08-31",
+   "aktion": "unklar",
+   "text": "Scott Farmer werden 14,0 % zugerechnet, das sind 56,0 Millionen Aktien. Das meiste liegt in Familien-Firmen und Trusts, die er führt. Er ist damit der größte Aktionär.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000040/ctas-20260915.htm",
+    "titel": "Cintas Corporation: Proxy Statement 2026",
+    "datum": "2026-09-15"
+   }
+  },
+  {
+   "name": "FC Cincinnati (Fußball, MLS)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Scott Farmer (Managing Owner)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Scott Farmer gehört zu den leitenden Mitbesitzern. Die Kontrolle hat Carl Lindner III. Wie viel Farmer gehört, ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.fccincinnati.com/club/front-office",
+    "titel": "FC Cincinnati: Front Office",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Miami University in Ohio (Farmer School of Business)",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Farmer Family Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-05",
+   "aktion": "neu",
+   "text": "Die Stiftung will in zehn Jahren bis zu 100 Millionen Dollar geben, davon 55 Millionen in den ersten drei Jahren. Das ist eine Zusage.",
+   "quelle": {
+    "url": "https://miamioh.edu/news/2026/11/farmer-family-foundation-invests-in-miami-universitys-future-with-up-to-100-million.html",
+    "titel": "Farmer Family Foundation invests in Miami University’s future with up to $100 million",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "name": "The Christ Hospital (Krankenhaus in Cincinnati)",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Farmer Family Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "neu",
+   "text": "2026 sagte die Stiftung 50 Millionen Dollar für den Umbau des Krankenhauses zu. 2025 waren es schon 15 Millionen für das Herz-Zentrum.",
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/50-million-gift-from-farmer-family-writes-a-new-chapter-for-hospital/",
+    "titel": "$50 million gift from Farmer family writes a new chapter for hospital",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "name": "Organoide: kleine Organe aus Stammzellen",
+   "ticker": null,
+   "bereich": "gesundheit",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Farmer Family Foundation",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-07",
+   "aktion": "unklar",
+   "text": "Die Stiftung fördert diese Forschung am Kinderkrankenhaus von Cincinnati seit 2016. 2018 und 2023 gab es je 5 Millionen Dollar, wenn auch andere mitspenden.",
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/50-million-gift-from-farmer-family-writes-a-new-chapter-for-hospital/",
+    "titel": "$50 million gift from Farmer family writes a new chapter for hospital",
+    "datum": "2026-10-07"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will Studenten an der Miami University besser fördern und auf den Beruf vorbereiten.",
+   "bereich": "bildung",
+   "jahr": null,
+   "quelle": {
+    "url": "https://miamioh.edu/news/2026/11/farmer-family-foundation-invests-in-miami-universitys-future-with-up-to-100-million.html",
+    "titel": "Farmer Family Foundation invests in Miami University’s future with up to $100 million",
+    "datum": "2026-11-05"
+   }
+  },
+  {
+   "was": "Die Familie will starke Einrichtungen in Cincinnati für die nächste Generation fit machen, sagte Amy Farmer Joseph.",
+   "bereich": "gesundheit",
+   "jahr": null,
+   "quelle": {
+    "url": "https://lifestylesmagazine.com/latest-news/50-million-gift-from-farmer-family-writes-a-new-chapter-for-hospital/",
+    "titel": "$50 million gift from Farmer family writes a new chapter for hospital",
+    "datum": "2026-10-07"
+   }
+  },
+  {
+   "was": "Cintas will den Konkurrenten UniFirst übernehmen. Ein Gericht muss über die Klage der Behörden noch entscheiden.",
+   "bereich": "industrie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html",
+    "titel": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
+    "datum": "2026-12-02"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Scott Farmer ist der größte Aktionär von Cintas und leitet den Verwaltungsrat. Dick Farmer wollte, dass auch die Mitarbeiter Aktien besitzen; das gilt bis heute.",
+  "quelle": {
+   "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000040/ctas-20260915.htm",
+   "titel": "Cintas Corporation: Proxy Statement 2026",
+   "datum": "2026-09-15"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Cintas: 56.043.772 Aktien, 14,0 % (31.8.2026) stimmt. UniFirst: nicht gekauft. Die US-Kartellbehörde und mehrere Staaten klagten am 2.12.2026, auch Kanadas Behörde will den Kauf stoppen. Er steht darum nur noch als Ziel. FC Cincinnati: Scott Farmer ist „Managing Owner“, die Kontrolle hat Carl Lindner III; auch George Joseph (Stiftungsrat der Familien-Stiftung) steht dort als Besitzer. Anteile sind nicht genannt. Miami University und Christ Hospital sind Zusagen, darum kein Betrag.",
+  "gestrichen": [
+   "UniFirst als Investition: Der Kauf ist nicht fertig und wird vor Gericht bekämpft",
+   "Strategie: „Familie bleibt seit der Gründung großer Aktionär“ stand so nicht in der Quelle"
+  ]
+ }
+}

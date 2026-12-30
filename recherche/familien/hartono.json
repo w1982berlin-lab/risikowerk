@@ -1,0 +1,212 @@
+{
+ "id": "hartono",
+ "name": "Hartono",
+ "stand": "2026-12-30",
+ "rolle": "Indonesische Familie hinter Djarum (Tabak) und der Bank BCA. Robert Budi Hartono hat nach dem Tod seines Bruders Michael im März 2026 allein die letzte Kontrolle über BCA.",
+ "land": "ID",
+ "firma": "Djarum / Dwimuria Investama Andalan",
+ "investitionen": [
+  {
+   "name": "Bank Central Asia (BCA)",
+   "ticker": "BBCA.JK",
+   "bereich": "finanzen",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Dwimuria Investama Andalan (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": 54.94,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die Familien-Holding besitzt 54,94 % der Bank BCA. An der Holding hält Robert Budi Hartono 51 %; der Rest gehört der Familie seines Bruders.",
+   "quelle": {
+    "url": "https://wartaekonomi.co.id/read647775/siapa-sebenarnya-pemilik-bca-peta-dwimuria-pascasuksesi",
+    "titel": "Siapa Sebenarnya Pemilik BCA? Peta Dwimuria Pascasuksesi",
+    "datum": "2026-11-14"
+   }
+  },
+  {
+   "name": "Sarana Menara Nusantara (Funkmasten)",
+   "ticker": "TOWR.JK",
+   "bereich": "technik",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Sapta Adhikari Investama (Djarum-Gruppe)",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": 45.29,
+   "stichtag": "2026-12-18",
+   "aktion": "unklar",
+   "text": "Eine Firma der Djarum-Gruppe hält 45,29 % dieses Betreibers von Funkmasten. Die Holding Dwimuria hält weitere 19,95 %, Lingkarmulia Indah 5,33 %.",
+   "quelle": {
+    "url": "https://investor.id/market/466931/aliran-dana-ke-grup-djarum",
+    "titel": "Aliran Dana ke Grup Djarum",
+    "datum": "2026-12-23"
+   }
+  },
+  {
+   "name": "Medikaloka Hermina (Krankenhäuser)",
+   "ticker": "HEAL.JK",
+   "bereich": "gesundheit",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Dwimuria Investama Andalan (Familien-Holding)",
+   "betrag": 1050000000000,
+   "waehrung": "IDR",
+   "anteil_prozent": 3.63,
+   "stichtag": "2025-06-27",
+   "aktion": "neu",
+   "text": "Die Familien-Holding kaufte im Juni 2025 rund 559 Millionen Aktien der Hermina-Krankenhäuser für 1,05 Billionen Rupiah, etwa 3,63 %. Ein Bericht vom September 2026 nennt die Beteiligung weiter.",
+   "quelle": {
+    "url": "https://www.msn.com/id-id/ekonomi/real-estat/di-balik-gurita-grup-djarum-menakar-arah-baru-konglomerasi-keluarga-hartono/ar-AA2cHRZ8",
+    "titel": "Katadata (über MSN): Di balik gurita Grup Djarum, menakar arah baru konglomerasi keluarga Hartono",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "Surya Semesta Internusa (Industrie-Parks, Bau)",
+   "ticker": "SSIA.JK",
+   "bereich": "immobilien",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Djarum-Gruppe, vor allem Dwimuria Investama Andalan (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": 10.24,
+   "stichtag": "2026-09-17",
+   "aktion": "aufgestockt",
+   "text": "Die Djarum-Gruppe hielt Mitte September 2026 rund 10,24 % der Firma für Industrie-Parks und Immobilien. Sie kaufte ab Juli 2025 Schritt für Schritt Aktien.",
+   "quelle": {
+    "url": "https://www.msn.com/id-id/ekonomi/real-estat/di-balik-gurita-grup-djarum-menakar-arah-baru-konglomerasi-keluarga-hartono/ar-AA2cHRZ8",
+    "titel": "Katadata (über MSN): Di balik gurita Grup Djarum, menakar arah baru konglomerasi keluarga Hartono",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "Blibli / Global Digital Niaga (Online-Handel)",
+   "ticker": "BELI.JK",
+   "bereich": "konsum",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Djarum-Gruppe",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2026-10-25",
+   "aktion": "unklar",
+   "text": "Der Online-Händler Blibli gehört zur Djarum-Gruppe der Familie. Fachleute erwarten für 2027 zum ersten Mal ein Plus im laufenden Geschäft.",
+   "quelle": {
+    "url": "https://www.beritasatu.com/ekonomi/3036416/emiten-grup-djarum-diprediksi-cetak-laba-rp-428-m-untuk-pertama-kali",
+    "titel": "Emiten Grup Djarum Diprediksi Cetak Laba Rp 428 M untuk Pertama Kali",
+    "datum": "2026-10-25"
+   }
+  },
+  {
+   "name": "Remala Abadi (Internet-Anbieter)",
+   "ticker": "DATA.JK",
+   "bereich": "technik",
+   "land": "ID",
+   "art": "aktie",
+   "ueber": "Sarana Menara Nusantara (Djarum-Gruppe)",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-13",
+   "aktion": "aufgestockt",
+   "text": "Die Mast-Firma der Gruppe kaufte 2025 erst 40 % und im Juli 2026 weitere 11 % des Internet-Anbieters. Es zahlt die Firma. Der Kurs fiel 2026 stark und lag im Dezember unter dem ersten Kaufpreis.",
+   "quelle": {
+    "url": "https://investor.id/market/465711/jatuh-dari-ketinggian-kini-dibawah-harga-akuisisi-grup-djarum",
+    "titel": "Jatuh dari Ketinggian, Kini di Bawah Harga Akuisisi Grup Djarum",
+    "datum": "2026-12-14"
+   }
+  },
+  {
+   "name": "Como 1907 (Fußballklub)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "IT",
+   "art": "firma",
+   "ueber": "Familie Hartono / Djarum-Gruppe",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Brüder Hartono übernahmen den italienischen Fußballklub im Jahr 2019.",
+   "quelle": {
+    "url": "https://sports.yahoo.com/articles/como-deeply-saddened-death-co-121710403.html",
+    "titel": "Como 'deeply saddened' by death of co-owner Michael Bambang Hartono (AP)",
+    "datum": "2026-03-19"
+   }
+  },
+  {
+   "name": "Narasi (Medien)",
+   "ticker": null,
+   "bereich": "medien",
+   "land": "ID",
+   "art": "firma",
+   "ueber": "GDP Venture (Djarum-Gruppe)",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-10",
+   "aktion": "unklar",
+   "text": "Eine Firma von GDP Venture kündigte im September 2026 an, das Medien-Haus Narasi ganz zu übernehmen. Katadata schreibt kurz danach, es sei übernommen; eine amtliche Meldung dazu wurde nicht gefunden.",
+   "quelle": {
+    "url": "https://www.marketing-interactive.com/djarum-investment-arm-moves-to-take-full-control-of-najwa-shihab-s-narasi",
+    "titel": "Djarum investment arm moves to take full control of Narasi",
+    "datum": "2026-09-10"
+   }
+  },
+  {
+   "name": "Grand Indonesia (Einkaufszentrum in Jakarta)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "ID",
+   "art": "immobilie",
+   "ueber": "Djarum-Gruppe",
+   "betrag": null,
+   "waehrung": "IDR",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-20",
+   "aktion": "unklar",
+   "text": "Das große Einkaufszentrum in Jakarta gehört der Djarum-Gruppe. Es ist direkt mit Büros, einem Hotel und Wohnungen verbunden.",
+   "quelle": {
+    "url": "https://www.kompas.com/properti/read/2026/11/20/202644021/grand-indonesia-mal-milik-grup-djarum-yang-menjadi-nomor-dua-dunia-dan",
+    "titel": "Grand Indonesia, Mal Milik Grup Djarum",
+    "datum": "2026-11-20"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Der Fußballklub Como will ab dem vierten Jahr die Geld-Regeln der UEFA einhalten und sich dann selbst tragen, mit Geld aus Infrastruktur und Verkauf.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://sports.yahoo.com/sports-business/articles/suwarso-como-serie-enormous-potential-172400371.html",
+    "titel": "Suwarso: Como and Serie A enormous potential (Football Italia)",
+    "datum": "2026-12-12"
+   }
+  },
+  {
+   "was": "Die Mast-Firma Inti Bangun Sejahtera (IBST) soll von der Börse genommen werden. Fast alle Aktien gehören schon der Gruppe.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.cnbcindonesia.com/market/20261229085926-17-797952/emiten-grup-djarum--ibst--delisting-dari-bursa-ri-alasannya-terungkap",
+    "titel": "Emiten Grup Djarum (IBST) Delisting Dari Bursa RI",
+    "datum": "2026-12-29"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. Surya Semesta: neuer Stand 10,24 % (17.09.2026) statt 5,32 % vom Juli 2025. Hermina: 3,63 % ergänzt, Betrag genauer (1,05 statt rund 1 Billion Rupiah); die Beteiligung wird im September 2026 noch genannt. Bei Blibli, Como 1907 und Grand Indonesia nennt die Quelle keinen genauen Anteil.",
+  "gestrichen": [
+   "Ziel „Narasi vollständig übernehmen“: steht schon als Beteiligung in der Liste und ist laut Presse inzwischen erledigt."
+  ]
+ }
+}

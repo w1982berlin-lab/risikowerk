@@ -1,0 +1,213 @@
+{
+ "id": "kuok",
+ "name": "Kuok",
+ "stand": "2026-12-30",
+ "rolle": "Familie von Robert Kuok (Malaysia): Shangri-La-Hotels, Immobilien, Lebensmittel. Kuok Hui Kwong führt Shangri-La, Kuok Khoon Hua Kerry Properties, Kuok Meng Xiong die PPB Group.",
+ "land": "MY",
+ "firma": "Kerry Group / Kuok Brothers",
+ "investitionen": [
+  {
+   "name": "Shangri-La Asia (Hotels)",
+   "ticker": "0069.HK",
+   "bereich": "luxus",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Kerry Group Limited",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 50.111,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Kerry Group der Familie werden 50,111 % der Hotel-Gruppe Shangri-La zugerechnet.",
+   "quelle": {
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0921/2026092100917.pdf",
+    "titel": "Shangri-La Asia: 2026 Interim Report",
+    "datum": "2026-09-21"
+   }
+  },
+  {
+   "name": "Kerry Properties (Immobilien)",
+   "ticker": "0683.HK",
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Kerry Group Limited",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 60.23,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Kerry Group werden 60,23 % von Kerry Properties zugerechnet. Die Firma baut Wohnungen und Büros in Hongkong und China.",
+   "quelle": {
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0909/2026090900388.pdf",
+    "titel": "Kerry Properties: Interim Report 2026",
+    "datum": "2026-09-09"
+   }
+  },
+  {
+   "name": "PPB Group (Mehl, Futter, Kinos)",
+   "ticker": "PPB.KL",
+   "bereich": "konsum",
+   "land": "MY",
+   "art": "aktie",
+   "ueber": "Kuok Brothers Sdn Berhad",
+   "betrag": null,
+   "waehrung": "MYR",
+   "anteil_prozent": 50.61,
+   "stichtag": "2026-03-16",
+   "aktion": "unklar",
+   "text": "Die Familien-Firma Kuok Brothers hält direkt 50,61 % der PPB Group in Malaysia.",
+   "quelle": {
+    "url": "https://www.ppbgroup.com/wp-content/uploads/ppb-annual-report-2025.pdf",
+    "titel": "PPB Group: Annual Report 2025",
+    "datum": "2026"
+   }
+  },
+  {
+   "name": "Wilmar International (Speise-Öl, Agrar)",
+   "ticker": "F34.SI",
+   "bereich": "konsum",
+   "land": "SG",
+   "art": "aktie",
+   "ueber": "PPB Group",
+   "betrag": null,
+   "waehrung": "SGD",
+   "anteil_prozent": 18.8,
+   "stichtag": "2025-12-31",
+   "aktion": "unklar",
+   "text": "Die PPB Group, an der die Familien-Firma Kuok Brothers die Mehrheit hat, hält 18,8 % von Wilmar.",
+   "quelle": {
+    "url": "https://www.ppbgroup.com/wp-content/uploads/ppb-annual-report-2025.pdf",
+    "titel": "PPB Group: Annual Report 2025",
+    "datum": "2026"
+   }
+  },
+  {
+   "name": "KLN Logistics (früher Kerry Logistics)",
+   "ticker": "0636.HK",
+   "bereich": "verkehr",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Kerry Group Limited",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 32.97,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Kerry Group werden 32,97 % des Logistikers zugerechnet. Die Mehrheit gehört dem chinesischen Paket-Dienst S.F. Holding.",
+   "quelle": {
+    "url": "https://www.kln.com/media/pd4dstsl/e_00636ir_20260915_web.pdf",
+    "titel": "KLN Logistics Group: Interim Report 2026",
+    "datum": "2026-09-15"
+   }
+  },
+  {
+   "name": "K2 Strategic (Rechenzentren)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "SG",
+   "art": "firma",
+   "ueber": "Kuok Group",
+   "betrag": null,
+   "waehrung": "EUR",
+   "anteil_prozent": null,
+   "stichtag": "2026-07-02",
+   "aktion": "unklar",
+   "text": "K2 gehört ganz der Kuok-Gruppe und hat Rechenzentren in Irland und Malaysia.",
+   "quelle": {
+    "url": "https://www.datacenterdynamics.com/en/news/kuok-group-plans-53bn-milan-data-campus-investment/",
+    "titel": "Kuok Group plans €5.3bn Milan data campus investment",
+    "datum": "2026-07-02"
+   }
+  },
+  {
+   "name": "PaxOcean (Werften)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "SG",
+   "art": "firma",
+   "ueber": "Kuok Maritime Group",
+   "betrag": null,
+   "waehrung": "SGD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-06",
+   "aktion": "neu",
+   "text": "PaxOcean öffnete im Februar 2026 in Singapur eine neue Werft für 200 Millionen Singapur-Dollar. Es zahlt die Firma.",
+   "quelle": {
+    "url": "https://www.straitstimes.com/business/kuok-maritime-groups-paxocean-opens-200-million-jurong-shipyard",
+    "titel": "Kuok Maritime Group's PaxOcean opens $200 million Jurong shipyard",
+    "datum": "2026-02-06"
+   }
+  },
+  {
+   "name": "K3 Ventures (ByteDance, Grab und andere)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "SG",
+   "art": "fonds",
+   "ueber": "Kuok Meng Xiong",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-04",
+   "aktion": "unklar",
+   "text": "Der Fonds K3 Ventures investierte in viele junge Firmen, darunter der TikTok-Besitzer ByteDance und der Fahrdienst Grab.",
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/billionaires/malaysia-s-richest-man-robert-kuok-s-grandson-officially-takes-over-as-ppb-group-managing-director-5115952.html",
+    "titel": "Robert Kuok's grandson officially takes over as PPB Group managing director",
+    "datum": "2026-09-04"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Kuok-Gruppe prüft ein großes Rechenzentrum bei Mailand für bis zu 5,3 Milliarden Euro. Entschieden ist das noch nicht.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.datacenterdynamics.com/en/news/kuok-group-plans-53bn-milan-data-campus-investment/",
+    "titel": "Kuok Group plans €5.3bn Milan data campus investment",
+    "datum": "2026-07-02"
+   }
+  },
+  {
+   "was": "Kuok Meng Xiong will die PPB Group auf ihren Stärken weiter aufbauen und langfristig Wert schaffen.",
+   "bereich": "konsum",
+   "jahr": null,
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/billionaires/malaysia-s-richest-man-robert-kuok-s-grandson-officially-takes-over-as-ppb-group-managing-director-5115952.html",
+    "titel": "Robert Kuok's grandson officially takes over as PPB Group managing director",
+    "datum": "2026-09-04"
+   }
+  },
+  {
+   "was": "PaxOcean will über drei Jahre mehr als 3,5 Millionen Singapur-Dollar in Forschung stecken, auch zum Auffangen von CO2.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.straitstimes.com/business/kuok-maritime-groups-paxocean-opens-200-million-jurong-shipyard",
+    "titel": "Kuok Maritime Group's PaxOcean opens $200 million Jurong shipyard",
+    "datum": "2026-02-06"
+   }
+  },
+  {
+   "was": "Kerry Properties will mehr Strom aus erneuerbaren Quellen kaufen und seine geprüften Klima-Ziele erreichen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0909/2026090900388.pdf",
+    "titel": "Kerry Properties: Interim Report 2026",
+    "datum": "2026-09-09"
+   }
+  }
+ ],
+ "strategie": null,
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. KLN Logistics: 32,97 % bestätigt; die Tabelle nennt für Kerry Group 595.928.608 von 1.807.429.342 Aktien, das passt. PPB: Stichtag ist der 16.03.2026. Wilmar: Sätze über andere Pakete entfernt, weil sie nicht in der Quelle standen. Bei PaxOcean und K2 zahlt die Firma; das Projekt bei Mailand wird nur geprüft.",
+  "gestrichen": [
+   "Wilmar: Aussagen über weitere Kuok-Firmen und das eigene Paket von Kuok Khoon Hong standen nicht in der Quelle."
+  ]
+ }
+}

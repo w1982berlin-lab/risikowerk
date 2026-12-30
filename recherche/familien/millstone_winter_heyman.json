@@ -1,0 +1,220 @@
+{
+ "id": "millstone_winter_heyman",
+ "name": "Millstone / Winter / Heyman",
+ "stand": "2026-12-30",
+ "rolle": "Familien hinter dem privaten Industrie-Konzern Standard Industries (Dächer, Chemie). David Winter ist Chef von Standard Industries und von der Anlage-Firma Standard Investments.",
+ "land": "US",
+ "firma": "Standard Industries",
+ "investitionen": [
+  {
+   "name": "GAF und BMI Group (Dächer)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Standard Industries",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Standard Industries besitzt GAF, den größten Dach-Hersteller Nordamerikas, und BMI in Europa. Der ganze Konzern macht rund 11 Milliarden Dollar Umsatz im Jahr.",
+   "quelle": {
+    "url": "https://standardindustries.com/about",
+    "titel": "Standard Industries – About",
+    "datum": ""
+   }
+  },
+  {
+   "name": "W. R. Grace (Spezial-Chemie)",
+   "ticker": null,
+   "bereich": "industrie",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Standard Industries",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Zum Konzern gehört auch der Chemie-Hersteller W. R. Grace. Er macht Katalysatoren. Das sind Stoffe, die chemische Vorgänge beschleunigen.",
+   "quelle": {
+    "url": "https://standardindustries.com/about",
+    "titel": "Standard Industries – About",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Ashland (Spezial-Chemie)",
+   "ticker": "ASH",
+   "bereich": "industrie",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Standard Investments (Fonds, geführt von David Winter)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Anlage-Firma verwaltet 4.525.001 Aktien im Wert von rund 307 Millionen Dollar. Im Vergleich zum Juni blieb die Zahl gleich. Das Geld liegt in Fonds; wie viel davon der Familie gehört, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1539436/000117266126005269/infotable.xml",
+    "titel": "Standard Investments: Form 13F, 3. Quartal 2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Standard Investments (Fonds, geführt von David Winter)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Amazon ist der größte Posten in der US-Aktien-Meldung: 1.773.000 Aktien im Wert von rund 442 Millionen Dollar. Das Geld liegt in Fonds; wie viel davon der Familie gehört, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1539436/000117266126005269/infotable.xml",
+    "titel": "Standard Investments: Form 13F, 3. Quartal 2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Standard Investments (Fonds, geführt von David Winter)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Anlage-Firma verwaltet 620.000 Microsoft-Aktien im Wert von rund 318 Millionen Dollar. Das Geld liegt in Fonds; wie viel davon der Familie gehört, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1539436/000117266126005269/infotable.xml",
+    "titel": "Standard Investments: Form 13F, 3. Quartal 2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "PTC (Software für Fabriken)",
+   "ticker": "PTC",
+   "bereich": "technik",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Standard Investments (Fonds, geführt von David Winter)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Anlage-Firma verwaltet 1.812.500 Aktien der Software-Firma PTC im Wert von rund 254 Millionen Dollar. Das Geld liegt in Fonds; wie viel davon der Familie gehört, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1539436/000117266126005269/infotable.xml",
+    "titel": "Standard Investments: Form 13F, 3. Quartal 2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Shell (Öl und Gas)",
+   "ticker": "SHEL",
+   "bereich": "energie",
+   "land": "GB",
+   "art": "aktie",
+   "ueber": "Standard Investments (Fonds, geführt von David Winter)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "gehalten",
+   "text": "Die Anlage-Firma verwaltet 2.450.000 Shell-Papiere im Wert von rund 233 Millionen Dollar. Das Geld liegt in Fonds; wie viel davon der Familie gehört, ist nicht bekannt.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1539436/000117266126005269/infotable.xml",
+    "titel": "Standard Investments: Form 13F, 3. Quartal 2026",
+    "datum": "2026-11-16"
+   }
+  },
+  {
+   "name": "Hippo Harvest (Gewächshäuser mit Technik)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "US",
+   "art": "startup",
+   "ueber": "Standard Investments",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Standard Investments führte eine Finanzierungs-Runde über 21 Millionen Dollar an. Die Summe kam von allen Geldgebern zusammen.",
+   "quelle": {
+    "url": "https://standardindustries.com/our-businesses/standard-investments",
+    "titel": "Standard Investments – Standard Industries",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Winter Properties (Immobilien)",
+   "ticker": null,
+   "bereich": "immobilien",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Standard Industries",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Winter Properties kauft, baut und verwaltet Häuser in großen US-Städten. Die Firma arbeitet seit mehr als 100 Jahren in New York.",
+   "quelle": {
+    "url": "https://standardindustries.com/our-businesses/winter-properties",
+    "titel": "Winter Properties – Standard Industries",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Standard Investments will dort investieren, wo Industrie und Technik zusammenkommen: von jungen Firmen bis zu großen Aktien.",
+   "bereich": "technik",
+   "jahr": null,
+   "quelle": {
+    "url": "https://standardindustries.com/our-businesses/standard-investments",
+    "titel": "Standard Investments – Standard Industries",
+    "datum": ""
+   }
+  },
+  {
+   "was": "GAF Energy will sich bei Solar-Dächern auf die Regionen konzentrieren, in denen sich Solar am meisten lohnt. Gebaut wird nur noch in Texas.",
+   "bereich": "energie",
+   "jahr": null,
+   "quelle": {
+    "url": "https://electrek.co/2025/12/15/gaf-energy-closes-san-jose-solar-shingle-factory-moves-to-texas/",
+    "titel": "GAF Energy closes San Jose solar shingle factory, moves to Texas",
+    "datum": "2025-12-15"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Anlage-Firma hält wenige große Aktien-Posten für lange Zeit und gibt dazu Geld an junge Technik-Firmen für die Industrie.",
+  "quelle": {
+   "url": "https://standardindustries.com/our-businesses/standard-investments",
+   "titel": "Standard Investments – Standard Industries",
+   "datum": ""
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet, Zahl und Wert der Aktien stimmen. Standard Investments ist ein bei der SEC gemeldeter Verwalter von Fonds. Laut seinem Formular ADV vom 11.11.2026 hat der große Fonds 16 Geldgeber, und nur 3 % gehören der Firma und ihr verbundenen Personen. Ob die übrigen Geldgeber zur Familie gehören, steht dort nicht. Darum steht kein Betrag mehr bei den fünf Aktien. David Millstone wird im Formular und auf der Team-Seite von Standard nicht mehr genannt (im Mai 2026 stand er noch in einer SEC-Meldung); Texte geändert. Dass Standard Industries den Familien gehört, sagt die Firmen-Seite nicht ausdrücklich, sie schreibt nur „privat“.",
+  "gestrichen": [
+   "Ashland, Amazon, Microsoft, PTC, Shell: Beträge (Fonds-Geld, Anteil der Familie nicht belegt)",
+   "„geführt von Winter und Millstone“ (nicht mehr aktuell)"
+  ]
+ }
+}

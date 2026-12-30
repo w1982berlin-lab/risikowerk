@@ -1,0 +1,189 @@
+{
+ "id": "cheng",
+ "name": "Cheng",
+ "stand": "2026-12-30",
+ "rolle": "Familie aus Hongkong hinter Chow Tai Fook (Schmuck) und New World (Immobilien). Henry Cheng ist Chairman von New World und Chow Tai Fook Jewellery; Sonia Cheng führt die Rosewood-Hotels.",
+ "land": "HK",
+ "firma": "Chow Tai Fook Enterprises",
+ "investitionen": [
+  {
+   "name": "Chow Tai Fook Jewellery (Schmuck)",
+   "ticker": "1929.HK",
+   "bereich": "luxus",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Chow Tai Fook Capital (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 73.37,
+   "stichtag": "2026-09-30",
+   "aktion": "unklar",
+   "text": "Der Familien-Holding werden 73,37 % der großen Schmuck-Kette zugerechnet.",
+   "quelle": {
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100001.pdf",
+    "titel": "Chow Tai Fook Jewellery: Interim Report 2026/2027",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "name": "New World Development (Immobilien)",
+   "ticker": "0017.HK",
+   "bereich": "immobilien",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Chow Tai Fook Enterprises und Familien-Holding",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 45.33,
+   "stichtag": "2026-12-08",
+   "aktion": "unklar",
+   "text": "Die Familien-Firmen halten 45,33 %. Sie haben bis zu 18,7 Milliarden Hongkong-Dollar für neue Aktien zugesagt. Die Aktionäre stimmen am 6. Januar 2027 ab; bis dahin ist nichts gezahlt.",
+   "quelle": {
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121100009.pdf",
+    "titel": "New World Development: Circular, Proposed Rights Issue",
+    "datum": "2026-12-11"
+   }
+  },
+  {
+   "name": "CTF Services (Straßen, Versicherung, Bau)",
+   "ticker": "0659.HK",
+   "bereich": "industrie",
+   "land": "HK",
+   "art": "aktie",
+   "ueber": "Chow Tai Fook Capital (Familien-Holding)",
+   "betrag": null,
+   "waehrung": "HKD",
+   "anteil_prozent": 73.35,
+   "stichtag": "2026-06-30",
+   "aktion": "unklar",
+   "text": "Der Familien-Holding werden 73,35 % von CTF Services zugerechnet.",
+   "quelle": {
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000247.pdf",
+    "titel": "CTF Services: Annual Report 2026",
+    "datum": "2026-10-20"
+   }
+  },
+  {
+   "name": "Rosewood Hotel Group (Luxus-Hotels)",
+   "ticker": null,
+   "bereich": "luxus",
+   "land": "HK",
+   "art": "firma",
+   "ueber": "Chow Tai Fook Enterprises",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-03",
+   "aktion": "unklar",
+   "text": "Die Hotel-Gruppe gehört der Familien-Firma. Das Hotel-Haus in London kaufte im November 2026 die US-Firma Gencom; Rosewood bleibt als Marke dort.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/cheng-family-puts-rosewood-london-154854005.html",
+    "titel": "Cheng Family Puts Rosewood London Hotel Up for Sale",
+    "datum": "2025-12-23"
+   }
+  },
+  {
+   "name": "Alinta Energy (Strom, Australien)",
+   "ticker": null,
+   "bereich": "energie",
+   "land": "AU",
+   "art": "firma",
+   "ueber": "Chow Tai Fook Enterprises",
+   "betrag": null,
+   "waehrung": "AUD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-11",
+   "aktion": "verkauft",
+   "text": "Die Familien-Firma verkaufte den australischen Strom-Anbieter Alinta an Sembcorp aus Singapur. Der Verkauf war im Juni 2026 fertig.",
+   "quelle": {
+    "url": "https://sg.finance.yahoo.com/news/sembcorp-completes-purchase-alinta-energy-021747827.html",
+    "titel": "Sembcorp completes purchase of Alinta Energy",
+    "datum": "2026-06-11"
+   }
+  },
+  {
+   "name": "ALMAD Group (neue Beteiligungs-Firma)",
+   "ticker": null,
+   "bereich": "technik",
+   "land": "HK",
+   "art": "firma",
+   "ueber": "Adrian Cheng persönlich",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-23",
+   "aktion": "neu",
+   "text": "Adrian Cheng verließ New World und gründete im September 2025 seine eigene Firma. Sie investiert in Kultur, Gesundheit, Medien, Sport und digitale Werte.",
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/billionaires/from-investments-to-dubai-partnership-hong-kong-billionaire-scion-adrian-cheng-s-moves-after-exiting-family-empire-5043180.html",
+    "titel": "Adrian Cheng's moves after exiting family empire",
+    "datum": "2026-02-23"
+   }
+  },
+  {
+   "name": "CBCX (Finanz-Technik, London)",
+   "ticker": null,
+   "bereich": "krypto",
+   "land": "GB",
+   "art": "startup",
+   "ueber": "Adrian Cheng persönlich",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "neu",
+   "text": "Adrian Cheng beteiligte sich im Oktober 2025 an CBCX. Die Firma verbindet normale Finanz-Märkte mit digitalen Werten. Der Anteil ist nicht genannt.",
+   "quelle": {
+    "url": "https://e.vnexpress.net/news/business/billionaires/from-investments-to-dubai-partnership-hong-kong-billionaire-scion-adrian-cheng-s-moves-after-exiting-family-empire-5043180.html",
+    "titel": "Adrian Cheng's moves after exiting family empire",
+    "datum": "2026-02-23"
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "New World will mit neuem Geld und mehr Zeit für die Schulden wieder stabil werden und Vermögen in Ruhe verkaufen.",
+   "bereich": "immobilien",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.nwd.com.hk/investor-relations/rights-issue",
+    "titel": "New World Development: Rights Issue",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Chow Tai Fook Jewellery will im Ausland wachsen, vor allem in Südostasien und im Nahen Osten, und als Luxus-Marke bekannter werden.",
+   "bereich": "luxus",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120100001.pdf",
+    "titel": "Chow Tai Fook Jewellery: Interim Report 2026/2027",
+    "datum": "2026-12-01"
+   }
+  },
+  {
+   "was": "Rosewood will die Hotel-Marke The Carlyle nach Dubai (2029) und Tokio (2032) bringen.",
+   "bereich": "luxus",
+   "jahr": 2029,
+   "quelle": {
+    "url": "https://www.boutiquehotelnews.com/news/hotel/rosewood-the-carlyle/",
+    "titel": "Rosewood reveals international expansion for The Carlyle",
+    "datum": "2026-12-16"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familien-Firma will New World mit Geld stützen und größter Aktionär bleiben.",
+  "quelle": {
+   "url": "http://pdf.nwd.com.hk/lib/EW00017_AR_FY26_EN.pdf",
+   "titel": "New World Development: Annual Report 2026",
+   "datum": "2026-09-30"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. CTF Services: richtig sind 73,35 % für die Familien-Holding; 70,48 % gehört nur einer Unterfirma. New World: jetzt mit dem Rundschreiben an die Aktionäre belegt; Abstimmung am 06.01.2027, das Geld ist nur zugesagt. Rosewood London ist verkauft (Meldung von Gencom, 03.11.2026; der Verkäufer wird dort nicht genannt). billionaires.africa ersetzt.",
+  "gestrichen": []
+ }
+}

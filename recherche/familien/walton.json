@@ -1,0 +1,240 @@
+{
+ "id": "walton",
+ "name": "Walton",
+ "stand": "2026-12-30",
+ "rolle": "Gründer-Familie von Walmart. Die Familien-Holding Walton Enterprises wird von Familien-Trusts geführt; Greg Penner ist Chairman von Walmart, Tom Walton leitet die Familien-Stiftung.",
+ "land": "US",
+ "firma": "Walton Enterprises / Walmart",
+ "investitionen": [
+  {
+   "name": "Walmart",
+   "ticker": "WMT",
+   "bereich": "konsum",
+   "land": "US",
+   "art": "aktie",
+   "ueber": "Walton Enterprises und Walton Family Holdings Trust",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": 44.11,
+   "stichtag": "2026-04-10",
+   "aktion": "unklar",
+   "text": "Der Familien-Holding werden 44,11 % der Walmart-Aktien zugerechnet, das sind 3.516.197.849 Stück. Darin sind 6,44 % des Walton Family Holdings Trust schon enthalten.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm",
+    "titel": "Walmart: Proxy Statement 2026 (DEF 14A)",
+    "datum": "2026-04-23"
+   }
+  },
+  {
+   "name": "Denver Broncos (American Football)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Gruppe um Rob Walton, Carrie Walton Penner und Greg Penner",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-11-30",
+   "aktion": "unklar",
+   "text": "Die Gruppe kaufte die Broncos 2022 für 4,65 Milliarden Dollar. Seitdem flossen mehr als 275 Millionen Dollar in Stadion und Zentrale. Der Anteil der Familie allein ist nicht genannt.",
+   "quelle": {
+    "url": "https://www.sportsbusinessjournal.com/Articles/2026/11/30/in-denver-every-detail-matters-for-the-broncos/",
+    "titel": "In Denver, ‘Every detail matters’ for the Broncos",
+    "datum": "2026-11-30"
+   }
+  },
+  {
+   "name": "NBA-Team in Las Vegas (Basketball)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Gruppe um Nancy Walton Laurie und Bill Laurie, mit weiteren Investoren",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-12-22",
+   "aktion": "neu",
+   "text": "Die NBA stimmte am 22. Dezember 2026 zu. Der Preis ist 10,5 Milliarden Dollar für das Team und 2,5 Milliarden für Halle und Grundstück. Das trägt eine Gruppe mit mehreren Partnern; der Teil der Familie ist nicht genannt. Eine Zahlung ist noch nicht gemeldet.",
+   "quelle": {
+    "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/22/las-vegas-officially-enters-nba-as-board-of-governors-approves-bid-by-walton-laurie-group/",
+    "titel": "Las Vegas officially enters NBA as Board of Governors approves bid by Walton-Laurie group",
+    "datum": "2026-12-22"
+   }
+  },
+  {
+   "name": "Vanguard-Fonds für Schwellenländer (ETF)",
+   "ticker": "VWO",
+   "bereich": "finanzen",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "WIT, LLC (Walton Investment Team)",
+   "betrag": 2216359898,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-30",
+   "aktion": "reduziert",
+   "text": "Größter Posten im US-Depot des Familien-Büros: ein ETF auf Aktien aus Schwellenländern für rund 2,2 Milliarden Dollar. Alle 23 Posten im Depot sind Fonds, keine Einzelaktien.",
+   "quelle": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1840025/000110465926127017/infotable.xml",
+    "titel": "WIT, LLC: Form 13F zum 30.09.2026",
+    "datum": "2026-11-13"
+   }
+  },
+  {
+   "name": "Chicago Bulls und United Center (Minderheit)",
+   "ticker": null,
+   "bereich": "sport",
+   "land": "US",
+   "art": "firma",
+   "ueber": "Lukas und Samantha Walton",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-06-26",
+   "aktion": "neu",
+   "text": "Lukas und Samantha Walton kauften 2026 kleine Anteile am Basketball-Team Chicago Bulls und an der Halle United Center. Preis und Größe wurden nicht genannt.",
+   "quelle": {
+    "url": "https://observer.com/2026/11/lukas-walton-chicago-bulls-united-center-west-side/",
+    "titel": "What Builders Vision Founder Lukas Walton Owns in the Bulls and United Center",
+    "datum": "2026-11-26"
+   }
+  },
+  {
+   "name": "Rapha (Fahrrad-Kleidung)",
+   "ticker": null,
+   "bereich": "konsum",
+   "land": "GB",
+   "art": "firma",
+   "ueber": "RZC Investments (Tom und Steuart Walton)",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-02-13",
+   "aktion": "unklar",
+   "text": "RZC kaufte 2017 die Mehrheit an der britischen Marke Rapha, laut Presse für rund 260 Millionen Dollar. Im Februar 2026 bestätigte RZC eine Pause bei neuen Käufen.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/news/exclusive-walton-family-funded-pe-184054609.html",
+    "titel": "The Walton family–funded PE firm that owns Rapha Cycling Club presses pause on all new investments (Fortune)",
+    "datum": "2026-02-13"
+   }
+  },
+  {
+   "name": "Builders Vision (Ernährung, Energie, Meere)",
+   "ticker": null,
+   "bereich": "klima",
+   "land": "US",
+   "art": "fonds",
+   "ueber": "Lukas Walton über Builders Vision",
+   "betrag": null,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Investment-Firma von Lukas Walton legt Geld in Landwirtschaft, saubere Energie und gesunde Meere an und spendet auch dafür. Eine Summe nennt die Seite nicht.",
+   "quelle": {
+    "url": "https://www.buildersvision.com/",
+    "titel": "Builders Vision: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "name": "Alice L. Walton School of Medicine",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Alice Walton",
+   "betrag": 250000000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": "2026-09-25",
+   "aktion": "unklar",
+   "text": "Alice Walton spendete 250 Millionen Dollar für ihre neue Medizin-Hochschule in Bentonville. Sie öffnete 2025; die ersten fünf Jahrgänge zahlen keine Studiengebühr.",
+   "quelle": {
+    "url": "https://finance.yahoo.com/healthcare/articles/alice-walton-got-33-billion-070200290.html",
+    "titel": "Alice Walton got $33 billion richer last year … She’s building a tuition-free medical school instead (Fortune)",
+    "datum": "2026-09-25"
+   }
+  },
+  {
+   "name": "Spenden der Walton Family Foundation",
+   "ticker": null,
+   "bereich": "bildung",
+   "land": "US",
+   "art": "spende",
+   "ueber": "Walton Family Foundation",
+   "betrag": 548800000,
+   "waehrung": "USD",
+   "anteil_prozent": null,
+   "stichtag": null,
+   "aktion": "unklar",
+   "text": "Die Familien-Stiftung vergab 2024 Zuschüsse von 548,8 Millionen Dollar für Bildung, Flüsse und Meere und die Heimat-Region in Arkansas.",
+   "quelle": {
+    "url": "https://www.waltonfamilyfoundation.org/about-us",
+    "titel": "Walton Family Foundation: About Us",
+    "datum": ""
+   }
+  }
+ ],
+ "ziele": [
+  {
+   "was": "Die Stiftung will in Nordwest-Arkansas und im Mississippi-Delta bessere Chancen, Bildung, Wohnungen und Verkehrswege schaffen.",
+   "bereich": "bildung",
+   "jahr": 2030,
+   "quelle": {
+    "url": "https://talkbusiness.net/2026/05/walton-family-foundation-launches-new-5-year-home-region-strategy/",
+    "titel": "Walton Family Foundation launches new 5-year home region strategy",
+    "datum": "2026-05-06"
+   }
+  },
+  {
+   "was": "Die Stiftung will Flüsse und Meere schützen und den Menschen helfen, die davon leben.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.waltonfamilyfoundation.org/about-us",
+    "titel": "Walton Family Foundation: About Us",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Builders Vision will Ernährung, Energie und Meere nachhaltiger machen und damit auch Geld verdienen.",
+   "bereich": "klima",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.buildersvision.com/",
+    "titel": "Builders Vision: Startseite",
+    "datum": ""
+   }
+  },
+  {
+   "was": "Die Besitzer der Broncos planen ein neues Stadion in Denver. Greg Penner sagt aber: Gewinnen ist wichtiger als bauen.",
+   "bereich": "sport",
+   "jahr": null,
+   "quelle": {
+    "url": "https://www.sportsbusinessjournal.com/Articles/2026/11/30/in-denver-every-detail-matters-for-the-broncos/",
+    "titel": "In Denver, ‘Every detail matters’ for the Broncos",
+    "datum": "2026-11-30"
+   }
+  }
+ ],
+ "strategie": {
+  "text": "Die Familie verkauft ab und zu Walmart-Aktien, damit ihr Anteil bei Aktien-Rückkäufen etwa gleich bleibt. Das Geld legt sie vor allem in günstige, breite Fonds an (Stand 2021).",
+  "quelle": {
+   "url": "https://www.fa-mag.com/news/world-s-richest-family-reveals--5-billion-worth-of-stock-picks-64173.html?section=43",
+   "titel": "Walton Family, World's Richest, Reveals $5 Billion Worth Of Stock Picks (Bloomberg)",
+   "datum": "2021-09-28"
+  }
+ },
+ "skeptiker": {
+  "geprueft": true,
+  "datum": "2026-12-30",
+  "befund": "Alle Quellen geöffnet. WIT, LLC gehört zur Familie: Walton Enterprises hat das 2021 gegenüber Bloomberg bestätigt (fa-mag.com, 28.09.2021). VWO „reduziert“ stimmt: 38.637.529 Stück Ende Juni, 37.369.076 Ende September 2026 (beide 13F-Meldungen verglichen). NBA-Team: bessere Quelle eingesetzt; dort steht, dass eine ganze Gruppe zahlt, nicht nur das Paar. Die NBA hat zugestimmt, eine Zahlung ist nicht gemeldet. Die Spenden von 548,8 Millionen Dollar gelten für 2024.",
+  "gestrichen": [
+   "NBA-Team Las Vegas: Quelle billionaires.africa und die Aussage, dass das Paar allein zahlt",
+   "Strategie: „nachhaltige Firmen“ und „Sport-Teams“ standen nicht in der Quelle (Walmart-Proxy)"
+  ]
+ }
+}
